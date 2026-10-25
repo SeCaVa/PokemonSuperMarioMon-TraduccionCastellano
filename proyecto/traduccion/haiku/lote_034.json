@@ -1,0 +1,627 @@
+[
+ {
+  "id": "0xE9673E",
+  "clase": "tabla",
+  "en": "Randomize static encounter CAPTURES."
+ },
+ {
+  "id": "0xE96763",
+  "clase": "tabla",
+  "en": "Distribution of CAPTURES {COLOR 07}{COLOR 08}not balanced{COLOR 01}{COLOR 02}\\naround their strength!"
+ },
+ {
+  "id": "0xE967AC",
+  "clase": "tabla",
+  "en": "CAPTURES replaced with similar ones.\\nBased off of BST ranges & evo stage."
+ },
+ {
+  "id": "0xE967F6",
+  "clase": "tabla",
+  "en": "Legendary CAPTURES will not be\\nincluded and randomized."
+ },
+ {
+  "id": "0xE9682E",
+  "clase": "tabla",
+  "en": "Rarely include legendary CAPTURES in\\nrandomization! Ignores balance!"
+ },
+ {
+  "id": "0xE96B7E",
+  "clase": "suelto",
+  "en": "Continue to Nuzlocke options."
+ },
+ {
+  "id": "0xE96C27",
+  "clase": "suelto",
+  "en": "One catch per route! Fainted CAPTURES\\ncan’t be used anymore."
+ },
+ {
+  "id": "0xE96C64",
+  "clase": "suelto",
+  "en": "Same rules as NORMAL but also\\n{COLOR 07}{COLOR 08}deletes SAVE on battle loss!"
+ },
+ {
+  "id": "0xE96CA5",
+  "clase": "suelto",
+  "en": "The player always has to catch the\\nfirst CAPTURES per route."
+ },
+ {
+  "id": "0xE96CE2",
+  "clase": "suelto",
+  "en": "Only not prior caught CAPTURES count\\nas first encounter. {COLOR 07}{COLOR 08}RECOMMENDED!"
+ },
+ {
+  "id": "0xE96D2E",
+  "clase": "suelto",
+  "en": "The player can only catch a shiny\\nCAPTURES if it’s the first encounter."
+ },
+ {
+  "id": "0xE96D76",
+  "clase": "suelto",
+  "en": "The player can always catch shiny\\nCAPTURES. {COLOR 07}{COLOR 08}RECOMMENDED!"
+ },
+ {
+  "id": "0xE96DB5",
+  "clase": "suelto",
+  "en": "Nicknames are optional."
+ },
+ {
+  "id": "0xE96DCD",
+  "clase": "suelto",
+  "en": "Forces the player to nickname every\\nCAPTURES. {COLOR 07}{COLOR 08}RECOMMENDED!"
+ },
+ {
+  "id": "0xE96E0E",
+  "clase": "suelto",
+  "en": "Fainted CAPTURES are send to the PC\\nafter battle and can’t be retrieved."
+ },
+ {
+  "id": "0xE96E57",
+  "clase": "suelto",
+  "en": "Fainted CAPTURES are {COLOR 07}{COLOR 08}released{COLOR 01}{COLOR 02} after\\nbattle!"
+ },
+ {
+  "id": "0xE96E8F",
+  "clase": "suelto",
+  "en": "Continue to randomizer options."
+ },
+ {
+  "id": "0xE96FCF",
+  "clase": "suelto",
+  "en": "No level cap. Overleveling possible.\\n"
+ },
+ {
+  "id": "0xE96FF5",
+  "clase": "suelto",
+  "en": "Maximum level is based on the\\nnext gym’s highest CAPTURES level."
+ },
+ {
+  "id": "0xE9707C",
+  "clase": "suelto",
+  "en": "Enemy trainer levels are their default.\\n"
+ },
+ {
+  "id": "0xE970A5",
+  "clase": "suelto",
+  "en": "lvl = (highest level - 3) + party slot.\\nCapped at your highest level."
+ },
+ {
+  "id": "0xE9717D",
+  "clase": "suelto",
+  "en": "The player can use battle items."
+ },
+ {
+  "id": "0xE9719E",
+  "clase": "suelto",
+  "en": "The player can {COLOR 07}{COLOR 08}NOT use battle items.\\nHold items are allowed!"
+ },
+ {
+  "id": "0xE97233",
+  "clase": "suelto",
+  "en": "The player can visit various locations\\nto heal their party."
+ },
+ {
+  "id": "0xE9726F",
+  "clase": "suelto",
+  "en": "The player {COLOR 07}{COLOR 08}CAN’T visit various\\nlocations to heal their party."
+ },
+ {
+  "id": "0xE972B3",
+  "clase": "suelto",
+  "en": "The players CAPTURES gain effort\\nvalues as expected."
+ },
+ {
+  "id": "0xE972E8",
+  "clase": "suelto",
+  "en": "The players CAPTURES do {COLOR 07}{COLOR 08}NOT{COLOR 01}{COLOR 02} gain\\nany effort values!"
+ },
+ {
+  "id": "0xE973B1",
+  "clase": "suelto",
+  "en": "The CAPTURES of enemy Trainers have\\nthe expected EVs."
+ },
+ {
+  "id": "0xE973E7",
+  "clase": "suelto",
+  "en": "The CAPTURES of enemy Trainers have\\nno EVs."
+ },
+ {
+  "id": "0xE9746B",
+  "clase": "suelto",
+  "en": "Continue to Nuzlocke options."
+ },
+ {
+  "id": "0xE97500",
+  "clase": "suelto",
+  "en": "This feature is not supported\\nat this time."
+ },
+ {
+  "id": "0xE9752C",
+  "clase": "suelto",
+  "en": "Will be available in LUIGIMON\\nat a later date!"
+ },
+ {
+  "id": "0xE9755B",
+  "clase": "suelto",
+  "en": "Automatically save after important\\nevents. Toggleable in options."
+ },
+ {
+  "id": "0xE9759D",
+  "clase": "suelto",
+  "en": "Don’t Autosave unless required.\\nToggleable in options."
+ },
+ {
+  "id": "0xE97681",
+  "clase": "suelto",
+  "en": "CAPTURES can only evolve into\\ntheir first evolution."
+ },
+ {
+  "id": "0xE976B6",
+  "clase": "suelto",
+  "en": "CAPTURES can {COLOR 07}{COLOR 08}NOT evolve at all!"
+ },
+ {
+  "id": "0xE97746",
+  "clase": "suelto",
+  "en": "CAPTURES stats are calculated with\\n100 of each base stat."
+ },
+ {
+  "id": "0xE97780",
+  "clase": "suelto",
+  "en": "CAPTURES stats are calculated with\\n255 of each base stat."
+ },
+ {
+  "id": "0xE977BA",
+  "clase": "suelto",
+  "en": "CAPTURES stats are calculated with\\n500 of each base stat."
+ },
+ {
+  "id": "0xE97815",
+  "clase": "suelto",
+  "en": "In Trainer battles the player gets\\na copy of the enemies party!"
+ },
+ {
+  "id": "0xE978CB",
+  "clase": "suelto",
+  "en": "The player keeps the enemies party\\nafter battle!"
+ },
+ {
+  "id": "0xE9799F",
+  "clase": "suelto",
+  "en": "Only usable with random starter,\\nTrainer, wild or static CAPTURES."
+ },
+ {
+  "id": "0xE97AE7",
+  "clase": "suelto",
+  "en": "{KEY_03}NEXT"
+ },
+ {
+  "id": "0xE97AEE",
+  "clase": "suelto",
+  "en": "RANDOMIZER"
+ },
+ {
+  "id": "0xE97AF9",
+  "clase": "suelto",
+  "en": "NUZLOCKE"
+ },
+ {
+  "id": "0xE97B02",
+  "clase": "suelto",
+  "en": "DIFFICULTY"
+ },
+ {
+  "id": "0xE97B0D",
+  "clase": "suelto",
+  "en": "CHALLENGES"
+ },
+ {
+  "id": "0xE97B43",
+  "clase": "suelto",
+  "en": "ON"
+ },
+ {
+  "id": "0xE97B4B",
+  "clase": "suelto",
+  "en": "DEFAULT"
+ },
+ {
+  "id": "0xE97B53",
+  "clase": "suelto",
+  "en": "RANDOM"
+ },
+ {
+  "id": "0xE97B5A",
+  "clase": "suelto",
+  "en": "NORMAL"
+ },
+ {
+  "id": "0xE97B66",
+  "clase": "suelto",
+  "en": "CEMETERY"
+ },
+ {
+  "id": "0xE97B7B",
+  "clase": "suelto",
+  "en": "NO"
+ },
+ {
+  "id": "0xE97B7E",
+  "clase": "suelto",
+  "en": "ON"
+ },
+ {
+  "id": "0xE97BA6",
+  "clase": "suelto",
+  "en": "NORMAL"
+ },
+ {
+  "id": "0xE97BAD",
+  "clase": "suelto",
+  "en": "CLOSED"
+ },
+ {
+  "id": "0xE97BB4",
+  "clase": "suelto",
+  "en": "OPEN"
+ },
+ {
+  "id": "0xE97BC3",
+  "clase": "suelto",
+  "en": "ON"
+ },
+ {
+  "id": "0xE984AD",
+  "clase": "suelto",
+  "en": "All Missions"
+ },
+ {
+  "id": "0xE984BA",
+  "clase": "suelto",
+  "en": "Inactive Missions"
+ },
+ {
+  "id": "0xE984CC",
+  "clase": "suelto",
+  "en": "Active Missions"
+ },
+ {
+  "id": "0xE984DC",
+  "clase": "suelto",
+  "en": "Reward Available"
+ },
+ {
+  "id": "0xE984ED",
+  "clase": "suelto",
+  "en": "Completed Missions"
+ },
+ {
+  "id": "0xE9850D",
+  "clase": "suelto",
+  "en": "Active"
+ },
+ {
+  "id": "0xE98514",
+  "clase": "suelto",
+  "en": "Reward"
+ },
+ {
+  "id": "0xE9851B",
+  "clase": "suelto",
+  "en": "Done"
+ },
+ {
+  "id": "0xE98520",
+  "clase": "suelto",
+  "en": "Location: {STR_VAR_2}"
+ },
+ {
+  "id": "0xE9852D",
+  "clase": "suelto",
+  "en": "Start for more details."
+ },
+ {
+  "id": "0xE98545",
+  "clase": "suelto",
+  "en": "Return to {STR_VAR_2}\\nto recieve your reward!"
+ },
+ {
+  "id": "0xE9856E",
+  "clase": "suelto",
+  "en": "{KEY_03}Type"
+ },
+ {
+  "id": "0xE9857C",
+  "clase": "suelto",
+  "en": "Found"
+ },
+ {
+  "id": "0xE98587",
+  "clase": "suelto",
+  "en": "Back"
+ },
+ {
+  "id": "0xE9858F",
+  "clase": "suelto",
+  "en": "Close"
+ },
+ {
+  "id": "0xE9859E",
+  "clase": "suelto",
+  "en": "WARIO"
+ },
+ {
+  "id": "0xE985A4",
+  "clase": "suelto",
+  "en": "GONNA"
+ },
+ {
+  "id": "0xE985AE",
+  "clase": "suelto",
+  "en": "Won"
+ },
+ {
+  "id": "0xE9866A",
+  "clase": "suelto",
+  "en": "Battle!"
+ },
+ {
+  "id": "0xEF9B09",
+  "clase": "suelto",
+  "en": "DÍ"
+ },
+ {
+  "id": "0x1082345",
+  "clase": "suelto",
+  "en": "t{MN}á"
+ },
+ {
+  "id": "0x118C900",
+  "clase": "dialogo",
+  "en": "                :EA"
+ },
+ {
+  "id": "0x118C901",
+  "clase": "dialogo",
+  "en": "               :EA"
+ },
+ {
+  "id": "0x118C902",
+  "clase": "dialogo",
+  "en": "              :EA"
+ },
+ {
+  "id": "0x118C903",
+  "clase": "dialogo",
+  "en": "             :EA"
+ },
+ {
+  "id": "0x1191D37",
+  "clase": "suelto",
+  "en": "E\\nE"
+ },
+ {
+  "id": "0x121C068",
+  "clase": "suelto",
+  "en": "Ó z"
+ },
+ {
+  "id": "0x13337C4",
+  "clase": "suelto",
+  "en": "Œ Á  í{ZWS}"
+ },
+ {
+  "id": "0x1382CD0",
+  "clase": "dialogo",
+  "en": "v w x y z ▶ \\l \\p {NAME_END}{PH_00}\\n "
+ },
+ {
+  "id": "0x13FAF05",
+  "clase": "suelto",
+  "en": "♂ É Ó"
+ },
+ {
+  "id": "0x14100A4",
+  "clase": "suelto",
+  "en": "NOT DEFINED!!!"
+ },
+ {
+  "id": "0x1411178",
+  "clase": "tabla",
+  "en": "DUMMY"
+ },
+ {
+  "id": "0x1411594",
+  "clase": "tabla",
+  "en": "LIST-END"
+ },
+ {
+  "id": "0x1411ACE",
+  "clase": "tabla",
+  "en": "SE-PC-ON"
+ },
+ {
+  "id": "0x1411BB5",
+  "clase": "tabla",
+  "en": "SE-A"
+ },
+ {
+  "id": "0x1411BBA",
+  "clase": "tabla",
+  "en": "SE-I"
+ },
+ {
+  "id": "0x1411BBF",
+  "clase": "tabla",
+  "en": "SE-U"
+ },
+ {
+  "id": "0x1411BC4",
+  "clase": "tabla",
+  "en": "SE-E"
+ },
+ {
+  "id": "0x1411BC9",
+  "clase": "tabla",
+  "en": "SE-O"
+ },
+ {
+  "id": "0x1411BCE",
+  "clase": "tabla",
+  "en": "SE-N"
+ },
+ {
+  "id": "0x1414244",
+  "clase": "tabla",
+  "en": "BATTLE SPEED"
+ },
+ {
+  "id": "0x1414265",
+  "clase": "tabla",
+  "en": "NEXT PAGE"
+ },
+ {
+  "id": "0x141426F",
+  "clase": "tabla",
+  "en": "PREVIOUS PAGE"
+ },
+ {
+  "id": "0x14142C1",
+  "clase": "suelto",
+  "en": "Save your settings."
+ },
+ {
+  "id": "0x14142D5",
+  "clase": "suelto",
+  "en": "Choose one of the four text-display\\nspeeds."
+ },
+ {
+  "id": "0x1414301",
+  "clase": "suelto",
+  "en": "Show the CAPTURE battle animations."
+ },
+ {
+  "id": "0x1414325",
+  "clase": "suelto",
+  "en": "Skip the CAPTURE battle animations."
+ },
+ {
+  "id": "0x1414349",
+  "clase": "suelto",
+  "en": "Get the option to switch your\\nCAPTURE after the enemies faints."
+ },
+ {
+  "id": "0x1414389",
+  "clase": "suelto",
+  "en": "No free switch after fainting the\\nenemies CAPTURE."
+ },
+ {
+  "id": "0x14143BC",
+  "clase": "suelto",
+  "en": "Sound is the same in all speakers.\\nRecommended for original hardware."
+ },
+ {
+  "id": "0x1414402",
+  "clase": "suelto",
+  "en": "Play the left and right audio channel\\nseperatly. Great with headphones."
+ },
+ {
+  "id": "0x141444A",
+  "clase": "suelto",
+  "en": "All buttons work as normal."
+ },
+ {
+  "id": "0x1414466",
+  "clase": "suelto",
+  "en": "On some screens the L and R buttons\\nact as left and right."
+ },
+ {
+  "id": "0x14144A1",
+  "clase": "suelto",
+  "en": "The L button acts as another A\\nbutton for one-handed play."
+ },
+ {
+  "id": "0x141455F",
+  "clase": "suelto",
+  "en": "Choose the frame surrounding the\\nwindows."
+ },
+ {
+  "id": "0x1414589",
+  "clase": "suelto",
+  "en": "Choose whether holding {KEY_00}/{KEY_01} & {KEY_07} DOWN\\nwill fast-forward through text boxes."
+ },
+ {
+  "id": "0x14145D6",
+  "clase": "suelto",
+  "en": "Automatically save the game after\\nimportant events."
+ },
+ {
+  "id": "0x141460A",
+  "clase": "suelto",
+  "en": "Never automatically save the game\\nunless required."
+ },
+ {
+  "id": "0x141463D",
+  "clase": "suelto",
+  "en": "View the next page of options."
+ },
+ {
+  "id": "0x1414801",
+  "clase": "suelto",
+  "en": "Choose the font design."
+ },
+ {
+  "id": "0x1414896",
+  "clase": "suelto",
+  "en": "Choose if the TATTLEDEX will show\\nwhat CAPTURES evolve into."
+ },
+ {
+  "id": "0x14148D3",
+  "clase": "suelto",
+  "en": "Choose not to be prompted to teach\\nCAPTURES new moves on level up."
+ },
+ {
+  "id": "0x1414916",
+  "clase": "suelto",
+  "en": "View the previous page of options."
+ },
+ {
+  "id": "0x14149DC",
+  "clase": "suelto",
+  "en": "{KEY_03}NEXT PAGE"
+ },
+ {
+  "id": "0x14149E8",
+  "clase": "suelto",
+  "en": "CUSTOM"
+ },
+ {
+  "id": "0x14149EF",
+  "clase": "suelto",
+  "en": "{KEY_02}PREVIOUS PAGE"
+ },
+ {
+  "id": "0x1414A72",
+  "clase": "suelto",
+  "en": "MAX"
+ }
+]

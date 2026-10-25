@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x2B20D9",
+  "clase": "dialogo",
+  "en": "Maybe I could get my BIRD POKéMON\\nto fly over the wall…",
+  "es": ""
+ },
+ {
+  "id": "0x2B2111",
+  "clase": "dialogo",
+  "en": "Gwaaah! I blew it!",
+  "es": ""
+ },
+ {
+  "id": "0x2B2124",
+  "clase": "dialogo",
+  "en": "Ehehehe… I guess I lost because\\nI was trying to cheat.",
+  "es": ""
+ },
+ {
+  "id": "0x2B215B",
+  "clase": "dialogo",
+  "en": "I’m getting dizzy from these rotating\\ndoors…",
+  "es": ""
+ },
+ {
+  "id": "0x2B2188",
+  "clase": "dialogo",
+  "en": "Everything’s spinning around and\\naround. I can’t take this anymore…",
+  "es": ""
+ },
+ {
+  "id": "0x2B21CC",
+  "clase": "dialogo",
+  "en": "You don’t seem to be affected at all.\\nOr do you have your poker face on?",
+  "es": ""
+ },
+ {
+  "id": "0x2B2605",
+  "clase": "dialogo",
+  "en": "The TRICK MASTER always vanishes\\nlike smoke. How does he do it?",
+  "es": ""
+ },
+ {
+  "id": "0x2B2645",
+  "clase": "dialogo",
+  "en": "Aiyeeeh! You’re much too strong!\\nHow do you do it?",
+  "es": ""
+ },
+ {
+  "id": "0x2B2678",
+  "clase": "dialogo",
+  "en": "I wish I could appear and disappear as\\nif I were smoke, too.",
+  "es": ""
+ },
+ {
+  "id": "0x2B26B5",
+  "clase": "dialogo",
+  "en": "Going around the same spot…\\nIt begets ill fortune…",
+  "es": ""
+ },
+ {
+  "id": "0x2B26E8",
+  "clase": "dialogo",
+  "en": "Defeated!\\nIt’s a bad sign…",
+  "es": ""
+ },
+ {
+  "id": "0x2B2703",
+  "clase": "dialogo",
+  "en": "I’ve circled the same spot over ten\\ntimes now… It’s ill fortune…",
+  "es": ""
+ },
+ {
+  "id": "0x2B2744",
+  "clase": "dialogo",
+  "en": "Whoever wins will get through here\\nfirst. That’s the feeling I get.",
+  "es": ""
+ },
+ {
+  "id": "0x2B2788",
+  "clase": "dialogo",
+  "en": "Oh!\\nWell, go ahead, then!",
+  "es": ""
+ },
+ {
+  "id": "0x2B27A2",
+  "clase": "dialogo",
+  "en": "You’re solving all the puzzles in the\\nTRICK HOUSE. That’s the feeling I get.",
+  "es": ""
+ },
+ {
+  "id": "0x2B27EF",
+  "clase": "dialogo",
+  "en": "Nufufufu, here at last!\\nLet’s get right with it!",
+  "es": ""
+ },
+ {
+  "id": "0x2B2820",
+  "clase": "dialogo",
+  "en": "You’re so casual about winning!",
+  "es": ""
+ },
+ {
+  "id": "0x2B2840",
+  "clase": "dialogo",
+  "en": "Humph! I’m not upset!\\nNot me!",
+  "es": ""
+ },
+ {
+  "id": "0x2B285E",
+  "clase": "dialogo",
+  "en": "I ever so closely watched you coming!",
+  "es": ""
+ },
+ {
+  "id": "0x2B2884",
+  "clase": "dialogo",
+  "en": "This outcome I didn’t see coming…",
+  "es": ""
+ },
+ {
+  "id": "0x2B28A6",
+  "clase": "dialogo",
+  "en": "Well, anyway, we both picked a weird\\nplace to get acquainted.\\pAs one weirdo to another,\\nlet’s do our best!",
+  "es": ""
+ },
+ {
+  "id": "0x2B2911",
+  "clase": "dialogo",
+  "en": "It’s awfully cramped in here…",
+  "es": ""
+ },
+ {
+  "id": "0x2B292F",
+  "clase": "dialogo",
+  "en": "Oh, yes, strong you are.",
+  "es": ""
+ },
+ {
+  "id": "0x2B2948",
+  "clase": "dialogo",
+  "en": "I was hoping to switch places with you\\nwhen I beat you, but…",
+  "es": ""
+ },
+ {
+  "id": "0x2B2A51",
+  "clase": "dialogo",
+  "en": "Not many TRAINERS have made it\\nthis far.",
+  "es": ""
+ },
+ {
+  "id": "0x2B2A7A",
+  "clase": "dialogo",
+  "en": "That must mean you’re tough, too…",
+  "es": ""
+ },
+ {
+  "id": "0x2B2A9C",
+  "clase": "dialogo",
+  "en": "You’ve beaten the POKéMON LEAGUE\\nCHAMPION? That’s too much!",
+  "es": ""
+ },
+ {
+  "id": "0x2B2AD8",
+  "clase": "dialogo",
+  "en": "Consider yourself lucky to be\\nbattling me!",
+  "es": ""
+ },
+ {
+  "id": "0x2B2B03",
+  "clase": "dialogo",
+  "en": "This isn’t right!\\nI can’t lose!",
+  "es": ""
+ },
+ {
+  "id": "0x2B2B23",
+  "clase": "dialogo",
+  "en": "It’s a miracle that you beat me.\\nYou can brag about it.",
+  "es": ""
+ },
+ {
+  "id": "0x2B2B5B",
+  "clase": "dialogo",
+  "en": "You’ve been slugging through the TRICK\\nHOUSE challenge, too.",
+  "es": ""
+ },
+ {
+  "id": "0x2B2B98",
+  "clase": "dialogo",
+  "en": "I see…\\nYou possess an extraordinary style.",
+  "es": ""
+ },
+ {
+  "id": "0x2B2BC3",
+  "clase": "dialogo",
+  "en": "Seeing someone like you should please\\nthe TRICK MASTER.",
+  "es": ""
+ },
+ {
+  "id": "0x2B2CCC",
+  "clase": "dialogo",
+  "en": "Sorry, you can’t walk on CYCLING\\nROAD. It’s too dangerous.\\pPlease come back with a BIKE.",
+  "es": ""
+ },
+ {
+  "id": "0x2B2E2E",
+  "clase": "dialogo",
+  "en": "Sorry, you can’t walk on CYCLING\\nROAD. It’s too dangerous.\\pPlease come back with a BIKE.",
+  "es": ""
+ },
+ {
+  "id": "0x2B33D6",
+  "clase": "dialogo",
+  "en": "Just take that SOOT SACK and walk\\nthrough piles of ash, huff-puff.\\pAnd it will fill up with the volcanic ash,\\nhuff-puff.\\pOnce you think you’ve collected a good\\namount, come see me, huff-puff.",
+  "es": ""
+ },
+ {
+  "id": "0x2B3496",
+  "clase": "dialogo",
+  "en": "Have you collected ashes, huff-puff?\\nLet me see, huff-puff.",
+  "es": ""
+ },
+ {
+  "id": "0x2B34D2",
+  "clase": "dialogo",
+  "en": "Hmmm…\\nThere’s not enough ash here, huff-puff.\\lI can’t make glass with this, huff-puff.\\pLet’s see… {STR_VAR_1} is the number of steps\\nyou’ll need to walk for me to make you\\la BLUE FLUTE, huff-puff.",
+  "es": ""
+ },
+ {
+  "id": "0x2B358E",
+  "clase": "dialogo",
+  "en": "Oh!\\nYou’ve got a lot of ashes, huff-puff!\\pI’ll make you a glass item, huff-puff!\\nWhich one would you like, huff-puff?",
+  "es": ""
+ },
+ {
+  "id": "0x2B3604",
+  "clase": "dialogo",
+  "en": "A {STR_VAR_1}, huff-puff?\\nIs that the one for you, huff-puff?",
+  "es": ""
+ },
+ {
+  "id": "0x2B3639",
+  "clase": "dialogo",
+  "en": "Which one would you like, huff-puff?",
+  "es": ""
+ },
+ {
+  "id": "0x2B365E",
+  "clase": "dialogo",
+  "en": "A {STR_VAR_1} it is, then, huff-puff!\\pOkay! I’ll make it for you, huff-puff.\\nJust wait a little while, huff-puff.",
+  "es": ""
+ },
+ {
+  "id": "0x2B36C7",
+  "clase": "dialogo",
+  "en": "A {STR_VAR_1}, huff-puff?\\pThere’s not enough ash here to make\\nthat, though, huff-puff.\\pLet’s see… {STR_VAR_2} is the number of steps\\nyou’ll need to walk through volcanic ash\\lfor me to make that item, huff-puff.\\pWhich item would you rather have me\\nmake instead, huff-puff?",
+  "es": ""
+ },
+ {
+  "id": "0x2B37C5",
+  "clase": "dialogo",
+  "en": "You’ve collected all that ash, but you\\ndon’t want anything, huff-puff?",
+  "es": ""
+ },
+ {
+  "id": "0x2B380C",
+  "clase": "dialogo",
+  "en": "Ah, I’ve finished your {STR_VAR_1}.\\nTake it, huff-puff.",
+  "es": ""
+ },
+ {
+  "id": "0x2B383B",
+  "clase": "dialogo",
+  "en": "Oh?\\nYou’ve no room in your BAG, huff-puff.\\pI’ll hold on to it, so come back later,\\nhuff-puff.",
+  "es": ""
+ },
+ {
+  "id": "0x2B3899",
+  "clase": "dialogo",
+  "en": "Oh?\\nYou’ve no room in your PC, huff-puff?\\pI’ll hold on to it, so come back later,\\nhuff-puff.",
+  "es": ""
+ },
+ {
+  "id": "0x2B38F6",
+  "clase": "dialogo",
+  "en": "Hah? You haven’t got your SOOT SACK\\nwith you, huff-puff.\\pYou have to keep it with you to collect\\nvolcanic ash, huff-puff.",
+  "es": ""
+ },
+ {
+  "id": "0x2B3970",
+  "clase": "dialogo",
+  "en": "It’s fun to blow a glass flute while\\nmy boss is talking.\\pHuff-huff! Puff-puff!",
+  "es": ""
+ },
+ {
+  "id": "0x2B3D59",
+  "clase": "dialogo",
+  "en": "Blast it…\\nBlasted by a kid…",
+  "es": ""
+ },
+ {
+  "id": "0x2B3D75",
+  "clase": "dialogo",
+  "en": "Our BOSS knows everything.\\pBut I’m just a GRUNT. What would I know\\nabout what he’s thinking?",
+  "es": ""
+ },
+ {
+  "id": "0x2B3DD2",
+  "clase": "dialogo",
+  "en": "Huh?\\nWhat’s a kid doing here?",
+  "es": ""
+ },
+ {
+  "id": "0x2B3DF0",
+  "clase": "dialogo",
+  "en": "Huh?\\nI lost?!",
+  "es": ""
+ },
+ {
+  "id": "0x2B3DFE",
+  "clase": "dialogo",
+  "en": "Oh, no…\\nI’ll catch an earful for losing to a kid…\\pI should just take a nap in the bed…",
+  "es": ""
+ },
+ {
+  "id": "0x2B3E55",
+  "clase": "dialogo",
+  "en": "While I was sleeping, everyone went\\nupstairs!",
+  "es": ""
+ },
+ {
+  "id": "0x2B3E83",
+  "clase": "dialogo",
+  "en": "Wow, you’re really strong!\\pI wish I could be a POKéMON TRAINER\\nlike you!",
+  "es": ""
+ },
+ {
+  "id": "0x2B3ECC",
+  "clase": "dialogo",
+  "en": "The PROFESSOR loves rain.\\nThat’s a fact.\\pBut if it keeps raining, people will be in\\ntrouble. That’s another fact.\\pAnd thus, the PROFESSOR is studying\\nif the rain can be put to good use.",
+  "es": ""
+ },
+ {
+  "id": "0x2B3F86",
+  "clase": "dialogo",
+  "en": "On the 2nd floor of the INSTITUTE,\\nwe study the weather patterns over\\lthe HOENN region.\\pWe’ve been noticing temporary and\\nisolated cases of droughts and\\lheavy rain lately…",
+  "es": ""
+ },
+ {
+  "id": "0x2B4032",
+  "clase": "dialogo",
+  "en": "Hello!\\nWe’ve been saved by your actions!\\pWhat I don’t understand is what on\\nearth the AQUAS were up to.",
+  "es": ""
+ },
+ {
+  "id": "0x2B409A",
+  "clase": "dialogo",
+  "en": "There’s a bed…\\nLet’s take a rest.",
+  "es": ""
+ },
+ {
+  "id": "0x2B40BC",
+  "clase": "dialogo",
+  "en": "Sorry, you are playing with\\nthe POKéCENTER challenge!",
+  "es": ""
+ },
+ {
+  "id": "0x2B4417",
+  "clase": "dialogo",
+  "en": "Our plan’s being spoiled by a kid?",
+  "es": ""
+ },
+ {
+  "id": "0x2B443A",
+  "clase": "dialogo",
+  "en": "If the POKéMON they made here can\\ncontrol the weather freely, then we of\\lTEAM AQUA definitely need it!",
+  "es": ""
+ },
+ {
+  "id": "0x2B44A1",
+  "clase": "dialogo",
+  "en": "We’re TEAM AQUA!\\nWe appear wherever anything rare is\\lfound!",
+  "es": ""
+ },
+ {
+  "id": "0x2B44DD",
+  "clase": "dialogo",
+  "en": "You got me!",
+  "es": ""
+ },
+ {
+  "id": "0x2B44E9",
+  "clase": "dialogo",
+  "en": "You don’t have any idea what we of\\nTEAM AQUA are working towards!\\lYou stay out of our way!",
+  "es": ""
+ },
+ {
+  "id": "0x2B4544",
+  "clase": "dialogo",
+  "en": "Don’t tell me you’re looking for that\\nweather POKéMON, too?\\pThat’s a no-no!\\nWe were here to get it first!",
+  "es": ""
+ },
+ {
+  "id": "0x2B45AE",
+  "clase": "dialogo",
+  "en": "Oh, will you look at my POKéMON?",
+  "es": ""
+ },
+ {
+  "id": "0x2B45CF",
+  "clase": "dialogo",
+  "en": "Humph, so what?\\nWhat we want…\\pWhat we really want isn’t here…\\nIhihihihi…",
+  "es": ""
+ },
+ {
+  "id": "0x2B4618",
+  "clase": "dialogo",
+  "en": "Ahahahaha!\\pYou’re going to meddle in TEAM AQUA’s\\naffairs?\\pYou’re either absolutely fearless,\\nsimply ignorant, or both!\\pYou’re so cute, you’re disgusting!\\nI’ll put you down, kiddy!",
+  "es": ""
+ },
+ {
+  "id": "0x2B46CC",
+  "clase": "dialogo",
+  "en": "Ahahahaha!\\nYou’re disgustingly strong!",
+  "es": ""
+ },
+ {
+  "id": "0x2B46F3",
+  "clase": "dialogo",
+  "en": "It’s bad enough to have TEAM MAGMA\\nblunder about, but now there’s you!\\pWhat makes you want to sniff around\\nin our business, anyway?",
+  "es": ""
+ },
+ {
+  "id": "0x2B4777",
+  "clase": "dialogo",
+  "en": "We have a situation here!\\pA TEAM MAGMA mob just passed\\nthe WEATHER INSTITUTE.\\pThey appear to be headed for\\nMT. PYRE!",
+  "es": ""
+ },
+ {
+  "id": "0x2B47EC",
+  "clase": "dialogo",
+  "en": "What?!\\pWe can’t waste any more time here!\\nWe have to hurry to MT. PYRE, too!\\pAhahahaha!\\nTEAM MAGMA, just you wait!",
+  "es": ""
+ },
+ {
+  "id": "0x2B485F",
+  "clase": "dialogo",
+  "en": "Thanks!\\nThanks to you, we’re safe!\\pIt might be an odd way of thanking you,\\nbut take this POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x2B48F7",
+  "clase": "dialogo",
+  "en": "{PLAYER} received CASTFORM!",
+  "es": ""
+ },
+ {
+  "id": "0x2B490D",
+  "clase": "dialogo",
+  "en": "That POKéMON changes shape according\\nto the weather conditions.\\pThere’re plenty of them in the\\nINSTITUTE--go ahead and take it.",
+  "es": ""
+ },
+ {
+  "id": "0x2B498D",
+  "clase": "dialogo",
+  "en": "I’ve been researching rain for many\\nyears, but it’s ridiculous to think that\\lhumans can freely change the weather.",
+  "es": ""
+ },
+ {
+  "id": "0x2B4A00",
+  "clase": "dialogo",
+  "en": "I track weather patterns over\\nthe HOENN region.\\pPresently, a drought has been recorded\\nin {STR_VAR_1}.\\pCould that mean, somewhere near\\n{STR_VAR_1}…",
+  "es": ""
+ },
+ {
+  "id": "0x2B4A82",
+  "clase": "dialogo",
+  "en": "I track weather patterns over\\nthe HOENN region.\\pPresently, heavy rainfall has been\\nrecorded over {STR_VAR_1}.\\pCould that mean, somewhere near\\n{STR_VAR_1}…",
+  "es": ""
+ },
+ {
+  "id": "0x2B4B0B",
+  "clase": "dialogo",
+  "en": "Abnormal weather conditions are\\nno longer being reported.\\pThe occasional rainfall is a blessing,\\nreally.",
+  "es": ""
+ },
+ {
+  "id": "0x2B4C26",
+  "clase": "dialogo",
+  "en": "WINGULL: Pihyoh!",
+  "es": ""
+ },
+ {
+  "id": "0x2B51F4",
+  "clase": "dialogo",
+  "en": "Tell me, have you seen any SHARDS of\\ntools made in ancient times?",
+  "es": ""
+ },
+ {
+  "id": "0x2B5236",
+  "clase": "dialogo",
+  "en": "You haven’t got any treasures\\nfor me…\\pIf you see any SHARDS, like the RED\\nSHARD, you’ve got to trade it with me!",
+  "es": ""
+ },
+ {
+  "id": "0x2B52A7",
+  "clase": "dialogo",
+  "en": "Oh, hey! That…\\nThat’s a SHARD! I’m looking for those!\\pOh, man, you’ve got to trade that\\nwith me! I’ll give you something good!",
+  "es": ""
+ },
+ {
+  "id": "0x2B5326",
+  "clase": "dialogo",
+  "en": "What do you want to trade?",
+  "es": ""
+ },
+ {
+  "id": "0x2B5341",
+  "clase": "dialogo",
+  "en": "You’ll trade your {STR_VAR_1} for\\nmy {STR_VAR_2}, then?",
+  "es": ""
+ },
+ {
+  "id": "0x2B5367",
+  "clase": "dialogo",
+  "en": "It’s a done deal!\\nUse that wisely!",
+  "es": ""
+ },
+ {
+  "id": "0x2B538A",
+  "clase": "dialogo",
+  "en": "Do you want to trade something else?",
+  "es": ""
+ },
+ {
+  "id": "0x2B53AF",
+  "clase": "dialogo",
+  "en": "Whoops, your BAG’s full.\\nGet rid of some items, friend!",
+  "es": ""
+ },
+ {
+  "id": "0x2B53E7",
+  "clase": "dialogo",
+  "en": "No? That’s a downer.\\nWell, if you change your mind, come back.",
+  "es": ""
+ },
+ {
+  "id": "0x2B5426",
+  "clase": "dialogo",
+  "en": "{CLEAR_TO 0A}Wanted item{CLEAR_TO 7C}Trade item\\n{CLEAR_TO 0F}RED SHARD{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 7B}FIRE STONE{CLEAR_TO C8}\\p{CLEAR_TO 0A}Wanted item{CLEAR_TO 7C}Trade item\\n{CLEAR_TO 06}YELLOW SHARD{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 73}THUNDERSTONE{CLEAR_TO C8}\\p{CLEAR_TO 0A}Wanted item{CLEAR_TO 7C}Trade item\\n{CLEAR_TO 0C}BLUE SHARD{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 79}WATER STONE{CLEAR_TO C8}\\p{CLEAR_TO 0A}Wanted item{CLEAR_TO 7C}Trade item\\n{CLEAR_TO 08}GREEN SHARD{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 7B}LEAF STONE",
+  "es": ""
+ },
+ {
+  "id": "0x2B5C8D",
+  "clase": "dialogo",
+  "en": "SaveBlock2 size: {STR_VAR_1}b/{STR_VAR_2}b.\\nFree space: {STR_VAR_3}b.",
+  "es": ""
+ },
+ {
+  "id": "0x2B5CB8",
+  "clase": "dialogo",
+  "en": "{PK}{MN}Storage size: {STR_VAR_1}b/{STR_VAR_2}b.\\nFree space: {STR_VAR_3}b.",
+  "es": ""
+ },
+ {
+  "id": "0x2B5D46",
+  "clase": "dialogo",
+  "en": "That’s not a Pokémon Egg.",
+  "es": ""
+ },
+ {
+  "id": "0x2B5D9E",
+  "clase": "dialogo",
+  "en": "You have only one Pokémon at Daycare.",
+  "es": ""
+ },
+ {
+  "id": "0x2B5DC4",
+  "clase": "dialogo",
+  "en": "Your Pokémon at Daycare can’t\\nhave babies together!",
+  "es": ""
+ },
+ {
+  "id": "0x2B5E06",
+  "clase": "dialogo",
+  "en": "ROM size: {STR_VAR_1}MB/32MB.\\nFree space: {STR_VAR_2}MB.",
+  "es": ""
+ },
+ {
+  "id": "0x2B6541",
+  "clase": "suelto",
+  "en": "LUIGI",
+  "es": ""
+ },
+ {
+  "id": "0x2B6547",
+  "clase": "dialogo",
+  "en": "Hey bro! I’ve got information for you,\\nneed my advice?",
+  "es": ""
+ },
+ {
+  "id": "0x2B657E",
+  "clase": "dialogo",
+  "en": "I hear the PROFESSOR has something for\\nyou, bro. You should head to NEW DONK\\lCITY and see what he wants!",
+  "es": ""
+ },
+ {
+  "id": "0x2B65E7",
+  "clase": "dialogo",
+  "en": "Have you heard, bro? The GLITZ PIT is\\nopen again! You should go and compete\\lagain, I’m a huge fan of the GREAT\\lGONZALES!\\pJust head on over to the docks in TOAD\\nTOWN to get there!",
+  "es": ""
+ },
+ {
+  "id": "0x2B669A",
+  "clase": "dialogo",
+  "en": "Bro, did you hear? PENNY started up a\\nbrand new BATTLE FACTORY at the\\lDIAMOND ACADEMY! You should really go\\lcheck it out, I hear rental battles are\\ltough!",
+  "es": ""
+ },
+ {
+  "id": "0x2B6735",
+  "clase": "dialogo",
+  "en": "The POWER STAR holders of each WORLD\\nwant a rematch, bro! You should head on\\lover to each of them and show them\\lwho’s boss!",
+  "es": ""
+ },
+ {
+  "id": "0x2B67B1",
+  "clase": "dialogo",
+  "en": "Wow! You’ve defeated all eight POWER\\nSTAR holders again? You’re so amazing,\\lbro!\\pYou know, I’ve been honing my skills as\\nwell. How about you come to MUSHROOM\\lHILL and fight me again?",
+  "es": ""
+ },
+ {
+  "id": "0x2B6868",
+  "clase": "dialogo",
+  "en": "Head over to MUSHROOM HILL soon, bro! I\\nwant a rematch!",
+  "es": ""
+ },
+ {
+  "id": "0x2B68A0",
+  "clase": "dialogo",
+  "en": "ROSALINA told me there’s a LUMA that’s\\nlooking for you at the COMET\\lOBSERVATORY.\\pApparently it has somewhere it wants to\\ntake you!",
+  "es": ""
+ },
+ {
+  "id": "0x2B6923",
+  "clase": "dialogo",
+  "en": "Have you gone and checked out what\\nthat LUMA at the COMET OBSERVATORY\\lwants from you yet?",
+  "es": ""
+ },
+ {
+  "id": "0x2B697D",
+  "clase": "dialogo",
+  "en": "Have you heard about GLITTERING CAVE?\\nI hear there’s been scary stories\\lcoming out of there, lately. Like the\\lroars of a dragon from below… Too scary\\lfor me! You should check it out, though.",
+  "es": ""
+ },
+ {
+  "id": "0x2B6A3C",
+  "clase": "dialogo",
+  "en": "Did you ever check out the TOAD TOWN\\nUNDERGROUND? It’s a little out of the\\lway, but if you find it, I’m sure there’s\\lsomething there!",
+  "es": ""
+ },
+ {
+  "id": "0x2B6AC2",
+  "clase": "dialogo",
+  "en": "Have you been to the NEW DONK CITY\\nPITS yet? I hear its a really cool\\lfacility where you can explore the\\ldepths of the underground!",
+  "es": ""
+ },
+ {
+  "id": "0x2B6B46",
+  "clase": "dialogo",
+  "en": "There’s this weird game developer who\\nwants to fight you, bro! Go to NEW DONK\\lCITY and see how strong they are!",
+  "es": ""
+ },
+ {
+  "id": "0x2B6BB6",
+  "clase": "dialogo",
+  "en": "Good luck out there, bro!",
+  "es": ""
+ },
+ {
+  "id": "0x2B6BD0",
+  "clase": "dialogo",
+  "en": "If you ever don’t know what to do, just\\ncome ask me! I’ll do my best to give you\\lsound advice, bro.",
+  "es": ""
+ },
+ {
+  "id": "0x2B6C34",
+  "clase": "dialogo",
+  "en": "MARIO! You’re finally awake.",
+  "es": ""
+ },
+ {
+  "id": "0x2B6C51",
+  "clase": "dialogo",
+  "en": "That was one heck of a battle, eh bro?\\nYou really walloped me, even in my\\lspecial disguise!\\pHere, I wanted to give you something, as\\nthanks for being an awesome brother\\land congratulations for defeating me.",
+  "es": ""
+ },
+ {
+  "id": "0x2B6D2D",
+  "clase": "suelto",
+  "en": "Jerry",
+  "es": ""
+ },
+ {
+  "id": "0x2B6D33",
+  "clase": "dialogo",
+  "en": "LUIGI gave you a {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x2B6D48",
+  "clase": "dialogo",
+  "en": "Would you like to give a nickname to\\n{STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x2B6D71",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} was sent to the PC.",
+  "es": ""
+ },
+ {
+  "id": "0x2B6D88",
+  "clase": "dialogo",
+  "en": "After you beat me, I went ahead and let\\nmy party rest at the DIAMOND CITY DAY\\lCARE.\\pLittle did I know, good old\\n{STR_VAR_2} had left behind an egg!\\lI didn’t even know {STR_VAR_1} could\\ldo that!",
+  "es": ""
+ },
+ {
+  "id": "0x2B6E38",
+  "clase": "dialogo",
+  "en": "Also! The PROFESSOR was here earlier!\\nHe told me that there’s still plenty\\lleft to do in the C.A.P. CHALLENGE, and\\lto keep filling up our TATTLEDEX!\\pI think I’ll be taking a break though\\nand staying at home for a while. If you\\lever wanna battle though, just give me\\la call at MUSHROOM HILL! Me and my team\\lwill take you on anytime!\\pOh, and if you ever want my advice, just\\ncome talk to me here!",
+  "es": ""
+ },
+ {
+  "id": "0x2B6FC3",
+  "clase": "dialogo",
+  "en": "Good morning, MARIO!\\nDid you sleep well?",
+  "es": ""
+ },
+ {
+  "id": "0x2B6FEC",
+  "clase": "dialogo",
+  "en": "Still a little groggy?",
+  "es": ""
+ },
+ {
+  "id": "0x2B7003",
+  "clase": "dialogo",
+  "en": "Why don’t you grab a MUSHROOM from the\\nfridge to get the day started!",
+  "es": ""
+ },
+ {
+  "id": "0x2B7049",
+  "clase": "dialogo",
+  "en": "MARIO opens up the fridge.",
+  "es": ""
+ },
+ {
+  "id": "0x2B7064",
+  "clase": "dialogo",
+  "en": "MARIO opens up the fridge.\\pNothing but spaghetti.",
+  "es": ""
+ },
+ {
+  "id": "0x2B7096",
+  "clase": "dialogo",
+  "en": "MARIO opens up the fridge.\\pThere’s a cake inside!",
+  "es": ""
+ },
+ {
+  "id": "0x2B70C8",
+  "clase": "dialogo",
+  "en": "MARIO! That’s not where the fridge is,\\nsilly!",
+  "es": ""
+ },
+ {
+  "id": "0x2B70F6",
+  "clase": "dialogo",
+  "en": "It’s in the kitchen! Grab the MUSHROOM\\nso we can start the day!",
+  "es": ""
+ },
+ {
+  "id": "0x2B7136",
+  "clase": "dialogo",
+  "en": "You look groggy. Grab the MUSHROOM so\\nwe can start the day!",
+  "es": ""
+ },
+ {
+  "id": "0x2B7176",
+  "clase": "dialogo",
+  "en": "Mail call!",
+  "es": ""
+ },
+ {
+  "id": "0x2B7181",
+  "clase": "dialogo",
+  "en": "I’ll get it.",
+  "es": ""
+ },
+ {
+  "id": "0x2B718E",
+  "clase": "dialogo",
+  "en": "It’s a letter from PRINCESS PEACH! How\\nabout I read it to you, ok?",
+  "es": ""
+ },
+ {
+  "id": "0x2B71D1",
+  "clase": "suelto",
+  "en": "PEACH",
+  "es": ""
+ },
+ {
+  "id": "0x2B71D7",
+  "clase": "dialogo",
+  "en": "Dear MARIO and LUIGI,\\pI am hosting a world-wide party with\\nhelp from PROF. E. GADD and friends from\\lother KINGDOMS.\\pIt should be a fun time with a prize in\\nthe end.\\pHe will be over shortly to explain more.\\nHave fun!",
+  "es": ""
+ },
+ {
+  "id": "0x2B72AF",
+  "clase": "dialogo",
+  "en": "Signed, the PRINCESS.",
+  "es": ""
+ },
+ {
+  "id": "0x2B72C5",
+  "clase": "dialogo",
+  "en": "This sounds super exciting, bro!\\nLet’s meet the PROFESSOR!",
+  "es": ""
+ },
+ {
+  "id": "0x2B7300",
+  "clase": "dialogo",
+  "en": "LUIGI has become your partner!",
+  "es": ""
+ },
+ {
+  "id": "0x2B731F",
+  "clase": "dialogo",
+  "en": "Come on bro, let’s go!",
+  "es": ""
+ },
+ {
+  "id": "0x2B752A",
+  "clase": "dialogo",
+  "en": "There’s a copy of SUPER MARIO BROS. 3\\nin the NES.",
+  "es": ""
+ },
+ {
+  "id": "0x2B755C",
+  "clase": "dialogo",
+  "en": "LUIGI’s keys to happiness:\\p1. Always have a goal to work towards!\\p2. Remember the sad times as much as\\nthe good times!\\p3. Tell everyone you love them!",
+  "es": ""
+ },
+ {
+  "id": "0x2B75F3",
+  "clase": "dialogo",
+  "en": "It’s LUIGI’s DIARY.\\nBetter not read it.",
+  "es": ""
+ },
+ {
+  "id": "0x2B761B",
+  "clase": "dialogo",
+  "en": "Let’s take a quick rest.",
+  "es": ""
+ },
+ {
+  "id": "0x2B7634",
+  "clase": "dialogo",
+  "en": "WAHOO!",
+  "es": ""
+ },
+ {
+  "id": "0x2B763B",
+  "clase": "dialogo",
+  "en": "YEEHAW!",
+  "es": ""
+ },
+ {
+  "id": "0x2B7643",
+  "clase": "dialogo",
+  "en": "LET’S-A-GO!",
+  "es": ""
+ },
+ {
+  "id": "0x2B764F",
+  "clase": "dialogo",
+  "en": "MARIO TIME!",
+  "es": ""
+ },
+ {
+  "id": "0x2B765B",
+  "clase": "dialogo",
+  "en": "WOWIE ZOWIE!",
+  "es": ""
+ },
+ {
+  "id": "0x2B7668",
+  "clase": "dialogo",
+  "en": "IT’S A\\nME MARIO",
+  "es": ""
+ },
+ {
+  "id": "0x2B784A",
+  "clase": "dialogo",
+  "en": "MARIO & LUIGI’s house.",
+  "es": ""
+ },
+ {
+  "id": "0x2B7861",
+  "clase": "dialogo",
+  "en": "TIPTRON is detecting something hidden...",
+  "es": ""
+ },
+ {
+  "id": "0x2B788A",
+  "clase": "dialogo",
+  "en": "TIPTRON thinks there might be more to\\nthis puzzle. It asks you to see if Fotto\\lhas posted anything new.",
+  "es": ""
+ },
+ {
+  "id": "0x2B78F2",
+  "clase": "dialogo",
+  "en": "Mamma mia! You defeated me, Mario!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9143",
+  "clase": "dialogo",
+  "en": "MAKE WAY FOR THE PRINCESS OF THE\\nMUSHROOM KINGDOM, PRINCESS TOADSTOOL!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9190",
+  "clase": "dialogo",
+  "en": "MARIO! You’ve done wonderfully, thank\\nyou so much for defeating BOWSER!",
+  "es": ""
+ },
+ {
+  "id": "0x2B91E3",
+  "clase": "dialogo",
+  "en": "How do we know about your deeds in the\\nMOLTEN KINGDOM?\\pHoho! Did you not hear the call of the\\nPOWER STARS once you collected all\\leight? All involved in the C.A.P.\\lCHALLENGE heard the call, MASTER MARIO.\\pAs such, we are off to MUSHROOM HILL,\\nposthaste!",
+  "es": ""
+ },
+ {
+  "id": "0x2B92DF",
+  "clase": "dialogo",
+  "en": "That’s right! Do you want to come with\\nus, MARIO? We have a boat prepared\\lalready.",
+  "es": ""
+ },
+ {
+  "id": "0x2B9332",
+  "clase": "dialogo",
+  "en": "Then just follow us!",
+  "es": ""
+ },
+ {
+  "id": "0x2B934E",
+  "clase": "dialogo",
+  "en": "P-PRINCESS?! TOADSWORTH?! What brings\\nyou to my humble docks?",
+  "es": ""
+ },
+ {
+  "id": "0x2B938C",
+  "clase": "dialogo",
+  "en": "Bring us to MUSHROOM HILL, young sailor.\\nPosthaste!",
+  "es": ""
+ },
+ {
+  "id": "0x2B93C0",
+  "clase": "dialogo",
+  "en": "O-Of course, TOADSWORTH! Go right on\\nahead!",
+  "es": ""
+ },
+ {
+  "id": "0x2B93EC",
+  "clase": "dialogo",
+  "en": "I get it, you want to prepare before\\ntaking on MUSHROOM HILL. Don’t worry,\\lwe understand.",
+  "es": ""
+ },
+ {
+  "id": "0x2B9446",
+  "clase": "dialogo",
+  "en": "Quite! MASTER MARIO, when you want to\\ngo to MUSHROOM HILL, just head to the\\lwest side of town.\\pThere, a ship will be waiting for you. We\\nshall await your arrival there!",
+  "es": ""
+ },
+ {
+  "id": "0x2B94F3",
+  "clase": "dialogo",
+  "en": "MARIO, LUIGI! Over here!",
+  "es": ""
+ },
+ {
+  "id": "0x2B950C",
+  "clase": "suelto",
+  "en": "PROF. E. GADD",
+  "es": ""
+ },
+ {
+  "id": "0x2B951A",
+  "clase": "dialogo",
+  "en": "Finally, you’ve arrived! Now we can\\nstart the demonstration.",
+  "es": ""
+ },
+ {
+  "id": "0x2B955C",
+  "clase": "dialogo",
+  "en": "What’s this all about, PROFESSOR E.\\nGADD? We’ve been waiting forever.",
+  "es": ""
+ },
+ {
+  "id": "0x2B95A2",
+  "clase": "dialogo",
+  "en": "Patience, friend. I’ll get into it now.\\pToday I am here to help announce and\\npromote Princess Peach’s new event!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9613",
+  "clase": "dialogo",
+  "en": "Event? What could he be talking about?\\pTOAD: I hope it’s something fun!",
+  "es": ""
+ },
+ {
+  "id": "0x2B965B",
+  "clase": "suelto",
+  "en": "LUIGI",
+  "es": ""
+ },
+ {
+  "id": "0x2B9661",
+  "clase": "dialogo",
+  "en": "Any guesses, bro? I hope it’s another\\nfun party!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9692",
+  "clase": "dialogo",
+  "en": "Alright, everyone, quiet down! I’ll\\nbriefly explain in just a moment.",
+  "es": ""
+ },
+ {
+  "id": "0x2B96D8",
+  "clase": "dialogo",
+  "en": "As you may have noticed, behind me is a\\nPIRANHA PLANT, a BOB-OMB, and a\\lBLOOPER. Species such as these are an\\lintegral part of the event the\\lPRINCESS is putting on! I can only give\\la brief rundown here, as the PRINCESS\\lwill be explaining things later.\\lBasically though, contestants\\lthroughout the MUSHROOM KINGDOM are\\lgoing to assemble their own parties and\\lfight against one another for a\\lfabulous prize!",
+  "es": ""
+ },
+ {
+  "id": "0x2B986E",
+  "clase": "dialogo",
+  "en": "Did you hear that? There’s prizes\\ninvolved!",
+  "es": ""
+ },
+ {
+  "id": "0x2B98A6",
+  "clase": "dialogo",
+  "en": "I wonder what he meant by fighting each\\nother though. Fighting’s much too scary\\lfor me.",
+  "es": ""
+ },
+ {
+  "id": "0x2B98FE",
+  "clase": "dialogo",
+  "en": "Ah, no need to worry if you’re not much\\nof a fighter yourself! Contestants are\\lto be split into two different\\lcategories. Think of said categories\\llike this; COMMANDERs and CAPTURES. One\\lperson gives orders, and the other\\lfights. In order to make things fair,\\lrewards will be given to both the\\lCOMMANDER AND their party. Here, why\\ldon’t we have a demonstration of what\\lthese battles will look like. MARIO,\\lLUIGI, do you mind helping out?",
+  "es": ""
+ },
+ {
+  "id": "0x2B9AB4",
+  "clase": "dialogo",
+  "en": "Of course, PROFESSOR! What do you need\\nus to do?",
+  "es": ""
+ },
+ {
+  "id": "0x2B9AE5",
+  "clase": "dialogo",
+  "en": "Go ahead and choose the first member\\nof your party from those behind me.\\lPick any one you want!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9B45",
+  "clase": "dialogo",
+  "en": "You go ahead and choose first, bro. I\\ndon’t mind.",
+  "es": ""
+ },
+ {
+  "id": "0x2B9B77",
+  "clase": "dialogo",
+  "en": "Alright LUIGI, your turn.",
+  "es": ""
+ },
+ {
+  "id": "0x2B9B91",
+  "clase": "dialogo",
+  "en": "I’ll choose this one. Let’s make sure to\\nget along!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9BC5",
+  "clase": "dialogo",
+  "en": "LUIGI obtained a {STR_VAR_2}!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9BDA",
+  "clase": "dialogo",
+  "en": "I’ll choose this one. Let’s get along,\\nBlooey!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9C09",
+  "clase": "dialogo",
+  "en": "LUIGI obtained a BLOOPER and\\nnicknamed it Blooey!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9C3B",
+  "clase": "dialogo",
+  "en": "Right then, go ahead and stand in front\\nof each other.",
+  "es": ""
+ },
+ {
+  "id": "0x2B9C72",
+  "clase": "dialogo",
+  "en": "And now… begin!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9C82",
+  "clase": "suelto",
+  "en": "Wow MARIO, you’re already so good at\\nthis!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9CAD",
+  "clase": "dialogo",
+  "en": "I’ll choose this one. Let’s get along,\\nBitey!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9CDB",
+  "clase": "dialogo",
+  "en": "LUIGI obtained a PIRANHA PLANT and\\nnicknamed it Bitey!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9D12",
+  "clase": "dialogo",
+  "en": "I’ll choose this one. Let’s get along,\\nJerry!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9D40",
+  "clase": "dialogo",
+  "en": "LUIGI obtained a BOB-OMB and\\nnicknamed it Jerry!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9D71",
+  "clase": "dialogo",
+  "en": "Ahaha… As expected, you’re better at\\nthis than I am, MARIO.",
+  "es": ""
+ },
+ {
+  "id": "0x2B9DAD",
+  "clase": "dialogo",
+  "en": "I… won?",
+  "es": ""
+ },
+ {
+  "id": "0x2B9DB5",
+  "clase": "dialogo",
+  "en": "Um… what happens now? Both of our\\nparties fainted at the same time.",
+  "es": ""
+ },
+ {
+  "id": "0x2B9DF9",
+  "clase": "dialogo",
+  "en": "What an excellent battle!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9E13",
+  "clase": "dialogo",
+  "en": "Now then, in order for a party member to\\nbe marked as already in a party, they\\lneed to be wearing a specially designed\\lcap I’ve created!\\pThe members you chose already have\\nthem, but you’re going to need more in\\lthe future.\\pHere, take some.",
+  "es": ""
+ },
+ {
+  "id": "0x2B9F03",
+  "clase": "dialogo",
+  "en": "Received 20 CAPs!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9F15",
+  "clase": "dialogo",
+  "en": "And for you too, LUIGI.",
+  "es": ""
+ },
+ {
+  "id": "0x2B9F2D",
+  "clase": "dialogo",
+  "en": "LUIGI: Thanks, Professor!",
+  "es": ""
+ },
+ {
+  "id": "0x2B9F47",
+  "clase": "dialogo",
+  "en": "These caps will also shrink down the\\nbodies of your party members, so they\\lcan easily travel alongside you without\\lany inconvenience! That goes for\\leveryone else here as well! I’ll be\\lhanding out free samples all day.\\pStart assembling your team and head\\nfor the castle as soon as you can for\\lmore details!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA079",
+  "clase": "dialogo",
+  "en": "You want {STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x2BA086",
+  "clase": "dialogo",
+  "en": "You want the GRASS type, PIRANHA\\nPLANT?",
+  "es": ""
+ },
+ {
+  "id": "0x2BA0AE",
+  "clase": "dialogo",
+  "en": "MARIO received {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA0C1",
+  "clase": "dialogo",
+  "en": "Go ahead and give a nickname to\\n{STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x2BA0E5",
+  "clase": "dialogo",
+  "en": "Would you like to give a nickname to\\n{STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x2BA10E",
+  "clase": "dialogo",
+  "en": "You want {STR_VAR_2}?",
+  "es": ""
+ },
+ {
+  "id": "0x2BA11B",
+  "clase": "dialogo",
+  "en": "You want the FIRE type, BOB-OMB?",
+  "es": ""
+ },
+ {
+  "id": "0x2BA13C",
+  "clase": "dialogo",
+  "en": "You want {STR_VAR_3}?",
+  "es": ""
+ },
+ {
+  "id": "0x2BA149",
+  "clase": "dialogo",
+  "en": "You want the WATER type, BLOOPER?",
+  "es": ""
+ },
+ {
+  "id": "0x2BA16B",
+  "clase": "dialogo",
+  "en": "Go ahead and choose from one of these\\nthree, MARIO.",
+  "es": ""
+ },
+ {
+  "id": "0x2BA19F",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1}: {STR_VAR_2} Type\\nAbility: {STR_VAR_3}",
+  "es": ""
+ },
+ {
+  "id": "0x2BA1B7",
+  "clase": "dialogo",
+  "en": "Do you want the {STR_VAR_2} type,\\n{STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x2BA1D4",
+  "clase": "dialogo",
+  "en": "Where are you going, MARIO? Don’t just\\nwalk away!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA206",
+  "clase": "suelto",
+  "en": "SAILOR TOAD",
+  "es": ""
+ },
+ {
+  "id": "0x2BA212",
+  "clase": "dialogo",
+  "en": "The sea…she calls to me…",
+  "es": ""
+ },
+ {
+  "id": "0x2BA22B",
+  "clase": "dialogo",
+  "en": "TOAD TOWN is my home, and will always be\\nmy home!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA25D",
+  "clase": "suelto",
+  "en": "ADV. TOAD",
+  "es": ""
+ },
+ {
+  "id": "0x2BA267",
+  "clase": "dialogo",
+  "en": "I wonder how many worlds are out there…\\p8 Worlds?! Wow…8 worlds…",
+  "es": ""
+ },
+ {
+  "id": "0x2BA2B3",
+  "clase": "dialogo",
+  "en": "Different CAPTURES have different\\ntypes! I want to find all the BUG-type\\lones!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA302",
+  "clase": "suelto",
+  "en": "MARIO FAN TOAD",
+  "es": ""
+ },
+ {
+  "id": "0x2BA311",
+  "clase": "dialogo",
+  "en": "Wahoo!\\nDid I do that right?",
+  "es": ""
+ },
+ {
+  "id": "0x2BA32D",
+  "clase": "dialogo",
+  "en": "The breeze feels amazing!\\pMake sure to take a break whenever you\\ncan.",
+  "es": ""
+ },
+ {
+  "id": "0x2BA373",
+  "clase": "dialogo",
+  "en": "I’ve been hearing rumors that BOWSER\\nJR. is now king of the MOLTEN KINGDOM!\\pThat can’t be true, but I wonder how\\nBOWSER feels about that, hah!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA402",
+  "clase": "dialogo",
+  "en": "MUSHROOM MAKE\\nME HEALTHY",
+  "es": ""
+ },
+ {
+  "id": "0x2BA41B",
+  "clase": "dialogo",
+  "en": "TOAD TOWN - NORTH\\nMARIO’s PAD - SOUTH",
+  "es": ""
+ },
+ {
+  "id": "0x2BA441",
+  "clase": "dialogo",
+  "en": "LUIGI: Come on bro, let’s head into\\ntown!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA46B",
+  "clase": "dialogo",
+  "en": "I wonder if the professor will have any\\noptions for us TOADS. I’d love to\\lcompete in this challenge!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA4D0",
+  "clase": "dialogo",
+  "en": "I dunno about fighting… Even if I’ll\\njust be giving orders, I don’t wanna let\\lanyone down, especially teammates.",
+  "es": ""
+ },
+ {
+  "id": "0x2BA541",
+  "clase": "dialogo",
+  "en": "Which one do you think you’re gonna\\npick, MARIO?",
+  "es": ""
+ },
+ {
+  "id": "0x2BA572",
+  "clase": "suelto",
+  "en": "LUIGI FAN TOAD",
+  "es": ""
+ },
+ {
+  "id": "0x2BA581",
+  "clase": "dialogo",
+  "en": "Pick wisely, MARIO! I’m sure LUIGI is\\ngoing to outperform you regardless of\\lwho you pick though.",
+  "es": ""
+ },
+ {
+  "id": "0x2BA5E2",
+  "clase": "dialogo",
+  "en": "Technology is incredible! We wouldn’t be\\nhere without it!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA61C",
+  "clase": "dialogo",
+  "en": "Hey MARIO! In need of some berries?",
+  "es": ""
+ },
+ {
+  "id": "0x2BA640",
+  "clase": "dialogo",
+  "en": "Make sure to come back again soon! I’m\\nfully stocked!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA676",
+  "clase": "dialogo",
+  "en": "Make sure to come back again soon!\\pI get more berries with each new POWER\\nSTAR!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA6C6",
+  "clase": "dialogo",
+  "en": "Are you listening to me, dear? We still\\nhave a long ways to go today!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA70C",
+  "clase": "dialogo",
+  "en": "Oh, MARIO! Talk some sense into this\\ngirl, will you? She has no respect for\\lher elders! I can’t open up shop until\\lshe helps me gather ingredients!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA7A0",
+  "clase": "dialogo",
+  "en": "MARIO, please help me! I wanna try the\\nC.A.P. CHALLENGE as well, but my\\lgrandfather won’t let me…",
+  "es": ""
+ },
+ {
+  "id": "0x2BA802",
+  "clase": "dialogo",
+  "en": "TOAD TOWN BATTLE SCHOOL",
+  "es": ""
+ },
+ {
+  "id": "0x2BA81A",
+  "clase": "dialogo",
+  "en": "TOAD TOWN TROUBLE CENTER",
+  "es": ""
+ },
+ {
+  "id": "0x2BA833",
+  "clase": "dialogo",
+  "en": "Ah… the ocean is so nice this time of\\nyear…",
+  "es": ""
+ },
+ {
+  "id": "0x2BA85F",
+  "clase": "dialogo",
+  "en": "I wonder if my head would let me float in\\nthe water…",
+  "es": ""
+ },
+ {
+  "id": "0x2BA894",
+  "clase": "dialogo",
+  "en": "Hey MARIO! I hope that YOSHI WHISTLE\\nis serving you well!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA8CE",
+  "clase": "dialogo",
+  "en": "Hey MARIO! I hear you’re taking part in\\nthe C.A.P. CHALLENGE! If you ever come\\lacross a YOSHI, would you mind showing\\lme? If you do, I’ll even give you a\\lreward!",
+  "es": ""
+ },
+ {
+  "id": "0x2BA970",
+  "clase": "dialogo",
+  "en": "Woah, a…YOSHI? I’ve never seen one\\nquite so big! I don’t know if this will\\lactually work, but here, take this.",
+  "es": ""
+ },
+ {
+  "id": "0x2BA9DF",
+  "clase": "dialogo",
+  "en": "That right there is a magic YOSHI\\nWHISTLE! Use it whenever you want to\\lride around on your YOSHI!\\pOh, and don’t worry if you currently\\nhave a YOSHI in your party or not. Like\\lI said, it’s magic!",
+  "es": ""
+ },
+ {
+  "id": "0x2BAAA2",
+  "clase": "dialogo",
+  "en": "Woah, a YOSHI! Thanks a bunch for\\nshowing me one, MARIO. Here, have this\\lreward, as promised.",
+  "es": ""
+ },
+ {
+  "id": "0x2BAB00",
+  "clase": "dialogo",
+  "en": "Hey there, MARIO.\\nHeading out to 1-2?\\pThere’s something you might wanna know\\nif you’re heading out there…\\pDo you know about QUESTs? You should\\nalways be keeping an eye out for\\ltroubled citizens of the MUSHROOM\\lKINGDOM. Make sure to help anyone out\\lif you see them!",
+  "es": ""
+ },
+ {
+  "id": "0x2BAC09",
+  "clase": "dialogo",
+  "en": "Good luck on your journey, MARIO!",
+  "es": ""
+ },
+ {
+  "id": "0x2BAC2B",
+  "clase": "dialogo",
+  "en": "Hey there, MARIO.\\nHeading out to 1-2?\\pThere’s something you might wanna know\\nif you’re heading out there…",
+  "es": ""
+ },
+ {
+  "id": "0x2BAC95",
+  "clase": "dialogo",
+  "en": "Oh! You already know about QUESTS?\\pThen don’t mind me. I’ll just get out of\\nyour way.",
+  "es": ""
+ },
+ {
+  "id": "0x2BACEB",
+  "clase": "dialogo",
+  "en": "Have you heard about QUESTS yet?\\nThey’re special tasks you can get while\\ltalking to the people of the MUSHROOM\\lKINGDOM.\\pIf you wanna know more about what\\nQUESTS you have, just check your START\\lMENU!",
+  "es": ""
+ },
+ {
+  "id": "0x2BADB2",
+  "clase": "dialogo",
+  "en": "Another story for another day, me\\nfriend. I must be getting home, now.\\lCome back a little later.",
+  "es": ""
+ },
+ {
+  "id": "0x2BAE13",
+  "clase": "dialogo",
+  "en": "I believe that’s all the stories I have\\nto share here. I’m not long for this\\lworld, so I hope you can keep my stories\\lalive, or make your own to share.\\pTake care, MARIO.",
+  "es": ""
+ },
+ {
+  "id": "0x2BAEBD",
+  "clase": "dialogo",
+  "en": "Aye, the salty breeze never fails to tug\\nat me heartstrings. Fancy a story from\\lan old seafarer like meself?",
+  "es": ""
+ },
+ {
+  "id": "0x2BAF2A",
+  "clase": "dialogo",
+  "en": "Many moons ago, me ship, the ’Seabird,’\\nwas caught in the fiercest storm I’d\\lseen. The waves were mountains, and the\\lwind screamed. We fought tooth and nail\\lto keep the vessel afloat as the sea\\ltoyed with us.\\pJust when it seemed the sea was to take\\nus, we spotted a beacon of light\\lthrough the rain. It was a lighthouse,\\land it saved our hides that night.\\pWe moved to it like moths to a flame,\\nuntil we saw the lighthouse keeper\\lfrantically waving us away. He knew the\\ldangers of his rocky shore, and he was\\ltrying to save us from being skewered.\\pWe managed to steer clear of the jagged\\nrocks and found shelter in a cove. We\\lspent the night there, waiting out the\\lstorm.\\pThe next morning, when the skies\\ncleared, we went to thank the\\llighthouse keeper, but he had\\ldisappeared without a trace. We\\lcouldn’t even find the lighthouse that\\lguided us the night before.",
+  "es": ""
+ },
+ {
+  "id": "0x2BB289",
+  "clase": "dialogo",
+  "en": "Once, on the ’Seabird,’ we set sail\\ntoward the Edge of the World, a place\\lwhispered about in seafaring legends.\\lThe very mention of it sent shivers\\ldown the spines of seasoned sailors,\\lbut we were a daring crew.\\pWe sailed west, further than any map\\ncharted. Like a weary bird returns to\\lland to roost, we thought the sun had a\\lplace to rest after it dipped below the\\lhorizon. We sought that land, as we\\lwanted a piece of the sun.\\pThe days turned into weeks, and weeks\\ninto months. Supplies dwindled, and\\ldesperation gripped the crew like a\\ltightening noose.\\pThen, out of the abyss, a colossal\\nBlooper emerged! It wrapped a tentacle\\laround the entire ship, stopping us\\lentirely. Picture the scene - a bunch of\\lus scurrying about like startled\\lchickens.\\pNow, here’s the twist. While the crew saw\\na monstrous threat, our chef saw\\lsomething else entirely. She grabbed\\lthe biggest kitchen knife I’ve seen,\\land cut the tentacle clean off! We\\lfeasted on calamari for weeks, and our\\lspirits were lifted.",
+  "es": ""
+ },
+ {
+  "id": "0x2BB66D",
+  "clase": "dialogo",
+  "en": "Ye want more of our Edge of the World\\ntale? Aye, we never did spot it, but the\\lsea, she began her tricks.\\pOne still night, when the wind barely\\nwhispered, we spied a ghostly sight. A\\lship, abandoned, drifted by like a\\lphantom. Tempted by treasure, I\\lboarded, and found skeletons\\lsurrounded by glistening riches.\\pI thought we’d stumbled upon the\\nfabled pieces of the sun, that our\\ljourney was nearing its end. Filling me\\lpockets with the gold, I felt something\\lstir in me soul.\\pIn the sick bay, I saw it - a skeleton\\nwearing my clothes, even had me\\lcompass. It was hunched over, frail,\\ldefeated by its malady.\\pI fled, shouting warnings to me mates.\\nBut the curse had its grip.\\pWithin hours, a fever seized me, a\\nsickness like no other. Me crew watched\\las I teetered on the brink of death.\\pMe mate says that they found the gold\\nin my coat and threw it into the sea.\\lMiraculously, I emerged from the brink\\lof death. Me thinks the sea granted me\\la mercy.",
+  "es": ""
+ },
+ {
+  "id": "0x2BBA24",
+  "clase": "dialogo",
+  "en": "Ah, ye’ve been a fine audience. It warms\\nme heart to know there are still folks\\llike ye who appreciate the old stories.\\pTake this.",
+  "es": ""
+ },
+ {
+  "id": "0x2BBAA7",
+  "clase": "dialogo",
+  "en": "Come back once you’ve grown some hair\\non your chest and I’ll tell another tale.",
+  "es": ""
+ },
+ {
+  "id": "0x2BBAF7",
+  "clase": "dialogo",
+  "en": "Welcome to TOAD TOWN, MARIO. Looking\\nfor the PROFESSOR?\\pHe went on ahead to PRINCESS PEACH’s\\nCASTLE already.\\pJust head east from here and you\\nshould eventually reach the castle.",
+  "es": ""
+ },
+ {
+  "id": "0x2BBBA9",
+  "clase": "dialogo",
+  "en": "Shaman has wares, for the right people.",
+  "es": ""
+ },
+ {
+  "id": "0x2BBBD1",
+  "clase": "dialogo",
+  "en": "Hmm, you are not someone who can handle\\nmy wares. Come back when you have 1\\lPOWER STAR.",
+  "es": ""
+ },
+ {
+  "id": "0x2BBC29",
+  "clase": "dialogo",
+  "en": "Sorry, the Battle School is closed at\\nthe moment. Come back when things are\\lready.",
+  "es": ""
+ },
+ {
+  "id": "0x2BBC7C",
+  "clase": "dialogo",
+  "en": "Hey MARIO! Where would you like to go?",
+  "es": ""
+ },
+ {
+  "id": "0x2BBCA3",
+  "clase": "dialogo",
+  "en": "Super!",
+  "es": ""
+ },
+ {
+  "id": "0x2BBCAA",
+  "clase": "dialogo",
+  "en": "All aboard!",
+  "es": ""
+ },
+ {
+  "id": "0x2BBCB6",
+  "clase": "dialogo",
+  "en": "MARIO! Did you hear? You’ve been\\ninvited to the prestigious GLITZ PIT!\\lYou have absoltely GOT to check it out!\\lI’ll take you there right away!",
+  "es": ""
+ },
+ {
+  "id": "0x2BBD45",
+  "clase": "dialogo",
+  "en": "MARIO! I heard from LUIGI, you’ve got\\nall eight POWER STARS!\\pWant a ride to MUSHROOM HILL?",
+  "es": ""
+ },
+ {
+  "id": "0x2BBDA0",
+  "clase": "dialogo",
+  "en": "What’s that? You wanna ride in this here\\nboat?\\pSorry, no can do. I have strict orders\\nfrom PRINCESS PEACH to only allow the\\lmost powerful of COMMANDERs aboard,\\land you don’t have all eight POWER\\lSTARS!\\pI’ll give ya a ride when you have all of\\nthem!",
+  "es": ""
+ },
+ {
+  "id": "0x2BBF60",
+  "clase": "dialogo",
+  "en": "POKéMON CENTERS are great!\\pYou can use their services as much\\nas you like, and it’s all for free.\\lYou never have to worry!",
+  "es": ""
+ },
+ {
+  "id": "0x2BBFDB",
+  "clase": "dialogo",
+  "en": "The POKéMON WIRELESS CLUB on\\nthe second floor was built recently.\\pBut they say they’re still making\\nadjustments.",
+  "es": ""
+ },
+ {
+  "id": "0x2BC04C",
+  "clase": "dialogo",
+  "en": "The POKéMON WIRELESS CLUB on\\nthe second floor was built recently.\\pI traded POKéMON right away.",
+  "es": ""
+ },
+ {
+  "id": "0x2BC167",
+  "clase": "dialogo",
+  "en": "I’m going to buy a bunch of POKé BALLS\\nand catch a bunch of POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x2BC1AC",
+  "clase": "dialogo",
+  "en": "If a POKéMON gets hurt and loses its HP\\nand faints, it won’t be able to battle.\\pTo prevent your POKéMON from fainting,\\nrestore its HP with a POTION.",
+  "es": ""
+ },
+ {
+  "id": "0x2BCF41",
+  "clase": "dialogo",
+  "en": "This WARP PIPE will take you to PEACH’S\\nCASTLE. Take it?",
+  "es": ""
+ },
+ {
+  "id": "0x2BCF7A",
+  "clase": "dialogo",
+  "en": "It seems this pipe is currently\\nundergoing maintenance.",
+  "es": ""
+ },
+ {
+  "id": "0x2BCFB2",
+  "clase": "dialogo",
+  "en": "This WARP PIPE will take you to WORLD 2.\\nTake it?",
+  "es": ""
+ },
+ {
+  "id": "0x2BCFE4",
+  "clase": "dialogo",
+  "en": "This WARP PIPE will take you to WORLD 5.\\nTake it?",
+  "es": ""
+ },
+ {
+  "id": "0x2BD01C",
+  "clase": "dialogo",
+  "en": "Where’s the leak, ma’am?",
+  "es": ""
+ },
+ {
+  "id": "0x2BD035",
+  "clase": "dialogo",
+  "en": "This WARP PIPE will take you to WORLD 6.\\nTake it?",
+  "es": ""
+ },
+ {
+  "id": "0x2BD067",
+  "clase": "dialogo",
+  "en": "You probably shouldn’t try to use this\\npipe…",
+  "es": ""
+ },
+ {
+  "id": "0x2BD094",
+  "clase": "dialogo",
+  "en": "This WARP PIPE will take you to WORLD 7.\\nTake it?",
+  "es": ""
+ },
+ {
+  "id": "0x2BD0C6",
+  "clase": "dialogo",
+  "en": "This WARP PIPE will take you to BOWSER’S\\nCASTLE. Take it?",
+  "es": ""
+ },
+ {
+  "id": "0x2BD100",
+  "clase": "dialogo",
+  "en": "Under construction",
+  "es": ""
+ },
+ {
+  "id": "0x2BD113",
+  "clase": "dialogo",
+  "en": "This WARP PIPE will take you to WORLD 3.\\nTake it?",
+  "es": ""
+ },
+ {
+  "id": "0x2BD145",
+  "clase": "dialogo",
+  "en": "There’s a rock blocking the pipe’s\\nentrance.",
+  "es": ""
+ },
+ {
+  "id": "0x2BD172",
+  "clase": "dialogo",
+  "en": "This WARP PIPE will take you to WORLD 4.\\nTake it?",
+  "es": ""
+ },
+ {
+  "id": "0x2BD1A4",
+  "clase": "dialogo",
+  "en": "There’s a rock blocking this pipe’s\\nentrance.",
+  "es": ""
+ },
+ {
+  "id": "0x2BD1D6",
+  "clase": "dialogo",
+  "en": "MARIO, there you are!",
+  "es": ""
+ },
+ {
+  "id": "0x2BD1EC",
+  "clase": "suelto",
+  "en": "E. GADD",
+  "es": ""
+ },
+ {
+  "id": "0x2BD1F4",
+  "clase": "dialogo",
+  "en": "Whew… Caught up to you again. You’re\\nreally making quick work of these\\lWORLDS, eh boy? At least I know I can\\lalways catch you at a WARP ZONE.\\lSpeaking of, the topic of WARP ZONEs is\\lprecisely why I’m here! I want you to\\lhave this, MARIO.",
+  "es": ""
+ },
+ {
+  "id": "0x2BD2E2",
+  "clase": "dialogo",
+  "en": "That right there is a PORTABLE WARP\\nPIPE! It’ll take you to the WARP ZONE of\\lany place that has one! Not only that,\\lbut it can even take you to places\\lwithout a WARP ZONE! Aren’t my\\linventions just wonderful?",
+  "es": ""
+ },
+ {
+  "id": "0x2BD3B3",
+  "clase": "dialogo",
+  "en": "Anyways, do you know where you’re going\\nnext? I hear the warps for both WORLD 3\\lAND 4 are up and running! Choose\\lwhichever you like!",
+  "es": ""
+ },
+ {
+  "id": "0x2BD440",
+  "clase": "suelto",
+  "en": "WORLD 4",
+  "es": ""
+ },
+ {
+  "id": "0x2BD44F",
+  "clase": "dialogo",
+  "en": "So MARIO thinks he can beat us by going\\nto {STR_VAR_2} first?\\pHA! He doesn’t know that\\n{STR_VAR_3} is quicker to go\\lthrough! He’s going to be mighty\\lsurprised when he returns!\\pKAMEK!",
+  "es": ""
+ },
+ {
+  "id": "0x2BD4F4",
+  "clase": "suelto",
+  "en": "KAMEK",
+  "es": ""
+ },
+ {
+  "id": "0x2BD4FA",
+  "clase": "dialogo",
+  "en": "Yes, your ugliness?",
+  "es": ""
+ },
+ {
+  "id": "0x2BD50E",
+  "clase": "dialogo",
+  "en": "Destroy this warp pipe!",
+  "es": ""
+ }
+]

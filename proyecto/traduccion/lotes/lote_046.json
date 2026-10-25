@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x82E0ED",
+  "clase": "tabla",
+  "en": "TORRENT",
+  "es": ""
+ },
+ {
+  "id": "0x82E0F5",
+  "clase": "tabla",
+  "en": "GHOST",
+  "es": ""
+ },
+ {
+  "id": "0x82E0FB",
+  "clase": "tabla",
+  "en": "ICE",
+  "es": ""
+ },
+ {
+  "id": "0x82E0FF",
+  "clase": "tabla",
+  "en": "GUTS",
+  "es": ""
+ },
+ {
+  "id": "0x82E104",
+  "clase": "tabla",
+  "en": "ROUGH SKIN",
+  "es": ""
+ },
+ {
+  "id": "0x82E10F",
+  "clase": "tabla",
+  "en": "SHELL ARMOR",
+  "es": ""
+ },
+ {
+  "id": "0x82E11B",
+  "clase": "tabla",
+  "en": "NATURAL CURE",
+  "es": ""
+ },
+ {
+  "id": "0x82E128",
+  "clase": "tabla",
+  "en": "DAMP",
+  "es": ""
+ },
+ {
+  "id": "0x82E12D",
+  "clase": "tabla",
+  "en": "GROUND",
+  "es": ""
+ },
+ {
+  "id": "0x82E134",
+  "clase": "tabla",
+  "en": "LIMBER",
+  "es": ""
+ },
+ {
+  "id": "0x82E13B",
+  "clase": "tabla",
+  "en": "MAGNET PULL",
+  "es": ""
+ },
+ {
+  "id": "0x82E147",
+  "clase": "tabla",
+  "en": "WHITE SMOKE",
+  "es": ""
+ },
+ {
+  "id": "0x82E153",
+  "clase": "tabla",
+  "en": "SYNCHRONIZE",
+  "es": ""
+ },
+ {
+  "id": "0x82E15F",
+  "clase": "tabla",
+  "en": "OVERGROW",
+  "es": ""
+ },
+ {
+  "id": "0x82E168",
+  "clase": "tabla",
+  "en": "SWIFT SWIM",
+  "es": ""
+ },
+ {
+  "id": "0x82E173",
+  "clase": "tabla",
+  "en": "SAND STREAM",
+  "es": ""
+ },
+ {
+  "id": "0x82E17F",
+  "clase": "tabla",
+  "en": "SAND VEIL",
+  "es": ""
+ },
+ {
+  "id": "0x82E189",
+  "clase": "tabla",
+  "en": "KEEN EYE",
+  "es": ""
+ },
+ {
+  "id": "0x82E192",
+  "clase": "tabla",
+  "en": "INNER FOCUS",
+  "es": ""
+ },
+ {
+  "id": "0x82E19E",
+  "clase": "tabla",
+  "en": "STATIC",
+  "es": ""
+ },
+ {
+  "id": "0x82E1A5",
+  "clase": "tabla",
+  "en": "TYPE",
+  "es": ""
+ },
+ {
+  "id": "0x82E1AA",
+  "clase": "tabla",
+  "en": "TOUGH",
+  "es": ""
+ },
+ {
+  "id": "0x82E1B0",
+  "clase": "tabla",
+  "en": "TOUGHNESS",
+  "es": ""
+ },
+ {
+  "id": "0x82E1BA",
+  "clase": "tabla",
+  "en": "SHED SKIN",
+  "es": ""
+ },
+ {
+  "id": "0x82E1C4",
+  "clase": "tabla",
+  "en": "HUGE POWER",
+  "es": ""
+ },
+ {
+  "id": "0x82E1CF",
+  "clase": "tabla",
+  "en": "VOLT ABSORB",
+  "es": ""
+ },
+ {
+  "id": "0x82E1DB",
+  "clase": "tabla",
+  "en": "WATER ABSORB",
+  "es": ""
+ },
+ {
+  "id": "0x82E1E8",
+  "clase": "tabla",
+  "en": "ELECTRIC",
+  "es": ""
+ },
+ {
+  "id": "0x82E1F1",
+  "clase": "tabla",
+  "en": "FORECAST",
+  "es": ""
+ },
+ {
+  "id": "0x82E1FA",
+  "clase": "tabla",
+  "en": "SERENE GRACE",
+  "es": ""
+ },
+ {
+  "id": "0x82E207",
+  "clase": "tabla",
+  "en": "POISON",
+  "es": ""
+ },
+ {
+  "id": "0x82E20E",
+  "clase": "tabla",
+  "en": "POISON POINT",
+  "es": ""
+ },
+ {
+  "id": "0x82E21B",
+  "clase": "tabla",
+  "en": "DRAGON",
+  "es": ""
+ },
+ {
+  "id": "0x82E222",
+  "clase": "tabla",
+  "en": "TRACE",
+  "es": ""
+ },
+ {
+  "id": "0x82E228",
+  "clase": "tabla",
+  "en": "OBLIVIOUS",
+  "es": ""
+ },
+ {
+  "id": "0x82E232",
+  "clase": "tabla",
+  "en": "TRUANT",
+  "es": ""
+ },
+ {
+  "id": "0x82E239",
+  "clase": "tabla",
+  "en": "RUN AWAY",
+  "es": ""
+ },
+ {
+  "id": "0x82E242",
+  "clase": "tabla",
+  "en": "STICKY HOLD",
+  "es": ""
+ },
+ {
+  "id": "0x82E24E",
+  "clase": "tabla",
+  "en": "CLOUD NINE",
+  "es": ""
+ },
+ {
+  "id": "0x82E259",
+  "clase": "tabla",
+  "en": "NORMAL",
+  "es": ""
+ },
+ {
+  "id": "0x82E260",
+  "clase": "tabla",
+  "en": "STEEL",
+  "es": ""
+ },
+ {
+  "id": "0x82E266",
+  "clase": "tabla",
+  "en": "ILLUMINATE",
+  "es": ""
+ },
+ {
+  "id": "0x82E271",
+  "clase": "tabla",
+  "en": "EARLY BIRD",
+  "es": ""
+ },
+ {
+  "id": "0x82E27C",
+  "clase": "tabla",
+  "en": "HUSTLE",
+  "es": ""
+ },
+ {
+  "id": "0x82E283",
+  "clase": "tabla",
+  "en": "SHINE",
+  "es": ""
+ },
+ {
+  "id": "0x82E289",
+  "clase": "tabla",
+  "en": "FLYING",
+  "es": ""
+ },
+ {
+  "id": "0x82E290",
+  "clase": "tabla",
+  "en": "DROUGHT",
+  "es": ""
+ },
+ {
+  "id": "0x82E298",
+  "clase": "tabla",
+  "en": "LIGHTNINGROD",
+  "es": ""
+ },
+ {
+  "id": "0x82E2A5",
+  "clase": "tabla",
+  "en": "COMPOUNDEYES",
+  "es": ""
+ },
+ {
+  "id": "0x82E2B2",
+  "clase": "tabla",
+  "en": "MARVEL SCALE",
+  "es": ""
+ },
+ {
+  "id": "0x82E2BF",
+  "clase": "tabla",
+  "en": "WONDER GUARD",
+  "es": ""
+ },
+ {
+  "id": "0x82E2CC",
+  "clase": "tabla",
+  "en": "INSOMNIA",
+  "es": ""
+ },
+ {
+  "id": "0x82E2D5",
+  "clase": "tabla",
+  "en": "LEVITATE",
+  "es": ""
+ },
+ {
+  "id": "0x82E2DE",
+  "clase": "tabla",
+  "en": "PLUS",
+  "es": ""
+ },
+ {
+  "id": "0x82E2E3",
+  "clase": "tabla",
+  "en": "PRESSURE",
+  "es": ""
+ },
+ {
+  "id": "0x82E2EC",
+  "clase": "tabla",
+  "en": "LIQUID OOZE",
+  "es": ""
+ },
+ {
+  "id": "0x82E2F8",
+  "clase": "tabla",
+  "en": "COLOR CHANGE",
+  "es": ""
+ },
+ {
+  "id": "0x82E305",
+  "clase": "tabla",
+  "en": "SOUNDPROOF",
+  "es": ""
+ },
+ {
+  "id": "0x82E310",
+  "clase": "tabla",
+  "en": "EFFECT SPORE",
+  "es": ""
+ },
+ {
+  "id": "0x82E31D",
+  "clase": "tabla",
+  "en": "{PK}RS",
+  "es": ""
+ },
+ {
+  "id": "0x82E321",
+  "clase": "tabla",
+  "en": "FIRE",
+  "es": ""
+ },
+ {
+  "id": "0x82E326",
+  "clase": "tabla",
+  "en": "FLAME BODY",
+  "es": ""
+ },
+ {
+  "id": "0x82E331",
+  "clase": "tabla",
+  "en": "MINUS",
+  "es": ""
+ },
+ {
+  "id": "0x82E337",
+  "clase": "tabla",
+  "en": "OWN TEMPO",
+  "es": ""
+ },
+ {
+  "id": "0x82E341",
+  "clase": "tabla",
+  "en": "MAGMA ARMOR",
+  "es": ""
+ },
+ {
+  "id": "0x82E34D",
+  "clase": "tabla",
+  "en": "WATER",
+  "es": ""
+ },
+ {
+  "id": "0x82E353",
+  "clase": "tabla",
+  "en": "WATER VEIL",
+  "es": ""
+ },
+ {
+  "id": "0x82E35E",
+  "clase": "tabla",
+  "en": "BUG",
+  "es": ""
+ },
+ {
+  "id": "0x82E362",
+  "clase": "tabla",
+  "en": "SWARM",
+  "es": ""
+ },
+ {
+  "id": "0x82E368",
+  "clase": "tabla",
+  "en": "CUTE CHARM",
+  "es": ""
+ },
+ {
+  "id": "0x82E373",
+  "clase": "tabla",
+  "en": "IMMUNITY",
+  "es": ""
+ },
+ {
+  "id": "0x82E37C",
+  "clase": "tabla",
+  "en": "BLAZE",
+  "es": ""
+ },
+ {
+  "id": "0x82E382",
+  "clase": "tabla",
+  "en": "PICKUP",
+  "es": ""
+ },
+ {
+  "id": "0x82E389",
+  "clase": "tabla",
+  "en": "PATTERN",
+  "es": ""
+ },
+ {
+  "id": "0x82E391",
+  "clase": "tabla",
+  "en": "FLASH FIRE",
+  "es": ""
+ },
+ {
+  "id": "0x82E39C",
+  "clase": "tabla",
+  "en": "VITAL SPIRIT",
+  "es": ""
+ },
+ {
+  "id": "0x82E3A9",
+  "clase": "tabla",
+  "en": "CHLOROPHYLL",
+  "es": ""
+ },
+ {
+  "id": "0x82E3B5",
+  "clase": "tabla",
+  "en": "PURE POWER",
+  "es": ""
+ },
+ {
+  "id": "0x82E3C0",
+  "clase": "tabla",
+  "en": "SHIELD DUST",
+  "es": ""
+ },
+ {
+  "id": "0x82E8E8",
+  "clase": "suelto",
+  "en": "MATCH UP",
+  "es": ""
+ },
+ {
+  "id": "0x82E8F1",
+  "clase": "suelto",
+  "en": "GO",
+  "es": ""
+ },
+ {
+  "id": "0x82E8FA",
+  "clase": "tabla",
+  "en": "DECIDE",
+  "es": ""
+ },
+ {
+  "id": "0x82E901",
+  "clase": "tabla",
+  "en": "LET ME WIN",
+  "es": ""
+ },
+ {
+  "id": "0x82E90C",
+  "clase": "tabla",
+  "en": "WINS",
+  "es": ""
+ },
+ {
+  "id": "0x82E911",
+  "clase": "tabla",
+  "en": "WIN",
+  "es": ""
+ },
+ {
+  "id": "0x82E915",
+  "clase": "tabla",
+  "en": "WON",
+  "es": ""
+ },
+ {
+  "id": "0x82E919",
+  "clase": "tabla",
+  "en": "IF I WIN",
+  "es": ""
+ },
+ {
+  "id": "0x82E922",
+  "clase": "tabla",
+  "en": "WHEN I WIN",
+  "es": ""
+ },
+ {
+  "id": "0x82E92D",
+  "clase": "tabla",
+  "en": "CAN’T WIN",
+  "es": ""
+ },
+ {
+  "id": "0x82E937",
+  "clase": "tabla",
+  "en": "CAN WIN",
+  "es": ""
+ },
+ {
+  "id": "0x82E93F",
+  "clase": "tabla",
+  "en": "NO MATCH",
+  "es": ""
+ },
+ {
+  "id": "0x82E948",
+  "clase": "tabla",
+  "en": "SPIRIT",
+  "es": ""
+ },
+ {
+  "id": "0x82E94F",
+  "clase": "tabla",
+  "en": "DECIDED",
+  "es": ""
+ },
+ {
+  "id": "0x82E957",
+  "clase": "tabla",
+  "en": "TRUMP CARD",
+  "es": ""
+ },
+ {
+  "id": "0x82E962",
+  "clase": "tabla",
+  "en": "TAKE THAT",
+  "es": ""
+ },
+ {
+  "id": "0x82E96C",
+  "clase": "tabla",
+  "en": "COME ON",
+  "es": ""
+ },
+ {
+  "id": "0x82E974",
+  "clase": "tabla",
+  "en": "ATTACK",
+  "es": ""
+ },
+ {
+  "id": "0x82E97B",
+  "clase": "tabla",
+  "en": "SURRENDER",
+  "es": ""
+ },
+ {
+  "id": "0x82E985",
+  "clase": "tabla",
+  "en": "GUTSY",
+  "es": ""
+ },
+ {
+  "id": "0x82E98B",
+  "clase": "tabla",
+  "en": "TALENT",
+  "es": ""
+ },
+ {
+  "id": "0x82E992",
+  "clase": "tabla",
+  "en": "STRATEGY",
+  "es": ""
+ },
+ {
+  "id": "0x82E99B",
+  "clase": "tabla",
+  "en": "SMITE",
+  "es": ""
+ },
+ {
+  "id": "0x82E9A1",
+  "clase": "tabla",
+  "en": "MATCH",
+  "es": ""
+ },
+ {
+  "id": "0x82E9A7",
+  "clase": "tabla",
+  "en": "VICTORY",
+  "es": ""
+ },
+ {
+  "id": "0x82E9AF",
+  "clase": "tabla",
+  "en": "OFFENSIVE",
+  "es": ""
+ },
+ {
+  "id": "0x82E9B9",
+  "clase": "tabla",
+  "en": "SENSE",
+  "es": ""
+ },
+ {
+  "id": "0x82E9BF",
+  "clase": "tabla",
+  "en": "VERSUS",
+  "es": ""
+ },
+ {
+  "id": "0x82E9C6",
+  "clase": "tabla",
+  "en": "FIGHTS",
+  "es": ""
+ },
+ {
+  "id": "0x82E9CD",
+  "clase": "tabla",
+  "en": "POWER",
+  "es": ""
+ },
+ {
+  "id": "0x82E9D3",
+  "clase": "tabla",
+  "en": "CHALLENGE",
+  "es": ""
+ },
+ {
+  "id": "0x82E9DD",
+  "clase": "tabla",
+  "en": "STRONG",
+  "es": ""
+ },
+ {
+  "id": "0x82E9E4",
+  "clase": "tabla",
+  "en": "TOO STRONG",
+  "es": ""
+ },
+ {
+  "id": "0x82E9EF",
+  "clase": "tabla",
+  "en": "GO EASY",
+  "es": ""
+ },
+ {
+  "id": "0x82E9F7",
+  "clase": "tabla",
+  "en": "FOE",
+  "es": ""
+ },
+ {
+  "id": "0x82E9FB",
+  "clase": "tabla",
+  "en": "GENIUS",
+  "es": ""
+ },
+ {
+  "id": "0x82EA02",
+  "clase": "tabla",
+  "en": "LEGEND",
+  "es": ""
+ },
+ {
+  "id": "0x82EA09",
+  "clase": "tabla",
+  "en": "ESCAPE",
+  "es": ""
+ },
+ {
+  "id": "0x82EA10",
+  "clase": "tabla",
+  "en": "AIM",
+  "es": ""
+ },
+ {
+  "id": "0x82EA14",
+  "clase": "tabla",
+  "en": "BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x82EA1B",
+  "clase": "tabla",
+  "en": "FIGHT",
+  "es": ""
+ },
+ {
+  "id": "0x82EA21",
+  "clase": "tabla",
+  "en": "RESUSCITATE",
+  "es": ""
+ },
+ {
+  "id": "0x82EA2D",
+  "clase": "tabla",
+  "en": "POINTS",
+  "es": ""
+ },
+ {
+  "id": "0x82EA34",
+  "clase": "tabla",
+  "en": "SERIOUS",
+  "es": ""
+ },
+ {
+  "id": "0x82EA3C",
+  "clase": "tabla",
+  "en": "GIVE UP",
+  "es": ""
+ },
+ {
+  "id": "0x82EA44",
+  "clase": "tabla",
+  "en": "LOSS",
+  "es": ""
+ },
+ {
+  "id": "0x82EA49",
+  "clase": "tabla",
+  "en": "IF I LOSE",
+  "es": ""
+ },
+ {
+  "id": "0x82EA53",
+  "clase": "tabla",
+  "en": "LOST",
+  "es": ""
+ },
+ {
+  "id": "0x82EA58",
+  "clase": "tabla",
+  "en": "LOSE",
+  "es": ""
+ },
+ {
+  "id": "0x82EA5D",
+  "clase": "tabla",
+  "en": "GUARD",
+  "es": ""
+ },
+ {
+  "id": "0x82EA63",
+  "clase": "tabla",
+  "en": "PARTNER",
+  "es": ""
+ },
+ {
+  "id": "0x82EA6B",
+  "clase": "tabla",
+  "en": "REJECT",
+  "es": ""
+ },
+ {
+  "id": "0x82EA72",
+  "clase": "tabla",
+  "en": "ACCEPT",
+  "es": ""
+ },
+ {
+  "id": "0x82EA79",
+  "clase": "tabla",
+  "en": "INVINCIBLE",
+  "es": ""
+ },
+ {
+  "id": "0x82EA84",
+  "clase": "tabla",
+  "en": "RECEIVED",
+  "es": ""
+ },
+ {
+  "id": "0x82EA8D",
+  "clase": "tabla",
+  "en": "EASY",
+  "es": ""
+ },
+ {
+  "id": "0x82EA92",
+  "clase": "tabla",
+  "en": "WEAK",
+  "es": ""
+ },
+ {
+  "id": "0x82EA97",
+  "clase": "tabla",
+  "en": "TOO WEAK",
+  "es": ""
+ },
+ {
+  "id": "0x82EAA0",
+  "clase": "tabla",
+  "en": "PUSHOVER",
+  "es": ""
+ },
+ {
+  "id": "0x82EAA9",
+  "clase": "tabla",
+  "en": "LEADER",
+  "es": ""
+ },
+ {
+  "id": "0x82EAB0",
+  "clase": "tabla",
+  "en": "RULE",
+  "es": ""
+ },
+ {
+  "id": "0x82EAB5",
+  "clase": "tabla",
+  "en": "MOVE",
+  "es": ""
+ },
+ {
+  "id": "0x82EDB0",
+  "clase": "tabla",
+  "en": "THANKS",
+  "es": ""
+ },
+ {
+  "id": "0x82EDB7",
+  "clase": "tabla",
+  "en": "YES",
+  "es": ""
+ },
+ {
+  "id": "0x82EDBB",
+  "clase": "tabla",
+  "en": "HERE GOES",
+  "es": ""
+ },
+ {
+  "id": "0x82EDC5",
+  "clase": "tabla",
+  "en": "HERE I COME",
+  "es": ""
+ },
+ {
+  "id": "0x82EDD1",
+  "clase": "tabla",
+  "en": "HERE IT IS",
+  "es": ""
+ },
+ {
+  "id": "0x82EDDC",
+  "clase": "tabla",
+  "en": "YEAH",
+  "es": ""
+ },
+ {
+  "id": "0x82EDE1",
+  "clase": "tabla",
+  "en": "WELCOME",
+  "es": ""
+ },
+ {
+  "id": "0x82EDE9",
+  "clase": "tabla",
+  "en": "OI",
+  "es": ""
+ },
+ {
+  "id": "0x82EDEC",
+  "clase": "tabla",
+  "en": "HOW DO",
+  "es": ""
+ },
+ {
+  "id": "0x82EDF3",
+  "clase": "tabla",
+  "en": "CONGRATS",
+  "es": ""
+ },
+ {
+  "id": "0x82EDFC",
+  "clase": "tabla",
+  "en": "GIVE ME",
+  "es": ""
+ },
+ {
+  "id": "0x82EE04",
+  "clase": "tabla",
+  "en": "SORRY",
+  "es": ""
+ },
+ {
+  "id": "0x82EE0A",
+  "clase": "tabla",
+  "en": "APOLOGIZE",
+  "es": ""
+ },
+ {
+  "id": "0x82EE14",
+  "clase": "tabla",
+  "en": "FORGIVE",
+  "es": ""
+ },
+ {
+  "id": "0x82EE1C",
+  "clase": "tabla",
+  "en": "HEY, THERE",
+  "es": ""
+ },
+ {
+  "id": "0x82EE27",
+  "clase": "tabla",
+  "en": "HELLO",
+  "es": ""
+ },
+ {
+  "id": "0x82EE2D",
+  "clase": "tabla",
+  "en": "GOOD-BYE",
+  "es": ""
+ },
+ {
+  "id": "0x82EE36",
+  "clase": "tabla",
+  "en": "THANK YOU",
+  "es": ""
+ },
+ {
+  "id": "0x82EE40",
+  "clase": "tabla",
+  "en": "I’VE ARRIVED",
+  "es": ""
+ },
+ {
+  "id": "0x82EE4D",
+  "clase": "tabla",
+  "en": "PARDON",
+  "es": ""
+ },
+ {
+  "id": "0x82EE54",
+  "clase": "tabla",
+  "en": "EXCUSE",
+  "es": ""
+ },
+ {
+  "id": "0x82EE5B",
+  "clase": "tabla",
+  "en": "SEE YA",
+  "es": ""
+ },
+ {
+  "id": "0x82EE62",
+  "clase": "tabla",
+  "en": "EXCUSE ME",
+  "es": ""
+ },
+ {
+  "id": "0x82EE6C",
+  "clase": "tabla",
+  "en": "WELL, THEN",
+  "es": ""
+ },
+ {
+  "id": "0x82EE77",
+  "clase": "tabla",
+  "en": "GO AHEAD",
+  "es": ""
+ },
+ {
+  "id": "0x82EE80",
+  "clase": "tabla",
+  "en": "APPRECIATE",
+  "es": ""
+ },
+ {
+  "id": "0x82EE8B",
+  "clase": "tabla",
+  "en": "HEY?",
+  "es": ""
+ },
+ {
+  "id": "0x82EE90",
+  "clase": "tabla",
+  "en": "WHAT’S UP?",
+  "es": ""
+ },
+ {
+  "id": "0x82EE9B",
+  "clase": "tabla",
+  "en": "HUH?",
+  "es": ""
+ },
+ {
+  "id": "0x82EEA0",
+  "clase": "tabla",
+  "en": "NO",
+  "es": ""
+ },
+ {
+  "id": "0x82EEA3",
+  "clase": "tabla",
+  "en": "HI",
+  "es": ""
+ },
+ {
+  "id": "0x82EEA6",
+  "clase": "tabla",
+  "en": "YEAH, YEAH",
+  "es": ""
+ },
+ {
+  "id": "0x82EEB1",
+  "clase": "tabla",
+  "en": "BYE-BYE",
+  "es": ""
+ },
+ {
+  "id": "0x82EEB9",
+  "clase": "tabla",
+  "en": "MEET YOU",
+  "es": ""
+ },
+ {
+  "id": "0x82EEC2",
+  "clase": "tabla",
+  "en": "HEY",
+  "es": ""
+ },
+ {
+  "id": "0x82EEC6",
+  "clase": "tabla",
+  "en": "SMELL",
+  "es": ""
+ },
+ {
+  "id": "0x82EECC",
+  "clase": "tabla",
+  "en": "LISTENING",
+  "es": ""
+ },
+ {
+  "id": "0x82EED6",
+  "clase": "tabla",
+  "en": "HOO-HAH",
+  "es": ""
+ },
+ {
+  "id": "0x82EEDE",
+  "clase": "tabla",
+  "en": "YAHOO",
+  "es": ""
+ },
+ {
+  "id": "0x82EEE4",
+  "clase": "tabla",
+  "en": "YO",
+  "es": ""
+ },
+ {
+  "id": "0x82EEE7",
+  "clase": "tabla",
+  "en": "COME OVER",
+  "es": ""
+ },
+ {
+  "id": "0x82EEF1",
+  "clase": "tabla",
+  "en": "COUNT ON",
+  "es": ""
+ },
+ {
+  "id": "0x82F0F4",
+  "clase": "suelto",
+  "en": "OPPONENT",
+  "es": ""
+ },
+ {
+  "id": "0x82F0FF",
+  "clase": "tabla",
+  "en": "YOU",
+  "es": ""
+ },
+ {
+  "id": "0x82F103",
+  "clase": "tabla",
+  "en": "YOURS",
+  "es": ""
+ },
+ {
+  "id": "0x82F109",
+  "clase": "tabla",
+  "en": "SON",
+  "es": ""
+ },
+ {
+  "id": "0x82F10D",
+  "clase": "tabla",
+  "en": "YOUR",
+  "es": ""
+ },
+ {
+  "id": "0x82F112",
+  "clase": "tabla",
+  "en": "YOU’RE",
+  "es": ""
+ },
+ {
+  "id": "0x82F119",
+  "clase": "tabla",
+  "en": "YOU’VE",
+  "es": ""
+ },
+ {
+  "id": "0x82F120",
+  "clase": "tabla",
+  "en": "MOTHER",
+  "es": ""
+ },
+ {
+  "id": "0x82F127",
+  "clase": "tabla",
+  "en": "GRANDFATHER",
+  "es": ""
+ },
+ {
+  "id": "0x82F133",
+  "clase": "tabla",
+  "en": "UNCLE",
+  "es": ""
+ },
+ {
+  "id": "0x82F139",
+  "clase": "tabla",
+  "en": "FATHER",
+  "es": ""
+ },
+ {
+  "id": "0x82F140",
+  "clase": "tabla",
+  "en": "BOY",
+  "es": ""
+ },
+ {
+  "id": "0x82F144",
+  "clase": "tabla",
+  "en": "ADULT",
+  "es": ""
+ },
+ {
+  "id": "0x82F14A",
+  "clase": "tabla",
+  "en": "BROTHER",
+  "es": ""
+ },
+ {
+  "id": "0x82F152",
+  "clase": "tabla",
+  "en": "SISTER",
+  "es": ""
+ },
+ {
+  "id": "0x82F159",
+  "clase": "tabla",
+  "en": "GRANDMOTHER",
+  "es": ""
+ },
+ {
+  "id": "0x82F165",
+  "clase": "tabla",
+  "en": "AUNT",
+  "es": ""
+ },
+ {
+  "id": "0x82F16A",
+  "clase": "tabla",
+  "en": "PARENT",
+  "es": ""
+ },
+ {
+  "id": "0x82F171",
+  "clase": "tabla",
+  "en": "MAN",
+  "es": ""
+ },
+ {
+  "id": "0x82F175",
+  "clase": "tabla",
+  "en": "ME",
+  "es": ""
+ },
+ {
+  "id": "0x82F178",
+  "clase": "tabla",
+  "en": "GIRL",
+  "es": ""
+ },
+ {
+  "id": "0x82F17D",
+  "clase": "tabla",
+  "en": "BABE",
+  "es": ""
+ },
+ {
+  "id": "0x82F182",
+  "clase": "tabla",
+  "en": "FAMILY",
+  "es": ""
+ },
+ {
+  "id": "0x82F189",
+  "clase": "tabla",
+  "en": "HER",
+  "es": ""
+ },
+ {
+  "id": "0x82F18D",
+  "clase": "tabla",
+  "en": "HIM",
+  "es": ""
+ },
+ {
+  "id": "0x82F191",
+  "clase": "tabla",
+  "en": "HE",
+  "es": ""
+ },
+ {
+  "id": "0x82F194",
+  "clase": "tabla",
+  "en": "PLACE",
+  "es": ""
+ },
+ {
+  "id": "0x82F19A",
+  "clase": "tabla",
+  "en": "DAUGHTER",
+  "es": ""
+ },
+ {
+  "id": "0x82F1A3",
+  "clase": "tabla",
+  "en": "HIS",
+  "es": ""
+ },
+ {
+  "id": "0x82F1A7",
+  "clase": "tabla",
+  "en": "HE’S",
+  "es": ""
+ },
+ {
+  "id": "0x82F1AC",
+  "clase": "tabla",
+  "en": "AREN’T",
+  "es": ""
+ },
+ {
+  "id": "0x82F1B3",
+  "clase": "tabla",
+  "en": "SIBLINGS",
+  "es": ""
+ },
+ {
+  "id": "0x82F1BC",
+  "clase": "tabla",
+  "en": "KID",
+  "es": ""
+ },
+ {
+  "id": "0x82F1C0",
+  "clase": "tabla",
+  "en": "CHILDREN",
+  "es": ""
+ },
+ {
+  "id": "0x82F1C9",
+  "clase": "tabla",
+  "en": "MR.",
+  "es": ""
+ },
+ {
+  "id": "0x82F1CD",
+  "clase": "tabla",
+  "en": "MRS.",
+  "es": ""
+ },
+ {
+  "id": "0x82F1D2",
+  "clase": "tabla",
+  "en": "MYSELF",
+  "es": ""
+ },
+ {
+  "id": "0x82F1D9",
+  "clase": "tabla",
+  "en": "I WAS",
+  "es": ""
+ },
+ {
+  "id": "0x82F1DF",
+  "clase": "tabla",
+  "en": "TO ME",
+  "es": ""
+ },
+ {
+  "id": "0x82F1E5",
+  "clase": "tabla",
+  "en": "MY",
+  "es": ""
+ },
+ {
+  "id": "0x82F1E8",
+  "clase": "tabla",
+  "en": "I AM",
+  "es": ""
+ },
+ {
+  "id": "0x82F1ED",
+  "clase": "tabla",
+  "en": "I’VE",
+  "es": ""
+ },
+ {
+  "id": "0x82F1F2",
+  "clase": "tabla",
+  "en": "WHO",
+  "es": ""
+ },
+ {
+  "id": "0x82F1F6",
+  "clase": "tabla",
+  "en": "SOMEONE",
+  "es": ""
+ },
+ {
+  "id": "0x82F1FE",
+  "clase": "tabla",
+  "en": "WHO WAS",
+  "es": ""
+ },
+ {
+  "id": "0x82F206",
+  "clase": "tabla",
+  "en": "TO WHOM",
+  "es": ""
+ },
+ {
+  "id": "0x82F20E",
+  "clase": "tabla",
+  "en": "WHOSE",
+  "es": ""
+ },
+ {
+  "id": "0x82F214",
+  "clase": "tabla",
+  "en": "WHO IS",
+  "es": ""
+ },
+ {
+  "id": "0x82F21B",
+  "clase": "tabla",
+  "en": "IT’S",
+  "es": ""
+ },
+ {
+  "id": "0x82F220",
+  "clase": "tabla",
+  "en": "LADY",
+  "es": ""
+ },
+ {
+  "id": "0x82F225",
+  "clase": "tabla",
+  "en": "FRIEND",
+  "es": ""
+ },
+ {
+  "id": "0x82F22C",
+  "clase": "tabla",
+  "en": "ALLY",
+  "es": ""
+ },
+ {
+  "id": "0x82F231",
+  "clase": "tabla",
+  "en": "PERSON",
+  "es": ""
+ },
+ {
+  "id": "0x82F238",
+  "clase": "tabla",
+  "en": "DUDE",
+  "es": ""
+ },
+ {
+  "id": "0x82F23D",
+  "clase": "tabla",
+  "en": "THEY",
+  "es": ""
+ },
+ {
+  "id": "0x82F242",
+  "clase": "tabla",
+  "en": "THEY WERE",
+  "es": ""
+ },
+ {
+  "id": "0x82F24C",
+  "clase": "tabla",
+  "en": "TO THEM",
+  "es": ""
+ },
+ {
+  "id": "0x82F254",
+  "clase": "tabla",
+  "en": "THEIR",
+  "es": ""
+ },
+ {
+  "id": "0x82F25A",
+  "clase": "tabla",
+  "en": "THEY’RE",
+  "es": ""
+ },
+ {
+  "id": "0x82F262",
+  "clase": "tabla",
+  "en": "THEY’VE",
+  "es": ""
+ },
+ {
+  "id": "0x82F26A",
+  "clase": "tabla",
+  "en": "WE",
+  "es": ""
+ },
+ {
+  "id": "0x82F26D",
+  "clase": "tabla",
+  "en": "BEEN",
+  "es": ""
+ },
+ {
+  "id": "0x82F272",
+  "clase": "tabla",
+  "en": "TO US",
+  "es": ""
+ },
+ {
+  "id": "0x82F278",
+  "clase": "tabla",
+  "en": "OUR",
+  "es": ""
+ },
+ {
+  "id": "0x82F27C",
+  "clase": "tabla",
+  "en": "WE’RE",
+  "es": ""
+ },
+ {
+  "id": "0x82F282",
+  "clase": "tabla",
+  "en": "RIVAL",
+  "es": ""
+ },
+ {
+  "id": "0x82F288",
+  "clase": "tabla",
+  "en": "WE’VE",
+  "es": ""
+ },
+ {
+  "id": "0x82F28E",
+  "clase": "tabla",
+  "en": "WOMAN",
+  "es": ""
+ },
+ {
+  "id": "0x82F294",
+  "clase": "tabla",
+  "en": "SHE",
+  "es": ""
+ },
+ {
+  "id": "0x82F298",
+  "clase": "tabla",
+  "en": "SHE WAS",
+  "es": ""
+ },
+ {
+  "id": "0x82F2A0",
+  "clase": "tabla",
+  "en": "TO HER",
+  "es": ""
+ },
+ {
+  "id": "0x82F2A7",
+  "clase": "tabla",
+  "en": "HERS",
+  "es": ""
+ },
+ {
+  "id": "0x82F2AC",
+  "clase": "tabla",
+  "en": "SHE IS",
+  "es": ""
+ },
+ {
+  "id": "0x82F2B3",
+  "clase": "tabla",
+  "en": "SOME",
+  "es": ""
+ },
+ {
+  "id": "0x82F654",
+  "clase": "tabla",
+  "en": "UH-OH",
+  "es": ""
+ },
+ {
+  "id": "0x82F65A",
+  "clase": "tabla",
+  "en": "WAAAH",
+  "es": ""
+ },
+ {
+  "id": "0x82F660",
+  "clase": "tabla",
+  "en": "AHAHA",
+  "es": ""
+ },
+ {
+  "id": "0x82F666",
+  "clase": "tabla",
+  "en": "OH?",
+  "es": ""
+ },
+ {
+  "id": "0x82F66A",
+  "clase": "tabla",
+  "en": "NOPE",
+  "es": ""
+ },
+ {
+  "id": "0x82F66F",
+  "clase": "tabla",
+  "en": "URGH",
+  "es": ""
+ },
+ {
+  "id": "0x82F674",
+  "clase": "tabla",
+  "en": "HMM",
+  "es": ""
+ },
+ {
+  "id": "0x82F678",
+  "clase": "tabla",
+  "en": "WHOAH",
+  "es": ""
+ },
+ {
+  "id": "0x82F67E",
+  "clase": "tabla",
+  "en": "WROOOAAR!",
+  "es": ""
+ },
+ {
+  "id": "0x82F688",
+  "clase": "tabla",
+  "en": "WOW",
+  "es": ""
+ },
+ {
+  "id": "0x82F68C",
+  "clase": "tabla",
+  "en": "GIGGLE",
+  "es": ""
+ },
+ {
+  "id": "0x82F693",
+  "clase": "tabla",
+  "en": "SIGH",
+  "es": ""
+ },
+ {
+  "id": "0x82F698",
+  "clase": "tabla",
+  "en": "UNBELIEVABLE",
+  "es": ""
+ },
+ {
+  "id": "0x82F6A5",
+  "clase": "tabla",
+  "en": "CRIES",
+  "es": ""
+ },
+ {
+  "id": "0x82F6AB",
+  "clase": "tabla",
+  "en": "AGREE",
+  "es": ""
+ },
+ {
+  "id": "0x82F6B1",
+  "clase": "tabla",
+  "en": "EH?",
+  "es": ""
+ },
+ {
+  "id": "0x82F6B5",
+  "clase": "tabla",
+  "en": "CRY",
+  "es": ""
+ },
+ {
+  "id": "0x82F6B9",
+  "clase": "tabla",
+  "en": "EHEHE",
+  "es": ""
+ },
+ {
+  "id": "0x82F6BF",
+  "clase": "tabla",
+  "en": "OI, OI, OI",
+  "es": ""
+ },
+ {
+  "id": "0x82F6CA",
+  "clase": "tabla",
+  "en": "OH, YEAH",
+  "es": ""
+ },
+ {
+  "id": "0x82F6D3",
+  "clase": "tabla",
+  "en": "OH",
+  "es": ""
+ },
+ {
+  "id": "0x82F6D6",
+  "clase": "tabla",
+  "en": "OOPS",
+  "es": ""
+ },
+ {
+  "id": "0x82F6DB",
+  "clase": "tabla",
+  "en": "SHOCKED",
+  "es": ""
+ },
+ {
+  "id": "0x82F6E3",
+  "clase": "tabla",
+  "en": "EEK",
+  "es": ""
+ },
+ {
+  "id": "0x82F6E7",
+  "clase": "tabla",
+  "en": "GRAAAH",
+  "es": ""
+ },
+ {
+  "id": "0x82F6EE",
+  "clase": "tabla",
+  "en": "GWAHAHAHA",
+  "es": ""
+ },
+ {
+  "id": "0x82F6F8",
+  "clase": "tabla",
+  "en": "WAY",
+  "es": ""
+ },
+ {
+  "id": "0x82F6FC",
+  "clase": "tabla",
+  "en": "TCH",
+  "es": ""
+ },
+ {
+  "id": "0x82F700",
+  "clase": "tabla",
+  "en": "HEHE",
+  "es": ""
+ },
+ {
+  "id": "0x82F705",
+  "clase": "tabla",
+  "en": "HAH",
+  "es": ""
+ },
+ {
+  "id": "0x82F709",
+  "clase": "tabla",
+  "en": "YUP",
+  "es": ""
+ },
+ {
+  "id": "0x82F70D",
+  "clase": "tabla",
+  "en": "HAHAHA",
+  "es": ""
+ },
+ {
+  "id": "0x82F714",
+  "clase": "tabla",
+  "en": "AIYEEH",
+  "es": ""
+ },
+ {
+  "id": "0x82F71B",
+  "clase": "tabla",
+  "en": "HIYAH",
+  "es": ""
+ },
+ {
+  "id": "0x82F721",
+  "clase": "tabla",
+  "en": "FUFUFU",
+  "es": ""
+ },
+ {
+  "id": "0x82F728",
+  "clase": "tabla",
+  "en": "LOL",
+  "es": ""
+ },
+ {
+  "id": "0x82F72C",
+  "clase": "tabla",
+  "en": "SNORT",
+  "es": ""
+ },
+ {
+  "id": "0x82F732",
+  "clase": "tabla",
+  "en": "HUMPH",
+  "es": ""
+ },
+ {
+  "id": "0x82F738",
+  "clase": "tabla",
+  "en": "HEHEHE",
+  "es": ""
+ },
+ {
+  "id": "0x82F73F",
+  "clase": "tabla",
+  "en": "HEH",
+  "es": ""
+ },
+ {
+  "id": "0x82F743",
+  "clase": "tabla",
+  "en": "HOHOHO",
+  "es": ""
+ },
+ {
+  "id": "0x82F74A",
+  "clase": "tabla",
+  "en": "UH-HUH",
+  "es": ""
+ },
+ {
+  "id": "0x82F751",
+  "clase": "tabla",
+  "en": "OH, DEAR",
+  "es": ""
+ }
+]

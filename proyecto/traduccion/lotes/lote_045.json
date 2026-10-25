@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x8187E4",
+  "clase": "suelto",
+  "en": "Cheri",
+  "es": ""
+ },
+ {
+  "id": "0x81A0CC",
+  "clase": "tabla",
+  "en": "GOOMBA",
+  "es": ""
+ },
+ {
+  "id": "0x81A0D3",
+  "clase": "tabla",
+  "en": "SHY GUY",
+  "es": ""
+ },
+ {
+  "id": "0x81A0DB",
+  "clase": "tabla",
+  "en": "FUZZY",
+  "es": ""
+ },
+ {
+  "id": "0x81A0E1",
+  "clase": "tabla",
+  "en": "THWIMP",
+  "es": ""
+ },
+ {
+  "id": "0x81A0E8",
+  "clase": "tabla",
+  "en": "BOO",
+  "es": ""
+ },
+ {
+  "id": "0x81A0EC",
+  "clase": "tabla",
+  "en": "BABY YOSHI",
+  "es": ""
+ },
+ {
+  "id": "0x81A0F7",
+  "clase": "tabla",
+  "en": "BABY PENGUIN",
+  "es": ""
+ },
+ {
+  "id": "0x81A104",
+  "clase": "tabla",
+  "en": "FIGHTER FLY",
+  "es": ""
+ },
+ {
+  "id": "0x81A110",
+  "clase": "tabla",
+  "en": "SHROOBLET",
+  "es": ""
+ },
+ {
+  "id": "0x81A11A",
+  "clase": "tabla",
+  "en": "TUFF PUFF",
+  "es": ""
+ },
+ {
+  "id": "0x81A124",
+  "clase": "tabla",
+  "en": "LIL SPARKY",
+  "es": ""
+ },
+ {
+  "id": "0x81A12F",
+  "clase": "tabla",
+  "en": "STARBAG",
+  "es": ""
+ },
+ {
+  "id": "0x81A137",
+  "clase": "tabla",
+  "en": "EERIE",
+  "es": ""
+ },
+ {
+  "id": "0x81A13D",
+  "clase": "tabla",
+  "en": "TOADY",
+  "es": ""
+ },
+ {
+  "id": "0x81A143",
+  "clase": "tabla",
+  "en": "TWIRLIP",
+  "es": ""
+ },
+ {
+  "id": "0x81A14B",
+  "clase": "tabla",
+  "en": "GHOSTMOUSE",
+  "es": ""
+ },
+ {
+  "id": "0x81A156",
+  "clase": "tabla",
+  "en": "EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x81A1E4",
+  "clase": "tabla",
+  "en": "MEGA PUNCH",
+  "es": ""
+ },
+ {
+  "id": "0x81A1EF",
+  "clase": "tabla",
+  "en": "MEGA KICK",
+  "es": ""
+ },
+ {
+  "id": "0x81A1F9",
+  "clase": "tabla",
+  "en": "OMINOUS WIND",
+  "es": ""
+ },
+ {
+  "id": "0x81A206",
+  "clase": "tabla",
+  "en": "WORRY SEED",
+  "es": ""
+ },
+ {
+  "id": "0x81A211",
+  "clase": "tabla",
+  "en": "AFTER YOU",
+  "es": ""
+ },
+ {
+  "id": "0x81A21B",
+  "clase": "tabla",
+  "en": "STEALTH ROCK",
+  "es": ""
+ },
+ {
+  "id": "0x81A228",
+  "clase": "tabla",
+  "en": "DUAL CHOP",
+  "es": ""
+ },
+ {
+  "id": "0x81A232",
+  "clase": "tabla",
+  "en": "POISON FANG",
+  "es": ""
+ },
+ {
+  "id": "0x81A23E",
+  "clase": "tabla",
+  "en": "WORK UP",
+  "es": ""
+ },
+ {
+  "id": "0x81A246",
+  "clase": "tabla",
+  "en": "DEFOG",
+  "es": ""
+ },
+ {
+  "id": "0x81A24C",
+  "clase": "tabla",
+  "en": "HOWL",
+  "es": ""
+ },
+ {
+  "id": "0x81A251",
+  "clase": "tabla",
+  "en": "CHILLING WATER",
+  "es": ""
+ },
+ {
+  "id": "0x81A260",
+  "clase": "tabla",
+  "en": "PSYCH UP",
+  "es": ""
+ },
+ {
+  "id": "0x81A269",
+  "clase": "tabla",
+  "en": "NATURE POWER",
+  "es": ""
+ },
+ {
+  "id": "0x81A2E8",
+  "clase": "suelto",
+  "en": "Raise party to lvl cap",
+  "es": ""
+ },
+ {
+  "id": "0x81A345",
+  "clase": "suelto",
+  "en": "COINS",
+  "es": ""
+ },
+ {
+  "id": "0x81A35C",
+  "clase": "suelto",
+  "en": "Check Quest Listings",
+  "es": ""
+ },
+ {
+  "id": "0x81A371",
+  "clase": "suelto",
+  "en": "Check Available Rewards",
+  "es": ""
+ },
+ {
+  "id": "0x81A389",
+  "clase": "suelto",
+  "en": "More Information",
+  "es": ""
+ },
+ {
+  "id": "0x81A3BC",
+  "clase": "suelto",
+  "en": "LIL SPARKY  1,000 COINS",
+  "es": ""
+ },
+ {
+  "id": "0x81A3D4",
+  "clase": "suelto",
+  "en": "MECHAKOOPA 3,000 COINS",
+  "es": ""
+ },
+ {
+  "id": "0x81A3EB",
+  "clase": "suelto",
+  "en": "SNOOZORB     5,000 COINS",
+  "es": ""
+ },
+ {
+  "id": "0x81A404",
+  "clase": "suelto",
+  "en": "VIRUS           7,500 COINS",
+  "es": ""
+ },
+ {
+  "id": "0x81A420",
+  "clase": "suelto",
+  "en": "MINI-YUX     9,999 COINS",
+  "es": ""
+ },
+ {
+  "id": "0x81A464",
+  "clase": "suelto",
+  "en": "TILE 1",
+  "es": ""
+ },
+ {
+  "id": "0x81A46B",
+  "clase": "suelto",
+  "en": "TILE 2",
+  "es": ""
+ },
+ {
+  "id": "0x81A472",
+  "clase": "suelto",
+  "en": "TILE 3",
+  "es": ""
+ },
+ {
+  "id": "0x81A479",
+  "clase": "suelto",
+  "en": "TILE 4",
+  "es": ""
+ },
+ {
+  "id": "0x81A4A0",
+  "clase": "suelto",
+  "en": "KOOPAs",
+  "es": ""
+ },
+ {
+  "id": "0x81A4A7",
+  "clase": "suelto",
+  "en": "GOOMBAs",
+  "es": ""
+ },
+ {
+  "id": "0x81A4C8",
+  "clase": "tabla",
+  "en": "TM11 MAGICAL LEAF",
+  "es": ""
+ },
+ {
+  "id": "0x81A4DA",
+  "clase": "tabla",
+  "en": "TM48 FAKE TEARS",
+  "es": ""
+ },
+ {
+  "id": "0x81A4EA",
+  "clase": "tabla",
+  "en": "TM38 BEAT UP",
+  "es": ""
+ },
+ {
+  "id": "0x81A4F7",
+  "clase": "tabla",
+  "en": "TM43 REVENGE",
+  "es": ""
+ },
+ {
+  "id": "0x81A504",
+  "clase": "tabla",
+  "en": "TM50 STRUGGLE BUG",
+  "es": ""
+ },
+ {
+  "id": "0x81A516",
+  "clase": "tabla",
+  "en": "TM56 BRINE",
+  "es": ""
+ },
+ {
+  "id": "0x81A521",
+  "clase": "tabla",
+  "en": "TM61 POWER SWAP",
+  "es": ""
+ },
+ {
+  "id": "0x81A531",
+  "clase": "tabla",
+  "en": "TM62 GUARD SWAP",
+  "es": ""
+ },
+ {
+  "id": "0x81A541",
+  "clase": "tabla",
+  "en": "TM63 SPEED SWAP",
+  "es": ""
+ },
+ {
+  "id": "0x81A551",
+  "clase": "tabla",
+  "en": "TM97 SMART STRIKE",
+  "es": ""
+ },
+ {
+  "id": "0x81A5B4",
+  "clase": "suelto",
+  "en": "Heal randomly          25 P. COINS",
+  "es": ""
+ },
+ {
+  "id": "0x81A5D7",
+  "clase": "suelto",
+  "en": "Heal entire party    150 P. COINS",
+  "es": ""
+ },
+ {
+  "id": "0x81A60C",
+  "clase": "suelto",
+  "en": "SELL",
+  "es": ""
+ },
+ {
+  "id": "0x81A611",
+  "clase": "suelto",
+  "en": "Convert COINS",
+  "es": ""
+ },
+ {
+  "id": "0x81A630",
+  "clase": "tabla",
+  "en": "Go Solo",
+  "es": ""
+ },
+ {
+  "id": "0x81A638",
+  "clase": "tabla",
+  "en": "Go Together",
+  "es": ""
+ },
+ {
+  "id": "0x81A644",
+  "clase": "tabla",
+  "en": "Inspect Party",
+  "es": ""
+ },
+ {
+  "id": "0x81A652",
+  "clase": "tabla",
+  "en": "Inspect Bag",
+  "es": ""
+ },
+ {
+  "id": "0x81A663",
+  "clase": "tabla",
+  "en": "Send Coins",
+  "es": ""
+ },
+ {
+  "id": "0x81A680",
+  "clase": "tabla",
+  "en": "Send CAP",
+  "es": ""
+ },
+ {
+  "id": "0x81A689",
+  "clase": "tabla",
+  "en": "Send CAP 10x",
+  "es": ""
+ },
+ {
+  "id": "0x81A696",
+  "clase": "tabla",
+  "en": "Fully Heal Party",
+  "es": ""
+ },
+ {
+  "id": "0x81A714",
+  "clase": "tabla",
+  "en": "FIRE PLEDGE",
+  "es": ""
+ },
+ {
+  "id": "0x81A720",
+  "clase": "tabla",
+  "en": "GRASS PLEDGE",
+  "es": ""
+ },
+ {
+  "id": "0x81A72D",
+  "clase": "tabla",
+  "en": "WATER PLEDGE",
+  "es": ""
+ },
+ {
+  "id": "0x81A73A",
+  "clase": "tabla",
+  "en": "HELPING HAND",
+  "es": ""
+ },
+ {
+  "id": "0x81A747",
+  "clase": "tabla",
+  "en": "PROTECT",
+  "es": ""
+ },
+ {
+  "id": "0x81A74F",
+  "clase": "tabla",
+  "en": "COACHING",
+  "es": ""
+ },
+ {
+  "id": "0x81A758",
+  "clase": "tabla",
+  "en": "EXPANDING FORCE",
+  "es": ""
+ },
+ {
+  "id": "0x81A768",
+  "clase": "tabla",
+  "en": "RISING VOLTAGE",
+  "es": ""
+ },
+ {
+  "id": "0x81A777",
+  "clase": "tabla",
+  "en": "TAILWIND",
+  "es": ""
+ },
+ {
+  "id": "0x81A780",
+  "clase": "tabla",
+  "en": "AFTER YOU",
+  "es": ""
+ },
+ {
+  "id": "0x81A78A",
+  "clase": "tabla",
+  "en": "TRICK",
+  "es": ""
+ },
+ {
+  "id": "0x81A790",
+  "clase": "tabla",
+  "en": "GRAVITY",
+  "es": ""
+ },
+ {
+  "id": "0x81A798",
+  "clase": "tabla",
+  "en": "ALLY SWITCH",
+  "es": ""
+ },
+ {
+  "id": "0x81A7A4",
+  "clase": "tabla",
+  "en": "POLLEN PUFF",
+  "es": ""
+ },
+ {
+  "id": "0x81A7B0",
+  "clase": "tabla",
+  "en": "LIFE DEW",
+  "es": ""
+ },
+ {
+  "id": "0x81A7B9",
+  "clase": "tabla",
+  "en": "ICE SPINNER",
+  "es": ""
+ },
+ {
+  "id": "0x81A7C5",
+  "clase": "tabla",
+  "en": "DRAGON CHEER",
+  "es": ""
+ },
+ {
+  "id": "0x81A85C",
+  "clase": "suelto",
+  "en": "Health",
+  "es": ""
+ },
+ {
+  "id": "0x81A863",
+  "clase": "suelto",
+  "en": "Attack",
+  "es": ""
+ },
+ {
+  "id": "0x81A86A",
+  "clase": "suelto",
+  "en": "Defense",
+  "es": ""
+ },
+ {
+  "id": "0x81A872",
+  "clase": "suelto",
+  "en": "Speed",
+  "es": ""
+ },
+ {
+  "id": "0x81A878",
+  "clase": "suelto",
+  "en": "Special Attack",
+  "es": ""
+ },
+ {
+  "id": "0x81A887",
+  "clase": "suelto",
+  "en": "Special Defense",
+  "es": ""
+ },
+ {
+  "id": "0x81A8C8",
+  "clase": "tabla",
+  "en": "DOWNTOWN",
+  "es": ""
+ },
+ {
+  "id": "0x81A8D1",
+  "clase": "tabla",
+  "en": "SUBURBS",
+  "es": ""
+ },
+ {
+  "id": "0x81A8D9",
+  "clase": "tabla",
+  "en": "WARIO WARE INC.",
+  "es": ""
+ },
+ {
+  "id": "0x81A8E9",
+  "clase": "tabla",
+  "en": "DIAMOND ACADEMY",
+  "es": ""
+ },
+ {
+  "id": "0x81A8F9",
+  "clase": "tabla",
+  "en": "ASHLEY’S HOUSE",
+  "es": ""
+ },
+ {
+  "id": "0x81A908",
+  "clase": "tabla",
+  "en": "CLUB SUGAR",
+  "es": ""
+ },
+ {
+  "id": "0x81A913",
+  "clase": "tabla",
+  "en": "DEPARTMENT STORE",
+  "es": ""
+ },
+ {
+  "id": "0x81A924",
+  "clase": "tabla",
+  "en": "DAY CARE",
+  "es": ""
+ },
+ {
+  "id": "0x81A970",
+  "clase": "suelto",
+  "en": "Left",
+  "es": ""
+ },
+ {
+  "id": "0x81A975",
+  "clase": "suelto",
+  "en": "Middle",
+  "es": ""
+ },
+ {
+  "id": "0x81A97C",
+  "clase": "suelto",
+  "en": "Right",
+  "es": ""
+ },
+ {
+  "id": "0x81A9F4",
+  "clase": "tabla",
+  "en": "DIVE",
+  "es": ""
+ },
+ {
+  "id": "0x81A9F9",
+  "clase": "tabla",
+  "en": "SIGNAL BEAM",
+  "es": ""
+ },
+ {
+  "id": "0x81AA05",
+  "clase": "tabla",
+  "en": "IRON TAIL",
+  "es": ""
+ },
+ {
+  "id": "0x81AA0F",
+  "clase": "tabla",
+  "en": "AQUA TAIL",
+  "es": ""
+ },
+ {
+  "id": "0x81AA19",
+  "clase": "tabla",
+  "en": "ZEN HEADBUTT",
+  "es": ""
+ },
+ {
+  "id": "0x81AA26",
+  "clase": "tabla",
+  "en": "ROLE PLAY",
+  "es": ""
+ },
+ {
+  "id": "0x81AA30",
+  "clase": "tabla",
+  "en": "PSYCHIC FANGS",
+  "es": ""
+ },
+ {
+  "id": "0x81AA3E",
+  "clase": "tabla",
+  "en": "ROCK BLAST",
+  "es": ""
+ },
+ {
+  "id": "0x81AA49",
+  "clase": "tabla",
+  "en": "SUBSTITUTE",
+  "es": ""
+ },
+ {
+  "id": "0x81AA54",
+  "clase": "tabla",
+  "en": "FOCUS PUNCH",
+  "es": ""
+ },
+ {
+  "id": "0x81AA60",
+  "clase": "tabla",
+  "en": "DYNAMIC PUNCH",
+  "es": ""
+ },
+ {
+  "id": "0x81AA6E",
+  "clase": "tabla",
+  "en": "TEMPER FLARE",
+  "es": ""
+ },
+ {
+  "id": "0x81AA7B",
+  "clase": "tabla",
+  "en": "TRAILBLAZE",
+  "es": ""
+ },
+ {
+  "id": "0x81AAF0",
+  "clase": "tabla",
+  "en": "STEEL BEAM",
+  "es": ""
+ },
+ {
+  "id": "0x81AAFB",
+  "clase": "tabla",
+  "en": "SCALE SHOT",
+  "es": ""
+ },
+ {
+  "id": "0x81AB06",
+  "clase": "tabla",
+  "en": "METEOR BEAM",
+  "es": ""
+ },
+ {
+  "id": "0x81AB12",
+  "clase": "tabla",
+  "en": "FLIP TURN",
+  "es": ""
+ },
+ {
+  "id": "0x81AB1C",
+  "clase": "tabla",
+  "en": "DUAL WINGBEAT",
+  "es": ""
+ },
+ {
+  "id": "0x81AB2A",
+  "clase": "tabla",
+  "en": "SCORCHING SANDS",
+  "es": ""
+ },
+ {
+  "id": "0x81AB3A",
+  "clase": "tabla",
+  "en": "LASH OUT",
+  "es": ""
+ },
+ {
+  "id": "0x81AB43",
+  "clase": "tabla",
+  "en": "TERRAIN PULSE",
+  "es": ""
+ },
+ {
+  "id": "0x81AB51",
+  "clase": "tabla",
+  "en": "STEEL ROLLER",
+  "es": ""
+ },
+ {
+  "id": "0x81AB5E",
+  "clase": "tabla",
+  "en": "TRIPLE AXEL",
+  "es": ""
+ },
+ {
+  "id": "0x81AB6A",
+  "clase": "tabla",
+  "en": "BURNING JEALOUSY",
+  "es": ""
+ },
+ {
+  "id": "0x81AB7B",
+  "clase": "tabla",
+  "en": "SKITTER SMACK",
+  "es": ""
+ },
+ {
+  "id": "0x81AB89",
+  "clase": "tabla",
+  "en": "SEED BOMB",
+  "es": ""
+ },
+ {
+  "id": "0x81AB93",
+  "clase": "tabla",
+  "en": "HEAT WAVE",
+  "es": ""
+ },
+ {
+  "id": "0x81AB9D",
+  "clase": "tabla",
+  "en": "IRON HEAD",
+  "es": ""
+ },
+ {
+  "id": "0x81ABA7",
+  "clase": "tabla",
+  "en": "SUCKER PUNCH",
+  "es": ""
+ },
+ {
+  "id": "0x81ABB4",
+  "clase": "tabla",
+  "en": "DRAGON PULSE",
+  "es": ""
+ },
+ {
+  "id": "0x81ABC1",
+  "clase": "tabla",
+  "en": "ENERGY BALL",
+  "es": ""
+ },
+ {
+  "id": "0x81ABCD",
+  "clase": "tabla",
+  "en": "BUG BUZZ",
+  "es": ""
+ },
+ {
+  "id": "0x81ABD6",
+  "clase": "tabla",
+  "en": "MEGAHORN",
+  "es": ""
+ },
+ {
+  "id": "0x81ABDF",
+  "clase": "tabla",
+  "en": "NIGHT SLASH",
+  "es": ""
+ },
+ {
+  "id": "0x81ABEB",
+  "clase": "tabla",
+  "en": "BITTER MALICE",
+  "es": ""
+ },
+ {
+  "id": "0x81ABF9",
+  "clase": "tabla",
+  "en": "PLAY ROUGH",
+  "es": ""
+ },
+ {
+  "id": "0x81AC04",
+  "clase": "tabla",
+  "en": "SUPERPOWER",
+  "es": ""
+ },
+ {
+  "id": "0x81AC0F",
+  "clase": "tabla",
+  "en": "BATON PASS",
+  "es": ""
+ },
+ {
+  "id": "0x81AC1A",
+  "clase": "tabla",
+  "en": "CALM MIND",
+  "es": ""
+ },
+ {
+  "id": "0x81AC24",
+  "clase": "tabla",
+  "en": "NASTY PLOT",
+  "es": ""
+ },
+ {
+  "id": "0x81AD08",
+  "clase": "suelto",
+  "en": "FRENZY PLANT",
+  "es": ""
+ },
+ {
+  "id": "0x81AD15",
+  "clase": "suelto",
+  "en": "HYDRO CANNON",
+  "es": ""
+ },
+ {
+  "id": "0x81AD22",
+  "clase": "suelto",
+  "en": "BLAST BURN",
+  "es": ""
+ },
+ {
+  "id": "0x81AD2D",
+  "clase": "suelto",
+  "en": "DRACO METEOR",
+  "es": ""
+ },
+ {
+  "id": "0x81AD5C",
+  "clase": "suelto",
+  "en": "GAMBLE",
+  "es": ""
+ },
+ {
+  "id": "0x81AD63",
+  "clase": "suelto",
+  "en": "BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x81AD7C",
+  "clase": "suelto",
+  "en": "SLOTS",
+  "es": ""
+ },
+ {
+  "id": "0x81AD82",
+  "clase": "suelto",
+  "en": "ROULETTE",
+  "es": ""
+ },
+ {
+  "id": "0x81ADA4",
+  "clase": "suelto",
+  "en": "SINGLES",
+  "es": ""
+ },
+ {
+  "id": "0x81ADAC",
+  "clase": "suelto",
+  "en": "DOUBLES",
+  "es": ""
+ },
+ {
+  "id": "0x81ADB4",
+  "clase": "suelto",
+  "en": "INFO",
+  "es": ""
+ },
+ {
+  "id": "0x81ADB9",
+  "clase": "suelto",
+  "en": "EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x81ADE0",
+  "clase": "suelto",
+  "en": "GLITZ PIT",
+  "es": ""
+ },
+ {
+  "id": "0x81ADEA",
+  "clase": "suelto",
+  "en": "MUSHROOM HILL",
+  "es": ""
+ },
+ {
+  "id": "0x81DDEF",
+  "clase": "suelto",
+  "en": "inch",
+  "es": ""
+ },
+ {
+  "id": "0x81DDF4",
+  "clase": "suelto",
+  "en": "inches",
+  "es": ""
+ },
+ {
+  "id": "0x81DDFD",
+  "clase": "suelto",
+  "en": "foot",
+  "es": ""
+ },
+ {
+  "id": "0x81DE02",
+  "clase": "suelto",
+  "en": "feet",
+  "es": ""
+ },
+ {
+  "id": "0x81DE09",
+  "clase": "tabla",
+  "en": "pound",
+  "es": ""
+ },
+ {
+  "id": "0x81DE0F",
+  "clase": "tabla",
+  "en": "pounds",
+  "es": ""
+ },
+ {
+  "id": "0x81DE16",
+  "clase": "tabla",
+  "en": "lb",
+  "es": ""
+ },
+ {
+  "id": "0x81DE19",
+  "clase": "tabla",
+  "en": "centimeter",
+  "es": ""
+ },
+ {
+  "id": "0x81DE24",
+  "clase": "tabla",
+  "en": "centimeters",
+  "es": ""
+ },
+ {
+  "id": "0x81DE30",
+  "clase": "tabla",
+  "en": "cm",
+  "es": ""
+ },
+ {
+  "id": "0x81DE33",
+  "clase": "tabla",
+  "en": "meter",
+  "es": ""
+ },
+ {
+  "id": "0x81DE39",
+  "clase": "tabla",
+  "en": "meters",
+  "es": ""
+ },
+ {
+  "id": "0x81DE42",
+  "clase": "suelto",
+  "en": "kilogram",
+  "es": ""
+ },
+ {
+  "id": "0x81DE4B",
+  "clase": "suelto",
+  "en": "kilograms",
+  "es": ""
+ },
+ {
+  "id": "0x81DE55",
+  "clase": "suelto",
+  "en": "kg",
+  "es": ""
+ },
+ {
+  "id": "0x820000",
+  "clase": "dialogo",
+  "en": "                                                                                                                                                                                                                       V   i   S   S   S   S   S    Ò   i   i   i   i   i   i                                                                                                                                                                                                      S   S   S   S   S   S   S   Si   i   i   i   i   i   i   i                                                                                                                                                                                                      S   S   S   S   S   S   S   Si   i   i   i   i   i   i   i                                                                                                                                                                                                      S   S   S   S   i   ",
+  "es": ""
+ },
+ {
+  "id": "0x8226C5",
+  "clase": "dialogo",
+  "en": "Cannot throw a cap!\\nThere’s no CAPTURE in sight!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x8226F7",
+  "clase": "dialogo",
+  "en": "CAPS cannot be used\\nright now!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x82278F",
+  "clase": "suelto",
+  "en": "Music Id: {STR_VAR_3}\\n{STR_VAR_1}    \\n{STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x822858",
+  "clase": "tabla",
+  "en": "MUS-LIVE-AND-LEARN",
+  "es": ""
+ },
+ {
+  "id": "0x82286B",
+  "clase": "tabla",
+  "en": "MUS-THE-GRAND-FINALE",
+  "es": ""
+ },
+ {
+  "id": "0x822880",
+  "clase": "tabla",
+  "en": "MUS-BOWSER-BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x822892",
+  "clase": "tabla",
+  "en": "MUS-GOOD-EGG",
+  "es": ""
+ },
+ {
+  "id": "0x82289F",
+  "clase": "tabla",
+  "en": "MUS-SHOWTIME-TEST",
+  "es": ""
+ },
+ {
+  "id": "0x8228B1",
+  "clase": "tabla",
+  "en": "MUS-PEACH-CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x8228C2",
+  "clase": "tabla",
+  "en": "MUS-COMET-OBSERVATORY",
+  "es": ""
+ },
+ {
+  "id": "0x8228D8",
+  "clase": "tabla",
+  "en": "MUS-SHOWTIME-MIMI",
+  "es": ""
+ },
+ {
+  "id": "0x8228EA",
+  "clase": "tabla",
+  "en": "MUS-BRAMBLE-BLAST",
+  "es": ""
+ },
+ {
+  "id": "0x8228FC",
+  "clase": "tabla",
+  "en": "MUS-WALUIGI-PINBALL",
+  "es": ""
+ },
+ {
+  "id": "0x822910",
+  "clase": "tabla",
+  "en": "MUS-TOUGH-GUY-ALERT",
+  "es": ""
+ },
+ {
+  "id": "0x822924",
+  "clase": "tabla",
+  "en": "MUS-ML3-BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x822933",
+  "clase": "tabla",
+  "en": "MUS-VS-GIGA-BOWSER",
+  "es": ""
+ },
+ {
+  "id": "0x822946",
+  "clase": "tabla",
+  "en": "MUS-ALL-STAR-REST",
+  "es": ""
+ },
+ {
+  "id": "0x822958",
+  "clase": "tabla",
+  "en": "MUS-VS-LUIGI",
+  "es": ""
+ },
+ {
+  "id": "0x822965",
+  "clase": "tabla",
+  "en": "MUS-VS-ELITE-FOUR",
+  "es": ""
+ },
+ {
+  "id": "0x822977",
+  "clase": "tabla",
+  "en": "MUS-EGADD",
+  "es": ""
+ },
+ {
+  "id": "0x822981",
+  "clase": "tabla",
+  "en": "MUS-VS-MARIO-GYM",
+  "es": ""
+ },
+ {
+  "id": "0x822992",
+  "clase": "tabla",
+  "en": "MUS-NEW-DONK",
+  "es": ""
+ },
+ {
+  "id": "0x82299F",
+  "clase": "tabla",
+  "en": "MUS-CLOUD-CAP",
+  "es": ""
+ },
+ {
+  "id": "0x8229AD",
+  "clase": "tabla",
+  "en": "MUS-TOAD-TOWN",
+  "es": ""
+ },
+ {
+  "id": "0x8229BB",
+  "clase": "tabla",
+  "en": "MUS-SAND-KINGDOM",
+  "es": ""
+ },
+ {
+  "id": "0x8229CC",
+  "clase": "tabla",
+  "en": "MUS-BOWSER-CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x8229DE",
+  "clase": "tabla",
+  "en": "MUS-VS-ALAINA",
+  "es": ""
+ },
+ {
+  "id": "0x8229EC",
+  "clase": "tabla",
+  "en": "MUS-PEACHES",
+  "es": ""
+ },
+ {
+  "id": "0x8229F8",
+  "clase": "tabla",
+  "en": "MUS-ROUTE-3-1-UNUSED",
+  "es": ""
+ },
+ {
+  "id": "0x822A0D",
+  "clase": "tabla",
+  "en": "MUS-CPT-TOAD",
+  "es": ""
+ },
+ {
+  "id": "0x822A1A",
+  "clase": "tabla",
+  "en": "MUS-MARIO-PAD",
+  "es": ""
+ },
+ {
+  "id": "0x822A28",
+  "clase": "tabla",
+  "en": "MUS-VS-ANTASMA",
+  "es": ""
+ },
+ {
+  "id": "0x822A37",
+  "clase": "tabla",
+  "en": "MUS-SPACE-JUNK-GALAXY",
+  "es": ""
+ },
+ {
+  "id": "0x822A4D",
+  "clase": "tabla",
+  "en": "MUS-NSMB-WORLD-1",
+  "es": ""
+ },
+ {
+  "id": "0x822A5E",
+  "clase": "tabla",
+  "en": "MUS-NSMB-ATHLETIC",
+  "es": ""
+ },
+ {
+  "id": "0x822A70",
+  "clase": "tabla",
+  "en": "MUS-WARIO-WARE",
+  "es": ""
+ },
+ {
+  "id": "0x822A7F",
+  "clase": "tabla",
+  "en": "MUS-WARIOLAND-RUINS",
+  "es": ""
+ },
+ {
+  "id": "0x822A93",
+  "clase": "tabla",
+  "en": "MUS-WALUIGIS-ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x822AA7",
+  "clase": "tabla",
+  "en": "MUS-WINDBREAK-BAY",
+  "es": ""
+ },
+ {
+  "id": "0x822AB9",
+  "clase": "tabla",
+  "en": "MUS-JIMMY-T",
+  "es": ""
+ },
+ {
+  "id": "0x822AC5",
+  "clase": "tabla",
+  "en": "MUS-ASHLEY",
+  "es": ""
+ },
+ {
+  "id": "0x822AD0",
+  "clase": "tabla",
+  "en": "MUS-PENNY-ROCK-THE-MIC",
+  "es": ""
+ },
+ {
+  "id": "0x822AE7",
+  "clase": "tabla",
+  "en": "MUS-MARIO-TUTORIAL",
+  "es": ""
+ },
+ {
+  "id": "0x822AFA",
+  "clase": "tabla",
+  "en": "MUS-FINAL-BOWSER-UNUSED",
+  "es": ""
+ },
+ {
+  "id": "0x822B12",
+  "clase": "tabla",
+  "en": "MUS-NSMBW-WORLD-5",
+  "es": ""
+ },
+ {
+  "id": "0x822B24",
+  "clase": "tabla",
+  "en": "MUS-WORLD-5",
+  "es": ""
+ },
+ {
+  "id": "0x822B30",
+  "clase": "tabla",
+  "en": "MUS-DK-ADV-UNUSED",
+  "es": ""
+ },
+ {
+  "id": "0x822B42",
+  "clase": "tabla",
+  "en": "MUS-RAINBOW-ROAD",
+  "es": ""
+ },
+ {
+  "id": "0x822B53",
+  "clase": "tabla",
+  "en": "MUS-UNDERGROUND",
+  "es": ""
+ },
+ {
+  "id": "0x822B63",
+  "clase": "tabla",
+  "en": "MUS-GHOST",
+  "es": ""
+ },
+ {
+  "id": "0x822B6D",
+  "clase": "tabla",
+  "en": "MUS-GRITZY-DESERT",
+  "es": ""
+ },
+ {
+  "id": "0x822B7F",
+  "clase": "tabla",
+  "en": "MUS-YOSHI-VILLAGE",
+  "es": ""
+ },
+ {
+  "id": "0x822B91",
+  "clase": "tabla",
+  "en": "MUS-YOSHI-MOUNTAIN",
+  "es": ""
+ },
+ {
+  "id": "0x822BA4",
+  "clase": "tabla",
+  "en": "MUS-MARIO-VICTORY",
+  "es": ""
+ },
+ {
+  "id": "0x822BB6",
+  "clase": "tabla",
+  "en": "MUS-HOOKTAIL",
+  "es": ""
+ },
+ {
+  "id": "0x822BC3",
+  "clase": "tabla",
+  "en": "MUS-MARIO-CREDITS",
+  "es": ""
+ },
+ {
+  "id": "0x822BD5",
+  "clase": "tabla",
+  "en": "MUS-THWOMP-VOLCANO",
+  "es": ""
+ },
+ {
+  "id": "0x822BE8",
+  "clase": "tabla",
+  "en": "MUS-XENOBLADE",
+  "es": ""
+ },
+ {
+  "id": "0x822BF6",
+  "clase": "tabla",
+  "en": "MUS-GREEN-HILL-ZONE",
+  "es": ""
+ },
+ {
+  "id": "0x822C0A",
+  "clase": "tabla",
+  "en": "MUS-VS-CANNONS",
+  "es": ""
+ },
+ {
+  "id": "0x822C19",
+  "clase": "tabla",
+  "en": "MUS-VS-MARIO-FRONTIER",
+  "es": ""
+ },
+ {
+  "id": "0x822C2F",
+  "clase": "tabla",
+  "en": "MUS-GLITZ-PIT",
+  "es": ""
+ },
+ {
+  "id": "0x822C3D",
+  "clase": "tabla",
+  "en": "MUS-VS-TTYD",
+  "es": ""
+ },
+ {
+  "id": "0x822C49",
+  "clase": "tabla",
+  "en": "MUS-VS-RAWK-HAWK",
+  "es": ""
+ },
+ {
+  "id": "0x822C5A",
+  "clase": "tabla",
+  "en": "LIST-END",
+  "es": ""
+ },
+ {
+  "id": "0x822DAC",
+  "clase": "suelto",
+  "en": "F F ì   ",
+  "es": ""
+ },
+ {
+  "id": "0x822DCC",
+  "clase": "suelto",
+  "en": "V V x   ",
+  "es": ""
+ },
+ {
+  "id": "0x822ECC",
+  "clase": "dialogo",
+  "en": "F F     \\l",
+  "es": ""
+ },
+ {
+  "id": "0x828DC0",
+  "clase": "suelto",
+  "en": "F F …       ÁË  ",
+  "es": ""
+ },
+ {
+  "id": "0x82DDC3",
+  "clase": "tabla",
+  "en": "GOTCHA",
+  "es": ""
+ },
+ {
+  "id": "0x82DDCA",
+  "clase": "tabla",
+  "en": "TRADE",
+  "es": ""
+ },
+ {
+  "id": "0x82DDD0",
+  "clase": "tabla",
+  "en": "MARIO",
+  "es": ""
+ },
+ {
+  "id": "0x82DDD6",
+  "clase": "tabla",
+  "en": "EVOLVE",
+  "es": ""
+ },
+ {
+  "id": "0x82DDDD",
+  "clase": "tabla",
+  "en": "WALUIGI",
+  "es": ""
+ },
+ {
+  "id": "0x82DDE5",
+  "clase": "tabla",
+  "en": "NATURE",
+  "es": ""
+ },
+ {
+  "id": "0x82DDEC",
+  "clase": "tabla",
+  "en": "CENTER",
+  "es": ""
+ },
+ {
+  "id": "0x82DDF3",
+  "clase": "tabla",
+  "en": "YOSHI EGG",
+  "es": ""
+ },
+ {
+  "id": "0x82DDFD",
+  "clase": "tabla",
+  "en": "LINK",
+  "es": ""
+ },
+ {
+  "id": "0x82DE02",
+  "clase": "tabla",
+  "en": "MUSHROOM",
+  "es": ""
+ },
+ {
+  "id": "0x82DE0B",
+  "clase": "tabla",
+  "en": "COMMANDER",
+  "es": ""
+ },
+ {
+  "id": "0x82DE15",
+  "clase": "tabla",
+  "en": "BOWSER",
+  "es": ""
+ },
+ {
+  "id": "0x82DE1C",
+  "clase": "tabla",
+  "en": "QUEST BOOK",
+  "es": ""
+ },
+ {
+  "id": "0x82DE27",
+  "clase": "tabla",
+  "en": "CAPTURE",
+  "es": ""
+ },
+ {
+  "id": "0x82DE2F",
+  "clase": "tabla",
+  "en": "GET",
+  "es": ""
+ },
+ {
+  "id": "0x82DE33",
+  "clase": "tabla",
+  "en": "TATTLEDEX",
+  "es": ""
+ },
+ {
+  "id": "0x82DE3D",
+  "clase": "tabla",
+  "en": "LUIGI",
+  "es": ""
+ },
+ {
+  "id": "0x82DE43",
+  "clase": "tabla",
+  "en": "LEVEL",
+  "es": ""
+ },
+ {
+  "id": "0x82DE49",
+  "clase": "tabla",
+  "en": "PEACH",
+  "es": ""
+ },
+ {
+  "id": "0x82DE4F",
+  "clase": "tabla",
+  "en": "DAISY",
+  "es": ""
+ },
+ {
+  "id": "0x82DE55",
+  "clase": "tabla",
+  "en": "POCKETS",
+  "es": ""
+ },
+ {
+  "id": "0x82DE5D",
+  "clase": "tabla",
+  "en": "WARIO",
+  "es": ""
+ },
+ {
+  "id": "0x82DE63",
+  "clase": "tabla",
+  "en": "DONKEY KONG",
+  "es": ""
+ },
+ {
+  "id": "0x82DE6F",
+  "clase": "tabla",
+  "en": "PAULINE",
+  "es": ""
+ },
+ {
+  "id": "0x82DE77",
+  "clase": "tabla",
+  "en": "ROSALINA",
+  "es": ""
+ },
+ {
+  "id": "0x82DE80",
+  "clase": "tabla",
+  "en": "CAPTAIN TOAD",
+  "es": ""
+ },
+ {
+  "id": "0x82DE8D",
+  "clase": "tabla",
+  "en": "FRANK",
+  "es": ""
+ },
+ {
+  "id": "0x82DFE4",
+  "clase": "tabla",
+  "en": "DARK",
+  "es": ""
+ },
+ {
+  "id": "0x82DFE9",
+  "clase": "tabla",
+  "en": "STENCH",
+  "es": ""
+ },
+ {
+  "id": "0x82DFF0",
+  "clase": "tabla",
+  "en": "THICK FAT",
+  "es": ""
+ },
+ {
+  "id": "0x82DFFA",
+  "clase": "tabla",
+  "en": "RAIN DISH",
+  "es": ""
+ },
+ {
+  "id": "0x82E004",
+  "clase": "tabla",
+  "en": "DRIZZLE",
+  "es": ""
+ },
+ {
+  "id": "0x82E00C",
+  "clase": "tabla",
+  "en": "ARENA TRAP",
+  "es": ""
+ },
+ {
+  "id": "0x82E017",
+  "clase": "tabla",
+  "en": "INTIMIDATE",
+  "es": ""
+ },
+ {
+  "id": "0x82E022",
+  "clase": "tabla",
+  "en": "ROCK HEAD",
+  "es": ""
+ },
+ {
+  "id": "0x82E02C",
+  "clase": "tabla",
+  "en": "COLOR",
+  "es": ""
+ },
+ {
+  "id": "0x82E032",
+  "clase": "tabla",
+  "en": "ALT. COLOR",
+  "es": ""
+ },
+ {
+  "id": "0x82E03D",
+  "clase": "tabla",
+  "en": "ROCK",
+  "es": ""
+ },
+ {
+  "id": "0x82E042",
+  "clase": "tabla",
+  "en": "BEAUTIFUL",
+  "es": ""
+ },
+ {
+  "id": "0x82E04C",
+  "clase": "tabla",
+  "en": "BEAUTY",
+  "es": ""
+ },
+ {
+  "id": "0x82E053",
+  "clase": "tabla",
+  "en": "AIR LOCK",
+  "es": ""
+ },
+ {
+  "id": "0x82E05C",
+  "clase": "tabla",
+  "en": "PSYCHIC",
+  "es": ""
+ },
+ {
+  "id": "0x82E064",
+  "clase": "tabla",
+  "en": "HYPER CUTTER",
+  "es": ""
+ },
+ {
+  "id": "0x82E071",
+  "clase": "tabla",
+  "en": "FIGHTING",
+  "es": ""
+ },
+ {
+  "id": "0x82E07A",
+  "clase": "tabla",
+  "en": "SHADOW TAG",
+  "es": ""
+ },
+ {
+  "id": "0x82E085",
+  "clase": "tabla",
+  "en": "SMART",
+  "es": ""
+ },
+ {
+  "id": "0x82E08B",
+  "clase": "tabla",
+  "en": "SMARTNESS",
+  "es": ""
+ },
+ {
+  "id": "0x82E095",
+  "clase": "tabla",
+  "en": "SPEED BOOST",
+  "es": ""
+ },
+ {
+  "id": "0x82E0A1",
+  "clase": "tabla",
+  "en": "COOL",
+  "es": ""
+ },
+ {
+  "id": "0x82E0A6",
+  "clase": "tabla",
+  "en": "COURSE",
+  "es": ""
+ },
+ {
+  "id": "0x82E0AD",
+  "clase": "tabla",
+  "en": "BATTLE ARMOR",
+  "es": ""
+ },
+ {
+  "id": "0x82E0BA",
+  "clase": "tabla",
+  "en": "CUTE",
+  "es": ""
+ },
+ {
+  "id": "0x82E0BF",
+  "clase": "tabla",
+  "en": "CUTENESS",
+  "es": ""
+ },
+ {
+  "id": "0x82E0C8",
+  "clase": "tabla",
+  "en": "STURDY",
+  "es": ""
+ },
+ {
+  "id": "0x82E0CF",
+  "clase": "tabla",
+  "en": "SUCTION CUPS",
+  "es": ""
+ },
+ {
+  "id": "0x82E0DC",
+  "clase": "tabla",
+  "en": "GRASS",
+  "es": ""
+ },
+ {
+  "id": "0x82E0E2",
+  "clase": "tabla",
+  "en": "CLEAR BODY",
+  "es": ""
+ }
+]

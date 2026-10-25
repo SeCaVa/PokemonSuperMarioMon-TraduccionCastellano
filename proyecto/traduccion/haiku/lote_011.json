@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "0x34C9E6",
+  "clase": "dialogo",
+  "en": "Yes, it’s true. Even after I mercilessly\\ndefeat MARIO every single encounter we\\lhave, I’m just not having a good time."
+ },
+ {
+  "id": "0x34CA5D",
+  "clase": "dialogo",
+  "en": "Then, maybe it’s best we go home…"
+ },
+ {
+  "id": "0x34CA7F",
+  "clase": "dialogo",
+  "en": "BOWSER? You’re not having fun with your\\nCAPTURES?"
+ },
+ {
+  "id": "0x34CAB1",
+  "clase": "dialogo",
+  "en": "LUIGI!\\pSorry I didn’t see you there. We were\\njust about to leave."
+ },
+ {
+  "id": "0x34CAF3",
+  "clase": "dialogo",
+  "en": "You’re quitting the challenge?"
+ },
+ {
+  "id": "0x34CB12",
+  "clase": "dialogo",
+  "en": "Okay this has gone on long enough."
+ },
+ {
+  "id": "0x34CB35",
+  "clase": "dialogo",
+  "en": "LUIGI! Come with us! We’re getting\\nPOWER STARS!"
+ },
+ {
+  "id": "0x34CB65",
+  "clase": "dialogo",
+  "en": "O-okay then."
+ },
+ {
+  "id": "0x34CB72",
+  "clase": "dialogo",
+  "en": "Hey! Don’t leave without me!"
+ },
+ {
+  "id": "0x34CB8F",
+  "clase": "dialogo",
+  "en": "I better not leave without MARIO."
+ },
+ {
+  "id": "0x34CBB1",
+  "clase": "dialogo",
+  "en": "Detected surf softlock, giving KOOPA\\nSHELL to fix borked savefiles…"
+ },
+ {
+  "id": "0x34CBF5",
+  "clase": "dialogo",
+  "en": "Reload the area to reset any stuck\\nBOULDERS?"
+ },
+ {
+  "id": "0x34CC22",
+  "clase": "dialogo",
+  "en": "Alright! Onwards!"
+ },
+ {
+  "id": "0x34CC34",
+  "clase": "dialogo",
+  "en": "I bet I could push something onto this\\nhole in order to open the way forward\\lfor MARIO!"
+ },
+ {
+  "id": "0x34CC8C",
+  "clase": "dialogo",
+  "en": "GO AHEAD GIVE ME\\nA ROCK"
+ },
+ {
+  "id": "0x34CCA4",
+  "clase": "dialogo",
+  "en": "You check the spot and find a switch."
+ },
+ {
+  "id": "0x34CCCA",
+  "clase": "dialogo",
+  "en": "The switch has been reset."
+ },
+ {
+  "id": "0x34D72A",
+  "clase": "dialogo",
+  "en": "WHOO-HOO!"
+ },
+ {
+  "id": "0x34D734",
+  "clase": "suelto",
+  "en": "DAISY"
+ },
+ {
+  "id": "0x34D73A",
+  "clase": "dialogo",
+  "en": "Back for more, MARIO? Perfect! I’ve\\nbeen itching for another fight ever\\lsince I lost last time!"
+ },
+ {
+  "id": "0x34D79A",
+  "clase": "dialogo",
+  "en": "Why can’t I win against you?! Ugh!"
+ },
+ {
+  "id": "0x34D7BD",
+  "clase": "dialogo",
+  "en": "Argh! You’re really frustrating, you\\nknow that MARIO! Next time, I’m winning\\lfor sure!"
+ },
+ {
+  "id": "0x34D814",
+  "clase": "dialogo",
+  "en": "MARIO! You’re back! LUIGI must have\\nkept his promise and told you I’ve been\\litching for a rematch!\\pMe and my team have come a long ways\\nsince the start of the C.A.P. CHALLENGE,\\land now we’re ready to pulverize you!"
+ },
+ {
+  "id": "0x34D8EB",
+  "clase": "dialogo",
+  "en": "UGH! I’m still no match for you, MARIO.\\nWhich is really frustrating! It feels\\llike I’m never gonna be able to stand up\\lto the CHAMPION, but I suppose rules\\lare rules. Here, I should still give you\\lsomething for beating me."
+ },
+ {
+  "id": "0x34D9CA",
+  "clase": "dialogo",
+  "en": "That item will increase the number of\\nturns something like REFLECT or LIGHT\\lSCREEN are active. It’s not really my\\lstyle, but I thought using it would help\\lbeat you.\\pWhile it definitely didn’t this time, it’ll\\nwork next time! Come back whenever you\\lwant to another rematch!"
+ },
+ {
+  "id": "0x34DADB",
+  "clase": "dialogo",
+  "en": "Do you want to press the switch again?"
+ },
+ {
+  "id": "0x34DB02",
+  "clase": "dialogo",
+  "en": "Better make sure you’re properly\\nprepared."
+ },
+ {
+  "id": "0x34DB2D",
+  "clase": "dialogo",
+  "en": "Better not press this again…"
+ },
+ {
+  "id": "0x34DB4A",
+  "clase": "dialogo",
+  "en": "It’s a switch…press it?"
+ },
+ {
+  "id": "0x34DB62",
+  "clase": "dialogo",
+  "en": "Better not."
+ },
+ {
+  "id": "0x34DB6E",
+  "clase": "dialogo",
+  "en": "Oh yeah, let me hear it!"
+ },
+ {
+  "id": "0x34DB87",
+  "clase": "dialogo",
+  "en": "DAI-SY! DAI-SY! DAI-SY! DAI-SY!"
+ },
+ {
+  "id": "0x34DBA7",
+  "clase": "dialogo",
+  "en": "MARIO! It’s about time you showed up!\\pWelcome aboard the Cloudcutter, my\\nairship and Striker Stadium!\\pWe’re going to have lots of fun fighting\\nfor your POWER STAR!\\pNow then…"
+ },
+ {
+  "id": "0x34DC55",
+  "clase": "dialogo",
+  "en": "Are we ready for a game?!"
+ },
+ {
+  "id": "0x34DC6F",
+  "clase": "dialogo",
+  "en": "GOOOOOOOOOOOOAAAAAAAAAAAL!"
+ },
+ {
+  "id": "0x34DC8A",
+  "clase": "dialogo",
+  "en": "I expected no less from you, MARIO.\\nLet’s hurry up and battle!"
+ },
+ {
+  "id": "0x34DCCD",
+  "clase": "dialogo",
+  "en": "Gah! No! I wanted to win!"
+ },
+ {
+  "id": "0x34DCE7",
+  "clase": "dialogo",
+  "en": "Struggling, are we?"
+ },
+ {
+  "id": "0x34DCFB",
+  "clase": "dialogo",
+  "en": "Seems not!"
+ },
+ {
+  "id": "0x34DD06",
+  "clase": "dialogo",
+  "en": "Did DAISY explain things properly? You\\ngotta hit these switches to clear a\\lpath for the BULLET BILL to score a\\lgoal!\\pYou can do it, MARIO. Pay attention to\\nwhat switches do what!"
+ },
+ {
+  "id": "0x34DDB9",
+  "clase": "dialogo",
+  "en": "Better get a move on, MARIO!"
+ },
+ {
+  "id": "0x34DDD6",
+  "clase": "dialogo",
+  "en": "Speedy!"
+ },
+ {
+  "id": "0x34DDDE",
+  "clase": "dialogo",
+  "en": "If you realllllly feel as if you’ve given\\nit your all, but still can’t score a goal,\\lyou can try talking to DAISY. Don’t\\lexpect her to be too happy about it,\\lthough."
+ },
+ {
+  "id": "0x34DE84",
+  "clase": "dialogo",
+  "en": "I’m wearing pants under my grass skirt\\nin case it flies off in the wind!\\pWhat kind of pants?\\nLaminated denim."
+ },
+ {
+  "id": "0x34DEF2",
+  "clase": "dialogo",
+  "en": "The Lizard Wizard and the Superbug!"
+ },
+ {
+  "id": "0x34DF1C",
+  "clase": "dialogo",
+  "en": "Hey, MARIO! Congrats on putting all the\\npieces of the puzzle together!\\pI’ve had so much fun watching you run\\naround solving everything, but there’s\\lone more challenge for you to overcome.\\pMe!\\pI’ve got a fresh new team I wanna\\nbattle with, so come over to me\\lwhenever you’re ready.\\pIf you win, I have a prize waiting!"
+ },
+ {
+  "id": "0x34E059",
+  "clase": "dialogo",
+  "en": "Daisy loves battling with GROUND-type\\nCAPTURES!\\pI’ve seen people bring nearby FOO to hit\\nit with super effective moves and\\lTOADY to dodge her attacks!"
+ },
+ {
+  "id": "0x34E0F0",
+  "clase": "suelto",
+  "en": "BOWSER"
+ },
+ {
+  "id": "0x34E0F7",
+  "clase": "dialogo",
+  "en": "WHAT HAPPENED TO MY BEAUTIFUL\\nAIRSHIP?!"
+ },
+ {
+  "id": "0x34E11F",
+  "clase": "dialogo",
+  "en": "First of all, orange, yellow, and green is\\nNOT INTIMIDATING!"
+ },
+ {
+  "id": "0x34E15C",
+  "clase": "dialogo",
+  "en": "Secondly, how can a propeller moving\\nthat slow get ANY LIFT?!"
+ },
+ {
+  "id": "0x34E19A",
+  "clase": "dialogo",
+  "en": "And worst of all, I DON’T SEE MY AWESOME\\nFACE ANYWHERE ANYMORE!"
+ },
+ {
+  "id": "0x34E1DA",
+  "clase": "dialogo",
+  "en": "MARIO! I’m not surprised my cronies\\ncouldn’t hold you back!\\pYou better be prepared, because KAMEK\\nand I have been talking about\\lSTRATEGY!\\pTHIS POWER STAR IS MINE!"
+ },
+ {
+  "id": "0x34E27D",
+  "clase": "dialogo",
+  "en": "NO! I WAS DISTRACTED BY INTERIOR\\nDESIGN!"
+ },
+ {
+  "id": "0x34E2A6",
+  "clase": "dialogo",
+  "en": "YOU KNOW WHAT?! WHATEVER! That was\\njust a taste of my true power!\\pYou can have that POWER STAR, it\\ndoesn’t matter to me!\\pI’m going straight to the next one!"
+ },
+ {
+  "id": "0x34E349",
+  "clase": "dialogo",
+  "en": "Your highness, I have properly scouted\\nthe ship, this POWER STAR will be-"
+ },
+ {
+  "id": "0x34E393",
+  "clase": "dialogo",
+  "en": "GAH! MARIO! What are you doing here?"
+ },
+ {
+  "id": "0x34E3B8",
+  "clase": "dialogo",
+  "en": "Ah, I see my liege has made an\\nexpedited-but-tactical RETREAT!"
+ },
+ {
+  "id": "0x34E3F7",
+  "clase": "dialogo",
+  "en": "WAIT FOR ME!"
+ },
+ {
+  "id": "0x34E404",
+  "clase": "dialogo",
+  "en": "Oh yeah! It’s DAISY time!"
+ },
+ {
+  "id": "0x34E41E",
+  "clase": "dialogo",
+  "en": "NOOO! GRRR!"
+ },
+ {
+  "id": "0x34E42A",
+  "clase": "dialogo",
+  "en": "GAME! SET! MATCH! And our winner is…"
+ },
+ {
+  "id": "0x34E44F",
+  "clase": "dialogo",
+  "en": "MA-RI-O! MA-RI-O! MA-RI-O!"
+ },
+ {
+  "id": "0x34E46A",
+  "clase": "dialogo",
+  "en": "And I believe this trophy goes to you!"
+ },
+ {
+  "id": "0x34E491",
+  "clase": "dialogo",
+  "en": "MARIO received the CLOUD KINGDOM\\nPOWER STAR!"
+ },
+ {
+  "id": "0x34E4BE",
+  "clase": "dialogo",
+  "en": "Your second POWER STAR from yours\\ntruly! I know, bask in its glory.\\pBut not for too long, because I have\\nsomething else to award you."
+ },
+ {
+  "id": "0x34E544",
+  "clase": "dialogo",
+  "en": "Thanks for playing along, MARIO.\\pTell your brother I’ll be waiting for him!"
+ },
+ {
+  "id": "0x34E590",
+  "clase": "dialogo",
+  "en": "What’s that, you need me to go pick up a\\nstuck TOAD in CLOUD CAP? Sure thing!"
+ },
+ {
+  "id": "0x34E5DE",
+  "clase": "dialogo",
+  "en": "What’s wrong, MARIO? Having trouble\\nsolving my puzzle?\\pCome on, you’ve only tried\\n{STR_VAR_1} times! Hurry up and\\llaunch that BULLET BILL into the GOAL!"
+ },
+ {
+  "id": "0x34E66E",
+  "clase": "dialogo",
+  "en": "MARIO! You’ve already tried\\n{STR_VAR_1} times! It’s really\\lstarting to get on my nerves.\\pI reallllly don’t have the patience for\\nthis, are you sure you wanna keep\\lgoing?"
+ },
+ {
+  "id": "0x34E70F",
+  "clase": "dialogo",
+  "en": "Fine! Keep trying, see if I care!"
+ },
+ {
+  "id": "0x34E731",
+  "clase": "dialogo",
+  "en": "What’s that? A TOAD is stuck on a cloud\\nover in CLOUD CAP? Ugh, of course they\\lare.\\pEveryone needs to be more careful\\naround here, us LAKITU can’t save\\leveryone!\\pListen, if you want me to save them,\\nyou’re gonna need to cough up 500\\lCOINS. Deal?"
+ },
+ {
+  "id": "0x34E827",
+  "clase": "dialogo",
+  "en": "Alright, thanks a bunch. I’ll go get them\\nreal quick."
+ },
+ {
+  "id": "0x34E85D",
+  "clase": "dialogo",
+  "en": "Alright, I went ahead and saved that\\nCAPTAIN friend of yours. He said to let\\lyou know that he’s alright, and has\\lsomething he wants to give you.\\pIs that all you need from me? I need to\\nget back to covering DAISY’s part in\\lthe C.A.P. CHALLENGE."
+ },
+ {
+  "id": "0x34E951",
+  "clase": "dialogo",
+  "en": "You don’t have enough COINS!"
+ },
+ {
+  "id": "0x34E96E",
+  "clase": "dialogo",
+  "en": "Then no deal, red guy.\\pIf you’re desperate to get him saved,\\nI’m sure PRINCESS DAISY can lend him a\\lhand after her C.A.P. CHALLENGE.\\lAlthough, I wouldn’t be happy waiting\\lthat long if I were him."
+ },
+ {
+  "id": "0x34EA32",
+  "clase": "dialogo",
+  "en": "Man, PRINCESS DAISY is so cool! Her part\\nin the C.A.P. CHALLENGE is sure to be\\lextreme!"
+ },
+ {
+  "id": "0x34EA8A",
+  "clase": "dialogo",
+  "en": "Are you ready for that battle?"
+ },
+ {
+  "id": "0x34EAA9",
+  "clase": "dialogo",
+  "en": "Alright! Let’s make this\\na FOTTO finish!"
+ },
+ {
+  "id": "0x34EAD2",
+  "clase": "dialogo",
+  "en": "Alright, give me a victory pose!"
+ },
+ {
+  "id": "0x34EAF3",
+  "clase": "dialogo",
+  "en": "Oh my stars, that was intense!\\pI was half-expecting to win that one,\\nbut I don’t think I’ll ever win against\\lyou MARIO!\\pA winner needs their prize, but I’ll need\\nto see TIPTRON first. Come talk to me\\lagain when it’s in your party!"
+ },
+ {
+  "id": "0x34EB38",
+  "clase": "dialogo",
+  "en": "but I don’t think I’ll ever win against\\lyou MARIO!\\pA winner needs their prize, but I’ll need\\nto see TIPTRON first. Come talk to me\\lagain when it’s in your party!"
+ },
+ {
+  "id": "0x34EBDA",
+  "clase": "dialogo",
+  "en": "I’ll be here waiting!"
+ },
+ {
+  "id": "0x34EBF0",
+  "clase": "dialogo",
+  "en": "Come talk to me when you have Tiptron\\nin your Party!"
+ },
+ {
+  "id": "0x34EC25",
+  "clase": "dialogo",
+  "en": "This was a lot of fun to set up! These\\npuzzles and hunts take a long time to\\lset up, so I’m really happy you had fun!\\pI heard that some new Worlds will be\\nopening up for us to travel to in the\\lfuture, so I’m wondering if I should\\lmake more puzzles and challenges for\\lthem. Until then, let me know how I can\\limprove my puzzles, and what I should\\ldo next!"
+ },
+ {
+  "id": "0x34ED87",
+  "clase": "dialogo",
+  "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?"
+ },
+ {
+  "id": "0x34EE67",
+  "clase": "dialogo",
+  "en": "Your photo in CLOUD KINGDOM should be\\nposted now!\\pJust go to my account\\nfottocap.bsky.social!"
+ },
+ {
+  "id": "0x34EEC5",
+  "clase": "dialogo",
+  "en": "Hey, MARIO! It’s me, FOTTO!\\pWant a picture taken for your time in\\nCLOUD KINGDOM?"
+ },
+ {
+  "id": "0x34EF16",
+  "clase": "dialogo",
+  "en": "TIPTRON has been a big help to this\\nscavenger hunt, hasn’t it!\\pHow’s about I give you my TIPTRON as a\\nprize!\\pDo you want it to be SHINY?"
+ },
+ {
+  "id": "0x34EF9F",
+  "clase": "dialogo",
+  "en": "MARIO received TIPTRON!"
+ },
+ {
+  "id": "0x34EFB7",
+  "clase": "dialogo",
+  "en": "TIPTRON was sent to the PC."
+ },
+ {
+  "id": "0x34EFD3",
+  "clase": "dialogo",
+  "en": "The BILL BLASTER is bolted in place. It\\nwon’t budge."
+ },
+ {
+  "id": "0x34F008",
+  "clase": "dialogo",
+  "en": "Listen up, MARIO! Do whatever it takes\\nto get a BULLET BILL into the goal!\\pAnd you better not come complaining to\\nme if you can’t figure it out!"
+ },
+ {
+  "id": "0x34F099",
+  "clase": "dialogo",
+  "en": "HI I AM\\nDAISY !"
+ },
+ {
+  "id": "0x35037E",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD"
+ },
+ {
+  "id": "0x35038B",
+  "clase": "dialogo",
+  "en": "I got beat up pretty badly, better get\\nto safety…"
+ },
+ {
+  "id": "0x3503BD",
+  "clase": "dialogo",
+  "en": "Hey! Just where do you think you’re\\ngoing, huh?\\pAt least try talking to us like a normal\\nperson before just walking past us!"
+ },
+ {
+  "id": "0x35043A",
+  "clase": "dialogo",
+  "en": "It seems they’re too busy arguing to\\nnotice you."
+ },
+ {
+  "id": "0x35046B",
+  "clase": "dialogo",
+  "en": "Looks like PARAPLONK and GOOMP are\\ndistracted.\\pCall MARIO over?"
+ },
+ {
+  "id": "0x3504AB",
+  "clase": "dialogo",
+  "en": "Better make sure you’re prepared."
+ },
+ {
+  "id": "0x3504CD",
+  "clase": "suelto",
+  "en": "PARAPLONK"
+ },
+ {
+  "id": "0x3504D7",
+  "clase": "dialogo",
+  "en": "What? A toad? Do you need something\\nfrom us?"
+ },
+ {
+  "id": "0x350504",
+  "clase": "dialogo",
+  "en": "GOOMP! Lock in! We’re surrounded!"
+ },
+ {
+  "id": "0x350526",
+  "clase": "suelto",
+  "en": "GOOMP"
+ },
+ {
+  "id": "0x35052C",
+  "clase": "dialogo",
+  "en": "GAH! MARIO! How dare you take\\nadvantage of our petty arguments! We’ll\\ltake care of you once and for all now!"
+ },
+ {
+  "id": "0x3505D8",
+  "clase": "suelto",
+  "en": "GOOMP! You weren’t locked in!"
+ },
+ {
+  "id": "0x3505F6",
+  "clase": "dialogo",
+  "en": "MARIO and CAPTAIN TOAD were defeated!\\pHealing party…"
+ },
+ {
+  "id": "0x35062B",
+  "clase": "dialogo",
+  "en": "Better luck next time!"
+ },
+ {
+  "id": "0x350642",
+  "clase": "dialogo",
+  "en": "What’s this, a lonesome TOAD is here all\\nby himself?\\pWell, sorry shorty, I can’t help ya! I’m\\nhaving a very… heated debate with my\\lfriend GOOMP here.\\pAlthough, maybe you could help settle\\nour little debate! Though, I think we’d\\lneed one more person to help us out…"
+ },
+ {
+  "id": "0x35074B",
+  "clase": "dialogo",
+  "en": "Looks like PARAPLONK and GOOMP are\\ndistracted.\\pCall CAPTAIN TOAD over?"
+ },
+ {
+  "id": "0x350792",
+  "clase": "dialogo",
+  "en": "MARIO?! How long have you been\\nstanding there?\\pNo matter, PARAPLONK and I will take\\nyou down together!"
+ },
+ {
+  "id": "0x3507F9",
+  "clase": "dialogo",
+  "en": "PARAPLONK, you dope! We’ve been\\nsurrounded!"
+ },
+ {
+  "id": "0x350825",
+  "clase": "dialogo",
+  "en": "What?! A TOAD? It’s not fair to sneak up\\non us like that! As punishment, we’ll\\ljust have to wipe the floor with you\\ltwo!"
+ },
+ {
+  "id": "0x35089E",
+  "clase": "dialogo",
+  "en": "Not right now! PARAPLONK needs to learn\\nhis lesson, so leave me alone!"
+ },
+ {
+  "id": "0x3508E5",
+  "clase": "suelto",
+  "en": "BOTH"
+ },
+ {
+  "id": "0x3508EA",
+  "clase": "dialogo",
+  "en": "You’ll pay for this!"
+ },
+ {
+  "id": "0x3508FF",
+  "clase": "dialogo",
+  "en": "We did it MARIO! We’re finally reunited!\\nIt was a bit scary, I can’t lie.\\pBut I knew we’d managed to get through\\nit together! Now, onwards to the KONG\\lKAPITAL!"
+ },
+ {
+  "id": "0x35099F",
+  "clase": "dialogo",
+  "en": "HAH! I told you so!"
+ },
+ {
+  "id": "0x3509B3",
+  "clase": "dialogo",
+  "en": "WHAT?!"
+ },
+ {
+  "id": "0x3509C8",
+  "clase": "dialogo",
+  "en": "I told you this would be a waste of time,\\nPARAPLONK!"
+ },
+ {
+  "id": "0x3509FD",
+  "clase": "dialogo",
+  "en": "Whatever! You need to learn your lesson\\nalready!\\pNothing will convince me that GOOMBAs\\nare better than KOOPAs!"
+ },
+ {
+  "id": "0x350A9E",
+  "clase": "dialogo",
+  "en": "You wanna get past us, do ya, MARIO?\\pWell TOO BAD! You can’t fight us without\\na teammate, it’s against the rules!\\pNow SCRAM!"
+ },
+ {
+  "id": "0x350B1B",
+  "clase": "dialogo",
+  "en": "Hey you!"
+ },
+ {
+  "id": "0x350B24",
+  "clase": "dialogo",
+  "en": "I can’t let you pass, LORD BOWSER’s\\norders.\\pAlthough, to be honest, the pay I’ve\\nbeen getting lately hasn’t been that\\lgood.\\pDoesn’t help that the PURPLE COIN\\neconomy recently crashed.\\pTell you what, help reimburse me for my\\nloss, and I’ll let you through!\\pJust need a measly 5,000 COINS!"
+ },
+ {
+  "id": "0x350C44",
+  "clase": "dialogo",
+  "en": "Pleasure doin business with ya! Now to\\nhead on back to MAIN STREET…"
+ },
+ {
+  "id": "0x350C88",
+  "clase": "dialogo",
+  "en": "What?! Neither you NOR your friend have\\nany coins for me? Man, now I just feel\\lbad. I’ll get out of your way."
+ },
+ {
+  "id": "0x350CF6",
+  "clase": "dialogo",
+  "en": "What?! You have NO coins at all? You’re\\nworse off than I am…"
+ },
+ {
+  "id": "0x350D33",
+  "clase": "dialogo",
+  "en": "Sorry then, ya gotta turn back."
+ },
+ {
+  "id": "0x350D53",
+  "clase": "dialogo",
+  "en": "There’s no more need for this blaster."
+ },
+ {
+  "id": "0x350D7A",
+  "clase": "dialogo",
+  "en": "Probably shouldn’t be standing in front\\nof this."
+ },
+ {
+  "id": "0x350DAB",
+  "clase": "dialogo",
+  "en": "Send something to CAPTAIN TOAD with\\nthe launcher?"
+ },
+ {
+  "id": "0x350DDD",
+  "clase": "dialogo",
+  "en": "Sent CAPTAIN TOAD 5,000 coins!"
+ },
+ {
+  "id": "0x350DFC",
+  "clase": "dialogo",
+  "en": "You don’t have enough money!"
+ },
+ {
+  "id": "0x350E19",
+  "clase": "dialogo",
+  "en": "You’ve already sent CAPTAIN TOAD\\nmoney!"
+ },
+ {
+  "id": "0x350E41",
+  "clase": "dialogo",
+  "en": "Sent a 1-UP MUSHROOM to fully heal\\nCAPTAIN TOAD’s PARTY!"
+ },
+ {
+  "id": "0x350E7A",
+  "clase": "dialogo",
+  "en": "Sent CAPTAIN TOAD 1 EXPLORER CAP!"
+ },
+ {
+  "id": "0x350E9C",
+  "clase": "dialogo",
+  "en": "Sent CAPTAIN TOAD 10 EXPLORER CAPs!"
+ },
+ {
+  "id": "0x350EC0",
+  "clase": "dialogo",
+  "en": "Sent CAPTAIN TOAD a 1-UP MUSHROOM!"
+ },
+ {
+  "id": "0x350EE3",
+  "clase": "dialogo",
+  "en": "Caught it!\\nThanks MARIO!"
+ },
+ {
+  "id": "0x350EFC",
+  "clase": "dialogo",
+  "en": "…but you don’t have that item."
+ },
+ {
+  "id": "0x350F1B",
+  "clase": "dialogo",
+  "en": "This blaster is empty. It can be loaded\\nwith something to shoot, though."
+ },
+ {
+  "id": "0x350F64",
+  "clase": "dialogo",
+  "en": "Loaded the boulder into the blaster!"
+ },
+ {
+  "id": "0x350F92",
+  "clase": "dialogo",
+  "en": "{FONT 00}yawn…{FONT 01} Sure is boring here."
+ },
+ {
+  "id": "0x350FB3",
+  "clase": "suelto",
+  "en": "MINION 2"
+ },
+ {
+  "id": "0x350FBC",
+  "clase": "dialogo",
+  "en": "Yeah, but we gotta put up with it. LORD\\nBOWSER’s orders and all."
+ },
+ {
+  "id": "0x350FFD",
+  "clase": "dialogo",
+  "en": "Do you hear something?"
+ },
+ {
+  "id": "0x351014",
+  "clase": "dialogo",
+  "en": "I think it’s coming from above us…"
+ },
+ {
+  "id": "0x351037",
+  "clase": "dialogo",
+  "en": "AAAAAAAAAAAAAAAAHHHHH!"
+ },
+ {
+  "id": "0x35104E",
+  "clase": "dialogo",
+  "en": "LORD BOWSER knew you’d be following us,\\nso he told us to stay put and stop you!"
+ },
+ {
+  "id": "0x35109E",
+  "clase": "dialogo",
+  "en": "Come on, MARIO, we can beat them in a\\nbattle."
+ },
+ {
+  "id": "0x3510CC",
+  "clase": "dialogo",
+  "en": "Yeah, and?"
+ },
+ {
+  "id": "0x3510D7",
+  "clase": "dialogo",
+  "en": "What are you doing?! You’re supposed to\\naccept our challenge!\\pThat’s a part of the rules!"
+ },
+ {
+  "id": "0x351131",
+  "clase": "dialogo",
+  "en": "Who told you that we follow the rules?"
+ },
+ {
+  "id": "0x351158",
+  "clase": "dialogo",
+  "en": "MARIOOOOOOOOOooooooo!"
+ },
+ {
+  "id": "0x35116E",
+  "clase": "dialogo",
+  "en": "Now, then…\\pHow’s about we fight fairly?"
+ },
+ {
+  "id": "0x351196",
+  "clase": "suelto",
+  "en": "Our master plan!"
+ },
+ {
+  "id": "0x3511AF",
+  "clase": "dialogo",
+  "en": "Kekekeke! MARIO isn’t so tough, after\\nall! Now then, let’s make our getaway!"
+ },
+ {
+  "id": "0x3511FE",
+  "clase": "dialogo",
+  "en": "RUN AWAYYYYYY!"
+ },
+ {
+  "id": "0x35120D",
+  "clase": "dialogo",
+  "en": "Owowowowow…"
+ },
+ {
+  "id": "0x351219",
+  "clase": "dialogo",
+  "en": "Looks like I’ve been separated from\\nMARIO. I better make it back to him as\\lsoon as possible!"
+ },
+ {
+  "id": "0x351276",
+  "clase": "dialogo",
+  "en": "It’s a statue of DONKEY KONG.\\nLooks almost lifelike…"
+ },
+ {
+  "id": "0x3512AB",
+  "clase": "dialogo",
+  "en": "Hey! Don’t leave without me!"
+ },
+ {
+  "id": "0x3512C8",
+  "clase": "dialogo",
+  "en": "I better not leave without MARIO."
+ },
+ {
+  "id": "0x3512EA",
+  "clase": "dialogo",
+  "en": "Ooo aa! Eeeee!\\p(Hey you! Let’s have a battle!)"
+ },
+ {
+  "id": "0x351319",
+  "clase": "dialogo",
+  "en": "Oooo… eee ao!\\p(Too strong… Nicely done!)"
+ },
+ {
+  "id": "0x351342",
+  "clase": "dialogo",
+  "en": "Eee eee eeeee!\\p(You’re way too strong!)"
+ },
+ {
+  "id": "0x351371",
+  "clase": "dialogo",
+  "en": "Kekekeke… You wanna take this ladder,\\ndo ya? Well you’ll have to get past me\\lfirst!\\pAnd let me warn you, I fight in a very\\ntricky way!"
+ },
+ {
+  "id": "0x3513F8",
+  "clase": "dialogo",
+  "en": "Kekekeke! You asked for it!"
+ },
+ {
+  "id": "0x351414",
+  "clase": "dialogo",
+  "en": "KAMEK… I’ve failed!"
+ },
+ {
+  "id": "0x351428",
+  "clase": "dialogo",
+  "en": "Kekeke? You don’t even have two\\nCAPTURES? Then get out of my sight!"
+ },
+ {
+  "id": "0x35146C",
+  "clase": "dialogo",
+  "en": "Kekeke! Then get out of here already!"
+ },
+ {
+  "id": "0x351492",
+  "clase": "dialogo",
+  "en": "Kekekekeke?!\\pI gotta get out of here!"
+ },
+ {
+  "id": "0x3514B8",
+  "clase": "dialogo",
+  "en": "STOP! This is MY item! YOU will not lay\\nyour grubby hands on it!"
+ },
+ {
+  "id": "0x3514F9",
+  "clase": "dialogo",
+  "en": "…To the victor go the spoils."
+ },
+ {
+  "id": "0x351517",
+  "clase": "dialogo",
+  "en": "Return when you have two combatants…"
+ },
+ {
+  "id": "0x35153C",
+  "clase": "dialogo",
+  "en": "…To the victor go the spoils. Use it\\nwisely."
+ },
+ {
+  "id": "0x351569",
+  "clase": "dialogo",
+  "en": "It’s important to make sure you have a\\nlarge enough party when tackling the\\lJUNGLE KINGDOM!\\pYou don’t wanna get caught off guard\\nby the KONG’s WILD BATTLES, so make\\lsure you have enough party members!"
+ },
+ {
+  "id": "0x351632",
+  "clase": "dialogo",
+  "en": "Heh! These WILD BATTLES are a cinch for\\nme and my strategy!"
+ },
+ {
+  "id": "0x35166E",
+  "clase": "dialogo",
+  "en": "My SANDSTORM!"
+ },
+ {
+  "id": "0x35167C",
+  "clase": "dialogo",
+  "en": "If you managed to take out my\\nSANDSTORM strategy, you should be fine\\lin this world.\\pWILD BATTLES really are something, huh?"
+ },
+ {
+  "id": "0x3516F8",
+  "clase": "dialogo",
+  "en": "BOO! Gotcha!"
+ },
+ {
+  "id": "0x351705",
+  "clase": "dialogo",
+  "en": "My surprise attack wasn’t enough?!"
+ },
+ {
+  "id": "0x351728",
+  "clase": "dialogo",
+  "en": "That’ll teach me to wait in the grass\\nfor heroes…"
+ },
+ {
+  "id": "0x35175A",
+  "clase": "dialogo",
+  "en": "Check out all the rare creatures I’ve\\nfound out here!"
+ },
+ {
+  "id": "0x351790",
+  "clase": "dialogo",
+  "en": "I hope catching these and doing battle\\nwith them doesn’t violate any\\lprotection laws…"
+ },
+ {
+  "id": "0x3517E6",
+  "clase": "dialogo",
+  "en": "I’m sure I’ll be fine. Right?"
+ },
+ {
+  "id": "0x351804",
+  "clase": "dialogo",
+  "en": "Hey! Stop in the name of LORD BOWSER!"
+ },
+ {
+  "id": "0x35182A",
+  "clase": "dialogo",
+  "en": "Guh…"
+ },
+ {
+  "id": "0x35182F",
+  "clase": "dialogo",
+  "en": "Oh well. What LORD BOWSER doesn’t know\\ndoesn’t hurt him."
+ },
+ {
+  "id": "0x351868",
+  "clase": "dialogo",
+  "en": "Ahhh… There’s something nice about\\nfishing in these waters, despite their\\lharshness."
+ },
+ {
+  "id": "0x3518BD",
+  "clase": "dialogo",
+  "en": "MARIO?! You’re already here?"
+ },
+ {
+  "id": "0x3518DA",
+  "clase": "dialogo",
+  "en": "No way I could defeat MARIO…"
+ },
+ {
+  "id": "0x3518F7",
+  "clase": "dialogo",
+  "en": "{FONT 00}grumble grumble…{FONT 01}\\pHonestly, how does LORD BOWSER expect\\nus grunts to be able to defeat MARIO?"
+ },
+ {
+  "id": "0x35195A",
+  "clase": "dialogo",
+  "en": "What’s that, a TOAD? Oh man, this is\\ngonna be a cinch!"
+ },
+ {
+  "id": "0x351991",
+  "clase": "dialogo",
+  "en": "Defeated by a Toad…"
+ },
+ {
+  "id": "0x3519A5",
+  "clase": "dialogo",
+  "en": "No way… I lost to a TOAD?!"
+ },
+ {
+  "id": "0x3519C0",
+  "clase": "dialogo",
+  "en": "Well that was weird. Was that your TOAD\\nfriend that just got shot out of the\\lcannon?\\pIf you’d like, I think I have some advice\\non how you can help him out."
+ },
+ {
+  "id": "0x351A5C",
+  "clase": "dialogo",
+  "en": "You can load this BLASTER up with\\nwhatever you want! Be it supplies or\\leven coins! You should give it a shot to\\lhelp your friend out."
+ },
+ {
+  "id": "0x351AE2",
+  "clase": "dialogo",
+  "en": "Yeah, you probably already know\\nanyways."
+ },
+ {
+  "id": "0x351B0B",
+  "clase": "dialogo",
+  "en": "Aeee! Ooo aaa!"
+ },
+ {
+  "id": "0x351B1A",
+  "clase": "dialogo",
+  "en": "Panic! Everybody panic!"
+ },
+ {
+  "id": "0x351B32",
+  "clase": "dialogo",
+  "en": "Aeee! Ooo aaa!\\p(Panic! Everybody panic!)"
+ },
+ {
+  "id": "0x351B5B",
+  "clase": "dialogo",
+  "en": "5-2 is supposed to be a place of\\nhistory! Nature! I swear, we can’t have\\lnice things with the KOOPA TROOP\\laround."
+ },
+ {
+  "id": "0x351BCD",
+  "clase": "dialogo",
+  "en": "There’s a note in the tree that wasn’t\\nthere before!\\p“A capture from my favorite places.”"
+ },
+ {
+  "id": "0x351C27",
+  "clase": "dialogo",
+  "en": "The switch has been reset."
+ },
+ {
+  "id": "0x352704",
+  "clase": "dialogo",
+  "en": "The rules don’t say I’m not\\nallowed to help!\\p{COLOR 04}{CLEAR_TO 50}FIRE!!!"
+ },
+ {
+  "id": "0x35273F",
+  "clase": "dialogo",
+  "en": "There we go! That wasn’t too\\nhard. Now let’s battle!"
+ },
+ {
+  "id": "0x352984",
+  "clase": "dialogo",
+  "en": "How’d I end up here?\\pLast thing I remember was passing\\naround the LAX INCENSE with my bros."
+ },
+ {
+  "id": "0x3529E0",
+  "clase": "dialogo",
+  "en": "Ooo… aa ee? Oooaee."
+ },
+ {
+  "id": "0x3529F4",
+  "clase": "dialogo",
+  "en": "A visitor? And you have the POWER\\nGLOVES! Then you’ve earned our people’s\\lapproval. Feel free to enter the NATURE\\lRESERVE as you wish."
+ },
+ {
+  "id": "0x352A7B",
+  "clase": "dialogo",
+  "en": "A visitor? Sorry, but I can’t let into\\nthe NATURE RESERVE.\\pCome back once you’ve gotten the POWER\\nSTAR of the JUNGLE KINGDOM."
+ },
+ {
+  "id": "0x352AF9",
+  "clase": "dialogo",
+  "en": "Thanks a bunch! This GUSHEN will help me\\ncross the ocean without having to wait\\lfor my friend’s boat to come back!"
+ },
+ {
+  "id": "0x352B6C",
+  "clase": "dialogo",
+  "en": "Hey there! Didn’t expect anyone else to\\nmake it all the way out to the NATURE\\lRESERVE.\\pDid you come searching for PYORO? I\\nmanaged to catch myself one, look!"
+ },
+ {
+  "id": "0x352D15",
+  "clase": "dialogo",
+  "en": "That’s alright! I get it, it can be hard\\nto part with a member of your team like\\lthat."
+ },
+ {
+  "id": "0x352D6C",
+  "clase": "dialogo",
+  "en": "Changed your mind? That’s alright! I’ll\\nbe here if you decide otherwise."
+ },
+ {
+  "id": "0x35346F",
+  "clase": "dialogo",
+  "en": "Sure thing!"
+ },
+ {
+  "id": "0x35347B",
+  "clase": "dialogo",
+  "en": "Not now! Ask me to ’GO SOLO’!"
+ },
+ {
+  "id": "0x35349B",
+  "clase": "suelto",
+  "en": "asdf"
+ },
+ {
+  "id": "0x3534A4",
+  "clase": "dialogo",
+  "en": "This is a test message."
+ },
+ {
+  "id": "0x3534C3",
+  "clase": "dialogo",
+  "en": "You managed to get Captain Toad out of\\nWorld 5?!?!?\\pPlease report this bug to the Too Many\\nProductions discord server with steps\\lon how you accomplished it.\\pWarping you back 5-1…"
+ },
+ {
+  "id": "0x353576",
+  "clase": "dialogo",
+  "en": "What is it, MARIO? You wanna take a look\\nat my trusty HAMMER BRO companion?"
+ },
+ {
+  "id": "0x3535C2",
+  "clase": "dialogo",
+  "en": "MARIO! Select the GO SOLO option!"
+ },
+ {
+  "id": "0x3535E4",
+  "clase": "dialogo",
+  "en": "MARIO! Press the R button to swap with\\nme!"
+ },
+ {
+  "id": "0x35360F",
+  "clase": "dialogo",
+  "en": "Alright, MARIO. We’re gonna need to make\\nuse of our different skills to make it\\lthrough to the JUNGLE VILLAGE!"
+ },
+ {
+  "id": "0x35367E",
+  "clase": "dialogo",
+  "en": "MARIO! You’re back! Let’s pick up where\\nwe left off."
+ },
+ {
+  "id": "0x3536B3",
+  "clase": "dialogo",
+  "en": "That was super! There shouldn’t be\\nanything left in our way to the JUNGLE\\lVILLAGE."
+ },
+ {
+  "id": "0x353706",
+  "clase": "dialogo",
+  "en": "Hey MARIO! We should probably get a\\nmove on if we wanna make it to the\\lJUNGLE VILLAGE soon."
+ },
+ {
+  "id": "0x353762",
+  "clase": "dialogo",
+  "en": "I’ve got a bad feeling about this. Let’s\\ngo chase after LUIGI and the KOOPA\\lTROOP!"
+ },
+ {
+  "id": "0x3537B5",
+  "clase": "dialogo",
+  "en": "This shouldn’t happen. Teleporting\\nCAPTAIN TOAD back to his intended\\llocation…"
+ },
+ {
+  "id": "0x353804",
+  "clase": "dialogo",
+  "en": "Boy am I glad to see you, MARIO! Let’s\\npress on to the KONG KAPITAL!"
+ },
+ {
+  "id": "0x353849",
+  "clase": "dialogo",
+  "en": "Come on, MARIO! We gotta stop BOWSER\\nfrom stealing the GOLDEN BANANA!"
+ },
+ {
+  "id": "0x35388F",
+  "clase": "dialogo",
+  "en": "Hey MARIO, have you been to the JUNGLE\\nVILLAGE before? There aren’t many\\lpeople here, but it’s nice nonetheless."
+ },
+ {
+  "id": "0x353900",
+  "clase": "dialogo",
+  "en": "Wow, the JUNGLE KINGDOM’s SAFARI ZONE\\nis huge! We’re gonna have to work hard\\lif we wanna stop BOWSER!"
+ },
+ {
+  "id": "0x353966",
+  "clase": "dialogo",
+  "en": "The KONG KAPITAL sure is nice this time\\nof year. Nice in the sense that we can\\lactually walk around without getting\\lrun over by a go-kart!"
+ },
+ {
+  "id": "0x3539F1",
+  "clase": "dialogo",
+  "en": "What are we waiting for, MARIO? We\\ngotta chase after BOWSER to the\\lSAFARI ZONE!"
+ },
+ {
+  "id": "0x354143",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD"
+ },
+ {
+  "id": "0x354150",
+  "clase": "dialogo",
+  "en": "I probably shouldn’t go in here without\\nMARIO."
+ },
+ {
+  "id": "0x35417F",
+  "clase": "dialogo",
+  "en": "Oooo… aaa eeee!"
+ },
+ {
+  "id": "0x35418F",
+  "clase": "dialogo",
+  "en": "Hmmm… I bet that KOOPA TROOP is up to\\nno good!"
+ },
+ {
+  "id": "0x3541BE",
+  "clase": "dialogo",
+  "en": "Oooo… aaa eeee!\\p(Hmmm… I bet that KOOPA TROOP is up to\\nno good!)"
+ },
+ {
+  "id": "0x3541FF",
+  "clase": "dialogo",
+  "en": "Eeeeeee!!! Ooo aaa!"
+ },
+ {
+  "id": "0x354213",
+  "clase": "dialogo",
+  "en": "Hmph! I didn’t really trust those\\nKOOPAs that were here earlier!"
+ },
+ {
+  "id": "0x354254",
+  "clase": "dialogo",
+  "en": "Eeeeeee!!! Ooo aaa!\\p(Hmph! I didn’t really trust those\\nKOOPAs that were here earlier!)"
+ },
+ {
+  "id": "0x3542AB",
+  "clase": "dialogo",
+  "en": "Cookies aren’t the best thing to eat,\\nbut YOSHI COOKIES provide all the\\lessential nutrients for a growing body!\\lBut only for YOSHIs. You can still eat\\lthem to heal status ailments."
+ },
+ {
+  "id": "0x354360",
+  "clase": "dialogo",
+  "en": "YOSHI!"
+ },
+ {
+  "id": "0x354367",
+  "clase": "dialogo",
+  "en": "Hey! Don’t leave without me!"
+ },
+ {
+  "id": "0x354384",
+  "clase": "dialogo",
+  "en": "I better not leave without MARIO."
+ },
+ {
+  "id": "0x3543A6",
+  "clase": "dialogo",
+  "en": "What’s going on?"
+ },
+ {
+  "id": "0x3543B7",
+  "clase": "suelto",
+  "en": "LUIGI"
+ },
+ {
+  "id": "0x3543BD",
+  "clase": "dialogo",
+  "en": "BOWSER, I’m shocked you’ve gotten 4\\nPOWER STARS without knowing how to\\lproperly utilize items!"
+ }
+]

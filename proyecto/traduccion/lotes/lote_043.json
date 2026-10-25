@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x8071A5",
+  "clase": "tabla",
+  "en": "A disc with Dragon\\ntype data. It swaps\\nSilvally’s type.",
+  "es": ""
+ },
+ {
+  "id": "0x8071DD",
+  "clase": "tabla",
+  "en": "A disc with Dark\\ntype data. It swaps\\nSilvally’s type.",
+  "es": ""
+ },
+ {
+  "id": "0x807213",
+  "clase": "tabla",
+  "en": "A disc with Steel\\ntype data. It swaps\\nSilvally’s type.",
+  "es": ""
+ },
+ {
+  "id": "0x80724A",
+  "clase": "tabla",
+  "en": "A disc with Fairy\\ntype data. It swaps\\nSilvally’s type.",
+  "es": ""
+ },
+ {
+  "id": "0x807281",
+  "clase": "tabla",
+  "en": "A rusty sword. A\\nhero used it to\\nhalt a disaster.",
+  "es": ""
+ },
+ {
+  "id": "0x8072B3",
+  "clase": "tabla",
+  "en": "A rusty shield. A\\nhero used it to\\nhalt a disaster.",
+  "es": ""
+ },
+ {
+  "id": "0x8072E6",
+  "clase": "tabla",
+  "en": "A red, glowing orb\\nsaid to contain an\\nancient power.",
+  "es": ""
+ },
+ {
+  "id": "0x80731B",
+  "clase": "tabla",
+  "en": "A blue, glowing orb\\nsaid to contain an\\nancient power.",
+  "es": ""
+ },
+ {
+  "id": "0x807351",
+  "clase": "tabla",
+  "en": "This stone enables\\nVenusaur to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807387",
+  "clase": "tabla",
+  "en": "This stone enables\\nCharizard to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8073BE",
+  "clase": "tabla",
+  "en": "This stone enables\\nBlastoise to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8073F5",
+  "clase": "tabla",
+  "en": "This stone enables\\nBeedrill to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x80742B",
+  "clase": "tabla",
+  "en": "This stone enables\\nPidgeot to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807460",
+  "clase": "tabla",
+  "en": "This stone enables\\nAlakazam to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807496",
+  "clase": "tabla",
+  "en": "This stone enables\\nSlowbro to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8074CB",
+  "clase": "tabla",
+  "en": "This stone enables\\nGengar to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8074FF",
+  "clase": "tabla",
+  "en": "This stone enables\\nKangaskhan to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807537",
+  "clase": "tabla",
+  "en": "This stone enables\\nPinsir to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x80756B",
+  "clase": "tabla",
+  "en": "This stone enables\\nGyarados to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8075A1",
+  "clase": "tabla",
+  "en": "This stone enables\\nAerodactyl to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8075D9",
+  "clase": "tabla",
+  "en": "This stone enables\\nMewtwo to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x80760D",
+  "clase": "tabla",
+  "en": "This stone enables\\nAmpharos to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807643",
+  "clase": "tabla",
+  "en": "This stone enables\\nSteelix to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807678",
+  "clase": "tabla",
+  "en": "This stone enables\\nScizor to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8076AC",
+  "clase": "tabla",
+  "en": "This stone enables\\nHeracross to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8076E3",
+  "clase": "tabla",
+  "en": "This stone enables\\nHoundoom to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807719",
+  "clase": "tabla",
+  "en": "This stone enables\\nTyranitar to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807750",
+  "clase": "tabla",
+  "en": "This stone enables\\nSceptile to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807786",
+  "clase": "tabla",
+  "en": "This stone enables\\nBlaziken to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8077BC",
+  "clase": "tabla",
+  "en": "This stone enables\\nSwampert to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8077F2",
+  "clase": "tabla",
+  "en": "This stone enables\\nGardevoir to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807829",
+  "clase": "tabla",
+  "en": "This stone enables\\nSableye to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x80785E",
+  "clase": "tabla",
+  "en": "This stone enables\\nMawile to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807892",
+  "clase": "tabla",
+  "en": "This stone enables\\nAggron to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8078C6",
+  "clase": "tabla",
+  "en": "This stone enables\\nMedicham to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8078FC",
+  "clase": "tabla",
+  "en": "This stone enables\\nManectric to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807933",
+  "clase": "tabla",
+  "en": "This stone enables\\nSharpedo to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807969",
+  "clase": "tabla",
+  "en": "This stone enables\\nCamerupt to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x80799F",
+  "clase": "tabla",
+  "en": "This stone enables\\nAltaria to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8079D4",
+  "clase": "tabla",
+  "en": "This stone enables\\nBanette to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807A09",
+  "clase": "tabla",
+  "en": "This stone enables\\nAbsol to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807A3C",
+  "clase": "tabla",
+  "en": "This stone enables\\nGlalie to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807A70",
+  "clase": "tabla",
+  "en": "This stone enables\\nSalamence to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807AA7",
+  "clase": "tabla",
+  "en": "This stone enables\\nMetagross to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807ADE",
+  "clase": "tabla",
+  "en": "This stone enables\\nLatias to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807B12",
+  "clase": "tabla",
+  "en": "This stone enables\\nLatios to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807B46",
+  "clase": "tabla",
+  "en": "This stone enables\\nLopunny to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807B7B",
+  "clase": "tabla",
+  "en": "This stone enables\\nGarchomp to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807BB1",
+  "clase": "tabla",
+  "en": "This stone enables\\nLucario to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807BE6",
+  "clase": "tabla",
+  "en": "This stone enables\\nAbomasnow to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807C1D",
+  "clase": "tabla",
+  "en": "This stone enables\\nGallade to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807C52",
+  "clase": "tabla",
+  "en": "This stone enables\\nAudino to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807C86",
+  "clase": "tabla",
+  "en": "This stone enables\\nDiancie to Mega\\nEvolve in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x807CBB",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Normal\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807CE5",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Fire\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807D0D",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Water\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807D36",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Electric\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807D62",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Grass\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807D8B",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Ice\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807DB2",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Fighting\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807DDE",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Poison\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807E08",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Ground\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807E32",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Flying\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807E5C",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Psychic\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807E87",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Bug\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807EAE",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Rock\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807ED6",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Ghost\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807EFF",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Dragon\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807F29",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Dark\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807F51",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Steel\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807F7A",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Fairy\\nType moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807FA3",
+  "clase": "tabla",
+  "en": "Upgrade Normal-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807FCC",
+  "clase": "tabla",
+  "en": "Upgrade Fire-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x807FF3",
+  "clase": "tabla",
+  "en": "Upgrade Water-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x80801B",
+  "clase": "tabla",
+  "en": "Upgrade Electric-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808046",
+  "clase": "tabla",
+  "en": "Upgrade Grass-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x80806E",
+  "clase": "tabla",
+  "en": "Upgrade Ice-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808094",
+  "clase": "tabla",
+  "en": "Upgrade Fighting-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x8080BF",
+  "clase": "tabla",
+  "en": "Upgrade Poison-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x8080E8",
+  "clase": "tabla",
+  "en": "Upgrade Ground-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808111",
+  "clase": "tabla",
+  "en": "Upgrade Flying-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x80813A",
+  "clase": "tabla",
+  "en": "Upgrade Psychic-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808164",
+  "clase": "tabla",
+  "en": "Upgrade Bug-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x80818A",
+  "clase": "tabla",
+  "en": "Upgrade Rock-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x8081B1",
+  "clase": "tabla",
+  "en": "Upgrade Ghost-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x8081D9",
+  "clase": "tabla",
+  "en": "Upgrade Dragon-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808202",
+  "clase": "tabla",
+  "en": "Upgrade Dark-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808229",
+  "clase": "tabla",
+  "en": "Upgrade Steel-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808251",
+  "clase": "tabla",
+  "en": "Upgrade Fairy-\\ntype moves into\\nZ-Moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808279",
+  "clase": "tabla",
+  "en": "Upgrade Pikachu’s\\nVolt Tackle\\ninto a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x8082A6",
+  "clase": "tabla",
+  "en": "Upgrade Eevee’s\\nLast Resort\\ninto a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x8082D1",
+  "clase": "tabla",
+  "en": "Upgrade Snorlax’s\\nGiga Impact\\ninto a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x8082FE",
+  "clase": "tabla",
+  "en": "Upgrade Mew’s\\nPsychic into\\na Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x808323",
+  "clase": "tabla",
+  "en": "Upgrade Decidu-\\neye’s Spirit Sha-\\nckle into a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x808359",
+  "clase": "tabla",
+  "en": "Upgrade Incine-\\nroar’s Darkest La-\\nriat into a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x808390",
+  "clase": "tabla",
+  "en": "Upgrade Primarina’s\\nSparkling Aria\\ninto a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x8083C2",
+  "clase": "tabla",
+  "en": "Upgrade Lycanroc’s\\nStone Edge\\ninto a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x8083EF",
+  "clase": "tabla",
+  "en": "Upgrade Mimikyu’s\\nPlay Rough\\ninto a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x80841B",
+  "clase": "tabla",
+  "en": "Upgrade Kommo-o’s\\nClanging Scales\\ninto a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x80844C",
+  "clase": "tabla",
+  "en": "Upgrade the tapu’s\\nNature’s Madness\\ninto a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x80847F",
+  "clase": "tabla",
+  "en": "Upgrade Solgaleo’s\\nSunsteel Strike\\ninto a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x8084B1",
+  "clase": "tabla",
+  "en": "Upgrade Lunala’s\\nMoongeist Beam\\ninto a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x8084E0",
+  "clase": "tabla",
+  "en": "Upgrade Marsha-\\ndow’s Spectral Thi-\\nef into a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x808516",
+  "clase": "tabla",
+  "en": "Upgrade Alolan\\nRaichu’s Thunder-\\nbolt into a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x80854B",
+  "clase": "tabla",
+  "en": "Upgrade Pikachu w/\\na cap’s Thunderbolt\\ninto a Z-Move.",
+  "es": ""
+ },
+ {
+  "id": "0x808581",
+  "clase": "tabla",
+  "en": "A crystal to turn\\nfused Necrozma\\ninto a new form.",
+  "es": ""
+ },
+ {
+  "id": "0x8085B3",
+  "clase": "tabla",
+  "en": "A hold item that\\nparalyzes the\\ntarget if flung at.",
+  "es": ""
+ },
+ {
+  "id": "0x8085E6",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Farfetch’d’s\\ncritical-hit ratio.",
+  "es": ""
+ },
+ {
+  "id": "0x80861F",
+  "clase": "tabla",
+  "en": "A hold item that \\nraises Cubone or\\nMarowak’s Attack.",
+  "es": ""
+ },
+ {
+  "id": "0x808654",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Chansey’s\\ncritical-hit rate.",
+  "es": ""
+ },
+ {
+  "id": "0x808689",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises all KOOPA’s\\nDefense.",
+  "es": ""
+ },
+ {
+  "id": "0x8086B6",
+  "clase": "tabla",
+  "en": "An item to be held\\nby GOOMBAs. These\\nboots boost Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8086EE",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the Sp. Def\\nof Clamperl.",
+  "es": ""
+ },
+ {
+  "id": "0x80871F",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the Sp. Atk\\nof Clamperl.",
+  "es": ""
+ },
+ {
+  "id": "0x808750",
+  "clase": "tabla",
+  "en": "Powers up Latios’ &\\nLatias’ Psychic and\\nDragon-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x80878B",
+  "clase": "tabla",
+  "en": "Boosts the power of\\nDialga’s Dragon and\\nSteel-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x8087C5",
+  "clase": "tabla",
+  "en": "Boosts the power of\\nPalkia’s Dragon and\\nWater-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x8087FF",
+  "clase": "tabla",
+  "en": "Powers up Giratina’s\\nDragon and Ghost-\\ntype moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808832",
+  "clase": "tabla",
+  "en": "A hold item that\\nslightly boosts\\nWater-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808865",
+  "clase": "tabla",
+  "en": "A hold item that\\nslightly lowers the\\nfoe’s accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x80889A",
+  "clase": "tabla",
+  "en": "A hold item that\\nboosts Psychic-\\ntype moves.",
+  "es": ""
+ },
+ {
+  "id": "0x8088C7",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nRock-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x8088FD",
+  "clase": "tabla",
+  "en": "A held item that\\nmakes the holder\\nmove slower.",
+  "es": ""
+ },
+ {
+  "id": "0x80892C",
+  "clase": "tabla",
+  "en": "A hold item that\\nslightly boosts\\nWater-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x80895F",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nGrass-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808996",
+  "clase": "tabla",
+  "en": "Doubles money in\\nbattle if the\\nholder takes part.",
+  "es": ""
+ },
+ {
+  "id": "0x8089C8",
+  "clase": "tabla",
+  "en": "A hold item that\\nhelps repel wild\\nCAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x8089F4",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Cool in\\nContests.",
+  "es": ""
+ },
+ {
+  "id": "0x808A1E",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Beauty in\\nContests.",
+  "es": ""
+ },
+ {
+  "id": "0x808A4A",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Cute in\\nContests.",
+  "es": ""
+ },
+ {
+  "id": "0x808A74",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Smart in\\nContests.",
+  "es": ""
+ },
+ {
+  "id": "0x808A9F",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Tough in\\nContests.",
+  "es": ""
+ },
+ {
+  "id": "0x808ACA",
+  "clase": "tabla",
+  "en": "A hold item that\\npromotes growth,\\nbut reduces Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x808AFF",
+  "clase": "tabla",
+  "en": "A hold item that\\npromotes HP gain,\\nbut reduces Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x808B35",
+  "clase": "tabla",
+  "en": "A hold item that\\npromotes Atk gain,\\nbut reduces Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x808B6C",
+  "clase": "tabla",
+  "en": "A hold item that\\npromotes Def gain,\\nbut reduces Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x808BA3",
+  "clase": "tabla",
+  "en": "Hold item that pro-\\nmotes Sp. Atk gain,\\nbut reduces Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x808BDE",
+  "clase": "tabla",
+  "en": "Hold item that pro-\\nmotes Sp. Def gain,\\nbut reduces Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x808C19",
+  "clase": "tabla",
+  "en": "A hold item that\\npromotes Spd gain,\\nbut reduces Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x808C50",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nNormal-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808C88",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nFire-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808CBE",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nWater-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808CF5",
+  "clase": "tabla",
+  "en": "A hold item that\\nboosts Electric-\\ntype moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808D23",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nGrass-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808D5A",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nIce-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808D8F",
+  "clase": "tabla",
+  "en": "A hold item that\\nboosts Fighting-\\ntype moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808DBD",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nPoison-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808DF5",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nGround-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808E2D",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nFlying-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808E65",
+  "clase": "tabla",
+  "en": "A hold item that\\nboosts Psychic-\\ntype moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808E92",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nBug-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808EC7",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nRock-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808EFD",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nGhost-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808F34",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nDragon-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808F6C",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nDark-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808FA2",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nSteel-type moves.",
+  "es": ""
+ },
+ {
+  "id": "0x808FD9",
+  "clase": "tabla",
+  "en": "Raises a move’s\\npower, but permits\\nonly that move.",
+  "es": ""
+ },
+ {
+  "id": "0x80900C",
+  "clase": "tabla",
+  "en": "Boosts Sp. Atk, but\\nallows the use of\\nonly one move.",
+  "es": ""
+ },
+ {
+  "id": "0x809041",
+  "clase": "tabla",
+  "en": "Boosts Speed, but\\nallows the use of\\nonly one move.",
+  "es": ""
+ },
+ {
+  "id": "0x809074",
+  "clase": "tabla",
+  "en": "A bizarre orb that\\ninflicts a burn on\\nholder in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8090AC",
+  "clase": "tabla",
+  "en": "A bizarre orb that\\nbadly poisons the\\nholder in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8090E3",
+  "clase": "tabla",
+  "en": "Extends the length\\nof Rain Dance if\\nused by the holder.",
+  "es": ""
+ },
+ {
+  "id": "0x80911B",
+  "clase": "tabla",
+  "en": "Extends the length\\nof Sunny Day if\\nused by the holder.",
+  "es": ""
+ },
+ {
+  "id": "0x809152",
+  "clase": "tabla",
+  "en": "Extends the length\\nof Sandstorm if\\nused by the holder.",
+  "es": ""
+ },
+ {
+  "id": "0x809189",
+  "clase": "tabla",
+  "en": "Extends the length\\nof the move Hail\\nused by the holder.",
+  "es": ""
+ },
+ {
+  "id": "0x8091C1",
+  "clase": "tabla",
+  "en": "Boosts Defense on\\nElectric Terrain,\\nbut only one time.",
+  "es": ""
+ },
+ {
+  "id": "0x8091F8",
+  "clase": "tabla",
+  "en": "Boosts Sp. Def. on\\nPsychic Terrain,\\nbut only one time.",
+  "es": ""
+ },
+ {
+  "id": "0x80922F",
+  "clase": "tabla",
+  "en": "Boosts Sp. Def. on\\nMisty Terrain,\\nbut only one time.",
+  "es": ""
+ },
+ {
+  "id": "0x809264",
+  "clase": "tabla",
+  "en": "Boosts Defense on\\nGrassy Terrain,\\nbut only one time.",
+  "es": ""
+ },
+ {
+  "id": "0x809299",
+  "clase": "tabla",
+  "en": "Raises Sp. Atk if\\nthe holder is hit by\\na Water-type move.",
+  "es": ""
+ },
+ {
+  "id": "0x8092D3",
+  "clase": "tabla",
+  "en": "Raises Atk if the\\nholder is hit by an\\nElectric-type move.",
+  "es": ""
+ },
+ {
+  "id": "0x80930D",
+  "clase": "tabla",
+  "en": "Raises Sp. Def if\\nthe holder is hit by\\na Water-type move.",
+  "es": ""
+ },
+ {
+  "id": "0x809347",
+  "clase": "tabla",
+  "en": "Raises Atk if its\\nholder is hit by an\\nIce-type move.",
+  "es": ""
+ },
+ {
+  "id": "0x80937C",
+  "clase": "tabla",
+  "en": "A hold item that\\ncasts a glare to\\nreduce accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x8093AF",
+  "clase": "tabla",
+  "en": "A hold item that\\nrestores any\\nlowered stat.",
+  "es": ""
+ },
+ {
+  "id": "0x8093DB",
+  "clase": "tabla",
+  "en": "This device gives\\nexp. to other\\nparty members.",
+  "es": ""
+ },
+ {
+  "id": "0x80940A",
+  "clase": "tabla",
+  "en": "A hold item that\\noccasionally allows\\nthe first strike.",
+  "es": ""
+ },
+ {
+  "id": "0x809441",
+  "clase": "tabla",
+  "en": "A hold item that\\ncalms spirits and\\nfosters friendship.",
+  "es": ""
+ },
+ {
+  "id": "0x809478",
+  "clase": "tabla",
+  "en": "Snaps CAPTURES out\\nof move-binding\\neffects.",
+  "es": ""
+ },
+ {
+  "id": "0x8094A4",
+  "clase": "tabla",
+  "en": "A hold item that\\nmay cause flinching\\nwhen the foe is hit.",
+  "es": ""
+ },
+ {
+  "id": "0x8094DE",
+  "clase": "tabla",
+  "en": "Doubles money in\\nbattle if the\\nholder takes part.",
+  "es": ""
+ },
+ {
+  "id": "0x809510",
+  "clase": "tabla",
+  "en": "A hold item that\\nhelps repel wild\\nCAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x80953C",
+  "clase": "tabla",
+  "en": "A hold item that\\nassures fleeing\\nfrom wild CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x809571",
+  "clase": "tabla",
+  "en": "A hold item that\\noccasionally\\nprevents fainting.",
+  "es": ""
+ },
+ {
+  "id": "0x8095A2",
+  "clase": "tabla",
+  "en": "A hold item that\\nboosts Exp. points\\nearned in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8095D8",
+  "clase": "tabla",
+  "en": "A hold item that\\nimproves the\\ncritical-hit rate.",
+  "es": ""
+ },
+ {
+  "id": "0x809609",
+  "clase": "tabla",
+  "en": "A hold item that\\ngradually restores\\nHP in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x80963B",
+  "clase": "tabla",
+  "en": "A hold item that\\nrestores HP upon\\nstriking the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x80966F",
+  "clase": "tabla",
+  "en": "A magnifying lens\\nthat boosts the\\naccuracy of moves.",
+  "es": ""
+ },
+ {
+  "id": "0x8096A4",
+  "clase": "tabla",
+  "en": "A headband that\\nboosts the power of\\nphysical moves.",
+  "es": ""
+ },
+ {
+  "id": "0x8096D8",
+  "clase": "tabla",
+  "en": "A pair of glasses\\nthat ups the power\\nof special moves.",
+  "es": ""
+ },
+ {
+  "id": "0x80970F",
+  "clase": "tabla",
+  "en": "A belt that boosts\\nthe power of super\\neffective moves.",
+  "es": ""
+ },
+ {
+  "id": "0x809746",
+  "clase": "tabla",
+  "en": "Extends the length\\nof barrier moves\\nused by the holder.",
+  "es": ""
+ },
+ {
+  "id": "0x80977E",
+  "clase": "tabla",
+  "en": "Boosts the power of\\nmoves at the cost\\nof some HP per turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8097B9",
+  "clase": "tabla",
+  "en": "Allows immediate\\nuse of a move that\\ncharges first.",
+  "es": ""
+ },
+ {
+  "id": "0x8097EC",
+  "clase": "tabla",
+  "en": "If the holder has\\nfull HP, it endures\\nKO hits with 1 HP.",
+  "es": ""
+ },
+ {
+  "id": "0x809825",
+  "clase": "tabla",
+  "en": "If the holder moves\\nafter the foe, it’ll\\nboost accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x80985E",
+  "clase": "tabla",
+  "en": "A held item that\\nboosts a move used\\nconsecutively.",
+  "es": ""
+ },
+ {
+  "id": "0x809891",
+  "clase": "tabla",
+  "en": "Cuts Speed and lets\\nFlying-types be hit\\nby Ground moves.",
+  "es": ""
+ },
+ {
+  "id": "0x8098CA",
+  "clase": "tabla",
+  "en": "A held item that\\nmakes the holder\\nmove slower.",
+  "es": ""
+ },
+ {
+  "id": "0x8098F9",
+  "clase": "tabla",
+  "en": "If the holder falls\\nin love, the foe\\ndoes too.",
+  "es": ""
+ },
+ {
+  "id": "0x809928",
+  "clase": "tabla",
+  "en": "Gradually restores\\nHP of Poison-types.\\nDamages others.",
+  "es": ""
+ },
+ {
+  "id": "0x80995F",
+  "clase": "tabla",
+  "en": "Makes binding moves\\nused by the holder\\ngo on for 7 turns.",
+  "es": ""
+ },
+ {
+  "id": "0x809999",
+  "clase": "tabla",
+  "en": "Damages the holder\\neach turn. May\\nlatch on to foes.",
+  "es": ""
+ },
+ {
+  "id": "0x8099CD",
+  "clase": "tabla",
+  "en": "Enables the holder\\nto switch out of\\nbattle without fail.",
+  "es": ""
+ },
+ {
+  "id": "0x809A06",
+  "clase": "tabla",
+  "en": "A held item that\\nboosts the power of\\nHP-stealing moves.",
+  "es": ""
+ },
+ {
+  "id": "0x809A3E",
+  "clase": "tabla",
+  "en": "A hooked claw that\\nups the holder’s\\ncritical-hit ratio.",
+  "es": ""
+ },
+ {
+  "id": "0x809A76",
+  "clase": "tabla",
+  "en": "A hold item that\\nmay cause flinching\\nwhen the foe is hit.",
+  "es": ""
+ },
+ {
+  "id": "0x809AB0",
+  "clase": "tabla",
+  "en": "Raises the Def and\\nSp. Def of CAPTURES\\nthat can evolve.",
+  "es": ""
+ },
+ {
+  "id": "0x809AE8",
+  "clase": "tabla",
+  "en": "It’s so light that\\nwhen held, it halves\\na CAPTURE’s weight.",
+  "es": ""
+ },
+ {
+  "id": "0x809B24",
+  "clase": "tabla",
+  "en": "Hurts the foe if\\nthey touch its\\nholder.",
+  "es": ""
+ },
+ {
+  "id": "0x809B4C",
+  "clase": "tabla",
+  "en": "Elevates the holder\\nin the air. If hit,\\nthis item will burst.",
+  "es": ""
+ },
+ {
+  "id": "0x809B8A",
+  "clase": "tabla",
+  "en": "Switches out the\\nfoe if they hit the\\nholder.",
+  "es": ""
+ },
+ {
+  "id": "0x809BB7",
+  "clase": "tabla",
+  "en": "Moves that wouldn’t\\nhave effect will\\nland on its holder.",
+  "es": ""
+ },
+ {
+  "id": "0x809BF0",
+  "clase": "tabla",
+  "en": "Increases the\\npower of binding\\nmoves when held.",
+  "es": ""
+ },
+ {
+  "id": "0x809C20",
+  "clase": "tabla",
+  "en": "Switches out the\\nuser if they’re hit\\nby the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x809C51",
+  "clase": "tabla",
+  "en": "If hit by a Super\\nEffective move, ups\\nAtk and Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x809C88",
+  "clase": "tabla",
+  "en": "Raises Sp. Def but\\nprevents the use\\nof status moves.",
+  "es": ""
+ },
+ {
+  "id": "0x809CBD",
+  "clase": "tabla",
+  "en": "Protect from\\nweather damage and\\npowder moves.",
+  "es": ""
+ },
+ {
+  "id": "0x809CEB",
+  "clase": "tabla",
+  "en": "Boosts Speed if the\\nuser is intimidated,\\nbut only one time.",
+  "es": ""
+ },
+ {
+  "id": "0x809D27",
+  "clase": "tabla",
+  "en": "Extends the length\\nof the active\\nbattle terrain.",
+  "es": ""
+ },
+ {
+  "id": "0x809D58",
+  "clase": "tabla",
+  "en": "Guard the holder\\nfrom contact move\\neffects.",
+  "es": ""
+ },
+ {
+  "id": "0x809D84",
+  "clase": "tabla",
+  "en": "Raises Sp. Atk. if\\nthe holder uses a\\nsound-based move.",
+  "es": ""
+ },
+ {
+  "id": "0x809DBB",
+  "clase": "tabla",
+  "en": "Forces the user to\\nswitch if its stats\\nare lowered.",
+  "es": ""
+ },
+ {
+  "id": "0x809DEF",
+  "clase": "tabla",
+  "en": "Boots that prevent\\neffects of traps\\nset in the field.",
+  "es": ""
+ },
+ {
+  "id": "0x809E25",
+  "clase": "tabla",
+  "en": "Raises Speed if\\nthe user misses\\ndue to Accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x809E56",
+  "clase": "tabla",
+  "en": "Lowers Speed if\\nTrick Room is\\nactive.",
+  "es": ""
+ },
+ {
+  "id": "0x809E7C",
+  "clase": "tabla",
+  "en": "An umbrella that\\nprotects from\\nweather effects.",
+  "es": ""
+ },
+ {
+  "id": "0x809EAC",
+  "clase": "tabla",
+  "en": "A hold item that\\nheals paralysis\\nin battle.",
+  "es": ""
+ },
+ {
+  "id": "0x809ED8",
+  "clase": "tabla",
+  "en": "A hold item that\\nawakens CAPTURES\\nin battle.",
+  "es": ""
+ },
+ {
+  "id": "0x809F05",
+  "clase": "tabla",
+  "en": "A hold item that\\nheals poisoning\\nin battle.",
+  "es": ""
+ },
+ {
+  "id": "0x809F31",
+  "clase": "tabla",
+  "en": "A hold item that\\nheals a burn in\\nbattle.",
+  "es": ""
+ },
+ {
+  "id": "0x809F5A",
+  "clase": "tabla",
+  "en": "A hold item that\\ndefrosts CAPTURES\\nin battle.",
+  "es": ""
+ },
+ {
+  "id": "0x809F88",
+  "clase": "tabla",
+  "en": "A hold item that\\nrestores 10 PP in\\nbattle.",
+  "es": ""
+ },
+ {
+  "id": "0x809FB3",
+  "clase": "tabla",
+  "en": "A hold item that\\nrestores 10 HP in\\nbattle.",
+  "es": ""
+ },
+ {
+  "id": "0x809FDE",
+  "clase": "tabla",
+  "en": "A hold item that\\nheals confusion\\nin battle.",
+  "es": ""
+ },
+ {
+  "id": "0x80A00A",
+  "clase": "tabla",
+  "en": "A hold item that\\nheals any status\\nproblem in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x80A03F",
+  "clase": "tabla",
+  "en": "A hold item that\\nrestores the user’s\\nHP a little.",
+  "es": ""
+ },
+ {
+  "id": "0x80A071",
+  "clase": "tabla",
+  "en": "A hold item that\\nrestores HP but\\nmay confuse.",
+  "es": ""
+ },
+ {
+  "id": "0x80A09F",
+  "clase": "tabla",
+  "en": "A hold item that\\nrestores HP but\\nmay confuse.",
+  "es": ""
+ },
+ {
+  "id": "0x80A0CD",
+  "clase": "tabla",
+  "en": "A hold item that\\nrestores HP but\\nmay confuse.",
+  "es": ""
+ },
+ {
+  "id": "0x80A0FB",
+  "clase": "tabla",
+  "en": "A hold item that\\nrestores HP but\\nmay confuse.",
+  "es": ""
+ },
+ {
+  "id": "0x80A129",
+  "clase": "tabla",
+  "en": "A hold item that\\nrestores HP but\\nmay confuse.",
+  "es": ""
+ },
+ {
+  "id": "0x80A157",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Razz.",
+  "es": ""
+ },
+ {
+  "id": "0x80A18B",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Bluk.",
+  "es": ""
+ },
+ {
+  "id": "0x80A1BF",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Nanab.",
+  "es": ""
+ },
+ {
+  "id": "0x80A1F4",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Wepear.",
+  "es": ""
+ },
+ {
+  "id": "0x80A22A",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Pinap.",
+  "es": ""
+ },
+ {
+  "id": "0x80A25F",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase HP.",
+  "es": ""
+ },
+ {
+  "id": "0x80A28C",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase Attack.",
+  "es": ""
+ },
+ {
+  "id": "0x80A2BD",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase Defense.",
+  "es": ""
+ },
+ {
+  "id": "0x80A2EF",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x80A321",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x80A353",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x80A383",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Cornn.",
+  "es": ""
+ },
+ {
+  "id": "0x80A3B8",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Magost.",
+  "es": ""
+ },
+ {
+  "id": "0x80A3EE",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Rabuta.",
+  "es": ""
+ },
+ {
+  "id": "0x80A424",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Nomel.",
+  "es": ""
+ },
+ {
+  "id": "0x80A459",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Spelon.",
+  "es": ""
+ },
+ {
+  "id": "0x80A48F",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Pamtre.",
+  "es": ""
+ },
+ {
+  "id": "0x80A4C5",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Watmel.",
+  "es": ""
+ },
+ {
+  "id": "0x80A4FB",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Durin.",
+  "es": ""
+ },
+ {
+  "id": "0x80A530",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Belue.",
+  "es": ""
+ },
+ {
+  "id": "0x80A565",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Normal\\nmove.",
+  "es": ""
+ },
+ {
+  "id": "0x80A58D",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Fire\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A5C1",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Water\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A5F6",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Electric\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A62E",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Grass\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A663",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Ice\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A696",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Fighting\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A6CE",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Poison\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A704",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Ground\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A73A",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Flying\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A770",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Psychic\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A7A7",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Bug\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A7DA",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Rock\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A80E",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Ghost\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A843",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Dragon\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A879",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Dark\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A8AD",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Steel\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A8E2",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Fairy\\nmove if weak to it.",
+  "es": ""
+ },
+ {
+  "id": "0x80A917",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Attack in\\na pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x80A942",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Defense in\\na pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x80A96E",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Speed in\\na pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x80A998",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Sp. Atk in\\na pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x80A9C4",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Sp. Def in\\na pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x80A9F0",
+  "clase": "tabla",
+  "en": "A hold item that\\nups the critical-\\nhit rate in a pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x80AA28",
+  "clase": "tabla",
+  "en": "A hold item that\\nsharply boosts a\\nstat in a pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x80AA5B",
+  "clase": "tabla",
+  "en": "A hold item that\\nheals from super\\neffective moves.",
+  "es": ""
+ },
+ {
+  "id": "0x80AA8E",
+  "clase": "tabla",
+  "en": "When held, it ups\\nthe Accuracy of a\\nmove in a pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x80AAC3",
+  "clase": "tabla",
+  "en": "It allows a CAPTURE\\nin a pinch to move\\nfirst just once.",
+  "es": ""
+ },
+ {
+  "id": "0x80AAFB",
+  "clase": "tabla",
+  "en": "If hit by a physical\\nmove, it will hurt\\nthe attacker a bit.",
+  "es": ""
+ },
+ {
+  "id": "0x80AB37",
+  "clase": "tabla",
+  "en": "If hit by a special\\nmove, it will hurt\\nthe attacker a bit.",
+  "es": ""
+ },
+ {
+  "id": "0x80AB72",
+  "clase": "tabla",
+  "en": "If hit by a physical\\nmove, it raises the\\nDefense a bit.",
+  "es": ""
+ },
+ {
+  "id": "0x80ABAA",
+  "clase": "tabla",
+  "en": "If hit by a special\\nmove, it raises the\\nSp. Def. a bit.",
+  "es": ""
+ },
+ {
+  "id": "0x80ABE2",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow a mystery.",
+  "es": ""
+ },
+ {
+  "id": "0x80AC1B",
+  "clase": "tabla",
+  "en": "Powerful, but makes\\nthe user flinch if\\nhit by the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x80AC52",
+  "clase": "tabla",
+  "en": "Hooks and slashes\\nthe foe with long,\\nsharp claws.",
+  "es": ""
+ },
+ {
+  "id": "0x80AC84",
+  "clase": "tabla",
+  "en": "Generates an\\nultrasonic wave\\nthat may confuse.",
+  "es": ""
+ },
+ {
+  "id": "0x80ACB3",
+  "clase": "tabla",
+  "en": "Raises Sp. Atk and\\nSp. Def by focusing\\nthe mind.",
+  "es": ""
+ }
+]

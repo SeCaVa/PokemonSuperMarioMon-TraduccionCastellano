@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x830E94",
+  "clase": "tabla",
+  "en": "LISTENS",
+  "es": ""
+ },
+ {
+  "id": "0x830E9C",
+  "clase": "tabla",
+  "en": "HEARING",
+  "es": ""
+ },
+ {
+  "id": "0x830EA4",
+  "clase": "tabla",
+  "en": "TRAINS",
+  "es": ""
+ },
+ {
+  "id": "0x830EAB",
+  "clase": "tabla",
+  "en": "CHOOSE",
+  "es": ""
+ },
+ {
+  "id": "0x830EB2",
+  "clase": "tabla",
+  "en": "COME",
+  "es": ""
+ },
+ {
+  "id": "0x830EB7",
+  "clase": "tabla",
+  "en": "CAME",
+  "es": ""
+ },
+ {
+  "id": "0x830EBC",
+  "clase": "tabla",
+  "en": "SEARCH",
+  "es": ""
+ },
+ {
+  "id": "0x830EC3",
+  "clase": "tabla",
+  "en": "MAKE",
+  "es": ""
+ },
+ {
+  "id": "0x830EC8",
+  "clase": "tabla",
+  "en": "CAUSE",
+  "es": ""
+ },
+ {
+  "id": "0x830ECE",
+  "clase": "tabla",
+  "en": "KNOW",
+  "es": ""
+ },
+ {
+  "id": "0x830ED3",
+  "clase": "tabla",
+  "en": "KNOWS",
+  "es": ""
+ },
+ {
+  "id": "0x830ED9",
+  "clase": "tabla",
+  "en": "REFUSE",
+  "es": ""
+ },
+ {
+  "id": "0x830EE0",
+  "clase": "tabla",
+  "en": "STORES",
+  "es": ""
+ },
+ {
+  "id": "0x830EE7",
+  "clase": "tabla",
+  "en": "BRAG",
+  "es": ""
+ },
+ {
+  "id": "0x830EEC",
+  "clase": "tabla",
+  "en": "IGNORANT",
+  "es": ""
+ },
+ {
+  "id": "0x830EF5",
+  "clase": "tabla",
+  "en": "THINKS",
+  "es": ""
+ },
+ {
+  "id": "0x830EFC",
+  "clase": "tabla",
+  "en": "BELIEVE",
+  "es": ""
+ },
+ {
+  "id": "0x830F04",
+  "clase": "tabla",
+  "en": "SLIDE",
+  "es": ""
+ },
+ {
+  "id": "0x830F0A",
+  "clase": "tabla",
+  "en": "EATS",
+  "es": ""
+ },
+ {
+  "id": "0x830F0F",
+  "clase": "tabla",
+  "en": "USE",
+  "es": ""
+ },
+ {
+  "id": "0x830F13",
+  "clase": "tabla",
+  "en": "USES",
+  "es": ""
+ },
+ {
+  "id": "0x830F18",
+  "clase": "tabla",
+  "en": "USING",
+  "es": ""
+ },
+ {
+  "id": "0x830F1E",
+  "clase": "tabla",
+  "en": "COULDN’T",
+  "es": ""
+ },
+ {
+  "id": "0x830F27",
+  "clase": "tabla",
+  "en": "CAPABLE",
+  "es": ""
+ },
+ {
+  "id": "0x830F2F",
+  "clase": "tabla",
+  "en": "DISAPPEAR",
+  "es": ""
+ },
+ {
+  "id": "0x830F39",
+  "clase": "tabla",
+  "en": "APPEAR",
+  "es": ""
+ },
+ {
+  "id": "0x830F40",
+  "clase": "tabla",
+  "en": "THROW",
+  "es": ""
+ },
+ {
+  "id": "0x830F46",
+  "clase": "tabla",
+  "en": "WORRY",
+  "es": ""
+ },
+ {
+  "id": "0x830F4C",
+  "clase": "tabla",
+  "en": "SLEPT",
+  "es": ""
+ },
+ {
+  "id": "0x830F52",
+  "clase": "tabla",
+  "en": "SLEEP",
+  "es": ""
+ },
+ {
+  "id": "0x830F58",
+  "clase": "tabla",
+  "en": "RELEASE",
+  "es": ""
+ },
+ {
+  "id": "0x830F60",
+  "clase": "tabla",
+  "en": "DRINKS",
+  "es": ""
+ },
+ {
+  "id": "0x830F67",
+  "clase": "tabla",
+  "en": "RUNS",
+  "es": ""
+ },
+ {
+  "id": "0x830F6C",
+  "clase": "tabla",
+  "en": "RUN",
+  "es": ""
+ },
+ {
+  "id": "0x830F70",
+  "clase": "tabla",
+  "en": "WORKS",
+  "es": ""
+ },
+ {
+  "id": "0x830F76",
+  "clase": "tabla",
+  "en": "WORKING",
+  "es": ""
+ },
+ {
+  "id": "0x830F7E",
+  "clase": "tabla",
+  "en": "TALKING",
+  "es": ""
+ },
+ {
+  "id": "0x830F86",
+  "clase": "tabla",
+  "en": "TALK",
+  "es": ""
+ },
+ {
+  "id": "0x830F8B",
+  "clase": "tabla",
+  "en": "SINK",
+  "es": ""
+ },
+ {
+  "id": "0x830F90",
+  "clase": "tabla",
+  "en": "SMACK",
+  "es": ""
+ },
+ {
+  "id": "0x830F96",
+  "clase": "tabla",
+  "en": "PRETEND",
+  "es": ""
+ },
+ {
+  "id": "0x830F9E",
+  "clase": "tabla",
+  "en": "PRAISE",
+  "es": ""
+ },
+ {
+  "id": "0x830FA5",
+  "clase": "tabla",
+  "en": "OVERDO",
+  "es": ""
+ },
+ {
+  "id": "0x830FAC",
+  "clase": "tabla",
+  "en": "SHOW",
+  "es": ""
+ },
+ {
+  "id": "0x830FB1",
+  "clase": "tabla",
+  "en": "LOOKS",
+  "es": ""
+ },
+ {
+  "id": "0x830FB7",
+  "clase": "tabla",
+  "en": "SEES",
+  "es": ""
+ },
+ {
+  "id": "0x830FBC",
+  "clase": "tabla",
+  "en": "SEEK",
+  "es": ""
+ },
+ {
+  "id": "0x830FC1",
+  "clase": "tabla",
+  "en": "OWN",
+  "es": ""
+ },
+ {
+  "id": "0x830FC5",
+  "clase": "tabla",
+  "en": "TAKE",
+  "es": ""
+ },
+ {
+  "id": "0x830FCA",
+  "clase": "tabla",
+  "en": "ALLOW",
+  "es": ""
+ },
+ {
+  "id": "0x830FD0",
+  "clase": "tabla",
+  "en": "FORGET",
+  "es": ""
+ },
+ {
+  "id": "0x830FD7",
+  "clase": "tabla",
+  "en": "FORGETS",
+  "es": ""
+ },
+ {
+  "id": "0x830FDF",
+  "clase": "tabla",
+  "en": "APPEARS",
+  "es": ""
+ },
+ {
+  "id": "0x830FE7",
+  "clase": "tabla",
+  "en": "FAINT",
+  "es": ""
+ },
+ {
+  "id": "0x830FED",
+  "clase": "tabla",
+  "en": "FAINTED",
+  "es": ""
+ },
+ {
+  "id": "0x830FF5",
+  "clase": "tabla",
+  "en": "JUMP",
+  "es": ""
+ },
+ {
+  "id": "0x830FFA",
+  "clase": "tabla",
+  "en": "SUPER",
+  "es": ""
+ },
+ {
+  "id": "0x831000",
+  "clase": "tabla",
+  "en": "STAR",
+  "es": ""
+ },
+ {
+  "id": "0x831005",
+  "clase": "tabla",
+  "en": "PLAYING",
+  "es": ""
+ },
+ {
+  "id": "0x8313E8",
+  "clase": "tabla",
+  "en": "CHORES",
+  "es": ""
+ },
+ {
+  "id": "0x8313EF",
+  "clase": "tabla",
+  "en": "HOME",
+  "es": ""
+ },
+ {
+  "id": "0x8313F4",
+  "clase": "tabla",
+  "en": "MONEY",
+  "es": ""
+ },
+ {
+  "id": "0x8313FA",
+  "clase": "tabla",
+  "en": "ALLOWANCE",
+  "es": ""
+ },
+ {
+  "id": "0x831404",
+  "clase": "tabla",
+  "en": "BATH",
+  "es": ""
+ },
+ {
+  "id": "0x831409",
+  "clase": "tabla",
+  "en": "CONVERSATION",
+  "es": ""
+ },
+ {
+  "id": "0x831416",
+  "clase": "tabla",
+  "en": "SCHOOL",
+  "es": ""
+ },
+ {
+  "id": "0x83141D",
+  "clase": "tabla",
+  "en": "COMMEMORATE",
+  "es": ""
+ },
+ {
+  "id": "0x831429",
+  "clase": "tabla",
+  "en": "HABIT",
+  "es": ""
+ },
+ {
+  "id": "0x83142F",
+  "clase": "tabla",
+  "en": "GROUP",
+  "es": ""
+ },
+ {
+  "id": "0x831435",
+  "clase": "tabla",
+  "en": "WORD",
+  "es": ""
+ },
+ {
+  "id": "0x83143A",
+  "clase": "tabla",
+  "en": "STORE",
+  "es": ""
+ },
+ {
+  "id": "0x831440",
+  "clase": "tabla",
+  "en": "SERVICE",
+  "es": ""
+ },
+ {
+  "id": "0x831448",
+  "clase": "tabla",
+  "en": "WORK",
+  "es": ""
+ },
+ {
+  "id": "0x83144D",
+  "clase": "tabla",
+  "en": "SYSTEM",
+  "es": ""
+ },
+ {
+  "id": "0x831454",
+  "clase": "tabla",
+  "en": "TRAIN",
+  "es": ""
+ },
+ {
+  "id": "0x83145A",
+  "clase": "tabla",
+  "en": "CLASS",
+  "es": ""
+ },
+ {
+  "id": "0x831460",
+  "clase": "tabla",
+  "en": "LESSONS",
+  "es": ""
+ },
+ {
+  "id": "0x831468",
+  "clase": "tabla",
+  "en": "INFORMATION",
+  "es": ""
+ },
+ {
+  "id": "0x831474",
+  "clase": "tabla",
+  "en": "LIVING",
+  "es": ""
+ },
+ {
+  "id": "0x83147B",
+  "clase": "tabla",
+  "en": "TEACHER",
+  "es": ""
+ },
+ {
+  "id": "0x831483",
+  "clase": "tabla",
+  "en": "TOURNAMENT",
+  "es": ""
+ },
+ {
+  "id": "0x83148E",
+  "clase": "tabla",
+  "en": "LETTER",
+  "es": ""
+ },
+ {
+  "id": "0x831495",
+  "clase": "tabla",
+  "en": "EVENT",
+  "es": ""
+ },
+ {
+  "id": "0x83149B",
+  "clase": "tabla",
+  "en": "DIGITAL",
+  "es": ""
+ },
+ {
+  "id": "0x8314A3",
+  "clase": "tabla",
+  "en": "TEST",
+  "es": ""
+ },
+ {
+  "id": "0x8314A8",
+  "clase": "tabla",
+  "en": "DEPT. STORE",
+  "es": ""
+ },
+ {
+  "id": "0x8314B4",
+  "clase": "tabla",
+  "en": "TELEVISION",
+  "es": ""
+ },
+ {
+  "id": "0x8314BF",
+  "clase": "tabla",
+  "en": "PHONE",
+  "es": ""
+ },
+ {
+  "id": "0x8314C5",
+  "clase": "tabla",
+  "en": "ITEM",
+  "es": ""
+ },
+ {
+  "id": "0x8314CA",
+  "clase": "tabla",
+  "en": "NAME",
+  "es": ""
+ },
+ {
+  "id": "0x8314CF",
+  "clase": "tabla",
+  "en": "NEWS",
+  "es": ""
+ },
+ {
+  "id": "0x8314D4",
+  "clase": "tabla",
+  "en": "POPULAR",
+  "es": ""
+ },
+ {
+  "id": "0x8314DC",
+  "clase": "tabla",
+  "en": "PARTY",
+  "es": ""
+ },
+ {
+  "id": "0x8314E2",
+  "clase": "tabla",
+  "en": "STUDY",
+  "es": ""
+ },
+ {
+  "id": "0x8314E8",
+  "clase": "tabla",
+  "en": "MACHINE",
+  "es": ""
+ },
+ {
+  "id": "0x8314F0",
+  "clase": "tabla",
+  "en": "MAIL",
+  "es": ""
+ },
+ {
+  "id": "0x8314F5",
+  "clase": "tabla",
+  "en": "MESSAGE",
+  "es": ""
+ },
+ {
+  "id": "0x8314FD",
+  "clase": "tabla",
+  "en": "PROMISE",
+  "es": ""
+ },
+ {
+  "id": "0x831505",
+  "clase": "tabla",
+  "en": "DREAM",
+  "es": ""
+ },
+ {
+  "id": "0x83150B",
+  "clase": "tabla",
+  "en": "KINDERGARTEN",
+  "es": ""
+ },
+ {
+  "id": "0x831518",
+  "clase": "tabla",
+  "en": "LIFE",
+  "es": ""
+ },
+ {
+  "id": "0x83151D",
+  "clase": "tabla",
+  "en": "RADIO",
+  "es": ""
+ },
+ {
+  "id": "0x831523",
+  "clase": "tabla",
+  "en": "RENTAL",
+  "es": ""
+ },
+ {
+  "id": "0x83152A",
+  "clase": "tabla",
+  "en": "WORLD",
+  "es": ""
+ },
+ {
+  "id": "0x83174C",
+  "clase": "tabla",
+  "en": "IDOL",
+  "es": ""
+ },
+ {
+  "id": "0x831751",
+  "clase": "tabla",
+  "en": "ANIME",
+  "es": ""
+ },
+ {
+  "id": "0x831757",
+  "clase": "tabla",
+  "en": "SONG",
+  "es": ""
+ },
+ {
+  "id": "0x83175C",
+  "clase": "tabla",
+  "en": "MOVIE",
+  "es": ""
+ },
+ {
+  "id": "0x831762",
+  "clase": "tabla",
+  "en": "SWEETS",
+  "es": ""
+ },
+ {
+  "id": "0x831769",
+  "clase": "tabla",
+  "en": "CHAT",
+  "es": ""
+ },
+ {
+  "id": "0x83176E",
+  "clase": "tabla",
+  "en": "CHILD’S PLAY",
+  "es": ""
+ },
+ {
+  "id": "0x83177B",
+  "clase": "tabla",
+  "en": "TOYS",
+  "es": ""
+ },
+ {
+  "id": "0x831780",
+  "clase": "tabla",
+  "en": "MUSIC",
+  "es": ""
+ },
+ {
+  "id": "0x831786",
+  "clase": "tabla",
+  "en": "CARDS",
+  "es": ""
+ },
+ {
+  "id": "0x83178C",
+  "clase": "tabla",
+  "en": "SHOPPING",
+  "es": ""
+ },
+ {
+  "id": "0x831795",
+  "clase": "tabla",
+  "en": "CAMERA",
+  "es": ""
+ },
+ {
+  "id": "0x83179C",
+  "clase": "tabla",
+  "en": "VIEWING",
+  "es": ""
+ },
+ {
+  "id": "0x8317A4",
+  "clase": "tabla",
+  "en": "SPECTATOR",
+  "es": ""
+ },
+ {
+  "id": "0x8317AE",
+  "clase": "tabla",
+  "en": "GOURMET",
+  "es": ""
+ },
+ {
+  "id": "0x8317B6",
+  "clase": "tabla",
+  "en": "GAME",
+  "es": ""
+ },
+ {
+  "id": "0x8317BB",
+  "clase": "tabla",
+  "en": "RPG",
+  "es": ""
+ },
+ {
+  "id": "0x8317BF",
+  "clase": "tabla",
+  "en": "COLLECTION",
+  "es": ""
+ },
+ {
+  "id": "0x8317CA",
+  "clase": "tabla",
+  "en": "COMPLETE",
+  "es": ""
+ },
+ {
+  "id": "0x8317D3",
+  "clase": "tabla",
+  "en": "MAGAZINE",
+  "es": ""
+ },
+ {
+  "id": "0x8317DC",
+  "clase": "tabla",
+  "en": "WALK",
+  "es": ""
+ },
+ {
+  "id": "0x8317E1",
+  "clase": "tabla",
+  "en": "BIKE",
+  "es": ""
+ },
+ {
+  "id": "0x8317E6",
+  "clase": "tabla",
+  "en": "HOBBY",
+  "es": ""
+ },
+ {
+  "id": "0x8317EC",
+  "clase": "tabla",
+  "en": "SPORTS",
+  "es": ""
+ },
+ {
+  "id": "0x8317F3",
+  "clase": "tabla",
+  "en": "SOFTWARE",
+  "es": ""
+ },
+ {
+  "id": "0x8317FC",
+  "clase": "tabla",
+  "en": "SONGS",
+  "es": ""
+ },
+ {
+  "id": "0x831802",
+  "clase": "tabla",
+  "en": "DIET",
+  "es": ""
+ },
+ {
+  "id": "0x831807",
+  "clase": "tabla",
+  "en": "TREASURE",
+  "es": ""
+ },
+ {
+  "id": "0x831810",
+  "clase": "tabla",
+  "en": "TRAVEL",
+  "es": ""
+ },
+ {
+  "id": "0x831817",
+  "clase": "tabla",
+  "en": "DANCE",
+  "es": ""
+ },
+ {
+  "id": "0x83181D",
+  "clase": "tabla",
+  "en": "CHANNEL",
+  "es": ""
+ },
+ {
+  "id": "0x831825",
+  "clase": "tabla",
+  "en": "MAKING",
+  "es": ""
+ },
+ {
+  "id": "0x83182C",
+  "clase": "tabla",
+  "en": "FISHING",
+  "es": ""
+ },
+ {
+  "id": "0x831834",
+  "clase": "tabla",
+  "en": "DATE",
+  "es": ""
+ },
+ {
+  "id": "0x831839",
+  "clase": "tabla",
+  "en": "DESIGN",
+  "es": ""
+ },
+ {
+  "id": "0x831840",
+  "clase": "tabla",
+  "en": "LOCOMOTIVE",
+  "es": ""
+ },
+ {
+  "id": "0x83184B",
+  "clase": "tabla",
+  "en": "PLUSH DOLL",
+  "es": ""
+ },
+ {
+  "id": "0x831856",
+  "clase": "tabla",
+  "en": "PC",
+  "es": ""
+ },
+ {
+  "id": "0x831859",
+  "clase": "tabla",
+  "en": "FLOWERS",
+  "es": ""
+ },
+ {
+  "id": "0x831861",
+  "clase": "tabla",
+  "en": "HERO",
+  "es": ""
+ },
+ {
+  "id": "0x831866",
+  "clase": "tabla",
+  "en": "NAP",
+  "es": ""
+ },
+ {
+  "id": "0x83186A",
+  "clase": "tabla",
+  "en": "HEROINE",
+  "es": ""
+ },
+ {
+  "id": "0x831872",
+  "clase": "tabla",
+  "en": "FASHION",
+  "es": ""
+ },
+ {
+  "id": "0x83187A",
+  "clase": "tabla",
+  "en": "ADVENTURE",
+  "es": ""
+ },
+ {
+  "id": "0x831884",
+  "clase": "tabla",
+  "en": "BOARD",
+  "es": ""
+ },
+ {
+  "id": "0x83188A",
+  "clase": "tabla",
+  "en": "BALL",
+  "es": ""
+ },
+ {
+  "id": "0x83188F",
+  "clase": "tabla",
+  "en": "BOOK",
+  "es": ""
+ },
+ {
+  "id": "0x831894",
+  "clase": "tabla",
+  "en": "FESTIVAL",
+  "es": ""
+ },
+ {
+  "id": "0x83189D",
+  "clase": "tabla",
+  "en": "COMICS",
+  "es": ""
+ },
+ {
+  "id": "0x8318A4",
+  "clase": "tabla",
+  "en": "HOLIDAY",
+  "es": ""
+ },
+ {
+  "id": "0x8318AC",
+  "clase": "tabla",
+  "en": "PLANS",
+  "es": ""
+ },
+ {
+  "id": "0x8318B2",
+  "clase": "tabla",
+  "en": "TRENDY",
+  "es": ""
+ },
+ {
+  "id": "0x8318B9",
+  "clase": "tabla",
+  "en": "VACATION",
+  "es": ""
+ },
+ {
+  "id": "0x8318C2",
+  "clase": "tabla",
+  "en": "LOOK",
+  "es": ""
+ },
+ {
+  "id": "0x831B50",
+  "clase": "tabla",
+  "en": "FALL",
+  "es": ""
+ },
+ {
+  "id": "0x831B55",
+  "clase": "tabla",
+  "en": "MORNING",
+  "es": ""
+ },
+ {
+  "id": "0x831B5D",
+  "clase": "tabla",
+  "en": "TOMORROW",
+  "es": ""
+ },
+ {
+  "id": "0x831B66",
+  "clase": "tabla",
+  "en": "LAST",
+  "es": ""
+ },
+ {
+  "id": "0x831B6B",
+  "clase": "tabla",
+  "en": "DAY",
+  "es": ""
+ },
+ {
+  "id": "0x831B6F",
+  "clase": "tabla",
+  "en": "SOMETIME",
+  "es": ""
+ },
+ {
+  "id": "0x831B78",
+  "clase": "tabla",
+  "en": "ALWAYS",
+  "es": ""
+ },
+ {
+  "id": "0x831B7F",
+  "clase": "tabla",
+  "en": "CURRENT",
+  "es": ""
+ },
+ {
+  "id": "0x831B87",
+  "clase": "tabla",
+  "en": "FOREVER",
+  "es": ""
+ },
+ {
+  "id": "0x831B8F",
+  "clase": "tabla",
+  "en": "DAYS",
+  "es": ""
+ },
+ {
+  "id": "0x831B94",
+  "clase": "tabla",
+  "en": "END",
+  "es": ""
+ },
+ {
+  "id": "0x831B98",
+  "clase": "tabla",
+  "en": "TUESDAY",
+  "es": ""
+ },
+ {
+  "id": "0x831BA0",
+  "clase": "tabla",
+  "en": "YESTERDAY",
+  "es": ""
+ },
+ {
+  "id": "0x831BAA",
+  "clase": "tabla",
+  "en": "TODAY",
+  "es": ""
+ },
+ {
+  "id": "0x831BB0",
+  "clase": "tabla",
+  "en": "FRIDAY",
+  "es": ""
+ },
+ {
+  "id": "0x831BB7",
+  "clase": "tabla",
+  "en": "MONDAY",
+  "es": ""
+ },
+ {
+  "id": "0x831BBE",
+  "clase": "tabla",
+  "en": "LATER",
+  "es": ""
+ },
+ {
+  "id": "0x831BC4",
+  "clase": "tabla",
+  "en": "EARLIER",
+  "es": ""
+ },
+ {
+  "id": "0x831BCC",
+  "clase": "tabla",
+  "en": "ANOTHER",
+  "es": ""
+ },
+ {
+  "id": "0x831BD4",
+  "clase": "tabla",
+  "en": "TIME",
+  "es": ""
+ },
+ {
+  "id": "0x831BD9",
+  "clase": "tabla",
+  "en": "FINISH",
+  "es": ""
+ },
+ {
+  "id": "0x831BE0",
+  "clase": "tabla",
+  "en": "WEDNESDAY",
+  "es": ""
+ },
+ {
+  "id": "0x831BEA",
+  "clase": "tabla",
+  "en": "SOON",
+  "es": ""
+ },
+ {
+  "id": "0x831BEF",
+  "clase": "tabla",
+  "en": "START",
+  "es": ""
+ },
+ {
+  "id": "0x831BF5",
+  "clase": "tabla",
+  "en": "MONTH",
+  "es": ""
+ },
+ {
+  "id": "0x831BFB",
+  "clase": "tabla",
+  "en": "STOP",
+  "es": ""
+ },
+ {
+  "id": "0x831C00",
+  "clase": "tabla",
+  "en": "NOW",
+  "es": ""
+ },
+ {
+  "id": "0x831C04",
+  "clase": "tabla",
+  "en": "FINAL",
+  "es": ""
+ },
+ {
+  "id": "0x831C0A",
+  "clase": "tabla",
+  "en": "NEXT",
+  "es": ""
+ },
+ {
+  "id": "0x831C0F",
+  "clase": "tabla",
+  "en": "AGE",
+  "es": ""
+ },
+ {
+  "id": "0x831C13",
+  "clase": "tabla",
+  "en": "SATURDAY",
+  "es": ""
+ },
+ {
+  "id": "0x831C1C",
+  "clase": "tabla",
+  "en": "SUMMER",
+  "es": ""
+ },
+ {
+  "id": "0x831C23",
+  "clase": "tabla",
+  "en": "SUNDAY",
+  "es": ""
+ },
+ {
+  "id": "0x831C2A",
+  "clase": "tabla",
+  "en": "BEGINNING",
+  "es": ""
+ },
+ {
+  "id": "0x831C34",
+  "clase": "tabla",
+  "en": "SPRING",
+  "es": ""
+ },
+ {
+  "id": "0x831C3B",
+  "clase": "tabla",
+  "en": "DAYTIME",
+  "es": ""
+ },
+ {
+  "id": "0x831C43",
+  "clase": "tabla",
+  "en": "WINTER",
+  "es": ""
+ },
+ {
+  "id": "0x831C4A",
+  "clase": "tabla",
+  "en": "DAILY",
+  "es": ""
+ },
+ {
+  "id": "0x831C50",
+  "clase": "tabla",
+  "en": "OLDEN",
+  "es": ""
+ },
+ {
+  "id": "0x831C56",
+  "clase": "tabla",
+  "en": "ALMOST",
+  "es": ""
+ },
+ {
+  "id": "0x831C5D",
+  "clase": "tabla",
+  "en": "NEARLY",
+  "es": ""
+ },
+ {
+  "id": "0x831C64",
+  "clase": "tabla",
+  "en": "THURSDAY",
+  "es": ""
+ },
+ {
+  "id": "0x831C6D",
+  "clase": "tabla",
+  "en": "NIGHTTIME",
+  "es": ""
+ },
+ {
+  "id": "0x831C77",
+  "clase": "tabla",
+  "en": "NIGHT",
+  "es": ""
+ },
+ {
+  "id": "0x831C7D",
+  "clase": "tabla",
+  "en": "WEEK",
+  "es": ""
+ },
+ {
+  "id": "0x831EA0",
+  "clase": "tabla",
+  "en": "HIGHS",
+  "es": ""
+ },
+ {
+  "id": "0x831EA6",
+  "clase": "tabla",
+  "en": "LOWS",
+  "es": ""
+ },
+ {
+  "id": "0x831EAB",
+  "clase": "tabla",
+  "en": "UM",
+  "es": ""
+ },
+ {
+  "id": "0x831EAE",
+  "clase": "tabla",
+  "en": "REAR",
+  "es": ""
+ },
+ {
+  "id": "0x831EB3",
+  "clase": "tabla",
+  "en": "THINGS",
+  "es": ""
+ },
+ {
+  "id": "0x831EBA",
+  "clase": "tabla",
+  "en": "THING",
+  "es": ""
+ },
+ {
+  "id": "0x831EC0",
+  "clase": "tabla",
+  "en": "BELOW",
+  "es": ""
+ },
+ {
+  "id": "0x831EC6",
+  "clase": "tabla",
+  "en": "ABOVE",
+  "es": ""
+ },
+ {
+  "id": "0x831ECC",
+  "clase": "tabla",
+  "en": "BACK",
+  "es": ""
+ },
+ {
+  "id": "0x831ED1",
+  "clase": "tabla",
+  "en": "HIGH",
+  "es": ""
+ },
+ {
+  "id": "0x831ED6",
+  "clase": "tabla",
+  "en": "HERE",
+  "es": ""
+ },
+ {
+  "id": "0x831EDB",
+  "clase": "tabla",
+  "en": "INSIDE",
+  "es": ""
+ },
+ {
+  "id": "0x831EE2",
+  "clase": "tabla",
+  "en": "OUTSIDE",
+  "es": ""
+ },
+ {
+  "id": "0x831EEA",
+  "clase": "tabla",
+  "en": "BESIDE",
+  "es": ""
+ },
+ {
+  "id": "0x831EF1",
+  "clase": "tabla",
+  "en": "THIS IS IT!",
+  "es": ""
+ },
+ {
+  "id": "0x831EFD",
+  "clase": "tabla",
+  "en": "THIS",
+  "es": ""
+ },
+ {
+  "id": "0x831F02",
+  "clase": "tabla",
+  "en": "EVERY",
+  "es": ""
+ },
+ {
+  "id": "0x831F08",
+  "clase": "tabla",
+  "en": "THESE",
+  "es": ""
+ },
+ {
+  "id": "0x831F0E",
+  "clase": "tabla",
+  "en": "THESE WERE",
+  "es": ""
+ },
+ {
+  "id": "0x831F19",
+  "clase": "tabla",
+  "en": "DOWN",
+  "es": ""
+ },
+ {
+  "id": "0x831F1E",
+  "clase": "tabla",
+  "en": "THAT",
+  "es": ""
+ },
+ {
+  "id": "0x831F23",
+  "clase": "tabla",
+  "en": "THOSE ARE",
+  "es": ""
+ },
+ {
+  "id": "0x831F2D",
+  "clase": "tabla",
+  "en": "THOSE WERE",
+  "es": ""
+ },
+ {
+  "id": "0x831F38",
+  "clase": "tabla",
+  "en": "THAT’S IT!",
+  "es": ""
+ },
+ {
+  "id": "0x831F43",
+  "clase": "tabla",
+  "en": "AM",
+  "es": ""
+ },
+ {
+  "id": "0x831F46",
+  "clase": "tabla",
+  "en": "THAT WAS",
+  "es": ""
+ },
+ {
+  "id": "0x831F4F",
+  "clase": "tabla",
+  "en": "FRONT",
+  "es": ""
+ },
+ {
+  "id": "0x831F55",
+  "clase": "tabla",
+  "en": "UP",
+  "es": ""
+ },
+ {
+  "id": "0x831F58",
+  "clase": "tabla",
+  "en": "CHOICE",
+  "es": ""
+ },
+ {
+  "id": "0x831F5F",
+  "clase": "tabla",
+  "en": "FAR",
+  "es": ""
+ },
+ {
+  "id": "0x831F63",
+  "clase": "tabla",
+  "en": "AWAY",
+  "es": ""
+ },
+ {
+  "id": "0x831F68",
+  "clase": "tabla",
+  "en": "NEAR",
+  "es": ""
+ },
+ {
+  "id": "0x831F6D",
+  "clase": "tabla",
+  "en": "WHERE",
+  "es": ""
+ },
+ {
+  "id": "0x831F73",
+  "clase": "tabla",
+  "en": "WHEN",
+  "es": ""
+ },
+ {
+  "id": "0x831F78",
+  "clase": "tabla",
+  "en": "WHAT",
+  "es": ""
+ },
+ {
+  "id": "0x831F7D",
+  "clase": "tabla",
+  "en": "DEEP",
+  "es": ""
+ },
+ {
+  "id": "0x831F82",
+  "clase": "tabla",
+  "en": "SHALLOW",
+  "es": ""
+ },
+ {
+  "id": "0x831F8A",
+  "clase": "tabla",
+  "en": "WHY",
+  "es": ""
+ },
+ {
+  "id": "0x831F8E",
+  "clase": "tabla",
+  "en": "CONFUSED",
+  "es": ""
+ },
+ {
+  "id": "0x831F97",
+  "clase": "tabla",
+  "en": "OPPOSITE",
+  "es": ""
+ },
+ {
+  "id": "0x831FA0",
+  "clase": "tabla",
+  "en": "LEFT",
+  "es": ""
+ },
+ {
+  "id": "0x831FA5",
+  "clase": "tabla",
+  "en": "RIGHT",
+  "es": ""
+ },
+ {
+  "id": "0x8321A4",
+  "clase": "tabla",
+  "en": "WANDERING",
+  "es": ""
+ },
+ {
+  "id": "0x8321AE",
+  "clase": "tabla",
+  "en": "RICKETY",
+  "es": ""
+ },
+ {
+  "id": "0x8321B6",
+  "clase": "tabla",
+  "en": "ROCK-SOLID",
+  "es": ""
+ },
+ {
+  "id": "0x8321C1",
+  "clase": "tabla",
+  "en": "HUNGRY",
+  "es": ""
+ },
+ {
+  "id": "0x8321C8",
+  "clase": "tabla",
+  "en": "TIGHT",
+  "es": ""
+ },
+ {
+  "id": "0x8321CE",
+  "clase": "tabla",
+  "en": "TICKLISH",
+  "es": ""
+ },
+ {
+  "id": "0x8321D7",
+  "clase": "tabla",
+  "en": "TWIRLING",
+  "es": ""
+ },
+ {
+  "id": "0x8321E0",
+  "clase": "tabla",
+  "en": "SPIRALING",
+  "es": ""
+ },
+ {
+  "id": "0x8321EA",
+  "clase": "tabla",
+  "en": "THIRSTY",
+  "es": ""
+ },
+ {
+  "id": "0x8321F2",
+  "clase": "tabla",
+  "en": "LOLLING",
+  "es": ""
+ },
+ {
+  "id": "0x8321FA",
+  "clase": "tabla",
+  "en": "SILKY",
+  "es": ""
+ },
+ {
+  "id": "0x832200",
+  "clase": "tabla",
+  "en": "SADLY",
+  "es": ""
+ },
+ {
+  "id": "0x832206",
+  "clase": "tabla",
+  "en": "HOPELESS",
+  "es": ""
+ },
+ {
+  "id": "0x83220F",
+  "clase": "tabla",
+  "en": "USELESS",
+  "es": ""
+ },
+ {
+  "id": "0x832217",
+  "clase": "tabla",
+  "en": "DROOLING",
+  "es": ""
+ },
+ {
+  "id": "0x832220",
+  "clase": "tabla",
+  "en": "EXCITING",
+  "es": ""
+ },
+ {
+  "id": "0x832229",
+  "clase": "tabla",
+  "en": "THICK",
+  "es": ""
+ },
+ {
+  "id": "0x83222F",
+  "clase": "tabla",
+  "en": "SMOOTH",
+  "es": ""
+ },
+ {
+  "id": "0x832236",
+  "clase": "tabla",
+  "en": "SLIMY",
+  "es": ""
+ },
+ {
+  "id": "0x83223C",
+  "clase": "tabla",
+  "en": "THIN",
+  "es": ""
+ },
+ {
+  "id": "0x832241",
+  "clase": "tabla",
+  "en": "BREAK",
+  "es": ""
+ },
+ {
+  "id": "0x832247",
+  "clase": "tabla",
+  "en": "VORACIOUS",
+  "es": ""
+ },
+ {
+  "id": "0x832251",
+  "clase": "tabla",
+  "en": "SCATTER",
+  "es": ""
+ },
+ {
+  "id": "0x832259",
+  "clase": "tabla",
+  "en": "AWESOME",
+  "es": ""
+ },
+ {
+  "id": "0x832261",
+  "clase": "tabla",
+  "en": "WIMPY",
+  "es": ""
+ },
+ {
+  "id": "0x832267",
+  "clase": "tabla",
+  "en": "WOBBLY",
+  "es": ""
+ },
+ {
+  "id": "0x83226E",
+  "clase": "tabla",
+  "en": "SHAKY",
+  "es": ""
+ },
+ {
+  "id": "0x832274",
+  "clase": "tabla",
+  "en": "RIPPED",
+  "es": ""
+ },
+ {
+  "id": "0x83227B",
+  "clase": "tabla",
+  "en": "SHREDDED",
+  "es": ""
+ },
+ {
+  "id": "0x832284",
+  "clase": "tabla",
+  "en": "INCREASING",
+  "es": ""
+ },
+ {
+  "id": "0x83228F",
+  "clase": "tabla",
+  "en": "YET",
+  "es": ""
+ },
+ {
+  "id": "0x832293",
+  "clase": "tabla",
+  "en": "DESTROYED",
+  "es": ""
+ },
+ {
+  "id": "0x83229D",
+  "clase": "tabla",
+  "en": "FIERY",
+  "es": ""
+ },
+ {
+  "id": "0x8322A3",
+  "clase": "tabla",
+  "en": "LOVEY-DOVEY",
+  "es": ""
+ },
+ {
+  "id": "0x8322AF",
+  "clase": "tabla",
+  "en": "HAPPILY",
+  "es": ""
+ },
+ {
+  "id": "0x8322B7",
+  "clase": "tabla",
+  "en": "ANTICIPATION",
+  "es": ""
+ },
+ {
+  "id": "0x832484",
+  "clase": "tabla",
+  "en": "APPEAL",
+  "es": ""
+ },
+ {
+  "id": "0x83248B",
+  "clase": "tabla",
+  "en": "EVENTS",
+  "es": ""
+ },
+ {
+  "id": "0x832492",
+  "clase": "tabla",
+  "en": "STAY-AT-HOME",
+  "es": ""
+ },
+ {
+  "id": "0x83249F",
+  "clase": "tabla",
+  "en": "BERRY",
+  "es": ""
+ },
+ {
+  "id": "0x8324A5",
+  "clase": "tabla",
+  "en": "CONTEST",
+  "es": ""
+ },
+ {
+  "id": "0x8324AD",
+  "clase": "tabla",
+  "en": "MC",
+  "es": ""
+ },
+ {
+  "id": "0x8324B0",
+  "clase": "tabla",
+  "en": "HALL OF FAME",
+  "es": ""
+ },
+ {
+  "id": "0x8324BD",
+  "clase": "tabla",
+  "en": "EVOLUTION",
+  "es": ""
+ },
+ {
+  "id": "0x8324C7",
+  "clase": "tabla",
+  "en": "HYPER",
+  "es": ""
+ },
+ {
+  "id": "0x8324CD",
+  "clase": "tabla",
+  "en": "BATTLE TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x8324DA",
+  "clase": "tabla",
+  "en": "STAR LEADERS",
+  "es": ""
+ },
+ {
+  "id": "0x8324E7",
+  "clase": "tabla",
+  "en": "BATTLE ROOM",
+  "es": ""
+ },
+ {
+  "id": "0x8324F3",
+  "clase": "tabla",
+  "en": "HIDDEN",
+  "es": ""
+ },
+ {
+  "id": "0x8324FA",
+  "clase": "tabla",
+  "en": "SECRET BASE",
+  "es": ""
+ },
+ {
+  "id": "0x832506",
+  "clase": "tabla",
+  "en": "BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x83250C",
+  "clase": "tabla",
+  "en": "CAPS",
+  "es": ""
+ },
+ {
+  "id": "0x832511",
+  "clase": "tabla",
+  "en": "MASTER",
+  "es": ""
+ },
+ {
+  "id": "0x832518",
+  "clase": "tabla",
+  "en": "RANK",
+  "es": ""
+ },
+ {
+  "id": "0x83251D",
+  "clase": "tabla",
+  "en": "RIBBON",
+  "es": ""
+ }
+]

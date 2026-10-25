@@ -1,0 +1,137 @@
+[
+{
+"nivel": "DUDOSO",
+"regla": "espacios",
+"dir": "0x1A811",
+"huella": "#cf66eab0",
+"es": "♂x{DYN_29}\\nx{DYN_79}",
+"en": "♂x{DYN_29}\\nx{DYN_79}",
+"detalle": "palabra repetida: «xX xX»"
+},
+{
+"nivel": "DUDOSO",
+"regla": "flecha",
+"dir": "0xD68B1",
+"huella": "#2c02fa84",
+"es": "♂t{DYN_8B}\\lX{DYN_F3}",
+"en": "♂t{DYN_8B}\\lX{DYN_F3}",
+"detalle": "palabra suelta en la última línea: «X{DYN_F3}»"
+},
+{
+"nivel": "DUDOSO",
+"regla": "flecha",
+"dir": "0x1533204",
+"huella": "#689a2256",
+"es": "todo el tiempo en las montañas?\\lMontañeros, ¿verdad?\\pEntonces ¿por qué no llaman a los\\nPOKéMON que viven en las montañas\\lPOKéMONtañeros?",
+"en": null,
+"detalle": "palabra suelta en la última línea: «POKéMONtañeros?»"
+},
+{
+"nivel": "DUDOSO",
+"regla": "flecha",
+"dir": "0x1533204",
+"huella": "#689a2256",
+"es": "todo el tiempo en las montañas?\\lMontañeros, ¿verdad?\\pEntonces ¿por qué no llaman a los\\nPOKéMON que viven en las montañas\\lPOKéMONtañeros?",
+"en": null,
+"detalle": "línea que acaba en «los» (corte tras artículo/pronombre)"
+},
+{
+"nivel": "DUDOSO",
+"regla": "espacios",
+"dir": "0x80E204",
+"huella": "#10323160",
+"es": "ì   Pokéseñuelo",
+"en": "ì   Poké Toy",
+"detalle": "doble espacio"
+},
+{
+"nivel": "AVISO",
+"regla": "pieza_pisada",
+"dir": "0x1080E54",
+"huella": "#25f153b6",
+"es": "(mapa)",
+"en": "(mapa)",
+"detalle": "mapa traducido (puntero 0x407990) usa 6 piezas que el inglés no usaba (0x31, 0x32, 0x102, 0x202, 0x253, 0x35F…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+},
+{
+"nivel": "AVISO",
+"regla": "pieza_pisada",
+"dir": "0x1275330",
+"huella": "#25f153b6",
+"es": "(mapa)",
+"en": "(mapa)",
+"detalle": "mapa traducido (puntero 0x409120) usa 4 piezas que el inglés no usaba (0x42, 0x53, 0x74, 0x35B…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+},
+{
+"nivel": "AVISO",
+"regla": "pieza_pisada",
+"dir": "0x1286460",
+"huella": "#25f153b6",
+"es": "(mapa)",
+"en": "(mapa)",
+"detalle": "mapa traducido (puntero 0x409278) usa 1 piezas que el inglés no usaba (0x63…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+},
+{
+"nivel": "AVISO",
+"regla": "pieza_pisada",
+"dir": "0x1289C00",
+"huella": "#25f153b6",
+"es": "(mapa)",
+"en": "(mapa)",
+"detalle": "mapa traducido (puntero 0x4092C8) usa 2 piezas que el inglés no usaba (0x300, 0x351…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+},
+{
+"nivel": "AVISO",
+"regla": "pieza_pisada",
+"dir": "0x1298958",
+"huella": "#25f153b6",
+"es": "(mapa)",
+"en": "(mapa)",
+"detalle": "mapa traducido (puntero 0x409410) usa 2 piezas que el inglés no usaba (0x1AB, 0x209…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+},
+{
+"nivel": "AVISO",
+"regla": "tabla_entrada",
+"dir": "0x836767",
+"huella": "#e21452fa",
+"es": "CLOUD CAP",
+"en": "CLOUD CAP",
+"detalle": "entrada 1 de una tabla traducida igual que el inglés (tabla en 0x83706C, paso 8)"
+},
+{
+"nivel": "ERROR",
+"regla": "grafico_vanilla_ingles",
+"dir": "0x3E6FC8",
+"huella": "#da39a3ee",
+"es": "",
+"en": "",
+"detalle": "gráfico LZ77 igual al de la vanilla inglesa (0x2FD188) y distinto en la castellana: rótulo/gráfico con texto sin traducir"
+},
+{
+"nivel": "ERROR",
+"regla": "grafico_vanilla_ingles",
+"dir": "0x882488",
+"huella": "#da39a3ee",
+"es": "",
+"en": "",
+"detalle": "gráfico LZ77 igual al de la vanilla inglesa (0x5E5770) y distinto en la castellana: rótulo/gráfico con texto sin traducir"
+},
+{
+"nivel": "ERROR",
+"regla": "grafico_vanilla_ingles",
+"dir": "0x1339324",
+"huella": "#da39a3ee",
+"es": "",
+"en": "",
+"detalle": "gráfico LZ77 igual al de la vanilla inglesa (0xD9BB44) y distinto en la castellana: rótulo/gráfico con texto sin traducir"
+},
+{
+"nivel": "ERROR",
+"regla": "grafico_vanilla_ingles",
+"dir": "0x1389378",
+"huella": "#da39a3ee",
+"es": "",
+"en": "",
+"detalle": "gráfico LZ77 igual al de la vanilla inglesa (0xDC8208) y distinto en la castellana: rótulo/gráfico con texto sin traducir"
+}
+]

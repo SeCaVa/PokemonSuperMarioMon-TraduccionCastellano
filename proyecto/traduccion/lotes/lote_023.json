@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x303838",
+  "clase": "tabla",
+  "en": "FANS: The TRAINER’s knowledge of\\nPOKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x303862",
+  "clase": "tabla",
+  "en": "FANS: The TRAINER’s kindness toward\\nall POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x303893",
+  "clase": "tabla",
+  "en": "FANS: The TRAINER’s amazing\\nBIKE-riding techniques!",
+  "es": ""
+ },
+ {
+  "id": "0x3038C7",
+  "clase": "tabla",
+  "en": "FANS: The TRAINER’s impressive\\nitem-buying style!",
+  "es": ""
+ },
+ {
+  "id": "0x3038F9",
+  "clase": "tabla",
+  "en": "FANS: The TRAINER’s charming way\\nof nicknaming POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x303931",
+  "clase": "tabla",
+  "en": "FANS: The TRAINER’s nifty style of\\ndecorating a SECRET BASE!",
+  "es": ""
+ },
+ {
+  "id": "0x30396E",
+  "clase": "tabla",
+  "en": "FANS: The TRAINER’s bold ways of\\nusing TMs!",
+  "es": ""
+ },
+ {
+  "id": "0x30399A",
+  "clase": "dialogo",
+  "en": "MC: As you’ve just seen, {STR_VAR_1}\\nis hot! Like, too hot to touch, yow!\\pAmong {STR_VAR_1}’s FANS\\nthere’s a special slogan!\\pMC: When I say {STR_VAR_1},\\nyou say…\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pMC: That’s right, when someone says,\\n“{STR_VAR_1}”…\\pCome back with, “{STR_VAR_2}\\n{STR_VAR_3}!”\\pThat has such a unique ring to it!\\nI can see why people become FANS\\lof {STR_VAR_1}!\\pOkay, you, in front of the TV, join us!\\nAll together now!\\pMC: When I say {STR_VAR_1},\\nyou say…\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pMC: Thanks for joining us, all you\\nwild FANS of {STR_VAR_1}!\\lThat’s the show! See you again!\\pMC: When I say {STR_VAR_1},\\nyou say…\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!",
+  "es": ""
+ },
+ {
+  "id": "0x303BDA",
+  "clase": "dialogo",
+  "en": "SPOT THE CUTIES!\\nPOKéMON IN RIBBONS!\\pHello, my sweet viewers!\\pI just know you’ll agree, but a POKéMON\\nwearing RIBBONS is simply divine!\\pToday, I want to share with you\\na lovely POKéMON I spotted while\\lout on a stroll in town.\\pToday’s featured pretty POKéMON\\nis {STR_VAR_1}’s {STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x303CE8",
+  "clase": "dialogo",
+  "en": "The number of RIBBONS that\\n{STR_VAR_2} wears is {STR_VAR_3}.\\pIt says a lot about how much\\n{STR_VAR_1} adores the POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x303D47",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} wears an amazing\\n{STR_VAR_3} RIBBONS!\\pIt speaks volumes about {STR_VAR_1}’s\\ncommitment to the POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x303D9F",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} wears an incredible\\n{STR_VAR_3} RIBBONS!\\pIt shows you {STR_VAR_1}’s total\\ndedication as a collector!",
+  "es": ""
+ },
+ {
+  "id": "0x303DF5",
+  "clase": "tabla",
+  "en": "Let us take a closer look at the many\\nRIBBONS worn by {STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x303E2F",
+  "clase": "dialogo",
+  "en": "The CHAMPION RIBBON is especially\\nfetching.\\p{STR_VAR_2} received it upon entering\\nthe HALL OF FAME.\\pIt verily draws out the bravery\\nof {STR_VAR_2}.\\p{STR_VAR_2} and the CHAMP RIBBON!\\nThe combination is super effective!",
+  "es": ""
+ },
+ {
+  "id": "0x303EEE",
+  "clase": "dialogo",
+  "en": "The COOL RIBBON is especially\\nfetching.\\p{STR_VAR_2} received it for winning\\na COOL CONTEST.\\pIt verily draws out the coolness\\nof {STR_VAR_2}.\\p{STR_VAR_2} and the COOL RIBBON!\\nThe combination is super effective!",
+  "es": ""
+ },
+ {
+  "id": "0x303FA5",
+  "clase": "dialogo",
+  "en": "The BEAUTY RIBBON is especially\\nfetching.\\p{STR_VAR_2} received it for winning\\na BEAUTY CONTEST.\\pIt verily draws out the beauty\\nof {STR_VAR_2}.\\p{STR_VAR_2} and the BEAUTY RIBBON!\\nThe combination is super effective!",
+  "es": ""
+ },
+ {
+  "id": "0x304060",
+  "clase": "dialogo",
+  "en": "The CUTE RIBBON is especially\\nfetching.\\p{STR_VAR_2} received it for winning\\na CUTE CONTEST.\\pIt verily draws out the cuteness\\nof {STR_VAR_2}.\\p{STR_VAR_2} and the CUTE RIBBON!\\nThe combination is super effective!",
+  "es": ""
+ },
+ {
+  "id": "0x304117",
+  "clase": "dialogo",
+  "en": "The SMART RIBBON is especially\\nfetching.\\p{STR_VAR_2} received it for winning\\na SMART CONTEST.\\pIt verily draws out the smartness\\nof {STR_VAR_2}.\\p{STR_VAR_2} and the SMART RIBBON!\\nThe combination is super effective!",
+  "es": ""
+ },
+ {
+  "id": "0x3041D2",
+  "clase": "dialogo",
+  "en": "The TOUGH RIBBON is especially\\nfetching.\\p{STR_VAR_2} received it for winning\\na TOUGH CONTEST.\\pIt verily draws out the toughness\\nof {STR_VAR_2}.\\p{STR_VAR_2} and the TOUGH RIBBON!\\nThe combination is super effective!",
+  "es": ""
+ },
+ {
+  "id": "0x30428D",
+  "clase": "dialogo",
+  "en": "The WINNING RIBBON is especially\\nfetching.\\p{STR_VAR_2} received it for its feats\\nat the BATTLE TOWER.\\pIt verily draws out the mightiness\\nof {STR_VAR_2}.\\p{STR_VAR_2} and the WINNING RIBBON!\\nThe combination is super effective!",
+  "es": ""
+ },
+ {
+  "id": "0x304353",
+  "clase": "dialogo",
+  "en": "The VICTORY RIBBON is especially\\nfetching.\\p{STR_VAR_2} received it for its feats\\nat the BATTLE TOWER.\\pIt verily draws out the incredible\\nmightiness of {STR_VAR_2}.\\p{STR_VAR_2} and the VICTORY RIBBON!\\nThe combination is super effective!",
+  "es": ""
+ },
+ {
+  "id": "0x304424",
+  "clase": "dialogo",
+  "en": "The ARTIST RIBBON is especially\\nfetching.\\p{STR_VAR_2} received it for being\\nthe model for an artist.\\pIt verily draws out the pop-star charm\\nof {STR_VAR_2}.\\p{STR_VAR_2} and the ARTIST RIBBON!\\nThe combination is super effective!",
+  "es": ""
+ },
+ {
+  "id": "0x3044EC",
+  "clase": "dialogo",
+  "en": "The Hard Worker RIBBON is\\nespecially fetching.\\p{STR_VAR_2} received it for being\\nan especially dedicated worker.\\pIt verily draws out the determination\\nof {STR_VAR_2}.\\p{STR_VAR_2} and the Hard Worker RIBBON!\\nThe combination is super effective!",
+  "es": ""
+ },
+ {
+  "id": "0x3045C4",
+  "clase": "dialogo",
+  "en": "…Sigh…\\pRIBBONS and POKéMON…\\nThey go so wonderfully together!\\pBefore I swoon,\\nI bid you all farewell!",
+  "es": ""
+ },
+ {
+  "id": "0x304629",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pWe’ve got some uplifting news from\\nthe BATTLE FRONTIER.",
+  "es": ""
+ },
+ {
+  "id": "0x304688",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\n{STR_VAR_2}-win-streak record while on\\lthe BATTLE TOWER’s SINGLE BATTLE\\lROOM challenge.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x3046FE",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\n{STR_VAR_2}-win-streak record while on\\lthe BATTLE TOWER’s DOUBLE BATTLE\\lROOM challenge.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x304774",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\n{STR_VAR_2}-win-streak record while on\\lthe BATTLE TOWER’s MULTI BATTLE\\lROOM challenge.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x3047E9",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\n{STR_VAR_2}-win-streak record while on\\lthe BATTLE TOWER’s LINK MULTI BATTLE\\lROOM challenge.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x304863",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\n{STR_VAR_2}-championship-streak record\\lcompeting in the BATTLE DOME’s\\lSINGLE BATTLE Tournaments.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x3048E2",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\n{STR_VAR_2}-championship-streak record\\lcompeting in the BATTLE DOME’s\\lDOUBLE BATTLE Tournaments.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x304961",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\n{STR_VAR_2}-win-streak record while on\\lthe BATTLE FACTORY’s Battle\\lSwap Single challenge.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x3049D9",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\n{STR_VAR_2}-win-streak record while on\\lthe BATTLE FACTORY’s Battle\\lSwap Double challenge.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x304A51",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\nrecord of clearing {STR_VAR_2} rooms\\lwhile on the BATTLE PIKE’s Battle\\lChoice challenge.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x304AC8",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\n{STR_VAR_2}-win-streak record while\\lcompeting in the BATTLE ARENA’s\\lSet KO Tournaments.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x304B3E",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\n{STR_VAR_2}-win-streak record while on\\lthe BATTLE PALACE’s SINGLE BATTLE\\lHALL challenge.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x304BB5",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\n{STR_VAR_2}-win-streak record while on\\lthe BATTLE PALACE’s DOUBLE BATTLE\\lHALL challenge.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x304C2C",
+  "clase": "dialogo",
+  "en": "The TRAINER {STR_VAR_1} set a new\\nrecord of clearing {STR_VAR_2} floors\\lwhile on the BATTLE PYRAMID’s\\lBattle Quest challenge.\\pHere’s to {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x304CA6",
+  "clase": "dialogo",
+  "en": "And to the three POKéMON, {STR_VAR_1},\\n{STR_VAR_2}, and {STR_VAR_3}!\\pCongratulations for your\\nrecord-breaking performance!",
+  "es": ""
+ },
+ {
+  "id": "0x304D06",
+  "clase": "dialogo",
+  "en": "And to the two POKéMON, {STR_VAR_1}\\nand {STR_VAR_2}!\\pCongratulations for your\\nrecord-breaking performance!",
+  "es": ""
+ },
+ {
+  "id": "0x304D5F",
+  "clase": "dialogo",
+  "en": "And to the four POKéMON: {STR_VAR_1}!\\p{STR_VAR_2}!\\p{STR_VAR_3}!",
+  "es": ""
+ },
+ {
+  "id": "0x304D84",
+  "clase": "dialogo",
+  "en": "And {STR_VAR_1}!\\pCongratulations for your\\nrecord-breaking performance!",
+  "es": ""
+ },
+ {
+  "id": "0x304DC2",
+  "clase": "dialogo",
+  "en": "Let’s hope for more record-setting\\nfeats from {STR_VAR_1} and the loyal\\lPOKéMON!\\pThat’s the news on POKéMON NEWS!",
+  "es": ""
+ },
+ {
+  "id": "0x304E2B",
+  "clase": "dialogo",
+  "en": "WHAT’S NO. 1 IN HOENN TODAY?\\nYes, it’s that time again!\\pHello, viewers! Are you giving your\\nbest at whatever you do?\\pLet’s have a look at the TRAINER\\nwho did the very best today!\\pToday’s no. 1 TRAINER is none other\\nthan {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x304F0B",
+  "clase": "dialogo",
+  "en": "In one day, {STR_VAR_1} spun the SLOTS\\nat the GAME CORNER {STR_VAR_2} times.\\pWhile playing, {STR_VAR_1} was heard\\nmurmuring, “For me, the reels don’t\\leven move…”\\lIsn’t that interesting?",
+  "es": ""
+ },
+ {
+  "id": "0x304FAA",
+  "clase": "dialogo",
+  "en": "In one day, {STR_VAR_1} played\\nthe ROULETTE game at the GAME\\lCORNER {STR_VAR_2} times.\\pWhile playing, {STR_VAR_1} shouted,\\n“Let the balls decide!”\\pThe TRAINER’s eyes were focused and\\nthe face showed concentration.",
+  "es": ""
+ },
+ {
+  "id": "0x305065",
+  "clase": "dialogo",
+  "en": "In one day, {STR_VAR_1} battled\\nwild POKéMON {STR_VAR_2} times!\\pApparently, {STR_VAR_1}’s POKéMON\\nhave grown incomparably stronger.\\pThey appear eager to battle anywhere,\\nanytime, and anyhow!",
+  "es": ""
+ },
+ {
+  "id": "0x305109",
+  "clase": "dialogo",
+  "en": "In just one day, {STR_VAR_1} spun\\nthe BERRY BLENDER {STR_VAR_2} times!\\pToward the end, even {STR_VAR_1}\\nseemed to get dizzy.\\pThe TRAINER appeared to totter\\naround like a SPINDA!",
+  "es": ""
+ },
+ {
+  "id": "0x3051A0",
+  "clase": "dialogo",
+  "en": "In just one day, {STR_VAR_1} planted\\n{STR_VAR_2} BERRIES!\\pAs a result, {STR_VAR_1}’s clothes\\nbecame filthy with dirt.\\pWhere the TRAINER planted, countless\\nflowers have burst into bloom.\\pThe flowers are said to soothe\\nthe emotions of people.",
+  "es": ""
+ },
+ {
+  "id": "0x305276",
+  "clase": "dialogo",
+  "en": "In just one day, {STR_VAR_1} picked\\n{STR_VAR_2} BERRIES!\\p{STR_VAR_1}’s BAG became so filled\\nwith BERRIES, the TRAINER had trouble\\lwalking afterward!",
+  "es": ""
+ },
+ {
+  "id": "0x3052F0",
+  "clase": "dialogo",
+  "en": "In just one day, {STR_VAR_1} obtained\\n{STR_VAR_2} Battle Points!\\p{STR_VAR_1} was later seen wrestling\\nwith the choice of exchanging\\lthe Battle Points for a cool item or\\la nifty interior decoration.\\pThe TRAINER reportedly was grinning\\nwhile mulling options.",
+  "es": ""
+ },
+ {
+  "id": "0x3053D6",
+  "clase": "dialogo",
+  "en": "Well, isn’t that something!\\p{STR_VAR_1}!\\nYou’re today’s no. 1 TRAINER!\\pViewers, take heart from {STR_VAR_1}!\\nYou, too, can be no. 1 every day!",
+  "es": ""
+ },
+ {
+  "id": "0x305453",
+  "clase": "dialogo",
+  "en": "SECRET BASE SECRETS!\\pWhat do TRAINERS do in the secrecy\\nof SECRET BASES?\\pToday, we investigate {STR_VAR_1}’s\\nSECRET BASE.\\pOh? It looks like {STR_VAR_2} has come\\nfor a visit.\\pLet’s have a peek!\\pWhat will {STR_VAR_2} do?",
+  "es": ""
+ },
+ {
+  "id": "0x305513",
+  "clase": "tabla",
+  "en": "What will {STR_VAR_2} do next?",
+  "es": ""
+ },
+ {
+  "id": "0x305529",
+  "clase": "tabla",
+  "en": "And now, what will {STR_VAR_2} do?",
+  "es": ""
+ },
+ {
+  "id": "0x305543",
+  "clase": "dialogo",
+  "en": "In the end, {STR_VAR_2} took {STR_VAR_3} steps\\nin {STR_VAR_1}’s SECRET BASE before\\lleaving.",
+  "es": ""
+ },
+ {
+  "id": "0x305584",
+  "clase": "dialogo",
+  "en": "Hmm…\\pIt appears as if {STR_VAR_1}’s SECRET\\nBASE failed to interest {STR_VAR_2}…",
+  "es": ""
+ },
+ {
+  "id": "0x3055C2",
+  "clase": "tabla",
+  "en": "{STR_VAR_2} appears to have enjoyed\\n{STR_VAR_1}’s SECRET BASE thoroughly.",
+  "es": ""
+ },
+ {
+  "id": "0x3055FA",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} appears to have become\\na huge fan of {STR_VAR_1}’s\\lSECRET BASE.",
+  "es": ""
+ },
+ {
+  "id": "0x305634",
+  "clase": "dialogo",
+  "en": "Viewers may want to check out\\n{STR_VAR_1}’s SECRET BASE, too.\\pTune in next time as we visit another\\nSECRET BASE! Thanks for joining us!",
+  "es": ""
+ },
+ {
+  "id": "0x3056B3",
+  "clase": "dialogo",
+  "en": "The visitor has stopped!\\pThe visitor isn’t moving at all!\\pWas {STR_VAR_1}’s SECRET BASE\\nthat unimpressive?",
+  "es": ""
+ },
+ {
+  "id": "0x305715",
+  "clase": "dialogo",
+  "en": "The visitor has stopped!\\pThe visitor isn’t moving at all!\\pIs it fatigue?\\nHas the visitor grown weary?",
+  "es": ""
+ },
+ {
+  "id": "0x30577B",
+  "clase": "dialogo",
+  "en": "The visitor sat down on a chair!\\nThe visitor is seated!\\pLook at that look of delight!\\pThat chair must be very comfortable\\nto get that response!",
+  "es": ""
+ },
+ {
+  "id": "0x30580B",
+  "clase": "dialogo",
+  "en": "The visitor charged at a balloon!\\pIt burst!\\nOh, my goodness, it popped!\\pThe visitor appears startled by\\nthe sudden noise!",
+  "es": ""
+ },
+ {
+  "id": "0x305885",
+  "clase": "dialogo",
+  "en": "The visitor entered a TENT!\\pThe visitor is running around!\\pOh, my, the visitor is frolicking!\\pThe visitor appears surprised by\\nthe TENT’s size!",
+  "es": ""
+ },
+ {
+  "id": "0x305915",
+  "clase": "dialogo",
+  "en": "The visitor is examining\\na potted plant!\\pThe visitor has surprisingly\\nmature taste!",
+  "es": ""
+ },
+ {
+  "id": "0x305969",
+  "clase": "dialogo",
+  "en": "The visitor is examining\\na GOLD SHIELD!\\pThe visitor’s eyes appear to be\\nlit up with wonder!",
+  "es": ""
+ },
+ {
+  "id": "0x3059C5",
+  "clase": "dialogo",
+  "en": "The visitor is examining\\na SILVER SHIELD!\\pThe visitor appears to be wide-eyed!",
+  "es": ""
+ },
+ {
+  "id": "0x305A14",
+  "clase": "dialogo",
+  "en": "The visitor is examining\\na GLASS ORNAMENT!\\pOh, no!\\pThe visitor is touching it!\\pIt’s getting covered with\\nfingerprints…",
+  "es": ""
+ },
+ {
+  "id": "0x305A8B",
+  "clase": "dialogo",
+  "en": "The visitor is watching television!\\pLooks like we have a big fan of TV!",
+  "es": ""
+ },
+ {
+  "id": "0x305AD3",
+  "clase": "dialogo",
+  "en": "The visitor stomped on a MUD BALL!\\pThe visitor looks delighted!",
+  "es": ""
+ },
+ {
+  "id": "0x305B13",
+  "clase": "dialogo",
+  "en": "…Oh?\\pThe visitor is reaching for their own\\nBAG and rummaging about in it!\\pThe visitor pulled out\\none {STR_VAR_2}!\\pLook at the visitor smile while\\nholding up the {STR_VAR_2}!\\pIt’s like a TV commercial!",
+  "es": ""
+ },
+ {
+  "id": "0x305BCA",
+  "clase": "tabla",
+  "en": "The visitor grabs a cushion and…",
+  "es": ""
+ },
+ {
+  "id": "0x305BEB",
+  "clase": "dialogo",
+  "en": "…begins hitting it!\\pIs the visitor under a lot of stress?",
+  "es": ""
+ },
+ {
+  "id": "0x305C25",
+  "clase": "dialogo",
+  "en": "…hugs it tight!\\pCould the visitor be feeling happy\\nabout something?",
+  "es": ""
+ },
+ {
+  "id": "0x305C69",
+  "clase": "dialogo",
+  "en": "The visitor is chatting with\\n{STR_VAR_1}!\\pIt looks like they’re going to\\nhave a battle!\\pAnd…\\pIt’s the visitor!\\nThe visitor won an away match!\\pThe visitor is doing\\na victory dance!",
+  "es": ""
+ },
+ {
+  "id": "0x305D14",
+  "clase": "dialogo",
+  "en": "The visitor is chatting with\\n{STR_VAR_1}!\\pIt looks like they’re going to\\nhave a battle!\\pAnd…\\pIt’s {STR_VAR_1}!\\nThe visitor has lost!\\pThe visitor looks dejected!",
+  "es": ""
+ },
+ {
+  "id": "0x305DA3",
+  "clase": "dialogo",
+  "en": "The visitor is chatting with\\n{STR_VAR_1}!\\pIt looks like they’re going to\\nhave a battle!\\pAnd…\\pNo, the visitor has refused!\\pThere won’t be a battle after all!\\pDid the visitor find {STR_VAR_1}\\nunappealing?",
+  "es": ""
+ },
+ {
+  "id": "0x305E5C",
+  "clase": "dialogo",
+  "en": "The visitor is staring intently\\nat a poster!\\pIs the poster to the visitor’s\\nliking?\\p…But… There’s something disturbing\\nabout the visitor’s stares.",
+  "es": ""
+ },
+ {
+  "id": "0x305EEF",
+  "clase": "dialogo",
+  "en": "The visitor stepped on a NOTE MAT!\\p…Hmm…\\nThe visitor composed a funny tune!",
+  "es": ""
+ },
+ {
+  "id": "0x305F3B",
+  "clase": "dialogo",
+  "en": "The visitor is chatting with\\n{STR_VAR_1}!\\pIt looks like they’re going to\\nhave a battle!\\pAnd…\\pIt’s a draw!\\nNothing’s resolved!\\pBoth TRAINERS appear to be very\\ndisappointed!",
+  "es": ""
+ },
+ {
+  "id": "0x305FDE",
+  "clase": "dialogo",
+  "en": "The visitor stepped on\\na SPIN MAT!\\pIt looks like the visitor is dizzy!\\pThe visitor is tottering about!\\nLook out!",
+  "es": ""
+ },
+ {
+  "id": "0x30604F",
+  "clase": "dialogo",
+  "en": "The visitor is reaching for\\na SAND ORNAMENT!\\pOh!\\pIt crumbled!\\nIt’s fallen apart!\\pThe visitor looks sheepish\\nand guilty!",
+  "es": ""
+ },
+ {
+  "id": "0x3060C7",
+  "clase": "dialogo",
+  "en": "The visitor is rubbing a desktop\\nwith their finger!\\pApparently, the visitor disapproves\\nof dust!\\pThe visitor is surprisingly concerned\\nabout neatness!",
+  "es": ""
+ },
+ {
+  "id": "0x30615E",
+  "clase": "dialogo",
+  "en": "The visitor is staring at a BRICK!\\pPerhaps the visitor is thinking about\\nthe object on the BRICK.",
+  "es": ""
+ },
+ {
+  "id": "0x3061C0",
+  "clase": "dialogo",
+  "en": "The visitor is walking across\\nthe SOLID BOARD.\\pThe visitor keeps looking down.\\pThe visitor appears to be surprisingly\\ntimid and cautious!",
+  "es": ""
+ },
+ {
+  "id": "0x30624A",
+  "clase": "dialogo",
+  "en": "The visitor is looking intently\\nat a FENCE!\\pHas a new idea for a trap popped\\ninto the visitor’s head?",
+  "es": ""
+ },
+ {
+  "id": "0x3062B0",
+  "clase": "dialogo",
+  "en": "The visitor stepped on\\na GLITTER MAT!\\pThe visitor is striking a variety\\nof poses!\\pThe visitor appears to be fantasizing\\nabout being an idol!",
+  "es": ""
+ },
+ {
+  "id": "0x30633D",
+  "clase": "dialogo",
+  "en": "The visitor is staring intently\\nat a TIRE!\\pCould the visitor be thinking about\\nthe kind of car that would use it?",
+  "es": ""
+ },
+ {
+  "id": "0x3063AF",
+  "clase": "dialogo",
+  "en": "The visitor climbed a STAND!\\pThe visitor is looking out across\\n{STR_VAR_1}’s BASE from high up!\\pAnd…\\pLets loose a roar!\\nThe visitor is roaring!",
+  "es": ""
+ },
+ {
+  "id": "0x306436",
+  "clase": "dialogo",
+  "en": "The visitor charged headlong into\\na BREAKABLE DOOR!\\pThe visitor is laughing uproariously!",
+  "es": ""
+ },
+ {
+  "id": "0x306490",
+  "clase": "dialogo",
+  "en": "The visitor is talking to a DOLL!\\p…It’s a little creepy…",
+  "es": ""
+ },
+ {
+  "id": "0x3064C9",
+  "clase": "dialogo",
+  "en": "The visitor is climbing the ladder\\non a SLIDE!\\pAnd…\\pThe visitor slid down!\\pLooks like the visitor is having\\na grand old time!",
+  "es": ""
+ },
+ {
+  "id": "0x306547",
+  "clase": "dialogo",
+  "en": "The visitor is climbing the ladder\\non a SLIDE!\\pAnd…\\pThe visitor went back down\\nthe ladder!\\pDid the visitor suddenly chicken out?",
+  "es": ""
+ },
+ {
+  "id": "0x3065C8",
+  "clase": "dialogo",
+  "en": "The visitor stepped on\\na JUMP MAT!\\pThe visitor jumped once!\\pJumped twice!\\pAnd a successful landing!\\pThe visitor is clapping!\\nWhat a solo performance!",
+  "es": ""
+ },
+ {
+  "id": "0x30665E",
+  "clase": "dialogo",
+  "en": "SAFARI FAN CLUB!\\pREPORTER: All right, mates!\\nTossing them SAFARI BALLS, are you?\\pYou can bet I am here in the SAFARI\\nZONE chock-full of amazing POKéMON!\\pLet’s get with it and have a chat with\\nthis good fellow of a SAFARI GUIDE!\\pAll right, mate, how are the visiting\\nTRAINERS looking?",
+  "es": ""
+ },
+ {
+  "id": "0x30677A",
+  "clase": "dialogo",
+  "en": "GUIDE: Everyone seems to be going\\nhard at it.\\p{STR_VAR_1} is doing especially well.\\pWhy, before, {STR_VAR_1} caught\\n{STR_VAR_2} POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x3067E8",
+  "clase": "tabla",
+  "en": "The TRAINER is clever with {PO}{KE}{BL}{OC}{K}S.\\nUsed {STR_VAR_2} that time, I think.",
+  "es": ""
+ },
+ {
+  "id": "0x306827",
+  "clase": "dialogo",
+  "en": "The TRAINER didn’t use a single\\n{PO}{KE}{BL}{OC}{K}! Not a one!\\pThere’s an expert for you.",
+  "es": ""
+ },
+ {
+  "id": "0x306874",
+  "clase": "dialogo",
+  "en": "REPORTER: Is that right, then?\\pSounds like our mate {STR_VAR_1}\\nis a stout SAFARI master!\\pGUIDE: I hope the TRAINER comes back\\nand shows us that great technique.",
+  "es": ""
+ },
+ {
+  "id": "0x30690D",
+  "clase": "dialogo",
+  "en": "GUIDE: No one seems to be doing\\nvery well.\\p{STR_VAR_1} had it especially bad.\\pWhy, before, the TRAINER only\\nmanaged to catch {STR_VAR_2} POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x30698D",
+  "clase": "dialogo",
+  "en": "GUIDE: No one seems to be doing\\nvery well.\\p{STR_VAR_1} had it especially bad.\\pWhy, before, the TRAINER didn’t\\ncatch one POKéMON. Not a one!",
+  "es": ""
+ },
+ {
+  "id": "0x306A10",
+  "clase": "dialogo",
+  "en": "The TRAINER does use {PO}{KE}{BL}{OC}{K}S.\\nUsed {STR_VAR_2} that time, I think.\\pBut, boy, I wish the TRAINER would\\nget a bit better at this.",
+  "es": ""
+ },
+ {
+  "id": "0x306A86",
+  "clase": "dialogo",
+  "en": "I think the TRAINER would have better\\nluck using {PO}{KE}{BL}{OC}{K}S, which weren’t\\lused at all that time.",
+  "es": ""
+ },
+ {
+  "id": "0x306AE4",
+  "clase": "dialogo",
+  "en": "REPORTER: Is that right, then?\\pSounds like our mate {STR_VAR_1}\\nneeds more SAFARI seasoning.\\pGUIDE: I hope the TRAINER visits\\nover and over to get the hang of it.",
+  "es": ""
+ },
+ {
+  "id": "0x306B7E",
+  "clase": "dialogo",
+  "en": "REPORTER: Quite right, it is!\\nFacing up to challenges is important!\\pViewers, come on down to the SAFARI\\nand make the challenge yourself!\\pUntil next time, cheerio!",
+  "es": ""
+ },
+ {
+  "id": "0x306C21",
+  "clase": "dialogo",
+  "en": "“POKéMON CONTEST LIVE UPDATES!”\\pMC: Thanks for joining us!\\pWe’re live from the just-ended\\n{STR_VAR_1} site.\\pThe hall is still filled with\\nan audience unwilling to leave.\\pSpectator: {STR_VAR_2}!\\pSpectator: {STR_VAR_3}!\\pMC: As you’ve just heard, the CONTEST\\nwas won by the POKéMON {STR_VAR_2}\\lof {STR_VAR_3}.\\pSpectator: {STR_VAR_2}!\\nYou’re the best!\\pSpectator: {STR_VAR_3}!\\nWay to go!\\pMC: Let’s hear what the fans have\\nto say about this CONTEST.",
+  "es": ""
+ },
+ {
+  "id": "0x306D9E",
+  "clase": "dialogo",
+  "en": "Spectator: The {STR_VAR_2} was tops in\\nboth primary and secondary judging!\\pThat {STR_VAR_2} will keep winning!",
+  "es": ""
+ },
+ {
+  "id": "0x306DFB",
+  "clase": "dialogo",
+  "en": "Spectator: The {STR_VAR_2} didn’t do\\nwell in the primary judging, but it\\lcleaned up in the secondary judging!\\pIt was a miraculous comeback\\nfor that {STR_VAR_2}. Yippee!",
+  "es": ""
+ },
+ {
+  "id": "0x306E92",
+  "clase": "dialogo",
+  "en": "Spectator: The {STR_VAR_2} remained\\nconsistent throughout both primary\\land secondary judging.\\p{STR_VAR_3} and the {STR_VAR_2},\\nthey’re no ordinary combo!",
+  "es": ""
+ },
+ {
+  "id": "0x306F11",
+  "clase": "dialogo",
+  "en": "Spectator: In terms of being {STR_VAR_1},\\nthat {STR_VAR_2} was outstanding.\\pI hope it makes better appeals\\nnext time, though.",
+  "es": ""
+ },
+ {
+  "id": "0x306F7D",
+  "clase": "dialogo",
+  "en": "Spectator: When the {STR_VAR_2} got\\nnervous, I couldn’t stop myself from\\lshouting encouragement.\\pI’d like to say this to that\\n{STR_VAR_2}, “Congratulations!”",
+  "es": ""
+ },
+ {
+  "id": "0x307009",
+  "clase": "dialogo",
+  "en": "Spectator: That {STR_VAR_2}’s appeal\\nstartled even me!\\p{STR_VAR_2}, you were awesome!",
+  "es": ""
+ },
+ {
+  "id": "0x30704D",
+  "clase": "dialogo",
+  "en": "Spectator: That {STR_VAR_2}’s combo\\nappeal was stunning!\\pIt’s shaken me to the core!",
+  "es": ""
+ },
+ {
+  "id": "0x307099",
+  "clase": "tabla",
+  "en": "Spectator: The winning {STR_VAR_2}’s\\nappeal got my heart pounding!",
+  "es": ""
+ },
+ {
+  "id": "0x3070D3",
+  "clase": "tabla",
+  "en": "{STR_VAR_2}!\\nYou were cool!",
+  "es": ""
+ },
+ {
+  "id": "0x3070E6",
+  "clase": "tabla",
+  "en": "{STR_VAR_2}!\\nYou were beautiful!",
+  "es": ""
+ },
+ {
+  "id": "0x3070FE",
+  "clase": "tabla",
+  "en": "{STR_VAR_2}!\\nYou were cute!",
+  "es": ""
+ },
+ {
+  "id": "0x307111",
+  "clase": "tabla",
+  "en": "{STR_VAR_2}!\\nYou were smart!",
+  "es": ""
+ },
+ {
+  "id": "0x307125",
+  "clase": "tabla",
+  "en": "{STR_VAR_2}!\\nYou were tough!",
+  "es": ""
+ },
+ {
+  "id": "0x307139",
+  "clase": "tabla",
+  "en": "Spectator: The winning {STR_VAR_2}’s\\nappeal still has my heart pounding!",
+  "es": ""
+ },
+ {
+  "id": "0x307179",
+  "clase": "tabla",
+  "en": "{STR_VAR_2}!\\nYou’re the last word in cool!",
+  "es": ""
+ },
+ {
+  "id": "0x30719B",
+  "clase": "tabla",
+  "en": "{STR_VAR_2}!\\nYou’re the most beautiful!",
+  "es": ""
+ },
+ {
+  "id": "0x3071BA",
+  "clase": "tabla",
+  "en": "{STR_VAR_2}!\\nYou’re simply the cutest!",
+  "es": ""
+ },
+ {
+  "id": "0x3071D8",
+  "clase": "tabla",
+  "en": "{STR_VAR_2}!\\nYou’re the smartest among the smart!",
+  "es": ""
+ },
+ {
+  "id": "0x307201",
+  "clase": "tabla",
+  "en": "{STR_VAR_2}!\\nYou’re the toughest of the tough!",
+  "es": ""
+ },
+ {
+  "id": "0x307227",
+  "clase": "dialogo",
+  "en": "Spectator: Even when the {STR_VAR_2}\\ntook a break from making appeals,\\lI couldn’t take my eyes off it.\\pI’m captivated by that {STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x3072A0",
+  "clase": "dialogo",
+  "en": "Spectator: When the {STR_VAR_2} was\\nstartled by another POKéMON’s appeal,\\lI was close to tears.\\p{STR_VAR_2}, you were resilient!\\nWay to go!",
+  "es": ""
+ },
+ {
+  "id": "0x30731A",
+  "clase": "dialogo",
+  "en": "Spectator: Oh…\\nThat {STR_VAR_2}’s {STR_VAR_3}!\\l{STR_VAR_2}’s {STR_VAR_3}!\\l{STR_VAR_2}’s {STR_VAR_3}!\\lHow could it be so wonderful?",
+  "es": ""
+ },
+ {
+  "id": "0x307367",
+  "clase": "dialogo",
+  "en": "MC: Well, there you have it. This place\\nis full of the {STR_VAR_1}’s fans!\\pI should also mention that another\\nPOKéMON, {STR_VAR_2}’s {STR_VAR_3}, \\lcaught my eye.\\p{STR_VAR_2}’s {STR_VAR_3}…",
+  "es": ""
+ },
+ {
+  "id": "0x3073F7",
+  "clase": "dialogo",
+  "en": "It failed to make a single appeal during\\nsecondary judging out of nervousness.\\pNext time, I would like to see this\\n{STR_VAR_1} make even one appeal.",
+  "es": ""
+ },
+ {
+  "id": "0x307483",
+  "clase": "dialogo",
+  "en": "It came dead last in both primary\\nand secondary judging.\\pI hope that {STR_VAR_1} will retrain this\\n{STR_VAR_2} and erase the shame of\\lthis undisputed last-place finish.",
+  "es": ""
+ },
+ {
+  "id": "0x30751A",
+  "clase": "dialogo",
+  "en": "It failed to take advantage of\\nthe audience’s excitement and make\\lan appropriate appeal.\\pWe hope {STR_VAR_1} will learn how to get\\na feel for the audience and whip their\\lexcitement to a fever pitch next time.",
+  "es": ""
+ },
+ {
+  "id": "0x3075E2",
+  "clase": "dialogo",
+  "en": "While finishing first in the primary\\njudging, its appeals in the secondary\\ljudging failed to click.\\pIt suffered a humiliating come-from-\\nbehind loss.\\pI’m sure {STR_VAR_1} is studying how to\\nmake more effective appeals now.",
+  "es": ""
+ },
+ {
+  "id": "0x3076B8",
+  "clase": "dialogo",
+  "en": "The audience never got excited by its\\nappeals during the secondary judging.\\pWe hope it will stop worrying about\\nother POKéMON and learn to pitch\\lits appeals to the audience more.",
+  "es": ""
+ },
+ {
+  "id": "0x30776B",
+  "clase": "dialogo",
+  "en": "It lost to {STR_VAR_1}’s {STR_VAR_2}\\nby only a small margin.\\pIt must be heartbreaking to come\\nso close to victory only to fail.\\pI wouldn’t be surprised if {STR_VAR_3}\\nwere weeping over this outcome.",
+  "es": ""
+ },
+ {
+  "id": "0x307777",
+  "clase": "dialogo",
+  "en": "Á’s {STR_VAR_2}\\nby only a small margin.\\pIt must be heartbreaking to come\\nso close to victory only to fail.\\pI wouldn’t be surprised if {STR_VAR_3}\\nwere weeping over this outcome.",
+  "es": ""
+ },
+ {
+  "id": "0x307817",
+  "clase": "dialogo",
+  "en": "It disappointed the JUDGE by\\nrepeating the same appeals.\\pIt’s an unforgivable error in any\\nCONTEST, and the POKéMON paid.\\p{STR_VAR_1} should feel guilty for\\nthis sorry showing.",
+  "es": ""
+ },
+ {
+  "id": "0x3078BF",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} turned in a valiant effort,\\nbut…\\pIt was all for naught, finishing last.\\p{STR_VAR_1} should learn from this loss\\nand put the knowledge to good use.",
+  "es": ""
+ },
+ {
+  "id": "0x30794C",
+  "clase": "dialogo",
+  "en": "I’d like to end this program with our\\nusual farewell to the winners.\\pThis time, it’s {STR_VAR_1} and\\nthe {STR_VAR_2}!\\pMC: Is everyone ready?\\nAll together now!\\pAudience: {STR_VAR_1}! {STR_VAR_2}!\\nCongratulations!\\lYou’re the CONTEST winner!",
+  "es": ""
+ },
+ {
+  "id": "0x307A17",
+  "clase": "dialogo",
+  "en": "“POKéMON BATTLE UPDATE!”\\pBringing you the results of POKéMON\\nbattles as they come in!",
+  "es": ""
+ },
+ {
+  "id": "0x307A6D",
+  "clase": "dialogo",
+  "en": "The TRAINERS {STR_VAR_1} and\\n{STR_VAR_2} faced each other in\\la {STR_VAR_3} BATTLE.\\pThis match ended in victory for\\n{STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x307AC9",
+  "clase": "dialogo",
+  "en": "In the battle, {STR_VAR_1}’s\\n{STR_VAR_2} was a formidable force\\lusing {STR_VAR_3}!",
+  "es": ""
+ },
+ {
+  "id": "0x307B01",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s {STR_VAR_2} had a weak\\nshowing that really hurt.",
+  "es": ""
+ },
+ {
+  "id": "0x307B2E",
+  "clase": "dialogo",
+  "en": "Congratulations on your victory,\\n{STR_VAR_1}!\\pAnd for the defeated {STR_VAR_2},\\nwe hope for a better result next time!\\pThis concludes this episode of\\n“POKéMON BATTLE UPDATE!”",
+  "es": ""
+ },
+ {
+  "id": "0x307BCB",
+  "clase": "dialogo",
+  "en": "The teams of TRAINERS {STR_VAR_1} and\\n{STR_VAR_2} met in a MULTI BATTLE.\\pThis match ended in victory for\\n{STR_VAR_1}’s team.",
+  "es": ""
+ },
+ {
+  "id": "0x307C2D",
+  "clase": "dialogo",
+  "en": "In the battle, the {STR_VAR_2} on\\n{STR_VAR_1}’s team was a formidable\\lforce using {STR_VAR_3}.",
+  "es": ""
+ },
+ {
+  "id": "0x307C71",
+  "clase": "dialogo",
+  "en": "The weak showing by the {STR_VAR_3}\\non {STR_VAR_2}’s team really hurt.\\pCongratulations on your team’s\\nvictory, {STR_VAR_1}!\\pAs for the defeated {STR_VAR_2}’s team,\\nwe hope for a better result next time!\\pThis concludes this episode of\\n“POKéMON BATTLE UPDATE!”",
+  "es": ""
+ },
+ {
+  "id": "0x307D50",
+  "clase": "dialogo",
+  "en": "GABBY: Oh! We’ve just spotted a tough-\\nlooking TRAINER here of all places!\\pOkay, roll camera!\\nLet’s get this interview.",
+  "es": ""
+ },
+ {
+  "id": "0x307DC8",
+  "clase": "dialogo",
+  "en": "GABBY: Oh! You’re {PLAYER}! Hi!\\nDo you remember us from last time?\\pCan you show us how much stronger\\nyou’ve become? Okay, cue interview!",
+  "es": ""
+ },
+ {
+  "id": "0x307E4B",
+  "clase": "dialogo",
+  "en": "GABBY: My eyes didn’t lie!\\nI did discover an astonishing TRAINER!",
+  "es": ""
+ },
+ {
+  "id": "0x307E8D",
+  "clase": "dialogo",
+  "en": "GABBY: Awesome! Awesome!\\nWho are you?!\\pI knew we were onto something wild\\nwhen we spotted you!\\pOh, please let me explain. We travel\\naround everywhere interviewing all\\lsorts of TRAINERS.\\pSo, would you give us a bit of your time\\nfor an interview?",
+  "es": ""
+ },
+ {
+  "id": "0x307F82",
+  "clase": "dialogo",
+  "en": "GABBY: “{STR_VAR_1}!”\\pRemember? That’s the quote you gave\\nus as the battle clincher last time.\\pI never, ever forget stuff like that!",
+  "es": ""
+ },
+ {
+  "id": "0x307FFE",
+  "clase": "dialogo",
+  "en": "The last time we battled, you stomped\\nus before we could brace ourselves…\\pAnyway, what do you think?\\nDo you want to be interviewed again?",
+  "es": ""
+ },
+ {
+  "id": "0x308088",
+  "clase": "dialogo",
+  "en": "The last time we battled, didn’t you\\nthrow a POKé BALL at us?\\pWe were shocked! So we told everyone,\\njust everyone, about it!\\pAnyway, what do you think?\\nDo you want to be interviewed again?",
+  "es": ""
+ },
+ {
+  "id": "0x308145",
+  "clase": "dialogo",
+  "en": "The last time we battled, your item\\nskills cleverly did us in.\\pAnyway, what do you think?\\nDo you want to be interviewed again?",
+  "es": ""
+ },
+ {
+  "id": "0x3081C4",
+  "clase": "dialogo",
+  "en": "The last time we battled, we managed\\nto look respectable.\\pAnyway, what do you think?\\nDo you want to be interviewed again?",
+  "es": ""
+ },
+ {
+  "id": "0x30823E",
+  "clase": "dialogo",
+  "en": "Anyway, what do you think?\\nDo you want to be interviewed again?",
+  "es": ""
+ },
+ {
+  "id": "0x30827E",
+  "clase": "dialogo",
+  "en": "You will?\\nThank you!\\pOkay, I need you to describe your\\nfeelings about our battle, but it\\lhas to be short and sweet. Go!",
+  "es": ""
+ },
+ {
+  "id": "0x3082F6",
+  "clase": "dialogo",
+  "en": "GABBY: Mmm, yeah!\\nThat’s the perfect clincher!\\pI get the feeling that this will make\\na great TV show.\\pThere’s a chance that they’ll air this\\non TV, so make sure to look for us!\\pOkay!\\nWe’ll be seeing you!",
+  "es": ""
+ },
+ {
+  "id": "0x3083C2",
+  "clase": "dialogo",
+  "en": "GABBY: Oh…\\pOkay, but don’t give up!\\nWe’ll be keeping an eye out for you!",
+  "es": ""
+ },
+ {
+  "id": "0x30840B",
+  "clase": "dialogo",
+  "en": "GABBY: We’ll be keeping an eye out\\nfor you!",
+  "es": ""
+ },
+ {
+  "id": "0x308437",
+  "clase": "dialogo",
+  "en": "GABBY: Is there a strong TRAINER\\nanywhere with a lot of POKéMON?",
+  "es": ""
+ },
+ {
+  "id": "0x308478",
+  "clase": "dialogo",
+  "en": "GABBY: Wow, you are something!\\pYou’ve gotten a lot stronger--a lot--\\nsince we last battled.\\pWe were right about you when we\\nspotted you as a hot TRAINER.\\pSo, anyway, what do you think?\\nAre you willing to give us an interview\\lthis time?",
+  "es": ""
+ },
+ {
+  "id": "0x308564",
+  "clase": "dialogo",
+  "en": "GABBY: That was an intense battle!\\nDid you get all that on camera?",
+  "es": ""
+ },
+ {
+  "id": "0x3085A7",
+  "clase": "dialogo",
+  "en": "TY: Hey, lookie here! A tough-looking\\nTRAINER here, of all places!\\lCamera’s rolling!",
+  "es": ""
+ },
+ {
+  "id": "0x3085FC",
+  "clase": "dialogo",
+  "en": "TY: Hey, lookie here!\\nI remember you!\\pI’ll get this battle all on this\\nhere camera!",
+  "es": ""
+ },
+ {
+  "id": "0x308650",
+  "clase": "dialogo",
+  "en": "TY: You’re a natural!\\nGot me some prime footage right here!",
+  "es": ""
+ },
+ {
+  "id": "0x30868C",
+  "clase": "dialogo",
+  "en": "TY: Do you only have the one POKéMON\\nand that’s it?\\pIf you had more POKéMON, it’d make for\\nbetter footage, but…",
+  "es": ""
+ },
+ {
+  "id": "0x3086FC",
+  "clase": "dialogo",
+  "en": "TY: Yep, we sure spotted a hot TRAINER.\\nThis is a huge scoop for us!",
+  "es": ""
+ },
+ {
+  "id": "0x308741",
+  "clase": "dialogo",
+  "en": "TY: Yep, I got it all.\\nThat whole battle’s on camera.",
+  "es": ""
+ },
+ {
+  "id": "0x308777",
+  "clase": "dialogo",
+  "en": "IN SEARCH OF TRAINERS…\\pGABBY: Hi! Today I’m visiting an area\\nnear {STR_VAR_1}.\\pWe’re trying to spot some up-and-\\ncoming new talent in the field.\\pToday, we turned our lens on the\\nTRAINER {PLAYER}.\\pThere’s something about this TRAINER\\nthat piqued our interest.",
+  "es": ""
+ },
+ {
+  "id": "0x30886B",
+  "clase": "dialogo",
+  "en": "We’ve battled {PLAYER} before, but we\\ncan attest that the TRAINER has most\\ldefinitely improved from before.\\pI knew we were onto someone special\\nwhen we spotted this TRAINER!",
+  "es": ""
+ },
+ {
+  "id": "0x308913",
+  "clase": "dialogo",
+  "en": "The best way to determine how strong\\na TRAINER is…\\pWell, the fastest way is to battle.\\nAnd so we began our investigation!\\p… …\\pThat’s how we ended up in battle\\nwith {PLAYER}.\\pIn a dominating performance, we were\\nflattened, rolled up, and tossed aside!\\p{PLAYER} is ruthlessly strong…\\pHere’s our impressions after having\\nbattled our featured TRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x308A63",
+  "clase": "dialogo",
+  "en": "The combination of {STR_VAR_1} and\\n{STR_VAR_3} was divine!\\pThe sight of them--{STR_VAR_1} and\\n{STR_VAR_3}--selflessly supporting\\leach other in the thick of battle…\\pIt was a marvelous sight to behold!\\p{STR_VAR_2} was the move the TRAINER\\nused last in our battle.\\pThe move {STR_VAR_2} is {STR_VAR_1}\\nand {STR_VAR_3}’s sign of friendship!",
+  "es": ""
+ },
+ {
+  "id": "0x308B6B",
+  "clase": "dialogo",
+  "en": "…I lost confidence in myself as\\na result of our encounter.\\pWe were beaten before we could launch\\na single attack.\\lOhhh… Snivel…\\pIn spite of that, {PLAYER}’s battles\\nare worth seeing.\\pI recommend confident TRAINERS to\\nchallenge {PLAYER}.",
+  "es": ""
+ },
+ {
+  "id": "0x308C4C",
+  "clase": "dialogo",
+  "en": "There’s only one thing to be said.\\nDon’t you dare throw a POKé BALL during\\la TRAINER battle!\\p{PLAYER} is certainly strong, but has\\nno clue about the basic rules.\\pTo our TV audience, I have a request.\\pIf you see {PLAYER}, please caution\\nthe TRAINER!",
+  "es": ""
+ },
+ {
+  "id": "0x308D39",
+  "clase": "dialogo",
+  "en": "{PLAYER} is adept at reading the\\nopponent’s actions.\\pThe timing of item usage was remarkably\\neffective!",
+  "es": ""
+ },
+ {
+  "id": "0x308D9B",
+  "clase": "dialogo",
+  "en": "Honestly speaking, I thought that\\nI might even be pretty good.\\pWhile we did end up losing, we did have\\na hotly contested battle.\\pBut if you’re struggling against me,\\nyou have a ways to go, {PLAYER}!",
+  "es": ""
+ },
+ {
+  "id": "0x308E5C",
+  "clase": "dialogo",
+  "en": "After our battle, we asked {PLAYER} for\\na succinct summary.\\pThe TRAINER replied, “{STR_VAR_1}.”\\p{PLAYER}’s POKéMON {STR_VAR_2} and\\n{STR_VAR_3}…\\lAnd “{STR_VAR_1}”…\\pMmm! That’s deep! There’s deep\\nsignificance behind that quote!\\pIt’s no surprise--a good TRAINER has\\ngood things to say.\\pThat’s all for today!\\nSee you again on our next broadcast!",
+  "es": ""
+ },
+ {
+  "id": "0x308F82",
+  "clase": "dialogo",
+  "en": "“POKéMON CONTEST LIVE UPDATES!”\\pMC: Sorry to interrupt the regular\\nprogramming, and thanks for joining us!\\pWe bring you this live from\\nthe scene of a just-completed\\l{STR_VAR_1}!\\pSpectators: ?!!!!\\pMC: Oh! It looks like the CONTEST\\nparticipants are headed this way!\\pI’ll try to get an impromptu interview\\nfor you folks at home!\\pSpectators: ?!!!!\\n?!!!!",
+  "es": ""
+ },
+ {
+  "id": "0x3090D7",
+  "clase": "dialogo",
+  "en": "MC: Excuse me!\\nThanks for joining us on live TV!\\pMay I congratulate you on your win?\\pWhat was the key factor in today’s\\nstunning victory?\\pBEAUTY: We gave it our best effort\\ntoday, my {STR_VAR_2} and I!\\pBut I’m sure we wouldn’t have made it\\nif it weren’t for all the help we\\lreceived leading up to the CONTEST!\\pMC: Do you have a special someone\\nwith whom you’d like to share your joy?\\lLet’s hear it live!\\pBEAUTY: Hey, out there!\\p{STR_VAR_3}! Are you watching?\\nWe did it!\\lThank you!",
+  "es": ""
+ },
+ {
+  "id": "0x3092A6",
+  "clase": "dialogo",
+  "en": "MC: Excuse me!\\nThanks for joining us on live TV!\\pYou must be disappointed by that turn\\nof events. Do you have any comments?\\pBEAUTY: It’s heartbreaking…\\nMy {STR_VAR_2} and I, we did our best…\\pBut I feel like I’ve let down everyone\\nwho has supported us through this.\\pMC: I hate to say it, but the POKéMON’s\\ncoloration is a little wanting.\\pBEAUTY: {STR_VAR_3}, I’m so sorry…\\nI’ll do better next time, I swear…\\l…Sniff… Waaaaah!\\pSpectators: See that?\\nThe poor girl!\\pMC: Uh… Uh-oh…\\pUh… That’s all the time we have today!\\nThanks for tuning in!",
+  "es": ""
+ },
+ {
+  "id": "0x3094AD",
+  "clase": "dialogo",
+  "en": "MC: Excuse me!\\nThanks for joining us on live TV!\\pHow did your CONTEST appearance go?\\pBEAUTY: Nothing went right…\\nFor some reason, my {STR_VAR_2}\\lcouldn’t attract any popularity.\\pMC: I hate to say it, but the POKéMON’s\\ncoloration is a little wanting.\\pBEAUTY: … … … … … …\\n…Sniff… Waaaaah!\\pSpectators: See that?\\nThe poor girl!\\pMC: Uh… Uh-oh…\\pUh… That’s all the time we have today!\\nThanks for tuning in!",
+  "es": ""
+ },
+ {
+  "id": "0x30A0EC",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pThis is the news you’ve all been\\nwaiting for!\\pSLATEPORT’S ENERGY GURU is going\\nfor it stupendously in the MARKET!\\pHe promises unbeatable bargain\\nprices on CALCIUM and PROTEIN!\\pA trip to SLATEPORT CITY sounds\\nworthwhile. Why not visit and shop\\lto your heart’s content?\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30A240",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pThis is the news you’ve all been\\nwaiting for!\\pSLATEPORT’S ENERGY GURU is going\\nfor it stupendously in the MARKET!\\pHe promises unbeatable bargain\\nprices on CALCIUM and PROTEIN!\\pAccording to the ENERGY GURU, he\\nstill has ample merchandise left.\\pWhy not visit SLATEPORT CITY for\\na most enjoyable shopping trip?\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30A3BC",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pIt’s approaching!\\nIt’s finally coming!\\pThe GAME CORNER’s service day will be\\nhere in just this many days: {STR_VAR_1}!\\pEven those who are usually unlucky\\nmay be lucky on this particular day!\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30A4BA",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pIt’s here!\\nIt’s finally arrived!\\pGAME CORNER’s service day has finally\\narrived!\\pCould you be lucky at the SLOTS \\nand ROULETTE?\\pThe location is MAUVILLE CITY.\\nThis is the place!\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30A5B3",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pIt’s here!\\nIt’s finally arrived!\\pGAME CORNER’s service day has finally\\narrived!\\pCould you be lucky at the SLOTS\\nand ROULETTE?\\pTime is limited and has almost run out.\\nThe location is MAUVILLE CITY.\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30A621",
+  "clase": "dialogo",
+  "en": "arrived!\\pCould you be lucky at the SLOTS\\nand ROULETTE?\\pTime is limited and has almost run out.\\nThe location is MAUVILLE CITY.\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30A6C0",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pWe’ve just received wonderful news\\nfrom LILYCOVE DEPARTMENT STORE.\\pThe DEPARTMENT STORE’s clear-out sale\\nwill be in just this many days: {STR_VAR_1}!\\pThat thingamajig or that doodad that\\nyou’ve always wanted could be yours!\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30A7DF",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pThis is the news you’ve all been\\nwaiting for!\\pLILYCOVE DEPARTMENT STORE’s clear-out\\nsale has finally arrived!\\pAll the thingamajigs and doodads that\\nyou’ve always dreamt about…\\pYou may be in for fateful encounters\\nwith them all!\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30A90B",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pThis is the news you’ve all been\\nwaiting for!\\pLILYCOVE DEPARTMENT STORE’s clear-out\\nsale has finally arrived!\\pAll the thingamajigs and doodads that\\nyou’ve always dreamt about…\\pYou may be in for fateful encounters\\nwith them all!\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30AA37",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pWe have big news for everyone\\ninvolved in the making of {PO}{KE}{BL}{OC}{K}S.\\pThe legendary BLEND MASTER will be\\nappearing in LILYCOVE CITY with just\\la mere {STR_VAR_1}-day wait to go!\\pThe BLEND MASTER is said to be\\nthe best in all HOENN when it comes to\\lspinning a BERRY BLENDER.\\pThose people who want to make great\\n{PO}{KE}{BL}{OC}{K}S or see the MASTER in action\\lare urged to save their BERRIES.\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30ABE9",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pWe have big news for everyone\\ninvolved in the making of {PO}{KE}{BL}{OC}{K}S.\\pThe legendary BLEND MASTER has\\nfinally appeared!\\pThe BLEND MASTER is spinning\\nthe BERRY BLENDER at the LILYCOVE\\lCONTEST HALL.\\pThose people who want to make great\\n{PO}{KE}{BL}{OC}{K}S or see the MASTER in action\\lshould hurry to LILYCOVE.\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30AD50",
+  "clase": "dialogo",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pIt’s incredible!\\nToo incredible, even!\\pThe BERRY BLENDER is spinning at\\na dizzying pace!\\pThe BLEND MASTER has lived up to\\nhis reputation!\\pThe BLEND MASTER will soon be\\nleaving LILYCOVE.\\pIf you haven’t seen the MASTER in\\naction, don’t waste this chance!\\lHead to LILYCOVE right now!\\pThat’s the news on POKéMON NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x30B033",
+  "clase": "dialogo",
+  "en": "Oh…\\nYou’ve left me feeling the blues…",
+  "es": ""
+ },
+ {
+  "id": "0x30B059",
+  "clase": "dialogo",
+  "en": "But we’ve traded decorations already,\\nyou and I.",
+  "es": ""
+ },
+ {
+  "id": "0x30B08A",
+  "clase": "dialogo",
+  "en": "If you see any decorative item that\\nyou want of mine, speak up.",
+  "es": ""
+ },
+ {
+  "id": "0x30B0CA",
+  "clase": "dialogo",
+  "en": "You don’t want anything?\\nI feel unwanted…",
+  "es": ""
+ },
+ {
+  "id": "0x30B0F4",
+  "clase": "dialogo",
+  "en": "That decorative item once belonged\\nto {STR_VAR_1}.\\pDo you want it?",
+  "es": ""
+ },
+ {
+  "id": "0x30B12E",
+  "clase": "dialogo",
+  "en": "Uh… Wait a second. You don’t have a\\nsingle piece of decoration!",
+  "es": ""
+ },
+ {
+  "id": "0x30B16E",
+  "clase": "dialogo",
+  "en": "Okay, pick the decoration that you’ll\\ntrade to me.",
+  "es": ""
+ },
+ {
+  "id": "0x30B1A1",
+  "clase": "dialogo",
+  "en": "You won’t trade with me?\\nI feel unwanted…",
+  "es": ""
+ },
+ {
+  "id": "0x30B1CB",
+  "clase": "dialogo",
+  "en": "You’ve got all the {STR_VAR_2}S that can\\nbe stored. You’ve no room for this.",
+  "es": ""
+ },
+ {
+  "id": "0x30B20F",
+  "clase": "dialogo",
+  "en": "Okay, so we’ll trade my {STR_VAR_3}\\nfor your {STR_VAR_2}?",
+  "es": ""
+ },
+ {
+  "id": "0x30B237",
+  "clase": "dialogo",
+  "en": "That piece of decoration is in use.\\nYou can’t trade it.",
+  "es": ""
+ },
+ {
+  "id": "0x30B26F",
+  "clase": "dialogo",
+  "en": "Then we’ll trade!\\nI’ll send my decoration to your PC.",
+  "es": ""
+ },
+ {
+  "id": "0x30B2A5",
+  "clase": "dialogo",
+  "en": "Oops! Sorry! That’s a really rare\\npiece of decoration.\\lI can’t trade that one away!\\pCan I interest you in something else?",
+  "es": ""
+ },
+ {
+  "id": "0x30B498",
+  "clase": "dialogo",
+  "en": "Oh…\\nYou’ve left me feeling the blues…",
+  "es": ""
+ },
+ {
+  "id": "0x30B4BE",
+  "clase": "dialogo",
+  "en": "I know of these legends.\\nWhich tale will you have me tell?",
+  "es": ""
+ },
+ {
+  "id": "0x30B4F9",
+  "clase": "dialogo",
+  "en": "But, I know of no legendary TRAINERS.\\nHence, I know no tales.\\pWhere does one find a TRAINER worthy\\nof a legendary tale?",
+  "es": ""
+ },
+ {
+  "id": "0x30B571",
+  "clase": "dialogo",
+  "en": "What’s that?!\\nYou… You…\\p{STR_VAR_2}\\n{STR_VAR_1} time(s)?!\\pThat is indeed magnificent!\\nIt’s the birth of a new legend!",
+  "es": ""
+ },
+ {
+  "id": "0x30B5D5",
+  "clase": "dialogo",
+  "en": "It gets me thinking, could there be\\nother TRAINERS with more impressive\\llegends awaiting discovery?",
+  "es": ""
+ },
+ {
+  "id": "0x30B639",
+  "clase": "dialogo",
+  "en": "Are you a TRAINER?\\pThen tell me, have you any tales that\\nare even remotely legendary?",
+  "es": ""
+ },
+ {
+  "id": "0x30B6CC",
+  "clase": "dialogo",
+  "en": "Hmm…\\nI’m not satisfied…\\pI wish you would bring me news worthy\\nof being called a legend.",
+  "es": ""
+ },
+ {
+  "id": "0x30B724",
+  "clase": "dialogo",
+  "en": "I wish more people would be interested\\nin hearing my epic tales of legendary\\lTRAINERS.",
+  "es": ""
+ },
+ {
+  "id": "0x30B77B",
+  "clase": "suelto",
+  "en": "The Save-Happy TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30B792",
+  "clase": "suelto",
+  "en": "Saved the game",
+  "es": ""
+ },
+ {
+  "id": "0x30B7A1",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER saved the game\\n{STR_VAR_1} times!\\pA more cautious TRAINER than\\n{STR_VAR_3} one will never find!",
+  "es": ""
+ },
+ {
+  "id": "0x30B822",
+  "clase": "suelto",
+  "en": "The Trendsetter TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30B83A",
+  "clase": "suelto",
+  "en": "Started trends",
+  "es": ""
+ },
+ {
+  "id": "0x30B849",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER started new trends\\n{STR_VAR_1} times!\\p{STR_VAR_3} is setting trends for all\\nthe HOENN region!",
+  "es": ""
+ },
+ {
+  "id": "0x30B8C8",
+  "clase": "suelto",
+  "en": "The BERRY-Planting TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30B8E3",
+  "clase": "suelto",
+  "en": "Planted BERRIES",
+  "es": ""
+ },
+ {
+  "id": "0x30B8F3",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER planted BERRIES\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a legendary lover of\\nBERRIES!",
+  "es": ""
+ },
+ {
+  "id": "0x30B964",
+  "clase": "suelto",
+  "en": "The BIKE-Loving TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30B97C",
+  "clase": "suelto",
+  "en": "Traded BIKES",
+  "es": ""
+ },
+ {
+  "id": "0x30B989",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER swapped BIKES\\n{STR_VAR_1} times!\\p{STR_VAR_3} must love BIKES deeply\\nand passionately!",
+  "es": ""
+ },
+ {
+  "id": "0x30BA00",
+  "clase": "suelto",
+  "en": "The Interviewed TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30BA18",
+  "clase": "suelto",
+  "en": "Got interviewed",
+  "es": ""
+ },
+ {
+  "id": "0x30BA28",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER got interviewed\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be a TRAINER who’s\\nattracting much attention!",
+  "es": ""
+ },
+ {
+  "id": "0x30BAAB",
+  "clase": "suelto",
+  "en": "The Battle-Happy TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30BAC4",
+  "clase": "suelto",
+  "en": "Battled",
+  "es": ""
+ },
+ {
+  "id": "0x30BACC",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER battled {STR_VAR_1} times!\\p{STR_VAR_3} must be a TRAINER who can\\nnever refuse a chance to battle!",
+  "es": ""
+ },
+ {
+  "id": "0x30BB4F",
+  "clase": "suelto",
+  "en": "The POKéMON-Catching TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30BB6C",
+  "clase": "suelto",
+  "en": "Caught POKéMON",
+  "es": ""
+ },
+ {
+  "id": "0x30BB7B",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER caught\\n{STR_VAR_1} POKéMON!\\p{STR_VAR_3} is a legendary catcher of\\nwild POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x30BBEC",
+  "clase": "suelto",
+  "en": "The Fishing TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30BC00",
+  "clase": "suelto",
+  "en": "Caught POKéMON with a ROD",
+  "es": ""
+ },
+ {
+  "id": "0x30BC1A",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER caught\\n{STR_VAR_1} POKéMON while fishing!\\p{STR_VAR_3} is a legendary fishing\\nexpert!",
+  "es": ""
+ },
+ {
+  "id": "0x30BC90",
+  "clase": "suelto",
+  "en": "The EGG-Warming TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30BCA8",
+  "clase": "suelto",
+  "en": "Hatched EGGS",
+  "es": ""
+ },
+ {
+  "id": "0x30BCB5",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER hatched {STR_VAR_1} POKéMON\\nfrom EGGS!\\p{STR_VAR_3} is a legendary warmer\\nof EGGS!",
+  "es": ""
+ },
+ {
+  "id": "0x30BD28",
+  "clase": "suelto",
+  "en": "The Evolver TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30BD3C",
+  "clase": "suelto",
+  "en": "Evolved POKéMON",
+  "es": ""
+ },
+ {
+  "id": "0x30BD4C",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER made {STR_VAR_1} POKéMON\\nevolve!\\p{STR_VAR_3} is the ultimate evolver\\nof POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x30BDBE",
+  "clase": "suelto",
+  "en": "The POKéMON CENTER-Loving TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30BDE0",
+  "clase": "suelto",
+  "en": "Used POKéMON CENTERS",
+  "es": ""
+ },
+ {
+  "id": "0x30BDF5",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER healed POKéMON\\n{STR_VAR_1} times at POKéMON CENTERS!\\pThere could be no greater lover of\\nPOKéMON CENTERS than {STR_VAR_3}!",
+  "es": ""
+ },
+ {
+  "id": "0x30BE90",
+  "clase": "suelto",
+  "en": "The Homebody TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30BEA5",
+  "clase": "suelto",
+  "en": "Rested POKéMON at home",
+  "es": ""
+ },
+ {
+  "id": "0x30BEBC",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER healed POKéMON\\n{STR_VAR_1} times at home!\\pThere could be no more of a homebody\\nthan {STR_VAR_3}!",
+  "es": ""
+ },
+ {
+  "id": "0x30BF3E",
+  "clase": "suelto",
+  "en": "The SAFARI-Loving TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30BF58",
+  "clase": "suelto",
+  "en": "Entered the SAFARI ZONE",
+  "es": ""
+ },
+ {
+  "id": "0x30BF70",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER went into the SAFARI ZONE\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a TRAINER whose wild side\\nmust come out in the SAFARI ZONE!",
+  "es": ""
+ },
+ {
+  "id": "0x30C009",
+  "clase": "suelto",
+  "en": "The CUT-Frenzy TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30C020",
+  "clase": "suelto",
+  "en": "Used CUT",
+  "es": ""
+ },
+ {
+  "id": "0x30C029",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER used CUT\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a TRAINER who just must\\nlove to CUT!",
+  "es": ""
+ },
+ {
+  "id": "0x30C09A",
+  "clase": "suelto",
+  "en": "The ROCK-SMASHING TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30C0B4",
+  "clase": "suelto",
+  "en": "Smashed rocks",
+  "es": ""
+ },
+ {
+  "id": "0x30C0C2",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER used ROCK SMASH\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be a TRAINER who\\ncan’t leave a stone unsmashed!",
+  "es": ""
+ },
+ {
+  "id": "0x30C147",
+  "clase": "suelto",
+  "en": "The Move-Loving TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30C15F",
+  "clase": "suelto",
+  "en": "Moved the SECRET BASE",
+  "es": ""
+ },
+ {
+  "id": "0x30C175",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER moved the SECRET BASE\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a TRAINER who loves\\nto move houses often!",
+  "es": ""
+ },
+ {
+  "id": "0x30C1F8",
+  "clase": "suelto",
+  "en": "The SPLASH-Happy TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30C211",
+  "clase": "suelto",
+  "en": "Used SPLASH",
+  "es": ""
+ },
+ {
+  "id": "0x30C21D",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER used SPLASH\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a TRAINER who must love\\nSPLASHING around!",
+  "es": ""
+ },
+ {
+  "id": "0x30C296",
+  "clase": "suelto",
+  "en": "The Tenacious TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30C2AC",
+  "clase": "suelto",
+  "en": "Resorted to using STRUGGLE",
+  "es": ""
+ },
+ {
+  "id": "0x30C2C7",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER had to rely on STRUGGLE\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a tenacious TRAINER\\nwho never gives in to adversity!",
+  "es": ""
+ },
+ {
+  "id": "0x30C357",
+  "clase": "suelto",
+  "en": "The SLOT Champ",
+  "es": ""
+ },
+ {
+  "id": "0x30C366",
+  "clase": "suelto",
+  "en": "Won the jackpot on the SLOTS",
+  "es": ""
+ },
+ {
+  "id": "0x30C383",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER won the jackpot on\\nthe SLOTS {STR_VAR_1} times.\\p{STR_VAR_3} is a TRAINER who was lucky\\non the SLOTS!",
+  "es": ""
+ },
+ {
+  "id": "0x30C409",
+  "clase": "suelto",
+  "en": "The ROULETTE Champ",
+  "es": ""
+ },
+ {
+  "id": "0x30C41C",
+  "clase": "suelto",
+  "en": "Had consecutive ROULETTE wins of",
+  "es": ""
+ },
+ {
+  "id": "0x30C43D",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER won in ROULETTE\\n{STR_VAR_1} times in a row.\\p{STR_VAR_3} was lucky when the ball\\nbounced in ROULETTE!",
+  "es": ""
+ },
+ {
+  "id": "0x30C4C3",
+  "clase": "suelto",
+  "en": "The BATTLE TOWER Challenger",
+  "es": ""
+ },
+ {
+  "id": "0x30C4DF",
+  "clase": "suelto",
+  "en": "Took the BATTLE TOWER challenge",
+  "es": ""
+ },
+ {
+  "id": "0x30C4FF",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER took the BATTLE TOWER\\nchallenge {STR_VAR_1} times!\\p{STR_VAR_3} is a TRAINER who aspires\\nfor excellence in the BATTLE TOWER!",
+  "es": ""
+ },
+ {
+  "id": "0x30C59C",
+  "clase": "suelto",
+  "en": "The Blend-Loving TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30C5B5",
+  "clase": "suelto",
+  "en": "Made {PO}{KE}{BL}{OC}{K}S",
+  "es": ""
+ },
+ {
+  "id": "0x30C5C1",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER made {PO}{KE}{BL}{OC}{K}S\\n{STR_VAR_1} times!\\pThere is none better at using a BERRY\\nBLENDER than {STR_VAR_3}!",
+  "es": ""
+ },
+ {
+  "id": "0x30C641",
+  "clase": "suelto",
+  "en": "The CONTEST-Loving TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30C65C",
+  "clase": "suelto",
+  "en": "Entered CONTESTS",
+  "es": ""
+ },
+ {
+  "id": "0x30C66D",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER entered CONTESTS\\n{STR_VAR_1} times!\\p{STR_VAR_3} must love showing off\\nPOKéMON to others!",
+  "es": ""
+ },
+ {
+  "id": "0x30C6E7",
+  "clase": "suelto",
+  "en": "The CONTEST Master",
+  "es": ""
+ },
+ {
+  "id": "0x30C6FA",
+  "clase": "suelto",
+  "en": "Won CONTESTS",
+  "es": ""
+ },
+ {
+  "id": "0x30C707",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER won CONTESTS\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be an incredible\\nCONTEST master!",
+  "es": ""
+ },
+ {
+  "id": "0x30C77A",
+  "clase": "suelto",
+  "en": "The Happy Shopper",
+  "es": ""
+ },
+ {
+  "id": "0x30C78C",
+  "clase": "suelto",
+  "en": "Shopped",
+  "es": ""
+ },
+ {
+  "id": "0x30C794",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER bought items in shops\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be one of those\\npeople who are born to shop.",
+  "es": ""
+ },
+ {
+  "id": "0x30C81C",
+  "clase": "suelto",
+  "en": "The Item-Finding TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30C835",
+  "clase": "suelto",
+  "en": "Used an ITEMFINDER",
+  "es": ""
+ },
+ {
+  "id": "0x30C848",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER used an ITEMFINDER\\n{STR_VAR_1} times!\\p{STR_VAR_3} must enjoy scouring the\\nground for hidden items!",
+  "es": ""
+ },
+ {
+  "id": "0x30C8CC",
+  "clase": "suelto",
+  "en": "The Rain-Soaked TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x30C8E4",
+  "clase": "suelto",
+  "en": "Got rained on",
+  "es": ""
+ },
+ {
+  "id": "0x30C8F2",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER got soaked by rain\\n{STR_VAR_1} times!\\p{STR_VAR_3}’s charisma must even\\nattract rain!",
+  "es": ""
+ },
+ {
+  "id": "0x30C968",
+  "clase": "suelto",
+  "en": "The Avid POKéDEX Reader",
+  "es": ""
+ },
+ {
+  "id": "0x30C980",
+  "clase": "suelto",
+  "en": "Checked a POKéDEX",
+  "es": ""
+ }
+]

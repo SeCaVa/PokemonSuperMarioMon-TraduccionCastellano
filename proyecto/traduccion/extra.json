@@ -1,0 +1,29 @@
+[
+ {
+  "id": "0x27E429",
+  "en": "I understand everything our leader\\nsays. But you know what?\\pDoing stuff like digging up a super-\\nancient POKéMON and ripping off\\lsomeone’s METEORITE…\\pI think we’re going a little too far.\\nWhat do you think?",
+  "es": "Entiendo todo lo que\\ndice nuestro líder. ¿Pero sabes qué?\\pHacer cosas como desenterrar un POKéMON\\nantiquísimo y robar un METEORITO\\la alguien…\\pCreo que nos estamos pasando un poco.\\n¿Qué opinas?",
+  "sitios": [
+   "0x27E418"
+  ],
+  "clase": "dialogo"
+ },
+ {
+  "id": "0x2CE91B",
+  "en": "As an artist, I have traveled all the\\nway to SARASALAND in order to capture\\lthe beauty of these new CAPTURE\\lbattles. I hope they’re all they’ve been\\lhyped up to be.",
+  "es": "Como artista,\\nhe viajado hasta SASARALAND para\\lcaptar la belleza de estos nuevos\\lcombates de CAPTURA. Espero que sean\\ltodo lo que dicen.",
+  "sitios": [
+   "0x2CE906"
+  ],
+  "clase": "dialogo"
+ },
+ {
+  "id": "0x27C05C",
+  "en": "This is a perfect place to go exploring!\\nIt’s exciting here!\\pI bet there’re amazing treasures on\\nboard.",
+  "es": "¡Qué lugar tan perfecto para\\nexplorar! ¡Aquí se respira emoción!\\pApuesto a que hay tesoros increíbles\\na bordo.",
+  "sitios": [
+   "0x27C055"
+  ],
+  "clase": "dialogo"
+ }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "id": "0x2B5B64",
+  "clase": "dialogo",
+  "en": "Feature unavailable!\\nPlease define a usable flag in:\\l’include/config/overworld.h’!",
+  "es": "¡Función no disponible! ¡Define un indicador utilizable en: ’include/config/overworld.h’!"
+ },
+ {
+  "id": "0x2B5C1B",
+  "clase": "dialogo",
+  "en": "Storage boxes filled!",
+  "es": "¡Cajas de almacenamiento llenas!"
+ },
+ {
+  "id": "0x2C0868",
+  "clase": "dialogo",
+  "en": "Hey MARIO! What’d you like to do?",
+  "es": "¡Eh, MARIO! ¿Qué te gustaría hacer?"
+ },
+ {
+  "id": "0x2C7E0C",
+  "clase": "dialogo",
+  "en": "I.\\pLOVE.\\pFISHING.\\pSO.\\pMUCH.",
+  "es": "Yo.\\pADORO.\\pLA\\pPESCA.\\pMUCHÍSIMO."
+ },
+ {
+  "id": "0x2C9B6D",
+  "clase": "dialogo",
+  "en": "Man, how did I even get here?",
+  "es": "Madre mía, ¿cómo he llegado hasta aquí?"
+ },
+ {
+  "id": "0x2CBB08",
+  "clase": "dialogo",
+  "en": "Hey! Do you know how to get out of\\nhere? TOADSWORTH is probably worried\\lsick about me back in TOSTARENA!",
+  "es": "¡Eh! ¿Sabes cómo salir de aquí? Seguro que el MAESTRO KINOPIO está preocupadísimo por mí allá en SOLTITLÁN."
+ },
+ {
+  "id": "0x2CEEA1",
+  "clase": "dialogo",
+  "en": "Is that you, MARIO? You may not know\\nme, but I’m your biggest fan! I booked\\lthis entire suite just to watch your\\lmatch against princess DAISY! Here,\\ltake this, I insist.",
+  "es": "¿Eres tú, MARIO? Quizá no me conozcas, ¡pero soy tu mayor fan! He reservado esta suite entera solo para ver tu combate contra la princesa DAISY. Toma esto, insisto."
+ },
+ {
+  "id": "0x2D2D67",
+  "clase": "dialogo",
+  "en": "DIAMOND CITY DEPARTMENT STORE\\nYou are at the {COLOR 08}BLUE squares{COLOR 02}.\\pTourists should check out the PURPLE\\nareas{COLOR 02}, or the northen half of the CITY!",
+  "es": "CENTRO COMERCIAL de CIUDAD DIAMANTE: estás en los cuadrados {COLOR 08}AZULES{COLOR 02}.\\pLos turistas deberían visitar las zonas MORADAS{COLOR 02}, o la mitad norte de la CIUDAD."
+ },
+ {
+  "id": "0x2E462F",
+  "clase": "dialogo",
+  "en": "Hey, I don’t recognize you… Are you\\nhere to steal the gems I found?",
+  "es": "Eh, no te reconozco… ¿Has venido a robar las gemas que he encontrado?"
+ },
+ {
+  "id": "0x2E6095",
+  "clase": "dialogo",
+  "en": "You feel as if you’re being watched…",
+  "es": "Tienes la sensación de que te observan…"
+ },
+ {
+  "id": "0x352949",
+  "clase": "dialogo",
+  "en": "DIAMOND CITY NATURE RESERVE -\\nPlease don’t feed the PYORO.",
+  "es": "RESERVA NATURAL de CIUDAD DIAMANTE. Por favor, no alimentes al PYORO."
+ },
+ {
+  "id": "0x356CB9",
+  "clase": "dialogo",
+  "en": "Ohhhhh… banana…",
+  "es": "Ohhhhh… plátano…"
+ },
+ {
+  "id": "0x35B873",
+  "clase": "dialogo",
+  "en": "Working for BOWSER is cool and all, but\\nwould you look at this house!\\pI’m set to settle here and now!",
+  "es": "Trabajar para BOWSER está muy bien y todo, pero ¡mira qué casa!\\p¡Me voy a quedar a vivir aquí mismo!"
+ },
+ {
+  "id": "0x35BA41",
+  "clase": "dialogo",
+  "en": "Aaaeee. Eee A A!",
+  "es": "Aaaeee. Eee A A!"
+ },
+ {
+  "id": "0x36C868",
+  "clase": "dialogo",
+  "en": "Lava is flowing through a hole in the\\nfloor.\\pFollow it and drop to the level below?",
+  "es": "Por un agujero del suelo fluye lava.\\p¿Quieres seguirla y caer al nivel inferior?"
+ },
+ {
+  "id": "0x37BFD0",
+  "clase": "dialogo",
+  "en": "Thank you for helping my best friend\\nout!\\pShe told me how you two jumped into the\\nclouds together. Scary!",
+  "es": "¡Gracias por ayudar a mi mejor amiga!\\pMe ha contado cómo ella y tú saltasteis juntos a las nubes. ¡Qué miedo!"
+ },
+ {
+  "id": "0x37C1B9",
+  "clase": "dialogo",
+  "en": "We took out an insurance policy on this\\nbuilding, but turns out it doesn’t end\\lup being very valid when you work with\\lPURPLE COINS. Here, you can just have\\lit. You’d be doing us a favor.",
+  "es": "Contratamos una póliza de seguro para este edificio, pero resulta que no vale de mucho cuando trabajas con MONEDAS MORADAS. Toma, quédatela. Nos harías un favor."
+ },
+ {
+  "id": "0x38312B",
+  "clase": "dialogo",
+  "en": "Hey MARIO, I’ve got a little challenge\\nhere for you.\\pIf you can beat the BULLET BILL to the\\nend of the track, you’ll find yourself a\\lfantastic reward!\\pIt might be a little tough to win just by\\nrunning, I recommend hopping on a YOSHI\\lor into a KART.",
+  "es": "¡Eh, MARIO! Tengo un pequeño desafío para ti.\\pSi llegas al final de la pista antes que BILL BALA, ¡te llevarás una recompensa fantástica!\\pQuizá cueste un poco ganar solo corriendo, así que te recomiendo que te subas a un YOSHI o a un KART."
+ },
+ {
+  "id": "0x88B8E0",
+  "clase": "suelto",
+  "en": "WONDER CARDS",
+  "es": "TARJETAS MIST."
+ }
+]

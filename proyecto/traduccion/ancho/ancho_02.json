@@ -1,0 +1,1502 @@
+[
+  {
+    "lote": "020",
+    "id": "0x4317D4",
+    "en": "Binding Band",
+    "es": "Banda atadura",
+    "max_px": 68,
+    "max_lineas": 1,
+    "nivel": "ERROR",
+    "es_nuevo": "Atadura"
+  },
+  {
+    "lote": "028",
+    "id": "0x886BB0",
+    "en": "The other TRAINER’s CAPTURE\\ncan’t be traded now.",
+    "es": "La CAPTURA del otro ENTRENADOR\\nno se puede intercambiar ahora.",
+    "max_px": 152,
+    "max_lineas": 2,
+    "nivel": "AVISO",
+    "es_nuevo": "La CAPTURA del rival\\nno se puede intercambiar."
+  },
+  {
+    "lote": "029",
+    "id": "0x88B22E",
+    "en": "Depths",
+    "es": "PROFUNDIDAD",
+    "max_px": 36,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "Abismo"
+  },
+  {
+    "lote": "024",
+    "id": "0x82DE33",
+    "en": "TATTLEDEX",
+    "es": "TATTLEDEX",
+    "max_px": 48,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "TATTLDEX"
+  },
+  {
+    "lote": "028",
+    "id": "0x887BE9",
+    "en": "TATTLEDEX",
+    "es": "TATTLEDEX",
+    "max_px": 48,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "TATTLDEX"
+  },
+  {
+    "lote": "029",
+    "id": "0x8899A0",
+    "en": "TATTLEDEX",
+    "es": "TATTLEDEX",
+    "max_px": 48,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "TATTLDEX"
+  },
+  {
+    "lote": "029",
+    "id": "0x88A758",
+    "en": "TATTLEDEX",
+    "es": "TATTLEDEX",
+    "max_px": 48,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "TATTLDEX"
+  },
+  {
+    "lote": "029",
+    "id": "0x88B183",
+    "en": "TATTLDEX",
+    "es": "TATTLEDEX",
+    "max_px": 48,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "TATTLDEX"
+  },
+  {
+    "lote": "029",
+    "id": "0x88B824",
+    "en": "TATTLEDEX",
+    "es": "TATTLEDEX",
+    "max_px": 48,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "TATTLDEX"
+  },
+  {
+    "lote": "024",
+    "id": "0x82DE55",
+    "en": "POCKETS",
+    "es": "BOLSILLOS",
+    "max_px": 48,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "BOLSILLO"
+  },
+  {
+    "lote": "028",
+    "id": "0x887BFB",
+    "en": "POCKETS",
+    "es": "BOLSILLOS",
+    "max_px": 48,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "BOLSILLO"
+  },
+  {
+    "lote": "028",
+    "id": "0x88848D",
+    "en": "POCKETS",
+    "es": "BOLSILLOS",
+    "max_px": 48,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "BOLSILLO"
+  },
+  {
+    "lote": "029",
+    "id": "0x88B195",
+    "en": "POCKETS",
+    "es": "BOLSILLOS",
+    "max_px": 48,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "BOLSILLO"
+  },
+  {
+    "lote": "020",
+    "id": "0x7D6E78",
+    "en": "An oversized insect. It is a tireless\\nworker often used to transport goods.\\nIts shoes act like suction cups, and it\\ncan walk along walls and ceilings.",
+    "es": "Insecto enorme. Es un trabajador incansable\\nque suele usarse para transportar cargas.\\nSus zapatos actúan como ventosas y puede\\ncaminar por paredes y techos.",
+    "max_px": 229,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "Insecto enorme. Trabajador incansable,\\nque suele usarse para transportar cargas.\\nSus zapatos actúan como ventosas y puede\\ncaminar por paredes y techos."
+  },
+  {
+    "lote": "020",
+    "id": "0x7D6FA8",
+    "en": "A big-lipped fish. Its wing-like fins\\nallow it to leap out of the water to\\nattack flying (or jumping) prey. It\\nfrequents the water under bridges.",
+    "es": "Pez de labios grandes. Sus aletas, parecidas\\na alas, le permiten saltar fuera del agua\\npara atacar presas voladoras (o que saltan).\\nFrecuenta el agua bajo los puentes.",
+    "max_px": 229,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "Pez de labios grandes. Aletas como alas\\nle permiten saltar fuera del agua\\npara atacar presas que vuelan o saltan.\\nFrecuenta el agua bajo los puentes."
+  },
+  {
+    "lote": "020",
+    "id": "0x7D70D0",
+    "en": "A biggest-lipped fish. Its spines\\nsecrete a deadly toxin that dissolves\\nin water and poisons swamp rivers. It\\npursues prey by leaping above water.",
+    "es": "Pez de labios gigantescos. Sus púas segregan\\nuna toxina mortal que se disuelve en el agua\\ny envenena los ríos pantanosos. Persigue a\\nsus presas saltando sobre el agua.",
+    "max_px": 229,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "Pez de labios enormes. Sus púas segregan\\nuna toxina mortal que se disuelve en el agua\\ny envenena los ríos pantanosos. Persigue a\\nsus presas saltando sobre el agua."
+  },
+  {
+    "lote": "020",
+    "id": "0x7D73BA",
+    "en": "Just a little guy with a mask. It has a\\nreputation as a troublemaker. Worryingly,\\nnobody has seen underneath its mask and\\nreturned to tell the tale...",
+    "es": "Solo es un pequeñín con máscara. Tiene\\nfama de alborotador. Preocupantemente, nadie\\nha visto qué hay bajo su máscara y ha\\nvuelto para contarlo...",
+    "max_px": 229,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "Solo es un pequeñín con máscara. Tiene\\nfama de alborotador. Da que pensar:\\nnadie ha visto bajo su máscara y ha\\nvuelto para contarlo..."
+  },
+  {
+    "lote": "020",
+    "id": "0x7D74EB",
+    "en": "A pest that only gets more annoying with\\nmore of it. Very erratic in nature. Toads\\nare advised to keep bug spray and a\\ngiant boot on them in the summer.",
+    "es": "Una plaga que se vuelve más molesta cuantas\\nmás hay. De carácter muy errático.\\nSe aconseja a los Toads llevar insecticida\\ny una bota gigante en verano.",
+    "max_px": 229,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "Una plaga que molesta más cuantas más\\nhay. De carácter muy errático.\\nSe aconseja a los Toads llevar insecticida\\ny una bota gigante en verano."
+  },
+  {
+    "lote": "020",
+    "id": "0x7D799B",
+    "en": "A long-tongued spirit. It inhabits\\nlong-abandoned homes and corner stores.\\nIt vanishes when looked at; seeing one\\nis considered something to brag about.",
+    "es": "Espíritu de lengua larga. Habita en casas\\nabandonadas hace tiempo y tiendas de barrio.\\nSe desvanece al ser mirado; verlo es\\nmotivo de presumir.",
+    "max_px": 229,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "Espíritu de lengua larga. Habita en casas\\ny tiendas de barrio abandonadas.\\nSe desvanece al ser mirado; verlo es\\nmotivo de presumir."
+  },
+  {
+    "lote": "020",
+    "id": "0x7D7D9E",
+    "en": "A tamed dinosaur. It shows extreme\\nloyalty, willing to self-sacrifice by\\nthrowing its rider away from harm. It’s\\nunclear whether its saddle is natural.",
+    "es": "Dinosaurio domesticado. Muestra una lealtad\\nextrema y está dispuesto a sacrificarse,\\nlanzando a su jinete lejos del peligro.\\nNo se sabe si su silla es natural.",
+    "max_px": 229,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "Dinosaurio domesticado. Muestra lealtad\\nextrema y está dispuesto a sacrificarse,\\nlanzando a su jinete lejos del peligro.\\nNo se sabe si su silla es natural."
+  },
+  {
+    "lote": "020",
+    "id": "0x7D7F66",
+    "en": "A YOSHI that has grown wings. It can\\nfly for hours on a full stomach. It is\\nrumored that its wings can detach and\\nwander off, hiding in obscure boxes.",
+    "es": "YOSHI que ha desarrollado alas. Puede\\nvolar durante horas con el estómago lleno.\\nSe rumorea que sus alas pueden desprenderse\\ny marcharse a cajas recónditas.",
+    "max_px": 229,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "YOSHI que ha desarrollado alas. Puede\\nvolar durante horas con el estómago lleno.\\nSe rumorea que sus alas se desprenden\\ny marcharse a cajas recónditas."
+  },
+  {
+    "lote": "020",
+    "id": "0x7D85B3",
+    "en": "An unreasonably large bullet. It\\nleverages its size by charging at prey\\nand leaving them no escape route. It is\\nsaid to terrorize wandering children.",
+    "es": "Bala desmesuradamente grande. Aprovecha su\\ntamaño para cargar contra sus presas y no\\ndejarles escapatoria. Se dice que aterroriza\\na los niños que vagan por ahí.",
+    "max_px": 229,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "Bala descomunal. Aprovecha su tamaño\\npara cargar contra sus presas y no\\ndejarles escapatoria. Se dice que\\naterroriza a los niños que vagan por ahí."
+  },
+  {
+    "lote": "020",
+    "id": "0x7D880B",
+    "en": "Just a silly little guy. People say if\\nyou throw it off a cliff enough times,\\nit may learn to fly. People are dumb,\\nbecause penguins can’t fly.",
+    "es": "Solo es un pequeño bobalicón. Dicen que si\\nlo tiras por un acantilado suficientes veces\\npuede aprender a volar. ¡La gente es tonta,\\nlos pingüinos no vuelan!",
+    "max_px": 229,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "Solo es un pequeño bobalicón. Dicen que si\\nlo tiras por un acantilado bastantes veces\\npuede aprender a volar. ¡La gente es tonta,\\nlos pingüinos no vuelan!"
+  },
+  {
+    "lote": "020",
+    "id": "0x7D8C23",
+    "en": "A walking cactus. Its body segments are\\nnot vital organs; it sheds them every\\ntwo years. It has a wobbly demeanor and\\nuses a silly face to lure in young prey.",
+    "es": "Cactus andarín. Sus segmentos corporales no\\nson órganos vitales; los muda cada dos años.\\nTiene un aire tambaleante y usa una cara\\ntonta para atraer a presas jóvenes.",
+    "max_px": 231,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "Cactus andarín. Sus segmentos no son\\nórganos vitales; los muda cada dos años.\\nTiene un aire tambaleante y usa una cara\\ntonta para atraer a presas jóvenes."
+  },
+  {
+    "lote": "020",
+    "id": "0x7D8D4E",
+    "en": "A turtle that is beyond loyal to the\\nking. The bottom of its shell is made\\nof a low-friction material that allows\\nit to slide across the ground.",
+    "es": "Tortuga leal hasta más no poder con el rey.\\nLa parte inferior de su caparazón está hecha\\nde un material de baja fricción que le\\npermite deslizarse por el suelo.",
+    "max_px": 231,
+    "max_lineas": 4,
+    "nivel": "AVISO",
+    "es_nuevo": "Tortuga leal hasta más no poder con el rey.\\nLa base de su caparazón es de un\\nmaterial de baja fricción que le permite\\ndeslizarse por el suelo."
+  },
+  {
+    "lote": "021",
+    "id": "0x7DB0BA",
+    "en": "A marble-glazed pest found in hazardous\\ncaves. It is the subject of fantastical\\nsuperstitions and rumors, and behaves\\nstrangely when one leaves the room.",
+    "es": "Una plaga con brillo de mármol que\\nse halla en cuevas peligrosas. Es\\nobjeto de supersticiones y rumores, y\\nactúa raro cuando alguien sale de la sala.",
+    "max_px": 211,
+    "max_lineas": 4,
+    "nivel": "ERROR",
+    "es_nuevo": "Una plaga con brillo de mármol que\\nse halla en cuevas peligrosas. Es\\nobjeto de supersticiones y rumores, y\\nactúa raro si alguien sale de la sala."
+  },
+  {
+    "lote": "021",
+    "id": "0x7DBE34",
+    "en": "A bat that fed on the nightmares\\nof a PI’ILLO. Once attempted to be\\nsealed in the DREAM WORLD, he escaped\\nand brought havok to all PI’ILLOs.",
+    "es": "Un murciélago que se alimentaba de\\nlas pesadillas de un PI’ILLO. Lo\\nquisieron sellar en el DREAM WORLD,\\npero escapó y sembró caos entre PI’ILLOS.",
+    "max_px": 211,
+    "max_lineas": 4,
+    "nivel": "ERROR",
+    "es_nuevo": "Un murciélago que se alimentaba de\\nlas pesadillas de un PI’ILLO. Lo\\nquisieron sellar en el DREAM WORLD,\\ny escapó sembrando caos entre PI’ILLOS."
+  },
+  {
+    "lote": "027",
+    "id": "0x885140",
+    "en": "Owned CAPTURES are listed from the\\nheaviest to the lightest.",
+    "es": "Las CAPTURAS poseídas se ordenan de la\\nmás pesada a la más ligera.",
+    "max_px": 202,
+    "max_lineas": 2,
+    "nivel": "AVISO",
+    "es_nuevo": "Tus CAPTURAS se ordenan de\\nla más pesada a la más ligera."
+  },
+  {
+    "lote": "027",
+    "id": "0x88517D",
+    "en": "Owned CAPTURES are listed from the\\nlightest to the heaviest.",
+    "es": "Las CAPTURAS poseídas se ordenan de la\\nmás ligera a la más pesada.",
+    "max_px": 202,
+    "max_lineas": 2,
+    "nivel": "AVISO",
+    "es_nuevo": "Tus CAPTURAS se ordenan de\\nla más ligera a la más pesada."
+  },
+  {
+    "lote": "027",
+    "id": "0x8851BA",
+    "en": "Owned CAPTURES are listed from the\\ntallest to the smallest.",
+    "es": "Las CAPTURAS poseídas se ordenan de la\\nmás alta a la más pequeña.",
+    "max_px": 202,
+    "max_lineas": 2,
+    "nivel": "AVISO",
+    "es_nuevo": "Tus CAPTURAS se ordenan de\\nla más alta a la más pequeña."
+  },
+  {
+    "lote": "027",
+    "id": "0x8851F6",
+    "en": "Owned CAPTURES are listed from the\\nsmallest to the tallest.",
+    "es": "Las CAPTURAS poseídas se ordenan de la\\nmás pequeña a la más alta.",
+    "max_px": 202,
+    "max_lineas": 2,
+    "nivel": "AVISO",
+    "es_nuevo": "Tus CAPTURAS se ordenan de\\nla más pequeña a la más alta."
+  },
+  {
+    "lote": "028",
+    "id": "0x8885A6",
+    "en": "Move CAPTURES stored in BOXES to\\nyour party.",
+    "es": "Mueve las CAPTURAS guardadas en BOXES\\na tu equipo.",
+    "max_px": 200,
+    "max_lineas": 2,
+    "nivel": "AVISO",
+    "es_nuevo": "Mueve las CAPTURAS de BOXES\\na tu equipo."
+  },
+  {
+    "lote": "028",
+    "id": "0x8885D3",
+    "en": "Store CAPTURES in your party in BOXES.",
+    "es": "Guarda las CAPTURAS de tu equipo en BOXES.",
+    "max_px": 200,
+    "max_lineas": 1,
+    "nivel": "AVISO",
+    "es_nuevo": "Guarda CAPTURAS del equipo en BOXES."
+  },
+  {
+    "lote": "028",
+    "id": "0x88862C",
+    "en": "Move items held by any CAPTURES\\nin a BOX or your party.",
+    "es": "Mueve los objetos que lleven las CAPTURAS\\nen un BOX o en tu equipo.",
+    "max_px": 200,
+    "max_lineas": 2,
+    "nivel": "AVISO",
+    "es_nuevo": "Mueve objetos de las CAPTURAS\\na un BOX o a tu equipo."
+  },
+  {
+    "lote": "028",
+    "id": "0x88829F",
+    "en": "You’re holding a CAPTURE!",
+    "es": "¡Tienes una CAPTURA en la mano!",
+    "max_px": 133,
+    "max_lineas": 1,
+    "nivel": "ERROR",
+    "es_nuevo": "¡Tienes una CAPTURA!"
+  },
+  {
+    "lote": "025",
+    "id": "0x83680F",
+    "en": "BOWSER’S CASTLE",
+    "es": "CASTILLO de BOWSER",
+    "max_px": 96,
+    "max_lineas": 1,
+    "nivel": "ERROR",
+    "es_nuevo": "CASTILLO BOWSER"
+  },
+  {
+    "lote": "028",
+    "id": "0x8884F2",
+    "en": "BOWSER’s CASTLE",
+    "es": "CASTILLO de BOWSER",
+    "max_px": 96,
+    "max_lineas": 1,
+    "nivel": "ERROR",
+    "es_nuevo": "CASTILLO BOWSER"
+  },
+  {
+    "lote": "030",
+    "id": "0x88E623",
+    "en": "BOWSER’S CASTLE",
+    "es": "CASTILLO de BOWSER",
+    "max_px": 96,
+    "max_lineas": 1,
+    "nivel": "ERROR",
+    "es_nuevo": "CASTILLO BOWSER"
+  },
+  {
+    "lote": "030",
+    "id": "0x88E654",
+    "en": "BOWSER’S CASTLE",
+    "es": "CASTILLO de BOWSER",
+    "max_px": 96,
+    "max_lineas": 1,
+    "nivel": "ERROR",
+    "es_nuevo": "CASTILLO BOWSER"
+  },
+  {
+    "lote": "031",
+    "id": "0x88F0C3",
+    "en": "BOWSER’S CASTLE",
+    "es": "CASTILLO de BOWSER",
+    "max_px": 96,
+    "max_lineas": 1,
+    "nivel": "ERROR",
+    "es_nuevo": "CASTILLO BOWSER"
+  },
+  {
+    "lote": "031",
+    "id": "0x88F13F",
+    "en": "BOWSER’S CASTLE",
+    "es": "CASTILLO de BOWSER",
+    "max_px": 96,
+    "max_lineas": 1,
+    "nivel": "ERROR",
+    "es_nuevo": "CASTILLO BOWSER"
+  },
+  {
+    "lote": "031",
+    "id": "0x88F1C2",
+    "en": "BOWSER’S CASTLE",
+    "es": "CASTILLO de BOWSER",
+    "max_px": 96,
+    "max_lineas": 1,
+    "nivel": "ERROR",
+    "es_nuevo": "CASTILLO BOWSER"
+  },
+  {
+    "lote": "031",
+    "id": "0x88F595",
+    "en": "BOWSER’S CASTLE",
+    "es": "CASTILLO de BOWSER",
+    "max_px": 96,
+    "max_lineas": 1,
+    "nivel": "ERROR",
+    "es_nuevo": "CASTILLO BOWSER"
+  },
+  {
+    "lote": "021",
+    "id": "0x803BFC",
+    "en": "An original CAP\\nmade to show your\\ncustomer loyalty.",
+    "es": "Una GORRA original\\npara mostrar fidelidad\\nal cliente.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Una GORRA original\\npara fidelizar al\\ncliente."
+  },
+  {
+    "lote": "021",
+    "id": "0x803C61",
+    "en": "A CAP that works\\nwell on Water- and\\nBug-type CAPTURES.",
+    "es": "Una GORRA que va bien\\ncon CAPTURAS de tipo\\nAgua y Bicho.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Una GORRA eficaz con\\nCAPTURAS de tipo\\nAgua y Bicho."
+  },
+  {
+    "lote": "021",
+    "id": "0x803C98",
+    "en": "A CAP that works\\nbetter on lower\\nleveled CAPTURES.",
+    "es": "Una GORRA que va mejor\\ncon CAPTURAS de\\nnivel bajo.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Una GORRA que rinde\\nmás con CAPTURAS de\\nnivel bajo."
+  },
+  {
+    "lote": "021",
+    "id": "0x803CCB",
+    "en": "A CAP that works\\nbetter on CAPTURES\\nin the water.",
+    "es": "Una GORRA que va mejor\\ncon CAPTURAS en el\\nagua.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Una GORRA que rinde\\nmás con CAPTURAS en\\nel agua."
+  },
+  {
+    "lote": "021",
+    "id": "0x803CFD",
+    "en": "A CAP that works\\nwell if used in a\\ndark place.",
+    "es": "Una GORRA que va bien\\nsi se usa en un\\nlugar oscuro.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Una GORRA que rinde\\nbien en lugares\\noscuros."
+  },
+  {
+    "lote": "021",
+    "id": "0x803D2C",
+    "en": "A CAP that gains\\npower in battles\\ntaking many turns.",
+    "es": "Una GORRA que gana\\npotencia en combates\\nde muchos turnos.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Una GORRA que gana\\npoder en combates\\nlargos."
+  },
+  {
+    "lote": "021",
+    "id": "0x803D61",
+    "en": "A CAP that works\\nwell if used on\\nthe first turn.",
+    "es": "Una GORRA que va bien\\nsi se usa en el\\nprimer turno.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Una GORRA que rinde\\nbien en el primer\\nturno."
+  },
+  {
+    "lote": "021",
+    "id": "0x803D92",
+    "en": "A CAP that works\\nbetter on CAPTURES\\nrecruited before.",
+    "es": "Una GORRA que va mejor\\ncon CAPTURAS ya\\nreclutadas.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Una GORRA que rinde\\nmás con CAPTURAS\\nya reclutadas."
+  },
+  {
+    "lote": "021",
+    "id": "0x803DC8",
+    "en": "A CAP that makes \\nCAPTURES more\\nfriendly and fancy.",
+    "es": "Una GORRA que vuelve\\nlas CAPTURAS más\\namigables y elegantes.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Una GORRA que hace\\nlas CAPTURAS más\\namables y finas."
+  },
+  {
+    "lote": "021",
+    "id": "0x803E58",
+    "en": "A Ball that works\\nwell on Moon\\nStone users.",
+    "es": "Una Ball que funciona\\nbien con quienes usan\\nla Piedra Lunar.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Una Ball eficaz con\\nquien usa la\\nPiedra Lunar."
+  },
+  {
+    "lote": "021",
+    "id": "0x803F7A",
+    "en": "A special Ball used\\nin the Bug-Catching\\nContest.",
+    "es": "Una Ball especial usada\\nen el Bug-Catching\\nContest.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Ball especial usada\\nen el Bug-Catching\\nContest."
+  },
+  {
+    "lote": "021",
+    "id": "0x803FAB",
+    "en": "A special Ball for\\nthe Pal Park.",
+    "es": "Una Ball especial para\\nel Pal Park.",
+    "max_px": 110,
+    "max_lineas": 2,
+    "nivel": "AVISO",
+    "es_nuevo": "Ball especial para\\nel Pal Park."
+  },
+  {
+    "lote": "021",
+    "id": "0x803FCC",
+    "en": "A Ball designed to\\ncatch Ultra Beasts.",
+    "es": "Una Ball diseñada para\\ncapturar Ultra Beasts.",
+    "max_px": 110,
+    "max_lineas": 2,
+    "nivel": "ERROR",
+    "es_nuevo": "Ball para atrapar\\nUltra Beasts."
+  },
+  {
+    "lote": "021",
+    "id": "0x80442A",
+    "en": "Fully restores the\\nPP of a CAPTURE’s\\nmoves.",
+    "es": "Restaura todos los PP\\nde los movimientos\\nde una CAPTURA.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Restaura los PP de\\nlos movimientos de\\nuna CAPTURA."
+  },
+  {
+    "lote": "021",
+    "id": "0x8049D1",
+    "en": "Turns the ability\\nof a CAPTURE into\\na rare ability.",
+    "es": "Cambia la habilidad de\\nuna CAPTURA por\\nuna habilidad rara.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Cambia la habilidad\\nde una CAPTURA por\\nuna habilidad rara."
+  },
+  {
+    "lote": "021",
+    "id": "0x804FD3",
+    "en": "A glass flute that\\nsnaps CAPTURES\\nout of confusion.",
+    "es": "Flauta de cristal\\nque quita la\\nconfusión a CAPTURAS.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Flauta de cristal que\\nquita la confusión\\na CAPTURAS."
+  },
+  {
+    "lote": "021",
+    "id": "0x805007",
+    "en": "A glass flute that\\nsnaps CAPTURES\\nout of attraction.",
+    "es": "Flauta de cristal\\nque quita la\\natracción a CAPTURAS.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Flauta de cristal que\\nquita la atracción\\na CAPTURAS."
+  },
+  {
+    "lote": "021",
+    "id": "0x805069",
+    "en": "A glass flute that\\nlures wild CAPTURES.",
+    "es": "Flauta de cristal que\\natrae CAPTURAS salvajes.",
+    "max_px": 110,
+    "max_lineas": 2,
+    "nivel": "ERROR",
+    "es_nuevo": "Flauta que atrae\\nCAPTURAS salvajes."
+  },
+  {
+    "lote": "021",
+    "id": "0x8050FF",
+    "en": "CAPTURES are more\\nlikely to appear\\nfor 100 steps.",
+    "es": "Las CAPTURAS aparecen\\nmás a menudo durante\\n100 pasos.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Aumenta la prob. de\\nCAPTURAS durante\\n100 pasos."
+  },
+  {
+    "lote": "021",
+    "id": "0x805131",
+    "en": "CAPTURES are more\\nlikely to appear\\nfor 200 steps.",
+    "es": "Las CAPTURAS aparecen\\nmás a menudo durante\\n200 pasos.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Aumenta la prob. de\\nCAPTURAS durante\\n200 pasos."
+  },
+  {
+    "lote": "021",
+    "id": "0x805163",
+    "en": "CAPTURES are more\\nlikely to appear\\nfor 250 steps.",
+    "es": "Las CAPTURAS aparecen\\nmás a menudo durante\\n250 pasos.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Aumenta la prob. de\\nCAPTURAS durante\\n250 pasos."
+  },
+  {
+    "lote": "021",
+    "id": "0x80533D",
+    "en": "Use to flee from\\nany battle with\\na wild CAPTURE.",
+    "es": "Sirve para huir de\\ncualquier combate con\\nuna CAPTURA salvaje.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Sirve para huir de\\ncualquier combate\\ncon CAPTURA salvaje."
+  },
+  {
+    "lote": "021",
+    "id": "0x80536E",
+    "en": "Use to flee from\\nany battle with\\na wild CAPTURE.",
+    "es": "Sirve para huir de\\ncualquier combate con\\nuna CAPTURA salvaje.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Sirve para huir de\\ncualquier combate\\ncon CAPTURA salvaje."
+  },
+  {
+    "lote": "021",
+    "id": "0x80539F",
+    "en": "Use to flee from\\nany battle with\\na wild CAPTURE.",
+    "es": "Sirve para huir de\\ncualquier combate con\\nuna CAPTURA salvaje.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Sirve para huir de\\ncualquier combate\\ncon CAPTURA salvaje."
+  },
+  {
+    "lote": "021",
+    "id": "0x8053D0",
+    "en": "Raises every stat\\nduring one battle\\nby one stage.",
+    "es": "Sube todas las\\nestadísticas un nivel\\ndurante un combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Sube un nivel todas\\nlas estadísticas en\\nun combate."
+  },
+  {
+    "lote": "021",
+    "id": "0x805A0D",
+    "en": "An ornament that\\ndepicts a Pokémon\\nfrom Alola.",
+    "es": "Un adorno que\\nrepresenta una CAPTURA\\nde Alola.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Adorno con forma de\\nuna CAPTURA de Alola."
+  },
+  {
+    "lote": "021",
+    "id": "0x805A3C",
+    "en": "A piece of an\\nancient marine\\nPokémon’s seashell.",
+    "es": "Un trozo de concha de\\nuna CAPTURA marina\\nantigua.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Trozo de concha de\\nuna CAPTURA marina\\nantigua."
+  },
+  {
+    "lote": "021",
+    "id": "0x805A6D",
+    "en": "A piece of an\\nancient marine\\nPokémon’s shell.",
+    "es": "Trozo de caparazón\\nde una CAPTURA marina\\nantigua.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Trozo de caparazón\\nde CAPTURA marina\\nantigua."
+  },
+  {
+    "lote": "021",
+    "id": "0x805BE3",
+    "en": "A piece of a prehis-\\ntoric Pokémon’s\\nlarge jaw.",
+    "es": "Trozo de la gran\\nmandíbula de una\\nCAPTURA prehistórica.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Trozo de mandíbula\\nde una CAPTURA\\nprehistórica."
+  },
+  {
+    "lote": "021",
+    "id": "0x805CFE",
+    "en": "A fertilizer that\\naccelerates the\\ngrowth of Berries.",
+    "es": "Fertilizante que\\nacelera el crecimiento\\nde las BAYAS.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Abono que acelera\\nel crecimiento de\\nlas BAYAS."
+  },
+  {
+    "lote": "021",
+    "id": "0x805D33",
+    "en": "A fertilizer that\\ndecelerates the\\ngrowth of Berries.",
+    "es": "Fertilizante que\\nralentiza el\\ncrecimiento de BAYAS.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Abono que ralentiza\\nel crecimiento de\\nlas BAYAS."
+  },
+  {
+    "lote": "021",
+    "id": "0x805D9C",
+    "en": "A fertilizer that\\nmakes more Berries\\nregrow after fall.",
+    "es": "Fertilizante que hace\\nque crezcan más BAYAS\\ntras la caída.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Abono que hace que\\ncrezcan más BAYAS\\ntras la caída."
+  },
+  {
+    "lote": "021",
+    "id": "0x805E0B",
+    "en": "A fertilizer that\\nups the chance of\\nBerry mutations.",
+    "es": "Fertilizante que\\naumenta las mutaciones\\nde las BAYAS.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Abono que aumenta\\nlas mutaciones de\\nlas BAYAS."
+  },
+  {
+    "lote": "022",
+    "id": "0x805FF5",
+    "en": "Throw into a\\n{PK}{MN} Den to attract\\nDynamax Pokémon.",
+    "es": "Lánzalo en un\\n{PK}{MN} DEN para\\natraer POKéMON DINAMAX.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Lánzalo a una\\n{PK}{MN} DEN para\\natraer DINAMAX."
+  },
+  {
+    "lote": "022",
+    "id": "0x8067D2",
+    "en": "Makes a certain\\nPokémon evolve. It’s\\nshaped like an egg.",
+    "es": "Hace evolucionar a\\ncierto POKéMON. Tiene\\nforma de huevo.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Hace evolucionar\\na cierto POKéMON.\\nCon forma de huevo."
+  },
+  {
+    "lote": "022",
+    "id": "0x806F42",
+    "en": "A disc with Electric\\ntype data. It swaps\\nSilvally’s type.",
+    "es": "Disco con datos de\\ntipo Eléctrico. Cambia\\nel tipo de SILVALLY.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Disco de tipo\\nEléctrico. Cambia el\\ntipo de SILVALLY."
+  },
+  {
+    "lote": "022",
+    "id": "0x80716E",
+    "en": "A disc with Ghost\\ntype data. It swaps\\nSilvally’s type.",
+    "es": "Disco con datos de\\ntipo Fantasma. Cambia\\nel tipo de SILVALLY.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Disco de tipo\\nFantasma. Cambia el\\ntipo de SILVALLY."
+  },
+  {
+    "lote": "022",
+    "id": "0x8071DD",
+    "en": "A disc with Dark\\ntype data. It swaps\\nSilvally’s type.",
+    "es": "Disco con datos de\\ntipo Siniestro. Cambia\\nel tipo de SILVALLY.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Disco de tipo\\nSiniestro. Cambia el\\ntipo de SILVALLY."
+  },
+  {
+    "lote": "022",
+    "id": "0x807387",
+    "en": "This stone enables\\nCharizard to Mega\\nEvolve in battle.",
+    "es": "Permite que CHARIZARD\\nmegaevolucione\\nen combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Megaevoluciona a\\nCHARIZARD en\\ncombate."
+  },
+  {
+    "lote": "022",
+    "id": "0x8073BE",
+    "en": "This stone enables\\nBlastoise to Mega\\nEvolve in battle.",
+    "es": "Permite que BLASTOISE\\nmegaevolucione\\nen combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Megaevoluciona a\\nBLASTOISE en\\ncombate."
+  },
+  {
+    "lote": "022",
+    "id": "0x8074FF",
+    "en": "This stone enables\\nKangaskhan to Mega\\nEvolve in battle.",
+    "es": "Permite que KANGASKHAN\\nmegaevolucione\\nen combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Megaevoluciona a\\nKANGASKHAN en\\ncombate."
+  },
+  {
+    "lote": "022",
+    "id": "0x8075A1",
+    "en": "This stone enables\\nAerodactyl to Mega\\nEvolve in battle.",
+    "es": "Permite que AERODACTYL\\nmegaevolucione\\nen combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Megaevoluciona a\\nAERODACTYL en\\ncombate."
+  },
+  {
+    "lote": "022",
+    "id": "0x8076AC",
+    "en": "This stone enables\\nHeracross to Mega\\nEvolve in battle.",
+    "es": "Permite que HERACROSS\\nmegaevolucione\\nen combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Megaevoluciona a\\nHERACROSS en\\ncombate."
+  },
+  {
+    "lote": "022",
+    "id": "0x807719",
+    "en": "This stone enables\\nTyranitar to Mega\\nEvolve in battle.",
+    "es": "Permite que TYRANITAR\\nmegaevolucione\\nen combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Megaevoluciona a\\nTYRANITAR en\\ncombate."
+  },
+  {
+    "lote": "022",
+    "id": "0x8077F2",
+    "en": "This stone enables\\nGardevoir to Mega\\nEvolve in battle.",
+    "es": "Permite que GARDEVOIR\\nmegaevolucione\\nen combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Megaevoluciona a\\nGARDEVOIR en\\ncombate."
+  },
+  {
+    "lote": "022",
+    "id": "0x8078FC",
+    "en": "This stone enables\\nManectric to Mega\\nEvolve in battle.",
+    "es": "Permite que MANECTRIC\\nmegaevolucione\\nen combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Megaevoluciona a\\nMANECTRIC en\\ncombate."
+  },
+  {
+    "lote": "022",
+    "id": "0x807A70",
+    "en": "This stone enables\\nSalamence to Mega\\nEvolve in battle.",
+    "es": "Permite que SALAMENCE\\nmegaevolucione\\nen combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Megaevoluciona a\\nSALAMENCE en\\ncombate."
+  },
+  {
+    "lote": "022",
+    "id": "0x807AA7",
+    "en": "This stone enables\\nMetagross to Mega\\nEvolve in battle.",
+    "es": "Permite que METAGROSS\\nmegaevolucione\\nen combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Megaevoluciona a\\nMETAGROSS en\\ncombate."
+  },
+  {
+    "lote": "022",
+    "id": "0x807BE6",
+    "en": "This stone enables\\nAbomasnow to Mega\\nEvolve in battle.",
+    "es": "Permite que ABOMASNOW\\nmegaevolucione\\nen combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Megaevoluciona a\\nABOMASNOW en\\ncombate."
+  },
+  {
+    "lote": "022",
+    "id": "0x807FA3",
+    "en": "Upgrade Normal-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Normal.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nNormal."
+  },
+  {
+    "lote": "022",
+    "id": "0x807FCC",
+    "en": "Upgrade Fire-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Fuego.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nFuego."
+  },
+  {
+    "lote": "022",
+    "id": "0x807FF3",
+    "en": "Upgrade Water-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Agua.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nAgua."
+  },
+  {
+    "lote": "022",
+    "id": "0x80801B",
+    "en": "Upgrade Electric-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Eléctrico.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nEléctrico."
+  },
+  {
+    "lote": "022",
+    "id": "0x808046",
+    "en": "Upgrade Grass-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Planta.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nPlanta."
+  },
+  {
+    "lote": "022",
+    "id": "0x80806E",
+    "en": "Upgrade Ice-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Hielo.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nHielo."
+  },
+  {
+    "lote": "022",
+    "id": "0x808094",
+    "en": "Upgrade Fighting-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Lucha.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nLucha."
+  },
+  {
+    "lote": "022",
+    "id": "0x8080BF",
+    "en": "Upgrade Poison-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Veneno.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nVeneno."
+  },
+  {
+    "lote": "022",
+    "id": "0x8080E8",
+    "en": "Upgrade Ground-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Tierra.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nTierra."
+  },
+  {
+    "lote": "022",
+    "id": "0x808111",
+    "en": "Upgrade Flying-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Volador.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nVolador."
+  },
+  {
+    "lote": "022",
+    "id": "0x80813A",
+    "en": "Upgrade Psychic-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Psíquico.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nPsíquico."
+  },
+  {
+    "lote": "022",
+    "id": "0x808164",
+    "en": "Upgrade Bug-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Bicho.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nBicho."
+  },
+  {
+    "lote": "022",
+    "id": "0x80818A",
+    "en": "Upgrade Rock-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Roca.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nRoca."
+  },
+  {
+    "lote": "022",
+    "id": "0x8081B1",
+    "en": "Upgrade Ghost-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Fantasma.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nFantasma."
+  },
+  {
+    "lote": "022",
+    "id": "0x8081D9",
+    "en": "Upgrade Dragon-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Dragón.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nDragón."
+  },
+  {
+    "lote": "022",
+    "id": "0x808202",
+    "en": "Upgrade Dark-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Siniestro.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nSiniestro."
+  },
+  {
+    "lote": "022",
+    "id": "0x808229",
+    "en": "Upgrade Steel-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Acero.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nAcero."
+  },
+  {
+    "lote": "022",
+    "id": "0x808251",
+    "en": "Upgrade Fairy-\\ntype moves into\\nZ-Moves.",
+    "es": "Mejora a movimientos Z\\nlos movimientos de\\ntipo Hada.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora a Z los\\nmovimientos de tipo\\nHada."
+  },
+  {
+    "lote": "022",
+    "id": "0x808279",
+    "en": "Upgrade Pikachu’s\\nVolt Tackle\\ninto a Z-Move.",
+    "es": "Mejora PLACAJE\\nELÉCTRICO de\\nPIKACHU a movimiento Z.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora PLACAJE\\nELÉCTRICO de\\nPIKACHU a Z."
+  },
+  {
+    "lote": "022",
+    "id": "0x808323",
+    "en": "Upgrade Decidu-\\neye’s Spirit Sha-\\nckle into a Z-Move.",
+    "es": "Mejora PUNTADA\\nSOMBRÍA de\\nDECIDUEYE a movimiento Z.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora PUNTADA\\nSOMBRÍA de\\nDECIDUEYE a Z."
+  },
+  {
+    "lote": "022",
+    "id": "0x808359",
+    "en": "Upgrade Incine-\\nroar’s Darkest La-\\nriat into a Z-Move.",
+    "es": "Mejora LARIAT\\nOSCURO de\\nINCINEROAR a movimiento Z.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora LARIAT\\nOSCURO de\\nINCINEROAR a Z."
+  },
+  {
+    "lote": "022",
+    "id": "0x80841B",
+    "en": "Upgrade Kommo-o’s\\nClanging Scales\\ninto a Z-Move.",
+    "es": "Mejora FRAGOR\\nESCAMAS de\\nKOMMO-O a movimiento Z.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Mejora FRAGOR\\nESCAMAS de\\nKOMMO-O a Z."
+  },
+  {
+    "lote": "022",
+    "id": "0x8085E6",
+    "en": "A hold item that\\nraises Farfetch’d’s\\ncritical-hit ratio.",
+    "es": "Objeto equipable que\\naumenta la tasa de\\ncrítico de FARFETCH’D.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\nsube el crítico de\\nFARFETCH’D."
+  },
+  {
+    "lote": "022",
+    "id": "0x8086B6",
+    "en": "An item to be held\\nby GOOMBAs. These\\nboots boost Speed.",
+    "es": "Objeto equipable para\\nGOOMBAs. Estas botas\\naumentan VELOCIDAD.",
+    "max_px": 107,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable\\npara GOOMBAs. Botas\\nque suben la Vel."
+  },
+  {
+    "lote": "022",
+    "id": "0x808ACA",
+    "en": "A hold item that\\npromotes growth,\\nbut reduces Speed.",
+    "es": "Objeto equipable que\\nfavorece el crecimiento\\npero baja VELOCIDAD.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\nfavorece crecer,\\npero baja la Vel."
+  },
+  {
+    "lote": "022",
+    "id": "0x808B35",
+    "en": "A hold item that\\npromotes Atk gain,\\nbut reduces Speed.",
+    "es": "Objeto equipable que\\nfavorece ganar ATAQUE,\\npero baja VELOCIDAD.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\nfavorece el Atq.,\\npero baja la Vel."
+  },
+  {
+    "lote": "022",
+    "id": "0x808B6C",
+    "en": "A hold item that\\npromotes Def gain,\\nbut reduces Speed.",
+    "es": "Objeto equipable que\\nfavorece ganar DEFENSA,\\npero baja VELOCIDAD.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\nfavorece la Def.,\\npero baja la Vel."
+  },
+  {
+    "lote": "022",
+    "id": "0x808BA3",
+    "en": "Hold item that pro-\\nmotes Sp. Atk gain,\\nbut reduces Speed.",
+    "es": "Objeto equipable que\\nfavorece ganar ATAQUE\\nESP., pero baja VELOCIDAD.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\nsube el Atq. Esp.,\\npero baja la Vel."
+  },
+  {
+    "lote": "022",
+    "id": "0x808BDE",
+    "en": "Hold item that pro-\\nmotes Sp. Def gain,\\nbut reduces Speed.",
+    "es": "Objeto equipable que\\nfavorece ganar DEFENSA\\nESP., pero baja VELOCIDAD.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\nsube la Def. Esp.,\\npero baja la Vel."
+  },
+  {
+    "lote": "022",
+    "id": "0x808C19",
+    "en": "A hold item that\\npromotes Spd gain,\\nbut reduces Speed.",
+    "es": "Objeto equipable que\\nfavorece ganar\\nVELOCIDAD, pero la baja.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\nsube la Vel.,\\npero la baja."
+  },
+  {
+    "lote": "023",
+    "id": "0x808F34",
+    "en": "A hold item that\\nraises the power of\\nDragon-type moves.",
+    "es": "Objeto equipable que\\naumenta el poder de\\nmovimientos tipo Dragón.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\npotencia mov. tipo\\nDragón."
+  },
+  {
+    "lote": "023",
+    "id": "0x808F6C",
+    "en": "A hold item that\\nraises the power of\\nDark-type moves.",
+    "es": "Objeto equipable que\\naumenta el poder de\\nmovimientos tipo Siniestro.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\npotencia mov. tipo\\nSiniestro."
+  },
+  {
+    "lote": "023",
+    "id": "0x808FA2",
+    "en": "A hold item that\\nraises the power of\\nSteel-type moves.",
+    "es": "Objeto equipable que\\naumenta el poder de\\nmovimientos tipo Acero.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\npotencia mov. tipo\\nAcero."
+  },
+  {
+    "lote": "023",
+    "id": "0x80900C",
+    "en": "Boosts Sp. Atk, but\\nallows the use of\\nonly one move.",
+    "es": "Aumenta el Ataque Especial,\\npero solo permite usar\\nun movimiento.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Aumenta el Atq. Esp.,\\npero solo permite\\nun movimiento."
+  },
+  {
+    "lote": "023",
+    "id": "0x809041",
+    "en": "Boosts Speed, but\\nallows the use of\\nonly one move.",
+    "es": "Aumenta la Velocidad,\\npero solo permite usar\\nun movimiento.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Aumenta la Vel.,\\npero solo permite\\nun movimiento."
+  },
+  {
+    "lote": "023",
+    "id": "0x8090AC",
+    "en": "A bizarre orb that\\nbadly poisons the\\nholder in battle.",
+    "es": "Orbe extraño que\\nenvenena gravemente al\\nportador en combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Orbe extraño que\\nenvenena gravemente\\nen combate."
+  },
+  {
+    "lote": "023",
+    "id": "0x8090E3",
+    "en": "Extends the length\\nof Rain Dance if\\nused by the holder.",
+    "es": "Alarga la duración de\\nDanza Lluvia si la usa\\nel portador.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Alarga la duración de\\nDanza Lluvia que usa\\nel portador."
+  },
+  {
+    "lote": "023",
+    "id": "0x809189",
+    "en": "Extends the length\\nof the move Hail\\nused by the holder.",
+    "es": "Alarga la duración del\\nmovimiento Granizo\\nque usa el portador.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Alarga la duración de\\nGranizo que usa el\\nportador."
+  },
+  {
+    "lote": "023",
+    "id": "0x8091F8",
+    "en": "Boosts Sp. Def. on\\nPsychic Terrain,\\nbut only one time.",
+    "es": "Sube la Defensa Especial\\nen Campo Psíquico,\\npero solo una vez.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Sube la Def. Esp. en\\nCampo Psíquico,\\npero solo una vez."
+  },
+  {
+    "lote": "023",
+    "id": "0x80922F",
+    "en": "Boosts Sp. Def. on\\nMisty Terrain,\\nbut only one time.",
+    "es": "Sube la Defensa Especial\\nen Campo de Niebla,\\npero solo una vez.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Sube la Def. Esp. en\\nCampo de Niebla,\\npero solo una vez."
+  },
+  {
+    "lote": "023",
+    "id": "0x809299",
+    "en": "Raises Sp. Atk if\\nthe holder is hit by\\na Water-type move.",
+    "es": "Sube el Ataque Especial si\\nel portador recibe un\\nmovimiento tipo Agua.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Sube el Atq. Esp. si\\nel portador recibe\\nun movimiento Agua."
+  },
+  {
+    "lote": "023",
+    "id": "0x8092D3",
+    "en": "Raises Atk if the\\nholder is hit by an\\nElectric-type move.",
+    "es": "Sube el Ataque si el\\nportador recibe un\\nmovimiento tipo Eléctrico.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Sube el Atq. si el\\nportador recibe un\\nmov. Eléctrico."
+  },
+  {
+    "lote": "023",
+    "id": "0x80930D",
+    "en": "Raises Sp. Def if\\nthe holder is hit by\\na Water-type move.",
+    "es": "Sube la Defensa Especial\\nsi el portador recibe\\nun movimiento tipo Agua.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Sube la Def. Esp. si\\nel portador recibe\\nun movimiento Agua."
+  },
+  {
+    "lote": "023",
+    "id": "0x809347",
+    "en": "Raises Atk if its\\nholder is hit by an\\nIce-type move.",
+    "es": "Sube el Ataque si el\\nportador recibe un\\nmovimiento tipo Hielo.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Sube el Atq. si el\\nportador recibe un\\nmovimiento Hielo."
+  },
+  {
+    "lote": "023",
+    "id": "0x8093DB",
+    "en": "This device gives\\nexp. to other\\nparty members.",
+    "es": "Este aparato reparte EXP.\\na los demás miembros\\ndel equipo.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Aparato que reparte\\nEXP. a los demás\\nmiembros del equipo."
+  },
+  {
+    "lote": "023",
+    "id": "0x8095A2",
+    "en": "A hold item that\\nboosts Exp. points\\nearned in battle.",
+    "es": "Objeto equipable que\\naumenta los puntos EXP.\\nganados en combate.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\nsube los EXP.\\nganados en combate."
+  },
+  {
+    "lote": "023",
+    "id": "0x8096A4",
+    "en": "A headband that\\nboosts the power of\\nphysical moves.",
+    "es": "Cinta que aumenta el\\npoder de los movimientos\\nfísicos.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Cinta que aumenta el\\npoder de movimientos\\nfísicos."
+  },
+  {
+    "lote": "023",
+    "id": "0x8096D8",
+    "en": "A pair of glasses\\nthat ups the power\\nof special moves.",
+    "es": "Gafas que aumentan\\nel poder de los\\nmovimientos especiales.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Gafas que aumentan\\nel poder de los\\nmov. especiales."
+  },
+  {
+    "lote": "023",
+    "id": "0x80970F",
+    "en": "A belt that boosts\\nthe power of super\\neffective moves.",
+    "es": "Cinturón que aumenta el\\npoder de movimientos\\nsupereficaces.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Cinturón que sube\\nel poder de los mov.\\nsupereficaces."
+  },
+  {
+    "lote": "023",
+    "id": "0x809746",
+    "en": "Extends the length\\nof barrier moves\\nused by the holder.",
+    "es": "Alarga la duración de\\nlos movimientos barrera\\nque usa el portador.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Alarga la duración de\\nlas barreras que usa\\nel portador."
+  },
+  {
+    "lote": "023",
+    "id": "0x80977E",
+    "en": "Boosts the power of\\nmoves at the cost\\nof some HP per turn.",
+    "es": "Aumenta el poder de\\nlos movimientos a costa\\nde algunos PS por turno.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Sube el poder de\\nlos mov., pero resta\\nPS cada turno."
+  },
+  {
+    "lote": "023",
+    "id": "0x8097B9",
+    "en": "Allows immediate\\nuse of a move that\\ncharges first.",
+    "es": "Permite usar al instante\\nun movimiento que\\ncarga primero.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Permite usar ya un\\nmovimiento de carga."
+  },
+  {
+    "lote": "023",
+    "id": "0x8097EC",
+    "en": "If the holder has\\nfull HP, it endures\\nKO hits with 1 HP.",
+    "es": "Si el portador tiene\\nPS completos, aguanta\\nun golpe KO con 1 PS.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Si el portador tiene\\nPS máximos, aguanta\\nun KO con 1 PS."
+  },
+  {
+    "lote": "023",
+    "id": "0x809825",
+    "en": "If the holder moves\\nafter the foe, it’ll\\nboost accuracy.",
+    "es": "Si el portador ataca\\ndespués del rival, sube\\nla precisión.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Si el portador ataca\\ntras el rival, sube\\nla precisión."
+  },
+  {
+    "lote": "023",
+    "id": "0x80985E",
+    "en": "A held item that\\nboosts a move used\\nconsecutively.",
+    "es": "Objeto equipable que\\naumenta un movimiento\\nusado seguidas veces.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Objeto equipable que\\nsube un movimiento\\nsi se usa seguido."
+  },
+  {
+    "lote": "023",
+    "id": "0x809891",
+    "en": "Cuts Speed and lets\\nFlying-types be hit\\nby Ground moves.",
+    "es": "Reduce la Velocidad y\\nlos tipo Volador reciben\\nmovimientos Tierra.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Reduce la Vel. y los\\nVoladores reciben\\nmovimientos Tierra."
+  },
+  {
+    "lote": "023",
+    "id": "0x809928",
+    "en": "Gradually restores\\nHP of Poison-types.\\nDamages others.",
+    "es": "Restaura poco a poco\\nlos PS de tipo Veneno.\\nDaña a los demás.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "AVISO",
+    "es_nuevo": "Restaura poco a poco\\nPS de tipo Veneno.\\nDaña a los demás."
+  },
+  {
+    "lote": "023",
+    "id": "0x80995F",
+    "en": "Makes binding moves\\nused by the holder\\ngo on for 7 turns.",
+    "es": "Hace que los movimientos\\nde atadura del portador\\nduren 7 turnos.",
+    "max_px": 110,
+    "max_lineas": 3,
+    "nivel": "ERROR",
+    "es_nuevo": "Hace que los mov. de\\natadura del portador\\nduren 7 turnos."
+  }
+]

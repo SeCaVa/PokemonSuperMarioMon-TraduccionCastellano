@@ -1,0 +1,1273 @@
+[
+ {
+  "id": "0x384803",
+  "clase": "tabla",
+  "en": "TEMPER FLARE"
+ },
+ {
+  "id": "0x384810",
+  "clase": "tabla",
+  "en": "TRAILBLAZE"
+ },
+ {
+  "id": "0x38481B",
+  "clase": "dialogo",
+  "en": "No tutor from 2-TOR?\\nPOWEring{FONT 00} down…"
+ },
+ {
+  "id": "0x384842",
+  "clase": "dialogo",
+  "en": "Tutor {STR_VAR_1}?"
+ },
+ {
+  "id": "0x38484C",
+  "clase": "dialogo",
+  "en": "INSUFFICIENT FUNDS DETECTED."
+ },
+ {
+  "id": "0x384869",
+  "clase": "dialogo",
+  "en": "2-TOR!\\n2-TOR!\\p2-TOR TIIIIIIIIIIIIIIME!"
+ },
+ {
+  "id": "0x384890",
+  "clase": "dialogo",
+  "en": "Was that an incorrect selection?\\pLet’s try again for a 2-TOR TIME!"
+ },
+ {
+  "id": "0x385218",
+  "clase": "dialogo",
+  "en": "Congrats on defeating RAWK HAWK!\\nHere’s the CHAMPION’s boon!"
+ },
+ {
+  "id": "0x385255",
+  "clase": "dialogo",
+  "en": "Obtained the Expert Belt with a Comet\\nShard affixed to it and 50000 coins!"
+ },
+ {
+  "id": "0x3852A0",
+  "clase": "dialogo",
+  "en": "Here’s your fight money, GONZALES."
+ },
+ {
+  "id": "0x3852C3",
+  "clase": "dialogo",
+  "en": "And here, a fan told me to give you this\\nafter the fight."
+ },
+ {
+  "id": "0x3852FD",
+  "clase": "dialogo",
+  "en": "Sorry, GONZALES. Can’t let you through.\\nThe locker rooms are undergoing\\lrenovations, so we’re only letting\\lfighters in who have already registered\\lfor a match."
+ },
+ {
+  "id": "0x38539D",
+  "clase": "dialogo",
+  "en": "Hey! No cutting in line, pal! I gotta get\\nin there and see RAWK HAWK tear it up!"
+ },
+ {
+  "id": "0x3853EE",
+  "clase": "dialogo",
+  "en": "Is that… The GREAT GONZALES?!? Are you\\nfinally back to make reclaim your title?\\pHey, how about I get a photo for the\\nGLITZVILLE news!"
+ },
+ {
+  "id": "0x385474",
+  "clase": "dialogo",
+  "en": "Man, I don’t care what anyone says!\\nTo me, RAWK HAWK is still the number one\\lfighter in the GLITZ PIT!"
+ },
+ {
+  "id": "0x3854DB",
+  "clase": "dialogo",
+  "en": "Weck-come to da GWITZ PIT!\\nOw! I bit my thtupid tongue…\\lNo one muth know!"
+ },
+ {
+  "id": "0x385525",
+  "clase": "dialogo",
+  "en": "Welcome to the GLITZ PIT!\\nOh, no way! You’re the GREAT GONZALES!\\lAre you finally making your comeback?"
+ },
+ {
+  "id": "0x38558C",
+  "clase": "dialogo",
+  "en": "’Welcome to the GLITZ PIT!’ There’s a\\nguy over there who gets paid to say\\lthat, right?\\lI’ll have you know, I finally asked him\\lout! And he said yes! Oh, I’m so happy!"
+ },
+ {
+  "id": "0x385633",
+  "clase": "dialogo",
+  "en": "What are you lookin’ at, chum?\\nYa need something from me, or are ya\\ljust oogling for no reason?"
+ },
+ {
+  "id": "0x385693",
+  "clase": "dialogo",
+  "en": "No way, the GREAT GONZALES! I used to\\nlove your fights when I was younger!\\lAre you staging a comeback?"
+ },
+ {
+  "id": "0x3856FA",
+  "clase": "dialogo",
+  "en": "Gee… capitalism waits for nobody, huh?\\nThese shopkeepers have no shame,\\lsetting up here!"
+ },
+ {
+  "id": "0x385753",
+  "clase": "dialogo",
+  "en": "Hmmm… The pop-up shops here have a lot\\nof good items, but not everything…\\lLike, wasn’t I able to buy items like\\lMYSTIC WATER and the like somewhere on\\lmy journey?"
+ },
+ {
+  "id": "0x3857F6",
+  "clase": "dialogo",
+  "en": "Ohohoho! I’ve got the perfect\\nmoney-making scheme! All I’ve gotta do\\lis bet on fighters like RAWK HAWK with\\lall of the money I made in SPACE!"
+ },
+ {
+  "id": "0x385884",
+  "clase": "dialogo",
+  "en": "GONZALES! I got some great held items\\nfor ya!"
+ },
+ {
+  "id": "0x3858B2",
+  "clase": "dialogo",
+  "en": "Yoshi! (Welcome to the tasty snack\\nshop!)"
+ },
+ {
+  "id": "0x3858DC",
+  "clase": "dialogo",
+  "en": "Yoshi! (Please come again!)"
+ },
+ {
+  "id": "0x3858F8",
+  "clase": "dialogo",
+  "en": "Hey hey hey! I’ve got some great goods\\nfrom TOSTARENA! Harvested from fresh\\lcacti and the like!"
+ },
+ {
+  "id": "0x385958",
+  "clase": "dialogo",
+  "en": "Welcome to the GLITZ PIT! First time,\\neh-? MARIO! I mean, the GREAT\\lGONZALES! You’ve returned! You simply\\lMUST compete in the GLITZ PIT again, I\\linsist!\\pHere, take this Vs. Recorder!"
+ },
+ {
+  "id": "0x385A0F",
+  "clase": "dialogo",
+  "en": "This item allows you to record matches\\nyou fight in the GLITZ PIT so you can\\lview them back later. Though, it can\\lonly hold one recorded match at a time.\\pTalk to me again if you wanna compete,\\nGONZALES!"
+ },
+ {
+  "id": "0x385ADA",
+  "clase": "dialogo",
+  "en": "Welcome back to the GLITZ PIT, MARIO-I\\nmean the GREAT GONZALES."
+ },
+ {
+  "id": "0x385B1A",
+  "clase": "dialogo",
+  "en": "Would you like to register for the\\nBattle Challenge?"
+ },
+ {
+  "id": "0x385B4F",
+  "clase": "suelto",
+  "en": "Single"
+ },
+ {
+  "id": "0x385B56",
+  "clase": "suelto",
+  "en": "Double"
+ },
+ {
+  "id": "0x385B5D",
+  "clase": "dialogo",
+  "en": "The GLITZ PIT’s Battle Challenge\\nis a facility for conducting CAPTURE\\lBATTLES with three CAPTURES.\\lCAPTURES above level 50 will have their\\llevel lowered to 50.\\lThere are many different challengers\\lin the GLITZ PIT, each wanting to climb\\ltheir way through the ranks and attain\\la high win streak.\\lSeven fighters await your challenge per\\lround, and if you manage to defeat all\\lseven of them, you will earn rewards.\\lIf you want to interrupt your\\lchallenge, please save the game.\\lIf you don’t save before interrupting,\\lyou will be disqualified."
+ },
+ {
+  "id": "0x385D79",
+  "clase": "dialogo",
+  "en": "Would you like to take the\\n{STR_VAR_1} Battle challenge?"
+ },
+ {
+  "id": "0x385DA9",
+  "clase": "dialogo",
+  "en": "Before entering the arena, your\\nprogress must be saved. is that okay?"
+ },
+ {
+  "id": "0x385DEF",
+  "clase": "dialogo",
+  "en": "I will now show you to the ring,\\nGONZALES."
+ },
+ {
+  "id": "0x385E1A",
+  "clase": "dialogo",
+  "en": "In we go, GONZALES. Good luck."
+ },
+ {
+  "id": "0x385E39",
+  "clase": "dialogo",
+  "en": "The results for the GLITZ PIT and\\ninformation are listed here."
+ },
+ {
+  "id": "0x385E78",
+  "clase": "dialogo",
+  "en": "Obtained 3 Ability Capsules and\\nPatches!"
+ },
+ {
+  "id": "0x385EA1",
+  "clase": "dialogo",
+  "en": "Obtained 5 1-Up DX and Max Beans!"
+ },
+ {
+  "id": "0x385EC3",
+  "clase": "dialogo",
+  "en": "Obtained a set of 5 of each Bean!"
+ },
+ {
+  "id": "0x385EE5",
+  "clase": "dialogo",
+  "en": "Obtained 99 Yoshi Cookies!\\p…That fan must really like them, huh?"
+ },
+ {
+  "id": "0x385F26",
+  "clase": "dialogo",
+  "en": "Obtained 5,000 PURPLE COINS!\\p…Is this really a reward?"
+ },
+ {
+  "id": "0x385F5D",
+  "clase": "dialogo",
+  "en": "Obtained a Sturdy Shell and Goomba\\nBoots!"
+ },
+ {
+  "id": "0x385F87",
+  "clase": "dialogo",
+  "en": "Obtained a set of Attack Mints!"
+ },
+ {
+  "id": "0x385FA7",
+  "clase": "dialogo",
+  "en": "Obtained a set of Defense Mints!"
+ },
+ {
+  "id": "0x385FC8",
+  "clase": "dialogo",
+  "en": "Obtained a set of Special Attack Mints!"
+ },
+ {
+  "id": "0x385FF0",
+  "clase": "dialogo",
+  "en": "Obtained a set of Special Defense\\nMints!"
+ },
+ {
+  "id": "0x386019",
+  "clase": "dialogo",
+  "en": "Obtained a set of Speed Mints!"
+ },
+ {
+  "id": "0x3869F9",
+  "clase": "dialogo",
+  "en": "Entering the GLITZ PIT, it’s the\\nmerciless executioner…\\pTHE GREAT GOOOOOOONZALES!"
+ },
+ {
+  "id": "0x386A4B",
+  "clase": "dialogo",
+  "en": "And the winner is… THE GREAT\\nGONZALES!!!"
+ },
+ {
+  "id": "0x386A74",
+  "clase": "dialogo",
+  "en": "Oh? What’s going on? The mood\\nin the arena seems to have shifted!\\lCould it be?! It could! It seems like\\lthe GREAT GONZALES’s next opponent is…\\lRAAAAAAWWWWK HAAAAAWWWWK!\\lI hope he’s ready for this!"
+ },
+ {
+  "id": "0x386B39",
+  "clase": "dialogo",
+  "en": "Lets get the GREAT GONZALES and his\\nteam healed up before his next round,\\lshall we?"
+ },
+ {
+  "id": "0x386B8D",
+  "clase": "dialogo",
+  "en": "Are you ready to face the CHAMPION,\\nRAWK HAWK?"
+ },
+ {
+  "id": "0x386BBC",
+  "clase": "dialogo",
+  "en": "The GREAT GONZALES is ready for his\\nnext opponent! Let’s get them in here!"
+ },
+ {
+  "id": "0x386C07",
+  "clase": "dialogo",
+  "en": "Finally making his entrance, we\\nhave the Golden Grandstander…\\lRAWK HAWK!"
+ },
+ {
+  "id": "0x386C50",
+  "clase": "suelto",
+  "en": "RAWK HAWK"
+ },
+ {
+  "id": "0x386C5A",
+  "clase": "dialogo",
+  "en": "Harharharharharharharharharharharhar!\\nGONZALES! You should’ve stayed away\\lfrom the arena, safe and sound!\\lYou’re gonna learn what it means to\\lmess with me again, baby! You meet\\lthe pain train!"
+ },
+ {
+  "id": "0x386D1B",
+  "clase": "dialogo",
+  "en": "Prepare to be RAAAAAAAAAAAAAAAAWKED!"
+ },
+ {
+  "id": "0x386D40",
+  "clase": "dialogo",
+  "en": "No way! The GREAT GONZALES has still\\ngot it folks! Let’s all congratulate\\lthem on their first win back in the ring\\lagainst the Champion!"
+ },
+ {
+  "id": "0x386DC9",
+  "clase": "dialogo",
+  "en": "NOOOOOOOOOOO!\\nI… RAWK HAWK… The champ…\\lI’ve lost to this… loser AGAIN?!"
+ },
+ {
+  "id": "0x386E11",
+  "clase": "dialogo",
+  "en": "Our previous fights are ancient\\nhistory, GONZALES!\\lThere’s only one true champ, and that’s\\lme, RAWK HAWK!"
+ },
+ {
+  "id": "0x386E7B",
+  "clase": "dialogo",
+  "en": "Harharharharharharhar! Time for you to\\nmeet the new, improved RAWK HAWK!\\lFeel the horror of a world-class\\lRAAAAAAWWWKING!"
+ },
+ {
+  "id": "0x386EF5",
+  "clase": "dialogo",
+  "en": "The GREAT GONZALES does it again! They\\nare now the undisputed champion of the\\lGLITZ PIT!!!"
+ },
+ {
+  "id": "0x386F50",
+  "clase": "dialogo",
+  "en": "No! I don’t believe this! I… Am I\\nactually gonna get Rawked AGAIN?"
+ },
+ {
+  "id": "0x387149",
+  "clase": "dialogo",
+  "en": "There used to be something here called\\na UNION ROOM. But it was ruled unlawful\\land divorced.\\pShame."
+ },
+ {
+  "id": "0x3B5C66",
+  "clase": "dialogo",
+  "en": "É  V"
+ },
+ {
+  "id": "0x3D6E8B",
+  "clase": "suelto",
+  "en": "2-PLAYER\\nMODE",
+  "sugerencia": "MODO DE 2\\nJUGADORES"
+ },
+ {
+  "id": "0x3D6E99",
+  "clase": "suelto",
+  "en": "3-PLAYER\\nMODE",
+  "sugerencia": "MODO DE 3\\nJUGADORES"
+ },
+ {
+  "id": "0x3D6EA7",
+  "clase": "suelto",
+  "en": "4-PLAYER\\nMODE",
+  "sugerencia": "MODO DE 4\\nJUGADORES"
+ },
+ {
+  "id": "0x3D6EB5",
+  "clase": "suelto",
+  "en": "5-PLAYER\\nMODE",
+  "sugerencia": "MODO DE 5\\nJUGADORES"
+ },
+ {
+  "id": "0x3D6F28",
+  "clase": "suelto",
+  "en": "{KEY_01}CANCEL",
+  "sugerencia": "{KEY_01}SALIR"
+ },
+ {
+  "id": "0x3D77E0",
+  "clase": "dialogo",
+  "en": "There is an offer to trade your\\nregistered Lv. {DYN_00} {DYN_01}\\pin exchange for a\\nLv. {DYN_02} {DYN_03}.\\pWill you accept this trade\\noffer?",
+  "sugerencia": "Te proponen cambiar tu {DYN_01}\\nde nivel {DYN_00}\\ppor {DYN_03},\\nde nivel {DYN_02}.\\p¿Te parece buen trato?"
+ },
+ {
+  "id": "0x3D88C8",
+  "clase": "suelto",
+  "en": "Cancel the registration of your\\nLv. {STR_VAR_2} {STR_VAR_1}?",
+  "sugerencia": "¿Cancelas el registro\\nde tu {STR_VAR_1} de nivel {STR_VAR_2}?"
+ },
+ {
+  "id": "0x3D90D4",
+  "clase": "suelto",
+  "en": "GREETINGS",
+  "sugerencia": "ENCUENTR."
+ },
+ {
+  "id": "0x3D90E0",
+  "clase": "tabla",
+  "en": "EXIT",
+  "sugerencia": "SALIR"
+ },
+ {
+  "id": "0x3D90E8",
+  "clase": "suelto",
+  "en": "EXIT",
+  "sugerencia": "SALIR"
+ },
+ {
+  "id": "0x3D90F0",
+  "clase": "suelto",
+  "en": "INFO",
+  "sugerencia": "INFO."
+ },
+ {
+  "id": "0x3D919C",
+  "clase": "tabla",
+  "en": "BERRY-PICKING",
+  "sugerencia": "A POR BAYAS"
+ },
+ {
+  "id": "0x3E1580",
+  "clase": "suelto",
+  "en": "ABCDEFG",
+  "sugerencia": "ABCDEFG"
+ },
+ {
+  "id": "0x3E4C18",
+  "clase": "suelto",
+  "en": "F Ñ \\n",
+  "sugerencia": "F Ñ \\n"
+ },
+ {
+  "id": "0x3E4C88",
+  "clase": "suelto",
+  "en": "Ñ Ñ \\n",
+  "sugerencia": "Ñ Ñ \\n"
+ },
+ {
+  "id": "0x3E945C",
+  "clase": "suelto",
+  "en": "Á Á  Ñ  ",
+  "sugerencia": "Á Á  Ñ  "
+ },
+ {
+  "id": "0x4022B4",
+  "clase": "suelto",
+  "en": "À ó   Ñ ",
+  "sugerencia": "À ó   Ñ "
+ },
+ {
+  "id": "0x4022E0",
+  "clase": "suelto",
+  "en": "À Ñ   Ñ ",
+  "sugerencia": "À Ñ   Ñ "
+ },
+ {
+  "id": "0x402540",
+  "clase": "suelto",
+  "en": "À Ñ   Ñ ",
+  "sugerencia": "À Ñ   Ñ "
+ },
+ {
+  "id": "0x40259C",
+  "clase": "suelto",
+  "en": "À Ñ   Ñ ",
+  "sugerencia": "À Ñ   Ñ "
+ },
+ {
+  "id": "0x402618",
+  "clase": "suelto",
+  "en": "À Ñ   Ñ ",
+  "sugerencia": "À Ñ   Ñ "
+ },
+ {
+  "id": "0x40F734",
+  "clase": "tabla",
+  "en": "Jerry"
+ },
+ {
+  "id": "0x40F75C",
+  "clase": "tabla",
+  "en": "Blooey"
+ },
+ {
+  "id": "0x40F784",
+  "clase": "tabla",
+  "en": "Bitey"
+ },
+ {
+  "id": "0x411338",
+  "clase": "suelto",
+  "en": "KAMEK"
+ },
+ {
+  "id": "0x412390",
+  "clase": "tabla",
+  "en": "Chuckstack"
+ },
+ {
+  "id": "0x41239B",
+  "clase": "tabla",
+  "en": "Private"
+ },
+ {
+  "id": "0x4123A3",
+  "clase": "tabla",
+  "en": "Sgt.Pickle"
+ },
+ {
+  "id": "0x412430",
+  "clase": "tabla",
+  "en": "Bubbles"
+ },
+ {
+  "id": "0x4124B8",
+  "clase": "tabla",
+  "en": "BeanBuddie"
+ },
+ {
+  "id": "0x412664",
+  "clase": "tabla",
+  "en": "Chuck"
+ },
+ {
+  "id": "0x412BA4",
+  "clase": "suelto",
+  "en": "Cheepers"
+ },
+ {
+  "id": "0x412C90",
+  "clase": "tabla",
+  "en": "BeanyBuddy"
+ },
+ {
+  "id": "0x413AC4",
+  "clase": "tabla",
+  "en": "Stu’in"
+ },
+ {
+  "id": "0x413B6C",
+  "clase": "tabla",
+  "en": "Yoshiceros"
+ },
+ {
+  "id": "0x414C40",
+  "clase": "tabla",
+  "en": "Choropu"
+ },
+ {
+  "id": "0x414C48",
+  "clase": "tabla",
+  "en": "SuperPYORO"
+ },
+ {
+  "id": "0x414C53",
+  "clase": "tabla",
+  "en": "Unbaba"
+ },
+ {
+  "id": "0x414C5A",
+  "clase": "tabla",
+  "en": "Mr. Fish"
+ },
+ {
+  "id": "0x414C63",
+  "clase": "tabla",
+  "en": "RoyalScare"
+ },
+ {
+  "id": "0x414D30",
+  "clase": "tabla",
+  "en": "Hayzee"
+ },
+ {
+  "id": "0x415098",
+  "clase": "suelto",
+  "en": "Buddy"
+ },
+ {
+  "id": "0x415540",
+  "clase": "suelto",
+  "en": "Ç{NAME_END} {NAME_END}Gru"
+ },
+ {
+  "id": "0x415546",
+  "clase": "suelto",
+  "en": "Gru"
+ },
+ {
+  "id": "0x417074",
+  "clase": "suelto",
+  "en": "F. OTTO"
+ },
+ {
+  "id": "0x41739C",
+  "clase": "suelto",
+  "en": "CAP TRAINER"
+ },
+ {
+  "id": "0x418D7F",
+  "clase": "suelto",
+  "en": "CPT. TOAD"
+ },
+ {
+  "id": "0x420005",
+  "clase": "suelto",
+  "en": "Jolteon"
+ },
+ {
+  "id": "0x42001B",
+  "clase": "suelto",
+  "en": "Porygon"
+ },
+ {
+  "id": "0x420025",
+  "clase": "dialogo",
+  "en": " Omanyte"
+ },
+ {
+  "id": "0x420026",
+  "clase": "suelto",
+  "en": "Omanyte"
+ },
+ {
+  "id": "0x420031",
+  "clase": "suelto",
+  "en": "Omastar"
+ },
+ {
+  "id": "0x42003C",
+  "clase": "suelto",
+  "en": "Kabuto"
+ },
+ {
+  "id": "0x420047",
+  "clase": "suelto",
+  "en": "Kabutops"
+ },
+ {
+  "id": "0x42005D",
+  "clase": "suelto",
+  "en": "Snorlax"
+ },
+ {
+  "id": "0x420073",
+  "clase": "suelto",
+  "en": "Zapdos"
+ },
+ {
+  "id": "0x42007E",
+  "clase": "suelto",
+  "en": "Moltres"
+ },
+ {
+  "id": "0x4200EC",
+  "clase": "suelto",
+  "en": "Quilava"
+ },
+ {
+  "id": "0x42012E",
+  "clase": "suelto",
+  "en": "Furret"
+ },
+ {
+  "id": "0x4224C2",
+  "clase": "suelto",
+  "en": "SUPER FLY"
+ },
+ {
+  "id": "0x422740",
+  "clase": "suelto",
+  "en": "PHANTO"
+ },
+ {
+  "id": "0x42278D",
+  "clase": "suelto",
+  "en": "BONETAIL"
+ },
+ {
+  "id": "0x422D6B",
+  "clase": "dialogo",
+  "en": "     Unown"
+ },
+ {
+  "id": "0x426154",
+  "clase": "dialogo",
+  "en": "    FRANK"
+ },
+ {
+  "id": "0x4273F7",
+  "clase": "tabla",
+  "en": "Fly"
+ },
+ {
+  "id": "0x42769F",
+  "clase": "suelto",
+  "en": "Blizzard"
+ },
+ {
+  "id": "0x4278BF",
+  "clase": "tabla",
+  "en": "Dig"
+ },
+ {
+  "id": "0x427958",
+  "clase": "tabla",
+  "en": "Teleport"
+ },
+ {
+  "id": "0x427BAB",
+  "clase": "tabla",
+  "en": "Soft-Boiled"
+ },
+ {
+  "id": "0x427BDE",
+  "clase": "suelto",
+  "en": "Dream Eater"
+ },
+ {
+  "id": "0x427E4B",
+  "clase": "dialogo",
+  "en": "        Flail"
+ },
+ {
+  "id": "0x427F96",
+  "clase": "suelto",
+  "en": "Destiny Bond"
+ },
+ {
+  "id": "0x428084",
+  "clase": "tabla",
+  "en": "Milk Drink"
+ },
+ {
+  "id": "0x4281FA",
+  "clase": "tabla",
+  "en": "Sweet Scent"
+ },
+ {
+  "id": "0x42825F",
+  "clase": "dialogo",
+  "en": " Moonlight"
+ },
+ {
+  "id": "0x4285F6",
+  "clase": "tabla",
+  "en": "Secret Power"
+ },
+ {
+  "id": "0x42AA7C",
+  "clase": "tabla",
+  "en": "Breakneck Blitz"
+ },
+ {
+  "id": "0x42AA8C",
+  "clase": "tabla",
+  "en": "All Out Pummeling"
+ },
+ {
+  "id": "0x42AA9E",
+  "clase": "tabla",
+  "en": "Supersonic Skystrike"
+ },
+ {
+  "id": "0x42AAB3",
+  "clase": "tabla",
+  "en": "Acid Downpour"
+ },
+ {
+  "id": "0x42AAC1",
+  "clase": "tabla",
+  "en": "Tectonic Rage"
+ },
+ {
+  "id": "0x42AACF",
+  "clase": "tabla",
+  "en": "Continental Crush"
+ },
+ {
+  "id": "0x42AAE1",
+  "clase": "tabla",
+  "en": "Savage Spin Out"
+ },
+ {
+  "id": "0x42AAF1",
+  "clase": "tabla",
+  "en": "Never Ending Nightmare"
+ },
+ {
+  "id": "0x42AB08",
+  "clase": "tabla",
+  "en": "Corkscrew Crash"
+ },
+ {
+  "id": "0x42AB18",
+  "clase": "tabla",
+  "en": "Inferno Overdrive"
+ },
+ {
+  "id": "0x42AB2A",
+  "clase": "tabla",
+  "en": "Hydro Vortex"
+ },
+ {
+  "id": "0x42AB37",
+  "clase": "tabla",
+  "en": "Bloom Doom"
+ },
+ {
+  "id": "0x42AB42",
+  "clase": "tabla",
+  "en": "Gigavolt Havoc"
+ },
+ {
+  "id": "0x42AB51",
+  "clase": "tabla",
+  "en": "Shattered Psyche"
+ },
+ {
+  "id": "0x42AB62",
+  "clase": "tabla",
+  "en": "Subzero Slammer"
+ },
+ {
+  "id": "0x42AB72",
+  "clase": "tabla",
+  "en": "Devastating Drake"
+ },
+ {
+  "id": "0x42AB84",
+  "clase": "tabla",
+  "en": "Black Hole Eclipse"
+ },
+ {
+  "id": "0x42AB97",
+  "clase": "tabla",
+  "en": "Twinkle Tackle"
+ },
+ {
+  "id": "0x42ABA6",
+  "clase": "tabla",
+  "en": "Catastropika"
+ },
+ {
+  "id": "0x42ABB3",
+  "clase": "tabla",
+  "en": "10000000 Volt Thunderbolt"
+ },
+ {
+  "id": "0x42ABCD",
+  "clase": "tabla",
+  "en": "Stoked Sparksurfer"
+ },
+ {
+  "id": "0x42ABE0",
+  "clase": "tabla",
+  "en": "Extreme Evoboost"
+ },
+ {
+  "id": "0x42ABF1",
+  "clase": "tabla",
+  "en": "Pulverizing Pancake"
+ },
+ {
+  "id": "0x42AC05",
+  "clase": "tabla",
+  "en": "Genesis Supernova"
+ },
+ {
+  "id": "0x42AC17",
+  "clase": "tabla",
+  "en": "Sinister Arrow Raid"
+ },
+ {
+  "id": "0x42AC2B",
+  "clase": "tabla",
+  "en": "Malicious Moonsault"
+ },
+ {
+  "id": "0x42AC3F",
+  "clase": "tabla",
+  "en": "Oceanic Operetta"
+ },
+ {
+  "id": "0x42AC50",
+  "clase": "tabla",
+  "en": "Splintered Stormshards"
+ },
+ {
+  "id": "0x42AC67",
+  "clase": "tabla",
+  "en": "Let’s Snuggle Forever"
+ },
+ {
+  "id": "0x42AC7D",
+  "clase": "tabla",
+  "en": "Clangorous Soulblaze"
+ },
+ {
+  "id": "0x42AC92",
+  "clase": "tabla",
+  "en": "Guardian Of Alola"
+ },
+ {
+  "id": "0x42ACA4",
+  "clase": "tabla",
+  "en": "Searing Sunraze Smash"
+ },
+ {
+  "id": "0x42ACBA",
+  "clase": "tabla",
+  "en": "Menacing Moonraze Maelstrom"
+ },
+ {
+  "id": "0x42ACD6",
+  "clase": "tabla",
+  "en": "Light That Burns The Sky"
+ },
+ {
+  "id": "0x42ACEF",
+  "clase": "tabla",
+  "en": "Soul Stealing 7 Star Strike"
+ },
+ {
+  "id": "0x42B264",
+  "clase": "tabla",
+  "en": "Normal"
+ },
+ {
+  "id": "0x42B26B",
+  "clase": "tabla",
+  "en": "Fight"
+ },
+ {
+  "id": "0x42B272",
+  "clase": "tabla",
+  "en": "Flying"
+ },
+ {
+  "id": "0x42B279",
+  "clase": "tabla",
+  "en": "Poison"
+ },
+ {
+  "id": "0x42B280",
+  "clase": "tabla",
+  "en": "Ground"
+ },
+ {
+  "id": "0x42B287",
+  "clase": "tabla",
+  "en": "Rock"
+ },
+ {
+  "id": "0x42B28E",
+  "clase": "tabla",
+  "en": "Bug"
+ },
+ {
+  "id": "0x42B295",
+  "clase": "tabla",
+  "en": "Ghost"
+ },
+ {
+  "id": "0x42B29C",
+  "clase": "tabla",
+  "en": "Steel"
+ },
+ {
+  "id": "0x42B2AA",
+  "clase": "tabla",
+  "en": "Fire"
+ },
+ {
+  "id": "0x42B2B1",
+  "clase": "tabla",
+  "en": "Water"
+ },
+ {
+  "id": "0x42B2B8",
+  "clase": "tabla",
+  "en": "Grass"
+ },
+ {
+  "id": "0x42B2BF",
+  "clase": "tabla",
+  "en": "Electr"
+ },
+ {
+  "id": "0x42B2C6",
+  "clase": "tabla",
+  "en": "Psychc"
+ },
+ {
+  "id": "0x42B2CD",
+  "clase": "tabla",
+  "en": "Ice"
+ },
+ {
+  "id": "0x42B2D4",
+  "clase": "tabla",
+  "en": "Dragon"
+ },
+ {
+  "id": "0x42B2DB",
+  "clase": "tabla",
+  "en": "Dark"
+ },
+ {
+  "id": "0x42B2E2",
+  "clase": "tabla",
+  "en": "Fairy"
+ },
+ {
+  "id": "0x42B4CA",
+  "clase": "tabla",
+  "en": "May cause a foe to flinch."
+ },
+ {
+  "id": "0x42B4FD",
+  "clase": "tabla",
+  "en": "Gradually boosts Speed."
+ },
+ {
+  "id": "0x42B6B6",
+  "clase": "tabla",
+  "en": "Lowers the foe’s Attack."
+ },
+ {
+  "id": "0x42B6FA",
+  "clase": "tabla",
+  "en": "“Supereffective” hits."
+ },
+ {
+  "id": "0x42B711",
+  "clase": "tabla",
+  "en": "Not hit by Ground attacks."
+ },
+ {
+  "id": "0x42B7C7",
+  "clase": "tabla",
+  "en": "Raises Speed in rain."
+ },
+ {
+  "id": "0x42B7DD",
+  "clase": "tabla",
+  "en": "Raises Speed in sunshine."
+ },
+ {
+  "id": "0x42B829",
+  "clase": "tabla",
+  "en": "Raises Attack."
+ },
+ {
+  "id": "0x42B864",
+  "clase": "tabla",
+  "en": "Prevents frostbite."
+ },
+ {
+  "id": "0x42B888",
+  "clase": "tabla",
+  "en": "Traps Steel-type CAPTURE."
+ },
+ {
+  "id": "0x42B954",
+  "clase": "tabla",
+  "en": "Prevents trapping."
+ },
+ {
+  "id": "0x42B982",
+  "clase": "tabla",
+  "en": "Prevents Attack reduction."
+ },
+ {
+  "id": "0x42B9FE",
+  "clase": "tabla",
+  "en": "Powers up with Minus."
+ },
+ {
+  "id": "0x42BA14",
+  "clase": "tabla",
+  "en": "Powers up with Plus."
+ },
+ {
+  "id": "0x42BA74",
+  "clase": "tabla",
+  "en": "Ups Attack if suffering."
+ },
+ {
+  "id": "0x42BA8D",
+  "clase": "tabla",
+  "en": "Ups Defense if suffering."
+ },
+ {
+  "id": "0x42BABF",
+  "clase": "tabla",
+  "en": "Ups Grass moves in a pinch."
+ },
+ {
+  "id": "0x42BADB",
+  "clase": "tabla",
+  "en": "Ups Fire moves in a pinch."
+ },
+ {
+  "id": "0x42BAF6",
+  "clase": "tabla",
+  "en": "Ups Water moves in a pinch."
+ },
+ {
+  "id": "0x42BB12",
+  "clase": "tabla",
+  "en": "Ups Bug moves in a pinch."
+ },
+ {
+  "id": "0x42BB9E",
+  "clase": "tabla",
+  "en": "Raises Attack."
+ },
+ {
+  "id": "0x42BBDC",
+  "clase": "tabla",
+  "en": "Ups evasion if confused."
+ },
+ {
+  "id": "0x42BBF5",
+  "clase": "tabla",
+  "en": "Electricity raises Speed."
+ },
+ {
+  "id": "0x42BC0F",
+  "clase": "tabla",
+  "en": "Powers up against rivals."
+ },
+ {
+  "id": "0x42BC29",
+  "clase": "tabla",
+  "en": "Flinching raises Speed."
+ },
+ {
+  "id": "0x42BC41",
+  "clase": "tabla",
+  "en": "Ups evasion in Hail or Snow."
+ },
+ {
+  "id": "0x42BC5E",
+  "clase": "tabla",
+  "en": "Eats Berries early."
+ },
+ {
+  "id": "0x42BC72",
+  "clase": "tabla",
+  "en": "Critical hits raise Attack."
+ },
+ {
+  "id": "0x42BC8E",
+  "clase": "tabla",
+  "en": "Using a hold item ups Speed."
+ },
+ {
+  "id": "0x42BCAB",
+  "clase": "tabla",
+  "en": "Heat and burn protection."
+ },
+ {
+  "id": "0x42BCC5",
+  "clase": "tabla",
+  "en": "Prone to wild stat changes."
+ },
+ {
+  "id": "0x42BCE1",
+  "clase": "tabla",
+  "en": "Prefers moisture to heat."
+ },
+ {
+  "id": "0x42BCFB",
+  "clase": "tabla",
+  "en": "Adjusts power favorably."
+ },
+ {
+  "id": "0x42BD14",
+  "clase": "tabla",
+  "en": "Boosts punching moves."
+ },
+ {
+  "id": "0x42BD2B",
+  "clase": "tabla",
+  "en": "Restores HP if poisoned."
+ },
+ {
+  "id": "0x42BD44",
+  "clase": "tabla",
+  "en": "Boosts same type attacks."
+ },
+ {
+  "id": "0x42BD5E",
+  "clase": "tabla",
+  "en": "Multi-hit moves hit 5 times."
+ },
+ {
+  "id": "0x42BD7B",
+  "clase": "tabla",
+  "en": "Cures status in rain."
+ },
+ {
+  "id": "0x42BD91",
+  "clase": "tabla",
+  "en": "Powers up in sunshine."
+ },
+ {
+  "id": "0x42BDA8",
+  "clase": "tabla",
+  "en": "Ups Speed if suffering."
+ },
+ {
+  "id": "0x42BDC0",
+  "clase": "tabla",
+  "en": "Moves become Normal-type."
+ },
+ {
+  "id": "0x42BDDA",
+  "clase": "tabla",
+  "en": "Boosts critical hits."
+ },
+ {
+  "id": "0x42BDF0",
+  "clase": "tabla",
+  "en": "Only damaged by attacks."
+ },
+ {
+  "id": "0x42BE09",
+  "clase": "tabla",
+  "en": "Ensures that all moves hit."
+ },
+ {
+  "id": "0x42BE25",
+  "clase": "tabla",
+  "en": "Always moves last."
+ },
+ {
+  "id": "0x42BE38",
+  "clase": "tabla",
+  "en": "Boosts weaker moves."
+ },
+ {
+  "id": "0x42BE4D",
+  "clase": "tabla",
+  "en": "Blocks status in sunshine."
+ },
+ {
+  "id": "0x42BE68",
+  "clase": "tabla",
+  "en": "Can’t use hold items."
+ },
+ {
+  "id": "0x42BE7E",
+  "clase": "tabla",
+  "en": "Moves hit through abilities."
+ },
+ {
+  "id": "0x42BE9B",
+  "clase": "tabla",
+  "en": "Critical hits land often."
+ },
+ {
+  "id": "0x42BEB5",
+  "clase": "tabla",
+  "en": "Fainting damages the foe."
+ },
+ {
+  "id": "0x42BECF",
+  "clase": "tabla",
+  "en": "Senses dangerous moves."
+ },
+ {
+  "id": "0x42BEE7",
+  "clase": "tabla",
+  "en": "Determines a foe’s move."
+ }
+]

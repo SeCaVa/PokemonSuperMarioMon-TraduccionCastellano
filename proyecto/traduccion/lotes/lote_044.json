@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x80ACE4",
+  "clase": "tabla",
+  "en": "A savage roar that\\nmakes the foe flee \\nto end the battle.",
+  "es": ""
+ },
+ {
+  "id": "0x80AD1E",
+  "clase": "tabla",
+  "en": "Poisons the foe\\nwith a toxin that\\ngradually worsens.",
+  "es": ""
+ },
+ {
+  "id": "0x80AD53",
+  "clase": "tabla",
+  "en": "Creates a hailstorm\\nthat damages all\\ntypes except Ice.",
+  "es": ""
+ },
+ {
+  "id": "0x80AD8A",
+  "clase": "tabla",
+  "en": "Bulks up the body\\nto boost both\\nAttack & Defense.",
+  "es": ""
+ },
+ {
+  "id": "0x80ADBC",
+  "clase": "tabla",
+  "en": "Shoots 2 to 5 seeds\\nin a row to strike\\nthe foe.",
+  "es": ""
+ },
+ {
+  "id": "0x80ADEC",
+  "clase": "tabla",
+  "en": "The attack power\\nvaries among\\ndifferent CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x80AE1E",
+  "clase": "tabla",
+  "en": "Raises the power of\\nFire-type moves\\nfor 5 turns.",
+  "es": ""
+ },
+ {
+  "id": "0x80AE4F",
+  "clase": "tabla",
+  "en": "Enrages the foe so\\nit can only use\\nattack moves.",
+  "es": ""
+ },
+ {
+  "id": "0x80AE80",
+  "clase": "tabla",
+  "en": "Fires an icy cold\\nbeam that may\\nfreeze the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x80AEB0",
+  "clase": "tabla",
+  "en": "A brutal snow-and-\\nwind attack that\\nmay freeze the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x80AEE8",
+  "clase": "tabla",
+  "en": "Powerful, but needs\\nrecharging the\\nnext turn.",
+  "es": ""
+ },
+ {
+  "id": "0x80AF16",
+  "clase": "tabla",
+  "en": "Creates a wall of\\nlight that lowers\\nSp. Atk damage.",
+  "es": ""
+ },
+ {
+  "id": "0x80AF4A",
+  "clase": "tabla",
+  "en": "Negates all damage,\\nbut may fail if used\\nin succession.",
+  "es": ""
+ },
+ {
+  "id": "0x80AF82",
+  "clase": "tabla",
+  "en": "Raises the power of\\nWater-type moves\\nfor 5 turns.",
+  "es": ""
+ },
+ {
+  "id": "0x80AFB4",
+  "clase": "tabla",
+  "en": "Recovers half the\\nHP of the damage \\nthis move inflicts.",
+  "es": ""
+ },
+ {
+  "id": "0x80AFEC",
+  "clase": "tabla",
+  "en": "Prevents status\\nabnormality with a\\nmystical power.",
+  "es": ""
+ },
+ {
+  "id": "0x80B01F",
+  "clase": "tabla",
+  "en": "The less the user\\nlikes you, the more\\npowerful this move.",
+  "es": ""
+ },
+ {
+  "id": "0x80B059",
+  "clase": "tabla",
+  "en": "Absorbs sunlight in\\nthe 1st turn, then\\nattacks next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x80B093",
+  "clase": "tabla",
+  "en": "Slams the foe with\\na hard tail. It may\\nlower Defense.",
+  "es": ""
+ },
+ {
+  "id": "0x80B0C9",
+  "clase": "tabla",
+  "en": "A powerful electric\\nattack that may\\ncause paralysis.",
+  "es": ""
+ },
+ {
+  "id": "0x80B0FE",
+  "clase": "tabla",
+  "en": "Strikes the foe\\nwith a thunderbolt.\\nIt may paralyze.",
+  "es": ""
+ },
+ {
+  "id": "0x80B133",
+  "clase": "tabla",
+  "en": "Causes a quake\\nthat has no effect\\non flying foes.",
+  "es": ""
+ },
+ {
+  "id": "0x80B165",
+  "clase": "tabla",
+  "en": "The more the user\\nlikes you, the more\\npowerful this move.",
+  "es": ""
+ },
+ {
+  "id": "0x80B19F",
+  "clase": "tabla",
+  "en": "Digs underground\\nthe 1st turn, then\\nstrikes next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x80B1D6",
+  "clase": "tabla",
+  "en": "A powerful psychic\\nattack that may\\nlower Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x80B208",
+  "clase": "tabla",
+  "en": "Hurls a dark lump\\nat the foe. It may\\nlower Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x80B23C",
+  "clase": "tabla",
+  "en": "Destroys barriers\\nlike Light Screen\\nand causes damage.",
+  "es": ""
+ },
+ {
+  "id": "0x80B273",
+  "clase": "tabla",
+  "en": "Creates illusory\\ncopies to enhance\\nelusiveness.",
+  "es": ""
+ },
+ {
+  "id": "0x80B2A3",
+  "clase": "tabla",
+  "en": "Creates a wall of\\nlight that weakens\\nphysical attacks.",
+  "es": ""
+ },
+ {
+  "id": "0x80B2DA",
+  "clase": "tabla",
+  "en": "Zaps the foe with a\\njolt of electricity\\nthat never misses.",
+  "es": ""
+ },
+ {
+  "id": "0x80B315",
+  "clase": "tabla",
+  "en": "Looses a stream of\\nfire that may burn\\nthe foe.",
+  "es": ""
+ },
+ {
+  "id": "0x80B344",
+  "clase": "tabla",
+  "en": "Hurls sludge at the\\nfoe. It may poison\\nthe foe.",
+  "es": ""
+ },
+ {
+  "id": "0x80B374",
+  "clase": "tabla",
+  "en": "Causes a sandstorm\\nthat hits the foe\\nover several turns.",
+  "es": ""
+ },
+ {
+  "id": "0x80B3AD",
+  "clase": "tabla",
+  "en": "A powerful fire\\nattack that may\\nburn the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x80B3DB",
+  "clase": "tabla",
+  "en": "Stops the foe from\\nmoving with rocks.\\nMay lower Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x80B412",
+  "clase": "tabla",
+  "en": "An extremely fast\\nattack that can’t\\nbe avoided.",
+  "es": ""
+ },
+ {
+  "id": "0x80B442",
+  "clase": "tabla",
+  "en": "Prevents the foe\\nfrom using the same\\nmove in a row.",
+  "es": ""
+ },
+ {
+  "id": "0x80B476",
+  "clase": "tabla",
+  "en": "Raises Attack when\\npoisoned, burned,\\nor paralyzed.",
+  "es": ""
+ },
+ {
+  "id": "0x80B4A9",
+  "clase": "tabla",
+  "en": "Adds an effect to\\nattack depending\\non the location.",
+  "es": ""
+ },
+ {
+  "id": "0x80B4DD",
+  "clase": "tabla",
+  "en": "The user sleeps for\\n2 turns to restore\\nhealth and status.",
+  "es": ""
+ },
+ {
+  "id": "0x80B517",
+  "clase": "tabla",
+  "en": "Makes it tough to\\nattack a foe of the\\nopposite gender.",
+  "es": ""
+ },
+ {
+  "id": "0x80B54E",
+  "clase": "tabla",
+  "en": "While attacking,\\nit may steal the\\nfoe’s held item.",
+  "es": ""
+ },
+ {
+  "id": "0x80B581",
+  "clase": "tabla",
+  "en": "Spreads hard-\\nedged wings and\\nslams into the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x80B5B3",
+  "clase": "tabla",
+  "en": "Switches abilities\\nwith the foe on the\\nturn this is used.",
+  "es": ""
+ },
+ {
+  "id": "0x80B5ED",
+  "clase": "tabla",
+  "en": "Steals the effects\\nof the move the foe\\nis trying to use.",
+  "es": ""
+ },
+ {
+  "id": "0x80B626",
+  "clase": "tabla",
+  "en": "Enables full-power\\nattack, but sharply\\nlowers Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x80B789",
+  "clase": "tabla",
+  "en": "Attacks the foe\\nwith sharp blades\\nor claws.",
+  "es": ""
+ },
+ {
+  "id": "0x80B7B5",
+  "clase": "tabla",
+  "en": "Flies up on the\\nfirst turn, then\\nattacks next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x80B7E9",
+  "clase": "tabla",
+  "en": "Creates a huge\\nwave, then crashes\\nit down on the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x80B81F",
+  "clase": "tabla",
+  "en": "Builds enormous\\npower, then slams\\nthe foe.",
+  "es": ""
+ },
+ {
+  "id": "0x80B84A",
+  "clase": "tabla",
+  "en": "Looses a powerful\\nblast of light that\\nreduces accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x80B882",
+  "clase": "tabla",
+  "en": "A rock-crushingly\\ntough attack that\\nmay lower Defense.",
+  "es": ""
+ },
+ {
+  "id": "0x80B8B9",
+  "clase": "tabla",
+  "en": "Attacks the foe\\nwith enough power\\nto climb waterfalls.",
+  "es": ""
+ },
+ {
+  "id": "0x80B8F0",
+  "clase": "tabla",
+  "en": "Dives underwater\\nthe 1st turn, then\\nattacks next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x80B927",
+  "clase": "tabla",
+  "en": "Raises the chance\\nof finding eggs\\nat the daycare.",
+  "es": ""
+ },
+ {
+  "id": "0x80B959",
+  "clase": "tabla",
+  "en": "A charm that will\\nraise the chance\\nof Shiny CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x80B98F",
+  "clase": "tabla",
+  "en": "A charm that raises\\nthe chance of\\nCritical Captures.",
+  "es": ""
+ },
+ {
+  "id": "0x80B9C4",
+  "clase": "tabla",
+  "en": "A charm that raises\\nthe amount of Exp.\\nearned in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x80B9FD",
+  "clase": "tabla",
+  "en": "A catalog full of\\ndevices liked by\\nRotom.",
+  "es": ""
+ },
+ {
+  "id": "0x80BA27",
+  "clase": "tabla",
+  "en": "Bouquets made with\\nit are offered as a\\ntoken of gratitude.",
+  "es": ""
+ },
+ {
+  "id": "0x80BA62",
+  "clase": "tabla",
+  "en": "This glass returns\\na Pokémon back to\\nits original form.",
+  "es": ""
+ },
+ {
+  "id": "0x80BA9A",
+  "clase": "tabla",
+  "en": "Splicer that fuses\\nKyurem and a\\ncertain Pokémon.",
+  "es": ""
+ },
+ {
+  "id": "0x80BACB",
+  "clase": "tabla",
+  "en": "An item to store\\nZygarde Cores and\\nCells.",
+  "es": ""
+ },
+ {
+  "id": "0x80BAF5",
+  "clase": "tabla",
+  "en": "A bottle used to\\nseal a certain\\nPokémon long ago.",
+  "es": ""
+ },
+ {
+  "id": "0x80BB27",
+  "clase": "tabla",
+  "en": "A device to fuse\\nand split Necrozma\\nusing a Solgaleo.",
+  "es": ""
+ },
+ {
+  "id": "0x80BB5D",
+  "clase": "tabla",
+  "en": "A device to fuse\\nand split Necrozma\\nusing a Lunala.",
+  "es": ""
+ },
+ {
+  "id": "0x80BB91",
+  "clase": "tabla",
+  "en": "Reins that unite\\nCalyrex with its\\nbeloved steed.",
+  "es": ""
+ },
+ {
+  "id": "0x80BBC2",
+  "clase": "tabla",
+  "en": "Enables {PK}{MN} holding\\ntheir Mega Stone to\\nMega Evolve.",
+  "es": ""
+ },
+ {
+  "id": "0x80BBF6",
+  "clase": "tabla",
+  "en": "A strange ring\\nthat enables\\nZ-Move usage.",
+  "es": ""
+ },
+ {
+  "id": "0x80BC20",
+  "clase": "tabla",
+  "en": "A band carrying a\\nWishing Star that\\nallows Dynamaxing.",
+  "es": ""
+ },
+ {
+  "id": "0x80BC57",
+  "clase": "tabla",
+  "en": "A folding bicycle\\nthat is faster than\\nthe Running Shoes.",
+  "es": ""
+ },
+ {
+  "id": "0x80BC90",
+  "clase": "tabla",
+  "en": "A racing kart\\nthat doubles your\\nspeed or better.",
+  "es": ""
+ },
+ {
+  "id": "0x80BCC1",
+  "clase": "tabla",
+  "en": "A magic whistle\\nthat summons a\\nYOSHI to ride.",
+  "es": ""
+ },
+ {
+  "id": "0x80BCEF",
+  "clase": "tabla",
+  "en": "Use by any body of\\nwater to fish for\\nwild CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x80BD23",
+  "clase": "tabla",
+  "en": "A decent fishing\\nrod for catching\\nwild CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x80BD54",
+  "clase": "tabla",
+  "en": "The best fishing\\nrod for catching\\nwild CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x80BD85",
+  "clase": "tabla",
+  "en": "A device that\\nsignals an invisible\\nitem by sound.",
+  "es": ""
+ },
+ {
+  "id": "0x80BDB7",
+  "clase": "tabla",
+  "en": "Can be viewed\\nanytime. Shows your\\npresent location.",
+  "es": ""
+ },
+ {
+  "id": "0x80BDEB",
+  "clase": "tabla",
+  "en": "A rechargeable unit\\nthat flags battle-\\nready Trainers.",
+  "es": ""
+ },
+ {
+  "id": "0x80BE22",
+  "clase": "tabla",
+  "en": "A convenient case \\nthat holds TMs and\\nHMs.",
+  "es": ""
+ },
+ {
+  "id": "0x80BE4D",
+  "clase": "tabla",
+  "en": "A convenient\\ncontainer that\\nholds Berries.",
+  "es": ""
+ },
+ {
+  "id": "0x80BE78",
+  "clase": "tabla",
+  "en": "This device grants\\naccess to the {PK}{MN}\\nStorage System.",
+  "es": ""
+ },
+ {
+  "id": "0x80BEAC",
+  "clase": "tabla",
+  "en": "A case that holds\\nup to 9,999\\nPURPLE COINS.",
+  "es": ""
+ },
+ {
+  "id": "0x80BED8",
+  "clase": "tabla",
+  "en": "Stores Berry\\nPowder made using\\na Berry Crusher.",
+  "es": ""
+ },
+ {
+  "id": "0x80BF08",
+  "clase": "tabla",
+  "en": "A tool used for\\nwatering Berries\\nand plants.",
+  "es": ""
+ },
+ {
+  "id": "0x80BF35",
+  "clase": "tabla",
+  "en": "A tool used to\\nsearch out Pokémon\\nhiding in grass.",
+  "es": ""
+ },
+ {
+  "id": "0x80BF68",
+  "clase": "tabla",
+  "en": "A case for holding\\n{PO}{KE}{BL}{OC}{K}s made with\\na Berry Blender.",
+  "es": ""
+ },
+ {
+  "id": "0x80BF9D",
+  "clase": "tabla",
+  "en": "A sack used to\\ngather and hold\\nvolcanic ash.",
+  "es": ""
+ },
+ {
+  "id": "0x80BFCA",
+  "clase": "tabla",
+  "en": "A sweet-sounding\\nflute that awakens\\nPokémon.",
+  "es": ""
+ },
+ {
+  "id": "0x80BFF7",
+  "clase": "tabla",
+  "en": "Stores information\\non famous people\\nfor instant recall.",
+  "es": ""
+ },
+ {
+  "id": "0x80C02F",
+  "clase": "tabla",
+  "en": "A TV set tuned to\\nan advice program\\nfor Trainers.",
+  "es": ""
+ },
+ {
+  "id": "0x80C061",
+  "clase": "tabla",
+  "en": "The ticket required\\nfor sailing on a\\nferry.",
+  "es": ""
+ },
+ {
+  "id": "0x80C08D",
+  "clase": "tabla",
+  "en": "The ticket for a\\nferry to a distant\\nsouthern island.",
+  "es": ""
+ },
+ {
+  "id": "0x80C0C2",
+  "clase": "tabla",
+  "en": "A ticket required\\nto board the ship\\nto Navel Rock.",
+  "es": ""
+ },
+ {
+  "id": "0x80C0F5",
+  "clase": "tabla",
+  "en": "A ticket required\\nto board the ship\\nto Birth Island.",
+  "es": ""
+ },
+ {
+  "id": "0x80C12A",
+  "clase": "tabla",
+  "en": "A faded sea chart\\nthat shows the way\\nto a certain island.",
+  "es": ""
+ },
+ {
+  "id": "0x80C164",
+  "clase": "tabla",
+  "en": "A letter to Steven\\nfrom the President\\nof the Devon Corp.",
+  "es": ""
+ },
+ {
+  "id": "0x80C19D",
+  "clase": "tabla",
+  "en": "A package that\\ncontains Devon’s\\nmachine parts.",
+  "es": ""
+ },
+ {
+  "id": "0x80C1CC",
+  "clase": "tabla",
+  "en": "Nifty goggles that\\nprotect eyes from\\ndesert sandstorms.",
+  "es": ""
+ },
+ {
+  "id": "0x80C204",
+  "clase": "tabla",
+  "en": "A device by Devon\\nthat signals any\\nunseeable Pokémon.",
+  "es": ""
+ },
+ {
+  "id": "0x80C23A",
+  "clase": "tabla",
+  "en": "The key for New\\nMauville beneath\\nMauville City.",
+  "es": ""
+ },
+ {
+  "id": "0x80C26A",
+  "clase": "tabla",
+  "en": "A device found\\ninside the\\nAbandoned Ship.",
+  "es": ""
+ },
+ {
+  "id": "0x80C294",
+  "clase": "tabla",
+  "en": "The key to the\\nstorage inside the\\nAbandoned Ship.",
+  "es": ""
+ },
+ {
+  "id": "0x80C2C6",
+  "clase": "tabla",
+  "en": "A key that opens a\\ndoor inside the\\nAbandoned Ship.",
+  "es": ""
+ },
+ {
+  "id": "0x80C2F9",
+  "clase": "tabla",
+  "en": "A key that opens a\\ndoor inside the\\nAbandoned Ship.",
+  "es": ""
+ },
+ {
+  "id": "0x80C32C",
+  "clase": "tabla",
+  "en": "A key that opens a\\ndoor inside the\\nAbandoned Ship.",
+  "es": ""
+ },
+ {
+  "id": "0x80C35F",
+  "clase": "tabla",
+  "en": "A key that opens a\\ndoor inside the\\nAbandoned Ship.",
+  "es": ""
+ },
+ {
+  "id": "0x80C392",
+  "clase": "tabla",
+  "en": "A meteorite found\\nat Meteor Falls.",
+  "es": ""
+ },
+ {
+  "id": "0x80C3B5",
+  "clase": "tabla",
+  "en": "A medal-like item in\\nthe same shape as\\nTeam Magma’s mark.",
+  "es": ""
+ },
+ {
+  "id": "0x80C3EF",
+  "clase": "tabla",
+  "en": "The pass required\\nfor entering\\nPokémon Contests.",
+  "es": ""
+ },
+ {
+  "id": "0x80C420",
+  "clase": "tabla",
+  "en": "A parcel for Prof.\\nOak from a Pokémon\\nMart’s clerk.",
+  "es": ""
+ },
+ {
+  "id": "0x80C454",
+  "clase": "tabla",
+  "en": "The key to the\\nCinnabar Island\\nGym’s entrance.",
+  "es": ""
+ },
+ {
+  "id": "0x80C483",
+  "clase": "tabla",
+  "en": "A voucher for\\nobtaining a bicycle\\nfrom the Bike Shop.",
+  "es": ""
+ },
+ {
+  "id": "0x80C4B9",
+  "clase": "tabla",
+  "en": "Gold dentures lost\\nby the Safari\\nZone’s Warden.",
+  "es": ""
+ },
+ {
+  "id": "0x80C4E9",
+  "clase": "tabla",
+  "en": "A card-type door\\nkey used in Silph\\nCo’s office.",
+  "es": ""
+ },
+ {
+  "id": "0x80C519",
+  "clase": "tabla",
+  "en": "An elevator key\\nused in Team\\nRocket’s Hideout.",
+  "es": ""
+ },
+ {
+  "id": "0x80C548",
+  "clase": "tabla",
+  "en": "Silph Co’s scope\\nmakes unseeable\\nPOKéMON visible.",
+  "es": ""
+ },
+ {
+  "id": "0x80C57A",
+  "clase": "tabla",
+  "en": "A pass for ferries\\nbetween One, Two,\\nand Three Island.",
+  "es": ""
+ },
+ {
+  "id": "0x80C5B1",
+  "clase": "tabla",
+  "en": "For ferries serving\\nVermilion and the\\nSevii Islands.",
+  "es": ""
+ },
+ {
+  "id": "0x80C5E6",
+  "clase": "tabla",
+  "en": "A thirst-quenching\\ntea prepared by an\\nold lady.",
+  "es": ""
+ },
+ {
+  "id": "0x80C616",
+  "clase": "tabla",
+  "en": "An exquisite, red-\\nglowing gem that\\nsymbolizes passion.",
+  "es": ""
+ },
+ {
+  "id": "0x80C64E",
+  "clase": "tabla",
+  "en": "A brilliant blue gem\\nthat symbolizes\\nhonesty.",
+  "es": ""
+ },
+ {
+  "id": "0x80C67C",
+  "clase": "tabla",
+  "en": "Ability changes are\\nprevented for this\\nitems’s holder.",
+  "es": ""
+ },
+ {
+  "id": "0x80C6B3",
+  "clase": "tabla",
+  "en": "Stat lowering is\\nprevented for this\\nitems’s holder.",
+  "es": ""
+ },
+ {
+  "id": "0x80C6E7",
+  "clase": "tabla",
+  "en": "Powers up punching\\nmoves and removes\\ntheir contact.",
+  "es": ""
+ },
+ {
+  "id": "0x80C71B",
+  "clase": "tabla",
+  "en": "Protects the holder\\nfrom secondary\\nmove effects.",
+  "es": ""
+ },
+ {
+  "id": "0x80C74C",
+  "clase": "tabla",
+  "en": "Rolls high numbers.\\nMultihit strikes\\nhit more times.",
+  "es": ""
+ },
+ {
+  "id": "0x80C781",
+  "clase": "tabla",
+  "en": "Armor inhabited by\\nauspicious wishes.\\nCauses evolution.",
+  "es": ""
+ },
+ {
+  "id": "0x80C7B9",
+  "clase": "tabla",
+  "en": "Encapsuled energy\\nups Pokémon with\\ncertain Abilities.",
+  "es": ""
+ },
+ {
+  "id": "0x80C7EF",
+  "clase": "tabla",
+  "en": "A large and rare\\nbamboo shoot. Best\\nsold to gourmands.",
+  "es": ""
+ },
+ {
+  "id": "0x80C826",
+  "clase": "tabla",
+  "en": "Gimmighoul hoard\\nand treasure these\\ncurious coins.",
+  "es": ""
+ },
+ {
+  "id": "0x80C859",
+  "clase": "tabla",
+  "en": "A shard of an old\\nblade of some sort.\\nHeld by Bisharp.",
+  "es": ""
+ },
+ {
+  "id": "0x80C890",
+  "clase": "tabla",
+  "en": "Armor inhabited by\\nmalicious will.\\nCauses evolution.",
+  "es": ""
+ },
+ {
+  "id": "0x80C8C5",
+  "clase": "tabla",
+  "en": "Mirrors an enemy’s\\nstat increases\\nbut only once.",
+  "es": ""
+ },
+ {
+  "id": "0x80C8F6",
+  "clase": "tabla",
+  "en": "A peculiar scroll\\nwith secrets of\\nthe dark path.",
+  "es": ""
+ },
+ {
+  "id": "0x80C927",
+  "clase": "tabla",
+  "en": "A peculiar scroll\\nwith secrets of\\nthe water path.",
+  "es": ""
+ },
+ {
+  "id": "0x80C959",
+  "clase": "tabla",
+  "en": "Energy charges can\\nbe used to cause\\nTerastallization.",
+  "es": ""
+ },
+ {
+  "id": "0x80C98F",
+  "clase": "tabla",
+  "en": "A small and rare\\nbamboo shoot. Best\\nsold to gourmands.",
+  "es": ""
+ },
+ {
+  "id": "0x80C9C6",
+  "clase": "tabla",
+  "en": "These shards may\\nform when a Tera\\nPokémon faints.",
+  "es": ""
+ },
+ {
+  "id": "0x80C9F8",
+  "clase": "tabla",
+  "en": "A large, glowing gem\\nthat lets Dialga\\nchange form.",
+  "es": ""
+ },
+ {
+  "id": "0x80CA2B",
+  "clase": "tabla",
+  "en": "A large, glowing gem\\nthat lets Giratina\\nchange form.",
+  "es": ""
+ },
+ {
+  "id": "0x80CA60",
+  "clase": "tabla",
+  "en": "A large, glowing gem\\nthat lets Palkia\\nchange form.",
+  "es": ""
+ },
+ {
+  "id": "0x80CA93",
+  "clase": "tabla",
+  "en": "Sharply boosts\\nAttack, but causes\\nlasting confusion.",
+  "es": ""
+ },
+ {
+  "id": "0x80CAC8",
+  "clase": "tabla",
+  "en": "View info on\\ncurrently accepted\\nquests.",
+  "es": ""
+ },
+ {
+  "id": "0x80CAF0",
+  "clase": "tabla",
+  "en": "MONKEESE translator\\nso that MARIO can\\nunderstand KONGs.",
+  "es": ""
+ },
+ {
+  "id": "0x80CB28",
+  "clase": "tabla",
+  "en": "Use the R BUTTON in\\nthe party menu to\\naccess this.",
+  "es": ""
+ },
+ {
+  "id": "0x80CB5B",
+  "clase": "tabla",
+  "en": "Allows warping to\\ntowns you’ve\\nbeen to.",
+  "es": ""
+ },
+ {
+  "id": "0x80CB83",
+  "clase": "tabla",
+  "en": "Star shards that\\nLUMA find\\ndelicious.",
+  "es": ""
+ },
+ {
+  "id": "0x80CBA9",
+  "clase": "tabla",
+  "en": "Found in BOWSER’S\\nCASTLE. Shaped like\\na BULLET BILL.",
+  "es": ""
+ },
+ {
+  "id": "0x80CBDE",
+  "clase": "tabla",
+  "en": "Found in BOWSER’S\\nCASTLE. Shaped like\\na bubble?",
+  "es": ""
+ },
+ {
+  "id": "0x80CC0E",
+  "clase": "tabla",
+  "en": "Found in BOWSER’S\\nCASTLE. Shaped like\\nBOWSER’s head.",
+  "es": ""
+ },
+ {
+  "id": "0x80CC43",
+  "clase": "tabla",
+  "en": "GADD SCIENCE\\ninvention that\\nprevents battles.",
+  "es": ""
+ },
+ {
+  "id": "0x80CC71",
+  "clase": "tabla",
+  "en": "This blue shell\\nis perfect for\\nriding waves.",
+  "es": ""
+ },
+ {
+  "id": "0x80CC9E",
+  "clase": "tabla",
+  "en": "A small cutting\\ninstrument best for\\nclearing bushes.",
+  "es": ""
+ },
+ {
+  "id": "0x80CCD3",
+  "clase": "tabla",
+  "en": "A small wooden\\nmallet. It can\\nsmash rocks.",
+  "es": ""
+ },
+ {
+  "id": "0x80CCFE",
+  "clase": "tabla",
+  "en": "Portable suit made\\nfor diving from\\nthe SURFBOARD.",
+  "es": ""
+ },
+ {
+  "id": "0x80CD30",
+  "clase": "tabla",
+  "en": "A bright lantern\\nthat can light dark\\ncaves.",
+  "es": ""
+ },
+ {
+  "id": "0x80CD5C",
+  "clase": "tabla",
+  "en": "A special glove\\nthat makes moving\\nheavy rocks easy.",
+  "es": ""
+ },
+ {
+  "id": "0x80E204",
+  "clase": "suelto",
+  "en": "ì   Poké Toy",
+  "es": ""
+ },
+ {
+  "id": "0x810C10",
+  "clase": "suelto",
+  "en": "Soul Dew",
+  "es": ""
+ },
+ {
+  "id": "0x812088",
+  "clase": "dialogo",
+  "en": "Nanab Berry",
+  "es": ""
+ },
+ {
+  "id": "0x814E50",
+  "clase": "tabla",
+  "en": "An item that resets\\nall base points of\\na CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x814E82",
+  "clase": "tabla",
+  "en": "Raises the level\\nof a CAPTURE to\\nthe lvl cap.",
+  "es": ""
+ },
+ {
+  "id": "0x814EB0",
+  "clase": "tabla",
+  "en": "Raises the level\\nof a CAPTURE by\\none.",
+  "es": ""
+ },
+ {
+  "id": "0x8174F5",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}? And you wanted {STR_VAR_2}?\\nThat will be {STR_VAR_3} PURPLE COINS.",
+  "es": ""
+ },
+ {
+  "id": "0x817579",
+  "clase": "suelto",
+  "en": "The bright red Berry is very spicy.",
+  "es": ""
+ },
+ {
+  "id": "0x81759D",
+  "clase": "suelto",
+  "en": "The Berry’s thick skin and fruit are",
+  "es": ""
+ },
+ {
+  "id": "0x8175C2",
+  "clase": "suelto",
+  "en": "very tough. It is dry-tasting all over.",
+  "es": ""
+ },
+ {
+  "id": "0x8175EA",
+  "clase": "suelto",
+  "en": "Very sweet and delicious.",
+  "es": ""
+ },
+ {
+  "id": "0x817604",
+  "clase": "suelto",
+  "en": "Also very tender - handle with care.",
+  "es": ""
+ },
+ {
+  "id": "0x817629",
+  "clase": "suelto",
+  "en": "If the leaves grow long and curly,",
+  "es": ""
+ },
+ {
+  "id": "0x81764C",
+  "clase": "suelto",
+  "en": "the Berry seems to grow very bitter.",
+  "es": ""
+ },
+ {
+  "id": "0x817671",
+  "clase": "suelto",
+  "en": "The hard Berry is dense with a rich",
+  "es": ""
+ },
+ {
+  "id": "0x817695",
+  "clase": "suelto",
+  "en": "juice. It is quite sour.",
+  "es": ""
+ },
+ {
+  "id": "0x8176AE",
+  "clase": "suelto",
+  "en": "Grows slower than Cheri and others.",
+  "es": ""
+ },
+ {
+  "id": "0x8176D2",
+  "clase": "suelto",
+  "en": "The smaller the Berry, the tastier.",
+  "es": ""
+ },
+ {
+  "id": "0x8176F6",
+  "clase": "suelto",
+  "en": "A peculiar Berry with a mix of flavors.",
+  "es": ""
+ },
+ {
+  "id": "0x81771E",
+  "clase": "suelto",
+  "en": "Berries grow in half a day.",
+  "es": ""
+ },
+ {
+  "id": "0x81773A",
+  "clase": "suelto",
+  "en": "Loves sunlight. The Berry’s color",
+  "es": ""
+ },
+ {
+  "id": "0x81775C",
+  "clase": "suelto",
+  "en": "grows vivid when exposed to the sun.",
+  "es": ""
+ },
+ {
+  "id": "0x817781",
+  "clase": "suelto",
+  "en": "Slow to grow. If raised with loving",
+  "es": ""
+ },
+ {
+  "id": "0x8177A5",
+  "clase": "suelto",
+  "en": "care, it may grow two Berries.",
+  "es": ""
+ },
+ {
+  "id": "0x8177C4",
+  "clase": "suelto",
+  "en": "Closely related to Oran. The large",
+  "es": ""
+ },
+ {
+  "id": "0x8177E7",
+  "clase": "suelto",
+  "en": "Berry has a well-rounded flavor.",
+  "es": ""
+ },
+ {
+  "id": "0x817808",
+  "clase": "suelto",
+  "en": "The Berry, which looks chewed up,",
+  "es": ""
+ },
+ {
+  "id": "0x81782A",
+  "clase": "suelto",
+  "en": "brims with spicy substances.",
+  "es": ""
+ },
+ {
+  "id": "0x817847",
+  "clase": "suelto",
+  "en": "The Berry is said to have grown lumpy",
+  "es": ""
+ },
+ {
+  "id": "0x81786D",
+  "clase": "suelto",
+  "en": "to help Pokémon grip it.",
+  "es": ""
+ },
+ {
+  "id": "0x817886",
+  "clase": "suelto",
+  "en": "The Berry turns curvy as it grows.",
+  "es": ""
+ },
+ {
+  "id": "0x8178A9",
+  "clase": "suelto",
+  "en": "The curvier, the sweeter and tastier.",
+  "es": ""
+ },
+ {
+  "id": "0x8178CF",
+  "clase": "suelto",
+  "en": "The flower is dainty. It is rare in its",
+  "es": ""
+ },
+ {
+  "id": "0x8178F7",
+  "clase": "suelto",
+  "en": "ability to grow without light.",
+  "es": ""
+ },
+ {
+  "id": "0x817916",
+  "clase": "suelto",
+  "en": "The Berry is very big and sour.",
+  "es": ""
+ },
+ {
+  "id": "0x817936",
+  "clase": "suelto",
+  "en": "It takes at least a day to grow.",
+  "es": ""
+ },
+ {
+  "id": "0x817957",
+  "clase": "suelto",
+  "en": "The red Berry tastes slightly spicy.",
+  "es": ""
+ },
+ {
+  "id": "0x81797C",
+  "clase": "suelto",
+  "en": "It grows quickly in just four hours.",
+  "es": ""
+ },
+ {
+  "id": "0x8179A1",
+  "clase": "suelto",
+  "en": "The Berry is blue on the outside, but",
+  "es": ""
+ },
+ {
+  "id": "0x8179C7",
+  "clase": "suelto",
+  "en": "it blackens the mouth when eaten.",
+  "es": ""
+ },
+ {
+  "id": "0x8179E9",
+  "clase": "suelto",
+  "en": "This Berry was the seventh",
+  "es": ""
+ },
+ {
+  "id": "0x817A04",
+  "clase": "suelto",
+  "en": "discovered in the world. It is sweet.",
+  "es": ""
+ },
+ {
+  "id": "0x817A2A",
+  "clase": "suelto",
+  "en": "The flower is small and white. It has a",
+  "es": ""
+ },
+ {
+  "id": "0x817A52",
+  "clase": "suelto",
+  "en": "delicate balance of bitter and sour.",
+  "es": ""
+ },
+ {
+  "id": "0x817A77",
+  "clase": "suelto",
+  "en": "Weak against wind and cold.",
+  "es": ""
+ },
+ {
+  "id": "0x817A93",
+  "clase": "suelto",
+  "en": "The fruit is spicy and the skin, sour.",
+  "es": ""
+ },
+ {
+  "id": "0x817ABA",
+  "clase": "suelto",
+  "en": "However much it is watered,",
+  "es": ""
+ },
+ {
+  "id": "0x817AD6",
+  "clase": "suelto",
+  "en": "it only grows up to six Berries.",
+  "es": ""
+ },
+ {
+  "id": "0x817AF7",
+  "clase": "suelto",
+  "en": "A rare variety shaped like a root.",
+  "es": ""
+ },
+ {
+  "id": "0x817B1A",
+  "clase": "suelto",
+  "en": "Grows a very large flower.",
+  "es": ""
+ },
+ {
+  "id": "0x817B35",
+  "clase": "suelto",
+  "en": "Loves water. Grows strong even in",
+  "es": ""
+ },
+ {
+  "id": "0x817B57",
+  "clase": "suelto",
+  "en": "locations with constant rainfall.",
+  "es": ""
+ },
+ {
+  "id": "0x817B79",
+  "clase": "suelto",
+  "en": "A Berry that is very valuable and",
+  "es": ""
+ },
+ {
+  "id": "0x817B9B",
+  "clase": "suelto",
+  "en": "rarely seen. It is very delicious.",
+  "es": ""
+ },
+ {
+  "id": "0x817BBE",
+  "clase": "suelto",
+  "en": "Despite its tenderness and round",
+  "es": ""
+ },
+ {
+  "id": "0x817BDF",
+  "clase": "suelto",
+  "en": "shape, the Berry is unimaginably sour.",
+  "es": ""
+ },
+ {
+  "id": "0x817C06",
+  "clase": "suelto",
+  "en": "The Berry is lip-bendingly spicy.",
+  "es": ""
+ },
+ {
+  "id": "0x817C28",
+  "clase": "suelto",
+  "en": "It takes time to grow.",
+  "es": ""
+ },
+ {
+  "id": "0x817C3F",
+  "clase": "suelto",
+  "en": "A Berry from an ancient era. May not",
+  "es": ""
+ },
+ {
+  "id": "0x817C64",
+  "clase": "suelto",
+  "en": "grow unless planted in quantity.",
+  "es": ""
+ },
+ {
+  "id": "0x817C85",
+  "clase": "suelto",
+  "en": "A Berry that is widely said to have",
+  "es": ""
+ },
+ {
+  "id": "0x817CA9",
+  "clase": "suelto",
+  "en": "a finely balanced flavor.",
+  "es": ""
+ },
+ {
+  "id": "0x817CC3",
+  "clase": "suelto",
+  "en": "A rare variety that is overgrown with",
+  "es": ""
+ },
+ {
+  "id": "0x817CE9",
+  "clase": "suelto",
+  "en": "hair. It is quite bitter.",
+  "es": ""
+ },
+ {
+  "id": "0x817D03",
+  "clase": "suelto",
+  "en": "Quite sour. Just one bite makes it",
+  "es": ""
+ },
+ {
+  "id": "0x817D26",
+  "clase": "suelto",
+  "en": "impossible to taste for three days.",
+  "es": ""
+ },
+ {
+  "id": "0x817D4A",
+  "clase": "suelto",
+  "en": "The vividly red Berry is very spicy.",
+  "es": ""
+ },
+ {
+  "id": "0x817D6F",
+  "clase": "suelto",
+  "en": "Its warts secrete a spicy substance.",
+  "es": ""
+ },
+ {
+  "id": "0x817D94",
+  "clase": "suelto",
+  "en": "Drifts on the sea from somewhere.",
+  "es": ""
+ },
+ {
+  "id": "0x817DB6",
+  "clase": "suelto",
+  "en": "It is thought to grow elsewhere.",
+  "es": ""
+ },
+ {
+  "id": "0x817DD7",
+  "clase": "suelto",
+  "en": "A huge Berry, with some over 20",
+  "es": ""
+ },
+ {
+  "id": "0x817DF7",
+  "clase": "suelto",
+  "en": "inches discovered. Exceedingly sweet.",
+  "es": ""
+ },
+ {
+  "id": "0x817E1D",
+  "clase": "suelto",
+  "en": "A huge Berry, with some over half a",
+  "es": ""
+ },
+ {
+  "id": "0x817E41",
+  "clase": "suelto",
+  "en": "meter discovered. Exceedingly sweet.",
+  "es": ""
+ },
+ {
+  "id": "0x817E66",
+  "clase": "suelto",
+  "en": "Bitter to even look at. It is so",
+  "es": ""
+ },
+ {
+  "id": "0x817E87",
+  "clase": "suelto",
+  "en": "bitter, no one has ever eaten it as is.",
+  "es": ""
+ },
+ {
+  "id": "0x817EAF",
+  "clase": "suelto",
+  "en": "It is glossy and looks delicious, but",
+  "es": ""
+ },
+ {
+  "id": "0x817ED5",
+  "clase": "suelto",
+  "en": "it is awfully sour. Takes time to grow.",
+  "es": ""
+ },
+ {
+  "id": "0x817EFD",
+  "clase": "suelto",
+  "en": "It can be made into a whistle that",
+  "es": ""
+ },
+ {
+  "id": "0x817F20",
+  "clase": "suelto",
+  "en": "produces an indescribable sound.",
+  "es": ""
+ },
+ {
+  "id": "0x817F41",
+  "clase": "suelto",
+  "en": "Said to grow in the tropics once,",
+  "es": ""
+ },
+ {
+  "id": "0x817F63",
+  "clase": "suelto",
+  "en": "it boasts an intensely hot spiciness.",
+  "es": ""
+ },
+ {
+  "id": "0x817F89",
+  "clase": "suelto",
+  "en": "Its flesh is dotted with many tiny",
+  "es": ""
+ },
+ {
+  "id": "0x817FAC",
+  "clase": "suelto",
+  "en": "bubbles that keep it afloat in water.",
+  "es": ""
+ },
+ {
+  "id": "0x817FD2",
+  "clase": "suelto",
+  "en": "Energy drawn from lightning strikes",
+  "es": ""
+ },
+ {
+  "id": "0x817FF6",
+  "clase": "suelto",
+  "en": "makes this Berry grow big and rich.",
+  "es": ""
+ },
+ {
+  "id": "0x81801A",
+  "clase": "suelto",
+  "en": "This berry has a vegetable-like flavor,",
+  "es": ""
+ },
+ {
+  "id": "0x818042",
+  "clase": "suelto",
+  "en": "but is rich in health-promoting fiber.",
+  "es": ""
+ },
+ {
+  "id": "0x818069",
+  "clase": "suelto",
+  "en": "This Berry has a refreshing dry and",
+  "es": ""
+ },
+ {
+  "id": "0x81808D",
+  "clase": "suelto",
+  "en": "sour flavor. Tastes better chilled.",
+  "es": ""
+ },
+ {
+  "id": "0x8180B1",
+  "clase": "suelto",
+  "en": "Contains a substance that generates",
+  "es": ""
+ },
+ {
+  "id": "0x8180D5",
+  "clase": "suelto",
+  "en": "heat. Can even fire up a chilly heart.",
+  "es": ""
+ },
+ {
+  "id": "0x8180FC",
+  "clase": "suelto",
+  "en": "Brilliant green on the outside, inside",
+  "es": ""
+ },
+ {
+  "id": "0x818123",
+  "clase": "suelto",
+  "en": "it is packed with black-colored flesh.",
+  "es": ""
+ },
+ {
+  "id": "0x81814A",
+  "clase": "suelto",
+  "en": "The sweet pulp has just the hint of a",
+  "es": ""
+ },
+ {
+  "id": "0x818170",
+  "clase": "suelto",
+  "en": "a hard-edged and fragrant bite to it.",
+  "es": ""
+ },
+ {
+  "id": "0x818196",
+  "clase": "suelto",
+  "en": "This Berry is said to be a cross of",
+  "es": ""
+ },
+ {
+  "id": "0x8181BA",
+  "clase": "suelto",
+  "en": "two Berries blown in from far away.",
+  "es": ""
+ },
+ {
+  "id": "0x8181DE",
+  "clase": "suelto",
+  "en": "Said to sense human emotions, it swells",
+  "es": ""
+ },
+ {
+  "id": "0x818206",
+  "clase": "suelto",
+  "en": "roundly when a person approaches.",
+  "es": ""
+ },
+ {
+  "id": "0x818228",
+  "clase": "suelto",
+  "en": "It grows a flower at the tip that lures",
+  "es": ""
+ },
+ {
+  "id": "0x818250",
+  "clase": "suelto",
+  "en": "Bug Pokémon with its stringy petals.",
+  "es": ""
+ },
+ {
+  "id": "0x818275",
+  "clase": "suelto",
+  "en": "Often used for pickles because of its",
+  "es": ""
+ },
+ {
+  "id": "0x81829B",
+  "clase": "suelto",
+  "en": "dry flavor. Sometimes eaten raw.",
+  "es": ""
+ },
+ {
+  "id": "0x8182BC",
+  "clase": "suelto",
+  "en": "Old superstitions say it has an odd",
+  "es": ""
+ },
+ {
+  "id": "0x8182E0",
+  "clase": "suelto",
+  "en": "power. A popular good-luck charm.",
+  "es": ""
+ },
+ {
+  "id": "0x818302",
+  "clase": "suelto",
+  "en": "Less bitter if enough of this Berry",
+  "es": ""
+ },
+ {
+  "id": "0x818326",
+  "clase": "suelto",
+  "en": "is boiled down. Makes a good jam.",
+  "es": ""
+ },
+ {
+  "id": "0x818348",
+  "clase": "suelto",
+  "en": "Tiny hooks on the surface latch onto",
+  "es": ""
+ },
+ {
+  "id": "0x81836D",
+  "clase": "suelto",
+  "en": "Pokémon to reach far-off places.",
+  "es": ""
+ },
+ {
+  "id": "0x81838E",
+  "clase": "suelto",
+  "en": "Very tough with a strong flavor. It",
+  "es": ""
+ },
+ {
+  "id": "0x8183B2",
+  "clase": "suelto",
+  "en": "was used to make medicine in the past.",
+  "es": ""
+ },
+ {
+  "id": "0x8183D9",
+  "clase": "suelto",
+  "en": "In nature, they grow in wide rings",
+  "es": ""
+ },
+ {
+  "id": "0x8183FC",
+  "clase": "suelto",
+  "en": "for reasons that are still unknown.",
+  "es": ""
+ },
+ {
+  "id": "0x818420",
+  "clase": "suelto",
+  "en": "A mysterious Berry. It is rumored to",
+  "es": ""
+ },
+ {
+  "id": "0x818445",
+  "clase": "suelto",
+  "en": "contain the power of the sea.",
+  "es": ""
+ },
+ {
+  "id": "0x818463",
+  "clase": "suelto",
+  "en": "A mysterious Berry. It is rumored to",
+  "es": ""
+ },
+ {
+  "id": "0x818488",
+  "clase": "suelto",
+  "en": "contain the power of the land.",
+  "es": ""
+ },
+ {
+  "id": "0x8184A7",
+  "clase": "suelto",
+  "en": "A mysterious Berry. It is rumored to",
+  "es": ""
+ },
+ {
+  "id": "0x8184CC",
+  "clase": "suelto",
+  "en": "contain the power of the sky.",
+  "es": ""
+ },
+ {
+  "id": "0x8184EA",
+  "clase": "suelto",
+  "en": "A mysterious Berry. It is rumored to",
+  "es": ""
+ },
+ {
+  "id": "0x81850F",
+  "clase": "suelto",
+  "en": "contain the power of all living things.",
+  "es": ""
+ },
+ {
+  "id": "0x818537",
+  "clase": "suelto",
+  "en": "A very mystifying Berry. No telling",
+  "es": ""
+ },
+ {
+  "id": "0x81855B",
+  "clase": "suelto",
+  "en": "what may happen or how it can be used.",
+  "es": ""
+ },
+ {
+  "id": "0x818582",
+  "clase": "suelto",
+  "en": "Said to be a legendary Berry.",
+  "es": ""
+ },
+ {
+  "id": "0x8185A0",
+  "clase": "suelto",
+  "en": "Holding it supposedly brings joy.",
+  "es": ""
+ },
+ {
+  "id": "0x8185C2",
+  "clase": "suelto",
+  "en": "So strong, it was abandoned at the",
+  "es": ""
+ },
+ {
+  "id": "0x8185E5",
+  "clase": "suelto",
+  "en": "world’s edge. Considered a mirage.",
+  "es": ""
+ },
+ {
+  "id": "0x818608",
+  "clase": "suelto",
+  "en": "A completely enigmatic Berry.",
+  "es": ""
+ },
+ {
+  "id": "0x818626",
+  "clase": "suelto",
+  "en": "Appears to have the power of stars.",
+  "es": ""
+ },
+ {
+  "id": "0x81864A",
+  "clase": "suelto",
+  "en": "It makes other food eaten at the",
+  "es": ""
+ },
+ {
+  "id": "0x81866B",
+  "clase": "suelto",
+  "en": "same time taste sweet.",
+  "es": ""
+ },
+ {
+  "id": "0x818682",
+  "clase": "suelto",
+  "en": "The flesh underneath the Custap",
+  "es": ""
+ },
+ {
+  "id": "0x8186A2",
+  "clase": "suelto",
+  "en": "Berry’s skin is sweet and creamy soft.",
+  "es": ""
+ },
+ {
+  "id": "0x8186C9",
+  "clase": "suelto",
+  "en": "The drupelets that make up this berry",
+  "es": ""
+ },
+ {
+  "id": "0x8186EF",
+  "clase": "suelto",
+  "en": "pop rythmically if handled roughly.",
+  "es": ""
+ },
+ {
+  "id": "0x818713",
+  "clase": "suelto",
+  "en": "People once worked top-shaped pieces",
+  "es": ""
+ },
+ {
+  "id": "0x818738",
+  "clase": "suelto",
+  "en": "of this berry free to use as toys.",
+  "es": ""
+ },
+ {
+  "id": "0x81875B",
+  "clase": "suelto",
+  "en": "A berry that is incredibly spicy at",
+  "es": ""
+ },
+ {
+  "id": "0x81877F",
+  "clase": "suelto",
+  "en": "first, then extremely bitter.",
+  "es": ""
+ },
+ {
+  "id": "0x81879D",
+  "clase": "suelto",
+  "en": "Its outside is very bitter, but its",
+  "es": ""
+ },
+ {
+  "id": "0x8187C1",
+  "clase": "suelto",
+  "en": "inside tastes like a sweet drink.",
+  "es": ""
+ }
+]

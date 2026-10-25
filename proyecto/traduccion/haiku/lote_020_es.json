@@ -1,0 +1,1551 @@
+[
+ {
+  "id": "0x430D6E",
+  "clase": "tabla",
+  "en": "Various",
+  "es": "Varios"
+ },
+ {
+  "id": "0x430D76",
+  "clase": "tabla",
+  "en": "Show HP",
+  "es": "Mostrar PS"
+ },
+ {
+  "id": "0x430D7E",
+  "clase": "tabla",
+  "en": "Baton Pass",
+  "es": "Relevo"
+ },
+ {
+  "id": "0x430D89",
+  "clase": "tabla",
+  "en": "In Doubles",
+  "es": "En dobles"
+ },
+ {
+  "id": "0x430D94",
+  "clase": "tabla",
+  "en": "HP aware",
+  "es": "Atento a PS",
+  "fija": true
+ },
+ {
+  "id": "0x430D9D",
+  "clase": "tabla",
+  "en": "Negate Unaware",
+  "es": "Anti Ignorante",
+  "fija": true
+ },
+ {
+  "id": "0x430DAC",
+  "clase": "tabla",
+  "en": "Suicide",
+  "es": "Suicidio"
+ },
+ {
+  "id": "0x430DB4",
+  "clase": "tabla",
+  "en": "Help Partner",
+  "es": "Ayuda al aliado",
+  "fija": true
+ },
+ {
+  "id": "0x430DC1",
+  "clase": "tabla",
+  "en": "Status Moves",
+  "es": "Movs. de estado"
+ },
+ {
+  "id": "0x430DCE",
+  "clase": "tabla",
+  "en": "Stall",
+  "es": "Rezagado"
+ },
+ {
+  "id": "0x430DD4",
+  "clase": "tabla",
+  "en": "Screener",
+  "es": "Pantallas"
+ },
+ {
+  "id": "0x430DDD",
+  "clase": "tabla",
+  "en": "Smart Switch",
+  "es": "Cambio astuto",
+  "fija": true
+ },
+ {
+  "id": "0x430DEA",
+  "clase": "tabla",
+  "en": "Ace",
+  "es": "As"
+ },
+ {
+  "id": "0x430E01",
+  "clase": "tabla",
+  "en": "In Love",
+  "es": "Enamorado"
+ },
+ {
+  "id": "0x430E09",
+  "clase": "tabla",
+  "en": "AI Pts/Dmg",
+  "es": "IA Pts/Daño"
+ },
+ {
+  "id": "0x430E14",
+  "clase": "tabla",
+  "en": "AI Info",
+  "es": "Info IA"
+ },
+ {
+  "id": "0x430E1C",
+  "clase": "tabla",
+  "en": "AI Party",
+  "es": "Equipo IA"
+ },
+ {
+  "id": "0x4312A4",
+  "clase": "tabla",
+  "en": "Restore Hp",
+  "es": "Restaura PS"
+ },
+ {
+  "id": "0x4312AF",
+  "clase": "tabla",
+  "en": "Cure Par",
+  "es": "Antiparal.",
+  "fija": true
+ },
+ {
+  "id": "0x4312B8",
+  "clase": "tabla",
+  "en": "Cure Slp",
+  "es": "Despertar"
+ },
+ {
+  "id": "0x4312C1",
+  "clase": "tabla",
+  "en": "Cure Psn",
+  "es": "Antídoto"
+ },
+ {
+  "id": "0x4312CA",
+  "clase": "tabla",
+  "en": "Cure Brn",
+  "es": "Antiquemar"
+ },
+ {
+  "id": "0x4312D3",
+  "clase": "tabla",
+  "en": "Cure Frz",
+  "es": "Antihielo"
+ },
+ {
+  "id": "0x4312DC",
+  "clase": "tabla",
+  "en": "Restore Pp",
+  "es": "Restaura PP"
+ },
+ {
+  "id": "0x4312E7",
+  "clase": "tabla",
+  "en": "Cure Confusion",
+  "es": "Cura confusión"
+ },
+ {
+  "id": "0x4312F6",
+  "clase": "tabla",
+  "en": "Cure Status",
+  "es": "Cura Total"
+ },
+ {
+  "id": "0x431302",
+  "clase": "tabla",
+  "en": "Confuse Spicy",
+  "es": "Conf. (Picante)",
+  "fija": true
+ },
+ {
+  "id": "0x431310",
+  "clase": "tabla",
+  "en": "Confuse Dry",
+  "es": "Conf. (Seco)",
+  "fija": true
+ },
+ {
+  "id": "0x43131C",
+  "clase": "tabla",
+  "en": "Confuse Sweet",
+  "es": "Conf. (Dulce)",
+  "fija": true
+ },
+ {
+  "id": "0x43132A",
+  "clase": "tabla",
+  "en": "Confuse Bitter",
+  "es": "Conf. (Amargo)",
+  "fija": true
+ },
+ {
+  "id": "0x431339",
+  "clase": "tabla",
+  "en": "Confuse Sour",
+  "es": "Conf. (Ácido)",
+  "fija": true
+ },
+ {
+  "id": "0x431346",
+  "clase": "tabla",
+  "en": "Attack Up",
+  "es": "Ataque X"
+ },
+ {
+  "id": "0x431350",
+  "clase": "tabla",
+  "en": "Defense Up",
+  "es": "Defensa X"
+ },
+ {
+  "id": "0x43135B",
+  "clase": "tabla",
+  "en": "Speed Up",
+  "es": "Velocidad X"
+ },
+ {
+  "id": "0x431364",
+  "clase": "tabla",
+  "en": "Sp Attack Up",
+  "es": "Ataque Esp. X",
+  "fija": true
+ },
+ {
+  "id": "0x431371",
+  "clase": "tabla",
+  "en": "Sp Defense Up",
+  "es": "Defensa Esp. X",
+  "fija": true
+ },
+ {
+  "id": "0x43137F",
+  "clase": "tabla",
+  "en": "Critical Up",
+  "es": "Crítico +"
+ },
+ {
+  "id": "0x43138B",
+  "clase": "tabla",
+  "en": "Random Stat Up",
+  "es": "Stat aleat. +",
+  "fija": true
+ },
+ {
+  "id": "0x43139A",
+  "clase": "tabla",
+  "en": "Evasion Up",
+  "es": "Evasión +"
+ },
+ {
+  "id": "0x4313A5",
+  "clase": "tabla",
+  "en": "Restore Stats",
+  "es": "Restaura stat",
+  "fija": true
+ },
+ {
+  "id": "0x4313B3",
+  "clase": "tabla",
+  "en": "Macho Brace",
+  "es": "Brazal Firme"
+ },
+ {
+  "id": "0x4313BF",
+  "clase": "tabla",
+  "en": "Exp Share",
+  "es": "Repartir Exp.",
+  "fija": true
+ },
+ {
+  "id": "0x4313C9",
+  "clase": "tabla",
+  "en": "Quick Claw",
+  "es": "Garra Rápida"
+ },
+ {
+  "id": "0x4313D4",
+  "clase": "tabla",
+  "en": "Friendship Up",
+  "es": "Amistad +"
+ },
+ {
+  "id": "0x4313E2",
+  "clase": "tabla",
+  "en": "Mental Herb",
+  "es": "Hierba Mental"
+ },
+ {
+  "id": "0x4313EE",
+  "clase": "tabla",
+  "en": "Choice Band",
+  "es": "Cinta Elección"
+ },
+ {
+  "id": "0x4313FA",
+  "clase": "tabla",
+  "en": "Flinch",
+  "es": "Amedrentar"
+ },
+ {
+  "id": "0x431401",
+  "clase": "tabla",
+  "en": "Bug Power",
+  "es": "Bug Power"
+ },
+ {
+  "id": "0x43140B",
+  "clase": "tabla",
+  "en": "Double Prize",
+  "es": "Premio doble"
+ },
+ {
+  "id": "0x431418",
+  "clase": "tabla",
+  "en": "Repel",
+  "es": "Repelente"
+ },
+ {
+  "id": "0x43141E",
+  "clase": "tabla",
+  "en": "Soul Dew",
+  "es": "Rocío Bondad"
+ },
+ {
+  "id": "0x431427",
+  "clase": "tabla",
+  "en": "Deep Sea Tooth",
+  "es": "Deep Sea Tooth"
+ },
+ {
+  "id": "0x431436",
+  "clase": "tabla",
+  "en": "Deep Sea Scale",
+  "es": "Deep Sea Scale"
+ },
+ {
+  "id": "0x431445",
+  "clase": "tabla",
+  "en": "Can Always Run",
+  "es": "Huye siempre",
+  "fija": true
+ },
+ {
+  "id": "0x431454",
+  "clase": "tabla",
+  "en": "Prevent Evolve",
+  "es": "Impide evol.",
+  "fija": true
+ },
+ {
+  "id": "0x431463",
+  "clase": "tabla",
+  "en": "Focus Band",
+  "es": "Cinta Aguante"
+ },
+ {
+  "id": "0x43146E",
+  "clase": "tabla",
+  "en": "Lucky Egg",
+  "es": "Huevo Suerte"
+ },
+ {
+  "id": "0x431478",
+  "clase": "tabla",
+  "en": "Scope Lens",
+  "es": "Periscopio"
+ },
+ {
+  "id": "0x431483",
+  "clase": "tabla",
+  "en": "Steel Power",
+  "es": "Steel Power"
+ },
+ {
+  "id": "0x43148F",
+  "clase": "tabla",
+  "en": "Leftovers",
+  "es": "Restos"
+ },
+ {
+  "id": "0x431499",
+  "clase": "tabla",
+  "en": "Dragon Scale",
+  "es": "Escama Dragón",
+  "fija": true
+ },
+ {
+  "id": "0x4314A6",
+  "clase": "tabla",
+  "en": "Light Ball",
+  "es": "Bola Luminosa"
+ },
+ {
+  "id": "0x4314B1",
+  "clase": "tabla",
+  "en": "Ground Power",
+  "es": "Ground Power"
+ },
+ {
+  "id": "0x4314BE",
+  "clase": "tabla",
+  "en": "Rock Power",
+  "es": "Rock Power"
+ },
+ {
+  "id": "0x4314C9",
+  "clase": "tabla",
+  "en": "Grass Power",
+  "es": "Grass Power"
+ },
+ {
+  "id": "0x4314D5",
+  "clase": "tabla",
+  "en": "Dark Power",
+  "es": "Dark Power"
+ },
+ {
+  "id": "0x4314E0",
+  "clase": "tabla",
+  "en": "Fighting Power",
+  "es": "Fighting Power"
+ },
+ {
+  "id": "0x4314EF",
+  "clase": "tabla",
+  "en": "Electric Power",
+  "es": "Electric Power"
+ },
+ {
+  "id": "0x4314FE",
+  "clase": "tabla",
+  "en": "Water Power",
+  "es": "Water Power"
+ },
+ {
+  "id": "0x43150A",
+  "clase": "tabla",
+  "en": "Flying Power",
+  "es": "Flying Power"
+ },
+ {
+  "id": "0x431517",
+  "clase": "tabla",
+  "en": "Poison Power",
+  "es": "Poison Power"
+ },
+ {
+  "id": "0x431524",
+  "clase": "tabla",
+  "en": "Ice Power",
+  "es": "Ice Power"
+ },
+ {
+  "id": "0x43152E",
+  "clase": "tabla",
+  "en": "Ghost Power",
+  "es": "Ghost Power"
+ },
+ {
+  "id": "0x43153A",
+  "clase": "tabla",
+  "en": "Psychic Power",
+  "es": "Psychic Power"
+ },
+ {
+  "id": "0x431548",
+  "clase": "tabla",
+  "en": "Fire Power",
+  "es": "Fire Power"
+ },
+ {
+  "id": "0x431553",
+  "clase": "tabla",
+  "en": "Dragon Power",
+  "es": "Dragon Power"
+ },
+ {
+  "id": "0x431560",
+  "clase": "tabla",
+  "en": "Normal Power",
+  "es": "Normal Power"
+ },
+ {
+  "id": "0x43156D",
+  "clase": "tabla",
+  "en": "Upgrade",
+  "es": "Mejora"
+ },
+ {
+  "id": "0x431575",
+  "clase": "tabla",
+  "en": "Shell Bell",
+  "es": "Casc. Concha",
+  "fija": true
+ },
+ {
+  "id": "0x431580",
+  "clase": "tabla",
+  "en": "Lucky Punch",
+  "es": "Puño Suerte"
+ },
+ {
+  "id": "0x43158C",
+  "clase": "tabla",
+  "en": "Metal Powder",
+  "es": "Polvo Metálico"
+ },
+ {
+  "id": "0x431599",
+  "clase": "tabla",
+  "en": "Thick Club",
+  "es": "Hueso Grueso"
+ },
+ {
+  "id": "0x4315A4",
+  "clase": "tabla",
+  "en": "Leek",
+  "es": "Puerro"
+ },
+ {
+  "id": "0x4315A9",
+  "clase": "tabla",
+  "en": "Choice Scarf",
+  "es": "Pañuelo Elec.",
+  "fija": true
+ },
+ {
+  "id": "0x4315B6",
+  "clase": "tabla",
+  "en": "Choice Specs",
+  "es": "Gafas elección"
+ },
+ {
+  "id": "0x4315C3",
+  "clase": "tabla",
+  "en": "Damp Rock",
+  "es": "Roca lluvia"
+ },
+ {
+  "id": "0x4315CD",
+  "clase": "tabla",
+  "en": "Grip Claw",
+  "es": "Garra garfio"
+ },
+ {
+  "id": "0x4315D7",
+  "clase": "tabla",
+  "en": "Heat Rock",
+  "es": "Roca calor"
+ },
+ {
+  "id": "0x4315E1",
+  "clase": "tabla",
+  "en": "Icy Rock",
+  "es": "Roca helada"
+ },
+ {
+  "id": "0x4315EA",
+  "clase": "tabla",
+  "en": "Light Clay",
+  "es": "Refleluz"
+ },
+ {
+  "id": "0x4315F5",
+  "clase": "tabla",
+  "en": "Smooth Rock",
+  "es": "Roca suave"
+ },
+ {
+  "id": "0x431601",
+  "clase": "tabla",
+  "en": "Power Herb",
+  "es": "Hierba única"
+ },
+ {
+  "id": "0x43160C",
+  "clase": "tabla",
+  "en": "Big Root",
+  "es": "Raíz grande"
+ },
+ {
+  "id": "0x431615",
+  "clase": "tabla",
+  "en": "Expert Belt",
+  "es": "Cint. experto",
+  "fija": true
+ },
+ {
+  "id": "0x431621",
+  "clase": "tabla",
+  "en": "Life Orb",
+  "es": "Vidasfera"
+ },
+ {
+  "id": "0x43162A",
+  "clase": "tabla",
+  "en": "Metronome",
+  "es": "Metrónomo"
+ },
+ {
+  "id": "0x431634",
+  "clase": "tabla",
+  "en": "Muscle Band",
+  "es": "Cinta fuerte"
+ },
+ {
+  "id": "0x431640",
+  "clase": "tabla",
+  "en": "Wide Lens",
+  "es": "Lupa"
+ },
+ {
+  "id": "0x43164A",
+  "clase": "tabla",
+  "en": "Wise Glasses",
+  "es": "Gafas esp.",
+  "fija": true
+ },
+ {
+  "id": "0x431657",
+  "clase": "tabla",
+  "en": "Zoom Lens",
+  "es": "Telescopio"
+ },
+ {
+  "id": "0x431661",
+  "clase": "tabla",
+  "en": "Lagging Tail",
+  "es": "Cola Plúmbea"
+ },
+ {
+  "id": "0x43166E",
+  "clase": "tabla",
+  "en": "Focus Sash",
+  "es": "Banda aguante"
+ },
+ {
+  "id": "0x431679",
+  "clase": "tabla",
+  "en": "Flame Orb",
+  "es": "Llamasfera"
+ },
+ {
+  "id": "0x431683",
+  "clase": "tabla",
+  "en": "Toxic Orb",
+  "es": "Toxisfera"
+ },
+ {
+  "id": "0x43168D",
+  "clase": "tabla",
+  "en": "Sticky Barb",
+  "es": "Toxiestrella"
+ },
+ {
+  "id": "0x431699",
+  "clase": "tabla",
+  "en": "Iron Ball",
+  "es": "Bola férrea"
+ },
+ {
+  "id": "0x4316A3",
+  "clase": "tabla",
+  "en": "Black Sludge",
+  "es": "Lodo negro"
+ },
+ {
+  "id": "0x4316B0",
+  "clase": "tabla",
+  "en": "Destiny Knot",
+  "es": "Lazo destino"
+ },
+ {
+  "id": "0x4316BD",
+  "clase": "tabla",
+  "en": "Shed Shell",
+  "es": "Muda concha"
+ },
+ {
+  "id": "0x4316C8",
+  "clase": "tabla",
+  "en": "Quick Powder",
+  "es": "Polvo Veloz"
+ },
+ {
+  "id": "0x4316D5",
+  "clase": "tabla",
+  "en": "Adamant Orb",
+  "es": "Diamansfera"
+ },
+ {
+  "id": "0x4316E1",
+  "clase": "tabla",
+  "en": "Lustrous Orb",
+  "es": "Lustresfera"
+ },
+ {
+  "id": "0x4316EE",
+  "clase": "tabla",
+  "en": "Griseous Orb",
+  "es": "Griseosfera"
+ },
+ {
+  "id": "0x4316FB",
+  "clase": "tabla",
+  "en": "Enigma Berry",
+  "es": "Baya Enigma"
+ },
+ {
+  "id": "0x431708",
+  "clase": "tabla",
+  "en": "Resist Berry",
+  "es": "Resist Berry"
+ },
+ {
+  "id": "0x431715",
+  "clase": "tabla",
+  "en": "Power Item",
+  "es": "Power Item"
+ },
+ {
+  "id": "0x431720",
+  "clase": "tabla",
+  "en": "Restore Pct Hp",
+  "es": "Restaura % PS"
+ },
+ {
+  "id": "0x43172F",
+  "clase": "tabla",
+  "en": "Micle Berry",
+  "es": "Baya Lagro"
+ },
+ {
+  "id": "0x43173B",
+  "clase": "tabla",
+  "en": "Custap Berry",
+  "es": "Baya Chiri"
+ },
+ {
+  "id": "0x431748",
+  "clase": "tabla",
+  "en": "Jaboca Berry",
+  "es": "Baya Jaboca"
+ },
+ {
+  "id": "0x431755",
+  "clase": "tabla",
+  "en": "Rowap Berry",
+  "es": "Baya Magua"
+ },
+ {
+  "id": "0x431761",
+  "clase": "tabla",
+  "en": "Kee Berry",
+  "es": "Baya Biglia"
+ },
+ {
+  "id": "0x43176B",
+  "clase": "tabla",
+  "en": "Maranga Berry",
+  "es": "Baya Maranga"
+ },
+ {
+  "id": "0x431779",
+  "clase": "tabla",
+  "en": "Float Stone",
+  "es": "Piedra pómez"
+ },
+ {
+  "id": "0x431785",
+  "clase": "tabla",
+  "en": "Eviolite",
+  "es": "Mineral evol.",
+  "fija": true
+ },
+ {
+  "id": "0x43178E",
+  "clase": "tabla",
+  "en": "Assault Vest",
+  "es": "Chaleco asal.",
+  "fija": true
+ },
+ {
+  "id": "0x43179B",
+  "clase": "tabla",
+  "en": "Drive",
+  "es": "Drive"
+ },
+ {
+  "id": "0x4317A1",
+  "clase": "tabla",
+  "en": "Gems",
+  "es": "Gems"
+ },
+ {
+  "id": "0x4317A6",
+  "clase": "tabla",
+  "en": "Rocky Helmet",
+  "es": "Casco dent.",
+  "fija": true
+ },
+ {
+  "id": "0x4317B3",
+  "clase": "tabla",
+  "en": "Air Balloon",
+  "es": "Globo helio"
+ },
+ {
+  "id": "0x4317BF",
+  "clase": "tabla",
+  "en": "Red Card",
+  "es": "Tarjeta roja"
+ },
+ {
+  "id": "0x4317C8",
+  "clase": "tabla",
+  "en": "Ring Target",
+  "es": "Blanco"
+ },
+ {
+  "id": "0x4317D4",
+  "clase": "tabla",
+  "en": "Binding Band",
+  "es": "Atadura",
+  "fija": true
+ },
+ {
+  "id": "0x4317E1",
+  "clase": "tabla",
+  "en": "Eject Button",
+  "es": "Botón escape"
+ },
+ {
+  "id": "0x4317EE",
+  "clase": "tabla",
+  "en": "Absorb Bulb",
+  "es": "Tubérculo"
+ },
+ {
+  "id": "0x4317FA",
+  "clase": "tabla",
+  "en": "Cell Battery",
+  "es": "Pila"
+ },
+ {
+  "id": "0x431807",
+  "clase": "suelto",
+  "en": "Fairy Power",
+  "es": "Fairy Power"
+ },
+ {
+  "id": "0x431813",
+  "clase": "suelto",
+  "en": "Mega Stone",
+  "es": "Mega Stone"
+ },
+ {
+  "id": "0x43181E",
+  "clase": "suelto",
+  "en": "Safety Goggles",
+  "es": "Safety Goggles"
+ },
+ {
+  "id": "0x43182D",
+  "clase": "suelto",
+  "en": "Luminous Moss",
+  "es": "Musgo brillante"
+ },
+ {
+  "id": "0x43183B",
+  "clase": "suelto",
+  "en": "Snowball",
+  "es": "Bola de nieve"
+ },
+ {
+  "id": "0x431844",
+  "clase": "suelto",
+  "en": "Weakness Policy",
+  "es": "Weakness Policy"
+ },
+ {
+  "id": "0x431854",
+  "clase": "suelto",
+  "en": "Primal Orb",
+  "es": "Primal Orb"
+ },
+ {
+  "id": "0x43185F",
+  "clase": "suelto",
+  "en": "Protective Pads",
+  "es": "Protective Pads"
+ },
+ {
+  "id": "0x43186F",
+  "clase": "suelto",
+  "en": "Terrain Extender",
+  "es": "Terrain Extender"
+ },
+ {
+  "id": "0x431880",
+  "clase": "suelto",
+  "en": "Seeds",
+  "es": "Seeds"
+ },
+ {
+  "id": "0x431886",
+  "clase": "suelto",
+  "en": "Adrenaline Orb",
+  "es": "Adrenaline Orb"
+ },
+ {
+  "id": "0x431895",
+  "clase": "suelto",
+  "en": "Memory",
+  "es": "Memory"
+ },
+ {
+  "id": "0x43189C",
+  "clase": "suelto",
+  "en": "Z-Crystal",
+  "es": "Z-Crystal"
+ },
+ {
+  "id": "0x4318A6",
+  "clase": "tabla",
+  "en": "Plate",
+  "es": "Plate"
+ },
+ {
+  "id": "0x4318AC",
+  "clase": "suelto",
+  "en": "Utility Umbrella",
+  "es": "Utility Umbrella"
+ },
+ {
+  "id": "0x4318BD",
+  "clase": "suelto",
+  "en": "Eject Pack",
+  "es": "Mochila escape"
+ },
+ {
+  "id": "0x4318C8",
+  "clase": "suelto",
+  "en": "Room Service",
+  "es": "Servicio raro"
+ },
+ {
+  "id": "0x4318D5",
+  "clase": "suelto",
+  "en": "Blunder Policy",
+  "es": "Blunder Policy"
+ },
+ {
+  "id": "0x4318E4",
+  "clase": "suelto",
+  "en": "Heavy Duty Boots",
+  "es": "Botas gruesas"
+ },
+ {
+  "id": "0x4318F5",
+  "clase": "suelto",
+  "en": "Throat Spray",
+  "es": "Espray bucal"
+ },
+ {
+  "id": "0x47B067",
+  "clase": "suelto",
+  "en": "EVO TYPE 0",
+  "es": "EVO TYPE 0"
+ },
+ {
+  "id": "0x49152C",
+  "clase": "suelto",
+  "en": "Choose a CAPTURE.",
+  "es": "Elige una CAPTURA."
+ },
+ {
+  "id": "0x49153E",
+  "clase": "suelto",
+  "en": "SUMMARY",
+  "sugerencia": "DATOS",
+  "es": "DATOS"
+ },
+ {
+  "id": "0x491567",
+  "clase": "suelto",
+  "en": "SUMMARY",
+  "sugerencia": "DATOS",
+  "es": "DATOS"
+ },
+ {
+  "id": "0x4915C8",
+  "clase": "tabla",
+  "en": "That’s your only\\nCAPTURE for battle.",
+  "es": "Esa es tu única CAPTURA\\npara el combate."
+ },
+ {
+  "id": "0x491619",
+  "clase": "tabla",
+  "en": "Your friend wants\\nto trade CAPTURES.",
+  "es": "Tu amigo quiere\\nintercambiar CAPTURAS."
+ },
+ {
+  "id": "0x49D2C0",
+  "clase": "suelto",
+  "en": "MISTER",
+  "sugerencia": "SEÑOR",
+  "es": "SEÑOR"
+ },
+ {
+  "id": "0x49D2C7",
+  "clase": "suelto",
+  "en": "LADDIE",
+  "sugerencia": "CHICO",
+  "es": "CHICO"
+ },
+ {
+  "id": "0x49D2CE",
+  "clase": "suelto",
+  "en": "LASSIE",
+  "sugerencia": "CHICA",
+  "es": "CHICA"
+ },
+ {
+  "id": "0x49D3F5",
+  "clase": "dialogo",
+  "en": "’s {PO}{KE}{BL}{OC}{K} CASE is full.\\p",
+  "sugerencia": "El TUBO de {PO}{KE}{BL}{OC}{K}S de {STR_VAR_1} está lleno.\\p",
+  "es": "El TUBO de {PO}{KE}{BL}{OC}{K}S está lleno.\\p"
+ },
+ {
+  "id": "0x49D433",
+  "clase": "suelto",
+  "en": "Time:",
+  "sugerencia": "BAYA {STR_VAR_1}",
+  "es": "Tiempo:"
+ },
+ {
+  "id": "0x49D45F",
+  "clase": "suelto",
+  "en": "RANKING",
+  "sugerencia": "VELOC. MÁXIMA",
+  "es": "RANKING"
+ },
+ {
+  "id": "0x49D6D4",
+  "clase": "suelto",
+  "en": "É K ",
+  "sugerencia": "É K ",
+  "es": "É K "
+ },
+ {
+  "id": "0x71822C",
+  "clase": "suelto",
+  "en": "▶zzz",
+  "sugerencia": "▶zzz",
+  "es": "▶zzz"
+ },
+ {
+  "id": "0x7662B4",
+  "clase": "suelto",
+  "en": "È Á Á Á É Á Á Á \\n",
+  "sugerencia": "È Á Á Á É Á Á Á \\n",
+  "es": "È Á Á Á É Á Á Á \\n"
+ },
+ {
+  "id": "0x76FBAE",
+  "clase": "tabla",
+  "en": "QUESTS",
+  "es": "MISIONES"
+ },
+ {
+  "id": "0x76FBB5",
+  "clase": "suelto",
+  "en": "RESET",
+  "es": "RESET"
+ },
+ {
+  "id": "0x7C74A9",
+  "clase": "suelto",
+  "en": "Maybe there are ways I can\\nsynergize ABILITIES?",
+  "es": "¿Quizá haya forma de sacar\\nsinergias entre HABILIDADES?"
+ },
+ {
+  "id": "0x7C74D9",
+  "clase": "suelto",
+  "en": "BERRIES are yummy,\\nam I right?",
+  "es": "Las BAYAS están riquísimas,\\n¿a que sí?"
+ },
+ {
+  "id": "0x7C74F8",
+  "clase": "suelto",
+  "en": "I expected no less.",
+  "es": "Como era de esperar."
+ },
+ {
+  "id": "0x7D67A5",
+  "clase": "tabla",
+  "en": "This is a newly discovered Pokémon.\\nIt is currently under investigation.\\nNo detailed information is available\\nat this time.",
+  "es": "Esta es una CAPTURA recién descubierta.\\nActualmente está bajo investigación.\\nNo hay información detallada disponible\\nen este momento."
+ },
+ {
+  "id": "0x7D6821",
+  "clase": "tabla",
+  "en": "An invasive, hostile weed. It takes\\nrefuge in manmade objects such as pipes\\nand pots. Its sharp teeth can cut even\\nthe toughest shoes and overalls.",
+  "es": "Mala hierba invasiva y hostil. Se refugia\\nen objetos hechos por humanos, como\\ntuberías y macetas. Sus afilados dientes\\ncortan hasta botas y monos resistentes."
+ },
+ {
+  "id": "0x7D68B5",
+  "clase": "tabla",
+  "en": "A giant plant that has just hatched\\nfrom an egg-like cocoon. It reverts to\\nan infant-like state during the process\\nof mutating from plant to monster.",
+  "es": "Gigantesca planta que acaba de salir\\nde un capullo parecido a un huevo.\\nDurante su mutación de planta a monstruo\\nvuelve a un estado infantil."
+ },
+ {
+  "id": "0x7D694B",
+  "clase": "tabla",
+  "en": "A monstrous plant in its final form. It\\ncan use its oversized, wing-like leaves\\nto fly despite its great size. Its body\\nis filled with a mysterious goop.",
+  "es": "Planta monstruosa en su forma final. Usa\\nsus enormes hojas, parecidas a alas,\\npara volar pese a su tamaño. Su cuerpo\\nestá lleno de un líquido viscoso misterioso."
+ },
+ {
+  "id": "0x7D69E5",
+  "clase": "tabla",
+  "en": "A hot-tempered piece of munition. It’s\\na bit overeager to show off; luckily,\\nits resilient shell allows it to\\nsurvive its own blasts.",
+  "es": "Munición de mal genio. Es algo impaciente\\npor lucirse; por suerte, su resistente\\ncarcasa le permite sobrevivir a sus\\npropias explosiones."
+ },
+ {
+  "id": "0x7D6A6B",
+  "clase": "tabla",
+  "en": "An uncanny, toy-like automaton. It can\\nthrow large rocks over 1,000 yards. It\\nrelies on kind passersby to rewind the\\nlarge handle on its back.",
+  "es": "Autómata siniestro con aire de juguete.\\nLanza rocas grandes a casi un kilómetro.\\nNecesita que los transeúntes amables le\\nden cuerda a su gran manivela trasera."
+ },
+ {
+  "id": "0x7D6AFA",
+  "clase": "tabla",
+  "en": "A BOB-OMB tribe leader. Its aged shell\\nis susceptible to cracking from hard\\nimpacts and falls; nevertheless, it\\nseeks out mountaintops as its home.",
+  "es": "Líder de una tribu de BOB-OMB. Su carcasa\\nenvejecida se agrieta con golpes y caídas;\\naun así, busca cimas de montaña\\ncomo hogar."
+ },
+ {
+  "id": "0x7D6B8E",
+  "clase": "tabla",
+  "en": "A small squid native to coastal waters.\\nIt swims around in strange patterns to\\nevade predators. It tends to avoid prey\\nthat hide on the sea floor.",
+  "es": "Pequeño calamar nativo de aguas costeras.\\nNada en patrones extraños para evadir\\na sus depredadores. Suele evitar a las\\npresas que se esconden en el fondo marino."
+ },
+ {
+  "id": "0x7D6C21",
+  "clase": "tabla",
+  "en": "A bloated squid that has drawn in water\\nin order to survive on land and appear\\nmore threatening. It is prone to dry out\\nand shrivel up in arid regions.",
+  "es": "Calamar hinchado que ha absorbido agua\\npara sobrevivir en tierra y parecer más\\namenazador. Tiende a secarse y arrugarse\\nen regiones áridas."
+ },
+ {
+  "id": "0x7D6CB9",
+  "clase": "tabla",
+  "en": "A giant squid that lives on land and\\nattacks prey using a foul-smelling goop.\\nIt is the subject of stories told by\\nsailors and residents of fishing towns.",
+  "es": "Calamar gigante que vive en tierra y\\nataca a sus presas con un limo fétido.\\nEs protagonista de historias contadas por\\nmarineros y vecinos de pueblos pesqueros."
+ },
+ {
+  "id": "0x7D6D54",
+  "clase": "tabla",
+  "en": "An angry, yet powerless, mushroom. Its\\nreputation as a weakling is earned.\\nIt is said to be a traitor, abandoning\\nunwary trainers during battle.",
+  "es": "Hongo enfadado, pero impotente. Su fama\\nde debilucho es merecida. Dicen que es un\\ntraidor que abandona a los entrenadores\\ndescuidados en pleno combate."
+ },
+ {
+  "id": "0x7D6DE5",
+  "clase": "tabla",
+  "en": "A stack of GOOMBAs. They join forces \\nlike this to impress mates, but not \\nwithout fighting over which one gets \\nto be on top and take the credit.",
+  "es": "Una pila de GOOMBAs. Se unen así para\\nimpresionar a sus parejas, pero no sin\\npelearse por quién queda arriba y se\\nlleva el mérito."
+ },
+ {
+  "id": "0x7D6E78",
+  "clase": "tabla",
+  "en": "An oversized insect. It is a tireless\\nworker often used to transport goods.\\nIts shoes act like suction cups, and it\\ncan walk along walls and ceilings.",
+  "es": "Insecto enorme. Trabajador incansable,\\nque suele usarse para transportar cargas.\\nSus zapatos actúan como ventosas y puede\\ncaminar por paredes y techos.",
+  "fija": true
+ },
+ {
+  "id": "0x7D6F0F",
+  "clase": "tabla",
+  "en": "An Ant CAPTURE wearing a helmet. The\\nhelmet indicates a leadership role. It\\ncommands respect, but onlookers are too\\ndistracted by its big adorable eyes.",
+  "es": "Una CAPTURA de Hormigoide Picudo con casco.\\nEl casco indica un papel de liderazgo.\\nInspira respeto, pero los curiosos se\\ndistraen con sus enormes ojos tiernos."
+ },
+ {
+  "id": "0x7D6FA8",
+  "clase": "tabla",
+  "en": "A big-lipped fish. Its wing-like fins\\nallow it to leap out of the water to\\nattack flying (or jumping) prey. It\\nfrequents the water under bridges.",
+  "es": "Pez de labios grandes. Aletas como alas\\nle permiten saltar fuera del agua\\npara atacar presas que vuelan o saltan.\\nFrecuenta el agua bajo los puentes.",
+  "fija": true
+ },
+ {
+  "id": "0x7D703A",
+  "clase": "tabla",
+  "en": "A bigger-lipped fish. Its appetite is\\nunmatched. It prowls shallow rivers and\\nswallows its prey whole. It is the\\nsubject of rumors and ghost stories.",
+  "es": "Pez de labios aún más grandes. Su apetito\\nno tiene rival. Merodea por ríos poco\\nprofundos y engulle a sus presas enteras.\\nEs tema de rumores y relatos de fantasmas."
+ },
+ {
+  "id": "0x7D70D0",
+  "clase": "tabla",
+  "en": "A biggest-lipped fish. Its spines\\nsecrete a deadly toxin that dissolves\\nin water and poisons swamp rivers. It\\npursues prey by leaping above water.",
+  "es": "Pez de labios enormes. Sus púas segregan\\nuna toxina mortal que se disuelve en el agua\\ny envenena los ríos pantanosos. Persigue a\\nsus presas saltando sobre el agua.",
+  "fija": true
+ },
+ {
+  "id": "0x7D7163",
+  "clase": "tabla",
+  "en": "A living fireball. It lives in volcanos\\nand preys on adventurous tourists. They\\nare rumored to be the lost souls of\\ntravelers who slip and fall into lava.",
+  "es": "Bola de fuego viviente. Vive en volcanes\\ny acecha a turistas aventureros. Se rumorea\\nque son las almas perdidas de viajeros\\nque resbalan y caen en la lava."
+ },
+ {
+  "id": "0x7D71FE",
+  "clase": "tabla",
+  "en": "A dragon made of magma. It lives deep\\ninside volcanic caverns. It is very\\nterritorial, greeting intruders with a\\ngiant, invincible bite attack.",
+  "es": "Dragón de magma. Vive en lo profundo de\\ncavernas volcánicas. Es muy territorial y\\nrecibe a los intrusos con un enorme\\nmordisco invencible."
+ },
+ {
+  "id": "0x7D728E",
+  "clase": "tabla",
+  "en": "A quaint round creature. It has a\\nstrong sense of routine. Its distinct,\\nbumbling sounds inspire folk music and\\nhelp locals fall asleep at night.",
+  "es": "Criatura redonda y pintoresca. Tiene un\\nfuerte sentido de la rutina. Sus torpes\\nsonidos inspiran la música popular y ayudan\\na los lugareños a dormirse por la noche."
+ },
+ {
+  "id": "0x7D7320",
+  "clase": "tabla",
+  "en": "Three Biddybuds with wings. They march\\nin military-like formations and never\\nbreak away, even in the face of danger.\\nThey can be found in various colors.",
+  "es": "Tres Marchimotas con alas. Marchan en\\nformaciones militares y nunca se separan,\\nni siquiera ante el peligro. Pueden\\nencontrarse en varios colores."
+ },
+ {
+  "id": "0x7D73BA",
+  "clase": "tabla",
+  "en": "Just a little guy with a mask. It has a\\nreputation as a troublemaker. Worryingly,\\nnobody has seen underneath its mask and\\nreturned to tell the tale...",
+  "es": "Solo es un pequeñín con máscara. Tiene\\nfama de alborotador. Da que pensar:\\nnadie ha visto bajo su máscara y ha\\nvuelto para contarlo...",
+  "fija": true
+ },
+ {
+  "id": "0x7D7451",
+  "clase": "tabla",
+  "en": "A Shy Guy with a different mask. It spits\\nprojectiles out of its mouth-like\\nprotrusion. The color of its robe shows\\nits mastery over aiming and shooting.",
+  "es": "Un Shy Guy con otra máscara. Escupe\\nproyectiles por una protuberancia parecida\\na una boca. El color de su túnica muestra\\nsu dominio de la puntería y el disparo."
+ },
+ {
+  "id": "0x7D74EB",
+  "clase": "tabla",
+  "en": "A pest that only gets more annoying with\\nmore of it. Very erratic in nature. Toads\\nare advised to keep bug spray and a\\ngiant boot on them in the summer.",
+  "es": "Una plaga que molesta más cuantas más\\nhay. De carácter muy errático.\\nSe aconseja a los Toads llevar insecticida\\ny una bota gigante en verano.",
+  "fija": true
+ },
+ {
+  "id": "0x7D7584",
+  "clase": "tabla",
+  "en": "A carefree fire spirit. It lives in\\ncaverns and travels in groups. It must\\nbe careful not to get snuffed out by\\nstrong gusts or powerful shockwaves.",
+  "es": "Espíritu de fuego despreocupado. Vive en\\ncavernas y viaja en grupo. Debe cuidarse de\\nno apagarse con fuertes ráfagas o ondas\\nde choque potentes."
+ },
+ {
+  "id": "0x7D7619",
+  "clase": "tabla",
+  "en": "A playful burrowing animal with a\\ndeposition to throw rocks at anyone they\\nlike. It is equally as dangerous as it\\nis adorable. DO NOT KEEP AS A PET!",
+  "es": "Juguetón animal excavador con tendencia\\na lanzar piedras a quien le caiga bien. Es\\ntan peligroso como adorable. ¡NO LO TENGAS\\nCOMO MASCOTA!"
+ },
+ {
+  "id": "0x7D76AE",
+  "clase": "tabla",
+  "en": "A cooler, tougher, and fatter Monty\\nMole. Despite its poor eyesight, it\\nstill decided to wear shades because\\nit gets too bright underground.",
+  "es": "Un Topo Monty más molón, duro y gordito.\\nPese a su mala vista, decidió ponerse gafas\\nde sol porque bajo tierra hay demasiada\\nluz."
+ },
+ {
+  "id": "0x7D773B",
+  "clase": "tabla",
+  "en": "A mole that spent way too much time in\\nhibernation. It’s body has grown to the size\\nof a small planet, and its stomach contents\\nconsist mainly of dirt and rock.",
+  "es": "Topo que pasó demasiado tiempo en\\nhibernación. Su cuerpo ha crecido hasta\\nel tamaño de un pequeño planeta, y su\\nestómago contiene sobre todo tierra y roca."
+ },
+ {
+  "id": "0x7D77DC",
+  "clase": "tabla",
+  "en": "A living sidewalk tile from the streets\\nof a bustling city. After years of\\nbeing stepped on, it wanders and lives\\noff of pity donations from passersby.",
+  "es": "Baldosa viviente de las calles de una\\nciudad bulliciosa. Tras años de pisotones,\\nse pasea y vive de las limosnas de\\nlos transeúntes."
+ },
+ {
+  "id": "0x7D7874",
+  "clase": "tabla",
+  "en": "A spiked slab of concrete with the\\nability to hover in midair. In medieval\\ntimes, it guarded the entrances to\\ncastles occupied by powerful tyrants.",
+  "es": "Losa de hormigón con pinchos capaz de\\nflotar en el aire. En la Edad Media\\nvigilaba la entrada de castillos ocupados\\npor tiranos poderosos."
+ },
+ {
+  "id": "0x7D7908",
+  "clase": "tabla",
+  "en": "A sentient slab of pavement. It is\\nstubborn and refuses to forget grudges.\\nIts social dominance is determined by\\nthe number of cracks on its back.",
+  "es": "Losa de pavimento consciente. Es terca\\ny se niega a olvidar rencores. Su dominio\\nsocial depende del número de grietas\\nde su espalda."
+ },
+ {
+  "id": "0x7D799B",
+  "clase": "tabla",
+  "en": "A long-tongued spirit. It inhabits\\nlong-abandoned homes and corner stores.\\nIt vanishes when looked at; seeing one\\nis considered something to brag about.",
+  "es": "Espíritu de lengua larga. Habita en casas\\ny tiendas de barrio abandonadas.\\nSe desvanece al ser mirado; verlo es\\nmotivo de presumir.",
+  "fija": true
+ },
+ {
+  "id": "0x7D7A34",
+  "clase": "tabla",
+  "en": "A giant, haunted balloon. It is filled\\nwith an unnatural, lighter-than-air\\ngas. It cherishes each of its patches,\\nas each was gifted by a different Boo.",
+  "es": "Globo gigante y embrujado. Está lleno de\\nun gas antinatural más ligero que el aire.\\nAtesora cada uno de sus parches, pues cada\\nuno fue un regalo de un Boo distinto."
+ },
+ {
+  "id": "0x7D7ACD",
+  "clase": "tabla",
+  "en": "The ghost of a resentful monarch. Its\\npower and ambition from its living days\\npersist post-death. Instead of haunts,\\nit occupies mansions and hotels.",
+  "es": "Fantasma de un monarca resentido. Su poder\\ny su ambición de vivo perduran tras la\\nmuerte. En vez de embrujar, ocupa\\nmansiones y hoteles."
+ },
+ {
+  "id": "0x7D7B63",
+  "clase": "tabla",
+  "en": "A juvenile dinosaur. It is eager to\\nshow off its signature fire breath. It\\nis said to be the cause of the vast\\nmajority of forest fires.",
+  "es": "Dinosaurio juvenil. Tiene muchas ganas de\\nlucir su característico aliento de fuego.\\nSe dice que es la causa de la gran\\nmayoría de los incendios forestales."
+ },
+ {
+  "id": "0x7D7BEC",
+  "clase": "tabla",
+  "en": "A hulking, herbivorous dinosaur. When\\nit reaches maturity, it learns to give\\nup its fire breath; this is seen as a\\nrite of passage.",
+  "es": "Dinosaurio herbívoro y corpulento. Al\\nllegar a la madurez, aprende a renunciar\\na su aliento de fuego; esto se considera\\nun rito de paso."
+ },
+ {
+  "id": "0x7D7C70",
+  "clase": "tabla",
+  "en": "A flightless dragon. In light of its\\nuseless wings, it adopts a charging\\nattack. When provoked, it compresses\\nits body as a defense mechanism.",
+  "es": "Dragón sin alas. Como sus alas no le sirven\\npara nada, adopta un ataque de embestida.\\nCuando se le provoca, comprime su cuerpo\\ncomo mecanismo de defensa."
+ },
+ {
+  "id": "0x7D7CFF",
+  "clase": "tabla",
+  "en": "An infantile dinosaur with a bottomless\\nstomach. It is a popular choice of pet\\nthat doubles as a garbage disposal. Its\\ngrowth is accelerated by eating fruits.",
+  "es": "Dinosaurio infantil de estómago sin fondo.\\nEs una mascota popular que también sirve\\nde triturador de basura. Su crecimiento se\\nacelera al comer frutas."
+ },
+ {
+  "id": "0x7D7D9E",
+  "clase": "tabla",
+  "en": "A tamed dinosaur. It shows extreme\\nloyalty, willing to self-sacrifice by\\nthrowing its rider away from harm. It’s\\nunclear whether its saddle is natural.",
+  "es": "Dinosaurio domesticado. Muestra lealtad\\nextrema y está dispuesto a sacrificarse,\\nlanzando a su jinete lejos del peligro.\\nNo se sabe si su silla es natural.",
+  "fija": true
+ },
+ {
+  "id": "0x7D7E36",
+  "clase": "tabla",
+  "en": "A gigantic mutated YOSHI that failed to\\nevolve with a shell. It struggles to\\ncontrol its urges to eat other YOSHIs.\\nIt is somewhat bumbling and unfocused.",
+  "es": "YOSHI gigantesco y mutado que no logró\\nevolucionar con caparazón. Le cuesta\\ncontrolar sus ansias de comer otros YOSHIs.\\nEs algo torpe y desconcentrado."
+ },
+ {
+  "id": "0x7D7ED1",
+  "clase": "tabla",
+  "en": "A YOSHI that can spit fire. When newly\\nevolved, it sets its trainer on fire\\nuntil it learns to control its new\\npowers. It craves Tostarenan cuisine.",
+  "es": "YOSHI que puede escupir fuego. Recién\\nevolucionado, prende fuego a su entrenador\\nhasta aprender a controlar sus nuevos\\npoderes. Anhela la cocina de Soltitleco."
+ },
+ {
+  "id": "0x7D7F66",
+  "clase": "tabla",
+  "en": "A YOSHI that has grown wings. It can\\nfly for hours on a full stomach. It is\\nrumored that its wings can detach and\\nwander off, hiding in obscure boxes.",
+  "es": "YOSHI que ha desarrollado alas. Puede\\nvolar durante horas con el estómago lleno.\\nSe rumorea que sus alas se desprenden\\ny marcharse a cajas recónditas.",
+  "fija": true
+ },
+ {
+  "id": "0x7D7FFD",
+  "clase": "tabla",
+  "en": "A YOSHI that can stomp the ground with\\ngreat force. Its weight changes based\\non its mood. In times of great stress,\\nit can weigh as much as a redwood tree.",
+  "es": "YOSHI que puede pisotear el suelo con gran\\nfuerza. Su peso cambia según su humor.\\nEn momentos de mucho estrés puede pesar\\ntanto como una secuoya."
+ },
+ {
+  "id": "0x7D8099",
+  "clase": "tabla",
+  "en": "An egg-spitting dinosaur. It is known\\nto collect jewelry from the opponents\\nit bests in battle. It can produce both\\neggs and fireballs from its snout.",
+  "es": "Dinosaurio que escupe huevos. Es famoso\\npor quedarse con las joyas de los rivales\\nque vence en combate. Puede producir\\nhuevos y bolas de fuego por el hocico."
+ },
+ {
+  "id": "0x7D8130",
+  "clase": "tabla",
+  "en": "A curious flower known for humming an\\nunknown tune. Its songs can put the\\nlistener to sleep. It is prone to\\nflee a battle when provoked.",
+  "es": "Flor curiosa que tararea una melodía\\ndesconocida. Sus canciones pueden dormir\\na quien las escucha. Tiende a huir de\\nla batalla cuando se la provoca."
+ },
+ {
+  "id": "0x7D81B9",
+  "clase": "tabla",
+  "en": "A close relative of the Crazee Dayzee.\\nOften confused for a shiny, its strength\\nmatches its elusiveness. Somehow, a\\nCrazee Dayzee can evolve into this...",
+  "es": "Pariente cercano de la Margaloca. Suele\\nconfundirse con un ejemplar brillante; su\\nfuerza iguala a su escurridizo carácter.\\nUna Margaloca puede evolucionar a esto..."
+ },
+ {
+  "id": "0x7D8253",
+  "clase": "tabla",
+  "en": "A rotund bat. It favors damp caverns.\\nIt flies in elaborate patterns and\\nleaves behind delicate air currents\\nthat resemble dotted lines.",
+  "es": "Murciélago rechoncho. Prefiere cavernas\\nhúmedas. Vuela en intrincados patrones y\\ndeja tras de sí delicadas corrientes de aire\\nque parecen líneas punteadas."
+ },
+ {
+  "id": "0x7D82DC",
+  "clase": "tabla",
+  "en": "A noisy bat. Its eyes are damaged from\\nprolonged exposure to light, so it\\nfavors dark caves. It produces a loud\\nnoise with its powerful wing flaps.",
+  "es": "Murciélago ruidoso. Sus ojos se han dañado\\npor la exposición prolongada a la luz, así\\nque prefiere cuevas oscuras. Produce un\\nfuerte ruido al batir sus potentes alas."
+ },
+ {
+  "id": "0x7D8370",
+  "clase": "tabla",
+  "en": "A swarthy-looking rock creature. It\\nresists heat with its rock-hard skin,\\nallowing it to thrive in deserts. It is\\nrumored to ambush travelers.",
+  "es": "Criatura rocosa de aspecto moreno. Resiste\\nel calor con su piel pétrea, lo que le\\npermite prosperar en los desiertos. Se\\nrumorea que tiende emboscadas a viajeros."
+ },
+ {
+  "id": "0x7D83FF",
+  "clase": "tabla",
+  "en": "A Bald Cleft with spikes. For a while,\\nonly two members of this species had\\never been encountered; they used their\\nhard iron coating to fight for sport.",
+  "es": "Un Cleft Calvo con pinchos. Durante un\\ntiempo, solo se conocían dos miembros de\\nesta especie; usaban su dura capa de\\nhierro para luchar por deporte."
+ },
+ {
+  "id": "0x7D8498",
+  "clase": "tabla",
+  "en": "A spiked monster made of rock. It\\nlevitates by unknown means. It can\\nwithstand attacks from all angles, as\\nit lacks a true underside.",
+  "es": "Monstruo espinoso hecho de roca. Levita\\npor medios desconocidos. Resiste ataques\\ndesde todos los ángulos, pues no tiene\\nuna verdadera parte inferior."
+ },
+ {
+  "id": "0x7D851E",
+  "clase": "tabla",
+  "en": "A living bullet. It is simple-minded,\\nand it rarely changes its ways. It does\\nnot usually reproduce; instead, new\\nones are born from a Bill Blaster.",
+  "es": "Bala viviente. Es simplona y rara vez\\ncambia sus costumbres. Por lo general no\\nse reproduce; en su lugar, nacen nuevas\\nde un Bill Blaster."
+ },
+ {
+  "id": "0x7D85B3",
+  "clase": "tabla",
+  "en": "An unreasonably large bullet. It\\nleverages its size by charging at prey\\nand leaving them no escape route. It is\\nsaid to terrorize wandering children.",
+  "es": "Bala descomunal. Aprovecha su tamaño\\npara cargar contra sus presas y no\\ndejarles escapatoria. Se dice que\\naterroriza a los niños que vagan por ahí.",
+  "fija": true
+ },
+ {
+  "id": "0x7D8649",
+  "clase": "tabla",
+  "en": "A sneaky creature which can mimic the\\nbody and voice of others. Due to its\\nimperfect technique, its efforts as an\\nimpostor often raise suspicion.",
+  "es": "Criatura astuta que puede imitar el cuerpo\\ny la voz de otros. Debido a su técnica\\nimperfecta, sus intentos de impostor\\nsuelen levantar sospechas."
+ },
+ {
+  "id": "0x7D86DB",
+  "clase": "tabla",
+  "en": "A haunted punching bag. It emits an odd\\nhissing noise when it strikes. It holds\\na grudge against mechanical things and\\nis prone to violent outbursts.",
+  "es": "Saco de boxeo embrujado. Emite un extraño\\nsiseo cuando golpea. Guarda rencor a las\\ncosas mecánicas y es propenso a estallidos\\nviolentos."
+ },
+ {
+  "id": "0x7D8771",
+  "clase": "tabla",
+  "en": "An avid sports fan that knows which\\nfootball is best. It uses its head more\\nthan many may think, but the concussions\\nleave its mind to be more desirable.",
+  "es": "Gran aficionado al fútbol que sabe qué\\nbalón es el mejor. Usa la cabeza más\\nde lo que muchos creen, pero las\\nconmociones dejan su mente más apetecible."
+ },
+ {
+  "id": "0x7D880B",
+  "clase": "tabla",
+  "en": "Just a silly little guy. People say if\\nyou throw it off a cliff enough times,\\nit may learn to fly. People are dumb,\\nbecause penguins can’t fly.",
+  "es": "Solo es un pequeño bobalicón. Dicen que si\\nlo tiras por un acantilado bastantes veces\\npuede aprender a volar. ¡La gente es tonta,\\nlos pingüinos no vuelan!",
+  "fija": true
+ },
+ {
+  "id": "0x7D88BF",
+  "clase": "tabla",
+  "en": "A secluded turtle that lives in caves\\nand sewers. Its hard carapace gives it\\nfire resistance. Its sticky feet allow\\nit to take refuge on ceilings.",
+  "es": "Tortuga solitaria que vive en cuevas y\\nalcantarillas. Su duro caparazón le da\\nresistencia al fuego. Sus pies pegajosos\\nle permiten refugiarse en techos."
+ },
+ {
+  "id": "0x7D8952",
+  "clase": "tabla",
+  "en": "A turtle with a single large spike on\\nits shell. The spike’s length indicates\\nits status. It crawls on ceilings to\\nambush prey with a drop attack.",
+  "es": "Tortuga con un único pincho grande en el\\ncaparazón. La longitud del pincho indica su\\nrango. Repta por los techos para emboscar\\na sus presas con un ataque en caída."
+ },
+ {
+  "id": "0x7D89E5",
+  "clase": "tabla",
+  "en": "A compact turtle with a spiked shell.\\nIts slow speed makes it easy to manage,\\nunless your preferred method of attack\\nis a stomp to the head.",
+  "es": "Tortuga compacta con caparazón de pinchos.\\nSu lentitud la hace fácil de manejar, salvo\\nque tu método de ataque favorito sea\\npisotear la cabeza."
+ },
+ {
+  "id": "0x7D8A72",
+  "clase": "tabla",
+  "en": "A turtle riding a cloud. It throws\\nSpiny Eggs to attack, which eventually\\nhatch and turn into Spinies; in large\\nnumbers, they quickly overwhelm foes.",
+  "es": "Tortuga que cabalga sobre una nube. Lanza\\nSpiny Eggs para atacar; al eclosionar se\\nconvierten en Pinchones. En gran número,\\nabruman rápido a sus enemigos."
+ },
+ {
+  "id": "0x7D8B08",
+  "clase": "tabla",
+  "en": "A hardworking yet oblivious turtle. It\\nthrows heavy, spiked projectiles at\\nperceived threats. Its stomach is said\\nto contain unlimited ammunition.",
+  "es": "Tortuga trabajadora pero despistada. Lanza\\nproyectiles pesados y con pinchos contra\\nlas amenazas que percibe. Dicen que su\\nestómago contiene munición ilimitada."
+ },
+ {
+  "id": "0x7D8B9B",
+  "clase": "tabla",
+  "en": "An elite-ranking Spike that is hired to\\nguard castles. It is often found napping\\non the job. Its white belly is an\\nindicator of status.",
+  "es": "Spike de élite contratado para vigilar\\ncastillos. A menudo se le encuentra echando\\nuna siesta en el trabajo. Su vientre blanco\\nindica su estatus."
+ },
+ {
+  "id": "0x7D8C23",
+  "clase": "tabla",
+  "en": "A walking cactus. Its body segments are\\nnot vital organs; it sheds them every\\ntwo years. It has a wobbly demeanor and\\nuses a silly face to lure in young prey.",
+  "es": "Cactus andarín. Sus segmentos no son\\nórganos vitales; los muda cada dos años.\\nTiene un aire tambaleante y usa una cara\\ntonta para atraer a presas jóvenes.",
+  "fija": true
+ },
+ {
+  "id": "0x7D8CC2",
+  "clase": "tabla",
+  "en": "A poisonous, undead-seeming cactus. Its\\nlarge spines secrete a toxic fluid that\\nincapacitates prey. It is rumored to be\\nunwell in the head.",
+  "es": "Cactus venenoso con aspecto de muerto\\nviviente. Sus grandes espinas segregan un\\nlíquido tóxico que inmoviliza a las presas.\\nSe rumorea que no está bien de la cabeza."
+ },
+ {
+  "id": "0x7D8D4E",
+  "clase": "tabla",
+  "en": "A turtle that is beyond loyal to the\\nking. The bottom of its shell is made\\nof a low-friction material that allows\\nit to slide across the ground.",
+  "es": "Tortuga leal hasta más no poder con el rey.\\nLa base de su caparazón es de un\\nmaterial de baja fricción que le permite\\ndeslizarse por el suelo.",
+  "fija": true
+ },
+ {
+  "id": "0x7D8DDF",
+  "clase": "tabla",
+  "en": "A flying turtle with angel-like wings.\\nIt is often enlisted as a common foot-\\nsoldier. It follows a marching pattern\\ndetermined by the color of its shell.",
+  "es": "Tortuga voladora con alas de ángel. A\\nmenudo se alista como soldado raso. Sigue\\nun patrón de marcha según el color de\\nsu caparazón."
+ },
+ {
+  "id": "0x7D8E7A",
+  "clase": "tabla",
+  "en": "An undead turtle skeleton. It seems\\nbrittle, but it can revive itself from\\na pile of bones. It is rumored to house\\na KOOPA TROOPA’s wandering spirit.",
+  "es": "Esqueleto de tortuga muerta viviente.\\nParece frágil, pero puede revivir a partir\\nde un montón de huesos. Se rumorea que\\nalberga el espíritu errante de un KOOPA."
+ },
+ {
+  "id": "0x7D8F10",
+  "clase": "tabla",
+  "en": "A large round creature with a beak. It\\nenjoys flinging things (or people) into\\nthe air. Most are timid and will not\\napproach strangers unprovoked.",
+  "es": "Criatura grande y redonda con pico. Le\\ngusta lanzar cosas (o personas) al aire.\\nLa mayoría son tímidas y no se acercan a\\nextraños sin provocación."
+ },
+ {
+  "id": "0x7D8FA3",
+  "clase": "tabla",
+  "en": "A larger round creature with a beak. As\\nit reaches maturity, a flower begins to\\ngrow from the top of its head. It seeks\\nout sunny areas for photosynthesis.",
+  "es": "Criatura redonda más grande, con pico. Al\\nllegar a la madurez, le brota una flor en\\nla cabeza. Busca zonas soleadas para\\nhacer la fotosíntesis."
+ },
+ {
+  "id": "0x7D903F",
+  "clase": "tabla",
+  "en": "A living wrecking ball. Its loyalty to\\nits trainer is unmatched. Its leash is\\nmade of the strongest magnets known to\\nexist in nature.",
+  "es": "Bola de demolición viviente. Su lealtad a\\nsu entrenador es incomparable. Su correa\\nestá hecha de los imanes más fuertes\\nque existen en la naturaleza."
+ },
+ {
+  "id": "0x7D90C5",
+  "clase": "tabla",
+  "en": "A bro that can adapt to almost any\\ncombat situation with its knowledge of\\ndifferent projectiles. A group of it is\\ncalled a frat, and is very annoying.",
+  "es": "Un hermano que se adapta a casi cualquier\\nsituación de combate gracias a su dominio de\\ndistintos proyectiles. Un grupo de ellos se\\nllama fraternidad y es muy molesto."
+ },
+ {
+  "id": "0x7D915C",
+  "clase": "tabla",
+  "en": "A living sphere of metal. In groups,\\nthey assert dominance by shoving one\\nanother. It is often hunted for its\\nshell made of rare metals.",
+  "es": "Esfera metálica viviente. En grupo, afirman\\nsu dominio empujándose unos a otros. A\\nmenudo se les caza por su caparazón\\nhecho de metales raros."
+ },
+ {
+  "id": "0x7D91E5",
+  "clase": "tabla",
+  "en": "A living ball of ice. Sometimes it will\\ngrow what appears to be facial hair\\nmade of packed snow. It is rumored to\\nbe shaped like a friend.",
+  "es": "Bola de hielo viviente. A veces le crece\\nlo que parece vello facial hecho de nieve\\ncompacta. Se rumorea que tiene la forma\\nde un amigo."
+ }
+]

@@ -1,0 +1,1265 @@
+[
+ {
+  "id": "0x86546F",
+  "clase": "dialogo",
+  "en": "I will not falter!\\nFor the PRINCESS!\\p"
+ },
+ {
+  "id": "0x865495",
+  "clase": "dialogo",
+  "en": "You seem to be understanding\\nthis game quite quickly!\\p"
+ },
+ {
+  "id": "0x8654CC",
+  "clase": "dialogo",
+  "en": "How queer!\\nI’ve been STAB’d!\\p"
+ },
+ {
+  "id": "0x8654EA",
+  "clase": "dialogo",
+  "en": "Wonderful understanding of!\\nthe TYPE CHART!\\p"
+ },
+ {
+  "id": "0x865517",
+  "clase": "dialogo",
+  "en": "I wish to see if your\\nstudying has paid off.\\p"
+ },
+ {
+  "id": "0x865545",
+  "clase": "dialogo",
+  "en": "NO MORE PLAYING FAIR!!\\p"
+ },
+ {
+  "id": "0x86555D",
+  "clase": "dialogo",
+  "en": "HOW ARE YOU WINNING!!!\\n{FONT 00}ow that hurt…\\p"
+ },
+ {
+  "id": "0x865586",
+  "clase": "dialogo",
+  "en": "WHAT?! THAT WAS LIKE\\nONE HIT!\\p"
+ },
+ {
+  "id": "0x8655A5",
+  "clase": "dialogo",
+  "en": "WHAT DO YOU MEAN UNAFFECTED?!\\nI THOUGHT I WAS CHEATING?!\\p"
+ },
+ {
+  "id": "0x8655DF",
+  "clase": "dialogo",
+  "en": "Uuuuh…\\nI CHOOSE YOU, GOOMBA!\\p"
+ },
+ {
+  "id": "0x8655E6",
+  "clase": "dialogo",
+  "en": "I CHOOSE YOU, GOOMBA!\\p"
+ },
+ {
+  "id": "0x8655FD",
+  "clase": "dialogo",
+  "en": "MARIO! I’M GOING TO DECORATE YOUR\\nFACE WITH MY FIRE!\\p"
+ },
+ {
+  "id": "0x86565B",
+  "clase": "dialogo",
+  "en": "USELESS GOONS-I MEAN\\nMINIONS-I MEAN CAPTURES!\\p"
+ },
+ {
+  "id": "0x86568A",
+  "clase": "dialogo",
+  "en": "MARIO!\\nTHIS IS WHERE I END YOU!\\p"
+ },
+ {
+  "id": "0x8656AB",
+  "clase": "dialogo",
+  "en": "WHY CAN’T YOU CAPTURES DO\\nANYTHING RIGHT?!\\p"
+ },
+ {
+  "id": "0x8656F6",
+  "clase": "dialogo",
+  "en": "KAMEK! HELP ME OUT HERE!\\p"
+ },
+ {
+  "id": "0x865710",
+  "clase": "dialogo",
+  "en": "NO MORE TALKING!\\nFIGHT NOW!\\p"
+ },
+ {
+  "id": "0x86572D",
+  "clase": "dialogo",
+  "en": "Kamek, no more spread moves please…\\p"
+ },
+ {
+  "id": "0x865774",
+  "clase": "dialogo",
+  "en": "KAMEK! PULL YOUR WEIGHT!\\p"
+ },
+ {
+  "id": "0x86578E",
+  "clase": "dialogo",
+  "en": "BWAHAHAHAHA!\\n2 vs. 1 + USELESS FUNGUS!\\p"
+ },
+ {
+  "id": "0x8657BE",
+  "clase": "dialogo",
+  "en": "Lalalala\\nLaalaa!\\p"
+ },
+ {
+  "id": "0x8657D0",
+  "clase": "dialogo",
+  "en": "You’re a quick learner,\\nMARIO!\\p"
+ },
+ {
+  "id": "0x8657F0",
+  "clase": "dialogo",
+  "en": "Let’s see how you handle a\\nSTAR LEADER!\\p"
+ },
+ {
+  "id": "0x865819",
+  "clase": "dialogo",
+  "en": "This is the perfect time\\nfor a comeback!\\p"
+ },
+ {
+  "id": "0x865843",
+  "clase": "dialogo",
+  "en": "Come on ref!\\nWhere’s the red card!\\p"
+ },
+ {
+  "id": "0x865867",
+  "clase": "dialogo",
+  "en": "Hope you’re prepared for\\nmy MEGA STRIKE!\\p"
+ },
+ {
+  "id": "0x865891",
+  "clase": "dialogo",
+  "en": "I’M GONNA WIN!\\p"
+ },
+ {
+  "id": "0x8658A1",
+  "clase": "dialogo",
+  "en": "Uh oh…\\p"
+ },
+ {
+  "id": "0x8658A9",
+  "clase": "dialogo",
+  "en": "IT’S WARIO TIME!\\p"
+ },
+ {
+  "id": "0x8658BB",
+  "clase": "dialogo",
+  "en": "Time to\\nplay dirty!\\p"
+ },
+ {
+  "id": "0x8658D0",
+  "clase": "dialogo",
+  "en": "You cheated!\\nI couldn’t BATON PASS!\\p"
+ },
+ {
+  "id": "0x8658F5",
+  "clase": "dialogo",
+  "en": "You should give up now!\\nNo use facing the ULTIMATE GAMER!\\p"
+ },
+ {
+  "id": "0x865930",
+  "clase": "dialogo",
+  "en": "(DK pounds his chest.)\\p"
+ },
+ {
+  "id": "0x865948",
+  "clase": "dialogo",
+  "en": "Oooo ooo?\\p"
+ },
+ {
+  "id": "0x865953",
+  "clase": "dialogo",
+  "en": "(DK starts flexing his pecs.)\\p"
+ },
+ {
+  "id": "0x865972",
+  "clase": "dialogo",
+  "en": "The coda, everyone!\\p"
+ },
+ {
+  "id": "0x865987",
+  "clase": "dialogo",
+  "en": "I’m not even through the\\nfirst verse yet!\\p"
+ },
+ {
+  "id": "0x8659B2",
+  "clase": "dialogo",
+  "en": "Are you ready for a\\nSUPER STAR battle?\\p"
+ },
+ {
+  "id": "0x8659DA",
+  "clase": "dialogo",
+  "en": "Stars…\\nGuide me…\\p"
+ },
+ {
+  "id": "0x8659EC",
+  "clase": "dialogo",
+  "en": "That does not mean I will\\nlet up my pressure, MARIO…\\p"
+ },
+ {
+  "id": "0x865A22",
+  "clase": "dialogo",
+  "en": "My victory is…unforeseen…?\\nUniquely expected…\\p"
+ },
+ {
+  "id": "0x865A51",
+  "clase": "dialogo",
+  "en": "YOU REALLY DON’T\\nKNOW WHEN TO QUIT!\\p"
+ },
+ {
+  "id": "0x865A76",
+  "clase": "dialogo",
+  "en": "KAMEK! WHY DO I KEEP TRUSTING\\nYOU TO BUILD GOOD TEAMS?!\\p"
+ },
+ {
+  "id": "0x865AAF",
+  "clase": "dialogo",
+  "en": "TODAY YOU LOSE MARIO!\\nMY ARENA! MY RULES!\\p"
+ },
+ {
+  "id": "0x865ADA",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, you have become quite\\nthe COMMANDER.\\p"
+ },
+ {
+  "id": "0x865B0E",
+  "clase": "dialogo",
+  "en": "A swell start\\nto our bout!\\p"
+ },
+ {
+  "id": "0x865B2A",
+  "clase": "dialogo",
+  "en": "I hope you learned much\\nMASTER MARIO. Let’s begin.\\p"
+ },
+ {
+  "id": "0x865B5E",
+  "clase": "dialogo",
+  "en": "My hypothesis seems to be true.\\nYou truly are skilled!\\p"
+ },
+ {
+  "id": "0x865B96",
+  "clase": "dialogo",
+  "en": "Yes! Use everything\\nat your disposal!\\p"
+ },
+ {
+  "id": "0x865BBD",
+  "clase": "dialogo",
+  "en": "Let the experiment\\nbegin!\\p"
+ },
+ {
+  "id": "0x865BD8",
+  "clase": "dialogo",
+  "en": "I hope I was at least\\na tough opponent.\\p"
+ },
+ {
+  "id": "0x865C01",
+  "clase": "dialogo",
+  "en": "WHAT? Ahem, I mean…\\nWHAT?!\\p"
+ },
+ {
+  "id": "0x865C1D",
+  "clase": "dialogo",
+  "en": "I may play by the book,\\nbut my magic plays dirty!\\p"
+ },
+ {
+  "id": "0x865C50",
+  "clase": "dialogo",
+  "en": "Did this battle remind you\\nof our first, MARIO?\\p"
+ },
+ {
+  "id": "0x865C81",
+  "clase": "dialogo",
+  "en": "Pink is\\npowerful!\\p"
+ },
+ {
+  "id": "0x865C94",
+  "clase": "dialogo",
+  "en": "This PRINCESS is about to\\nsend you to another castle!\\p"
+ },
+ {
+  "id": "0x865CCB",
+  "clase": "dialogo",
+  "en": "I, MR. L, will not quit,\\nnot even at my last CAPTURE!\\p"
+ },
+ {
+  "id": "0x865D02",
+  "clase": "dialogo",
+  "en": "I think I need to start\\nshowing off my L-POWER!\\p"
+ },
+ {
+  "id": "0x865D33",
+  "clase": "dialogo",
+  "en": "The GREEN THUNDER\\nstrikes like lightning!\\p"
+ },
+ {
+  "id": "0x865D5E",
+  "clase": "dialogo",
+  "en": "I guess what I’m trying to ask here is…\\pDid you have fun?\\p"
+ },
+ {
+  "id": "0x865D99",
+  "clase": "dialogo",
+  "en": "Because at the end of the day,\\nthat’s what these games are for.\\pSo I’ll ask you one last time:\\nDID YOU HAVE FUN!?\\lSCREAM IT SO EVERYONE CAN HEAR YOU!\\p"
+ },
+ {
+  "id": "0x865E30",
+  "clase": "dialogo",
+  "en": "Are you a POKéMON fan or a MARIO fan?\\nWhat do you wish we did differently?\\lWould you recommend this to a friend?\\pYour input is extremely valuable and\\nyour voice is heard!\\p"
+ },
+ {
+  "id": "0x865EDC",
+  "clase": "dialogo",
+  "en": "Did the characters feel true?\\nDo you like running around the WORLDs?\\lAny weird glitches along the way?\\pI can always get more\\npens and paper!\\p"
+ },
+ {
+  "id": "0x865F6A",
+  "clase": "dialogo",
+  "en": "Who’s your favorite CAPTURE?\\nWhat surprised you the most?\\lAre people watching you play?\\pI will never stop trying to learn about\\nthe human experience through art!\\p"
+ },
+ {
+  "id": "0x86600D",
+  "clase": "dialogo",
+  "en": "Was it casual or nuzlocke?\\nDid you find all the hidden items?\\lDo you have any shinies other than\\lBULLET BILL?\\pCome on!\\nKeep telling me!\\p"
+ },
+ {
+  "id": "0x866096",
+  "clase": "dialogo",
+  "en": "How many hours did you put in?\\nWhat team did you finish with?\\lDid it feel like you were playing a new\\lgeneration of POKéMON?\\pTell me everything with this battle,\\nand spare no details!\\p"
+ },
+ {
+  "id": "0x866FE3",
+  "clase": "suelto",
+  "en": "What will\\n{PH_00} do?"
+ },
+ {
+  "id": "0x86702A",
+  "clase": "suelto",
+  "en": "FIGHT{CLEAR_TO 38}BAG\\nCAPTURES{CLEAR_TO 38}RUN"
+ },
+ {
+  "id": "0x867060",
+  "clase": "suelto",
+  "en": "PP "
+ },
+ {
+  "id": "0x867064",
+  "clase": "suelto",
+  "en": "TYPE/"
+ },
+ {
+  "id": "0x867120",
+  "clase": "tabla",
+  "en": "poison"
+ },
+ {
+  "id": "0x867158",
+  "clase": "suelto",
+  "en": "are"
+ },
+ {
+  "id": "0x86715C",
+  "clase": "suelto",
+  "en": "are"
+ },
+ {
+  "id": "0x86739D",
+  "clase": "suelto",
+  "en": "VS"
+ },
+ {
+  "id": "0x8673B3",
+  "clase": "suelto",
+  "en": "{PH_00}{CLEAR 0D}Judgment{CLEAR 0D}{PLAYER}"
+ },
+ {
+  "id": "0x8673EC",
+  "clase": "combate",
+  "en": "{PH_2E} {PH_2F} sent\\nout {PH_00}!",
+  "sugerencia": "¡{PH_00} es el POKéMON enviado \\npor {PH_2E} {PH_2F}!"
+ },
+ {
+  "id": "0x867420",
+  "clase": "combate",
+  "en": "{PH_32} {PH_33} sent\\nout {VERSION}!\\lGo, {KUN}!",
+  "sugerencia": "¡{VERSION} es el POKéMON enviado \\npor {PH_32} {PH_33}!\\p¡Adelante, {KUN}!"
+ },
+ {
+  "id": "0x8678E9",
+  "clase": "combate",
+  "en": "{PH_20}\\nwants to battle!{PAUSE 31}",
+  "sugerencia": "¡{PH_20}\\nquiere luchar!"
+ },
+ {
+  "id": "0x867900",
+  "clase": "combate",
+  "en": "{PH_20} and {PH_21}\\nwant to battle!{PAUSE 31}",
+  "sugerencia": "¡{PH_20} y {PH_21}\\nquieren luchar!"
+ },
+ {
+  "id": "0x86791D",
+  "clase": "suelto",
+  "en": "Your"
+ },
+ {
+  "id": "0x867922",
+  "clase": "suelto",
+  "en": "The opposing"
+ },
+ {
+  "id": "0x86792F",
+  "clase": "suelto",
+  "en": "your"
+ },
+ {
+  "id": "0x867934",
+  "clase": "suelto",
+  "en": "the opposing"
+ },
+ {
+  "id": "0x869B94",
+  "clase": "suelto",
+  "en": "¡   BRADY"
+ },
+ {
+  "id": "0x879538",
+  "clase": "suelto",
+  "en": "%   JOLIE"
+ },
+ {
+  "id": "0x87A968",
+  "clase": "suelto",
+  "en": "%   BRENNA"
+ },
+ {
+  "id": "0x87B6D8",
+  "clase": "suelto",
+  "en": "%   AMBER"
+ },
+ {
+  "id": "0x882910",
+  "clase": "tabla",
+  "en": "MARIOMON"
+ },
+ {
+  "id": "0x882919",
+  "clase": "tabla",
+  "en": "Credits"
+ },
+ {
+  "id": "0x882934",
+  "clase": "tabla",
+  "en": "Director"
+ },
+ {
+  "id": "0x88299C",
+  "clase": "tabla",
+  "en": "Programmers"
+ },
+ {
+  "id": "0x8829E2",
+  "clase": "tabla",
+  "en": "Music"
+ },
+ {
+  "id": "0x882A24",
+  "clase": "tabla",
+  "en": "Scenario"
+ },
+ {
+  "id": "0x882AC3",
+  "clase": "tabla",
+  "en": "Coordinators"
+ },
+ {
+  "id": "0x882AD0",
+  "clase": "tabla",
+  "en": "Producers"
+ },
+ {
+  "id": "0x882B36",
+  "clase": "tabla",
+  "en": "Rental Facility Data"
+ },
+ {
+  "id": "0x882B5F",
+  "clase": "tabla",
+  "en": "Artwork"
+ },
+ {
+  "id": "0x882B67",
+  "clase": "tabla",
+  "en": "Lead Programmers"
+ },
+ {
+  "id": "0x882D0E",
+  "clase": "tabla",
+  "en": "GAMEFREAK for Emerald/FRLG OST"
+ },
+ {
+  "id": "0x88312D",
+  "clase": "tabla",
+  "en": "Translator"
+ },
+ {
+  "id": "0x88380D",
+  "clase": "tabla",
+  "en": "Alaina ’Kobazco’ Robsahm"
+ },
+ {
+  "id": "0x883826",
+  "clase": "tabla",
+  "en": "marinepez"
+ },
+ {
+  "id": "0x883830",
+  "clase": "tabla",
+  "en": "Lux ’Cannons’ Thornton"
+ },
+ {
+  "id": "0x883847",
+  "clase": "tabla",
+  "en": "Jordanos"
+ },
+ {
+  "id": "0x883850",
+  "clase": "tabla",
+  "en": "Animal-nel"
+ },
+ {
+  "id": "0x88385B",
+  "clase": "tabla",
+  "en": "Muno"
+ },
+ {
+  "id": "0x883860",
+  "clase": "tabla",
+  "en": "Haxxi"
+ },
+ {
+  "id": "0x883866",
+  "clase": "tabla",
+  "en": "Ruby"
+ },
+ {
+  "id": "0x88386B",
+  "clase": "tabla",
+  "en": "Captain Kidd"
+ },
+ {
+  "id": "0x883878",
+  "clase": "tabla",
+  "en": "NyxTheShield"
+ },
+ {
+  "id": "0x883885",
+  "clase": "tabla",
+  "en": "Mimi"
+ },
+ {
+  "id": "0x88388A",
+  "clase": "tabla",
+  "en": "MelonSpeedruns"
+ },
+ {
+  "id": "0x8848DD",
+  "clase": "tabla",
+  "en": "AQUA"
+ },
+ {
+  "id": "0x8848E2",
+  "clase": "tabla",
+  "en": "MAGMA"
+ },
+ {
+  "id": "0x8848E8",
+  "clase": "tabla",
+  "en": "ARCHIE"
+ },
+ {
+  "id": "0x8848EF",
+  "clase": "tabla",
+  "en": "MAXIE"
+ },
+ {
+  "id": "0x884904",
+  "clase": "tabla",
+  "en": "BRENDAN"
+ },
+ {
+  "id": "0x88490C",
+  "clase": "tabla",
+  "en": "MAY"
+ },
+ {
+  "id": "0x884914",
+  "clase": "suelto",
+  "en": "CAPTURE"
+ },
+ {
+  "id": "0x884931",
+  "clase": "suelto",
+  "en": "CONTINUE                                          v1.5.2"
+ },
+ {
+  "id": "0x88496A",
+  "clase": "suelto",
+  "en": "OPTION"
+ },
+ {
+  "id": "0x8849C1",
+  "clase": "suelto",
+  "en": "MYSTERY GIFT can’t be used while\\nthe Wireless Adapter is attached."
+ },
+ {
+  "id": "0x884C64",
+  "clase": "suelto",
+  "en": "{KEY_00}EXIT"
+ },
+ {
+  "id": "0x884C74",
+  "clase": "tabla",
+  "en": "MARIO"
+ },
+ {
+  "id": "0x884CF0",
+  "clase": "tabla",
+  "en": "KIMMY"
+ },
+ {
+  "id": "0x884CF6",
+  "clase": "tabla",
+  "en": "TIARA"
+ },
+ {
+  "id": "0x884CFC",
+  "clase": "tabla",
+  "en": "BELLA"
+ },
+ {
+  "id": "0x884D02",
+  "clase": "tabla",
+  "en": "JAYLA"
+ },
+ {
+  "id": "0x884D08",
+  "clase": "tabla",
+  "en": "ALLIE"
+ },
+ {
+  "id": "0x884D0E",
+  "clase": "tabla",
+  "en": "LIANNA"
+ },
+ {
+  "id": "0x884D15",
+  "clase": "tabla",
+  "en": "SARA"
+ },
+ {
+  "id": "0x884D1A",
+  "clase": "tabla",
+  "en": "MONICA"
+ },
+ {
+  "id": "0x884D21",
+  "clase": "tabla",
+  "en": "CAMILA"
+ },
+ {
+  "id": "0x884D28",
+  "clase": "tabla",
+  "en": "AUBREE"
+ },
+ {
+  "id": "0x884D2F",
+  "clase": "tabla",
+  "en": "RUTHIE"
+ },
+ {
+  "id": "0x884D36",
+  "clase": "tabla",
+  "en": "HAZEL"
+ },
+ {
+  "id": "0x884D3C",
+  "clase": "tabla",
+  "en": "NADINE"
+ },
+ {
+  "id": "0x884D43",
+  "clase": "tabla",
+  "en": "TANJA"
+ },
+ {
+  "id": "0x884D49",
+  "clase": "tabla",
+  "en": "YASMIN"
+ },
+ {
+  "id": "0x884D50",
+  "clase": "tabla",
+  "en": "NICOLA"
+ },
+ {
+  "id": "0x884D57",
+  "clase": "tabla",
+  "en": "LILLIE"
+ },
+ {
+  "id": "0x884D5E",
+  "clase": "tabla",
+  "en": "TERRA"
+ },
+ {
+  "id": "0x884D64",
+  "clase": "tabla",
+  "en": "LUCY"
+ },
+ {
+  "id": "0x884D69",
+  "clase": "tabla",
+  "en": "HALIE"
+ },
+ {
+  "id": "0x884D9A",
+  "clase": "suelto",
+  "en": "????? CAPTURE"
+ },
+ {
+  "id": "0x884E05",
+  "clase": "suelto",
+  "en": "SIZE COMPARED TO MARIO"
+ },
+ {
+  "id": "0x884E1C",
+  "clase": "suelto",
+  "en": "TATTLEDEX registration completed."
+ },
+ {
+  "id": "0x884E3E",
+  "clase": "suelto",
+  "en": "HT"
+ },
+ {
+  "id": "0x884E41",
+  "clase": "suelto",
+  "en": "WT"
+ },
+ {
+  "id": "0x884E6E",
+  "clase": "suelto",
+  "en": "No matching CAPTURES were found."
+ },
+ {
+  "id": "0x884E8F",
+  "clase": "suelto",
+  "en": "Search for CAPTURES based on\\nselected parameters."
+ },
+ {
+  "id": "0x884EC1",
+  "clase": "suelto",
+  "en": "Switch TATTLEDEX listings."
+ },
+ {
+  "id": "0x884EDC",
+  "clase": "suelto",
+  "en": "Return to the TATTLEDEX."
+ },
+ {
+  "id": "0x884EF5",
+  "clase": "suelto",
+  "en": "Select the TATTLEDEX mode."
+ },
+ {
+  "id": "0x884F10",
+  "clase": "suelto",
+  "en": "Select the TATTLEDEX listing mode."
+ },
+ {
+  "id": "0x884F33",
+  "clase": "suelto",
+  "en": "List by the first letter in the name.\\nSpotted CAPTURES only."
+ },
+ {
+  "id": "0x884F70",
+  "clase": "suelto",
+  "en": "List by body color.\\nSpotted CAPTURES only."
+ },
+ {
+  "id": "0x884F9B",
+  "clase": "suelto",
+  "en": "List by type.\\nOwned CAPTURES only."
+ },
+ {
+  "id": "0x884FD5",
+  "clase": "suelto",
+  "en": "MUSHROOM KINGDOM DEX"
+ },
+ {
+  "id": "0x885049",
+  "clase": "tabla",
+  "en": "ABC"
+ },
+ {
+  "id": "0x88504D",
+  "clase": "tabla",
+  "en": "DEF"
+ },
+ {
+  "id": "0x885051",
+  "clase": "tabla",
+  "en": "GHI"
+ },
+ {
+  "id": "0x885055",
+  "clase": "tabla",
+  "en": "JKL"
+ },
+ {
+  "id": "0x885059",
+  "clase": "tabla",
+  "en": "MNO"
+ },
+ {
+  "id": "0x88505D",
+  "clase": "tabla",
+  "en": "PQR"
+ },
+ {
+  "id": "0x885061",
+  "clase": "tabla",
+  "en": "STU"
+ },
+ {
+  "id": "0x885065",
+  "clase": "tabla",
+  "en": "VWX"
+ },
+ {
+  "id": "0x885069",
+  "clase": "tabla",
+  "en": "YZ"
+ },
+ {
+  "id": "0x885070",
+  "clase": "tabla",
+  "en": "BLUE"
+ },
+ {
+  "id": "0x885075",
+  "clase": "tabla",
+  "en": "YELLOW"
+ },
+ {
+  "id": "0x885082",
+  "clase": "tabla",
+  "en": "BLACK"
+ },
+ {
+  "id": "0x885088",
+  "clase": "tabla",
+  "en": "BROWN"
+ },
+ {
+  "id": "0x88508E",
+  "clase": "tabla",
+  "en": "PURPLE"
+ },
+ {
+  "id": "0x885095",
+  "clase": "tabla",
+  "en": "GRAY"
+ },
+ {
+  "id": "0x88509A",
+  "clase": "tabla",
+  "en": "WHITE"
+ },
+ {
+  "id": "0x8850A0",
+  "clase": "tabla",
+  "en": "PINK"
+ },
+ {
+  "id": "0x8850A5",
+  "clase": "suelto",
+  "en": "MUSHROOM KINGDOM’s TATTLEDEX"
+ },
+ {
+  "id": "0x8850DB",
+  "clase": "tabla",
+  "en": "CAPTURES are listed according to their\\nnumber."
+ },
+ {
+  "id": "0x88510A",
+  "clase": "tabla",
+  "en": "Spotted and owned CAPTURES are listed\\nalphabetically."
+ },
+ {
+  "id": "0x885140",
+  "clase": "tabla",
+  "en": "Owned CAPTURES are listed from the\\nheaviest to the lightest."
+ },
+ {
+  "id": "0x88517D",
+  "clase": "tabla",
+  "en": "Owned CAPTURES are listed from the\\nlightest to the heaviest."
+ },
+ {
+  "id": "0x8851BA",
+  "clase": "tabla",
+  "en": "Owned CAPTURES are listed from the\\ntallest to the smallest."
+ },
+ {
+  "id": "0x8851F6",
+  "clase": "tabla",
+  "en": "Owned CAPTURES are listed from the\\nsmallest to the tallest."
+ },
+ {
+  "id": "0x885323",
+  "clase": "suelto",
+  "en": "C.A.P. CHALLENGE CHAMPION!\\nCONGRATULATIONS!"
+ },
+ {
+  "id": "0x88534F",
+  "clase": "suelto",
+  "en": "No. "
+ },
+ {
+  "id": "0x885354",
+  "clase": "suelto",
+  "en": "Lv. "
+ },
+ {
+  "id": "0x885366",
+  "clase": "suelto",
+  "en": "IDNo."
+ },
+ {
+  "id": "0x8853CD",
+  "clase": "suelto",
+  "en": "WARP to where?"
+ },
+ {
+  "id": "0x8853E0",
+  "clase": "tabla",
+  "en": "TOSS"
+ },
+ {
+  "id": "0x8853E5",
+  "clase": "tabla",
+  "en": "REGISTER"
+ },
+ {
+  "id": "0x8853FD",
+  "clase": "tabla",
+  "en": "CONFIRM"
+ },
+ {
+  "id": "0x88543A",
+  "clase": "tabla",
+  "en": "CHECK"
+ },
+ {
+  "id": "0x885445",
+  "clase": "tabla",
+  "en": "DESELECT"
+ },
+ {
+  "id": "0x8854D8",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} is\\nselected.",
+  "sugerencia": "¿Qué te gustaría\\nhacer?"
+ },
+ {
+  "id": "0x885503",
+  "clase": "suelto",
+  "en": "There are no\\nCAPTURES."
+ },
+ {
+  "id": "0x88551A",
+  "clase": "tabla",
+  "en": "Move the\\n{STR_VAR_1}\\nwhere?",
+  "sugerencia": "¿Cambiar por \\nqué objeto?"
+ },
+ {
+  "id": "0x88555E",
+  "clase": "suelto",
+  "en": "Deposit how many\\n{STR_VAR_1}(s)?",
+  "sugerencia": "¿Cuántas unidades\\nquieres dejar?"
+ },
+ {
+  "id": "0x885576",
+  "clase": "suelto",
+  "en": "Deposited {STR_VAR_2}\\n{STR_VAR_1}(s).",
+  "sugerencia": "Has dejado {STR_VAR_2}."
+ },
+ {
+  "id": "0x8855FC",
+  "clase": "tabla",
+  "en": "Toss out how many\\n{STR_VAR_1}(s)?",
+  "sugerencia": "¿Qué cantidad?"
+ },
+ {
+  "id": "0x885615",
+  "clase": "tabla",
+  "en": "Threw away {STR_VAR_2}\\n{STR_VAR_1}(s).",
+  "sugerencia": "Has tirado {STR_VAR_2}."
+ },
+ {
+  "id": "0x88562A",
+  "clase": "tabla",
+  "en": "Is it okay to\\nthrow away {STR_VAR_2}\\n{STR_VAR_1}(s)?",
+  "sugerencia": "¿Seguro que \\nquieres tirar {STR_VAR_2}?"
+ },
+ {
+  "id": "0x885687",
+  "clase": "suelto",
+  "en": "LUIGI’s advice…\\nMARIO, now’s not the time or place!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8856BD",
+  "clase": "suelto",
+  "en": "You can’t use CANDIES from the overworld!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8856E9",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD: MARIO! You can’t use\\nthat while I’m following you!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x88572C",
+  "clase": "suelto",
+  "en": "You can’t dismount your KART here.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x885751",
+  "clase": "suelto",
+  "en": "You don’t have a saved battle!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x885837",
+  "clase": "dialogo",
+  "en": "It contained\\n{STR_VAR_1}.\\pTeach {STR_VAR_1}\\nto a CAPTURE?"
+ },
+ {
+  "id": "0x88585F",
+  "clase": "suelto",
+  "en": "MARIO used the\\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8858A8",
+  "clase": "suelto",
+  "en": "But the effects of a Lure\\nlingered from earlier.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8858DB",
+  "clase": "dialogo",
+  "en": "MARIO used the\\n{STR_VAR_2}.\\pWild CAPTURES will be lured.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x88590D",
+  "clase": "dialogo",
+  "en": "MARIO used the\\n{STR_VAR_2}.\\pWild CAPTURES will be repelled.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x88597B",
+  "clase": "tabla",
+  "en": "the CAPTURE LIST"
+ },
+ {
+  "id": "0x88599C",
+  "clase": "suelto",
+  "en": "The GADD-PEL has been turned on.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8859BF",
+  "clase": "suelto",
+  "en": "The GADD-PEL has been turned off.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x885A32",
+  "clase": "suelto",
+  "en": "ITEMS"
+ },
+ {
+  "id": "0x885A38",
+  "clase": "suelto",
+  "en": "CAPS"
+ },
+ {
+  "id": "0x885A47",
+  "clase": "suelto",
+  "en": "BERRIES"
+ },
+ {
+  "id": "0x885A59",
+  "clase": "tabla",
+  "en": "MEDICINE"
+ },
+ {
+  "id": "0x885AA6",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}.{STR_VAR_2}cm"
+ },
+ {
+  "id": "0x885AB8",
+  "clase": "suelto",
+  "en": "Soft"
+ },
+ {
+  "id": "0x885ABD",
+  "clase": "suelto",
+  "en": "Hard"
+ },
+ {
+  "id": "0x885B91",
+  "clase": "suelto",
+  "en": "SPICY"
+ },
+ {
+  "id": "0x885B97",
+  "clase": "suelto",
+  "en": "DRY"
+ },
+ {
+  "id": "0x885B9B",
+  "clase": "suelto",
+  "en": "SWEET"
+ },
+ {
+  "id": "0x885BA1",
+  "clase": "suelto",
+  "en": "BITTER"
+ },
+ {
+  "id": "0x885BA8",
+  "clase": "suelto",
+  "en": "SOUR"
+ },
+ {
+  "id": "0x885C3B",
+  "clase": "suelto",
+  "en": "BUY"
+ },
+ {
+  "id": "0x885C3F",
+  "clase": "suelto",
+  "en": "SELL"
+ },
+ {
+  "id": "0x885C44",
+  "clase": "suelto",
+  "en": "QUIT"
+ },
+ {
+  "id": "0x885C49",
+  "clase": "suelto",
+  "en": "I’m sorry, but that item is sold out.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x885C71",
+  "clase": "suelto",
+  "en": "SOLD OUT"
+ },
+ {
+  "id": "0x885E8F",
+  "clase": "suelto",
+  "en": "I’ll throw in {STR_VAR_1} EMPLOYEE CAPS, too.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x885F1E",
+  "clase": "suelto",
+  "en": "Turned over the {STR_VAR_2}\\nand received ¥{STR_VAR_1}.",
+  "sugerencia": "Recibiste {STR_VAR_1}¥\\npor la venta."
+ },
+ {
+  "id": "0x885F47",
+  "clase": "tabla",
+  "en": "SHIFT"
+ },
+ {
+  "id": "0x885F56",
+  "clase": "tabla",
+  "en": "SWITCH"
+ },
+ {
+  "id": "0x885F5D",
+  "clase": "tabla",
+  "en": "SUMMARY"
+ },
+ {
+  "id": "0x885F6B",
+  "clase": "tabla",
+  "en": "ENTER"
+ },
+ {
+  "id": "0x885F7F",
+  "clase": "tabla",
+  "en": "READ"
+ },
+ {
+  "id": "0x885F8A",
+  "clase": "suelto",
+  "en": "HP"
+ },
+ {
+  "id": "0x885FB9",
+  "clase": "suelto",
+  "en": "This can’t be used on\\nthat CAPTURE.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x886059",
+  "clase": "suelto",
+  "en": "You can’t switch {STR_VAR_1}’s\\nCAPTURE with one of yours!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8860D7",
+  "clase": "suelto",
+  "en": "No more than {STR_VAR_1} CAPTURE\\nmay enter.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x88625F",
+  "clase": "suelto",
+  "en": "MAIL was taken from the\\nCAPTURE.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8862AF",
+  "clase": "suelto",
+  "en": "This CAPTURE is holding an\\nitem. It cannot hold MAIL.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x886310",
+  "clase": "suelto",
+  "en": "The BAG is full. The CAPTURE’s\\nitem could not be removed.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x886549",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s frostbite was healed.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8865E9",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} gained {STR_VAR_2} Exp. Points!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x886605",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} gained {STR_VAR_2} Exp. Points\\nand was elevated to Lv. {STR_VAR_3}!"
+ },
+ {
+  "id": "0x88663A",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s base {STR_VAR_2}\\nstat was raised.{PAUSE_UNTIL_PRESS}",
+  "sugerencia": "{STR_VAR_2} de\\n{STR_VAR_1} subió.{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x886715",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} transformed!{PAUSE_UNTIL_PRESS}"
+ }
+]

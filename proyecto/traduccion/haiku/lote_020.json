@@ -1,0 +1,1263 @@
+[
+ {
+  "id": "0x430D6E",
+  "clase": "tabla",
+  "en": "Various"
+ },
+ {
+  "id": "0x430D76",
+  "clase": "tabla",
+  "en": "Show HP"
+ },
+ {
+  "id": "0x430D7E",
+  "clase": "tabla",
+  "en": "Baton Pass"
+ },
+ {
+  "id": "0x430D89",
+  "clase": "tabla",
+  "en": "In Doubles"
+ },
+ {
+  "id": "0x430D94",
+  "clase": "tabla",
+  "en": "HP aware"
+ },
+ {
+  "id": "0x430D9D",
+  "clase": "tabla",
+  "en": "Negate Unaware"
+ },
+ {
+  "id": "0x430DAC",
+  "clase": "tabla",
+  "en": "Suicide"
+ },
+ {
+  "id": "0x430DB4",
+  "clase": "tabla",
+  "en": "Help Partner"
+ },
+ {
+  "id": "0x430DC1",
+  "clase": "tabla",
+  "en": "Status Moves"
+ },
+ {
+  "id": "0x430DCE",
+  "clase": "tabla",
+  "en": "Stall"
+ },
+ {
+  "id": "0x430DD4",
+  "clase": "tabla",
+  "en": "Screener"
+ },
+ {
+  "id": "0x430DDD",
+  "clase": "tabla",
+  "en": "Smart Switch"
+ },
+ {
+  "id": "0x430DEA",
+  "clase": "tabla",
+  "en": "Ace"
+ },
+ {
+  "id": "0x430E01",
+  "clase": "tabla",
+  "en": "In Love"
+ },
+ {
+  "id": "0x430E09",
+  "clase": "tabla",
+  "en": "AI Pts/Dmg"
+ },
+ {
+  "id": "0x430E14",
+  "clase": "tabla",
+  "en": "AI Info"
+ },
+ {
+  "id": "0x430E1C",
+  "clase": "tabla",
+  "en": "AI Party"
+ },
+ {
+  "id": "0x4312A4",
+  "clase": "tabla",
+  "en": "Restore Hp"
+ },
+ {
+  "id": "0x4312AF",
+  "clase": "tabla",
+  "en": "Cure Par"
+ },
+ {
+  "id": "0x4312B8",
+  "clase": "tabla",
+  "en": "Cure Slp"
+ },
+ {
+  "id": "0x4312C1",
+  "clase": "tabla",
+  "en": "Cure Psn"
+ },
+ {
+  "id": "0x4312CA",
+  "clase": "tabla",
+  "en": "Cure Brn"
+ },
+ {
+  "id": "0x4312D3",
+  "clase": "tabla",
+  "en": "Cure Frz"
+ },
+ {
+  "id": "0x4312DC",
+  "clase": "tabla",
+  "en": "Restore Pp"
+ },
+ {
+  "id": "0x4312E7",
+  "clase": "tabla",
+  "en": "Cure Confusion"
+ },
+ {
+  "id": "0x4312F6",
+  "clase": "tabla",
+  "en": "Cure Status"
+ },
+ {
+  "id": "0x431302",
+  "clase": "tabla",
+  "en": "Confuse Spicy"
+ },
+ {
+  "id": "0x431310",
+  "clase": "tabla",
+  "en": "Confuse Dry"
+ },
+ {
+  "id": "0x43131C",
+  "clase": "tabla",
+  "en": "Confuse Sweet"
+ },
+ {
+  "id": "0x43132A",
+  "clase": "tabla",
+  "en": "Confuse Bitter"
+ },
+ {
+  "id": "0x431339",
+  "clase": "tabla",
+  "en": "Confuse Sour"
+ },
+ {
+  "id": "0x431346",
+  "clase": "tabla",
+  "en": "Attack Up"
+ },
+ {
+  "id": "0x431350",
+  "clase": "tabla",
+  "en": "Defense Up"
+ },
+ {
+  "id": "0x43135B",
+  "clase": "tabla",
+  "en": "Speed Up"
+ },
+ {
+  "id": "0x431364",
+  "clase": "tabla",
+  "en": "Sp Attack Up"
+ },
+ {
+  "id": "0x431371",
+  "clase": "tabla",
+  "en": "Sp Defense Up"
+ },
+ {
+  "id": "0x43137F",
+  "clase": "tabla",
+  "en": "Critical Up"
+ },
+ {
+  "id": "0x43138B",
+  "clase": "tabla",
+  "en": "Random Stat Up"
+ },
+ {
+  "id": "0x43139A",
+  "clase": "tabla",
+  "en": "Evasion Up"
+ },
+ {
+  "id": "0x4313A5",
+  "clase": "tabla",
+  "en": "Restore Stats"
+ },
+ {
+  "id": "0x4313B3",
+  "clase": "tabla",
+  "en": "Macho Brace"
+ },
+ {
+  "id": "0x4313BF",
+  "clase": "tabla",
+  "en": "Exp Share"
+ },
+ {
+  "id": "0x4313C9",
+  "clase": "tabla",
+  "en": "Quick Claw"
+ },
+ {
+  "id": "0x4313D4",
+  "clase": "tabla",
+  "en": "Friendship Up"
+ },
+ {
+  "id": "0x4313E2",
+  "clase": "tabla",
+  "en": "Mental Herb"
+ },
+ {
+  "id": "0x4313EE",
+  "clase": "tabla",
+  "en": "Choice Band"
+ },
+ {
+  "id": "0x4313FA",
+  "clase": "tabla",
+  "en": "Flinch"
+ },
+ {
+  "id": "0x431401",
+  "clase": "tabla",
+  "en": "Bug Power"
+ },
+ {
+  "id": "0x43140B",
+  "clase": "tabla",
+  "en": "Double Prize"
+ },
+ {
+  "id": "0x431418",
+  "clase": "tabla",
+  "en": "Repel"
+ },
+ {
+  "id": "0x43141E",
+  "clase": "tabla",
+  "en": "Soul Dew"
+ },
+ {
+  "id": "0x431427",
+  "clase": "tabla",
+  "en": "Deep Sea Tooth"
+ },
+ {
+  "id": "0x431436",
+  "clase": "tabla",
+  "en": "Deep Sea Scale"
+ },
+ {
+  "id": "0x431445",
+  "clase": "tabla",
+  "en": "Can Always Run"
+ },
+ {
+  "id": "0x431454",
+  "clase": "tabla",
+  "en": "Prevent Evolve"
+ },
+ {
+  "id": "0x431463",
+  "clase": "tabla",
+  "en": "Focus Band"
+ },
+ {
+  "id": "0x43146E",
+  "clase": "tabla",
+  "en": "Lucky Egg"
+ },
+ {
+  "id": "0x431478",
+  "clase": "tabla",
+  "en": "Scope Lens"
+ },
+ {
+  "id": "0x431483",
+  "clase": "tabla",
+  "en": "Steel Power"
+ },
+ {
+  "id": "0x43148F",
+  "clase": "tabla",
+  "en": "Leftovers"
+ },
+ {
+  "id": "0x431499",
+  "clase": "tabla",
+  "en": "Dragon Scale"
+ },
+ {
+  "id": "0x4314A6",
+  "clase": "tabla",
+  "en": "Light Ball"
+ },
+ {
+  "id": "0x4314B1",
+  "clase": "tabla",
+  "en": "Ground Power"
+ },
+ {
+  "id": "0x4314BE",
+  "clase": "tabla",
+  "en": "Rock Power"
+ },
+ {
+  "id": "0x4314C9",
+  "clase": "tabla",
+  "en": "Grass Power"
+ },
+ {
+  "id": "0x4314D5",
+  "clase": "tabla",
+  "en": "Dark Power"
+ },
+ {
+  "id": "0x4314E0",
+  "clase": "tabla",
+  "en": "Fighting Power"
+ },
+ {
+  "id": "0x4314EF",
+  "clase": "tabla",
+  "en": "Electric Power"
+ },
+ {
+  "id": "0x4314FE",
+  "clase": "tabla",
+  "en": "Water Power"
+ },
+ {
+  "id": "0x43150A",
+  "clase": "tabla",
+  "en": "Flying Power"
+ },
+ {
+  "id": "0x431517",
+  "clase": "tabla",
+  "en": "Poison Power"
+ },
+ {
+  "id": "0x431524",
+  "clase": "tabla",
+  "en": "Ice Power"
+ },
+ {
+  "id": "0x43152E",
+  "clase": "tabla",
+  "en": "Ghost Power"
+ },
+ {
+  "id": "0x43153A",
+  "clase": "tabla",
+  "en": "Psychic Power"
+ },
+ {
+  "id": "0x431548",
+  "clase": "tabla",
+  "en": "Fire Power"
+ },
+ {
+  "id": "0x431553",
+  "clase": "tabla",
+  "en": "Dragon Power"
+ },
+ {
+  "id": "0x431560",
+  "clase": "tabla",
+  "en": "Normal Power"
+ },
+ {
+  "id": "0x43156D",
+  "clase": "tabla",
+  "en": "Upgrade"
+ },
+ {
+  "id": "0x431575",
+  "clase": "tabla",
+  "en": "Shell Bell"
+ },
+ {
+  "id": "0x431580",
+  "clase": "tabla",
+  "en": "Lucky Punch"
+ },
+ {
+  "id": "0x43158C",
+  "clase": "tabla",
+  "en": "Metal Powder"
+ },
+ {
+  "id": "0x431599",
+  "clase": "tabla",
+  "en": "Thick Club"
+ },
+ {
+  "id": "0x4315A4",
+  "clase": "tabla",
+  "en": "Leek"
+ },
+ {
+  "id": "0x4315A9",
+  "clase": "tabla",
+  "en": "Choice Scarf"
+ },
+ {
+  "id": "0x4315B6",
+  "clase": "tabla",
+  "en": "Choice Specs"
+ },
+ {
+  "id": "0x4315C3",
+  "clase": "tabla",
+  "en": "Damp Rock"
+ },
+ {
+  "id": "0x4315CD",
+  "clase": "tabla",
+  "en": "Grip Claw"
+ },
+ {
+  "id": "0x4315D7",
+  "clase": "tabla",
+  "en": "Heat Rock"
+ },
+ {
+  "id": "0x4315E1",
+  "clase": "tabla",
+  "en": "Icy Rock"
+ },
+ {
+  "id": "0x4315EA",
+  "clase": "tabla",
+  "en": "Light Clay"
+ },
+ {
+  "id": "0x4315F5",
+  "clase": "tabla",
+  "en": "Smooth Rock"
+ },
+ {
+  "id": "0x431601",
+  "clase": "tabla",
+  "en": "Power Herb"
+ },
+ {
+  "id": "0x43160C",
+  "clase": "tabla",
+  "en": "Big Root"
+ },
+ {
+  "id": "0x431615",
+  "clase": "tabla",
+  "en": "Expert Belt"
+ },
+ {
+  "id": "0x431621",
+  "clase": "tabla",
+  "en": "Life Orb"
+ },
+ {
+  "id": "0x43162A",
+  "clase": "tabla",
+  "en": "Metronome"
+ },
+ {
+  "id": "0x431634",
+  "clase": "tabla",
+  "en": "Muscle Band"
+ },
+ {
+  "id": "0x431640",
+  "clase": "tabla",
+  "en": "Wide Lens"
+ },
+ {
+  "id": "0x43164A",
+  "clase": "tabla",
+  "en": "Wise Glasses"
+ },
+ {
+  "id": "0x431657",
+  "clase": "tabla",
+  "en": "Zoom Lens"
+ },
+ {
+  "id": "0x431661",
+  "clase": "tabla",
+  "en": "Lagging Tail"
+ },
+ {
+  "id": "0x43166E",
+  "clase": "tabla",
+  "en": "Focus Sash"
+ },
+ {
+  "id": "0x431679",
+  "clase": "tabla",
+  "en": "Flame Orb"
+ },
+ {
+  "id": "0x431683",
+  "clase": "tabla",
+  "en": "Toxic Orb"
+ },
+ {
+  "id": "0x43168D",
+  "clase": "tabla",
+  "en": "Sticky Barb"
+ },
+ {
+  "id": "0x431699",
+  "clase": "tabla",
+  "en": "Iron Ball"
+ },
+ {
+  "id": "0x4316A3",
+  "clase": "tabla",
+  "en": "Black Sludge"
+ },
+ {
+  "id": "0x4316B0",
+  "clase": "tabla",
+  "en": "Destiny Knot"
+ },
+ {
+  "id": "0x4316BD",
+  "clase": "tabla",
+  "en": "Shed Shell"
+ },
+ {
+  "id": "0x4316C8",
+  "clase": "tabla",
+  "en": "Quick Powder"
+ },
+ {
+  "id": "0x4316D5",
+  "clase": "tabla",
+  "en": "Adamant Orb"
+ },
+ {
+  "id": "0x4316E1",
+  "clase": "tabla",
+  "en": "Lustrous Orb"
+ },
+ {
+  "id": "0x4316EE",
+  "clase": "tabla",
+  "en": "Griseous Orb"
+ },
+ {
+  "id": "0x4316FB",
+  "clase": "tabla",
+  "en": "Enigma Berry"
+ },
+ {
+  "id": "0x431708",
+  "clase": "tabla",
+  "en": "Resist Berry"
+ },
+ {
+  "id": "0x431715",
+  "clase": "tabla",
+  "en": "Power Item"
+ },
+ {
+  "id": "0x431720",
+  "clase": "tabla",
+  "en": "Restore Pct Hp"
+ },
+ {
+  "id": "0x43172F",
+  "clase": "tabla",
+  "en": "Micle Berry"
+ },
+ {
+  "id": "0x43173B",
+  "clase": "tabla",
+  "en": "Custap Berry"
+ },
+ {
+  "id": "0x431748",
+  "clase": "tabla",
+  "en": "Jaboca Berry"
+ },
+ {
+  "id": "0x431755",
+  "clase": "tabla",
+  "en": "Rowap Berry"
+ },
+ {
+  "id": "0x431761",
+  "clase": "tabla",
+  "en": "Kee Berry"
+ },
+ {
+  "id": "0x43176B",
+  "clase": "tabla",
+  "en": "Maranga Berry"
+ },
+ {
+  "id": "0x431779",
+  "clase": "tabla",
+  "en": "Float Stone"
+ },
+ {
+  "id": "0x431785",
+  "clase": "tabla",
+  "en": "Eviolite"
+ },
+ {
+  "id": "0x43178E",
+  "clase": "tabla",
+  "en": "Assault Vest"
+ },
+ {
+  "id": "0x43179B",
+  "clase": "tabla",
+  "en": "Drive"
+ },
+ {
+  "id": "0x4317A1",
+  "clase": "tabla",
+  "en": "Gems"
+ },
+ {
+  "id": "0x4317A6",
+  "clase": "tabla",
+  "en": "Rocky Helmet"
+ },
+ {
+  "id": "0x4317B3",
+  "clase": "tabla",
+  "en": "Air Balloon"
+ },
+ {
+  "id": "0x4317BF",
+  "clase": "tabla",
+  "en": "Red Card"
+ },
+ {
+  "id": "0x4317C8",
+  "clase": "tabla",
+  "en": "Ring Target"
+ },
+ {
+  "id": "0x4317D4",
+  "clase": "tabla",
+  "en": "Binding Band"
+ },
+ {
+  "id": "0x4317E1",
+  "clase": "tabla",
+  "en": "Eject Button"
+ },
+ {
+  "id": "0x4317EE",
+  "clase": "tabla",
+  "en": "Absorb Bulb"
+ },
+ {
+  "id": "0x4317FA",
+  "clase": "tabla",
+  "en": "Cell Battery"
+ },
+ {
+  "id": "0x431807",
+  "clase": "suelto",
+  "en": "Fairy Power"
+ },
+ {
+  "id": "0x431813",
+  "clase": "suelto",
+  "en": "Mega Stone"
+ },
+ {
+  "id": "0x43181E",
+  "clase": "suelto",
+  "en": "Safety Goggles"
+ },
+ {
+  "id": "0x43182D",
+  "clase": "suelto",
+  "en": "Luminous Moss"
+ },
+ {
+  "id": "0x43183B",
+  "clase": "suelto",
+  "en": "Snowball"
+ },
+ {
+  "id": "0x431844",
+  "clase": "suelto",
+  "en": "Weakness Policy"
+ },
+ {
+  "id": "0x431854",
+  "clase": "suelto",
+  "en": "Primal Orb"
+ },
+ {
+  "id": "0x43185F",
+  "clase": "suelto",
+  "en": "Protective Pads"
+ },
+ {
+  "id": "0x43186F",
+  "clase": "suelto",
+  "en": "Terrain Extender"
+ },
+ {
+  "id": "0x431880",
+  "clase": "suelto",
+  "en": "Seeds"
+ },
+ {
+  "id": "0x431886",
+  "clase": "suelto",
+  "en": "Adrenaline Orb"
+ },
+ {
+  "id": "0x431895",
+  "clase": "suelto",
+  "en": "Memory"
+ },
+ {
+  "id": "0x43189C",
+  "clase": "suelto",
+  "en": "Z-Crystal"
+ },
+ {
+  "id": "0x4318A6",
+  "clase": "tabla",
+  "en": "Plate"
+ },
+ {
+  "id": "0x4318AC",
+  "clase": "suelto",
+  "en": "Utility Umbrella"
+ },
+ {
+  "id": "0x4318BD",
+  "clase": "suelto",
+  "en": "Eject Pack"
+ },
+ {
+  "id": "0x4318C8",
+  "clase": "suelto",
+  "en": "Room Service"
+ },
+ {
+  "id": "0x4318D5",
+  "clase": "suelto",
+  "en": "Blunder Policy"
+ },
+ {
+  "id": "0x4318E4",
+  "clase": "suelto",
+  "en": "Heavy Duty Boots"
+ },
+ {
+  "id": "0x4318F5",
+  "clase": "suelto",
+  "en": "Throat Spray"
+ },
+ {
+  "id": "0x47B067",
+  "clase": "suelto",
+  "en": "EVO TYPE 0"
+ },
+ {
+  "id": "0x49152C",
+  "clase": "suelto",
+  "en": "Choose a CAPTURE."
+ },
+ {
+  "id": "0x49153E",
+  "clase": "suelto",
+  "en": "SUMMARY",
+  "sugerencia": "DATOS"
+ },
+ {
+  "id": "0x491567",
+  "clase": "suelto",
+  "en": "SUMMARY",
+  "sugerencia": "DATOS"
+ },
+ {
+  "id": "0x4915C8",
+  "clase": "tabla",
+  "en": "That’s your only\\nCAPTURE for battle."
+ },
+ {
+  "id": "0x491619",
+  "clase": "tabla",
+  "en": "Your friend wants\\nto trade CAPTURES."
+ },
+ {
+  "id": "0x49D2C0",
+  "clase": "suelto",
+  "en": "MISTER",
+  "sugerencia": "SEÑOR"
+ },
+ {
+  "id": "0x49D2C7",
+  "clase": "suelto",
+  "en": "LADDIE",
+  "sugerencia": "CHICO"
+ },
+ {
+  "id": "0x49D2CE",
+  "clase": "suelto",
+  "en": "LASSIE",
+  "sugerencia": "CHICA"
+ },
+ {
+  "id": "0x49D3F5",
+  "clase": "dialogo",
+  "en": "’s {PO}{KE}{BL}{OC}{K} CASE is full.\\p",
+  "sugerencia": "El TUBO de {PO}{KE}{BL}{OC}{K}S de {STR_VAR_1} está lleno.\\p"
+ },
+ {
+  "id": "0x49D433",
+  "clase": "suelto",
+  "en": "Time:",
+  "sugerencia": "BAYA {STR_VAR_1}"
+ },
+ {
+  "id": "0x49D45F",
+  "clase": "suelto",
+  "en": "RANKING",
+  "sugerencia": "VELOC. MÁXIMA"
+ },
+ {
+  "id": "0x49D6D4",
+  "clase": "suelto",
+  "en": "É K ",
+  "sugerencia": "É K "
+ },
+ {
+  "id": "0x71822C",
+  "clase": "suelto",
+  "en": "▶zzz",
+  "sugerencia": "▶zzz"
+ },
+ {
+  "id": "0x7662B4",
+  "clase": "suelto",
+  "en": "È Á Á Á É Á Á Á \\n",
+  "sugerencia": "È Á Á Á É Á Á Á \\n"
+ },
+ {
+  "id": "0x76FBAE",
+  "clase": "tabla",
+  "en": "QUESTS"
+ },
+ {
+  "id": "0x76FBB5",
+  "clase": "suelto",
+  "en": "RESET"
+ },
+ {
+  "id": "0x7C74A9",
+  "clase": "suelto",
+  "en": "Maybe there are ways I can\\nsynergize ABILITIES?"
+ },
+ {
+  "id": "0x7C74D9",
+  "clase": "suelto",
+  "en": "BERRIES are yummy,\\nam I right?"
+ },
+ {
+  "id": "0x7C74F8",
+  "clase": "suelto",
+  "en": "I expected no less."
+ },
+ {
+  "id": "0x7D67A5",
+  "clase": "tabla",
+  "en": "This is a newly discovered Pokémon.\\nIt is currently under investigation.\\nNo detailed information is available\\nat this time."
+ },
+ {
+  "id": "0x7D6821",
+  "clase": "tabla",
+  "en": "An invasive, hostile weed. It takes\\nrefuge in manmade objects such as pipes\\nand pots. Its sharp teeth can cut even\\nthe toughest shoes and overalls."
+ },
+ {
+  "id": "0x7D68B5",
+  "clase": "tabla",
+  "en": "A giant plant that has just hatched\\nfrom an egg-like cocoon. It reverts to\\nan infant-like state during the process\\nof mutating from plant to monster."
+ },
+ {
+  "id": "0x7D694B",
+  "clase": "tabla",
+  "en": "A monstrous plant in its final form. It\\ncan use its oversized, wing-like leaves\\nto fly despite its great size. Its body\\nis filled with a mysterious goop."
+ },
+ {
+  "id": "0x7D69E5",
+  "clase": "tabla",
+  "en": "A hot-tempered piece of munition. It’s\\na bit overeager to show off; luckily,\\nits resilient shell allows it to\\nsurvive its own blasts."
+ },
+ {
+  "id": "0x7D6A6B",
+  "clase": "tabla",
+  "en": "An uncanny, toy-like automaton. It can\\nthrow large rocks over 1,000 yards. It\\nrelies on kind passersby to rewind the\\nlarge handle on its back."
+ },
+ {
+  "id": "0x7D6AFA",
+  "clase": "tabla",
+  "en": "A BOB-OMB tribe leader. Its aged shell\\nis susceptible to cracking from hard\\nimpacts and falls; nevertheless, it\\nseeks out mountaintops as its home."
+ },
+ {
+  "id": "0x7D6B8E",
+  "clase": "tabla",
+  "en": "A small squid native to coastal waters.\\nIt swims around in strange patterns to\\nevade predators. It tends to avoid prey\\nthat hide on the sea floor."
+ },
+ {
+  "id": "0x7D6C21",
+  "clase": "tabla",
+  "en": "A bloated squid that has drawn in water\\nin order to survive on land and appear\\nmore threatening. It is prone to dry out\\nand shrivel up in arid regions."
+ },
+ {
+  "id": "0x7D6CB9",
+  "clase": "tabla",
+  "en": "A giant squid that lives on land and\\nattacks prey using a foul-smelling goop.\\nIt is the subject of stories told by\\nsailors and residents of fishing towns."
+ },
+ {
+  "id": "0x7D6D54",
+  "clase": "tabla",
+  "en": "An angry, yet powerless, mushroom. Its\\nreputation as a weakling is earned.\\nIt is said to be a traitor, abandoning\\nunwary trainers during battle."
+ },
+ {
+  "id": "0x7D6DE5",
+  "clase": "tabla",
+  "en": "A stack of GOOMBAs. They join forces \\nlike this to impress mates, but not \\nwithout fighting over which one gets \\nto be on top and take the credit."
+ },
+ {
+  "id": "0x7D6E78",
+  "clase": "tabla",
+  "en": "An oversized insect. It is a tireless\\nworker often used to transport goods.\\nIts shoes act like suction cups, and it\\ncan walk along walls and ceilings."
+ },
+ {
+  "id": "0x7D6F0F",
+  "clase": "tabla",
+  "en": "An Ant CAPTURE wearing a helmet. The\\nhelmet indicates a leadership role. It\\ncommands respect, but onlookers are too\\ndistracted by its big adorable eyes."
+ },
+ {
+  "id": "0x7D6FA8",
+  "clase": "tabla",
+  "en": "A big-lipped fish. Its wing-like fins\\nallow it to leap out of the water to\\nattack flying (or jumping) prey. It\\nfrequents the water under bridges."
+ },
+ {
+  "id": "0x7D703A",
+  "clase": "tabla",
+  "en": "A bigger-lipped fish. Its appetite is\\nunmatched. It prowls shallow rivers and\\nswallows its prey whole. It is the\\nsubject of rumors and ghost stories."
+ },
+ {
+  "id": "0x7D70D0",
+  "clase": "tabla",
+  "en": "A biggest-lipped fish. Its spines\\nsecrete a deadly toxin that dissolves\\nin water and poisons swamp rivers. It\\npursues prey by leaping above water."
+ },
+ {
+  "id": "0x7D7163",
+  "clase": "tabla",
+  "en": "A living fireball. It lives in volcanos\\nand preys on adventurous tourists. They\\nare rumored to be the lost souls of\\ntravelers who slip and fall into lava."
+ },
+ {
+  "id": "0x7D71FE",
+  "clase": "tabla",
+  "en": "A dragon made of magma. It lives deep\\ninside volcanic caverns. It is very\\nterritorial, greeting intruders with a\\ngiant, invincible bite attack."
+ },
+ {
+  "id": "0x7D728E",
+  "clase": "tabla",
+  "en": "A quaint round creature. It has a\\nstrong sense of routine. Its distinct,\\nbumbling sounds inspire folk music and\\nhelp locals fall asleep at night."
+ },
+ {
+  "id": "0x7D7320",
+  "clase": "tabla",
+  "en": "Three Biddybuds with wings. They march\\nin military-like formations and never\\nbreak away, even in the face of danger.\\nThey can be found in various colors."
+ },
+ {
+  "id": "0x7D73BA",
+  "clase": "tabla",
+  "en": "Just a little guy with a mask. It has a\\nreputation as a troublemaker. Worryingly,\\nnobody has seen underneath its mask and\\nreturned to tell the tale..."
+ },
+ {
+  "id": "0x7D7451",
+  "clase": "tabla",
+  "en": "A Shy Guy with a different mask. It spits\\nprojectiles out of its mouth-like\\nprotrusion. The color of its robe shows\\nits mastery over aiming and shooting."
+ },
+ {
+  "id": "0x7D74EB",
+  "clase": "tabla",
+  "en": "A pest that only gets more annoying with\\nmore of it. Very erratic in nature. Toads\\nare advised to keep bug spray and a\\ngiant boot on them in the summer."
+ },
+ {
+  "id": "0x7D7584",
+  "clase": "tabla",
+  "en": "A carefree fire spirit. It lives in\\ncaverns and travels in groups. It must\\nbe careful not to get snuffed out by\\nstrong gusts or powerful shockwaves."
+ },
+ {
+  "id": "0x7D7619",
+  "clase": "tabla",
+  "en": "A playful burrowing animal with a\\ndeposition to throw rocks at anyone they\\nlike. It is equally as dangerous as it\\nis adorable. DO NOT KEEP AS A PET!"
+ },
+ {
+  "id": "0x7D76AE",
+  "clase": "tabla",
+  "en": "A cooler, tougher, and fatter Monty\\nMole. Despite its poor eyesight, it\\nstill decided to wear shades because\\nit gets too bright underground."
+ },
+ {
+  "id": "0x7D773B",
+  "clase": "tabla",
+  "en": "A mole that spent way too much time in\\nhibernation. It’s body has grown to the size\\nof a small planet, and its stomach contents\\nconsist mainly of dirt and rock."
+ },
+ {
+  "id": "0x7D77DC",
+  "clase": "tabla",
+  "en": "A living sidewalk tile from the streets\\nof a bustling city. After years of\\nbeing stepped on, it wanders and lives\\noff of pity donations from passersby."
+ },
+ {
+  "id": "0x7D7874",
+  "clase": "tabla",
+  "en": "A spiked slab of concrete with the\\nability to hover in midair. In medieval\\ntimes, it guarded the entrances to\\ncastles occupied by powerful tyrants."
+ },
+ {
+  "id": "0x7D7908",
+  "clase": "tabla",
+  "en": "A sentient slab of pavement. It is\\nstubborn and refuses to forget grudges.\\nIts social dominance is determined by\\nthe number of cracks on its back."
+ },
+ {
+  "id": "0x7D799B",
+  "clase": "tabla",
+  "en": "A long-tongued spirit. It inhabits\\nlong-abandoned homes and corner stores.\\nIt vanishes when looked at; seeing one\\nis considered something to brag about."
+ },
+ {
+  "id": "0x7D7A34",
+  "clase": "tabla",
+  "en": "A giant, haunted balloon. It is filled\\nwith an unnatural, lighter-than-air\\ngas. It cherishes each of its patches,\\nas each was gifted by a different Boo."
+ },
+ {
+  "id": "0x7D7ACD",
+  "clase": "tabla",
+  "en": "The ghost of a resentful monarch. Its\\npower and ambition from its living days\\npersist post-death. Instead of haunts,\\nit occupies mansions and hotels."
+ },
+ {
+  "id": "0x7D7B63",
+  "clase": "tabla",
+  "en": "A juvenile dinosaur. It is eager to\\nshow off its signature fire breath. It\\nis said to be the cause of the vast\\nmajority of forest fires."
+ },
+ {
+  "id": "0x7D7BEC",
+  "clase": "tabla",
+  "en": "A hulking, herbivorous dinosaur. When\\nit reaches maturity, it learns to give\\nup its fire breath; this is seen as a\\nrite of passage."
+ },
+ {
+  "id": "0x7D7C70",
+  "clase": "tabla",
+  "en": "A flightless dragon. In light of its\\nuseless wings, it adopts a charging\\nattack. When provoked, it compresses\\nits body as a defense mechanism."
+ },
+ {
+  "id": "0x7D7CFF",
+  "clase": "tabla",
+  "en": "An infantile dinosaur with a bottomless\\nstomach. It is a popular choice of pet\\nthat doubles as a garbage disposal. Its\\ngrowth is accelerated by eating fruits."
+ },
+ {
+  "id": "0x7D7D9E",
+  "clase": "tabla",
+  "en": "A tamed dinosaur. It shows extreme\\nloyalty, willing to self-sacrifice by\\nthrowing its rider away from harm. It’s\\nunclear whether its saddle is natural."
+ },
+ {
+  "id": "0x7D7E36",
+  "clase": "tabla",
+  "en": "A gigantic mutated YOSHI that failed to\\nevolve with a shell. It struggles to\\ncontrol its urges to eat other YOSHIs.\\nIt is somewhat bumbling and unfocused."
+ },
+ {
+  "id": "0x7D7ED1",
+  "clase": "tabla",
+  "en": "A YOSHI that can spit fire. When newly\\nevolved, it sets its trainer on fire\\nuntil it learns to control its new\\npowers. It craves Tostarenan cuisine."
+ },
+ {
+  "id": "0x7D7F66",
+  "clase": "tabla",
+  "en": "A YOSHI that has grown wings. It can\\nfly for hours on a full stomach. It is\\nrumored that its wings can detach and\\nwander off, hiding in obscure boxes."
+ },
+ {
+  "id": "0x7D7FFD",
+  "clase": "tabla",
+  "en": "A YOSHI that can stomp the ground with\\ngreat force. Its weight changes based\\non its mood. In times of great stress,\\nit can weigh as much as a redwood tree."
+ },
+ {
+  "id": "0x7D8099",
+  "clase": "tabla",
+  "en": "An egg-spitting dinosaur. It is known\\nto collect jewelry from the opponents\\nit bests in battle. It can produce both\\neggs and fireballs from its snout."
+ },
+ {
+  "id": "0x7D8130",
+  "clase": "tabla",
+  "en": "A curious flower known for humming an\\nunknown tune. Its songs can put the\\nlistener to sleep. It is prone to\\nflee a battle when provoked."
+ },
+ {
+  "id": "0x7D81B9",
+  "clase": "tabla",
+  "en": "A close relative of the Crazee Dayzee.\\nOften confused for a shiny, its strength\\nmatches its elusiveness. Somehow, a\\nCrazee Dayzee can evolve into this..."
+ },
+ {
+  "id": "0x7D8253",
+  "clase": "tabla",
+  "en": "A rotund bat. It favors damp caverns.\\nIt flies in elaborate patterns and\\nleaves behind delicate air currents\\nthat resemble dotted lines."
+ },
+ {
+  "id": "0x7D82DC",
+  "clase": "tabla",
+  "en": "A noisy bat. Its eyes are damaged from\\nprolonged exposure to light, so it\\nfavors dark caves. It produces a loud\\nnoise with its powerful wing flaps."
+ },
+ {
+  "id": "0x7D8370",
+  "clase": "tabla",
+  "en": "A swarthy-looking rock creature. It\\nresists heat with its rock-hard skin,\\nallowing it to thrive in deserts. It is\\nrumored to ambush travelers."
+ },
+ {
+  "id": "0x7D83FF",
+  "clase": "tabla",
+  "en": "A Bald Cleft with spikes. For a while,\\nonly two members of this species had\\never been encountered; they used their\\nhard iron coating to fight for sport."
+ },
+ {
+  "id": "0x7D8498",
+  "clase": "tabla",
+  "en": "A spiked monster made of rock. It\\nlevitates by unknown means. It can\\nwithstand attacks from all angles, as\\nit lacks a true underside."
+ },
+ {
+  "id": "0x7D851E",
+  "clase": "tabla",
+  "en": "A living bullet. It is simple-minded,\\nand it rarely changes its ways. It does\\nnot usually reproduce; instead, new\\nones are born from a Bill Blaster."
+ },
+ {
+  "id": "0x7D85B3",
+  "clase": "tabla",
+  "en": "An unreasonably large bullet. It\\nleverages its size by charging at prey\\nand leaving them no escape route. It is\\nsaid to terrorize wandering children."
+ },
+ {
+  "id": "0x7D8649",
+  "clase": "tabla",
+  "en": "A sneaky creature which can mimic the\\nbody and voice of others. Due to its\\nimperfect technique, its efforts as an\\nimpostor often raise suspicion."
+ },
+ {
+  "id": "0x7D86DB",
+  "clase": "tabla",
+  "en": "A haunted punching bag. It emits an odd\\nhissing noise when it strikes. It holds\\na grudge against mechanical things and\\nis prone to violent outbursts."
+ },
+ {
+  "id": "0x7D8771",
+  "clase": "tabla",
+  "en": "An avid sports fan that knows which\\nfootball is best. It uses its head more\\nthan many may think, but the concussions\\nleave its mind to be more desirable."
+ },
+ {
+  "id": "0x7D880B",
+  "clase": "tabla",
+  "en": "Just a silly little guy. People say if\\nyou throw it off a cliff enough times,\\nit may learn to fly. People are dumb,\\nbecause penguins can’t fly."
+ },
+ {
+  "id": "0x7D88BF",
+  "clase": "tabla",
+  "en": "A secluded turtle that lives in caves\\nand sewers. Its hard carapace gives it\\nfire resistance. Its sticky feet allow\\nit to take refuge on ceilings."
+ },
+ {
+  "id": "0x7D8952",
+  "clase": "tabla",
+  "en": "A turtle with a single large spike on\\nits shell. The spike’s length indicates\\nits status. It crawls on ceilings to\\nambush prey with a drop attack."
+ },
+ {
+  "id": "0x7D89E5",
+  "clase": "tabla",
+  "en": "A compact turtle with a spiked shell.\\nIts slow speed makes it easy to manage,\\nunless your preferred method of attack\\nis a stomp to the head."
+ },
+ {
+  "id": "0x7D8A72",
+  "clase": "tabla",
+  "en": "A turtle riding a cloud. It throws\\nSpiny Eggs to attack, which eventually\\nhatch and turn into Spinies; in large\\nnumbers, they quickly overwhelm foes."
+ },
+ {
+  "id": "0x7D8B08",
+  "clase": "tabla",
+  "en": "A hardworking yet oblivious turtle. It\\nthrows heavy, spiked projectiles at\\nperceived threats. Its stomach is said\\nto contain unlimited ammunition."
+ },
+ {
+  "id": "0x7D8B9B",
+  "clase": "tabla",
+  "en": "An elite-ranking Spike that is hired to\\nguard castles. It is often found napping\\non the job. Its white belly is an\\nindicator of status."
+ },
+ {
+  "id": "0x7D8C23",
+  "clase": "tabla",
+  "en": "A walking cactus. Its body segments are\\nnot vital organs; it sheds them every\\ntwo years. It has a wobbly demeanor and\\nuses a silly face to lure in young prey."
+ },
+ {
+  "id": "0x7D8CC2",
+  "clase": "tabla",
+  "en": "A poisonous, undead-seeming cactus. Its\\nlarge spines secrete a toxic fluid that\\nincapacitates prey. It is rumored to be\\nunwell in the head."
+ },
+ {
+  "id": "0x7D8D4E",
+  "clase": "tabla",
+  "en": "A turtle that is beyond loyal to the\\nking. The bottom of its shell is made\\nof a low-friction material that allows\\nit to slide across the ground."
+ },
+ {
+  "id": "0x7D8DDF",
+  "clase": "tabla",
+  "en": "A flying turtle with angel-like wings.\\nIt is often enlisted as a common foot-\\nsoldier. It follows a marching pattern\\ndetermined by the color of its shell."
+ },
+ {
+  "id": "0x7D8E7A",
+  "clase": "tabla",
+  "en": "An undead turtle skeleton. It seems\\nbrittle, but it can revive itself from\\na pile of bones. It is rumored to house\\na KOOPA TROOPA’s wandering spirit."
+ },
+ {
+  "id": "0x7D8F10",
+  "clase": "tabla",
+  "en": "A large round creature with a beak. It\\nenjoys flinging things (or people) into\\nthe air. Most are timid and will not\\napproach strangers unprovoked."
+ },
+ {
+  "id": "0x7D8FA3",
+  "clase": "tabla",
+  "en": "A larger round creature with a beak. As\\nit reaches maturity, a flower begins to\\ngrow from the top of its head. It seeks\\nout sunny areas for photosynthesis."
+ },
+ {
+  "id": "0x7D903F",
+  "clase": "tabla",
+  "en": "A living wrecking ball. Its loyalty to\\nits trainer is unmatched. Its leash is\\nmade of the strongest magnets known to\\nexist in nature."
+ },
+ {
+  "id": "0x7D90C5",
+  "clase": "tabla",
+  "en": "A bro that can adapt to almost any\\ncombat situation with its knowledge of\\ndifferent projectiles. A group of it is\\ncalled a frat, and is very annoying."
+ },
+ {
+  "id": "0x7D915C",
+  "clase": "tabla",
+  "en": "A living sphere of metal. In groups,\\nthey assert dominance by shoving one\\nanother. It is often hunted for its\\nshell made of rare metals."
+ },
+ {
+  "id": "0x7D91E5",
+  "clase": "tabla",
+  "en": "A living ball of ice. Sometimes it will\\ngrow what appears to be facial hair\\nmade of packed snow. It is rumored to\\nbe shaped like a friend."
+ }
+]

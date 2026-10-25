@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x3D84DC",
+  "clase": "dialogo",
+  "en": "I’m trading POKéMON right now.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D84FC",
+  "clase": "dialogo",
+  "en": "I finally got that POKéMON I\\nwanted in a trade!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D8550",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} checked the\\nTRADING BOARD.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D8570",
+  "clase": "dialogo",
+  "en": "Welcome to the TRADING BOARD.\\pYou may register your POKéMON\\nand offer it up for a trade.\\pWould you like to register one of\\nyour POKéMON?",
+  "es": ""
+ },
+ {
+  "id": "0x3D85FC",
+  "clase": "dialogo",
+  "en": "This TRADING BOARD is used for\\noffering a POKéMON for a trade.\\pAll you need to do is register a\\nPOKéMON for a trade.\\pAnother TRAINER may offer a party\\nPOKéMON in return for the trade.\\pWe hope you will register POKéMON\\nand trade them with many, many\\lother TRAINERS.\\pWould you like to register one of\\nyour POKéMON?",
+  "es": ""
+ },
+ {
+  "id": "0x3D87E0",
+  "clase": "suelto",
+  "en": "Please choose the type of POKéMON\\nthat you would like in the trade.\\n",
+  "es": ""
+ },
+ {
+  "id": "0x3D8828",
+  "clase": "dialogo",
+  "en": "Which of your party POKéMON will\\nyou offer in trade?\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D8860",
+  "clase": "dialogo",
+  "en": "Registration has been canceled.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D8884",
+  "clase": "dialogo",
+  "en": "Registration has been completed.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D88A8",
+  "clase": "dialogo",
+  "en": "The trade has been canceled.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D88C8",
+  "clase": "suelto",
+  "en": "Cancel the registration of your\\nLv. {STR_VAR_2} {STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x3D88F4",
+  "clase": "suelto",
+  "en": "Cancel the registration of your\\nEGG?",
+  "es": ""
+ },
+ {
+  "id": "0x3D891C",
+  "clase": "dialogo",
+  "en": "The registration has been canceled.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D89C0",
+  "clase": "suelto",
+  "en": "Would you like to ask {STR_VAR_1} to\\nmake a trade?",
+  "es": ""
+ },
+ {
+  "id": "0x3D8A48",
+  "clase": "dialogo",
+  "en": "You don’t have a {STR_VAR_2}-type\\nPOKéMON that {STR_VAR_1} wants.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D8A7C",
+  "clase": "dialogo",
+  "en": "You don’t have an EGG that\\n{STR_VAR_1} wants.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D8AA4",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} can’t make a trade for\\nyour POKéMON right now.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D8AD8",
+  "clase": "dialogo",
+  "en": "You can’t make a trade for\\n{STR_VAR_1}’s POKéMON right now.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3D8B34",
+  "clase": "suelto",
+  "en": "EGG TRADE",
+  "es": ""
+ },
+ {
+  "id": "0x3D8B40",
+  "clase": "suelto",
+  "en": "{KEY_0A}CHOOSE  {KEY_00}JOIN  {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x3D8B5C",
+  "clase": "suelto",
+  "en": "Please choose a TRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8B78",
+  "clase": "tabla",
+  "en": "Please choose a TRAINER for\\na SINGLE BATTLE.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8BA8",
+  "clase": "tabla",
+  "en": "Please choose a TRAINER for\\na DOUBLE BATTLE.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8BD8",
+  "clase": "tabla",
+  "en": "Please choose the LEADER\\nfor a MULTI BATTLE.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8C08",
+  "clase": "tabla",
+  "en": "Please choose the TRAINER to\\ntrade with.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8C34",
+  "clase": "tabla",
+  "en": "Please choose the TRAINER who is\\nsharing WONDER CARDS.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8C6C",
+  "clase": "tabla",
+  "en": "Please choose the TRAINER who is\\nsharing WONDER NEWS.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8CA4",
+  "clase": "tabla",
+  "en": "Jump with mini POKéMON!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8CD8",
+  "clase": "tabla",
+  "en": "BERRY CRUSH!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8D00",
+  "clase": "tabla",
+  "en": "DODRIO BERRY-PICKING!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8D30",
+  "clase": "suelto",
+  "en": "BERRY BLENDER!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8D5C",
+  "clase": "suelto",
+  "en": "RECORD CORNER!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8D88",
+  "clase": "suelto",
+  "en": "COOLNESS CONTEST!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8DB4",
+  "clase": "suelto",
+  "en": "BEAUTY CONTEST!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8DE0",
+  "clase": "suelto",
+  "en": "CUTENESS CONTEST!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8E0C",
+  "clase": "suelto",
+  "en": "SMARTNESS CONTEST!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8E3C",
+  "clase": "suelto",
+  "en": "TOUGHNESS CONTEST!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8E6C",
+  "clase": "suelto",
+  "en": "BATTLE TOWER LEVEL 50!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8EA0",
+  "clase": "suelto",
+  "en": "BATTLE TOWER OPEN LEVEL!\\nPlease choose the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8FA0",
+  "clase": "suelto",
+  "en": "Awaiting {STR_VAR_1}’s response…",
+  "es": ""
+ },
+ {
+  "id": "0x3D8FB8",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} has been asked to register\\nyou as a member. Please wait.",
+  "es": ""
+ },
+ {
+  "id": "0x3D8FF4",
+  "clase": "suelto",
+  "en": "Awaiting a response from the\\nWIRELESS COMMUNICATION SYSTEM.",
+  "es": ""
+ },
+ {
+  "id": "0x3D9068",
+  "clase": "suelto",
+  "en": "No CARDS appear to be shared \\nright now.",
+  "es": ""
+ },
+ {
+  "id": "0x3D9094",
+  "clase": "suelto",
+  "en": "No NEWS appears to be shared\\nright now.",
+  "es": ""
+ },
+ {
+  "id": "0x3D90CC",
+  "clase": "suelto",
+  "en": "CHAT",
+  "es": ""
+ },
+ {
+  "id": "0x3D90D4",
+  "clase": "suelto",
+  "en": "GREETINGS",
+  "es": ""
+ },
+ {
+  "id": "0x3D90E0",
+  "clase": "tabla",
+  "en": "EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x3D90E8",
+  "clase": "suelto",
+  "en": "EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x3D90F0",
+  "clase": "suelto",
+  "en": "INFO",
+  "es": ""
+ },
+ {
+  "id": "0x3D90F8",
+  "clase": "suelto",
+  "en": "NAME{CLEAR_TO 3C}WANTED{CLEAR_TO 6E}OFFER{CLEAR_TO C6}LV.",
+  "es": ""
+ },
+ {
+  "id": "0x3D9114",
+  "clase": "tabla",
+  "en": "SINGLE BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x3D9124",
+  "clase": "tabla",
+  "en": "DOUBLE BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x3D9134",
+  "clase": "tabla",
+  "en": "MULTI BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x3D9144",
+  "clase": "tabla",
+  "en": "POKéMON TRADES",
+  "es": ""
+ },
+ {
+  "id": "0x3D9154",
+  "clase": "tabla",
+  "en": "CHAT",
+  "es": ""
+ },
+ {
+  "id": "0x3D915C",
+  "clase": "tabla",
+  "en": "CARDS",
+  "es": ""
+ },
+ {
+  "id": "0x3D9164",
+  "clase": "tabla",
+  "en": "WONDER CARDS",
+  "es": ""
+ },
+ {
+  "id": "0x3D9174",
+  "clase": "tabla",
+  "en": "WONDER NEWS",
+  "es": ""
+ },
+ {
+  "id": "0x3D9180",
+  "clase": "tabla",
+  "en": "POKéMON JUMP",
+  "es": ""
+ },
+ {
+  "id": "0x3D9190",
+  "clase": "tabla",
+  "en": "BERRY CRUSH",
+  "es": ""
+ },
+ {
+  "id": "0x3D919C",
+  "clase": "tabla",
+  "en": "BERRY-PICKING",
+  "es": ""
+ },
+ {
+  "id": "0x3D91AC",
+  "clase": "tabla",
+  "en": "SEARCH",
+  "es": ""
+ },
+ {
+  "id": "0x3D91B4",
+  "clase": "suelto",
+  "en": "BERRY BLENDER",
+  "es": ""
+ },
+ {
+  "id": "0x3D91C4",
+  "clase": "suelto",
+  "en": "RECORD CORNER",
+  "es": ""
+ },
+ {
+  "id": "0x3D91D4",
+  "clase": "tabla",
+  "en": "COOL CONTEST",
+  "es": ""
+ },
+ {
+  "id": "0x3D91E4",
+  "clase": "tabla",
+  "en": "BEAUTY CONTEST",
+  "es": ""
+ },
+ {
+  "id": "0x3D91F4",
+  "clase": "tabla",
+  "en": "CUTE CONTEST",
+  "es": ""
+ },
+ {
+  "id": "0x3D9204",
+  "clase": "tabla",
+  "en": "SMART CONTEST",
+  "es": ""
+ },
+ {
+  "id": "0x3D9214",
+  "clase": "tabla",
+  "en": "TOUGH CONTEST",
+  "es": ""
+ },
+ {
+  "id": "0x3D9224",
+  "clase": "tabla",
+  "en": "BATTLE TOWER LV. 50",
+  "es": ""
+ },
+ {
+  "id": "0x3D9238",
+  "clase": "suelto",
+  "en": "BATTLE TOWER OPEN LEVEL",
+  "es": ""
+ },
+ {
+  "id": "0x3D9250",
+  "clase": "suelto",
+  "en": "It’s a NORMAL CARD.",
+  "es": ""
+ },
+ {
+  "id": "0x3D9264",
+  "clase": "suelto",
+  "en": "It’s a BRONZE CARD!",
+  "es": ""
+ },
+ {
+  "id": "0x3D9278",
+  "clase": "suelto",
+  "en": "It’s a COPPER CARD!",
+  "es": ""
+ },
+ {
+  "id": "0x3D928C",
+  "clase": "suelto",
+  "en": "It’s a SILVER CARD!",
+  "es": ""
+ },
+ {
+  "id": "0x3D92A0",
+  "clase": "suelto",
+  "en": "It’s a GOLD CARD!",
+  "es": ""
+ },
+ {
+  "id": "0x3D9308",
+  "clase": "dialogo",
+  "en": "BATTLES: WINS: {DYN_00}  LOSSES: {DYN_02}\\nTRADES: {DYN_03}\\p“{DYN_04} {DYN_05}\\n{DYN_06} {DYN_07}”\\p",
+  "es": ""
+ },
+ {
+  "id": "0x3E1580",
+  "clase": "suelto",
+  "en": "ABCDEFG",
+  "es": ""
+ },
+ {
+  "id": "0x3E4C18",
+  "clase": "suelto",
+  "en": "F Ñ \\n",
+  "es": ""
+ },
+ {
+  "id": "0x3E4C88",
+  "clase": "suelto",
+  "en": "Ñ Ñ \\n",
+  "es": ""
+ },
+ {
+  "id": "0x3E945C",
+  "clase": "suelto",
+  "en": "Á Á  Ñ  ",
+  "es": ""
+ },
+ {
+  "id": "0x4022B4",
+  "clase": "suelto",
+  "en": "À ó   Ñ ",
+  "es": ""
+ },
+ {
+  "id": "0x4022E0",
+  "clase": "suelto",
+  "en": "À Ñ   Ñ ",
+  "es": ""
+ },
+ {
+  "id": "0x402540",
+  "clase": "suelto",
+  "en": "À Ñ   Ñ ",
+  "es": ""
+ },
+ {
+  "id": "0x40259C",
+  "clase": "suelto",
+  "en": "À Ñ   Ñ ",
+  "es": ""
+ },
+ {
+  "id": "0x402618",
+  "clase": "suelto",
+  "en": "À Ñ   Ñ ",
+  "es": ""
+ },
+ {
+  "id": "0x40F734",
+  "clase": "tabla",
+  "en": "Jerry",
+  "es": ""
+ },
+ {
+  "id": "0x40F75C",
+  "clase": "tabla",
+  "en": "Blooey",
+  "es": ""
+ },
+ {
+  "id": "0x40F784",
+  "clase": "tabla",
+  "en": "Bitey",
+  "es": ""
+ },
+ {
+  "id": "0x411338",
+  "clase": "suelto",
+  "en": "KAMEK",
+  "es": ""
+ },
+ {
+  "id": "0x412390",
+  "clase": "tabla",
+  "en": "Chuckstack",
+  "es": ""
+ },
+ {
+  "id": "0x41239B",
+  "clase": "tabla",
+  "en": "Private",
+  "es": ""
+ },
+ {
+  "id": "0x4123A3",
+  "clase": "tabla",
+  "en": "Sgt.Pickle",
+  "es": ""
+ },
+ {
+  "id": "0x412430",
+  "clase": "tabla",
+  "en": "Bubbles",
+  "es": ""
+ },
+ {
+  "id": "0x4124B8",
+  "clase": "tabla",
+  "en": "BeanBuddie",
+  "es": ""
+ },
+ {
+  "id": "0x412664",
+  "clase": "tabla",
+  "en": "Chuck",
+  "es": ""
+ },
+ {
+  "id": "0x412BA4",
+  "clase": "suelto",
+  "en": "Cheepers",
+  "es": ""
+ },
+ {
+  "id": "0x412C90",
+  "clase": "tabla",
+  "en": "BeanyBuddy",
+  "es": ""
+ },
+ {
+  "id": "0x413AC4",
+  "clase": "tabla",
+  "en": "Stu’in",
+  "es": ""
+ },
+ {
+  "id": "0x413B6C",
+  "clase": "tabla",
+  "en": "Yoshiceros",
+  "es": ""
+ },
+ {
+  "id": "0x414C40",
+  "clase": "tabla",
+  "en": "Choropu",
+  "es": ""
+ },
+ {
+  "id": "0x414C48",
+  "clase": "tabla",
+  "en": "SuperPYORO",
+  "es": ""
+ },
+ {
+  "id": "0x414C53",
+  "clase": "tabla",
+  "en": "Unbaba",
+  "es": ""
+ },
+ {
+  "id": "0x414C5A",
+  "clase": "tabla",
+  "en": "Mr. Fish",
+  "es": ""
+ },
+ {
+  "id": "0x414C63",
+  "clase": "tabla",
+  "en": "RoyalScare",
+  "es": ""
+ },
+ {
+  "id": "0x414D30",
+  "clase": "tabla",
+  "en": "Hayzee",
+  "es": ""
+ },
+ {
+  "id": "0x415098",
+  "clase": "suelto",
+  "en": "Buddy",
+  "es": ""
+ },
+ {
+  "id": "0x415540",
+  "clase": "suelto",
+  "en": "Ç{NAME_END} {NAME_END}Gru",
+  "es": ""
+ },
+ {
+  "id": "0x415546",
+  "clase": "suelto",
+  "en": "Gru",
+  "es": ""
+ },
+ {
+  "id": "0x417074",
+  "clase": "suelto",
+  "en": "F. OTTO",
+  "es": ""
+ },
+ {
+  "id": "0x41739C",
+  "clase": "suelto",
+  "en": "CAP TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x418883",
+  "clase": "suelto",
+  "en": "RED",
+  "es": ""
+ },
+ {
+  "id": "0x418D7F",
+  "clase": "suelto",
+  "en": "CPT. TOAD",
+  "es": ""
+ },
+ {
+  "id": "0x420005",
+  "clase": "suelto",
+  "en": "Jolteon",
+  "es": ""
+ },
+ {
+  "id": "0x42001B",
+  "clase": "suelto",
+  "en": "Porygon",
+  "es": ""
+ },
+ {
+  "id": "0x420025",
+  "clase": "dialogo",
+  "en": " Omanyte",
+  "es": ""
+ },
+ {
+  "id": "0x420026",
+  "clase": "suelto",
+  "en": "Omanyte",
+  "es": ""
+ },
+ {
+  "id": "0x420031",
+  "clase": "suelto",
+  "en": "Omastar",
+  "es": ""
+ },
+ {
+  "id": "0x42003C",
+  "clase": "suelto",
+  "en": "Kabuto",
+  "es": ""
+ },
+ {
+  "id": "0x420047",
+  "clase": "suelto",
+  "en": "Kabutops",
+  "es": ""
+ },
+ {
+  "id": "0x42005D",
+  "clase": "suelto",
+  "en": "Snorlax",
+  "es": ""
+ },
+ {
+  "id": "0x420073",
+  "clase": "suelto",
+  "en": "Zapdos",
+  "es": ""
+ },
+ {
+  "id": "0x42007E",
+  "clase": "suelto",
+  "en": "Moltres",
+  "es": ""
+ },
+ {
+  "id": "0x4200EC",
+  "clase": "suelto",
+  "en": "Quilava",
+  "es": ""
+ },
+ {
+  "id": "0x42012E",
+  "clase": "suelto",
+  "en": "Furret",
+  "es": ""
+ },
+ {
+  "id": "0x4224C2",
+  "clase": "suelto",
+  "en": "SUPER FLY",
+  "es": ""
+ },
+ {
+  "id": "0x422740",
+  "clase": "suelto",
+  "en": "PHANTO",
+  "es": ""
+ },
+ {
+  "id": "0x42278D",
+  "clase": "suelto",
+  "en": "BONETAIL",
+  "es": ""
+ },
+ {
+  "id": "0x422D6B",
+  "clase": "dialogo",
+  "en": "     Unown",
+  "es": ""
+ },
+ {
+  "id": "0x426154",
+  "clase": "dialogo",
+  "en": "    FRANK",
+  "es": ""
+ },
+ {
+  "id": "0x4273F7",
+  "clase": "tabla",
+  "en": "Fly",
+  "es": ""
+ },
+ {
+  "id": "0x42769F",
+  "clase": "suelto",
+  "en": "Blizzard",
+  "es": ""
+ },
+ {
+  "id": "0x4278BF",
+  "clase": "tabla",
+  "en": "Dig",
+  "es": ""
+ },
+ {
+  "id": "0x427958",
+  "clase": "tabla",
+  "en": "Teleport",
+  "es": ""
+ },
+ {
+  "id": "0x427BAB",
+  "clase": "tabla",
+  "en": "Soft-Boiled",
+  "es": ""
+ },
+ {
+  "id": "0x427BDE",
+  "clase": "suelto",
+  "en": "Dream Eater",
+  "es": ""
+ },
+ {
+  "id": "0x427E4B",
+  "clase": "dialogo",
+  "en": "        Flail",
+  "es": ""
+ },
+ {
+  "id": "0x427F96",
+  "clase": "suelto",
+  "en": "Destiny Bond",
+  "es": ""
+ },
+ {
+  "id": "0x428084",
+  "clase": "tabla",
+  "en": "Milk Drink",
+  "es": ""
+ },
+ {
+  "id": "0x4281FA",
+  "clase": "tabla",
+  "en": "Sweet Scent",
+  "es": ""
+ },
+ {
+  "id": "0x42825F",
+  "clase": "dialogo",
+  "en": " Moonlight",
+  "es": ""
+ },
+ {
+  "id": "0x4285F6",
+  "clase": "tabla",
+  "en": "Secret Power",
+  "es": ""
+ },
+ {
+  "id": "0x42AA7C",
+  "clase": "tabla",
+  "en": "Breakneck Blitz",
+  "es": ""
+ },
+ {
+  "id": "0x42AA8C",
+  "clase": "tabla",
+  "en": "All Out Pummeling",
+  "es": ""
+ },
+ {
+  "id": "0x42AA9E",
+  "clase": "tabla",
+  "en": "Supersonic Skystrike",
+  "es": ""
+ },
+ {
+  "id": "0x42AAB3",
+  "clase": "tabla",
+  "en": "Acid Downpour",
+  "es": ""
+ },
+ {
+  "id": "0x42AAC1",
+  "clase": "tabla",
+  "en": "Tectonic Rage",
+  "es": ""
+ },
+ {
+  "id": "0x42AACF",
+  "clase": "tabla",
+  "en": "Continental Crush",
+  "es": ""
+ },
+ {
+  "id": "0x42AAE1",
+  "clase": "tabla",
+  "en": "Savage Spin Out",
+  "es": ""
+ },
+ {
+  "id": "0x42AAF1",
+  "clase": "tabla",
+  "en": "Never Ending Nightmare",
+  "es": ""
+ },
+ {
+  "id": "0x42AB08",
+  "clase": "tabla",
+  "en": "Corkscrew Crash",
+  "es": ""
+ },
+ {
+  "id": "0x42AB18",
+  "clase": "tabla",
+  "en": "Inferno Overdrive",
+  "es": ""
+ },
+ {
+  "id": "0x42AB2A",
+  "clase": "tabla",
+  "en": "Hydro Vortex",
+  "es": ""
+ },
+ {
+  "id": "0x42AB37",
+  "clase": "tabla",
+  "en": "Bloom Doom",
+  "es": ""
+ },
+ {
+  "id": "0x42AB42",
+  "clase": "tabla",
+  "en": "Gigavolt Havoc",
+  "es": ""
+ },
+ {
+  "id": "0x42AB51",
+  "clase": "tabla",
+  "en": "Shattered Psyche",
+  "es": ""
+ },
+ {
+  "id": "0x42AB62",
+  "clase": "tabla",
+  "en": "Subzero Slammer",
+  "es": ""
+ },
+ {
+  "id": "0x42AB72",
+  "clase": "tabla",
+  "en": "Devastating Drake",
+  "es": ""
+ },
+ {
+  "id": "0x42AB84",
+  "clase": "tabla",
+  "en": "Black Hole Eclipse",
+  "es": ""
+ },
+ {
+  "id": "0x42AB97",
+  "clase": "tabla",
+  "en": "Twinkle Tackle",
+  "es": ""
+ },
+ {
+  "id": "0x42ABA6",
+  "clase": "tabla",
+  "en": "Catastropika",
+  "es": ""
+ },
+ {
+  "id": "0x42ABB3",
+  "clase": "tabla",
+  "en": "10000000 Volt Thunderbolt",
+  "es": ""
+ },
+ {
+  "id": "0x42ABCD",
+  "clase": "tabla",
+  "en": "Stoked Sparksurfer",
+  "es": ""
+ },
+ {
+  "id": "0x42ABE0",
+  "clase": "tabla",
+  "en": "Extreme Evoboost",
+  "es": ""
+ },
+ {
+  "id": "0x42ABF1",
+  "clase": "tabla",
+  "en": "Pulverizing Pancake",
+  "es": ""
+ },
+ {
+  "id": "0x42AC05",
+  "clase": "tabla",
+  "en": "Genesis Supernova",
+  "es": ""
+ },
+ {
+  "id": "0x42AC17",
+  "clase": "tabla",
+  "en": "Sinister Arrow Raid",
+  "es": ""
+ },
+ {
+  "id": "0x42AC2B",
+  "clase": "tabla",
+  "en": "Malicious Moonsault",
+  "es": ""
+ },
+ {
+  "id": "0x42AC3F",
+  "clase": "tabla",
+  "en": "Oceanic Operetta",
+  "es": ""
+ },
+ {
+  "id": "0x42AC50",
+  "clase": "tabla",
+  "en": "Splintered Stormshards",
+  "es": ""
+ },
+ {
+  "id": "0x42AC67",
+  "clase": "tabla",
+  "en": "Let’s Snuggle Forever",
+  "es": ""
+ },
+ {
+  "id": "0x42AC7D",
+  "clase": "tabla",
+  "en": "Clangorous Soulblaze",
+  "es": ""
+ },
+ {
+  "id": "0x42AC92",
+  "clase": "tabla",
+  "en": "Guardian Of Alola",
+  "es": ""
+ },
+ {
+  "id": "0x42ACA4",
+  "clase": "tabla",
+  "en": "Searing Sunraze Smash",
+  "es": ""
+ },
+ {
+  "id": "0x42ACBA",
+  "clase": "tabla",
+  "en": "Menacing Moonraze Maelstrom",
+  "es": ""
+ },
+ {
+  "id": "0x42ACD6",
+  "clase": "tabla",
+  "en": "Light That Burns The Sky",
+  "es": ""
+ },
+ {
+  "id": "0x42ACEF",
+  "clase": "tabla",
+  "en": "Soul Stealing 7 Star Strike",
+  "es": ""
+ },
+ {
+  "id": "0x42B264",
+  "clase": "tabla",
+  "en": "Normal",
+  "es": ""
+ },
+ {
+  "id": "0x42B26B",
+  "clase": "tabla",
+  "en": "Fight",
+  "es": ""
+ },
+ {
+  "id": "0x42B272",
+  "clase": "tabla",
+  "en": "Flying",
+  "es": ""
+ },
+ {
+  "id": "0x42B279",
+  "clase": "tabla",
+  "en": "Poison",
+  "es": ""
+ },
+ {
+  "id": "0x42B280",
+  "clase": "tabla",
+  "en": "Ground",
+  "es": ""
+ },
+ {
+  "id": "0x42B287",
+  "clase": "tabla",
+  "en": "Rock",
+  "es": ""
+ },
+ {
+  "id": "0x42B28E",
+  "clase": "tabla",
+  "en": "Bug",
+  "es": ""
+ },
+ {
+  "id": "0x42B295",
+  "clase": "tabla",
+  "en": "Ghost",
+  "es": ""
+ },
+ {
+  "id": "0x42B29C",
+  "clase": "tabla",
+  "en": "Steel",
+  "es": ""
+ },
+ {
+  "id": "0x42B2AA",
+  "clase": "tabla",
+  "en": "Fire",
+  "es": ""
+ },
+ {
+  "id": "0x42B2B1",
+  "clase": "tabla",
+  "en": "Water",
+  "es": ""
+ },
+ {
+  "id": "0x42B2B8",
+  "clase": "tabla",
+  "en": "Grass",
+  "es": ""
+ },
+ {
+  "id": "0x42B2BF",
+  "clase": "tabla",
+  "en": "Electr",
+  "es": ""
+ },
+ {
+  "id": "0x42B2C6",
+  "clase": "tabla",
+  "en": "Psychc",
+  "es": ""
+ },
+ {
+  "id": "0x42B2CD",
+  "clase": "tabla",
+  "en": "Ice",
+  "es": ""
+ },
+ {
+  "id": "0x42B2D4",
+  "clase": "tabla",
+  "en": "Dragon",
+  "es": ""
+ },
+ {
+  "id": "0x42B2DB",
+  "clase": "tabla",
+  "en": "Dark",
+  "es": ""
+ },
+ {
+  "id": "0x42B2E2",
+  "clase": "tabla",
+  "en": "Fairy",
+  "es": ""
+ },
+ {
+  "id": "0x42B4CA",
+  "clase": "tabla",
+  "en": "May cause a foe to flinch.",
+  "es": ""
+ },
+ {
+  "id": "0x42B4E5",
+  "clase": "tabla",
+  "en": "Summons rain in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x42B4FD",
+  "clase": "tabla",
+  "en": "Gradually boosts Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x42B515",
+  "clase": "tabla",
+  "en": "Blocks critical hits.",
+  "es": ""
+ },
+ {
+  "id": "0x42B52B",
+  "clase": "tabla",
+  "en": "Negates 1-hit KO attacks.",
+  "es": ""
+ },
+ {
+  "id": "0x42B545",
+  "clase": "tabla",
+  "en": "Prevents self-destruction.",
+  "es": ""
+ },
+ {
+  "id": "0x42B560",
+  "clase": "tabla",
+  "en": "Prevents paralysis.",
+  "es": ""
+ },
+ {
+  "id": "0x42B574",
+  "clase": "tabla",
+  "en": "Ups evasion in a sandstorm.",
+  "es": ""
+ },
+ {
+  "id": "0x42B590",
+  "clase": "tabla",
+  "en": "Paralyzes on contact.",
+  "es": ""
+ },
+ {
+  "id": "0x42B5A6",
+  "clase": "tabla",
+  "en": "Turns electricity into HP.",
+  "es": ""
+ },
+ {
+  "id": "0x42B5C1",
+  "clase": "tabla",
+  "en": "Changes water into HP.",
+  "es": ""
+ },
+ {
+  "id": "0x42B5D8",
+  "clase": "tabla",
+  "en": "Prevents attraction.",
+  "es": ""
+ },
+ {
+  "id": "0x42B5ED",
+  "clase": "tabla",
+  "en": "Negates weather effects.",
+  "es": ""
+ },
+ {
+  "id": "0x42B606",
+  "clase": "tabla",
+  "en": "Raises accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x42B617",
+  "clase": "tabla",
+  "en": "Prevents sleep.",
+  "es": ""
+ },
+ {
+  "id": "0x42B627",
+  "clase": "tabla",
+  "en": "Changes type to foe’s move.",
+  "es": ""
+ },
+ {
+  "id": "0x42B643",
+  "clase": "tabla",
+  "en": "Prevents poisoning.",
+  "es": ""
+ },
+ {
+  "id": "0x42B657",
+  "clase": "tabla",
+  "en": "Powers up if hit by fire.",
+  "es": ""
+ },
+ {
+  "id": "0x42B671",
+  "clase": "tabla",
+  "en": "Prevents added effects.",
+  "es": ""
+ },
+ {
+  "id": "0x42B689",
+  "clase": "tabla",
+  "en": "Prevents confusion.",
+  "es": ""
+ },
+ {
+  "id": "0x42B69D",
+  "clase": "tabla",
+  "en": "Firmly anchors the body.",
+  "es": ""
+ },
+ {
+  "id": "0x42B6B6",
+  "clase": "tabla",
+  "en": "Lowers the foe’s Attack.",
+  "es": ""
+ },
+ {
+  "id": "0x42B6CF",
+  "clase": "tabla",
+  "en": "Prevents the foe’s escape.",
+  "es": ""
+ },
+ {
+  "id": "0x42B6EA",
+  "clase": "tabla",
+  "en": "Hurts to touch.",
+  "es": ""
+ },
+ {
+  "id": "0x42B6FA",
+  "clase": "tabla",
+  "en": "“Supereffective” hits.",
+  "es": ""
+ },
+ {
+  "id": "0x42B711",
+  "clase": "tabla",
+  "en": "Not hit by Ground attacks.",
+  "es": ""
+ },
+ {
+  "id": "0x42B72C",
+  "clase": "tabla",
+  "en": "Leaves spores on contact.",
+  "es": ""
+ },
+ {
+  "id": "0x42B746",
+  "clase": "tabla",
+  "en": "Passes on status problems.",
+  "es": ""
+ },
+ {
+  "id": "0x42B761",
+  "clase": "tabla",
+  "en": "Prevents ability reduction.",
+  "es": ""
+ },
+ {
+  "id": "0x42B77D",
+  "clase": "tabla",
+  "en": "Heals upon switching out.",
+  "es": ""
+ },
+ {
+  "id": "0x42B797",
+  "clase": "tabla",
+  "en": "Draws electrical moves.",
+  "es": ""
+ },
+ {
+  "id": "0x42B7AF",
+  "clase": "tabla",
+  "en": "Promotes added effects.",
+  "es": ""
+ },
+ {
+  "id": "0x42B7C7",
+  "clase": "tabla",
+  "en": "Raises Speed in rain.",
+  "es": ""
+ },
+ {
+  "id": "0x42B7DD",
+  "clase": "tabla",
+  "en": "Raises Speed in sunshine.",
+  "es": ""
+ },
+ {
+  "id": "0x42B7F7",
+  "clase": "tabla",
+  "en": "Encounter rate increases.",
+  "es": ""
+ },
+ {
+  "id": "0x42B811",
+  "clase": "tabla",
+  "en": "Copies special ability.",
+  "es": ""
+ },
+ {
+  "id": "0x42B829",
+  "clase": "tabla",
+  "en": "Raises Attack.",
+  "es": ""
+ },
+ {
+  "id": "0x42B838",
+  "clase": "tabla",
+  "en": "Poisons foe on contact.",
+  "es": ""
+ },
+ {
+  "id": "0x42B850",
+  "clase": "tabla",
+  "en": "Prevents flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x42B864",
+  "clase": "tabla",
+  "en": "Prevents frostbite.",
+  "es": ""
+ },
+ {
+  "id": "0x42B878",
+  "clase": "tabla",
+  "en": "Prevents burns.",
+  "es": ""
+ },
+ {
+  "id": "0x42B888",
+  "clase": "tabla",
+  "en": "Traps Steel-type CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x42B8A2",
+  "clase": "tabla",
+  "en": "Avoids sound-based moves.",
+  "es": ""
+ },
+ {
+  "id": "0x42B8BC",
+  "clase": "tabla",
+  "en": "Slight HP recovery in rain.",
+  "es": ""
+ },
+ {
+  "id": "0x42B8D8",
+  "clase": "tabla",
+  "en": "Summons a sandstorm.",
+  "es": ""
+ },
+ {
+  "id": "0x42B8ED",
+  "clase": "tabla",
+  "en": "Raises foe’s PP usage.",
+  "es": ""
+ },
+ {
+  "id": "0x42B904",
+  "clase": "tabla",
+  "en": "Heat-and-cold protection.",
+  "es": ""
+ },
+ {
+  "id": "0x42B91E",
+  "clase": "tabla",
+  "en": "Awakens quickly from sleep.",
+  "es": ""
+ },
+ {
+  "id": "0x42B93A",
+  "clase": "tabla",
+  "en": "Burns the foe on contact.",
+  "es": ""
+ },
+ {
+  "id": "0x42B954",
+  "clase": "tabla",
+  "en": "Prevents trapping.",
+  "es": ""
+ },
+ {
+  "id": "0x42B967",
+  "clase": "tabla",
+  "en": "Prevents loss of accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x42B982",
+  "clase": "tabla",
+  "en": "Prevents Attack reduction.",
+  "es": ""
+ },
+ {
+  "id": "0x42B99D",
+  "clase": "tabla",
+  "en": "May pick up items.",
+  "es": ""
+ },
+ {
+  "id": "0x42B9B0",
+  "clase": "tabla",
+  "en": "Moves only every two turns.",
+  "es": ""
+ },
+ {
+  "id": "0x42B9CC",
+  "clase": "tabla",
+  "en": "Trades accuracy for power.",
+  "es": ""
+ },
+ {
+  "id": "0x42B9E7",
+  "clase": "tabla",
+  "en": "Infatuates on contact.",
+  "es": ""
+ },
+ {
+  "id": "0x42B9FE",
+  "clase": "tabla",
+  "en": "Powers up with Minus.",
+  "es": ""
+ },
+ {
+  "id": "0x42BA14",
+  "clase": "tabla",
+  "en": "Powers up with Plus.",
+  "es": ""
+ },
+ {
+  "id": "0x42BA29",
+  "clase": "tabla",
+  "en": "Changes with the weather.",
+  "es": ""
+ },
+ {
+  "id": "0x42BA43",
+  "clase": "tabla",
+  "en": "Prevents item theft.",
+  "es": ""
+ },
+ {
+  "id": "0x42BA58",
+  "clase": "tabla",
+  "en": "Heals the body by shedding.",
+  "es": ""
+ },
+ {
+  "id": "0x42BA74",
+  "clase": "tabla",
+  "en": "Ups Attack if suffering.",
+  "es": ""
+ },
+ {
+  "id": "0x42BA8D",
+  "clase": "tabla",
+  "en": "Ups Defense if suffering.",
+  "es": ""
+ },
+ {
+  "id": "0x42BAA7",
+  "clase": "tabla",
+  "en": "Draining causes injury.",
+  "es": ""
+ },
+ {
+  "id": "0x42BABF",
+  "clase": "tabla",
+  "en": "Ups Grass moves in a pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x42BADB",
+  "clase": "tabla",
+  "en": "Ups Fire moves in a pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x42BAF6",
+  "clase": "tabla",
+  "en": "Ups Water moves in a pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x42BB12",
+  "clase": "tabla",
+  "en": "Ups Bug moves in a pinch.",
+  "es": ""
+ },
+ {
+  "id": "0x42BB2C",
+  "clase": "tabla",
+  "en": "Prevents recoil damage.",
+  "es": ""
+ },
+ {
+  "id": "0x42BB44",
+  "clase": "tabla",
+  "en": "Summons sunlight in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x42BB60",
+  "clase": "tabla",
+  "en": "Prevents fleeing.",
+  "es": ""
+ },
+ {
+  "id": "0x42BB72",
+  "clase": "tabla",
+  "en": "Prevents sleep.",
+  "es": ""
+ },
+ {
+  "id": "0x42BB82",
+  "clase": "tabla",
+  "en": "Prevents ability reduction.",
+  "es": ""
+ },
+ {
+  "id": "0x42BB9E",
+  "clase": "tabla",
+  "en": "Raises Attack.",
+  "es": ""
+ },
+ {
+  "id": "0x42BBAD",
+  "clase": "tabla",
+  "en": "Blocks critical hits.",
+  "es": ""
+ },
+ {
+  "id": "0x42BBC3",
+  "clase": "tabla",
+  "en": "Negates weather effects.",
+  "es": ""
+ },
+ {
+  "id": "0x42BBDC",
+  "clase": "tabla",
+  "en": "Ups evasion if confused.",
+  "es": ""
+ },
+ {
+  "id": "0x42BBF5",
+  "clase": "tabla",
+  "en": "Electricity raises Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x42BC0F",
+  "clase": "tabla",
+  "en": "Powers up against rivals.",
+  "es": ""
+ },
+ {
+  "id": "0x42BC29",
+  "clase": "tabla",
+  "en": "Flinching raises Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x42BC41",
+  "clase": "tabla",
+  "en": "Ups evasion in Hail or Snow.",
+  "es": ""
+ },
+ {
+  "id": "0x42BC5E",
+  "clase": "tabla",
+  "en": "Eats Berries early.",
+  "es": ""
+ },
+ {
+  "id": "0x42BC72",
+  "clase": "tabla",
+  "en": "Critical hits raise Attack.",
+  "es": ""
+ },
+ {
+  "id": "0x42BC8E",
+  "clase": "tabla",
+  "en": "Using a hold item ups Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x42BCAB",
+  "clase": "tabla",
+  "en": "Heat and burn protection.",
+  "es": ""
+ },
+ {
+  "id": "0x42BCC5",
+  "clase": "tabla",
+  "en": "Prone to wild stat changes.",
+  "es": ""
+ },
+ {
+  "id": "0x42BCE1",
+  "clase": "tabla",
+  "en": "Prefers moisture to heat.",
+  "es": ""
+ },
+ {
+  "id": "0x42BCFB",
+  "clase": "tabla",
+  "en": "Adjusts power favorably.",
+  "es": ""
+ },
+ {
+  "id": "0x42BD14",
+  "clase": "tabla",
+  "en": "Boosts punching moves.",
+  "es": ""
+ },
+ {
+  "id": "0x42BD2B",
+  "clase": "tabla",
+  "en": "Restores HP if poisoned.",
+  "es": ""
+ },
+ {
+  "id": "0x42BD44",
+  "clase": "tabla",
+  "en": "Boosts same type attacks.",
+  "es": ""
+ },
+ {
+  "id": "0x42BD5E",
+  "clase": "tabla",
+  "en": "Multi-hit moves hit 5 times.",
+  "es": ""
+ },
+ {
+  "id": "0x42BD7B",
+  "clase": "tabla",
+  "en": "Cures status in rain.",
+  "es": ""
+ },
+ {
+  "id": "0x42BD91",
+  "clase": "tabla",
+  "en": "Powers up in sunshine.",
+  "es": ""
+ },
+ {
+  "id": "0x42BDA8",
+  "clase": "tabla",
+  "en": "Ups Speed if suffering.",
+  "es": ""
+ },
+ {
+  "id": "0x42BDC0",
+  "clase": "tabla",
+  "en": "Moves become Normal-type.",
+  "es": ""
+ },
+ {
+  "id": "0x42BDDA",
+  "clase": "tabla",
+  "en": "Boosts critical hits.",
+  "es": ""
+ },
+ {
+  "id": "0x42BDF0",
+  "clase": "tabla",
+  "en": "Only damaged by attacks.",
+  "es": ""
+ },
+ {
+  "id": "0x42BE09",
+  "clase": "tabla",
+  "en": "Ensures that all moves hit.",
+  "es": ""
+ },
+ {
+  "id": "0x42BE25",
+  "clase": "tabla",
+  "en": "Always moves last.",
+  "es": ""
+ },
+ {
+  "id": "0x42BE38",
+  "clase": "tabla",
+  "en": "Boosts weaker moves.",
+  "es": ""
+ },
+ {
+  "id": "0x42BE4D",
+  "clase": "tabla",
+  "en": "Blocks status in sunshine.",
+  "es": ""
+ },
+ {
+  "id": "0x42BE68",
+  "clase": "tabla",
+  "en": "Can’t use hold items.",
+  "es": ""
+ },
+ {
+  "id": "0x42BE7E",
+  "clase": "tabla",
+  "en": "Moves hit through abilities.",
+  "es": ""
+ },
+ {
+  "id": "0x42BE9B",
+  "clase": "tabla",
+  "en": "Critical hits land often.",
+  "es": ""
+ }
+]

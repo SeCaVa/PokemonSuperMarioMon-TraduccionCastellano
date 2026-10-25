@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "0x2DC955",
+  "clase": "dialogo",
+  "en": "That was a great battle! Here, you’re\\ngonna need these if you ever wanna\\lmake it into town."
+ },
+ {
+  "id": "0x2DC9B1",
+  "clase": "dialogo",
+  "en": "Whew… Walking through all this rain sure\\nis exhausting…"
+ },
+ {
+  "id": "0x2DC9E9",
+  "clase": "dialogo",
+  "en": "The rain doesn’t seem to bother you\\none bit!"
+ },
+ {
+  "id": "0x2DCA16",
+  "clase": "dialogo",
+  "en": "It never stops raining here… I need to\\nhead back to town so I can see some\\lclear skies again."
+ },
+ {
+  "id": "0x2DCA74",
+  "clase": "dialogo",
+  "en": "Whew, I better get out of here! What?\\nPURPLE COINS. OH! Sorry, here you go."
+ },
+ {
+  "id": "0x2DCAC0",
+  "clase": "dialogo",
+  "en": "WORLD 4-1"
+ },
+ {
+  "id": "0x2DCACA",
+  "clase": "dialogo",
+  "en": "Thanks so much for taking care of\\nthose two ruffians!\\pNow SMILE SQUARE can return to being a\\nplace of peace and friendship."
+ },
+ {
+  "id": "0x2DCB46",
+  "clase": "dialogo",
+  "en": "Here, you deserve a little something\\nextra for your troubles."
+ },
+ {
+  "id": "0x2DCB84",
+  "clase": "dialogo",
+  "en": "Oh? You don’t have a COIN CASE? That\\nwon’t do. Here in MAIN STREET, nearly all\\lbusiness is done with PURPLE COINS\\lfrom the CASINO rather than the ones\\lyou’re used to. Here, take one."
+ },
+ {
+  "id": "0x2DCC3B",
+  "clase": "dialogo",
+  "en": "MARIO got 100 PURPLE COINS."
+ },
+ {
+  "id": "0x2DCC57",
+  "clase": "dialogo",
+  "en": "PURPLE COINS are invaluable here in\\nMAIN STREET. Make sure to use them\\lwisely."
+ },
+ {
+  "id": "0x2DCCA6",
+  "clase": "dialogo",
+  "en": "This here is the recently built SMILE\\nSQUARE. It’s supposed to be a symbol of\\lfriendship amongst the citizens of\\lMAIN STREET, but these two ruffians\\lare bringing nothing but bad vibes! I\\ldon’t know what to do…"
+ },
+ {
+  "id": "0x2DCD7C",
+  "clase": "dialogo",
+  "en": "No way! Us KOOPAs are way better suited\\nfor the role! I mean, have you SEEN LORD\\lBOWSER?\\pHe’s called the King of the KOOPAs for a\\nreason!"
+ },
+ {
+  "id": "0x2DCE06",
+  "clase": "dialogo",
+  "en": "Power to the people I say!\\pAnd by people, I mean GOOMBAs! GOOMBAs\\nare just as good as KOOPAs!"
+ },
+ {
+  "id": "0x2DCE64",
+  "clase": "dialogo",
+  "en": "PRIVATE GOOMP, are you listening?\\pBOWSER is called the King of the\\nKOOPAs!\\pAs such, only a KOOPA is fit to be LORD\\nBOWSER’s right-hand minion!"
+ },
+ {
+  "id": "0x2DCEF3",
+  "clase": "suelto",
+  "en": "PRIVATE GOOMP"
+ },
+ {
+  "id": "0x2DCF01",
+  "clase": "dialogo",
+  "en": "But CORPORAL PARAPLONK, that’s just\\nplain unfair!\\pThe majority of LORD BOWSER’s minions\\naren’t even KOOPAs!\\pI don’t see what’s wrong with a GOOMBA\\nlike me taking up a leadership position.\\pI mean, didn’t you see CAPTAIN GOOMBA?\\pHe did a great job leading us minions a\\nwhile back against FAWFUL!"
+ },
+ {
+  "id": "0x2DD027",
+  "clase": "suelto",
+  "en": "PARAPLONK"
+ },
+ {
+  "id": "0x2DD031",
+  "clase": "dialogo",
+  "en": "PAH! CAPTAIN GOOMBA just got lucky!\\pA minion in the right time and place!\\pThat could have just as easily been a\\nKOOPA!"
+ },
+ {
+  "id": "0x2DD0A8",
+  "clase": "dialogo",
+  "en": "…We’re getting nowhere with this.\\pWhere’s SERGEANT GUY when we need him\\nto be a tie breaker…"
+ },
+ {
+  "id": "0x2DD105",
+  "clase": "dialogo",
+  "en": "Hey wait a minute… is that MARIO?!"
+ },
+ {
+  "id": "0x2DD128",
+  "clase": "suelto",
+  "en": "COPR.PARAPLONK"
+ },
+ {
+  "id": "0x2DD137",
+  "clase": "dialogo",
+  "en": "You’re right! Come on, we have to defeat\\nhim for LORD BOWSER!"
+ },
+ {
+  "id": "0x2DD175",
+  "clase": "dialogo",
+  "en": "Wait a moment, PARAPLONK!\\pThis is exactly what we needed… MARIO\\ncan be our unbiased third party!"
+ },
+ {
+  "id": "0x2DD1D6",
+  "clase": "dialogo",
+  "en": "Really? I really think we should use\\nthis chance to defeat him… but I also\\lreallllly want to be proven right…"
+ },
+ {
+  "id": "0x2DD244",
+  "clase": "dialogo",
+  "en": "MARIO!\\pWhat group of minions do you think is\\nmore fit to be LORD BOWSER’s right-hand\\lminion?\\pKOOPAs, of course, right?"
+ },
+ {
+  "id": "0x2DD2BB",
+  "clase": "dialogo",
+  "en": "No way! GOOMBAs for sure! Right, MARIO?"
+ },
+ {
+  "id": "0x2DD2E3",
+  "clase": "dialogo",
+  "en": "What group of BOWSER’s minions do you\\nthink is most suited to be his\\lright-hand minion?"
+ },
+ {
+  "id": "0x2DD33B",
+  "clase": "dialogo",
+  "en": "HAH! See, I told you so! KOOPAs reign\\nsupreme!"
+ },
+ {
+  "id": "0x2DD36A",
+  "clase": "dialogo",
+  "en": "I thought better of you, MARIO… Looks\\nlike I have no choice but to fight to\\lprove the worth of all GOOMBAs!"
+ },
+ {
+  "id": "0x2DD3D6",
+  "clase": "dialogo",
+  "en": "Woah! MARIO’s choice got you a bit\\nupset, eh PRIVATE GOOMP?"
+ },
+ {
+  "id": "0x2DD412",
+  "clase": "dialogo",
+  "en": "Don’t worry, MARIO! I’m sure PRIVATE\\nGOOMP will be no issue for you!"
+ },
+ {
+  "id": "0x2DD457",
+  "clase": "dialogo",
+  "en": "PARAPLONK! You’re supposed to help me\\ntake down MARIO!"
+ },
+ {
+  "id": "0x2DD48E",
+  "clase": "dialogo",
+  "en": "No way… How could I lose to you?!"
+ },
+ {
+  "id": "0x2DD4B0",
+  "clase": "dialogo",
+  "en": "For lack of a better phrase… I told you\\nso!\\pKOOPAs are LORD BOWSER’s most powerful\\nminions!"
+ },
+ {
+  "id": "0x2DD50E",
+  "clase": "dialogo",
+  "en": "You’ll pay for this, PARAPLONK!!!"
+ },
+ {
+  "id": "0x2DD530",
+  "clase": "dialogo",
+  "en": "Thanks for helping me prove the might\\nof KOOPAs, MARIO!\\pHere, I’ll give you this as a way of\\nshowing just how grateful I am!"
+ },
+ {
+  "id": "0x2DD5AD",
+  "clase": "dialogo",
+  "en": "Don’t expect this sorta treatment from\\nnow on, though!\\pAnd make sure not to tell LORD BOWSER\\nabout what happened here!\\pNext time we meet, it’ll be as enemies!"
+ },
+ {
+  "id": "0x2DD64C",
+  "clase": "dialogo",
+  "en": "As if there was any doubt!\\pGOOMBAs as such an important part of\\nBOWSER’s army, so of course this was\\lthe obvious choice!"
+ },
+ {
+  "id": "0x2DD6C5",
+  "clase": "dialogo",
+  "en": "No way… Not only are KOOPAs just\\noutright cooler, but we’re stronger\\lthan GOOMBAs!\\pLooks like I’ll have to prove that to\\nyou by taking you down, MARIO!"
+ },
+ {
+  "id": "0x2DD75D",
+  "clase": "dialogo",
+  "en": "Don’t you think that’s a bit of an\\noverreaction?\\pAlthough I guess you wanted to fight\\nMARIO in the first place in order to\\lgain favor with LORD BOWSER…"
+ },
+ {
+  "id": "0x2DD7F5",
+  "clase": "dialogo",
+  "en": "Not to worry, MARIO! CORPORAL\\nPARAPLONK is the weakest of the ROYAL\\lGUARD.\\pKick his butt!"
+ },
+ {
+  "id": "0x2DD84F",
+  "clase": "dialogo",
+  "en": "GOOMP! You traitor!"
+ },
+ {
+  "id": "0x2DD863",
+  "clase": "dialogo",
+  "en": "WHAT?! I don’t get it!\\pKOOPAs are undeniably MUCH cooler than\\nGOOMBAs, so how could I lose?!"
+ },
+ {
+  "id": "0x2DD8C0",
+  "clase": "dialogo",
+  "en": "Hah! Maybe next time you should focus\\non actually winning!"
+ },
+ {
+  "id": "0x2DD8FB",
+  "clase": "dialogo",
+  "en": "I won’t forget this, PRIVATE GOOMP!\\pNext time, I’ll destroy you! You’ll see!"
+ },
+ {
+  "id": "0x2DD948",
+  "clase": "dialogo",
+  "en": "I guess you’re not so bad, MARIO. Here,\\nyou can have these as thanks."
+ },
+ {
+  "id": "0x2DD98E",
+  "clase": "dialogo",
+  "en": "Next time we meet, it’ll be as sworn\\nenemies again!\\pI won’t show any mercy, so you better\\nnot either!"
+ },
+ {
+  "id": "0x2DD9F4",
+  "clase": "suelto",
+  "en": "Both"
+ },
+ {
+  "id": "0x2DD9F9",
+  "clase": "dialogo",
+  "en": "WHAT?!"
+ },
+ {
+  "id": "0x2DDA00",
+  "clase": "dialogo",
+  "en": "I don’t think we heard that right… Did\\nyou say… SHY GUYS?"
+ },
+ {
+  "id": "0x2DDA3A",
+  "clase": "dialogo",
+  "en": "I thought as much… So who do you\\nACTUALLY think is best suited to be\\lLORD BOWSER’s right-hand minion?"
+ },
+ {
+  "id": "0x2DDAA0",
+  "clase": "dialogo",
+  "en": "That’s it! Now you’re just trying to\\nmake us mad! Let’s get him, PRIVATE\\lGOOMP!"
+ },
+ {
+  "id": "0x2DDAF0",
+  "clase": "dialogo",
+  "en": "You said it, CORPROAL PARAPLONK!"
+ },
+ {
+  "id": "0x2DDB2D",
+  "clase": "dialogo",
+  "en": "PRIVATE GOOMP…"
+ },
+ {
+  "id": "0x2DDB3C",
+  "clase": "dialogo",
+  "en": "I know, CORPORAL PARAPLONK…"
+ },
+ {
+  "id": "0x2DDB58",
+  "clase": "dialogo",
+  "en": "RUN AWAYYYYYYY!"
+ },
+ {
+  "id": "0x2DDB68",
+  "clase": "dialogo",
+  "en": "It seems the two dropped something\\nwhile running…"
+ },
+ {
+  "id": "0x2DDB9A",
+  "clase": "dialogo",
+  "en": "Hey, bub! You can’t just waltz on into\\nMAIN STREET like that!"
+ },
+ {
+  "id": "0x2DDBD8",
+  "clase": "dialogo",
+  "en": "You gotta pay the toll if you wanna go\\nthrough.\\pNow then, do you have the PURPLE COINS\\nfor it or not?\\pIt’s gonna cost ya 425 of ’em."
+ },
+ {
+  "id": "0x2DDC5D",
+  "clase": "dialogo",
+  "en": "HEY! Ya trying to pull a fast one on me?\\pYou ain’t got enough PURPLE COINS! Now\\nSCRAM!"
+ },
+ {
+  "id": "0x2DDCB4",
+  "clase": "dialogo",
+  "en": "Hehehe, thank you kindly!"
+ },
+ {
+  "id": "0x2DDCCE",
+  "clase": "dialogo",
+  "en": "MARIO paid an outrageous 425 PURPLE\\nCOINS…"
+ },
+ {
+  "id": "0x2DDCF9",
+  "clase": "dialogo",
+  "en": "Now then, if you’ll excuse me, I\\nhave…somewhere to be."
+ },
+ {
+  "id": "0x2DDD30",
+  "clase": "dialogo",
+  "en": "Eh? You’re not paying? Then SCRAM!"
+ },
+ {
+  "id": "0x2DDD53",
+  "clase": "dialogo",
+  "en": "Hey there! Interested in making it to\\nMAIN STREET without paying that\\loutrageous sum to the guard?\\pWell have I got the deal for you!"
+ },
+ {
+  "id": "0x2DDDD8",
+  "clase": "dialogo",
+  "en": "For just 100 PURPLE COINS, I’ll let you\\nsurf across this water here on a KOOPA\\lSHELL!\\pNo need for subsequent payments\\neither, you can use it as much as you\\llike!\\pSo? What do you say?"
+ },
+ {
+  "id": "0x2DDE8F",
+  "clase": "dialogo",
+  "en": "Great choice, mister!"
+ },
+ {
+  "id": "0x2DDEA5",
+  "clase": "dialogo",
+  "en": "Wait… You don’t have enough PURPLE\\nCOINS! Come back when you can actually\\lafford this service!"
+ },
+ {
+  "id": "0x2DDF04",
+  "clase": "dialogo",
+  "en": "Now then, have fun!"
+ },
+ {
+  "id": "0x2DDF18",
+  "clase": "dialogo",
+  "en": "Not interested, eh? That’s alright,\\nyou’ll change your mind once you see\\lwhat that guard is charging ya."
+ },
+ {
+  "id": "0x2DDF81",
+  "clase": "dialogo",
+  "en": "Heya, mister! Enjoying your KOOPA\\nSHELL?"
+ },
+ {
+  "id": "0x2DDFB0",
+  "clase": "dialogo",
+  "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?"
+ },
+ {
+  "id": "0x2DE090",
+  "clase": "dialogo",
+  "en": "Your photo in CASINO KINGDOM should be\\nposted now!\\pJust go to my account\\nfottocap.bsky.social!"
+ },
+ {
+  "id": "0x2DE0EF",
+  "clase": "dialogo",
+  "en": "Hey, MARIO! It’s me, FOTTO!\\pWant a picture taken for your time in\\nCASINO KINGDOM?"
+ },
+ {
+  "id": "0x2DE141",
+  "clase": "dialogo",
+  "en": "MAIN STREET Rest House."
+ },
+ {
+  "id": "0x2DE59F",
+  "clase": "dialogo",
+  "en": "Heh… Think you could get the POWER\\nSTAR without paying up?\\pThe boss sends his regards!"
+ },
+ {
+  "id": "0x2DE5F6",
+  "clase": "dialogo",
+  "en": "Lost 300 PURPLE COINS!"
+ },
+ {
+  "id": "0x2DE60D",
+  "clase": "dialogo",
+  "en": "Lost all of your PURPLE COINS!"
+ },
+ {
+  "id": "0x2DE62C",
+  "clase": "dialogo",
+  "en": "From now on, you better be prepared to\\npay your interest on that loan ya took\\lfrom da boss!\\pAnd if you don’t have the PURPLE COINS,\\nwe’ll start taking your actual coins\\ltoo!\\pNow then… SCRAM!"
+ },
+ {
+  "id": "0x2DE6EB",
+  "clase": "dialogo",
+  "en": "MAIN STREET STORE & PURPLE COIN\\nEXCHANGE"
+ },
+ {
+  "id": "0x2DE714",
+  "clase": "dialogo",
+  "en": "MAIN STREET used to be a small little\\nvillage out in the marshes… Then\\lWALUIGI came and built that abhorrent\\lCASINO! Now all people can think about\\lis gambling away all their coins."
+ },
+ {
+  "id": "0x2DE7CA",
+  "clase": "dialogo",
+  "en": "Puddles like these are all that are left\\nof what MAIN STREET was before\\lWALUIGI set up his CASINO. This used to\\lbe a place of nature, but I suppose this\\lis good for business."
+ },
+ {
+  "id": "0x2DE879",
+  "clase": "dialogo",
+  "en": "Even WALUIGI with all his money has had\\ntrouble developing the land past this\\lpoint. Be careful if you’re planning on\\lheading out there."
+ },
+ {
+  "id": "0x2DE902",
+  "clase": "dialogo",
+  "en": "Gah! Screw this stupid CASINO! It’s\\nrigged, I tell you! Rigged! You there!\\lTake these coins away from me before I\\lget any more stupid ideas!"
+ },
+ {
+  "id": "0x2DE98F",
+  "clase": "dialogo",
+  "en": "…You don’t have a COIN CASE?! I can’t\\neven throw these damned things away\\lproperly!!!"
+ },
+ {
+  "id": "0x2DE9E5",
+  "clase": "dialogo",
+  "en": "You got 100 COINS."
+ },
+ {
+  "id": "0x2DE9F8",
+  "clase": "dialogo",
+  "en": "Those coins are the stupid currency\\nthat WALUIGI introduced here in MAIN\\lSTREET. It’s used for nearly everything\\lnowadays, but mostly gambling! Which is\\lwhy I don’t want it anymore!"
+ },
+ {
+  "id": "0x2DEAAE",
+  "clase": "dialogo",
+  "en": "Keep the coins! I don’t want anything\\nto do with them anymore!"
+ },
+ {
+  "id": "0x2DEAED",
+  "clase": "dialogo",
+  "en": "Don’t tell anyone, but the building we’re\\nbehind has an infamous LOAN SHARK.\\lLORD BOWSER borrowed some PURPLE\\lCOINS from him the other day, only to\\lfind himself riddled with debt! I would\\lstay clear of him if I were you."
+ },
+ {
+  "id": "0x2DEBCA",
+  "clase": "dialogo",
+  "en": "The new MAIN STREET is great! Thanks to\\nWALUIGI’s CASINO, I can finally afford\\lanything I want! Sure, I may have\\lgotten just a biiiit lucky. I found a\\lnice man who loaned me a whopping 5,000\\lPURPLE COINS! Instead of gambling them\\laway, I used the funds to rent out a\\lnice flat where I can live out the rest\\lof my days in peace."
+ },
+ {
+  "id": "0x2DED12",
+  "clase": "dialogo",
+  "en": "GOOOOOOOOOOMBA!"
+ },
+ {
+  "id": "0x2DED22",
+  "clase": "dialogo",
+  "en": "Huff puff…huff puff…\\pHey there…huff puff…huff puff…\\pWant some MAX NUT?\\nI’ll cut you a deal for a dozen."
+ },
+ {
+  "id": "0x2DED8A",
+  "clase": "dialogo",
+  "en": "Not enough coins…huff…puff…"
+ },
+ {
+  "id": "0x2DEDA6",
+  "clase": "dialogo",
+  "en": "MARIO gave 100 PURPLE COINS to the\\nTOAD."
+ },
+ {
+  "id": "0x2DEDCF",
+  "clase": "dialogo",
+  "en": "Here’s your MAX NUT\\n…huff…puff…straight from the source."
+ },
+ {
+  "id": "0x2DEE08",
+  "clase": "dialogo",
+  "en": "MARIO gave 1000 PURPLE COINS to the\\nTOAD."
+ },
+ {
+  "id": "0x2DEE32",
+  "clase": "dialogo",
+  "en": "Here’s your dozen MAX NUTs\\n…huff…puff…straight from the source."
+ },
+ {
+  "id": "0x2DEE72",
+  "clase": "dialogo",
+  "en": "4-2 & GLITTERING CAVE {RIGHT_ARROW}\\pWARNING! CONSTRUCTION CANCELLED DUE\\nTO DANGERGOUS CONDITIONS!"
+ },
+ {
+  "id": "0x2DEED5",
+  "clase": "dialogo",
+  "en": "{FONT 00}I got something that literally everyone\\nis asking for. Hard to come by, and only\\lthe stinkiest of people own."
+ },
+ {
+  "id": "0x2DEF46",
+  "clase": "dialogo",
+  "en": "{FONT 00}9999 PURPLE COINS."
+ },
+ {
+  "id": "0x2DEF5C",
+  "clase": "dialogo",
+  "en": "{FONT 00}Don’t take me for a fool, this stuff is\\npreemo."
+ },
+ {
+  "id": "0x2DEF8F",
+  "clase": "dialogo",
+  "en": "MARIO gave 9999 PURPLE COINS to the\\nSHADY DEALER."
+ },
+ {
+  "id": "0x2DEFC1",
+  "clase": "dialogo",
+  "en": "{FONT 00}Don’t tell no one where you got this."
+ },
+ {
+  "id": "0x2DEFEA",
+  "clase": "dialogo",
+  "en": "Come back when you got the PURPLE."
+ },
+ {
+  "id": "0x2DF0AF",
+  "clase": "dialogo",
+  "en": "There’s a lot of bad people around MAIN\\nSTREET. Keep yourself safe, MARIO."
+ },
+ {
+  "id": "0x2DF0FA",
+  "clase": "dialogo",
+  "en": "I didn’t know there was a worse\\ninfluence than BOWSER…\\pWALUIGI…"
+ },
+ {
+  "id": "0x2DF13A",
+  "clase": "dialogo",
+  "en": "I heard that 90% of gamblers strike big\\nright before they quit!"
+ },
+ {
+  "id": "0x2DF2AC",
+  "clase": "dialogo",
+  "en": "Very well."
+ },
+ {
+  "id": "0x2DF2B7",
+  "clase": "dialogo",
+  "en": "Here’s the current exchange rate."
+ },
+ {
+  "id": "0x2DF2D9",
+  "clase": "dialogo",
+  "en": "I don’t trust some of the products sold\\nhere. I keep seeing this weird\\lingredient called MSG.\\pI think it stands for mushroom-sodium\\nglutamate."
+ },
+ {
+  "id": "0x2DF368",
+  "clase": "dialogo",
+  "en": "I just lost all my PURPLE COINs in the\\nCASINO. Now I gotta live in the MART\\lwith my bro."
+ },
+ {
+  "id": "0x2E0F74",
+  "clase": "dialogo",
+  "en": "A vending machine! What would you like\\nto do?"
+ },
+ {
+  "id": "0x2E0FA2",
+  "clase": "dialogo",
+  "en": "You don’t have enough P. COINS."
+ },
+ {
+  "id": "0x2E0FC2",
+  "clase": "dialogo",
+  "en": "Your party is already full HP."
+ },
+ {
+  "id": "0x2E0FE1",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} was healed!"
+ },
+ {
+  "id": "0x2E0FF0",
+  "clase": "dialogo",
+  "en": "Your party was healed!"
+ },
+ {
+  "id": "0x2E1007",
+  "clase": "dialogo",
+  "en": "It seems this switch doesn’t turn off…"
+ },
+ {
+  "id": "0x2E102E",
+  "clase": "dialogo",
+  "en": "Reset all the switches in the CASINO?\\nNote: No PURPLE COIN REFUNDS!"
+ },
+ {
+  "id": "0x2E1072",
+  "clase": "dialogo",
+  "en": "Click!"
+ },
+ {
+  "id": "0x2E1079",
+  "clase": "dialogo",
+  "en": "All the switches in the CASINO were\\nreset to their original state!"
+ },
+ {
+  "id": "0x2E10BC",
+  "clase": "dialogo",
+  "en": "I mean gosh, no refunds?!"
+ },
+ {
+  "id": "0x2E10D6",
+  "clase": "dialogo",
+  "en": "It’s a coin-operated switch! Pay 100\\nPURPLE COINS?"
+ },
+ {
+  "id": "0x2E1109",
+  "clase": "dialogo",
+  "en": "MARIO doesn’t have enough PURPLE\\nCOINS!"
+ },
+ {
+  "id": "0x2E1131",
+  "clase": "dialogo",
+  "en": "MARIO inserted 100 PURPLE COINS…"
+ },
+ {
+  "id": "0x2E1152",
+  "clase": "dialogo",
+  "en": "Something changed in the CASINO!"
+ },
+ {
+  "id": "0x2E1177",
+  "clase": "dialogo",
+  "en": "WAAAAAAH!"
+ },
+ {
+  "id": "0x2E1181",
+  "clase": "dialogo",
+  "en": "THUD!!!"
+ },
+ {
+  "id": "0x2E1189",
+  "clase": "suelto",
+  "en": "BOWSER"
+ },
+ {
+  "id": "0x2E1190",
+  "clase": "dialogo",
+  "en": "MARIO! HOW’D YOU GET HERE SO FAST?! I\\nJUST destroyed that WARP PIPE - I mean\\luh…\\p…those TOADs work fast on repairs, huh…"
+ },
+ {
+  "id": "0x2E1209",
+  "clase": "dialogo",
+  "en": "Never mind THAT!\\nKAMEK!\\pI NEED YOU FOR MARIO BUTT KICKING\\nTIME!"
+ },
+ {
+  "id": "0x2E124F",
+  "clase": "dialogo",
+  "en": "Be right there, your gambliness!"
+ },
+ {
+  "id": "0x2E1270",
+  "clase": "dialogo",
+  "en": "…You know what, take your time."
+ },
+ {
+  "id": "0x2E1290",
+  "clase": "dialogo",
+  "en": "MARIO! BACK TO BUTT KICKING TIME!"
+ },
+ {
+  "id": "0x2E12B2",
+  "clase": "dialogo",
+  "en": "KAMEK!!!\\nYOUR STRATEGY DIDN’T WORK!!!"
+ },
+ {
+  "id": "0x2E12D8",
+  "clase": "dialogo",
+  "en": "WATCH OUT!!!"
+ },
+ {
+  "id": "0x2E12E5",
+  "clase": "suelto",
+  "en": "LUIGI"
+ },
+ {
+  "id": "0x2E12EB",
+  "clase": "dialogo",
+  "en": "OOF! I’m so sorry! I don’t know where I’m\\ngoing!"
+ },
+ {
+  "id": "0x2E131C",
+  "clase": "dialogo",
+  "en": "MARIO! You don’t know how happy I am to\\nsee you!\\pThis casino is so weird, I have no idea\\nhow to get around in here!\\pBut… I feel a bit better knowing you’re\\nhere as well.\\pSay, how about we have a battle?\\nSomething about CAPTURE battles with\\lyou always seems to make me feel\\lbetter!"
+ },
+ {
+  "id": "0x2E1435",
+  "clase": "dialogo",
+  "en": "My PURPLE COINS!"
+ },
+ {
+  "id": "0x2E1446",
+  "clase": "dialogo",
+  "en": "RAAAAAH! HOW DO I KEEP LOSING?! TAKE\\nYOUR STUPID PURPLE COINS, MARIO!"
+ },
+ {
+  "id": "0x2E148C",
+  "clase": "dialogo",
+  "en": "KAMEK! You and I are going to have a\\nserious talk about these…strategies."
+ },
+ {
+  "id": "0x2E14D6",
+  "clase": "dialogo",
+  "en": "Now, is it this tile, or…"
+ },
+ {
+  "id": "0x2E14F0",
+  "clase": "dialogo",
+  "en": "RAAAAAAAAAAAAAAAAH!"
+ },
+ {
+  "id": "0x2E1504",
+  "clase": "dialogo",
+  "en": "I see you’re still as strong as ever,\\nBRO!\\pHere, take your PURPLE COINS, the\\nCASINO rules say I have to give them to\\lanyone I lose to here."
+ },
+ {
+  "id": "0x2E1590",
+  "clase": "dialogo",
+  "en": "That battle and all this sliding is\\nmaking me dizzy…\\pI think I need to go sit down for a bit…"
+ },
+ {
+  "id": "0x2E15EE",
+  "clase": "dialogo",
+  "en": "…Hey…bro… Don’t mind me,\\nI just…\\lreally enjoy this carpet…"
+ },
+ {
+  "id": "0x2E1629",
+  "clase": "dialogo",
+  "en": "Excuse me! Can you please come here for\\na moment?"
+ },
+ {
+  "id": "0x2E165B",
+  "clase": "dialogo",
+  "en": "This is your first visit to our CASINO,\\ncorrect? Do you have a COIN CASE?"
+ },
+ {
+  "id": "0x2E16A5",
+  "clase": "dialogo",
+  "en": "…Ah, it appears you do not. That’s\\nalright, please have this one on the\\lhouse."
+ },
+ {
+  "id": "0x2E16F4",
+  "clase": "dialogo",
+  "en": "Oh, you already have a COIN CASE."
+ },
+ {
+  "id": "0x2E1716",
+  "clase": "dialogo",
+  "en": "Now then, allow me to explain the rules\\nof this CASINO.\\pWALUIGI, who runs this CASINO, believes\\nin the philosophy of ’the rich get\\lricher’.\\pThis means, in order to progress\\nfurther into the CASINO to the\\lmachines with better odds, you need to\\lalready have quite a few PURPLE COINS.\\pPURPLE COINS can be obtained through\\nany means necessary throughout both\\lMAIN STREET and this CASINO.\\pYou’re not just restricted to gambling\\nat the slots in here.\\pUse your ingenuity to figure out the\\nbest way to acquire PURPLE COINS, and\\lmake your way to the final room with\\lWALUIGI.\\pOnly those capable of this are worth of\\nhis POWER STAR."
+ },
+ {
+  "id": "0x2E1984",
+  "clase": "dialogo",
+  "en": "Welcome to the CASINO."
+ },
+ {
+  "id": "0x2E199B",
+  "clase": "dialogo",
+  "en": "I’m sorry, but you don’t have a COIN\\nCASE. Please, take one on the house."
+ },
+ {
+  "id": "0x2E19E5",
+  "clase": "dialogo",
+  "en": "Welcome. You can exchange your coins\\nfor prizes here."
+ },
+ {
+  "id": "0x2E1A1B",
+  "clase": "dialogo",
+  "en": "You’d like the {STR_VAR_2}, correct?"
+ },
+ {
+  "id": "0x2E1A37",
+  "clase": "dialogo",
+  "en": "I’m sorry, but you don’t have enough\\nPURPLE COINS."
+ },
+ {
+  "id": "0x2E1A6A",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} was sent to the PC."
+ },
+ {
+  "id": "0x2E1A81",
+  "clase": "dialogo",
+  "en": "Welcome to MAIN STREET Casino!"
+ },
+ {
+  "id": "0x2E1AA0",
+  "clase": "dialogo",
+  "en": "You don’t seem to have a COIN CASE.\\pIf you talk to one of my associates,\\nyou may obtain one."
+ },
+ {
+  "id": "0x2E1AFD",
+  "clase": "dialogo",
+  "en": "It seems they’re too distracted to\\nnotice you…"
+ },
+ {
+  "id": "0x2E1B2C",
+  "clase": "dialogo",
+  "en": "What’s that, you’re new to the CASINO?\\nHere, take these."
+ },
+ {
+  "id": "0x2E1B65",
+  "clase": "dialogo",
+  "en": "Don’t expect this sort of kindness from\\nthe other patrons, though.\\pYou’ll likely have to battle them if you\\nwant any PURPLE COINS.\\pGood luck out there, my mustached\\nfriend."
+ },
+ {
+  "id": "0x2E1C12",
+  "clase": "dialogo",
+  "en": "Hmmm? You don’t have a COIN CASE?\\pGo talk to one of the nice ladies at the\\ncounter and come back afterwards then.\\pGood luck out there, my mustached\\nfriend."
+ },
+ {
+  "id": "0x2E1CAE",
+  "clase": "dialogo",
+  "en": "Good luck out there, my mustached\\nfriend."
+ },
+ {
+  "id": "0x2E1CD8",
+  "clase": "dialogo",
+  "en": "You already got my PURPLE COINS, I\\ndon’t have any more!"
+ },
+ {
+  "id": "0x2E1D10",
+  "clase": "dialogo",
+  "en": "Kekekek…you’ve fallen right into the\\ntrap.\\pThe trap of GAMBLING!\\nCome on, you know you want to!\\pAll you gotta do is win 15 PURPLE COINS\\nat the slot machine, or battle me!"
+ },
+ {
+  "id": "0x2E1DBB",
+  "clase": "dialogo",
+  "en": "Attaboy, let’s go gambling!"
+ },
+ {
+  "id": "0x2E1DD7",
+  "clase": "dialogo",
+  "en": "Remember, you need to earn at least 15\\nPURPLE COINS!\\pIf you can’t do it or go broke, well,\\nlet’s just say there’s another game I’m\\lpretty good at."
+ },
+ {
+  "id": "0x2E1E6A",
+  "clase": "dialogo",
+  "en": "No PURPLE COINS?!\\pMaybe after I beat you, think about\\ngetting a small loan!"
+ },
+ {
+  "id": "0x2E1EB6",
+  "clase": "dialogo",
+  "en": "No… my master plan to make money…"
+ },
+ {
+  "id": "0x2E1ED8",
+  "clase": "dialogo",
+  "en": "You maxxed out your COIN CASE?!\\pI’m not even going to try and make a\\nbet, just go ahead!"
+ },
+ {
+  "id": "0x2E1F31",
+  "clase": "dialogo",
+  "en": "Wait you actually did it?! Maybe I set\\nthe bar too low.\\pOh well. Rules are rules. Go on ahead."
+ },
+ {
+  "id": "0x2E1F90",
+  "clase": "dialogo",
+  "en": "You wimping out already? Or did you\\nthink a battle is more your speed?"
+ },
+ {
+  "id": "0x2E1FD7",
+  "clase": "dialogo",
+  "en": "So you want to play by your rules?\\nFine by me! I’m gonna hit it big!\\nJust you wait and see!"
+ },
+ {
+  "id": "0x2E2033",
+  "clase": "dialogo",
+  "en": "MARIO! Don’t take any more of my COINS!"
+ },
+ {
+  "id": "0x2E205B",
+  "clase": "dialogo",
+  "en": "Hey MARIO! Do you have games on your\\nTATTLEDEX?\\pNo? Then can I show you a game I like\\nplaying?"
+ },
+ {
+  "id": "0x2E20BA",
+  "clase": "dialogo",
+  "en": "Woo! MARIO to the roulette table!"
+ },
+ {
+  "id": "0x2E20DC",
+  "clase": "dialogo",
+  "en": "I’m not gonna let you move until you can\\nwin at least 30 PURPLE COINS!"
+ },
+ {
+  "id": "0x2E2123",
+  "clase": "dialogo",
+  "en": "You don’t have any PURPLE COINS?\\pI’m not giving you any of mine!"
+ },
+ {
+  "id": "0x2E2164",
+  "clase": "dialogo",
+  "en": "No… my hot streak is ruined!"
+ },
+ {
+  "id": "0x2E2181",
+  "clase": "dialogo",
+  "en": "You maxxed out your COIN CASE?!\\pI’m sorry for taking you as a mobile\\ngamer, go ahead!"
+ },
+ {
+  "id": "0x2E21D7",
+  "clase": "dialogo",
+  "en": "Aww man, I made a bet that you couldn’t\\ndo it…\\pGo ahead, I guess…"
+ },
+ {
+  "id": "0x2E2219",
+  "clase": "dialogo",
+  "en": "Oh, come on MARIO! Don’t quit while\\nyou’re still ahead!"
+ },
+ {
+  "id": "0x2E2251",
+  "clase": "dialogo",
+  "en": "I’m not too great at this game,\\nbut I’m learning!"
+ },
+ {
+  "id": "0x2E2283",
+  "clase": "dialogo",
+  "en": "Mr. HIGH ROLLER is on a winning streak!\\nCan anything stop him!"
+ },
+ {
+  "id": "0x2E22CE",
+  "clase": "dialogo",
+  "en": "I sense it.\\pA gamer."
+ },
+ {
+  "id": "0x2E22E3",
+  "clase": "dialogo",
+  "en": "You have been on a hot streak, haven’t\\nyou? Care to challenge mine?"
+ },
+ {
+  "id": "0x2E2327",
+  "clase": "dialogo",
+  "en": "Very well. To the slots."
+ },
+ {
+  "id": "0x2E2340",
+  "clase": "dialogo",
+  "en": "Earn at least 100 PURPLE COINS to be\\nseen as equal to the ultimate gamer."
+ },
+ {
+  "id": "0x2E238A",
+  "clase": "dialogo",
+  "en": "I must have been mistaken. You are no\\pgamer if you are broke!"
+ },
+ {
+  "id": "0x2E23C8",
+  "clase": "dialogo",
+  "en": "High roller yields…"
+ },
+ {
+  "id": "0x2E23DC",
+  "clase": "dialogo",
+  "en": "Ah, my mistake. You have already won the\\ngame before even gripping the\\lcontroller. I yield."
+ },
+ {
+  "id": "0x2E2438",
+  "clase": "dialogo",
+  "en": "Nothing surprises me anymore…\\pGo ahead, to meet the ultimate gamer…"
+ },
+ {
+  "id": "0x2E247C",
+  "clase": "dialogo",
+  "en": "Do you yield?"
+ },
+ {
+  "id": "0x2E248A",
+  "clase": "dialogo",
+  "en": "Very well. In my element"
+ },
+ {
+  "id": "0x2E24A3",
+  "clase": "dialogo",
+  "en": "Heh… you seem like a good\\ntarget to nab some PURPLE COINS from."
+ },
+ {
+  "id": "0x2E24E3",
+  "clase": "dialogo",
+  "en": "I was the target!"
+ },
+ {
+  "id": "0x2E24F5",
+  "clase": "dialogo",
+  "en": "Come back to bother me even more? Or\\nare you gonna give me my coins back?"
+ },
+ {
+  "id": "0x2E253F",
+  "clase": "dialogo",
+  "en": "WALUIGI’s poison types won’t be so\\neasy!"
+ },
+ {
+  "id": "0x2E2568",
+  "clase": "dialogo",
+  "en": "Bah! Take the PURPLE COINS and get out\\nof here."
+ },
+ {
+  "id": "0x2E2598",
+  "clase": "dialogo",
+  "en": "If I give you some PURPLE COINS, will\\nyou leave me alone already?"
+ },
+ {
+  "id": "0x2E25DA",
+  "clase": "dialogo",
+  "en": "And I was doing so well… Well, rules are\\nrules.\\pWinners of battles in the CASINO\\nreceive PURPLE COINS."
+ },
+ {
+  "id": "0x2E2641",
+  "clase": "dialogo",
+  "en": "Whew… I need a break. All of this\\nbattling for PURPLE COINS has really\\ltired me out, but I’m glad I at least\\ldon’t have to use the slots!"
+ },
+ {
+  "id": "0x2E26CB",
+  "clase": "dialogo",
+  "en": "Hey, have you checked out the prizes at\\nthe counter yet?\\pIt seems a bit odd, but they’re even\\noffering up some party members.\\pDoesn’t feel very legal, if you ask me."
+ },
+ {
+  "id": "0x2E2771",
+  "clase": "dialogo",
+  "en": "Whew! Nothing like a cold drink after a\\nwin at the slots!"
+ },
+ {
+  "id": "0x2E27AB",
+  "clase": "dialogo",
+  "en": "Wow Grandpa! You’re really good at\\nslots!\\pHow long did you say you’ve been\\ngambling for? 50 years?"
+ },
+ {
+  "id": "0x2E280E",
+  "clase": "dialogo",
+  "en": "It’s all in the wrist. Back in my day if\\nyou ran out of money, the Casino would\\ltake the shell off your back!"
+ },
+ {
+  "id": "0x2E287C",
+  "clase": "dialogo",
+  "en": "They say 90% of gamblers hit it big\\nright before they quit. That means if I\\lbet 90% of my PURPLE COINS, I’m bound\\lto win big!"
+ },
+ {
+  "id": "0x2E28FA",
+  "clase": "dialogo",
+  "en": "You’s better not be thinking about\\ncounting no cards and da sort! Da house\\lis always watching."
+ },
+ {
+  "id": "0x2E2959",
+  "clase": "dialogo",
+  "en": "Casino’s are great for the local\\neconomy! All the money goes to the top\\lso it’ll eventually trickle down!"
+ },
+ {
+  "id": "0x2E29C3",
+  "clase": "dialogo",
+  "en": "If only I could slow down the slot\\nmachines, then I can make sure I always\\lget three 7s!"
+ },
+ {
+  "id": "0x2E2A1C",
+  "clase": "dialogo",
+  "en": "I think WALUIGI’s POISON-TYPES are\\nmaking me halucinate. I swear I had 500\\lPURPLE COINS when I came in here."
+ },
+ {
+  "id": "0x2E2A89",
+  "clase": "dialogo",
+  "en": "I heard the PURPLE COIN market is\\nabout to crash, but that’s only a rumor,\\lright?"
+ },
+ {
+  "id": "0x2E2ADB",
+  "clase": "dialogo",
+  "en": "If I win enough PURPLE COINS, maybe I\\ndon’t have to work for BOWSER anymore!"
+ },
+ {
+  "id": "0x2E2B28",
+  "clase": "dialogo",
+  "en": "Come on LOADED DICE, don’t fail me now!\\pOh no! These are loaded to 1!"
+ },
+ {
+  "id": "0x2E2B6E",
+  "clase": "dialogo",
+  "en": "Always bet on green! It’s not fun\\nunless it’s thrilling."
+ },
+ {
+  "id": "0x2E2BA7",
+  "clase": "dialogo",
+  "en": "MAIN STREET is so seedy, sometimes I\\nthink the CASINO is more safe with all\\lthe security and cameras."
+ },
+ {
+  "id": "0x2E2C0D",
+  "clase": "dialogo",
+  "en": "Need a pick-me-up? Use some of your\\nPURPLE COINS on this vending machine,\\lit’ll heal your party right up!"
+ },
+ {
+  "id": "0x2E2C77",
+  "clase": "dialogo",
+  "en": "MARIO rummages through the trash…\\pNothing but half-eaten MUSHROOMS…"
+ },
+ {
+  "id": "0x2E2CBB",
+  "clase": "dialogo",
+  "en": "MARIO rummages through the trash…"
+ },
+ {
+  "id": "0x2E2CDD",
+  "clase": "dialogo",
+  "en": "Wow!\\nI can’t stop winning!"
+ },
+ {
+  "id": "0x2E2CF8",
+  "clase": "dialogo",
+  "en": "Let’s go gambling!"
+ },
+ {
+  "id": "0x2E2D0B",
+  "clase": "dialogo",
+  "en": "Aw dangit!"
+ },
+ {
+  "id": "0x2E2D16",
+  "clase": "dialogo",
+  "en": "WALUIGI’s room is up ahead. Want to go\\nin?"
+ },
+ {
+  "id": "0x2E2D41",
+  "clase": "dialogo",
+  "en": "Would you like to go back to the start\\nof the CASINO?"
+ },
+ {
+  "id": "0x2E2D77",
+  "clase": "dialogo",
+  "en": "You need to be facing the machine to\\nuse it!"
+ },
+ {
+  "id": "0x2E2EF2",
+  "clase": "dialogo",
+  "en": "That rod will let you catch fish of\\ngreater rarity, so what are you waiting\\lfor? Go try it out!"
+ },
+ {
+  "id": "0x2E2F52",
+  "clase": "dialogo",
+  "en": "Oh my! You seem like you could use some\\nrest, I insist."
+ },
+ {
+  "id": "0x2E2F8A",
+  "clase": "dialogo",
+  "en": "There we go, much better!"
+ },
+ {
+  "id": "0x2E32BD",
+  "clase": "dialogo",
+  "en": "So, MARIO. You’ve arrived."
+ },
+ {
+  "id": "0x2E32D8",
+  "clase": "dialogo",
+  "en": "Tell me, MARIO. Are you a… gamer?"
+ },
+ {
+  "id": "0x2E32FA",
+  "clase": "dialogo",
+  "en": "I like to think my existence, my\\npurpose, is to become the ultimate\\lgamer."
+ },
+ {
+  "id": "0x2E3345",
+  "clase": "dialogo",
+  "en": "Golf. Tennis. Racing. All are but a few\\nexamples of my gaming prowess."
+ },
+ {
+  "id": "0x2E338C",
+  "clase": "dialogo",
+  "en": "Now, a new game has been presented to\\nme, and I must master it."
+ },
+ {
+  "id": "0x2E33CC",
+  "clase": "dialogo",
+  "en": "MARIO! Do you think you can defeat me,\\nthe ultimate gamer? WAHAHAHA!"
+ },
+ {
+  "id": "0x2E3411",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAH!"
+ },
+ {
+  "id": "0x2E341E",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAAH!"
+ },
+ {
+  "id": "0x2E342C",
+  "clase": "dialogo",
+  "en": "WALUIGI disappeared!"
+ },
+ {
+  "id": "0x2E3441",
+  "clase": "dialogo",
+  "en": "…And left behind the CASINO KINGDOM\\nPOWER STAR!"
+ },
+ {
+  "id": "0x2E3471",
+  "clase": "dialogo",
+  "en": "He also left behind a TM!"
+ },
+ {
+  "id": "0x2E348B",
+  "clase": "dialogo",
+  "en": "There’s a label stitched onto the bag…\\pWALUIGI’S FAMOUS WARP POWDER -\\nShortcut to wherever your heart\\ldesires!\\pUse the so-called WARP POWDER?"
+ },
+ {
+  "id": "0x2E3519",
+  "clase": "dialogo",
+  "en": "It’s probably best to not trust\\nWALUIGI’s substances."
+ },
+ {
+  "id": "0x2E3553",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAAAAHHHHH!"
+ },
+ {
+  "id": "0x2E3567",
+  "clase": "dialogo",
+  "en": "Wah?"
+ },
+ {
+  "id": "0x2E356C",
+  "clase": "dialogo",
+  "en": "Ejected from MUSHROOM HILL yet again."
+ },
+ {
+  "id": "0x2E3592",
+  "clase": "dialogo",
+  "en": "WAH?! MARIO! YOU’RE ALWAYS HERE TO\\nRUIN MY DAY! GET OUT OF MY CASINO!"
+ },
+ {
+  "id": "0x2E35D8",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAAAAAAHHHHHH!"
+ },
+ {
+  "id": "0x2E35EF",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAH! CURSE YOU MARIOOOOOOO!"
+ },
+ {
+  "id": "0x2E3612",
+  "clase": "dialogo",
+  "en": "It seems WALUIGI dropped something on\\nhis way out."
+ }
+]

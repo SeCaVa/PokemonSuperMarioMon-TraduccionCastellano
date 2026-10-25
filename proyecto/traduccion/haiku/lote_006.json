@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "0x2D3E59",
+  "clase": "dialogo",
+  "en": "I’m sorry, please try again next time."
+ },
+ {
+  "id": "0x2D3E80",
+  "clase": "dialogo",
+  "en": "There you are, MARIO!\\pI hope you had fun in the HOLO BATTLES!\\nBut that doesn’t matter now!\\pWhat does matter is intensive testing\\nof my team! Are you ready?"
+ },
+ {
+  "id": "0x2D3F1C",
+  "clase": "dialogo",
+  "en": "It seems there’s a few more bugs I got\\nto work out, but everything seems to be\\lrunning to spec!\\pThanks for helping me test everything,\\nMARIO!"
+ },
+ {
+  "id": "0x2D3FAA",
+  "clase": "dialogo",
+  "en": "What’s that? You need the passcode for\\nWARIO’s studio?"
+ },
+ {
+  "id": "0x2D3FE1",
+  "clase": "dialogo",
+  "en": "That makes sense! The second word is\\nGONNA, but that’s all I know!\\pGood luck cracking the code!"
+ },
+ {
+  "id": "0x2D4041",
+  "clase": "dialogo",
+  "en": "MARIO found the second word to unlock\\nWARIO WARE, ’GONNA’!"
+ },
+ {
+  "id": "0x2D407C",
+  "clase": "dialogo",
+  "en": "We look forward to your next visit!"
+ },
+ {
+  "id": "0x2D40A0",
+  "clase": "dialogo",
+  "en": "Battle Sim Test"
+ },
+ {
+  "id": "0x2D40B0",
+  "clase": "dialogo",
+  "en": "Lost"
+ },
+ {
+  "id": "0x2D40B5",
+  "clase": "dialogo",
+  "en": "Disabling trainer flag so can be\\nrematched."
+ },
+ {
+  "id": "0x2D40E1",
+  "clase": "dialogo",
+  "en": "You found a secret! This totally isn’t a\\nquick fix to a bug!"
+ },
+ {
+  "id": "0x2D411E",
+  "clase": "dialogo",
+  "en": "You a new student at DIAMOND ACADEMY?\\pIf so, you should head over to the door\\non the left. That’s where the\\lclassrooms are."
+ },
+ {
+  "id": "0x2D419A",
+  "clase": "dialogo",
+  "en": "Huff… Gotta get this paperwork over to\\nthe teacher’s lounge!"
+ },
+ {
+  "id": "0x2D41D7",
+  "clase": "dialogo",
+  "en": "Did you also get detention? Man, this\\nstinks.\\pWe better head up to the teacher’s\\nlounge right away if we don’t wanna get\\lin even more trouble."
+ },
+ {
+  "id": "0x2D4266",
+  "clase": "dialogo",
+  "en": "Dang it, PENNY is still at the top of the\\nclass.\\pHm?"
+ },
+ {
+  "id": "0x2D429B",
+  "clase": "dialogo",
+  "en": "Do you mind? I’m checking the C.A.P.\\nCHALLENGE leaderboards."
+ },
+ {
+  "id": "0x2D42D8",
+  "clase": "dialogo",
+  "en": "You better get a move on through these\\ndoors if you don’t wanna be late for\\lclass!"
+ },
+ {
+  "id": "0x2D432B",
+  "clase": "dialogo",
+  "en": "Do you need something from the\\nteacher’s lounge?\\pOr are you just trying to cause\\ntrouble?"
+ },
+ {
+  "id": "0x2D43DF",
+  "clase": "dialogo",
+  "en": "I’m looking for a gift for my grandson.\\pHe really likes these energy drinks his\\nfavorite celebrity promotes but I can’t\\lseem to find it.\\pHe talks a lot about the ’gyatt’ flavor."
+ },
+ {
+  "id": "0x2D4491",
+  "clase": "dialogo",
+  "en": "This department store has everything\\nyou can ask for!\\pExcept whatever that old TOAD is\\nasking for."
+ },
+ {
+  "id": "0x2D45E8",
+  "clase": "dialogo",
+  "en": "Hmm…do I get MUSHROOMs here, or head\\nonto the roof to get NUTs from the\\lvending machine?"
+ },
+ {
+  "id": "0x2D4641",
+  "clase": "dialogo",
+  "en": "I like to stock up on ANTIDOTES and\\nPARALYZE HEAL to use in the middle of\\lbattles, but some people have been\\ltelling me that’s against the rules and\\lI should be banned for it?\\pI thought they made these items to be\\nused in battle, plus, who are others to\\ltell me how I should play the game,\\lother than the PRINCESS and PROFESSOR\\lof course!"
+ },
+ {
+  "id": "0x2D489B",
+  "clase": "dialogo",
+  "en": "SPEED BEAN SPEED BEAN SPEED BEAN\\nSPEED BEAN SPEED BEAN SPEED BEAN"
+ },
+ {
+  "id": "0x2D48DD",
+  "clase": "dialogo",
+  "en": "BEANs are a great way to boost the\\neffort values of CAPTURES, but they’re\\lpretty expensive.\\pSome people prefer reliable training\\nover drugs."
+ },
+ {
+  "id": "0x2D49EC",
+  "clase": "dialogo",
+  "en": "Hmmm… There sure are a lot of different\\nways the species of our world can\\levolve and become stronger."
+ },
+ {
+  "id": "0x2D4A52",
+  "clase": "dialogo",
+  "en": "But just because someone can evolve,\\ndoesn’t mean they always should. In\\lfact, this item here makes CAPTURES\\lstronger if they’re not yet at their\\lfull potential. Here, why don’t you have\\lit?"
+ },
+ {
+  "id": "0x2D4B11",
+  "clase": "dialogo",
+  "en": "Don’t worry, I have no use for the\\nstone. I’m not even a COMMANDER!"
+ },
+ {
+  "id": "0x2D4B55",
+  "clase": "dialogo",
+  "en": "I hope that peculiar stone is serving\\nyou well. Remember to give it a CAPTURE\\lthat has yet to evolve!"
+ },
+ {
+  "id": "0x2D4BBB",
+  "clase": "dialogo",
+  "en": "Some CAPTURES can evolve with stones.\\pCheck your TATTLEDEX to see which ones\\nyou need."
+ },
+ {
+  "id": "0x2D4CFB",
+  "clase": "dialogo",
+  "en": "Here, I’ll also hand you some {FONT 00}yawn{FONT 01} some\\nof my favorite snack."
+ },
+ {
+  "id": "0x2D4D3F",
+  "clase": "dialogo",
+  "en": "That TM contains {FONT 00}yawn{FONT 01} REST, something\\nI {FONT 00}yawn{FONT 01} need more of."
+ },
+ {
+  "id": "0x2D4D86",
+  "clase": "dialogo",
+  "en": "You know what would make this\\ndepartment store great?\\pA cereal floor!\\nWe can bowl up!\\pThe magic of cereal is you’re eating and\\ndrinking at the same time with one hand."
+ },
+ {
+  "id": "0x2D4E2E",
+  "clase": "dialogo",
+  "en": "I\\pI l\\pI I\\pI -"
+ },
+ {
+  "id": "0x2D4EB9",
+  "clase": "dialogo",
+  "en": "The view from here is nice, but being so\\nhigh up scares me… Sometimes it’s\\lbetter to just get to the ground and\\lrest, don’t you think? I’m sure your\\lCAPTURES would like to do so as well, so\\lwhy don’t I teach them how to use the\\lmove ROOST?"
+ },
+ {
+  "id": "0x2D4FA9",
+  "clase": "dialogo",
+  "en": "Who do you want me to teach ROOST to?"
+ },
+ {
+  "id": "0x2D4FCF",
+  "clase": "dialogo",
+  "en": "I knew you were the sensible type! Take\\nsome time and relax away from the skies."
+ },
+ {
+  "id": "0x2D5020",
+  "clase": "dialogo",
+  "en": "Are you sure? Being so high up all the\\ntime is scary…"
+ },
+ {
+  "id": "0x2D50E7",
+  "clase": "dialogo",
+  "en": "Well too bad, I don’t actually know how\\nto."
+ },
+ {
+  "id": "0x2D5113",
+  "clase": "dialogo",
+  "en": "WARIO’s game studio makes\\nsome…questionable video games.\\pI heard he was making something to\\nrival PYOROMON, but I just know it’s\\lgoing to be a bad knockoff."
+ },
+ {
+  "id": "0x2D51B0",
+  "clase": "dialogo",
+  "en": "I love DIAMOND CITY but I don’t think I\\ncan say the same about DIAMOND\\lSUBURBS.\\pCities are engines of creativity and\\nwealth creation, and low-density\\lsuburbs and exurbs exist to extract\\lthat wealth then use it to support\\lwasteful, inefficient, and\\lenvironmentally harmful lifestyles.\\pRead it up."
+ },
+ {
+  "id": "0x2D5363",
+  "clase": "dialogo",
+  "en": "I need to be on top because I have the\\nbest sense of direction!"
+ },
+ {
+  "id": "0x2D53A3",
+  "clase": "dialogo",
+  "en": "You’ll never know the feeling of getting\\nsandwiched by two of your friends\\lunless you try it."
+ },
+ {
+  "id": "0x2D5D10",
+  "clase": "suelto",
+  "en": "WARIO (PHONE)"
+ },
+ {
+  "id": "0x2D5D1E",
+  "clase": "dialogo",
+  "en": "JIMMY! How’s about you work on another\\ngame for me?"
+ },
+ {
+  "id": "0x2D5D52",
+  "clase": "suelto",
+  "en": "JIMMY T."
+ },
+ {
+  "id": "0x2D5D5B",
+  "clase": "dialogo",
+  "en": "Groovy!"
+ },
+ {
+  "id": "0x2D5D63",
+  "clase": "dialogo",
+  "en": "You can’t get JIMMY T.’s attention. He’s\\ngrooving too hard!"
+ },
+ {
+  "id": "0x2D5D9F",
+  "clase": "dialogo",
+  "en": "You ain’t ever gonna get JIMMY T.’s\\nattention like that, darling.\\pFollow his moves and show him you know\\nhow to boogie! You up for it, darling?"
+ },
+ {
+  "id": "0x2D5E2F",
+  "clase": "dialogo",
+  "en": "Woo! Just go with the flow and you’ll do\\ngreat!"
+ },
+ {
+  "id": "0x2D5E5F",
+  "clase": "dialogo",
+  "en": "Come back when you’re ready to boogie!"
+ },
+ {
+  "id": "0x2D5E86",
+  "clase": "dialogo",
+  "en": "Smooth moves out there, my mustached\\nfriend! Go on in!"
+ },
+ {
+  "id": "0x2D5EBD",
+  "clase": "dialogo",
+  "en": "Unless you wanna boogie some more with\\nJIMMY T.? What do you say, darling?"
+ },
+ {
+  "id": "0x2D5F08",
+  "clase": "dialogo",
+  "en": "Wanna play on hard mode?"
+ },
+ {
+  "id": "0x2D5F21",
+  "clase": "dialogo",
+  "en": "You ain’t ever gonna get JIMMY T.’s\\nattention like this, darling.\\pFollow his moves and show him you know\\nhow to boogie! You up for it, darling?"
+ },
+ {
+  "id": "0x2D5FB1",
+  "clase": "dialogo",
+  "en": "You’re a superstar, alright!"
+ },
+ {
+  "id": "0x2D5FCE",
+  "clase": "dialogo",
+  "en": "Hmm?"
+ },
+ {
+  "id": "0x2D5FD3",
+  "clase": "dialogo",
+  "en": "Groooovy!"
+ },
+ {
+  "id": "0x2D5FDD",
+  "clase": "dialogo",
+  "en": "Yeah! Dance dance dance!"
+ },
+ {
+  "id": "0x2D5FF6",
+  "clase": "dialogo",
+  "en": "Let’s get groovy!"
+ },
+ {
+  "id": "0x2D6008",
+  "clase": "dialogo",
+  "en": "Oh, too bad! You’ll have to try again\\nfrom the start."
+ },
+ {
+  "id": "0x2D603E",
+  "clase": "dialogo",
+  "en": "Smooth moves, man! JIMMY T. is waiting\\nfor you in the room ahead!"
+ },
+ {
+  "id": "0x2D6080",
+  "clase": "dialogo",
+  "en": "Smooth moves, man! Here, JIMMY T. wants\\nyou to have this."
+ },
+ {
+  "id": "0x2D60BA",
+  "clase": "dialogo",
+  "en": "And here’s a little something extra for\\nclearing hard mode!"
+ },
+ {
+  "id": "0x2D60F6",
+  "clase": "dialogo",
+  "en": "Come back whenever you wanna get your\\nboogie on!"
+ },
+ {
+  "id": "0x2D6127",
+  "clase": "dialogo",
+  "en": "The music is too loud to get their\\nattention."
+ },
+ {
+  "id": "0x2D6324",
+  "clase": "suelto",
+  "en": "JIMMY T."
+ },
+ {
+  "id": "0x2D632D",
+  "clase": "dialogo",
+  "en": "MARIO, honey!\\nThe first word is WARIO!"
+ },
+ {
+  "id": "0x2D6354",
+  "clase": "dialogo",
+  "en": "MARIO, when was the last time you’ve\\nbeen to CLUB SUGAR, honey?\\pI remember you came for those\\nbreakdancing courses, I hope you still\\lremember how.\\pThat’s because CLUB SUGAR hasn’t\\nchanged a bit, still a 24/7 party!\\pWhat do you need, honey?"
+ },
+ {
+  "id": "0x2D6444",
+  "clase": "dialogo",
+  "en": "You need the passcode for WARIO’s\\nstudio?\\pShow me love on the dance floor then!"
+ },
+ {
+  "id": "0x2D6494",
+  "clase": "dialogo",
+  "en": "Let’s get groovy!"
+ },
+ {
+  "id": "0x2D64A6",
+  "clase": "dialogo",
+  "en": "That’s what I’m talking about!"
+ },
+ {
+  "id": "0x2D64C5",
+  "clase": "dialogo",
+  "en": "Smooth moves, MARIO!\\pI would love to give you the whole\\npasscode, but I only know one word.\\pThe first word is\\n’WARIO’!\\pI hope that helps, and come by CLUB\\nSUGAR whenever you feel like dancing,\\lhoney!"
+ },
+ {
+  "id": "0x2D658D",
+  "clase": "dialogo",
+  "en": "MARIO found the first word to unlock\\nWARIO WARE, ’WARIO’!"
+ },
+ {
+  "id": "0x2D6AEA",
+  "clase": "suelto",
+  "en": "WARIO"
+ },
+ {
+  "id": "0x2D6AF0",
+  "clase": "dialogo",
+  "en": "…She’ll come through."
+ },
+ {
+  "id": "0x2D6B06",
+  "clase": "dialogo",
+  "en": "WAHAHAHAHAHA!"
+ },
+ {
+  "id": "0x2D6B14",
+  "clase": "dialogo",
+  "en": "This new game idea is brilliant!\\pSoon, I’ll have everyone playing my game\\ninstead of that stupid PYOROMON!\\pWAHAHAHAHA!"
+ },
+ {
+  "id": "0x2D6B8B",
+  "clase": "dialogo",
+  "en": "Hmm, I’ll need a catchy name for it,\\nsomething like PYOROMON."
+ },
+ {
+  "id": "0x2D6BC9",
+  "clase": "dialogo",
+  "en": "I’ve got it! WARIOMON! WAHAHAHAHA! Now\\nall I need to do is call up some chumps\\lto make the game for me!"
+ },
+ {
+  "id": "0x2D6C31",
+  "clase": "dialogo",
+  "en": "WAH?!\\nNo fair! No fair!\\pI put ONE day’s effort into this game,\\nand I lost?!\\pI even cut corners on the amount of\\nfriends I used to make this!\\pWhat gives?!"
+ },
+ {
+  "id": "0x2D6CCB",
+  "clase": "dialogo",
+  "en": "WARIO booted up the PC, frantically\\nchecking the game’s files."
+ },
+ {
+  "id": "0x2D6D7C",
+  "clase": "dialogo",
+  "en": "You got lucky MARIO!\\pMy game was supposed to defeat you,\\nbut I guess I’ll just have to take care\\lof you myself!\\p…If you decide to come over here.\\nWhat’s with that look? I’m not gonna\\lput that sorta effort in if I don’t have\\lto!"
+ },
+ {
+  "id": "0x2D6E60",
+  "clase": "dialogo",
+  "en": "Are you ready to face WARIO?"
+ },
+ {
+  "id": "0x2D6E7D",
+  "clase": "dialogo",
+  "en": "Decided against fighting WARIO."
+ },
+ {
+  "id": "0x2D6E9D",
+  "clase": "dialogo",
+  "en": "WAHAHAHA! Yeah, run away! Run away from\\nhow GREAT AND POWERFUL I AM!"
+ },
+ {
+  "id": "0x2D6EE2",
+  "clase": "dialogo",
+  "en": "WAHAHAHA!"
+ },
+ {
+  "id": "0x2D6EEC",
+  "clase": "dialogo",
+  "en": "WHAT?! IMPOSSIBLE!"
+ },
+ {
+  "id": "0x2D6EFF",
+  "clase": "dialogo",
+  "en": "WHAT?!\\nWHY CAN’T I WIIIIIN?!"
+ },
+ {
+  "id": "0x2D6F1C",
+  "clase": "dialogo",
+  "en": "THE DIAMOND CITY POWER STAR slipped\\nout of WARIO’s pocket and into MARIO’s\\lhands…"
+ },
+ {
+  "id": "0x2D6F6E",
+  "clase": "dialogo",
+  "en": "MARIO received the DIAMOND CITY POWER\\nSTAR!"
+ },
+ {
+  "id": "0x2D6F9A",
+  "clase": "dialogo",
+  "en": "I mean uh…csshh-looks like the camera\\nfeed is breaking up-csshhh!\\pWehehe… now’s my chance!"
+ },
+ {
+  "id": "0x2D6FF5",
+  "clase": "dialogo",
+  "en": "WAHAHAHAHA!\\pMARIO was too much of a coward to even\\nface me!\\pNow, all of DIAMOND CITY will know how\\ngreat I am!"
+ },
+ {
+  "id": "0x2D7064",
+  "clase": "dialogo",
+  "en": "MARIO?! You’re back already?!\\pI mean… I’ll just have to defeat you!\\pThat’ll REALLY show everyone how great\\nI am!"
+ },
+ {
+  "id": "0x2D70D5",
+  "clase": "dialogo",
+  "en": "WAHAHAHAHAHA!\\nIt’s done!\\pMy hit new game that’s going to make me\\nloads of money is complete! Now to sell\\lit!"
+ },
+ {
+  "id": "0x2D7142",
+  "clase": "dialogo",
+  "en": "MARIO?! What are you doing here?! How’d\\nyou get into my studio?!\\pWait! I just got one of my brilliant\\nideas!"
+ },
+ {
+  "id": "0x2D71AF",
+  "clase": "dialogo",
+  "en": "WARIO booted up the PC."
+ },
+ {
+  "id": "0x2D71C7",
+  "clase": "dialogo",
+  "en": "CREATURES OF DIAMOND CITY!\\pIt is I, WARIO, your most beloved and\\nstinkiest gamer!\\pToday, I have a special surprise for you\\nall!\\pI’m releasing a new game for you all to\\nbuy!\\pWARIOMON!\\pIt’s so much better than that stinking\\nPYOROMON that you’re all playing right\\lnow!\\pAnd to prove it, I have MARIO here to\\nwallow in defeat against my WARIOMON!\\pWAHAHAHAHA!"
+ },
+ {
+  "id": "0x2D7329",
+  "clase": "dialogo",
+  "en": "Something strange seems to be going on\\nwith WARIO’s PC…"
+ },
+ {
+  "id": "0x2D7361",
+  "clase": "dialogo",
+  "en": "{FONT 00}Is that supposed to happen?\\nI downloaded this off the internet…"
+ },
+ {
+  "id": "0x2D73A4",
+  "clase": "dialogo",
+  "en": "ERROR…"
+ },
+ {
+  "id": "0x2D73AB",
+  "clase": "dialogo",
+  "en": "It seems WARIO isn’t back yet. You\\nshould come back later."
+ },
+ {
+  "id": "0x2D73E6",
+  "clase": "dialogo",
+  "en": "It seems WARIO isn’t home."
+ },
+ {
+  "id": "0x2D7401",
+  "clase": "dialogo",
+  "en": "WAHAHAHA! Now that things have died\\ndown, I can finally get back to scamming\\lDIAMOND CITY!"
+ },
+ {
+  "id": "0x2D745C",
+  "clase": "dialogo",
+  "en": "WAH?! MARIO?! WHAT ARE YOU DOING BACK\\nHERE?"
+ },
+ {
+  "id": "0x2D7488",
+  "clase": "dialogo",
+  "en": "{FONT 00}Wait a minute. I can use this."
+ },
+ {
+  "id": "0x2D74AA",
+  "clase": "dialogo",
+  "en": "I mean-I KNEW you’d come back here,\\nCHAMPION MARIO! This is where I, the\\lgreat WARIO, planned to ambush you and\\ltake the title of C.A.P. CHAMPION for\\lmyself!\\pWAHAHAHAHA!"
+ },
+ {
+  "id": "0x2D7554",
+  "clase": "dialogo",
+  "en": "NO! MY GENIUS PLAN!"
+ },
+ {
+  "id": "0x2D7568",
+  "clase": "dialogo",
+  "en": "BAH! This isn’t worth my time! I’m going\\nback to MUSHROOM HILL where WALUIGI\\lwill help me cook up my next scheme!"
+ },
+ {
+  "id": "0x2D75DA",
+  "clase": "dialogo",
+  "en": "It seems WARIO dropped something on\\nhis way out."
+ },
+ {
+  "id": "0x2D77EE",
+  "clase": "dialogo",
+  "en": "Hey, my wife says I can’t keep all my\\nfindings, so you can have this!"
+ },
+ {
+  "id": "0x2D7834",
+  "clase": "dialogo",
+  "en": "I hope my treasure doesn’t become your\\ntrash!"
+ },
+ {
+  "id": "0x2D78C9",
+  "clase": "dialogo",
+  "en": "Pyoromon! Pyoromon!"
+ },
+ {
+  "id": "0x2D7D6C",
+  "clase": "dialogo",
+  "en": "Yooo MARIO…\\npass this around…"
+ },
+ {
+  "id": "0x2D7D8A",
+  "clase": "dialogo",
+  "en": "Make sure to say ’I love you’ often."
+ },
+ {
+  "id": "0x2D7DAF",
+  "clase": "dialogo",
+  "en": "MARIOooOoo, I’m jonesin’ for a\\nSHRoOoOoM right now."
+ },
+ {
+  "id": "0x2D7DE3",
+  "clase": "dialogo",
+  "en": "Bro…so…MARIOoOoOOo…\\nif you eat a mushroooom…\\land I’m I’m a mushroom…\\lw-what would happen if you eat me…?"
+ },
+ {
+  "id": "0x2D7E4C",
+  "clase": "dialogo",
+  "en": "Hey, MARIO, are we in a game, mon?"
+ },
+ {
+  "id": "0x2D7E6F",
+  "clase": "dialogo",
+  "en": "What is this, some sort of MARIO, mon?"
+ },
+ {
+  "id": "0x2D7E96",
+  "clase": "dialogo",
+  "en": "Broo, you ever been to DAISY’s crib. It\\nain’t even on the map."
+ },
+ {
+  "id": "0x2D7ED5",
+  "clase": "dialogo",
+  "en": "Bro, when you squish a GOOMBA, where\\ndoes it go?"
+ },
+ {
+  "id": "0x2D7F06",
+  "clase": "dialogo",
+  "en": "…\\p…\\p…\\pHe’s appears to be deep in thought."
+ },
+ {
+  "id": "0x2D7F30",
+  "clase": "dialogo",
+  "en": "Hey MARIO, you’re not wearing a wire, are\\nyou?"
+ },
+ {
+  "id": "0x2D7F5F",
+  "clase": "dialogo",
+  "en": "WALUIGI loves giving out that sticky\\nicky."
+ },
+ {
+  "id": "0x2D7F8A",
+  "clase": "dialogo",
+  "en": "Never invite BOWSER to a sesh.\\pBro tried to light up, burned my whole\\nhouse down."
+ },
+ {
+  "id": "0x2D7FDC",
+  "clase": "dialogo",
+  "en": "Call me ROSALINA the way I’m in another\\nGALAXY."
+ },
+ {
+  "id": "0x2D800C",
+  "clase": "dialogo",
+  "en": "Call me TEAM ROCKET the way I’m blasting\\noff."
+ },
+ {
+  "id": "0x2D803A",
+  "clase": "dialogo",
+  "en": "Bro, calm down, you’re always so\\nparanoid."
+ },
+ {
+  "id": "0x2D8065",
+  "clase": "dialogo",
+  "en": "This shroom ain’t nothing to me man."
+ },
+ {
+  "id": "0x2D808A",
+  "clase": "dialogo",
+  "en": "Do you think if MARIO greens out he\\nstarts calling himself LUIGI?"
+ },
+ {
+  "id": "0x2D80CC",
+  "clase": "dialogo",
+  "en": "Bro, what if there was this animal, that\\nwas like an alive GHOST MOUSE, but shot\\lelectricity out of its cheeks."
+ },
+ {
+  "id": "0x2D813C",
+  "clase": "dialogo",
+  "en": "I wonder what type I would be."
+ },
+ {
+  "id": "0x2D815B",
+  "clase": "dialogo",
+  "en": "They must have amnesia, they forgot\\nthat I’m him."
+ },
+ {
+  "id": "0x2D818D",
+  "clase": "dialogo",
+  "en": "Bro, POKéMON EMERALD came out over 20\\nyears ago."
+ },
+ {
+  "id": "0x2D81BE",
+  "clase": "dialogo",
+  "en": "We on that KOOPA TROOPA, explicitly\\ntrying to make them an endangered\\lspecies."
+ },
+ {
+  "id": "0x2D820D",
+  "clase": "dialogo",
+  "en": "We riding that RAINBOW ROAD,\\nfrontrunning with a SUPER HORN in my\\lleft hand and a BULLET BILL in my right."
+ },
+ {
+  "id": "0x2D8278",
+  "clase": "dialogo",
+  "en": "Call me WART the way I’m fading into\\nobscurity."
+ },
+ {
+  "id": "0x2D82A8",
+  "clase": "dialogo",
+  "en": "My doctor told me I have a VIRUS in my\\nsystem. I told him he’s here to help me\\lhack this whole game."
+ },
+ {
+  "id": "0x2D830D",
+  "clase": "dialogo",
+  "en": "I peaked when PEACH brought me to\\nSMASH BROS. Everything else became a\\llet down."
+ },
+ {
+  "id": "0x2D835E",
+  "clase": "dialogo",
+  "en": "What?\\nHuh?\\pI can’t hear you over how many PURPLE\\nCOINs I’m making."
+ },
+ {
+  "id": "0x2D83A1",
+  "clase": "dialogo",
+  "en": "I’m chaining ITEM BLOCKS like my life\\ndepends on it. GOLDEN MUSHROOMS into\\lSTARS to give my homie a kiss before\\lbedtime."
+ },
+ {
+  "id": "0x2D841A",
+  "clase": "dialogo",
+  "en": "That crown was a mistake."
+ },
+ {
+  "id": "0x2D8434",
+  "clase": "dialogo",
+  "en": "MUSHROOM boost real fast when I drive\\ncars."
+ },
+ {
+  "id": "0x2D8460",
+  "clase": "dialogo",
+  "en": "You all are my best bros."
+ },
+ {
+  "id": "0x2D847A",
+  "clase": "dialogo",
+  "en": "Yoshi."
+ },
+ {
+  "id": "0x2D8481",
+  "clase": "dialogo",
+  "en": "I had to item smuggle this through\\ncustoms.\\pCan’t get anything like this in the\\nMUSHROOM KINGDOM.\\pWe on that ISLE DELFINO."
+ },
+ {
+  "id": "0x2D84FC",
+  "clase": "dialogo",
+  "en": "I swear, this stuff brought me back\\nfrom the grave."
+ },
+ {
+  "id": "0x2D8530",
+  "clase": "dialogo",
+  "en": "It’s a picture of a clock that reads\\n4:20."
+ },
+ {
+  "id": "0x2D855B",
+  "clase": "dialogo",
+  "en": "There’s a man holding something in his\\nhands with text underneath reading,\\l’My doctor told me to eat more greens\\land MUSHROOMS. He knows best.’"
+ },
+ {
+  "id": "0x2D85EB",
+  "clase": "dialogo",
+  "en": "OH STARS, IT’S THE FUZZ!\\pWait, it’s just MARIO.\\nBro, come hang with us."
+ },
+ {
+  "id": "0x2D8633",
+  "clase": "dialogo",
+  "en": "It’s a little hard to breathe…"
+ },
+ {
+  "id": "0x2D86B9",
+  "clase": "dialogo",
+  "en": "VROOM VROOOM!"
+ },
+ {
+  "id": "0x2D86C7",
+  "clase": "dialogo",
+  "en": "Here comes my banana peel!"
+ },
+ {
+  "id": "0x2D87ED",
+  "clase": "dialogo",
+  "en": "He seems to be watching a documentary\\non dinosaurs."
+ },
+ {
+  "id": "0x2D888C",
+  "clase": "dialogo",
+  "en": "Hey, how many POWER STARS do you have?\\nWow, good on you!\\pYou didn’t even tell me how many you\\nhave? Shouldn’t matter, be happy with\\lhow far you’ve come!"
+ },
+ {
+  "id": "0x2D89AC",
+  "clase": "dialogo",
+  "en": "My PURPLE COINS from WORLD 4 are\\nuseless outside the casino!\\pOh boy, this is worse than the time I\\nvisited DAISY’S CASTLE."
+ },
+ {
+  "id": "0x2D919C",
+  "clase": "suelto",
+  "en": "TOADSWORTH"
+ },
+ {
+  "id": "0x2D91A7",
+  "clase": "dialogo",
+  "en": "MASTER MARIO! It is good to see you\\nonce more.\\pI got invited to teach at DIAMOND CITY\\nACADEMY on the subject of CAPTURE\\lcommand and only just arrived the other\\lday.\\pThere’s a lot to be learned about this\\nsystem, even if you don’t think so!\\pI suggest checking the blackboard\\nbehind me when you get a moment."
+ },
+ {
+  "id": "0x2D92DA",
+  "clase": "dialogo",
+  "en": "Since you’re here though, MASTER MARIO,\\nwould you assist me with one of my\\llessons?\\pI’m sure you’ll learn something new from\\nthe experience."
+ },
+ {
+  "id": "0x2D9367",
+  "clase": "dialogo",
+  "en": "Splendid! Then let us begin, posthaste."
+ },
+ {
+  "id": "0x2D938F",
+  "clase": "dialogo",
+  "en": "Very well, it is no worry.\\pI’ll be here whenever you are ready,\\nMASTER MARIO."
+ },
+ {
+  "id": "0x2D93DD",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, are you ready to assist\\nme with today’s lesson?"
+ },
+ {
+  "id": "0x2D941B",
+  "clase": "dialogo",
+  "en": "Thank you again for your help, MASTER\\nMARIO.\\pI should be giving a lesson about the\\nJUNGLE KINGDOM soon, so come back once\\lyou’ve obtained your fourth POWER\\lSTAR."
+ },
+ {
+  "id": "0x2D94BD",
+  "clase": "dialogo",
+  "en": "MASTER MARIO! How wonderful to see you\\nagain. I could use some help in teaching\\lmy class in the subject of the JUNGLE\\lKINGDOM’s WILD BATTLES.\\pAre you available to assist me?"
+ },
+ {
+  "id": "0x2D956B",
+  "clase": "dialogo",
+  "en": "Thank you again for your help, MASTER\\nMARIO.\\pI should be giving my final lesson soon,\\nso come back once you’ve obtained your\\lseventh POWER STAR."
+ },
+ {
+  "id": "0x2D95FC",
+  "clase": "dialogo",
+  "en": "MASTER MARIO! You’ve returned, just as\\nI was hoping. I’m preparing to give my\\lfinal lesson to my class, and could use\\lyour help.\\pI’m not teaching any special tactics or\\nanything this time, all I desire is to\\lput on a high-level battle for my\\lstudents.\\pWhat do you say?"
+ },
+ {
+  "id": "0x2D9709",
+  "clase": "dialogo",
+  "en": "MASTER MARIO! I’ve been conducting\\nsimple lessons since my job duties\\lshifted to MUSHROOM HILL. I take great\\ljoy in teaching these students in\\lhopes that they become C.A.P.\\lCHAMPIONS."
+ },
+ {
+  "id": "0x2D97C1",
+  "clase": "dialogo",
+  "en": "ahem…"
+ },
+ {
+  "id": "0x2D97C7",
+  "clase": "dialogo",
+  "en": "Good day, class. As you know, this will\\nbe my final specialized lesson at\\lDIAMOND ACADEMY.\\pAs such, all I desire to do is showcase a\\nhigh-level battle to you against\\lMASTER MARIO."
+ },
+ {
+  "id": "0x2D987B",
+  "clase": "dialogo",
+  "en": "Now then, I hope you’re all paying\\nattention!"
+ },
+ {
+  "id": "0x2D98A9",
+  "clase": "dialogo",
+  "en": "My, my, MASTER MARIO."
+ },
+ {
+  "id": "0x2D98BF",
+  "clase": "dialogo",
+  "en": "A stellar battle, as predicted. Class, I\\nhope you have enjoyed my lessons here.\\lNever forget what I taught you and\\lstrive to become C.A.P. CHAMPIONS!"
+ },
+ {
+  "id": "0x2D9955",
+  "clase": "dialogo",
+  "en": "That’ll be all for today, class. I hope\\nyou found today’s lesson helpful to\\lyour pursuit of POWER STARS!"
+ },
+ {
+  "id": "0x2D99BE",
+  "clase": "dialogo",
+  "en": "MASTER MARIO. As you already know, I\\nwas offered a job at MUSHROOM HILL by\\lthe PRINCESS.\\pI hope the students learned a thing or\\ntwo from seeing a faux ELITE FOUR\\lbattle between myself and the\\lCHAMPION."
+ },
+ {
+  "id": "0x2D9A88",
+  "clase": "dialogo",
+  "en": "MASTER MARIO. I’ve recently been\\noffered a job at MUSHROOM HILL by the\\lPRINCESS.\\pI am to stand at the pinnacle of C.A.P.\\nbattles as one who tests the greatest\\lCOMMANDERs.\\pWhile I cannot give you much advice in\\nregard to the final challenge, I hope\\lthis item will assist you."
+ },
+ {
+  "id": "0x2D9B9B",
+  "clase": "dialogo",
+  "en": "That is a LIFE ORB. It’ll vastly increase\\nthe strength of your CAPTURES at the\\lcost of some of their HP each turn.\\pPlease, use it in your challenge at\\nMUSHROOM HILL."
+ },
+ {
+  "id": "0x2D9C41",
+  "clase": "dialogo",
+  "en": "Good afternoon, class. Today, we’ll be\\nlearning about the WILD BATTLES of the\\lJUNGLE KINGDOM."
+ },
+ {
+  "id": "0x2D9C9F",
+  "clase": "dialogo",
+  "en": "PROFESSOR TOADSWORTH, why are they\\ncalled WILD BATTLES? Aren’t those what\\lwe call battles against CAPTURES not\\lunder someone’s command?"
+ },
+ {
+  "id": "0x2D9D27",
+  "clase": "dialogo",
+  "en": "Well said, young man. Honestly, we don’t\\nknow! The KONGS just decided this one\\lon their own.\\pWhat is important about the JUNGLE\\nKINGDOM’s WILD BATTLES is that they\\lare all {COLOR 08}{SHADOW 09}double battles!"
+ },
+ {
+  "id": "0x2D9DE9",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, would you please come\\nhere?"
+ },
+ {
+  "id": "0x2D9E13",
+  "clase": "dialogo",
+  "en": "I’m going to demonstrate a WILD BATTLE\\nwith MASTER MARIO. Make sure you’re\\lpaying attention!"
+ },
+ {
+  "id": "0x2D9E70",
+  "clase": "dialogo",
+  "en": "Masterfully done, MASTER MARIO."
+ },
+ {
+  "id": "0x2D9E90",
+  "clase": "dialogo",
+  "en": "And that, class, is how a WILD BATTLE\\nworks.\\pI hope you were paying extra attention,\\nbecause the team I used is actually\\lhalf of DONKEY KONG’s! Which means if\\lyou’re prepared for those three and\\lthat strategy, you’re prepared for the\\lJUNGLE KINGDOM’s POWER STAR!"
+ },
+ {
+  "id": "0x2D9F97",
+  "clase": "dialogo",
+  "en": "Many thanks, MASTER MARIO. The WILD\\nBATTLES of the JUNGLE KINGDOM can be\\lquite tricky, no?\\pPlease, I’d like you to have this."
+ },
+ {
+  "id": "0x2DA015",
+  "clase": "dialogo",
+  "en": "That item is called a FOCUS SASH, and is\\nquite helpful in WILD BATTLES.\\pIf you want more supplies to help you\\nprepare for the JUNGLE KINGDOM, might I\\lsuggest going to the TOAD TOWN BATTLE\\lSCHOOL? TOADETTE should have\\lchallenges based on WILD BATTLES, and\\lrewards to help even further."
+ },
+ {
+  "id": "0x2DA132",
+  "clase": "dialogo",
+  "en": "Good day, class. Today, we’ll be learning\\nabout the power of a CAPTURE’s {COLOR 08}{SHADOW 09}hidden\\labilities!"
+ },
+ {
+  "id": "0x2DA193",
+  "clase": "dialogo",
+  "en": "PROFESSOR TOADSWORTH, what’s a {COLOR 08}{SHADOW 09}hidden\\nability{COLOR 02}{SHADOW 03}?\\pI thought CAPTURES could only have two\\nabilities."
+ },
+ {
+  "id": "0x2DA200",
+  "clase": "dialogo",
+  "en": "An excellent question, young man.\\pAs you said, CAPTURES usually only have\\ntwo abilities.\\pHowever, there are also {COLOR 08}{SHADOW 09}hidden abilities\\n{COLOR 02}{SHADOW 03}that most CAPTURES can attain through\\lspecial means."
+ },
+ {
+  "id": "0x2DA2C3",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, would you come here?"
+ },
+ {
+  "id": "0x2DA2E6",
+  "clase": "dialogo",
+  "en": "I will now demonstrate a battle with\\nsome of my CAPTURES that have {COLOR 08}{SHADOW 09}hidden\\labilities {COLOR 02}{SHADOW 03}.\\pMake sure to pay close attention,\\nclass!"
+ },
+ {
+  "id": "0x2DA371",
+  "clase": "dialogo",
+  "en": "Well done, MASTER MARIO."
+ },
+ {
+  "id": "0x2DA38A",
+  "clase": "dialogo",
+  "en": "Brilliantly done, MASTER MARIO."
+ },
+ {
+  "id": "0x2DA3AA",
+  "clase": "dialogo",
+  "en": "And that, class, is the power of a\\nCAPTURE’s hidden ability.\\pI hope all of you found today’s lesson\\nenlightening."
+ },
+ {
+  "id": "0x2DA41C",
+  "clase": "dialogo",
+  "en": "But TOADSWORTH, how can a CAPTURE gain\\naccess to their hidden ability in the\\lfirst place?"
+ },
+ {
+  "id": "0x2DA476",
+  "clase": "dialogo",
+  "en": "How foolish of me, I forgot about this\\npart entirely! Apologies class, allow me\\lto elaborate.\\pA CAPTURE can have their ability\\nchanged to their hidden ability through\\lthe use of an {COLOR 08}{SHADOW 09}Ability Patch{COLOR 02}{SHADOW 03}.\\pAs you may expect, it is a rare item.\\nHowever, I hear you can get them from\\lTOADETTE over at the TOAD TOWN BATTLE\\lSCHOOL if you’re skilled enough…"
+ },
+ {
+  "id": "0x2DA5D9",
+  "clase": "dialogo",
+  "en": "That was brilliant, MASTER MARIO.\\pI’d like you to have this, as thanks for\\nassisting me with my lesson."
+ },
+ {
+  "id": "0x2DA641",
+  "clase": "dialogo",
+  "en": "The item I just gave you is known as an\\n{COLOR 08}{SHADOW 09}Ability Patch{COLOR 02}{SHADOW 03}.\\pLike I said in the lesson, this will\\nchange a CAPTURE of your choosing’s\\lability to its {COLOR 08}{SHADOW 09}hidden ability{COLOR 02}{SHADOW 03}.\\pUse it wisely, MASTER MARIO. If you’d\\nlike to check a CAPTURE’s {COLOR 08}{SHADOW 09}hidden ability{COLOR 02}{SHADOW 03}\\lprior to using the patch, I believe the\\lTATTLEDEX the PROFESSOR gave you can\\lprovide that information."
+ },
+ {
+  "id": "0x2DA7BA",
+  "clase": "dialogo",
+  "en": "Class has gotten real interesting ever\\nsince TOADSWORTH was appointed to be\\lour teacher.\\pHe’s really knowledgeable about\\nCAPTURE battles!"
+ },
+ {
+  "id": "0x2DA844",
+  "clase": "dialogo",
+  "en": "Hey! Battle me in a Pyoromon battle!\\nCome onnnnnnn."
+ },
+ {
+  "id": "0x2DA878",
+  "clase": "dialogo",
+  "en": "No way! I’m too busy playing SUPER\\nMARIO BROS. 3!"
+ },
+ {
+  "id": "0x2DA8AA",
+  "clase": "dialogo",
+  "en": "I’m not too great at CAPTURE battles…\\nBut TOADSWORTH is a great teacher!\\pI’m glad he got hired to teach us."
+ },
+ {
+  "id": "0x2DA916",
+  "clase": "dialogo",
+  "en": "TOADSWORTH had to leave rather\\nsuddenly, it seems. Apparently he had\\lto lead a group of TOADs to the METRO\\lKINGDOM, and won’t be back for some\\ltime."
+ },
+ {
+  "id": "0x2DA9AB",
+  "clase": "dialogo",
+  "en": "The students seem to be enjoying their\\nstudies much more since we hired\\lTOADSWORTH.\\pI knew this was the correct decision."
+ },
+ {
+  "id": "0x2DAD2A",
+  "clase": "dialogo",
+  "en": "PENNY! Gadgets and gizmos!"
+ },
+ {
+  "id": "0x2DAD4B",
+  "clase": "dialogo",
+  "en": "Of course, Mr. WARIO!"
+ },
+ {
+  "id": "0x2DAD61",
+  "clase": "dialogo",
+  "en": "So much to do to get me and this PYORO\\nready! Gotta keep on working!"
+ },
+ {
+  "id": "0x2DADAE",
+  "clase": "dialogo",
+  "en": "Oh… what am I going to do? How am I\\nsupposed to teach students about\\lCAPTURE battles if I’m so inexperienced\\lin them?!\\pAll I’ve got is the CAPTURE the\\nheadmaster gave me…\\pOhhh, I’m no good with this sorta stuff!"
+ },
+ {
+  "id": "0x2DAE82",
+  "clase": "dialogo",
+  "en": "Oh! Forgive me, didn’t see you there."
+ },
+ {
+  "id": "0x2DAEA8",
+  "clase": "dialogo",
+  "en": "Wait a moment… Are you… MARIO?!"
+ },
+ {
+  "id": "0x2DAEC8",
+  "clase": "dialogo",
+  "en": "You are! Oh, am I glad to see you!\\pYou see, here at DIAMOND ACADEMY, we’ve\\nbeen shifting our summer curriculum to\\lbe about CAPTURE battles in order to\\lincrease approval ratings with our\\lstudents.\\pOur staff has also been enjoying the\\nbreak from their regular lessons.\\pI’m also supposed to give a lesson on\\nCAPTURES soon!"
+ },
+ {
+  "id": "0x2DB008",
+  "clase": "dialogo",
+  "en": "There’s just one problem though…"
+ },
+ {
+  "id": "0x2DB029",
+  "clase": "dialogo",
+  "en": "I’m useless when it comes to CAPTURE\\nbattles!\\pI know a lot of theory, but all I have is\\nthe one the headmaster gave me!\\pThere’s nothing wrong with it, but\\nthere’s no way the students will pay\\lattention to my lesson if I use this\\lCAPTURE!\\pI need something that’s popular, like\\nPYORO!\\pYeah, if only I had PYORO to be my\\nCAPTURE… But wait, PYORO’s just a game\\lcharacter, right?"
+ },
+ {
+  "id": "0x2DB1A0",
+  "clase": "dialogo",
+  "en": "Where could I possibly find a PYORO…\\nAnd even then, how would I get it to be\\lmy CAPTURE?\\pOh… I’m in so much trouble!"
+ },
+ {
+  "id": "0x2DB215",
+  "clase": "dialogo",
+  "en": "Wait a minute, MARIO… You have a\\nPYORO?!\\pCould you… give it to me?\\pI need a CAPTURE that will be popular\\nwith the students in order to teach\\lthis lesson!\\pI’ll even trade you the CAPTURE that\\nthe headmaster gave me for it!"
+ },
+ {
+  "id": "0x2DB2F3",
+  "clase": "dialogo",
+  "en": "What, you don’t wanna give me that\\nPYORO?! Oh nonono… What am I going to\\ldo now?!"
+ },
+ {
+  "id": "0x2DB345",
+  "clase": "dialogo",
+  "en": "Ohhh, thank you so much MARIO! Now to\\nprepare for that lesson!"
+ },
+ {
+  "id": "0x2DB384",
+  "clase": "dialogo",
+  "en": "I say, this CAPTURE nonsense is going\\ntoo far!\\pAre we really expected to change our\\nentire curriculum just because of some\\lgame the PRINCESS of the MUSHROOM\\lKINGDOM is putting on?\\pI don’t care if it’s good for student\\nmorale!"
+ },
+ {
+  "id": "0x2DB466",
+  "clase": "dialogo",
+  "en": "Are you a student here? Here, have some\\ncandy and make sure to study hard!"
+ },
+ {
+  "id": "0x2DB4B1",
+  "clase": "dialogo",
+  "en": "That’s a special type of candy that will\\ngive your CAPTURES some experience.\\pThink of it as a little something to help\\nin your studies."
+ },
+ {
+  "id": "0x2DB539",
+  "clase": "dialogo",
+  "en": "Aren’t CAPTURE battles fun? I just love\\nboth teaching and participating in them!"
+ },
+ {
+  "id": "0x2DB58A",
+  "clase": "dialogo",
+  "en": "Excellent display of skills, young man!"
+ },
+ {
+  "id": "0x2DB5B2",
+  "clase": "dialogo",
+  "en": "I’m sorry, I just had to get in another\\nCAPTURE battle before my next lesson!\\lThey’re way too fun!"
+ },
+ {
+  "id": "0x2DB615",
+  "clase": "dialogo",
+  "en": "Kids these days, I swear… Always on\\ntheir GAMEBOY ADVANCEs playing SUPER\\lMARIO BROS. 3…\\pHonestly, they should be spending their\\ntime doing better things, like playing\\lSUPER MARIO BROS. 2!"
+ },
+ {
+  "id": "0x2DB6D1",
+  "clase": "dialogo",
+  "en": "Whew… got that paperwork taken care\\nof.\\pChanging our summer curriculum to be\\nabout CAPTURES has proven difficult\\lbut rewarding.\\pThe students really love the game that\\nPRINCESS PEACH has put on for our\\lworld!\\pDIAMOND CITY has been swept up in\\nCAPTURE battles everywhere thanks to\\lit!"
+ },
+ {
+  "id": "0x2DC2A3",
+  "clase": "dialogo",
+  "en": "Meanwhile…"
+ },
+ {
+  "id": "0x2DC2AE",
+  "clase": "dialogo",
+  "en": "Did you know this entire area used\\nto be a marsh?"
+ },
+ {
+  "id": "0x2DC2E0",
+  "clase": "dialogo",
+  "en": "The rain here proves it!"
+ },
+ {
+  "id": "0x2DC2F9",
+  "clase": "dialogo",
+  "en": "Ever since the CASINO opened up, this\\nroute has gone under quite a bit of\\ldevelopment.\\pIt’s almost unrecognizable from what it\\nused to look like!"
+ },
+ {
+  "id": "0x2DC38B",
+  "clase": "dialogo",
+  "en": "Great battle! Here’s your prize money…\\nhey wait a minute!\\pYou don’t have a COIN CASE?\\pHere on MAIN STREET, everyone uses\\nPURPLE COINS.\\pHere, let me get you situated…"
+ },
+ {
+  "id": "0x2DC431",
+  "clase": "dialogo",
+  "en": "And here’s your PURPLE COINS!"
+ },
+ {
+  "id": "0x2DC44F",
+  "clase": "dialogo",
+  "en": "Those are all anyone cares about\\naround here, so spend them wisely!"
+ },
+ {
+  "id": "0x2DC493",
+  "clase": "dialogo",
+  "en": "Weeee! Stomping around in these\\npuddles sure is fun!"
+ },
+ {
+  "id": "0x2DC4C8",
+  "clase": "dialogo",
+  "en": "Awwww… Now I’m just full of\\nmud…"
+ },
+ {
+  "id": "0x2DC4E9",
+  "clase": "dialogo",
+  "en": "This marsh has become so easy to play\\nin ever since the construction\\lhappened!"
+ },
+ {
+  "id": "0x2DC538",
+  "clase": "dialogo",
+  "en": "Huh, your prize? Oh, here you go mister!\\pI don’t really care about PURPLE COINS\\nor whatever these are anyways."
+ },
+ {
+  "id": "0x2DC5A7",
+  "clase": "dialogo",
+  "en": "Hey, what gives! I was about to catch\\nsomething big!"
+ },
+ {
+  "id": "0x2DC5DC",
+  "clase": "dialogo",
+  "en": "All washed up…"
+ },
+ {
+  "id": "0x2DC5EB",
+  "clase": "dialogo",
+  "en": "There isn’t really anything noteworthy\\nto catch here… Even the FISHBONE I\\lhave here is something I caught over in\\lDIAMOND CITY."
+ },
+ {
+  "id": "0x2DC66B",
+  "clase": "dialogo",
+  "en": "Eh, I guess it got away… Take your\\nPURPLE COINS and let me try again!"
+ },
+ {
+  "id": "0x2DC6B1",
+  "clase": "dialogo",
+  "en": "The PRINCESS accepted our petition\\nto become COMMANDERs!\\pHope you’re ready for our\\nWILD BATTLE style!"
+ },
+ {
+  "id": "0x2DC717",
+  "clase": "dialogo",
+  "en": "Awww…"
+ },
+ {
+  "id": "0x2DC71D",
+  "clase": "dialogo",
+  "en": "Hey! You don’t have enough party members!\\nCome back with at least two!"
+ },
+ {
+  "id": "0x2DC764",
+  "clase": "dialogo",
+  "en": "Seems we weren’t strong enough…"
+ },
+ {
+  "id": "0x2DC784",
+  "clase": "dialogo",
+  "en": "That was a great battle, mister! Here\\nyou go!"
+ },
+ {
+  "id": "0x2DC7B2",
+  "clase": "dialogo",
+  "en": "Check out this rare creature I fished\\nup out at sea!"
+ },
+ {
+  "id": "0x2DC7E7",
+  "clase": "dialogo",
+  "en": "My rare fish!"
+ },
+ {
+  "id": "0x2DC7F5",
+  "clase": "dialogo",
+  "en": "You won’t find any MAW-RAY out here. I\\nfound this beaut while I was fishing\\lout in the open waters!"
+ },
+ {
+  "id": "0x2DC859",
+  "clase": "dialogo",
+  "en": "Seems my rare catch wasn’t good\\nenough… Here’s your blasted PURPLE\\lCOINS."
+ },
+ {
+  "id": "0x2DC8A3",
+  "clase": "dialogo",
+  "en": "You’re almost to town, don’t\\ngive up!"
+ },
+ {
+  "id": "0x2DC8C9",
+  "clase": "dialogo",
+  "en": "Although me getting in your way\\nprobably isn’t helping…"
+ },
+ {
+  "id": "0x2DC901",
+  "clase": "dialogo",
+  "en": "You’re gonna love the CASINO that’s up\\nahead! A modern day marvel built by\\lWALUIGI!"
+ }
+]

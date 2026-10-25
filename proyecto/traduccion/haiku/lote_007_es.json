@@ -1,0 +1,1505 @@
+[
+ {
+  "id": "0x2DC955",
+  "clase": "dialogo",
+  "en": "That was a great battle! Here, you’re\\ngonna need these if you ever wanna\\lmake it into town.",
+  "es": "¡Menudo combate! Toma, te van a hacer falta si algún día quieres llegar al pueblo."
+ },
+ {
+  "id": "0x2DC9B1",
+  "clase": "dialogo",
+  "en": "Whew… Walking through all this rain sure\\nis exhausting…",
+  "es": "Uf… Caminar bajo toda esta lluvia agota de verdad…"
+ },
+ {
+  "id": "0x2DC9E9",
+  "clase": "dialogo",
+  "en": "The rain doesn’t seem to bother you\\none bit!",
+  "es": "¡La lluvia no parece molestarte lo más mínimo!"
+ },
+ {
+  "id": "0x2DCA16",
+  "clase": "dialogo",
+  "en": "It never stops raining here… I need to\\nhead back to town so I can see some\\lclear skies again.",
+  "es": "Aquí nunca para de llover… Tengo que volver al pueblo para ver otra vez el cielo despejado."
+ },
+ {
+  "id": "0x2DCA74",
+  "clase": "dialogo",
+  "en": "Whew, I better get out of here! What?\\nPURPLE COINS. OH! Sorry, here you go.",
+  "es": "¡Uf, más me vale largarme de aquí! ¿Qué? ¿MONEDAS MORADAS? ¡Oh! Perdona, toma."
+ },
+ {
+  "id": "0x2DCAC0",
+  "clase": "dialogo",
+  "en": "WORLD 4-1",
+  "es": "MUNDO 4-1"
+ },
+ {
+  "id": "0x2DCACA",
+  "clase": "dialogo",
+  "en": "Thanks so much for taking care of\\nthose two ruffians!\\pNow SMILE SQUARE can return to being a\\nplace of peace and friendship.",
+  "es": "¡Muchísimas gracias por encargarte de esos dos matones!\\p¡Ahora la SMILE SQUARE puede volver a ser un lugar de paz y amistad!"
+ },
+ {
+  "id": "0x2DCB46",
+  "clase": "dialogo",
+  "en": "Here, you deserve a little something\\nextra for your troubles.",
+  "es": "Toma, te mereces algo extra por las molestias."
+ },
+ {
+  "id": "0x2DCB84",
+  "clase": "dialogo",
+  "en": "Oh? You don’t have a COIN CASE? That\\nwon’t do. Here in MAIN STREET, nearly all\\lbusiness is done with PURPLE COINS\\lfrom the CASINO rather than the ones\\lyou’re used to. Here, take one.",
+  "es": "¿Oh? ¿No tienes MONEDERO? Así no puede ser. Aquí, en MAIN STREET, casi todos los negocios se hacen con MONEDAS MORADAS del CASINO en lugar de con las que sueles usar. Toma, coge una."
+ },
+ {
+  "id": "0x2DCC3B",
+  "clase": "dialogo",
+  "en": "MARIO got 100 PURPLE COINS.",
+  "es": "MARIO ha conseguido 100 MONEDAS MORADAS."
+ },
+ {
+  "id": "0x2DCC57",
+  "clase": "dialogo",
+  "en": "PURPLE COINS are invaluable here in\\nMAIN STREET. Make sure to use them\\lwisely.",
+  "es": "Las MONEDAS MORADAS no tienen precio aquí, en MAIN STREET. Asegúrate de usarlas con cabeza."
+ },
+ {
+  "id": "0x2DCCA6",
+  "clase": "dialogo",
+  "en": "This here is the recently built SMILE\\nSQUARE. It’s supposed to be a symbol of\\lfriendship amongst the citizens of\\lMAIN STREET, but these two ruffians\\lare bringing nothing but bad vibes! I\\ldon’t know what to do…",
+  "es": "Esta es la SMILE SQUARE, recién construida. Se supone que es un símbolo de amistad entre los ciudadanos de MAIN STREET, ¡pero estos dos matones solo traen malas vibraciones! No sé qué hacer…"
+ },
+ {
+  "id": "0x2DCD7C",
+  "clase": "dialogo",
+  "en": "No way! Us KOOPAs are way better suited\\nfor the role! I mean, have you SEEN LORD\\lBOWSER?\\pHe’s called the King of the KOOPAs for a\\nreason!",
+  "es": "¡Ni hablar! ¡Nosotros, los KOOPAs, estamos mucho mejor preparados para el puesto! Quiero decir, ¿has VISTO al SEÑOR BOWSER?\\p¡Lo llaman el rey de los KOOPAs por algo!"
+ },
+ {
+  "id": "0x2DCE06",
+  "clase": "dialogo",
+  "en": "Power to the people I say!\\pAnd by people, I mean GOOMBAs! GOOMBAs\\nare just as good as KOOPAs!",
+  "es": "¡El poder para el pueblo, digo yo!\\p¡Y por pueblo me refiero a los GOOMBAs! ¡Los GOOMBAs son igual de buenos que los KOOPAs!"
+ },
+ {
+  "id": "0x2DCE64",
+  "clase": "dialogo",
+  "en": "PRIVATE GOOMP, are you listening?\\pBOWSER is called the King of the\\nKOOPAs!\\pAs such, only a KOOPA is fit to be LORD\\nBOWSER’s right-hand minion!",
+  "es": "RECLUTA GOOMBILÓN, ¿me estás escuchando?\\pA BOWSER lo llaman el rey de los KOOPAs.\\p¡Por eso, solo un KOOPA es apto para ser el esbirro de confianza del SEÑOR BOWSER!"
+ },
+ {
+  "id": "0x2DCEF3",
+  "clase": "suelto",
+  "en": "PRIVATE GOOMP",
+  "es": "RECLUTA GOOMBILÓN"
+ },
+ {
+  "id": "0x2DCF01",
+  "clase": "dialogo",
+  "en": "But CORPORAL PARAPLONK, that’s just\\nplain unfair!\\pThe majority of LORD BOWSER’s minions\\naren’t even KOOPAs!\\pI don’t see what’s wrong with a GOOMBA\\nlike me taking up a leadership position.\\pI mean, didn’t you see CAPTAIN GOOMBA?\\pHe did a great job leading us minions a\\nwhile back against FAWFUL!",
+  "es": "¡Pero CABO PARATROOPI, eso es de lo más injusto!\\pLa mayoría de los esbirros del SEÑOR BOWSER ¡ni siquiera son KOOPAs!\\pNo veo qué tiene de malo que un GOOMBA como yo ocupe un puesto de liderazgo.\\pQuiero decir, ¿no viste al CAPITÁN GOOMBA?\\p¡Hizo un gran trabajo liderando esbirros hace un tiempo contra GRÁCOVITZ!"
+ },
+ {
+  "id": "0x2DD027",
+  "clase": "suelto",
+  "en": "PARAPLONK",
+  "es": "CABO PARATROOPI"
+ },
+ {
+  "id": "0x2DD031",
+  "clase": "dialogo",
+  "en": "PAH! CAPTAIN GOOMBA just got lucky!\\pA minion in the right time and place!\\pThat could have just as easily been a\\nKOOPA!",
+  "es": "¡BAH! ¡El CAPITÁN GOOMBA solo tuvo suerte!\\p¡Un esbirro en el momento y el lugar justos!\\p¡Podría haber sido igual de fácil un KOOPA!"
+ },
+ {
+  "id": "0x2DD0A8",
+  "clase": "dialogo",
+  "en": "…We’re getting nowhere with this.\\pWhere’s SERGEANT GUY when we need him\\nto be a tie breaker…",
+  "es": "…Así no llegamos a ninguna parte.\\p¿Dónde está el SARGENTO GUY cuando lo necesitamos para desempatar…?"
+ },
+ {
+  "id": "0x2DD105",
+  "clase": "dialogo",
+  "en": "Hey wait a minute… is that MARIO?!",
+  "es": "¡Eh, espera un momento… ¿es ese MARIO?!"
+ },
+ {
+  "id": "0x2DD128",
+  "clase": "suelto",
+  "en": "COPR.PARAPLONK",
+  "es": "CAB. CABO PARATROOPI"
+ },
+ {
+  "id": "0x2DD137",
+  "clase": "dialogo",
+  "en": "You’re right! Come on, we have to defeat\\nhim for LORD BOWSER!",
+  "es": "¡Tienes razón! ¡Vamos, tenemos que derrotarlo por el SEÑOR BOWSER!"
+ },
+ {
+  "id": "0x2DD175",
+  "clase": "dialogo",
+  "en": "Wait a moment, PARAPLONK!\\pThis is exactly what we needed… MARIO\\ncan be our unbiased third party!",
+  "es": "¡Espera un momento, CABO PARATROOPI!\\p¡Esto es justo lo que necesitábamos… MARIO puede ser nuestro tercero imparcial!"
+ },
+ {
+  "id": "0x2DD1D6",
+  "clase": "dialogo",
+  "en": "Really? I really think we should use\\nthis chance to defeat him… but I also\\lreallllly want to be proven right…",
+  "es": "¿En serio? Creo de verdad que deberíamos aprovechar esta oportunidad para derrotarlo… pero también quiero muchísimo que me den la razón…"
+ },
+ {
+  "id": "0x2DD244",
+  "clase": "dialogo",
+  "en": "MARIO!\\pWhat group of minions do you think is\\nmore fit to be LORD BOWSER’s right-hand\\lminion?\\pKOOPAs, of course, right?",
+  "es": "¡MARIO!\\p¿Qué grupo de esbirros crees que está más capacitado para ser el esbirro de confianza del SEÑOR BOWSER?\\p¡Los KOOPAs, claro, ¿verdad?!"
+ },
+ {
+  "id": "0x2DD2BB",
+  "clase": "dialogo",
+  "en": "No way! GOOMBAs for sure! Right, MARIO?",
+  "es": "¡Ni hablar! ¡GOOMBAs, sin duda! ¿Verdad, MARIO?"
+ },
+ {
+  "id": "0x2DD2E3",
+  "clase": "dialogo",
+  "en": "What group of BOWSER’s minions do you\\nthink is most suited to be his\\lright-hand minion?",
+  "es": "¿Qué grupo de esbirros de BOWSER crees que es el más adecuado para ser su esbirro de confianza?"
+ },
+ {
+  "id": "0x2DD33B",
+  "clase": "dialogo",
+  "en": "HAH! See, I told you so! KOOPAs reign\\nsupreme!",
+  "es": "¡JA! ¡Ya ves, te lo dije! ¡Los KOOPAs reinan por encima de todos!"
+ },
+ {
+  "id": "0x2DD36A",
+  "clase": "dialogo",
+  "en": "I thought better of you, MARIO… Looks\\nlike I have no choice but to fight to\\lprove the worth of all GOOMBAs!",
+  "es": "Pensaba mejor de ti, MARIO… Parece que no me queda más remedio que luchar para demostrar el valor de todos los GOOMBAs."
+ },
+ {
+  "id": "0x2DD3D6",
+  "clase": "dialogo",
+  "en": "Woah! MARIO’s choice got you a bit\\nupset, eh PRIVATE GOOMP?",
+  "es": "¡Vaya! La elección de MARIO te ha dejado un poco disgustado, ¿eh, RECLUTA GOOMBILÓN?"
+ },
+ {
+  "id": "0x2DD412",
+  "clase": "dialogo",
+  "en": "Don’t worry, MARIO! I’m sure PRIVATE\\nGOOMP will be no issue for you!",
+  "es": "¡No te preocupes, MARIO! ¡Seguro que el RECLUTA GOOMBILÓN no te dará ningún problema!"
+ },
+ {
+  "id": "0x2DD457",
+  "clase": "dialogo",
+  "en": "PARAPLONK! You’re supposed to help me\\ntake down MARIO!",
+  "es": "¡CABO PARATROOPI! ¡Se supone que me tienes que ayudar a derribar a MARIO!"
+ },
+ {
+  "id": "0x2DD48E",
+  "clase": "dialogo",
+  "en": "No way… How could I lose to you?!",
+  "es": "¡Imposible… ¿cómo he podido perder contra ti?!"
+ },
+ {
+  "id": "0x2DD4B0",
+  "clase": "dialogo",
+  "en": "For lack of a better phrase… I told you\\nso!\\pKOOPAs are LORD BOWSER’s most powerful\\nminions!",
+  "es": "A falta de una frase mejor… ¡Ya te lo dije!\\p¡Los KOOPAs son los esbirros más poderosos del SEÑOR BOWSER!"
+ },
+ {
+  "id": "0x2DD50E",
+  "clase": "dialogo",
+  "en": "You’ll pay for this, PARAPLONK!!!",
+  "es": "¡Me las pagarás, CABO PARATROOPI!!!"
+ },
+ {
+  "id": "0x2DD530",
+  "clase": "dialogo",
+  "en": "Thanks for helping me prove the might\\nof KOOPAs, MARIO!\\pHere, I’ll give you this as a way of\\nshowing just how grateful I am!",
+  "es": "¡Gracias por ayudarme a demostrar el poderío de los KOOPAs, MARIO!\\pToma, te doy esto para que veas lo agradecido que estoy."
+ },
+ {
+  "id": "0x2DD5AD",
+  "clase": "dialogo",
+  "en": "Don’t expect this sorta treatment from\\nnow on, though!\\pAnd make sure not to tell LORD BOWSER\\nabout what happened here!\\pNext time we meet, it’ll be as enemies!",
+  "es": "¡Pero no esperes este tipo de trato a partir de ahora!\\p¡Y asegúrate de no contarle al SEÑOR BOWSER lo que ha pasado aquí!\\p¡La próxima vez que nos veamos, será como enemigos!"
+ },
+ {
+  "id": "0x2DD64C",
+  "clase": "dialogo",
+  "en": "As if there was any doubt!\\pGOOMBAs as such an important part of\\nBOWSER’s army, so of course this was\\lthe obvious choice!",
+  "es": "¡Como si hubiera dudas!\\pLos GOOMBAs son una parte tan importante del ejército de BOWSER que, por supuesto, esta era la elección obvia."
+ },
+ {
+  "id": "0x2DD6C5",
+  "clase": "dialogo",
+  "en": "No way… Not only are KOOPAs just\\noutright cooler, but we’re stronger\\lthan GOOMBAs!\\pLooks like I’ll have to prove that to\\nyou by taking you down, MARIO!",
+  "es": "¡Imposible… los KOOPAs no solo somos mucho más chulos, sino que además somos más fuertes que los GOOMBAs!\\pParece que tendré que demostrártelo derrotándote, ¡MARIO!"
+ },
+ {
+  "id": "0x2DD75D",
+  "clase": "dialogo",
+  "en": "Don’t you think that’s a bit of an\\noverreaction?\\pAlthough I guess you wanted to fight\\nMARIO in the first place in order to\\lgain favor with LORD BOWSER…",
+  "es": "¿No crees que es un poco exagerado?\\pAunque supongo que querías pelear contra MARIO desde el principio para ganarte el favor del SEÑOR BOWSER…"
+ },
+ {
+  "id": "0x2DD7F5",
+  "clase": "dialogo",
+  "en": "Not to worry, MARIO! CORPORAL\\nPARAPLONK is the weakest of the ROYAL\\lGUARD.\\pKick his butt!",
+  "es": "¡No te preocupes, MARIO! El CABO PARATROOPI es el más débil de la GUARDIA REAL.\\p¡Dale una paliza!"
+ },
+ {
+  "id": "0x2DD84F",
+  "clase": "dialogo",
+  "en": "GOOMP! You traitor!",
+  "es": "¡RECLUTA GOOMBILÓN! ¡Eres un traidor!"
+ },
+ {
+  "id": "0x2DD863",
+  "clase": "dialogo",
+  "en": "WHAT?! I don’t get it!\\pKOOPAs are undeniably MUCH cooler than\\nGOOMBAs, so how could I lose?!",
+  "es": "¡¿QUÉ?! ¡No lo entiendo!\\pLos KOOPAs son innegablemente MUCHO más chulos que los GOOMBAs, ¡¿cómo he podido perder?!"
+ },
+ {
+  "id": "0x2DD8C0",
+  "clase": "dialogo",
+  "en": "Hah! Maybe next time you should focus\\non actually winning!",
+  "es": "¡Ja! ¡Quizá la próxima vez deberías centrarte en ganar de verdad!"
+ },
+ {
+  "id": "0x2DD8FB",
+  "clase": "dialogo",
+  "en": "I won’t forget this, PRIVATE GOOMP!\\pNext time, I’ll destroy you! You’ll see!",
+  "es": "¡No olvidaré esto, RECLUTA GOOMBILÓN!\\p¡La próxima vez te destruiré! ¡Ya verás!"
+ },
+ {
+  "id": "0x2DD948",
+  "clase": "dialogo",
+  "en": "I guess you’re not so bad, MARIO. Here,\\nyou can have these as thanks.",
+  "es": "Supongo que no eres tan malo, MARIO. Toma, quédate con estos como agradecimiento."
+ },
+ {
+  "id": "0x2DD98E",
+  "clase": "dialogo",
+  "en": "Next time we meet, it’ll be as sworn\\nenemies again!\\pI won’t show any mercy, so you better\\nnot either!",
+  "es": "¡La próxima vez que nos veamos, volveremos a ser enemigos jurados!\\p¡No tendré piedad, así que más te vale que tú tampoco la tengas!"
+ },
+ {
+  "id": "0x2DD9F4",
+  "clase": "suelto",
+  "en": "Both",
+  "es": "AMBOS"
+ },
+ {
+  "id": "0x2DD9F9",
+  "clase": "dialogo",
+  "en": "WHAT?!",
+  "es": "¡¿QUÉ?!"
+ },
+ {
+  "id": "0x2DDA00",
+  "clase": "dialogo",
+  "en": "I don’t think we heard that right… Did\\nyou say… SHY GUYS?",
+  "es": "No creo que lo hayamos oído bien… ¿Has dicho… SHY GUY?"
+ },
+ {
+  "id": "0x2DDA3A",
+  "clase": "dialogo",
+  "en": "I thought as much… So who do you\\nACTUALLY think is best suited to be\\lLORD BOWSER’s right-hand minion?",
+  "es": "Me lo imaginaba… Entonces, ¿quién crees DE VERDAD que es el más apto para ocupar el puesto de esbirro de confianza del SEÑOR BOWSER?"
+ },
+ {
+  "id": "0x2DDAA0",
+  "clase": "dialogo",
+  "en": "That’s it! Now you’re just trying to\\nmake us mad! Let’s get him, PRIVATE\\lGOOMP!",
+  "es": "¡Basta ya! ¡Solo intentas enfadarnos! ¡A por él, RECLUTA GOOMBILÓN!"
+ },
+ {
+  "id": "0x2DDAF0",
+  "clase": "dialogo",
+  "en": "You said it, CORPROAL PARAPLONK!",
+  "es": "¡Lo has dicho, CABO PARATROOPI!"
+ },
+ {
+  "id": "0x2DDB2D",
+  "clase": "dialogo",
+  "en": "PRIVATE GOOMP…",
+  "es": "RECLUTA GOOMBILÓN…"
+ },
+ {
+  "id": "0x2DDB3C",
+  "clase": "dialogo",
+  "en": "I know, CORPORAL PARAPLONK…",
+  "es": "Lo sé, CABO PARATROOPI…"
+ },
+ {
+  "id": "0x2DDB58",
+  "clase": "dialogo",
+  "en": "RUN AWAYYYYYYY!",
+  "es": "¡HUYEEEEEEE!"
+ },
+ {
+  "id": "0x2DDB68",
+  "clase": "dialogo",
+  "en": "It seems the two dropped something\\nwhile running…",
+  "es": "Parece que los dos han dejado caer algo al salir corriendo…"
+ },
+ {
+  "id": "0x2DDB9A",
+  "clase": "dialogo",
+  "en": "Hey, bub! You can’t just waltz on into\\nMAIN STREET like that!",
+  "es": "¡Eh, tú! ¡No puedes entrar así como así en MAIN STREET!"
+ },
+ {
+  "id": "0x2DDBD8",
+  "clase": "dialogo",
+  "en": "You gotta pay the toll if you wanna go\\nthrough.\\pNow then, do you have the PURPLE COINS\\nfor it or not?\\pIt’s gonna cost ya 425 of ’em.",
+  "es": "Tienes que pagar el peaje si quieres pasar.\\p¿Y bien? ¿Tienes las MONEDAS MORADAS para pagarlo o no?\\p¡Te costará 425 de ellas!"
+ },
+ {
+  "id": "0x2DDC5D",
+  "clase": "dialogo",
+  "en": "HEY! Ya trying to pull a fast one on me?\\pYou ain’t got enough PURPLE COINS! Now\\nSCRAM!",
+  "es": "¡EH! ¿Intentas tomarme el pelo?\\p¡No tienes suficientes MONEDAS MORADAS! ¡Ahora, LARGO!"
+ },
+ {
+  "id": "0x2DDCB4",
+  "clase": "dialogo",
+  "en": "Hehehe, thank you kindly!",
+  "es": "¡Jejeje, muchísimas gracias!"
+ },
+ {
+  "id": "0x2DDCCE",
+  "clase": "dialogo",
+  "en": "MARIO paid an outrageous 425 PURPLE\\nCOINS…",
+  "es": "MARIO ha pagado la escandalosa cantidad de 425 MONEDAS MORADAS…"
+ },
+ {
+  "id": "0x2DDCF9",
+  "clase": "dialogo",
+  "en": "Now then, if you’ll excuse me, I\\nhave…somewhere to be.",
+  "es": "Bueno, si me disculpas, tengo… un sitio al que ir."
+ },
+ {
+  "id": "0x2DDD30",
+  "clase": "dialogo",
+  "en": "Eh? You’re not paying? Then SCRAM!",
+  "es": "¿Eh? ¿No vas a pagar? ¡Pues LARGO!"
+ },
+ {
+  "id": "0x2DDD53",
+  "clase": "dialogo",
+  "en": "Hey there! Interested in making it to\\nMAIN STREET without paying that\\loutrageous sum to the guard?\\pWell have I got the deal for you!",
+  "es": "¡Eh, tú! ¿Te interesa llegar a MAIN STREET sin pagar esa cantidad escandalosa al guardia?\\p¡Pues tengo justo el trato que te conviene!"
+ },
+ {
+  "id": "0x2DDDD8",
+  "clase": "dialogo",
+  "en": "For just 100 PURPLE COINS, I’ll let you\\nsurf across this water here on a KOOPA\\lSHELL!\\pNo need for subsequent payments\\neither, you can use it as much as you\\llike!\\pSo? What do you say?",
+  "es": "¡Por solo 100 MONEDAS MORADAS te dejo surfear por esta agua sobre un CAPARAZÓN KOOPA!\\pTampoco hace falta pagar después: ¡puedes usarlo todas las veces que quieras!\\p¿Qué me dices?"
+ },
+ {
+  "id": "0x2DDE8F",
+  "clase": "dialogo",
+  "en": "Great choice, mister!",
+  "es": "¡Buena elección, amigo!"
+ },
+ {
+  "id": "0x2DDEA5",
+  "clase": "dialogo",
+  "en": "Wait… You don’t have enough PURPLE\\nCOINS! Come back when you can actually\\lafford this service!",
+  "es": "¡Espera… no tienes suficientes MONEDAS MORADAS! ¡Vuelve cuando puedas permitirte este servicio!"
+ },
+ {
+  "id": "0x2DDF04",
+  "clase": "dialogo",
+  "en": "Now then, have fun!",
+  "es": "¡Bueno, que te diviertas!"
+ },
+ {
+  "id": "0x2DDF18",
+  "clase": "dialogo",
+  "en": "Not interested, eh? That’s alright,\\nyou’ll change your mind once you see\\lwhat that guard is charging ya.",
+  "es": "¿No te interesa, eh? No pasa nada: cambiarás de opinión cuando veas lo que te cobra ese guardia."
+ },
+ {
+  "id": "0x2DDF81",
+  "clase": "dialogo",
+  "en": "Heya, mister! Enjoying your KOOPA\\nSHELL?",
+  "es": "¡Eh, amigo! ¿Disfrutas de tu CAPARAZÓN KOOPA?"
+ },
+ {
+  "id": "0x2DDFB0",
+  "clase": "dialogo",
+  "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?",
+  "es": "¡Eh, es MARIO!\\p¿Me conoces? ¡Todavía no, pero pronto lo harás!\\pMe llamo FRANK OTTO, pero puedes llamarme FOTTO. ¡Me gusta sacar fotos a la gente que juega al DESAFÍO C.A.P.!\\p¿Te importa que te haga una foto y la suba a internet?"
+ },
+ {
+  "id": "0x2DE090",
+  "clase": "dialogo",
+  "en": "Your photo in CASINO KINGDOM should be\\nposted now!\\pJust go to my account\\nfottocap.bsky.social!",
+  "es": "¡Tu foto de CASINO KINGDOM ya debería estar publicada!\\p¡Solo tienes que entrar en mi cuenta, fottocap.bsky.social!"
+ },
+ {
+  "id": "0x2DE0EF",
+  "clase": "dialogo",
+  "en": "Hey, MARIO! It’s me, FOTTO!\\pWant a picture taken for your time in\\nCASINO KINGDOM?",
+  "es": "¡Eh, MARIO! ¡Soy yo, FOTTO!\\p¿Quieres una foto de tu paso por CASINO KINGDOM?"
+ },
+ {
+  "id": "0x2DE141",
+  "clase": "dialogo",
+  "en": "MAIN STREET Rest House.",
+  "es": "POSADA de MAIN STREET."
+ },
+ {
+  "id": "0x2DE59F",
+  "clase": "dialogo",
+  "en": "Heh… Think you could get the POWER\\nSTAR without paying up?\\pThe boss sends his regards!",
+  "es": "Je… ¿Pensabas conseguir la ESTRELLA DE PODER sin pagar?\\p¡El jefe te manda sus saludos!"
+ },
+ {
+  "id": "0x2DE5F6",
+  "clase": "dialogo",
+  "en": "Lost 300 PURPLE COINS!",
+  "es": "¡Has perdido 300 MONEDAS MORADAS!"
+ },
+ {
+  "id": "0x2DE60D",
+  "clase": "dialogo",
+  "en": "Lost all of your PURPLE COINS!",
+  "es": "¡Has perdido todas tus MONEDAS MORADAS!"
+ },
+ {
+  "id": "0x2DE62C",
+  "clase": "dialogo",
+  "en": "From now on, you better be prepared to\\npay your interest on that loan ya took\\lfrom da boss!\\pAnd if you don’t have the PURPLE COINS,\\nwe’ll start taking your actual coins\\ltoo!\\pNow then… SCRAM!",
+  "es": "A partir de ahora, más te vale estar preparado para pagar los intereses del préstamo que pediste al jefe.\\p¡Y si no tienes MONEDAS MORADAS, empezaremos a quitarte también tus monedas de verdad!\\p¡Bueno… LARGO!"
+ },
+ {
+  "id": "0x2DE6EB",
+  "clase": "dialogo",
+  "en": "MAIN STREET STORE & PURPLE COIN\\nEXCHANGE",
+  "es": "TIENDA DE MAIN STREET &\\nCAMBIO DE MONEDAS MORADAS",
+  "fija": true
+ },
+ {
+  "id": "0x2DE714",
+  "clase": "dialogo",
+  "en": "MAIN STREET used to be a small little\\nvillage out in the marshes… Then\\lWALUIGI came and built that abhorrent\\lCASINO! Now all people can think about\\lis gambling away all their coins.",
+  "es": "MAIN STREET solía ser un pequeño pueblo en los pantanos… ¡Hasta que llegó WALUIGI y construyó ese horrible CASINO! Ahora la gente solo piensa en perder todas sus monedas jugando."
+ },
+ {
+  "id": "0x2DE7CA",
+  "clase": "dialogo",
+  "en": "Puddles like these are all that are left\\nof what MAIN STREET was before\\lWALUIGI set up his CASINO. This used to\\lbe a place of nature, but I suppose this\\lis good for business.",
+  "es": "Los charcos como estos son lo único que queda de lo que era MAIN STREET antes de que WALUIGI montara su CASINO. Antes esto era un lugar natural, pero supongo que así es mejor para los negocios."
+ },
+ {
+  "id": "0x2DE879",
+  "clase": "dialogo",
+  "en": "Even WALUIGI with all his money has had\\ntrouble developing the land past this\\lpoint. Be careful if you’re planning on\\lheading out there.",
+  "es": "Incluso WALUIGI, con todo su dinero, ha tenido problemas para urbanizar los terrenos más allá de este punto. Ten cuidado si piensas ir por allí."
+ },
+ {
+  "id": "0x2DE902",
+  "clase": "dialogo",
+  "en": "Gah! Screw this stupid CASINO! It’s\\nrigged, I tell you! Rigged! You there!\\lTake these coins away from me before I\\lget any more stupid ideas!",
+  "es": "¡Agh! ¡Al diablo con este estúpido CASINO! ¡Está amañado, te lo digo! ¡Amañado! ¡Oye, tú! ¡Quítame estas monedas de encima antes de que se me ocurran más ideas estúpidas!"
+ },
+ {
+  "id": "0x2DE98F",
+  "clase": "dialogo",
+  "en": "…You don’t have a COIN CASE?! I can’t\\neven throw these damned things away\\lproperly!!!",
+  "es": "…¿¡No tienes MONEDERO?! ¡Ni siquiera puedo deshacerme bien de estas malditas cosas!!!"
+ },
+ {
+  "id": "0x2DE9E5",
+  "clase": "dialogo",
+  "en": "You got 100 COINS.",
+  "es": "Has conseguido 100 MONEDAS."
+ },
+ {
+  "id": "0x2DE9F8",
+  "clase": "dialogo",
+  "en": "Those coins are the stupid currency\\nthat WALUIGI introduced here in MAIN\\lSTREET. It’s used for nearly everything\\lnowadays, but mostly gambling! Which is\\lwhy I don’t want it anymore!",
+  "es": "Esas monedas son una estúpida moneda que WALUIGI introdujo aquí en MAIN STREET. Hoy en día se usa para casi todo, ¡pero sobre todo para apostar! ¡Por eso ya no la quiero!"
+ },
+ {
+  "id": "0x2DEAAE",
+  "clase": "dialogo",
+  "en": "Keep the coins! I don’t want anything\\nto do with them anymore!",
+  "es": "¡Quédate con las monedas! ¡Ya no quiero saber nada de ellas!"
+ },
+ {
+  "id": "0x2DEAED",
+  "clase": "dialogo",
+  "en": "Don’t tell anyone, but the building we’re\\nbehind has an infamous LOAN SHARK.\\lLORD BOWSER borrowed some PURPLE\\lCOINS from him the other day, only to\\lfind himself riddled with debt! I would\\lstay clear of him if I were you.",
+  "es": "No se lo digas a nadie, pero detrás de este edificio hay un PRESTAMISTA tristemente famoso. El SEÑOR BOWSER le pidió unas MONEDAS MORADAS prestadas el otro día, ¡y acabó hasta arriba de deudas! Yo me mantendría lejos de él si fuera tú."
+ },
+ {
+  "id": "0x2DEBCA",
+  "clase": "dialogo",
+  "en": "The new MAIN STREET is great! Thanks to\\nWALUIGI’s CASINO, I can finally afford\\lanything I want! Sure, I may have\\lgotten just a biiiit lucky. I found a\\lnice man who loaned me a whopping 5,000\\lPURPLE COINS! Instead of gambling them\\laway, I used the funds to rent out a\\lnice flat where I can live out the rest\\lof my days in peace.",
+  "es": "¡La nueva MAIN STREET es genial! Gracias al CASINO de WALUIGI, ¡por fin puedo permitirme lo que quiera! Vale, quizá he tenido un poquito de suerte. ¡Encontré a un buen hombre que me prestó nada menos que 5000 MONEDAS MORADAS! En vez de apostarlas, usé el dinero para alquilar un piso bonito donde pasar en paz el resto de mis días."
+ },
+ {
+  "id": "0x2DED12",
+  "clase": "dialogo",
+  "en": "GOOOOOOOOOOMBA!",
+  "es": "GOOOOOOOOOMBA!"
+ },
+ {
+  "id": "0x2DED22",
+  "clase": "dialogo",
+  "en": "Huff puff…huff puff…\\pHey there…huff puff…huff puff…\\pWant some MAX NUT?\\nI’ll cut you a deal for a dozen.",
+  "es": "Uf… puf… uf… puf…\\p¡Eh, tú!… uf… puf… uf… puf…\\p¿Quieres una FRUTO MILAGROSO? Te hago precio por docena."
+ },
+ {
+  "id": "0x2DED8A",
+  "clase": "dialogo",
+  "en": "Not enough coins…huff…puff…",
+  "es": "No hay monedas suficientes… uf… puf…"
+ },
+ {
+  "id": "0x2DEDA6",
+  "clase": "dialogo",
+  "en": "MARIO gave 100 PURPLE COINS to the\\nTOAD.",
+  "es": "MARIO ha dado 100 MONEDAS MORADAS al TOAD."
+ },
+ {
+  "id": "0x2DEDCF",
+  "clase": "dialogo",
+  "en": "Here’s your MAX NUT\\n…huff…puff…straight from the source.",
+  "es": "Aquí tienes tu FRUTO MILAGROSO… uf… puf… ¡directamente de la fuente!"
+ },
+ {
+  "id": "0x2DEE08",
+  "clase": "dialogo",
+  "en": "MARIO gave 1000 PURPLE COINS to the\\nTOAD.",
+  "es": "MARIO ha dado 1000 MONEDAS MORADAS al TOAD."
+ },
+ {
+  "id": "0x2DEE32",
+  "clase": "dialogo",
+  "en": "Here’s your dozen MAX NUTs\\n…huff…puff…straight from the source.",
+  "es": "Aquí tienes tu docena de MAX NUTs… uf… puf… ¡directamente de la fuente!"
+ },
+ {
+  "id": "0x2DEE72",
+  "clase": "dialogo",
+  "en": "4-2 & GLITTERING CAVE {RIGHT_ARROW}\\pWARNING! CONSTRUCTION CANCELLED DUE\\nTO DANGERGOUS CONDITIONS!",
+  "es": "4-2 & GLITTERING CAVE {RIGHT_ARROW}\\p¡AVISO! OBRAS CANCELADAS POR\\nCONDICIONES PELIGROSAS.",
+  "fija": true
+ },
+ {
+  "id": "0x2DEED5",
+  "clase": "dialogo",
+  "en": "{FONT 00}I got something that literally everyone\\nis asking for. Hard to come by, and only\\lthe stinkiest of people own.",
+  "es": "{FONT 00}Tengo algo que todo el mundo busca.\\nDifícil de conseguir, y solo lo tienen\\llos tipos más sórdidos."
+ },
+ {
+  "id": "0x2DEF46",
+  "clase": "dialogo",
+  "en": "{FONT 00}9999 PURPLE COINS.",
+  "es": "{FONT 00}9999 MONEDAS MORADAS."
+ },
+ {
+  "id": "0x2DEF5C",
+  "clase": "dialogo",
+  "en": "{FONT 00}Don’t take me for a fool, this stuff is\\npreemo.",
+  "es": "{FONT 00}No me tomes por tonto, esto es\\nde primera."
+ },
+ {
+  "id": "0x2DEF8F",
+  "clase": "dialogo",
+  "en": "MARIO gave 9999 PURPLE COINS to the\\nSHADY DEALER.",
+  "es": "MARIO ha dado 9999 MONEDAS MORADAS al TRAFICANTE."
+ },
+ {
+  "id": "0x2DEFC1",
+  "clase": "dialogo",
+  "en": "{FONT 00}Don’t tell no one where you got this.",
+  "es": "{FONT 00}No le digas a nadie dónde\\nlo has conseguido."
+ },
+ {
+  "id": "0x2DEFEA",
+  "clase": "dialogo",
+  "en": "Come back when you got the PURPLE.",
+  "es": "Vuelve cuando tengas las PURPLE."
+ },
+ {
+  "id": "0x2DF0AF",
+  "clase": "dialogo",
+  "en": "There’s a lot of bad people around MAIN\\nSTREET. Keep yourself safe, MARIO.",
+  "es": "Hay mucha gente mala por MAIN STREET. Cuídate, MARIO."
+ },
+ {
+  "id": "0x2DF0FA",
+  "clase": "dialogo",
+  "en": "I didn’t know there was a worse\\ninfluence than BOWSER…\\pWALUIGI…",
+  "es": "No sabía que hubiera una influencia peor que la de BOWSER…\\pWALUIGI…"
+ },
+ {
+  "id": "0x2DF13A",
+  "clase": "dialogo",
+  "en": "I heard that 90% of gamblers strike big\\nright before they quit!",
+  "es": "¡Me han dicho que el 90 % de los apostadores gana a lo grande justo antes de dejarlo!"
+ },
+ {
+  "id": "0x2DF2AC",
+  "clase": "dialogo",
+  "en": "Very well.",
+  "es": "Muy bien."
+ },
+ {
+  "id": "0x2DF2B7",
+  "clase": "dialogo",
+  "en": "Here’s the current exchange rate.",
+  "es": "Este es el tipo de cambio actual."
+ },
+ {
+  "id": "0x2DF2D9",
+  "clase": "dialogo",
+  "en": "I don’t trust some of the products sold\\nhere. I keep seeing this weird\\lingredient called MSG.\\pI think it stands for mushroom-sodium\\nglutamate.",
+  "es": "No me fío de algunos productos que venden aquí. Siempre veo este ingrediente raro llamado MSG.\\pCreo que significa “seta-sodio glutamato”."
+ },
+ {
+  "id": "0x2DF368",
+  "clase": "dialogo",
+  "en": "I just lost all my PURPLE COINs in the\\nCASINO. Now I gotta live in the MART\\lwith my bro.",
+  "es": "¡Acabo de perder todas mis MONEDAS MORADAS en el CASINO! Ahora tengo que vivir en la TIENDA con mi hermano."
+ },
+ {
+  "id": "0x2E0F74",
+  "clase": "dialogo",
+  "en": "A vending machine! What would you like\\nto do?",
+  "es": "¡Una máquina expendedora! ¿Qué quieres hacer?"
+ },
+ {
+  "id": "0x2E0FA2",
+  "clase": "dialogo",
+  "en": "You don’t have enough P. COINS.",
+  "es": "No tienes suficientes MONEDAS MORADAS."
+ },
+ {
+  "id": "0x2E0FC2",
+  "clase": "dialogo",
+  "en": "Your party is already full HP.",
+  "es": "Tu equipo ya tiene los PS al máximo."
+ },
+ {
+  "id": "0x2E0FE1",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} was healed!",
+  "es": "¡{STR_VAR_2} ha sido curado!"
+ },
+ {
+  "id": "0x2E0FF0",
+  "clase": "dialogo",
+  "en": "Your party was healed!",
+  "es": "¡Tu equipo ha sido curado!"
+ },
+ {
+  "id": "0x2E1007",
+  "clase": "dialogo",
+  "en": "It seems this switch doesn’t turn off…",
+  "es": "Parece que este interruptor no se apaga…"
+ },
+ {
+  "id": "0x2E102E",
+  "clase": "dialogo",
+  "en": "Reset all the switches in the CASINO?\\nNote: No PURPLE COIN REFUNDS!",
+  "es": "¿Restablecer todos los interruptores del CASINO?\\nNota: ¡sin devoluciones de MONEDAS MORADAS!"
+ },
+ {
+  "id": "0x2E1072",
+  "clase": "dialogo",
+  "en": "Click!",
+  "es": "¡Clic!"
+ },
+ {
+  "id": "0x2E1079",
+  "clase": "dialogo",
+  "en": "All the switches in the CASINO were\\nreset to their original state!",
+  "es": "¡Todos los interruptores del CASINO se han restablecido a su estado original!"
+ },
+ {
+  "id": "0x2E10BC",
+  "clase": "dialogo",
+  "en": "I mean gosh, no refunds?!",
+  "es": "¡Vaya! ¿Sin devoluciones?"
+ },
+ {
+  "id": "0x2E10D6",
+  "clase": "dialogo",
+  "en": "It’s a coin-operated switch! Pay 100\\nPURPLE COINS?",
+  "es": "¡Es un interruptor de monedas! ¿Pagar 100 MONEDAS MORADAS?"
+ },
+ {
+  "id": "0x2E1109",
+  "clase": "dialogo",
+  "en": "MARIO doesn’t have enough PURPLE\\nCOINS!",
+  "es": "¡MARIO no tiene suficientes MONEDAS MORADAS!"
+ },
+ {
+  "id": "0x2E1131",
+  "clase": "dialogo",
+  "en": "MARIO inserted 100 PURPLE COINS…",
+  "es": "MARIO ha insertado 100 MONEDAS MORADAS…"
+ },
+ {
+  "id": "0x2E1152",
+  "clase": "dialogo",
+  "en": "Something changed in the CASINO!",
+  "es": "¡Algo ha cambiado en el CASINO!"
+ },
+ {
+  "id": "0x2E1177",
+  "clase": "dialogo",
+  "en": "WAAAAAAH!",
+  "es": "¡WAAAAAAH!"
+ },
+ {
+  "id": "0x2E1181",
+  "clase": "dialogo",
+  "en": "THUD!!!",
+  "es": "¡¡¡PUM!!!"
+ },
+ {
+  "id": "0x2E1189",
+  "clase": "suelto",
+  "en": "BOWSER",
+  "es": "BOWSER"
+ },
+ {
+  "id": "0x2E1190",
+  "clase": "dialogo",
+  "en": "MARIO! HOW’D YOU GET HERE SO FAST?! I\\nJUST destroyed that WARP PIPE - I mean\\luh…\\p…those TOADs work fast on repairs, huh…",
+  "es": "¡MARIO! ¿¡CÓMO HAS LLEGADO TAN RÁPIDO?! Acabo de destruir esa TUBERÍA… quiero decir, eh…\\p…esos TOADs sí que trabajan rápido en las reparaciones, ¿eh?…"
+ },
+ {
+  "id": "0x2E1209",
+  "clase": "dialogo",
+  "en": "Never mind THAT!\\nKAMEK!\\pI NEED YOU FOR MARIO BUTT KICKING\\nTIME!",
+  "es": "¡Olvídate de ESO!\\n¡KAMEK!\\p¡NECESITO TU AYUDA PARA LA HORA DE DARLE PALIZA A MARIO!"
+ },
+ {
+  "id": "0x2E124F",
+  "clase": "dialogo",
+  "en": "Be right there, your gambliness!",
+  "es": "¡Ya voy, su ludopatía!"
+ },
+ {
+  "id": "0x2E1270",
+  "clase": "dialogo",
+  "en": "…You know what, take your time.",
+  "es": "…¿Sabes qué? Tómate tu tiempo."
+ },
+ {
+  "id": "0x2E1290",
+  "clase": "dialogo",
+  "en": "MARIO! BACK TO BUTT KICKING TIME!",
+  "es": "¡MARIO! ¡VUELVE LA HORA DE DARTE UNA PALIZA!"
+ },
+ {
+  "id": "0x2E12B2",
+  "clase": "dialogo",
+  "en": "KAMEK!!!\\nYOUR STRATEGY DIDN’T WORK!!!",
+  "es": "¡¡KAMEK!!!\\n¡¡TU ESTRATEGIA NO HA FUNCIONADO!!!"
+ },
+ {
+  "id": "0x2E12D8",
+  "clase": "dialogo",
+  "en": "WATCH OUT!!!",
+  "es": "¡¡CUIDADO!!!"
+ },
+ {
+  "id": "0x2E12E5",
+  "clase": "suelto",
+  "en": "LUIGI",
+  "es": "LUIGI"
+ },
+ {
+  "id": "0x2E12EB",
+  "clase": "dialogo",
+  "en": "OOF! I’m so sorry! I don’t know where I’m\\ngoing!",
+  "es": "¡UF! ¡Perdona, lo siento mucho! ¡No sé por dónde voy!"
+ },
+ {
+  "id": "0x2E131C",
+  "clase": "dialogo",
+  "en": "MARIO! You don’t know how happy I am to\\nsee you!\\pThis casino is so weird, I have no idea\\nhow to get around in here!\\pBut… I feel a bit better knowing you’re\\nhere as well.\\pSay, how about we have a battle?\\nSomething about CAPTURE battles with\\lyou always seems to make me feel\\lbetter!",
+  "es": "¡MARIO! ¡No sabes lo contento que estoy de verte!\\pEste casino es muy raro, ¡no tengo ni idea de cómo moverme por aquí!\\pPero… me siento un poco mejor sabiendo que tú también estás aquí.\\p¿Qué tal si echamos un combate? ¡Los combates de CAPTURA contigo siempre me hacen sentir mejor!"
+ },
+ {
+  "id": "0x2E1435",
+  "clase": "dialogo",
+  "en": "My PURPLE COINS!",
+  "es": "¡Mis MONEDAS MORADAS!"
+ },
+ {
+  "id": "0x2E1446",
+  "clase": "dialogo",
+  "en": "RAAAAAH! HOW DO I KEEP LOSING?! TAKE\\nYOUR STUPID PURPLE COINS, MARIO!",
+  "es": "¡¡RAAAAH!! ¡¿CÓMO SIGO PERDIENDO?! ¡QUÉDATE CON TUS ESTÚPIDAS MONEDAS MORADAS, MARIO!"
+ },
+ {
+  "id": "0x2E148C",
+  "clase": "dialogo",
+  "en": "KAMEK! You and I are going to have a\\nserious talk about these…strategies.",
+  "es": "¡KAMEK! Tú y yo vamos a tener una charla seria sobre estas… estrategias."
+ },
+ {
+  "id": "0x2E14D6",
+  "clase": "dialogo",
+  "en": "Now, is it this tile, or…",
+  "es": "Ahora, ¿es esta casilla o…?"
+ },
+ {
+  "id": "0x2E14F0",
+  "clase": "dialogo",
+  "en": "RAAAAAAAAAAAAAAAAH!",
+  "es": "¡RAAAAAAAAAAAAAAAAH!"
+ },
+ {
+  "id": "0x2E1504",
+  "clase": "dialogo",
+  "en": "I see you’re still as strong as ever,\\nBRO!\\pHere, take your PURPLE COINS, the\\nCASINO rules say I have to give them to\\lanyone I lose to here.",
+  "es": "¡Veo que sigues tan fuerte como siempre, HERMANO!\\pToma tus MONEDAS MORADAS. Las reglas del CASINO dicen que tengo que dárselas a cualquiera al que pierda aquí."
+ },
+ {
+  "id": "0x2E1590",
+  "clase": "dialogo",
+  "en": "That battle and all this sliding is\\nmaking me dizzy…\\pI think I need to go sit down for a bit…",
+  "es": "Ese combate y todo este deslizarse me están mareando…\\pCreo que necesito sentarme un rato…"
+ },
+ {
+  "id": "0x2E15EE",
+  "clase": "dialogo",
+  "en": "…Hey…bro… Don’t mind me,\\nI just…\\lreally enjoy this carpet…",
+  "es": "…Oye… hermano… No me hagas caso, es que… me gusta muchísimo esta alfombra…"
+ },
+ {
+  "id": "0x2E1629",
+  "clase": "dialogo",
+  "en": "Excuse me! Can you please come here for\\na moment?",
+  "es": "¡Disculpa! ¿Puedes venir aquí un momento, por favor?"
+ },
+ {
+  "id": "0x2E165B",
+  "clase": "dialogo",
+  "en": "This is your first visit to our CASINO,\\ncorrect? Do you have a COIN CASE?",
+  "es": "¿Es tu primera visita a nuestro CASINO, verdad? ¿Tienes MONEDERO?"
+ },
+ {
+  "id": "0x2E16A5",
+  "clase": "dialogo",
+  "en": "…Ah, it appears you do not. That’s\\nalright, please have this one on the\\lhouse.",
+  "es": "…Ah, parece que no. No pasa nada, quédate con este, va por cuenta de la casa."
+ },
+ {
+  "id": "0x2E16F4",
+  "clase": "dialogo",
+  "en": "Oh, you already have a COIN CASE.",
+  "es": "Oh, ya tienes MONEDERO."
+ },
+ {
+  "id": "0x2E1716",
+  "clase": "dialogo",
+  "en": "Now then, allow me to explain the rules\\nof this CASINO.\\pWALUIGI, who runs this CASINO, believes\\nin the philosophy of ’the rich get\\lricher’.\\pThis means, in order to progress\\nfurther into the CASINO to the\\lmachines with better odds, you need to\\lalready have quite a few PURPLE COINS.\\pPURPLE COINS can be obtained through\\nany means necessary throughout both\\lMAIN STREET and this CASINO.\\pYou’re not just restricted to gambling\\nat the slots in here.\\pUse your ingenuity to figure out the\\nbest way to acquire PURPLE COINS, and\\lmake your way to the final room with\\lWALUIGI.\\pOnly those capable of this are worth of\\nhis POWER STAR.",
+  "es": "Bueno, permíteme explicarte las reglas de este CASINO.\\pWALUIGI, que regenta este CASINO, cree en la filosofía de “a quien más tiene, más se le da”.\\pEsto significa que, para avanzar en el CASINO hacia las máquinas con mejores probabilidades, necesitas tener ya bastantes MONEDAS MORADAS.\\pLas MONEDAS MORADAS se pueden conseguir por cualquier medio necesario, tanto en MAIN STREET como en este CASINO.\\pNo estás limitado a apostar en las tragaperras de aquí.\\pUsa tu ingenio para descubrir la mejor forma de conseguir MONEDAS MORADAS y llega a la sala final con WALUIGI.\\pSolo quienes sean capaces de ello merecen su ESTRELLA DE PODER."
+ },
+ {
+  "id": "0x2E1984",
+  "clase": "dialogo",
+  "en": "Welcome to the CASINO.",
+  "es": "Bienvenido al CASINO."
+ },
+ {
+  "id": "0x2E199B",
+  "clase": "dialogo",
+  "en": "I’m sorry, but you don’t have a COIN\\nCASE. Please, take one on the house.",
+  "es": "Lo siento, pero no tienes MONEDERO. Por favor, toma uno, va por cuenta de la casa."
+ },
+ {
+  "id": "0x2E19E5",
+  "clase": "dialogo",
+  "en": "Welcome. You can exchange your coins\\nfor prizes here.",
+  "es": "Bienvenido. Aquí puedes cambiar tus monedas por premios."
+ },
+ {
+  "id": "0x2E1A1B",
+  "clase": "dialogo",
+  "en": "You’d like the {STR_VAR_2}, correct?",
+  "es": "¿Quieres {STR_VAR_2}, verdad?"
+ },
+ {
+  "id": "0x2E1A37",
+  "clase": "dialogo",
+  "en": "I’m sorry, but you don’t have enough\\nPURPLE COINS.",
+  "es": "Lo siento, pero no tienes suficientes MONEDAS MORADAS."
+ },
+ {
+  "id": "0x2E1A6A",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} was sent to the PC.",
+  "es": "{STR_VAR_2} ha sido enviado al PC."
+ },
+ {
+  "id": "0x2E1A81",
+  "clase": "dialogo",
+  "en": "Welcome to MAIN STREET Casino!",
+  "es": "¡Bienvenido al Casino de MAIN STREET!"
+ },
+ {
+  "id": "0x2E1AA0",
+  "clase": "dialogo",
+  "en": "You don’t seem to have a COIN CASE.\\pIf you talk to one of my associates,\\nyou may obtain one.",
+  "es": "Parece que no tienes MONEDERO.\\pSi hablas con uno de mis socios, quizá consigas uno."
+ },
+ {
+  "id": "0x2E1AFD",
+  "clase": "dialogo",
+  "en": "It seems they’re too distracted to\\nnotice you…",
+  "es": "Parece que están demasiado distraídos para fijarse en ti…"
+ },
+ {
+  "id": "0x2E1B2C",
+  "clase": "dialogo",
+  "en": "What’s that, you’re new to the CASINO?\\nHere, take these.",
+  "es": "¿Qué es eso, eres nuevo en el CASINO? Toma, quédate con estos."
+ },
+ {
+  "id": "0x2E1B65",
+  "clase": "dialogo",
+  "en": "Don’t expect this sort of kindness from\\nthe other patrons, though.\\pYou’ll likely have to battle them if you\\nwant any PURPLE COINS.\\pGood luck out there, my mustached\\nfriend.",
+  "es": "Pero no esperes este tipo de amabilidad de los demás clientes.\\pProbablemente tendrás que combatir contra ellos si quieres MONEDAS MORADAS.\\p¡Buena suerte ahí fuera, mi amigo bigotudo!"
+ },
+ {
+  "id": "0x2E1C12",
+  "clase": "dialogo",
+  "en": "Hmmm? You don’t have a COIN CASE?\\pGo talk to one of the nice ladies at the\\ncounter and come back afterwards then.\\pGood luck out there, my mustached\\nfriend.",
+  "es": "¿Hmmm? ¿No tienes MONEDERO?\\pVe a hablar con una de las simpáticas señoras del mostrador y vuelve después.\\p¡Buena suerte ahí fuera, mi amigo bigotudo!"
+ },
+ {
+  "id": "0x2E1CAE",
+  "clase": "dialogo",
+  "en": "Good luck out there, my mustached\\nfriend.",
+  "es": "¡Buena suerte ahí fuera, mi amigo bigotudo!"
+ },
+ {
+  "id": "0x2E1CD8",
+  "clase": "dialogo",
+  "en": "You already got my PURPLE COINS, I\\ndon’t have any more!",
+  "es": "¡Ya te has llevado mis MONEDAS MORADAS, no me quedan más!"
+ },
+ {
+  "id": "0x2E1D10",
+  "clase": "dialogo",
+  "en": "Kekekek…you’ve fallen right into the\\ntrap.\\pThe trap of GAMBLING!\\nCome on, you know you want to!\\pAll you gotta do is win 15 PURPLE COINS\\nat the slot machine, or battle me!",
+  "es": "¡Jejejé… has caído de lleno en la trampa!\\p¡La trampa de las APUESTAS! ¡Vamos, sabes que lo quieres!\\pLo único que tienes que hacer es ganar 15 MONEDAS MORADAS en la tragaperras, ¡o combatir conmigo!"
+ },
+ {
+  "id": "0x2E1DBB",
+  "clase": "dialogo",
+  "en": "Attaboy, let’s go gambling!",
+  "es": "¡Así se hace, vamos a apostar!"
+ },
+ {
+  "id": "0x2E1DD7",
+  "clase": "dialogo",
+  "en": "Remember, you need to earn at least 15\\nPURPLE COINS!\\pIf you can’t do it or go broke, well,\\nlet’s just say there’s another game I’m\\lpretty good at.",
+  "es": "¡Recuerda, tienes que ganar al menos 15 MONEDAS MORADAS!\\pSi no lo consigues o te arruinas, bueno, digamos que hay otro juego en el que soy bastante bueno."
+ },
+ {
+  "id": "0x2E1E6A",
+  "clase": "dialogo",
+  "en": "No PURPLE COINS?!\\pMaybe after I beat you, think about\\ngetting a small loan!",
+  "es": "¡¿Sin MONEDAS MORADAS?!\\p¡Quizá después de vencerte deberías pensar en pedir un pequeño préstamo!"
+ },
+ {
+  "id": "0x2E1EB6",
+  "clase": "dialogo",
+  "en": "No… my master plan to make money…",
+  "es": "No… mi plan maestro para ganar dinero…"
+ },
+ {
+  "id": "0x2E1ED8",
+  "clase": "dialogo",
+  "en": "You maxxed out your COIN CASE?!\\pI’m not even going to try and make a\\nbet, just go ahead!",
+  "es": "¡¿Has llenado tu MONEDERO?!\\pNi siquiera voy a intentar apostar, ¡adelante!"
+ },
+ {
+  "id": "0x2E1F31",
+  "clase": "dialogo",
+  "en": "Wait you actually did it?! Maybe I set\\nthe bar too low.\\pOh well. Rules are rules. Go on ahead.",
+  "es": "¡¿En serio lo has conseguido?! Quizá puse el listón demasiado bajo.\\pBueno, las reglas son las reglas. Adelante."
+ },
+ {
+  "id": "0x2E1F90",
+  "clase": "dialogo",
+  "en": "You wimping out already? Or did you\\nthink a battle is more your speed?",
+  "es": "¿Te rajas ya? ¿O crees que un combate va más con tu estilo?"
+ },
+ {
+  "id": "0x2E1FD7",
+  "clase": "dialogo",
+  "en": "So you want to play by your rules?\\nFine by me! I’m gonna hit it big!\\nJust you wait and see!",
+  "es": "¿Así que quieres jugar a tu manera? ¡Me parece bien! ¡Voy a ganar a lo grande! ¡Ya verás!"
+ },
+ {
+  "id": "0x2E2033",
+  "clase": "dialogo",
+  "en": "MARIO! Don’t take any more of my COINS!",
+  "es": "¡MARIO! ¡No te lleves más de mis MONEDAS!"
+ },
+ {
+  "id": "0x2E205B",
+  "clase": "dialogo",
+  "en": "Hey MARIO! Do you have games on your\\nTATTLEDEX?\\pNo? Then can I show you a game I like\\nplaying?",
+  "es": "¡Eh, MARIO! ¿Tienes juegos en tu TATTLEDEX?\\p¿No? Entonces, ¿te puedo enseñar un juego que me gusta jugar?"
+ },
+ {
+  "id": "0x2E20BA",
+  "clase": "dialogo",
+  "en": "Woo! MARIO to the roulette table!",
+  "es": "¡Uuuh! ¡MARIO a la ruleta!"
+ },
+ {
+  "id": "0x2E20DC",
+  "clase": "dialogo",
+  "en": "I’m not gonna let you move until you can\\nwin at least 30 PURPLE COINS!",
+  "es": "¡No te voy a dejar avanzar hasta que consigas ganar al menos 30 MONEDAS MORADAS!"
+ },
+ {
+  "id": "0x2E2123",
+  "clase": "dialogo",
+  "en": "You don’t have any PURPLE COINS?\\pI’m not giving you any of mine!",
+  "es": "¿No tienes MONEDAS MORADAS?\\p¡No pienso darte ni una de las mías!"
+ },
+ {
+  "id": "0x2E2164",
+  "clase": "dialogo",
+  "en": "No… my hot streak is ruined!",
+  "es": "¡No… mi racha está arruinada!"
+ },
+ {
+  "id": "0x2E2181",
+  "clase": "dialogo",
+  "en": "You maxxed out your COIN CASE?!\\pI’m sorry for taking you as a mobile\\ngamer, go ahead!",
+  "es": "¡¿Has llenado tu MONEDERO?!\\pPerdona por haberte tomado por un gamer de móvil, ¡adelante!"
+ },
+ {
+  "id": "0x2E21D7",
+  "clase": "dialogo",
+  "en": "Aww man, I made a bet that you couldn’t\\ndo it…\\pGo ahead, I guess…",
+  "es": "Vaya, hice una apuesta a que no lo conseguirías…\\pBueno, adelante, supongo…"
+ },
+ {
+  "id": "0x2E2219",
+  "clase": "dialogo",
+  "en": "Oh, come on MARIO! Don’t quit while\\nyou’re still ahead!",
+  "es": "¡Venga, MARIO! ¡No lo dejes ahora que vas ganando!"
+ },
+ {
+  "id": "0x2E2251",
+  "clase": "dialogo",
+  "en": "I’m not too great at this game,\\nbut I’m learning!",
+  "es": "No se me da muy bien este juego, ¡pero estoy aprendiendo!"
+ },
+ {
+  "id": "0x2E2283",
+  "clase": "dialogo",
+  "en": "Mr. HIGH ROLLER is on a winning streak!\\nCan anything stop him!",
+  "es": "¡El Sr. HIGH ROLLER está en racha! ¡¿Hay algo que pueda detenerlo?!"
+ },
+ {
+  "id": "0x2E22CE",
+  "clase": "dialogo",
+  "en": "I sense it.\\pA gamer.",
+  "es": "Lo presiento.\\pUn gamer."
+ },
+ {
+  "id": "0x2E22E3",
+  "clase": "dialogo",
+  "en": "You have been on a hot streak, haven’t\\nyou? Care to challenge mine?",
+  "es": "Llevas una buena racha, ¿verdad? ¿Te apetece desafiar a la mía?"
+ },
+ {
+  "id": "0x2E2327",
+  "clase": "dialogo",
+  "en": "Very well. To the slots.",
+  "es": "Muy bien. A las tragaperras."
+ },
+ {
+  "id": "0x2E2340",
+  "clase": "dialogo",
+  "en": "Earn at least 100 PURPLE COINS to be\\nseen as equal to the ultimate gamer.",
+  "es": "Consigue al menos 100 MONEDAS MORADAS para que te consideren igual que el gamer definitivo."
+ },
+ {
+  "id": "0x2E238A",
+  "clase": "dialogo",
+  "en": "I must have been mistaken. You are no\\pgamer if you are broke!",
+  "es": "Debo haberme equivocado. No eres\\pun gamer si estás sin un duro."
+ },
+ {
+  "id": "0x2E23C8",
+  "clase": "dialogo",
+  "en": "High roller yields…",
+  "es": "El high roller se rinde…"
+ },
+ {
+  "id": "0x2E23DC",
+  "clase": "dialogo",
+  "en": "Ah, my mistake. You have already won the\\ngame before even gripping the\\lcontroller. I yield.",
+  "es": "Ah, mi error. Ya has ganado la partida antes incluso de agarrar el mando. Me rindo."
+ },
+ {
+  "id": "0x2E2438",
+  "clase": "dialogo",
+  "en": "Nothing surprises me anymore…\\pGo ahead, to meet the ultimate gamer…",
+  "es": "Ya nada me sorprende…\\pAdelante, para conocer al gamer definitivo…"
+ },
+ {
+  "id": "0x2E247C",
+  "clase": "dialogo",
+  "en": "Do you yield?",
+  "es": "¿Te rindes?"
+ },
+ {
+  "id": "0x2E248A",
+  "clase": "dialogo",
+  "en": "Very well. In my element",
+  "es": "Muy bien. En mi elemento"
+ },
+ {
+  "id": "0x2E24A3",
+  "clase": "dialogo",
+  "en": "Heh… you seem like a good\\ntarget to nab some PURPLE COINS from.",
+  "es": "Je… pareces un buen objetivo al que quitarle unas cuantas MONEDAS MORADAS."
+ },
+ {
+  "id": "0x2E24E3",
+  "clase": "dialogo",
+  "en": "I was the target!",
+  "es": "¡Yo era el objetivo!"
+ },
+ {
+  "id": "0x2E24F5",
+  "clase": "dialogo",
+  "en": "Come back to bother me even more? Or\\nare you gonna give me my coins back?",
+  "es": "¿Vuelves para molestarme aún más? ¿O vas a devolverme mis monedas?"
+ },
+ {
+  "id": "0x2E253F",
+  "clase": "dialogo",
+  "en": "WALUIGI’s poison types won’t be so\\neasy!",
+  "es": "¡Los tipos VENENO de WALUIGI no serán tan fáciles!"
+ },
+ {
+  "id": "0x2E2568",
+  "clase": "dialogo",
+  "en": "Bah! Take the PURPLE COINS and get out\\nof here.",
+  "es": "¡Bah! Toma las MONEDAS MORADAS y lárgate de aquí."
+ },
+ {
+  "id": "0x2E2598",
+  "clase": "dialogo",
+  "en": "If I give you some PURPLE COINS, will\\nyou leave me alone already?",
+  "es": "Si te doy unas MONEDAS MORADAS, ¿me dejarás en paz de una vez?"
+ },
+ {
+  "id": "0x2E25DA",
+  "clase": "dialogo",
+  "en": "And I was doing so well… Well, rules are\\nrules.\\pWinners of battles in the CASINO\\nreceive PURPLE COINS.",
+  "es": "Y lo estaba haciendo tan bien… Bueno, las reglas son las reglas.\\pLos ganadores de combates en el CASINO reciben MONEDAS MORADAS."
+ },
+ {
+  "id": "0x2E2641",
+  "clase": "dialogo",
+  "en": "Whew… I need a break. All of this\\nbattling for PURPLE COINS has really\\ltired me out, but I’m glad I at least\\ldon’t have to use the slots!",
+  "es": "Uf… necesito un descanso. Tanto combatir por MONEDAS MORADAS me ha dejado agotado, ¡pero al menos no tengo que usar las tragaperras!",
+  "fija": false
+ },
+ {
+  "id": "0x2E26CB",
+  "clase": "dialogo",
+  "en": "Hey, have you checked out the prizes at\\nthe counter yet?\\pIt seems a bit odd, but they’re even\\noffering up some party members.\\pDoesn’t feel very legal, if you ask me.",
+  "es": "¡Eh! ¿Ya has echado un vistazo a los premios del mostrador?\\pSon un poco raros, pero incluso ofrecen algunos miembros del equipo.\\pNo parece muy legal, si me preguntas."
+ },
+ {
+  "id": "0x2E2771",
+  "clase": "dialogo",
+  "en": "Whew! Nothing like a cold drink after a\\nwin at the slots!",
+  "es": "¡Uf! ¡Nada como una bebida fría después de ganar en las tragaperras!"
+ },
+ {
+  "id": "0x2E27AB",
+  "clase": "dialogo",
+  "en": "Wow Grandpa! You’re really good at\\nslots!\\pHow long did you say you’ve been\\ngambling for? 50 years?",
+  "es": "¡Uau, abuelo! ¡Se te dan genial las tragaperras!\\p¿Cuánto dijiste que llevas apostando? ¿50 años?"
+ },
+ {
+  "id": "0x2E280E",
+  "clase": "dialogo",
+  "en": "It’s all in the wrist. Back in my day if\\nyou ran out of money, the Casino would\\ltake the shell off your back!",
+  "es": "Todo es cuestión de muñeca. ¡En mis tiempos, si te quedabas sin dinero, el Casino te quitaba hasta el caparazón!"
+ },
+ {
+  "id": "0x2E287C",
+  "clase": "dialogo",
+  "en": "They say 90% of gamblers hit it big\\nright before they quit. That means if I\\lbet 90% of my PURPLE COINS, I’m bound\\lto win big!",
+  "es": "Dicen que el 90 % de los apostadores gana a lo grande justo antes de dejarlo. ¡Eso significa que si apuesto el 90 % de mis MONEDAS MORADAS, seguro que gano a lo grande!"
+ },
+ {
+  "id": "0x2E28FA",
+  "clase": "dialogo",
+  "en": "You’s better not be thinking about\\ncounting no cards and da sort! Da house\\lis always watching.",
+  "es": "Más te vale no estar pensando en contar cartas ni nada de eso, ¿eh? ¡La casa siempre está vigilando!"
+ },
+ {
+  "id": "0x2E2959",
+  "clase": "dialogo",
+  "en": "Casino’s are great for the local\\neconomy! All the money goes to the top\\lso it’ll eventually trickle down!",
+  "es": "¡Los casinos son geniales para la economía local! ¡Todo el dinero sube arriba y al final gotea hacia abajo!"
+ },
+ {
+  "id": "0x2E29C3",
+  "clase": "dialogo",
+  "en": "If only I could slow down the slot\\nmachines, then I can make sure I always\\lget three 7s!",
+  "es": "¡Si pudiera frenar las tragaperras, me aseguraría de sacar siempre tres 7!"
+ },
+ {
+  "id": "0x2E2A1C",
+  "clase": "dialogo",
+  "en": "I think WALUIGI’s POISON-TYPES are\\nmaking me halucinate. I swear I had 500\\lPURPLE COINS when I came in here.",
+  "es": "Creo que los tipos VENENO de WALUIGI me están provocando alucinaciones. ¡Juro que tenía 500 MONEDAS MORADAS cuando entré aquí!"
+ },
+ {
+  "id": "0x2E2A89",
+  "clase": "dialogo",
+  "en": "I heard the PURPLE COIN market is\\nabout to crash, but that’s only a rumor,\\lright?",
+  "es": "Me han dicho que el mercado de MONEDAS MORADAS está a punto de desplomarse, pero eso es solo un rumor, ¿no?"
+ },
+ {
+  "id": "0x2E2ADB",
+  "clase": "dialogo",
+  "en": "If I win enough PURPLE COINS, maybe I\\ndon’t have to work for BOWSER anymore!",
+  "es": "¡Si gano suficientes MONEDAS MORADAS, quizá ya no tenga que trabajar para BOWSER!"
+ },
+ {
+  "id": "0x2E2B28",
+  "clase": "dialogo",
+  "en": "Come on LOADED DICE, don’t fail me now!\\pOh no! These are loaded to 1!",
+  "es": "¡Vamos, DADOS TRUCADOS, no me falléis ahora!\\p¡Oh, no! ¡Estos están trucados para sacar 1!"
+ },
+ {
+  "id": "0x2E2B6E",
+  "clase": "dialogo",
+  "en": "Always bet on green! It’s not fun\\nunless it’s thrilling.",
+  "es": "¡Apuesta siempre al verde! No tiene gracia si no es emocionante."
+ },
+ {
+  "id": "0x2E2BA7",
+  "clase": "dialogo",
+  "en": "MAIN STREET is so seedy, sometimes I\\nthink the CASINO is more safe with all\\lthe security and cameras.",
+  "es": "MAIN STREET es tan sórdido que a veces creo que el CASINO es más seguro, con tanta seguridad y tantas cámaras."
+ },
+ {
+  "id": "0x2E2C0D",
+  "clase": "dialogo",
+  "en": "Need a pick-me-up? Use some of your\\nPURPLE COINS on this vending machine,\\lit’ll heal your party right up!",
+  "es": "¿Necesitas un subidón? ¡Usa algunas de tus MONEDAS MORADAS en esta máquina expendedora y curará a tu equipo al instante!"
+ },
+ {
+  "id": "0x2E2C77",
+  "clase": "dialogo",
+  "en": "MARIO rummages through the trash…\\pNothing but half-eaten MUSHROOMS…",
+  "es": "MARIO revuelve la basura…\\p¡Solo SETAS a medio comer…!"
+ },
+ {
+  "id": "0x2E2CBB",
+  "clase": "dialogo",
+  "en": "MARIO rummages through the trash…",
+  "es": "MARIO revuelve la basura…"
+ },
+ {
+  "id": "0x2E2CDD",
+  "clase": "dialogo",
+  "en": "Wow!\\nI can’t stop winning!",
+  "es": "¡Uau!\\n¡No paro de ganar!"
+ },
+ {
+  "id": "0x2E2CF8",
+  "clase": "dialogo",
+  "en": "Let’s go gambling!",
+  "es": "¡Vamos a apostar!"
+ },
+ {
+  "id": "0x2E2D0B",
+  "clase": "dialogo",
+  "en": "Aw dangit!",
+  "es": "¡Maldita sea!"
+ },
+ {
+  "id": "0x2E2D16",
+  "clase": "dialogo",
+  "en": "WALUIGI’s room is up ahead. Want to go\\nin?",
+  "es": "La sala de WALUIGI está más adelante. ¿Quieres entrar?"
+ },
+ {
+  "id": "0x2E2D41",
+  "clase": "dialogo",
+  "en": "Would you like to go back to the start\\nof the CASINO?",
+  "es": "¿Quieres volver al principio del CASINO?"
+ },
+ {
+  "id": "0x2E2D77",
+  "clase": "dialogo",
+  "en": "You need to be facing the machine to\\nuse it!",
+  "es": "¡Tienes que estar frente a la máquina para usarla!"
+ },
+ {
+  "id": "0x2E2EF2",
+  "clase": "dialogo",
+  "en": "That rod will let you catch fish of\\ngreater rarity, so what are you waiting\\lfor? Go try it out!",
+  "es": "¡Esa caña te permitirá pescar peces más raros! ¿A qué esperas? ¡Ve a probarla!"
+ },
+ {
+  "id": "0x2E2F52",
+  "clase": "dialogo",
+  "en": "Oh my! You seem like you could use some\\nrest, I insist.",
+  "es": "¡Vaya! Pareces necesitar descansar, insisto."
+ },
+ {
+  "id": "0x2E2F8A",
+  "clase": "dialogo",
+  "en": "There we go, much better!",
+  "es": "¡Ya está, mucho mejor!"
+ },
+ {
+  "id": "0x2E32BD",
+  "clase": "dialogo",
+  "en": "So, MARIO. You’ve arrived.",
+  "es": "Vaya, MARIO. Has llegado."
+ },
+ {
+  "id": "0x2E32D8",
+  "clase": "dialogo",
+  "en": "Tell me, MARIO. Are you a… gamer?",
+  "es": "Dime, MARIO. ¿Eres un… gamer?"
+ },
+ {
+  "id": "0x2E32FA",
+  "clase": "dialogo",
+  "en": "I like to think my existence, my\\npurpose, is to become the ultimate\\lgamer.",
+  "es": "Me gusta pensar que mi existencia, mi propósito, es convertirme en el gamer definitivo."
+ },
+ {
+  "id": "0x2E3345",
+  "clase": "dialogo",
+  "en": "Golf. Tennis. Racing. All are but a few\\nexamples of my gaming prowess.",
+  "es": "Golf. Tenis. Carreras. Todo eso son solo unos pocos ejemplos de mis dotes para los videojuegos."
+ },
+ {
+  "id": "0x2E338C",
+  "clase": "dialogo",
+  "en": "Now, a new game has been presented to\\nme, and I must master it.",
+  "es": "Ahora me han presentado un juego nuevo, y debo dominarlo."
+ },
+ {
+  "id": "0x2E33CC",
+  "clase": "dialogo",
+  "en": "MARIO! Do you think you can defeat me,\\nthe ultimate gamer? WAHAHAHA!",
+  "es": "¡MARIO! ¿Crees que puedes derrotarme a mí, el gamer definitivo? ¡WAJAJAJÁ!"
+ },
+ {
+  "id": "0x2E3411",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAH!",
+  "es": "¡WAAAAAAAAAH!"
+ },
+ {
+  "id": "0x2E341E",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAAH!",
+  "es": "¡WAAAAAAAAAAH!"
+ },
+ {
+  "id": "0x2E342C",
+  "clase": "dialogo",
+  "en": "WALUIGI disappeared!",
+  "es": "¡WALUIGI ha desaparecido!"
+ },
+ {
+  "id": "0x2E3441",
+  "clase": "dialogo",
+  "en": "…And left behind the CASINO KINGDOM\\nPOWER STAR!",
+  "es": "…¡Y ha dejado atrás la ESTRELLA DE PODER de CASINO KINGDOM!"
+ },
+ {
+  "id": "0x2E3471",
+  "clase": "dialogo",
+  "en": "He also left behind a TM!",
+  "es": "¡También ha dejado una MT!"
+ },
+ {
+  "id": "0x2E348B",
+  "clase": "dialogo",
+  "en": "There’s a label stitched onto the bag…\\pWALUIGI’S FAMOUS WARP POWDER -\\nShortcut to wherever your heart\\ldesires!\\pUse the so-called WARP POWDER?",
+  "es": "Hay una etiqueta cosida a la bolsa…\\pEL FAMOSO POLVO WARP DE WALUIGI -\\n¡Atajo hacia donde desee tu corazón!\\p¿Usar el llamado POLVO WARP?"
+ },
+ {
+  "id": "0x2E3519",
+  "clase": "dialogo",
+  "en": "It’s probably best to not trust\\nWALUIGI’s substances.",
+  "es": "Probablemente sea mejor no fiarse de las sustancias de WALUIGI."
+ },
+ {
+  "id": "0x2E3553",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAAAAHHHHH!",
+  "es": "¡WAAAAAAAAAAAAHHHHH!"
+ },
+ {
+  "id": "0x2E3567",
+  "clase": "dialogo",
+  "en": "Wah?",
+  "es": "¿Wah?"
+ },
+ {
+  "id": "0x2E356C",
+  "clase": "dialogo",
+  "en": "Ejected from MUSHROOM HILL yet again.",
+  "es": "Expulsado de COLINA DEL CHAMPIÑÓN otra vez."
+ },
+ {
+  "id": "0x2E3592",
+  "clase": "dialogo",
+  "en": "WAH?! MARIO! YOU’RE ALWAYS HERE TO\\nRUIN MY DAY! GET OUT OF MY CASINO!",
+  "es": "¡¿WAH?! ¡MARIO! ¡SIEMPRE APARECES PARA ARRUINARME EL DÍA! ¡FUERA DE MI CASINO!"
+ },
+ {
+  "id": "0x2E35D8",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAAAAAAHHHHHH!",
+  "es": "¡WAAAAAAAAAAAAAAHHHHHH!"
+ },
+ {
+  "id": "0x2E35EF",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAH! CURSE YOU MARIOOOOOOO!",
+  "es": "¡WAAAAAAAAH! ¡MALDITO SEAS, MARIOOOOOO!"
+ },
+ {
+  "id": "0x2E3612",
+  "clase": "dialogo",
+  "en": "It seems WALUIGI dropped something on\\nhis way out.",
+  "es": "Parece que WALUIGI ha dejado caer algo al salir."
+ }
+]

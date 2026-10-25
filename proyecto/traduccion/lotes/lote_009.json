@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x281DB0",
+  "clase": "dialogo",
+  "en": "I’m scared of going into the BATTLE\\nPIKE because of SEVIPER…\\pB-but I came all the way here, so I will\\ntry to conquer everything!\\l…Shudder…",
+  "es": ""
+ },
+ {
+  "id": "0x281E3B",
+  "clase": "dialogo",
+  "en": "Let’s play rock, paper, scissors!\\nOne, two, three!\\p… … … … … …",
+  "es": ""
+ },
+ {
+  "id": "0x281E7A",
+  "clase": "dialogo",
+  "en": "Yay! I won!\\nI will take the BATTLE PIKE challenge!",
+  "es": ""
+ },
+ {
+  "id": "0x281EAD",
+  "clase": "dialogo",
+  "en": "Oh, no…\\nI lost.\\pI guess I’m not very lucky today.\\nI’ll put off my BATTLE PIKE challenge\\luntil tomorrow.",
+  "es": ""
+ },
+ {
+  "id": "0x281F15",
+  "clase": "dialogo",
+  "en": "I believe I’m the only person here who,\\nfor some unknown reason, would choose\\lfishing over battling.\\pHuh? You can’t catch anything here?\\nThat’s disappointing…",
+  "es": ""
+ },
+ {
+  "id": "0x281FB4",
+  "clase": "dialogo",
+  "en": "Today, I’m going to keep battling, no\\nmatter what, until I get a Symbol.",
+  "es": ""
+ },
+ {
+  "id": "0x281FFD",
+  "clase": "dialogo",
+  "en": "Oh? You’re off to challenge\\nthe BATTLE DOME?\\pI’ll wish you the best of luck.\\nLet us both win our way up and meet\\lin challenges.",
+  "es": ""
+ },
+ {
+  "id": "0x28207D",
+  "clase": "dialogo",
+  "en": "Grandpa, over here!\\nThe BATTLE DOME is here!\\lGo get ’em, Grandpa!",
+  "es": ""
+ },
+ {
+  "id": "0x2820BF",
+  "clase": "dialogo",
+  "en": "Ah, so this here is the BATTLE DOME?\\nI won’t let GENTLEMEN beat me!\\pBut where is the entrance?",
+  "es": ""
+ },
+ {
+  "id": "0x28211E",
+  "clase": "dialogo",
+  "en": "There used to be nothing here not all\\nthat long ago.\\pBut, now look at this place! Amazing!\\nI’ll bring my mother out to see this.",
+  "es": ""
+ },
+ {
+  "id": "0x28219F",
+  "clase": "dialogo",
+  "en": "I’ve finally arrived at the BATTLE\\nFRONTIER!\\pI’m sure to grab attention with\\nmy looks and ability!",
+  "es": ""
+ },
+ {
+  "id": "0x282202",
+  "clase": "dialogo",
+  "en": "Munch, munch…\\pIt looks like this square’s filled with\\ntough people.\\pMunch, munch…",
+  "es": ""
+ },
+ {
+  "id": "0x282246",
+  "clase": "suelto",
+  "en": "Munch, munch…",
+  "es": ""
+ },
+ {
+  "id": "0x282254",
+  "clase": "dialogo",
+  "en": "Crunch, munch…\\pA while back, I met this older girl\\nat the BATTLE PIKE.\\pShe had these eyes that were scary\\nin a real ornery way.\\pCrunch, munch…\\pShe got all furious: “Will you quit\\neating!” Then she whaled on me.\\pIt was a hair-raising kind of\\nscary experience, sure enough.\\pCrunch, munch…",
+  "es": ""
+ },
+ {
+  "id": "0x282373",
+  "clase": "dialogo",
+  "en": "Huh? Will you listen to yourself?\\nThat’s nothing!\\pWhy, the last time I cheered for him,\\nour eyes met and sparks flew!",
+  "es": ""
+ },
+ {
+  "id": "0x2823E9",
+  "clase": "dialogo",
+  "en": "Whaaaaaat?!\\nPfft!\\pThat only happened because\\nI happened to be sitting next to you!\\pThe DOME ACE only looked our way\\nbecause my cheering was so loud!",
+  "es": ""
+ },
+ {
+  "id": "0x28247E",
+  "clase": "dialogo",
+  "en": "Oh, shush!\\nKeep that racket down!\\pYou fair-weather fans should stick\\nto cheering for some GYM LEADER!\\pThe DOME ACE is mine!\\nThe only idol for me!",
+  "es": ""
+ },
+ {
+  "id": "0x2824A0",
+  "clase": "dialogo",
+  "en": "You fair-weather fans should stick\\nto cheering for some GYM LEADER!\\pThe DOME ACE is mine!\\nThe only idol for me!",
+  "es": ""
+ },
+ {
+  "id": "0x282510",
+  "clase": "dialogo",
+  "en": "Those people squabbling over there…\\pIt’s hard to believe, but they once\\nwere TRAINERS, and good ones, too.\\pThey used to be incredibly tough,\\nand they were famous, too.\\pBut they were obliterated by this\\ncertain TRAINER at a tournament.\\pThey were so thoroughly whipped,\\nthey became smitten by the TRAINER.\\pNow they’re just fans of the TRAINER.\\nThey go cheer for their idol at the\\lBATTLE DOME every day now.",
+  "es": ""
+ },
+ {
+  "id": "0x2826A5",
+  "clase": "dialogo",
+  "en": "I heard a rumor that someone saw\\na POKéMON with an unusually long tail\\lsomewhere in the BATTLE FRONTIER.\\pIt must be adorable. I’m sure of it…\\pOh, challenges can wait. I feel driven\\nto find the delightful creature!",
+  "es": ""
+ },
+ {
+  "id": "0x283683",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou didn’t save before you quit your\\nchallenge last time.\\pBecause of that, your challenge so far\\nhas been disqualified. Sorry!",
+  "es": ""
+ },
+ {
+  "id": "0x28370D",
+  "clase": "dialogo",
+  "en": "Congratulations!\\nYou’ve beaten all seven TRAINERS!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x28378C",
+  "clase": "dialogo",
+  "en": "{PLAYER} received the prize\\n{STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x2837F7",
+  "clase": "dialogo",
+  "en": "Thank you for playing!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x28380F",
+  "clase": "dialogo",
+  "en": "Your record will be saved.\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x283837",
+  "clase": "dialogo",
+  "en": "We’ve been waiting for you!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x283854",
+  "clase": "dialogo",
+  "en": "Before entering the arena, your\\nprogress will be saved. Please wait.",
+  "es": ""
+ },
+ {
+  "id": "0x283899",
+  "clase": "dialogo",
+  "en": "You’re finally about to face the\\n50th TRAINER.\\pFrom here on, every time you beat seven\\nTRAINERS in a row, your CAPTURES will\\lreceive a commemorative RIBBON.\\pGood luck!",
+  "es": ""
+ },
+ {
+  "id": "0x283941",
+  "clase": "dialogo",
+  "en": "Here are some RIBBONS for beating\\nseven tough TRAINERS in a row.\\p{PLAYER} received some RIBBONS!",
+  "es": ""
+ },
+ {
+  "id": "0x28399C",
+  "clase": "dialogo",
+  "en": "{PLAYER} put the RIBBONS on\\nthe challenger CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x2839CB",
+  "clase": "dialogo",
+  "en": "Excuse me, do you have a moment?\\pCan you describe your feelings when\\nyou’re about to begin a BATTLE TOWER\\lmatch, or when you’ve either won or\\llost a match?",
+  "es": ""
+ },
+ {
+  "id": "0x283A67",
+  "clase": "dialogo",
+  "en": "Okay, what are your feelings when\\nyou’re about to begin a match?",
+  "es": ""
+ },
+ {
+  "id": "0x283AA8",
+  "clase": "dialogo",
+  "en": "What do you feel when you’ve won\\na match?",
+  "es": ""
+ },
+ {
+  "id": "0x283AD2",
+  "clase": "dialogo",
+  "en": "Can I hear about your feelings when\\nyou have lost a match?",
+  "es": ""
+ },
+ {
+  "id": "0x283B0D",
+  "clase": "dialogo",
+  "en": "Oh, so you don’t think much about it?\\nYou’re one cool customer.",
+  "es": ""
+ },
+ {
+  "id": "0x283B4D",
+  "clase": "dialogo",
+  "en": "Hunh? You changed your mind?\\nI guess you’re fickle.",
+  "es": ""
+ },
+ {
+  "id": "0x283B81",
+  "clase": "dialogo",
+  "en": "Okay, so that’s how you feel?\\nThat’s quite original.\\pThanks!",
+  "es": ""
+ },
+ {
+  "id": "0x283BBE",
+  "clase": "dialogo",
+  "en": "The number of matches you win in a row\\nis recorded.\\pI’d better not get beaten in\\nan embarrassing way!",
+  "es": ""
+ },
+ {
+  "id": "0x283C24",
+  "clase": "dialogo",
+  "en": "Once you’ve entered the BATTLE TOWER,\\nyou can’t leave until you either lose\\lor you beat seven TRAINERS in a row.\\pYou’d best be certain that you’re up\\nto the challenge.",
+  "es": ""
+ },
+ {
+  "id": "0x283E05",
+  "clase": "dialogo",
+  "en": "We look forward to seeing you on\\nanother challenge!",
+  "es": ""
+ },
+ {
+  "id": "0x283E39",
+  "clase": "dialogo",
+  "en": "The BATTLE ROOM offers two levels\\nof challenge, Level 50 and Open Level.\\lWhich is your choice?",
+  "es": ""
+ },
+ {
+  "id": "0x283EC6",
+  "clase": "dialogo",
+  "en": "Before entering a BATTLE ROOM, your\\nprogress must be saved. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x283F10",
+  "clase": "dialogo",
+  "en": "I will now show you to the\\n{STR_VAR_1} BATTLE ROOM.",
+  "es": ""
+ },
+ {
+  "id": "0x283F3B",
+  "clase": "dialogo",
+  "en": "Shall I record your last BATTLE TOWER\\nmatch on your FRONTIER PASS?",
+  "es": ""
+ },
+ {
+  "id": "0x2841FC",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou don’t have three eligible CAPTURES.\\pYou must have three different CAPTURES\\nto enter.\\pThey also must be holding different\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pPlease come see me when you are ready.",
+  "es": ""
+ },
+ {
+  "id": "0x2843B2",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou don’t have four eligible CAPTURES.\\pYou must have four different CAPTURES\\nto enter.\\pThey also must be holding different\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pPlease come see me when you are ready.",
+  "es": ""
+ },
+ {
+  "id": "0x284482",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou don’t have two eligible CAPTURES.\\pYou must have two different CAPTURES\\nof Level 50 or less to enter.\\pThey also must be holding different\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pPlease come see me when you are ready.",
+  "es": ""
+ },
+ {
+  "id": "0x284564",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou don’t have two eligible CAPTURES.\\pYou must have two different CAPTURES\\nto enter.\\pThey also must be holding different\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pPlease come see me when you are ready.",
+  "es": ""
+ },
+ {
+  "id": "0x284632",
+  "clase": "dialogo",
+  "en": "Where the talents of TRAINERS\\nare put to the test!\\pWelcome to the BATTLE TOWER!\\pI am your guide to the SINGLE\\nBATTLE ROOMS.",
+  "es": ""
+ },
+ {
+  "id": "0x2846AE",
+  "clase": "dialogo",
+  "en": "Would you like to take the SINGLE\\nBATTLE ROOM challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x2846E7",
+  "clase": "dialogo",
+  "en": "The BATTLE TOWER’s SINGLE BATTLE\\nROOMS are facilities for conducting\\lSINGLE BATTLES with three CAPTURES.\\pThere are many SINGLE BATTLE ROOMS\\nin the BATTLE TOWER for team battles.\\pIn each of the SINGLE BATTLE ROOMS,\\nseven TRAINERS await your challenge.\\pIf you manage to defeat all seven,\\nyou will earn Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": ""
+ },
+ {
+  "id": "0x2848A2",
+  "clase": "dialogo",
+  "en": "Now please select the three CAPTURES\\nthat are to be entered.",
+  "es": ""
+ },
+ {
+  "id": "0x2848DF",
+  "clase": "dialogo",
+  "en": "Where the talents of TRAINERS\\nare put to the test!\\pWelcome to the BATTLE TOWER!\\pI am your guide to the DOUBLE\\nBATTLE ROOMS.",
+  "es": ""
+ },
+ {
+  "id": "0x28495B",
+  "clase": "dialogo",
+  "en": "Would you like to take the DOUBLE\\nBATTLE ROOM challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x284994",
+  "clase": "dialogo",
+  "en": "The BATTLE TOWER’s DOUBLE BATTLE\\nROOMS are facilities for conducting\\lDOUBLE BATTLES with four CAPTURES.\\pThere are many DOUBLE BATTLE ROOMS\\nin the BATTLE TOWER for team battles.\\pIn each of the DOUBLE BATTLE ROOMS,\\nseven TRAINERS await your challenge.\\pIf you manage to defeat all seven,\\nyou will earn Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": ""
+ },
+ {
+  "id": "0x284B4E",
+  "clase": "dialogo",
+  "en": "Now please select the four CAPTURES\\nthat are to be entered.",
+  "es": ""
+ },
+ {
+  "id": "0x284B8A",
+  "clase": "dialogo",
+  "en": "Where the talents of TRAINERS\\nare put to the test!\\pWelcome to the BATTLE TOWER!\\pI am your guide to the MULTI\\nBATTLE ROOMS.",
+  "es": ""
+ },
+ {
+  "id": "0x284C05",
+  "clase": "dialogo",
+  "en": "Would you like to take the MULTI\\nBATTLE ROOM challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x284C3D",
+  "clase": "dialogo",
+  "en": "The BATTLE TOWER’s MULTI BATTLE\\nROOMS are facilities for conducting\\lMULTI BATTLES.\\pFor MULTI BATTLES, you must partner\\nwith a TRAINER in the TOWER and enter\\lwith two CAPTURES each.\\pInside the TOWER is a room named\\nthe BATTLE SALON where you may meet\\lother TRAINERS.\\pThere, you must find a TRAINER to act\\nas your partner in MULTI BATTLES.\\pOnce you have partnered up, you will\\nbe shown to a MULTI BATTLE ROOM.\\pIn the MULTI BATTLE ROOM, seven\\ntag teams await your challenge.\\pIf you manage to defeat all seven\\nteams, you will earn Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": ""
+ },
+ {
+  "id": "0x284EDB",
+  "clase": "dialogo",
+  "en": "Now please select the two CAPTURES\\nthat are to be entered.",
+  "es": ""
+ },
+ {
+  "id": "0x284F16",
+  "clase": "dialogo",
+  "en": "Where the talents of TRAINERS\\nare put to the test!\\pWelcome to the BATTLE TOWER!\\pI am your guide to the LINK MULTI\\nBATTLE ROOMS.",
+  "es": ""
+ },
+ {
+  "id": "0x284F96",
+  "clase": "dialogo",
+  "en": "Would you like to take the LINK MULTI\\nBATTLE ROOM challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x284FD3",
+  "clase": "dialogo",
+  "en": "The BATTLE TOWER’s MULTI BATTLE\\nROOMS are facilities for conducting\\lMULTI BATTLES with a friend.\\pYou must link with your friend using\\nWireless Adapters or a Game Boy\\lAdvance Game Link cable.\\pYou must partner with your friend and\\nenter two different kinds of CAPTURES.\\pThere are many MULTI BATTLE ROOMS\\nin the BATTLE TOWER for team battles.\\pIn a MULTI BATTLE ROOM, seven\\ntag teams await you and your friend\\lto make a tag-team challenge.\\pIf you manage to defeat all seven\\nteams, you will earn Battle Points.\\pPlease beware that unlike other ROOMS,\\nyou may not interrupt your challenge.\\pOnce you start, you must battle seven\\nMULTI BATTLES in a row nonstop.",
+  "es": ""
+ },
+ {
+  "id": "0x285260",
+  "clase": "dialogo",
+  "en": "Now please select the two CAPTURES\\nthat are to be entered.",
+  "es": ""
+ },
+ {
+  "id": "0x285345",
+  "clase": "dialogo",
+  "en": "The LINK MULTI BATTLE ROOM challenge\\nis only for two linked players.",
+  "es": ""
+ },
+ {
+  "id": "0x28538A",
+  "clase": "dialogo",
+  "en": "Your friend has also selected\\nthe CAPTURES {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x2853B9",
+  "clase": "dialogo",
+  "en": "Your friend has also selected the\\nCAPTURES {STR_VAR_1} and {STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x2853EF",
+  "clase": "dialogo",
+  "en": "Your friend has chosen a different\\nbattle level.",
+  "es": ""
+ },
+ {
+  "id": "0x2854E7",
+  "clase": "dialogo",
+  "en": "Please choose two CAPTURES different\\nfrom your friend’s, match the level\\lyou wish to enter, and register again.",
+  "es": ""
+ },
+ {
+  "id": "0x285557",
+  "clase": "dialogo",
+  "en": "I will save the game before\\nshowing you in. Please wait.",
+  "es": ""
+ },
+ {
+  "id": "0x285590",
+  "clase": "dialogo",
+  "en": "Congratulations!\\nYou have defeated the SALON MAIDEN\\land swept seven TRAINERS!",
+  "es": ""
+ },
+ {
+  "id": "0x2855DE",
+  "clase": "dialogo",
+  "en": "In recognition of your infinite talent,\\nwe award you these Battle Point(s).",
+  "es": ""
+ },
+ {
+  "id": "0x28562A",
+  "clase": "dialogo",
+  "en": "{PLAYER} obtained {STR_VAR_1} Battle Point(s).",
+  "es": ""
+ },
+ {
+  "id": "0x28564A",
+  "clase": "dialogo",
+  "en": "The BATTLE TOWER rules are listed.",
+  "es": ""
+ },
+ {
+  "id": "0x28566D",
+  "clase": "dialogo",
+  "en": "Which heading do you want to read?",
+  "es": ""
+ },
+ {
+  "id": "0x285690",
+  "clase": "dialogo",
+  "en": "The BATTLE TOWER is a facility where\\nfour types of battles are waged--\\lSINGLE BATTLE, DOUBLE BATTLE, MULTI\\lBATTLE, and LINK MULTI BATTLE.\\pFor each of these types, there are\\nseparate BATTLE ROOMS.\\pPlease speak with a guide offering\\nthe type of battle you wish to enter.",
+  "es": ""
+ },
+ {
+  "id": "0x28579D",
+  "clase": "dialogo",
+  "en": "Depending on the BATTLE ROOM you are\\nentering, you will be required to take\\la certain number of CAPTURES.\\pThe SINGLE BATTLE mode requires\\nthree CAPTURES.\\pThe DOUBLE BATTLE mode requires four,\\nand the MULTI modes both require two.",
+  "es": ""
+ },
+ {
+  "id": "0x285883",
+  "clase": "dialogo",
+  "en": "The BATTLE SALON is where you must\\nfind a partner to form a tag team for\\lthe MULTI BATTLE ROOM challenge.\\pChoose the best partner for you by\\nexamining other TRAINERS’\\lCAPTURES and their moves.\\pYou may choose a new tag partner\\nafter winning seven straight matches.",
+  "es": ""
+ },
+ {
+  "id": "0x28598B",
+  "clase": "dialogo",
+  "en": "The LINK MULTI BATTLE Mode is for two\\nfriends to mount a challenge together.\\pYou and your friend must be linked with\\nWireless Adapters or a GBA Game Link\\lcable.\\pYou must choose two CAPTURES at\\nthe registration counter.\\pThese CAPTURES must be different\\nfrom those of your friend.\\pYou may not interrupt this challenge\\nin the middle, unlike other modes.",
+  "es": ""
+ },
+ {
+  "id": "0x286386",
+  "clase": "dialogo",
+  "en": "You will be facing opponent no. 2.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x2863B8",
+  "clase": "dialogo",
+  "en": "You will be facing opponent no. 3.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x2863EA",
+  "clase": "dialogo",
+  "en": "You will be facing opponent no. 4.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28641C",
+  "clase": "dialogo",
+  "en": "You will be facing opponent no. 5.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28644E",
+  "clase": "dialogo",
+  "en": "You will be facing opponent no. 6.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x286480",
+  "clase": "dialogo",
+  "en": "You will be facing opponent no. 7.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x2864B2",
+  "clase": "dialogo",
+  "en": "Record your battle on your\\nVs. Recorder?",
+  "es": ""
+ },
+ {
+  "id": "0x2864DB",
+  "clase": "dialogo",
+  "en": "MARIO’s battle was recorded\\non the Vs. Recorder.",
+  "es": ""
+ },
+ {
+  "id": "0x28650C",
+  "clase": "dialogo",
+  "en": "Would you like to save and\\nquit the game?",
+  "es": ""
+ },
+ {
+  "id": "0x286536",
+  "clase": "dialogo",
+  "en": "Saving your battle data.\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x28655C",
+  "clase": "dialogo",
+  "en": "Would you like to cancel your GLITZ\\nPIT challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x28658F",
+  "clase": "dialogo",
+  "en": "There was an error of some sort.\\nYour record could not be saved.",
+  "es": ""
+ },
+ {
+  "id": "0x2865D0",
+  "clase": "dialogo",
+  "en": "Excuse me, but…\\pOur leader, the SALON MAIDEN, is on\\nher way here in hopes of battling you.\\pShe should be arriving very shortly.",
+  "es": ""
+ },
+ {
+  "id": "0x286650",
+  "clase": "dialogo",
+  "en": "You will be facing the SALON MAIDEN.\\nAre you prepared?",
+  "es": ""
+ },
+ {
+  "id": "0x286687",
+  "clase": "dialogo",
+  "en": "Greetings…\\nMy name is ANABEL.\\pI am the SALON MAIDEN, and I am in\\ncharge of running the BATTLE TOWER…\\pI have heard several rumors\\nabout you…\\pIn all honesty, what I have heard does\\nnot seem attractive in any way…\\pThe reason I’ve come to see you…\\nWell, there is but one reason…",
+  "es": ""
+ },
+ {
+  "id": "0x28679A",
+  "clase": "dialogo",
+  "en": "Let me see your talent in\\nits entirety…",
+  "es": ""
+ },
+ {
+  "id": "0x2867C2",
+  "clase": "dialogo",
+  "en": "ANABEL: Fufufu, nicely done…\\pYour FRONTIER PASS, please…\\nYour talent shall be recognized.",
+  "es": ""
+ },
+ {
+  "id": "0x28681C",
+  "clase": "dialogo",
+  "en": "The Ability Symbol was embossed on\\nthe FRONTIER PASS!",
+  "es": ""
+ },
+ {
+  "id": "0x286852",
+  "clase": "dialogo",
+  "en": "… … … … … …\\pYou have confidence in your POKéMON\\nbattling talent, don’t you?\\pI urge you to keep battling and\\nkeep on winning.\\pI will be waiting for you.\\nUntil the next time we meet…",
+  "es": ""
+ },
+ {
+  "id": "0x286907",
+  "clase": "dialogo",
+  "en": "ANABEL: You really did come back to\\nsee me…\\p… … … … … …\\pYou’ve won straight matches to see me…\\nI won’t have to hold back against you…\\pIt’s been too long now…\\pToo long since I’ve been able to battle\\nwithout thinking about anything…",
+  "es": ""
+ },
+ {
+  "id": "0x2869EE",
+  "clase": "dialogo",
+  "en": "Let’s begin, shall we?",
+  "es": ""
+ },
+ {
+  "id": "0x286A05",
+  "clase": "dialogo",
+  "en": "ANABEL: Fufu, congratulations…\\nYour FRONTIER PASS, please…",
+  "es": ""
+ },
+ {
+  "id": "0x286A40",
+  "clase": "dialogo",
+  "en": "The Ability Symbol took on\\na golden shine!",
+  "es": ""
+ },
+ {
+  "id": "0x286A6B",
+  "clase": "dialogo",
+  "en": "That was fun…\\pI have never had a POKéMON battle\\nso enjoyable before…\\pI wish I could battle with you again…",
+  "es": ""
+ },
+ {
+  "id": "0x286F6B",
+  "clase": "dialogo",
+  "en": "This is the BATTLE PALACE!\\nKeep your eyes on POKéMON battles!",
+  "es": ""
+ },
+ {
+  "id": "0x286FA9",
+  "clase": "dialogo",
+  "en": "This is the BATTLE ARENA!\\nLet the toughest teams gather!",
+  "es": ""
+ },
+ {
+  "id": "0x286FE2",
+  "clase": "dialogo",
+  "en": "This is the BATTLE PYRAMID!\\nAdvance through the Battle Quest!",
+  "es": ""
+ },
+ {
+  "id": "0x287020",
+  "clase": "dialogo",
+  "en": "BATTLE FRONTIER RANKING HALL\\nSet your sights on new records!",
+  "es": ""
+ },
+ {
+  "id": "0x28705D",
+  "clase": "dialogo",
+  "en": "BATTLE POINT EXCHANGE SERVICE CORNER\\nExchange your Battle Points!",
+  "es": ""
+ },
+ {
+  "id": "0x28709F",
+  "clase": "dialogo",
+  "en": "Wow!\\nIt’s huge!\\pThe BATTLE TOWER feels special.\\nIt’s different from the others.",
+  "es": ""
+ },
+ {
+  "id": "0x2870EF",
+  "clase": "dialogo",
+  "en": "My grand ambition is to conquer both\\nthe BATTLE FRONTIER and the POKéMON\\lLEAGUE.\\pAnd if my dream comes true…\\pI… I’m going to ask MIMI next door\\nif she will be friends with me!",
+  "es": ""
+ },
+ {
+  "id": "0x28719F",
+  "clase": "dialogo",
+  "en": "The BATTLE PYRAMID’s too harsh!\\nI just can’t make it to the top!\\pSince I’m out of options, maybe I can\\nclimb the outside…",
+  "es": ""
+ },
+ {
+  "id": "0x287219",
+  "clase": "dialogo",
+  "en": "I thrive in darkness…\\nYes… What is worthy of me?\\lNone other than the BATTLE PYRAMID…\\pWhat say you to wandering in darkness\\nand in utter and total desperation?",
+  "es": ""
+ },
+ {
+  "id": "0x2872B8",
+  "clase": "dialogo",
+  "en": "I didn’t sleep for a week, but then\\nI put together the ultimate team!\\pI can’t see myself losing, no joke.\\nWe’re storming the BATTLE ARENA!",
+  "es": ""
+ },
+ {
+  "id": "0x287343",
+  "clase": "dialogo",
+  "en": "Did SCOTT bring you here, too?\\nWhat is it with that guy?\\pIt sounds like he really does know\\nhow to spot talented TRAINERS, but…\\pI’ve never seen him battling in person\\never.",
+  "es": ""
+ },
+ {
+  "id": "0x2873F0",
+  "clase": "dialogo",
+  "en": "ZIGG!\\nI believe in you, little buddy!\\pI’ll make my little ZIGG any favorite\\ntasty treats you like if you win!",
+  "es": ""
+ },
+ {
+  "id": "0x28745E",
+  "clase": "dialogo",
+  "en": "ZIGZAGOON looks vacant…",
+  "es": ""
+ },
+ {
+  "id": "0x287476",
+  "clase": "dialogo",
+  "en": "People call me a busybody,\\nbut I can’t help it.\\pYour hat’s on crooked!\\nOh, no, trash on the ground!\\lOops, it’s almost dinnertime!\\pI don’t know if I can stand to just\\nwatch at the BATTLE PALACE…",
+  "es": ""
+ },
+ {
+  "id": "0x287538",
+  "clase": "dialogo",
+  "en": "I may not look that impressive now,\\nbut I once beat a GYM LEADER.\\pWho knows, maybe I should give it\\nanother shot at glory.",
+  "es": ""
+ },
+ {
+  "id": "0x2875B3",
+  "clase": "dialogo",
+  "en": "I’m fast on my BIKE, and that goes for\\nthe way I battle, too.\\pI win matches in the blink of\\nan eye!",
+  "es": ""
+ },
+ {
+  "id": "0x287617",
+  "clase": "dialogo",
+  "en": "I’m better than my daddy\\nat POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x28763C",
+  "clase": "dialogo",
+  "en": "Go on, my baby sweetie!\\nGo rack up some wins for Daddy!\\pYou’re just like your mother,\\nso you’ll be dominating!",
+  "es": ""
+ },
+ {
+  "id": "0x2876AB",
+  "clase": "dialogo",
+  "en": "It wasn’t easy getting here,\\nbut I’d heard about this knockout\\lpretty girl at the BATTLE ARENA.\\pInstead of her, do you know what\\nI found?\\pA whole teeming mob of sweaty,\\nstinky, and primitive martial artists!",
+  "es": ""
+ },
+ {
+  "id": "0x28777B",
+  "clase": "dialogo",
+  "en": "I sometimes see this really important-\\nlooking old man going in there.\\pHe has these really awesome POKéMON.\\nHe seems really nice, though.",
+  "es": ""
+ },
+ {
+  "id": "0x287805",
+  "clase": "dialogo",
+  "en": "Do you know it?\\nThe legend of the BATTLE PYRAMID?\\pWhen there comes a confident TRAINER\\nreaching for the golden pinnacle,\\lthere shall appear a man among men.\\pDon’t know that legend?\\nWell, of course not!\\lI just made it up!\\pWhat’s it supposed to mean?\\nThat, my friend, I can’t say!",
+  "es": ""
+ },
+ {
+  "id": "0x28791C",
+  "clase": "dialogo",
+  "en": "Man! Oh man!\\nI’ve never lost once before!\\pBut I got wiped out with no saving\\ngrace at all!\\pAnd then I’m told I don’t have any\\ntalent?! Man!",
+  "es": ""
+ },
+ {
+  "id": "0x2879A8",
+  "clase": "dialogo",
+  "en": "This guy ran into a horribly tough\\nTRAINER while he was on the BATTLE\\lTOWER challenge.\\pNow look at him…\\pYou need to be cautious if you ever\\ndecide to go to the BATTLE TOWER.",
+  "es": ""
+ },
+ {
+  "id": "0x287A56",
+  "clase": "dialogo",
+  "en": "Yes!\\nI’ve finally got enough Battle Points!\\pI guess I’ll trade for another giant\\nplush DOLL!",
+  "es": ""
+ },
+ {
+  "id": "0x287AB3",
+  "clase": "dialogo",
+  "en": "Oh, yeah, okay!\\nSo this is the RANKING HALL!\\pI’d like to go down in history as\\na super champ and have my name\\lrecorded here for posterity.",
+  "es": ""
+ },
+ {
+  "id": "0x287B3E",
+  "clase": "dialogo",
+  "en": "With you by my side, I can do anything.",
+  "es": ""
+ },
+ {
+  "id": "0x287B66",
+  "clase": "dialogo",
+  "en": "Ooh, darling, you are so wonderful!\\pOoh, I just can’t wait anymore!\\pLet’s go to a MULTI BATTLE ROOM\\nright this instant!\\pIf we get together in the BATTLE SALON,\\nthe power of our love will overcome\\leveryone we meet.\\pWhy, before us, darling, everything\\nwill topple like dominoes!",
+  "es": ""
+ },
+ {
+  "id": "0x287C7B",
+  "clase": "dialogo",
+  "en": "The BATTLE FRONTIER isn’t exclusively\\nfor tough TRAINERS.\\pMany people with special abilities\\nhave been invited, it seems.\\pThat man SCOTT…\\pHe may have built this place to serve\\na bigger objective…",
+  "es": ""
+ },
+ {
+  "id": "0x287D3F",
+  "clase": "dialogo",
+  "en": "Excuse me, young one.\\nHave you good eyesight?\\pThere is an odd tree past here, and to\\nmy tired eyes it seems to wiggle.",
+  "es": ""
+ },
+ {
+  "id": "0x287DB6",
+  "clase": "dialogo",
+  "en": "Excuse me, young one.\\nHave you a good memory?\\pI have this feeling there once was\\nan odd tree past here.",
+  "es": ""
+ },
+ {
+  "id": "0x287E1E",
+  "clase": "dialogo",
+  "en": "I…\\nI saw it!\\pThere was a sticky sort of a POKéMON\\nwith a long tail up ahead!\\pIt was hiding under a boulder, and\\nit kept staring at me!",
+  "es": ""
+ },
+ {
+  "id": "0x2881A7",
+  "clase": "dialogo",
+  "en": "{PLAYER}, you have not found a partner\\nfor your tag team.\\pWould you like to quit looking and\\nreturn to the reception counter?",
+  "es": ""
+ },
+ {
+  "id": "0x28821F",
+  "clase": "dialogo",
+  "en": "Then, please find a partner from\\nthe TRAINERS gathered here.",
+  "es": ""
+ },
+ {
+  "id": "0x28825C",
+  "clase": "dialogo",
+  "en": "Thank you for choosing a partner.\\pI will now show you to your\\nMULTI BATTLE ROOM.",
+  "es": ""
+ },
+ {
+  "id": "0x288496",
+  "clase": "dialogo",
+  "en": "Um, my name’s {STR_VAR_3}, and I’m\\n{STR_VAR_1}’s no. {STR_VAR_2} apprentice.\\pSnivel…\\pI’m sorry!\\nThis tension is making me cry…",
+  "es": ""
+ },
+ {
+  "id": "0x2884FA",
+  "clase": "tabla",
+  "en": "{STR_VAR_3} advised me, so I have\\none {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x288526",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\pSnivel…\\nPlease, please team up with me!",
+  "es": ""
+ },
+ {
+  "id": "0x28855E",
+  "clase": "dialogo",
+  "en": "Oh, really? You will?\\nAwesome! Wicked! Awoooh!\\pOh… I’m sorry…\\nI’m so happy, I’m crying…\\pI’ll go register right away.\\nPlease don’t go away!",
+  "es": ""
+ },
+ {
+  "id": "0x2885E9",
+  "clase": "tabla",
+  "en": "Oh, b-but…\\nSob… Waaaaah!",
+  "es": ""
+ },
+ {
+  "id": "0x288602",
+  "clase": "tabla",
+  "en": "Hi, there! I’m {STR_VAR_3}!\\nI’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!",
+  "es": ""
+ },
+ {
+  "id": "0x288631",
+  "clase": "tabla",
+  "en": "{STR_VAR_3} recommended my crew.\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28865C",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1},\\nthat’s what I have! Cool, huh?\\pSo come on!\\nLet’s form a tag team!",
+  "es": ""
+ },
+ {
+  "id": "0x2886AE",
+  "clase": "tabla",
+  "en": "Yay! Great!\\nOkay, I’ll go register, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x2886D8",
+  "clase": "tabla",
+  "en": "Aww, why?\\nI wanted to team up, {PLAYER}!",
+  "es": ""
+ },
+ {
+  "id": "0x2886FB",
+  "clase": "tabla",
+  "en": "I’m {STR_VAR_3}, the no. {STR_VAR_2} apprentice\\nof the famous {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28872B",
+  "clase": "tabla",
+  "en": "I looked to {STR_VAR_3} for advice.\\nOne {STR_VAR_1}-using {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x288756",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_2} with {STR_VAR_1},\\nthat’s my pair.\\pPlease, will you join me in\\na tag team?",
+  "es": ""
+ },
+ {
+  "id": "0x2887A2",
+  "clase": "tabla",
+  "en": "Thank you!\\nI’ll register right away!",
+  "es": ""
+ },
+ {
+  "id": "0x2887C7",
+  "clase": "tabla",
+  "en": "{PLAYER}, I had been hoping to join\\nyou in a tag team…",
+  "es": ""
+ },
+ {
+  "id": "0x2887F8",
+  "clase": "dialogo",
+  "en": "Um… I’m sincerely happy that you\\nwould take the time to talk to me.\\pI’m {STR_VAR_3}.\\nI’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice…",
+  "es": ""
+ },
+ {
+  "id": "0x288860",
+  "clase": "dialogo",
+  "en": "{STR_VAR_3} gave me advice.\\nI’m very grateful for it.\\pI have a team of one {STR_VAR_2}\\nwith {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x2888B1",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\nI know I’m asking a lot…\\pI don’t think you’ll be willing to,\\nbut may I join you as a partner?",
+  "es": ""
+ },
+ {
+  "id": "0x28891F",
+  "clase": "dialogo",
+  "en": "Really? I can’t believe it!\\nI can’t believe you’ll let me join you!\\lI… I won’t let you down!\\pUm… If it’s really okay, I’ll go register\\nright this instant!",
+  "es": ""
+ },
+ {
+  "id": "0x2889BA",
+  "clase": "tabla",
+  "en": "Oh…\\nI didn’t think I was good enough…",
+  "es": ""
+ },
+ {
+  "id": "0x2889E0",
+  "clase": "tabla",
+  "en": "Hi, I’m {STR_VAR_3}.\\nI’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!",
+  "es": ""
+ },
+ {
+  "id": "0x288A08",
+  "clase": "dialogo",
+  "en": "{STR_VAR_3} told me that it would be\\ngood to make this team:\\lone {STR_VAR_1}-using {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x288A4C",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_2} that knows how\\nto use {STR_VAR_1}.\\pNot bad, huh?\\nWant me to team up with you?",
+  "es": ""
+ },
+ {
+  "id": "0x288A9C",
+  "clase": "dialogo",
+  "en": "Okay, glad to join you!\\nI hope you won’t mess things up for me!\\lI’ll do my registration now.",
+  "es": ""
+ },
+ {
+  "id": "0x288AF9",
+  "clase": "tabla",
+  "en": "Huh? Why did you turn me down?\\nYou’re no judge of character!",
+  "es": ""
+ },
+ {
+  "id": "0x288B36",
+  "clase": "dialogo",
+  "en": "I’m {STR_VAR_3} and I’m a TRIATHLETE.\\nI’m busy every day what with jogging,\\ltraining, and rapping.\\pI also happen to be {STR_VAR_1}’s\\nno. {STR_VAR_2} apprentice.",
+  "es": ""
+ },
+ {
+  "id": "0x288BBC",
+  "clase": "tabla",
+  "en": "This is what {STR_VAR_3} recommended.\\nOne {STR_VAR_1}-using {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x288BE9",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_1}-using\\n{STR_VAR_2}.\\pI put a lot of effort into raising\\nthem, even though I’m busy.\\pLet’s form a tag team\\nand give it a go!",
+  "es": ""
+ },
+ {
+  "id": "0x288C65",
+  "clase": "tabla",
+  "en": "Thanks, that’s the spirit!\\nHang tight while I go register, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x288CA6",
+  "clase": "tabla",
+  "en": "I took time from my busy schedule\\nto be here! Give me a break!",
+  "es": ""
+ },
+ {
+  "id": "0x288CE5",
+  "clase": "dialogo",
+  "en": "Hi!\\nHow’s it going?\\pI’m {STR_VAR_3}, {STR_VAR_1}’s\\nno. {STR_VAR_2} apprentice. Glad to meet you!",
+  "es": ""
+ },
+ {
+  "id": "0x288D2B",
+  "clase": "dialogo",
+  "en": "Listen, listen! You have to hear about\\nthe POKéMON {STR_VAR_3} recommended.\\lOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x288D81",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\nOf course I raised them superbly!\\pSo, want to team up?\\nI’m sure it’ll be a great combo!",
+  "es": ""
+ },
+ {
+  "id": "0x288DE9",
+  "clase": "tabla",
+  "en": "Yay, I think this will be fun!\\nI’ll go register!",
+  "es": ""
+ },
+ {
+  "id": "0x288E1A",
+  "clase": "tabla",
+  "en": "Oh, you’re mean!\\nI come recommended, you know.",
+  "es": ""
+ },
+ {
+  "id": "0x288E49",
+  "clase": "dialogo",
+  "en": "Please let me introduce myself.\\nI am {STR_VAR_3}.\\pI serve as {STR_VAR_1}’s\\nno. {STR_VAR_2} apprentice.",
+  "es": ""
+ },
+ {
+  "id": "0x288E95",
+  "clase": "dialogo",
+  "en": "I sought the sage advice of\\n{STR_VAR_3} and raised my team\\lof one {STR_VAR_2} with {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x288ED9",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_2} with {STR_VAR_1}.\\pPlease agree to a tag team with me!",
+  "es": ""
+ },
+ {
+  "id": "0x288F11",
+  "clase": "dialogo",
+  "en": "Oh… I’m delighted!\\nI promise to give you my best!\\pOf course I will register us!\\nPlease wait!",
+  "es": ""
+ },
+ {
+  "id": "0x288F6E",
+  "clase": "tabla",
+  "en": "I had been hoping to join you,\\n{PLAYER}…",
+  "es": ""
+ },
+ {
+  "id": "0x288F91",
+  "clase": "dialogo",
+  "en": "Eek! You spoke to me!\\nI… I’m overjoyed!\\pI’m {STR_VAR_3}! I’m {STR_VAR_1}’s\\nno. {STR_VAR_2} apprentice!",
+  "es": ""
+ },
+ {
+  "id": "0x288FDD",
+  "clase": "tabla",
+  "en": "On {STR_VAR_3}’s advice, I trained\\none {STR_VAR_1}-using {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x289007",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_1}-using\\n{STR_VAR_2}.\\pPlease, can you grant me my wish?\\nI want to be your tag-team partner!",
+  "es": ""
+ },
+ {
+  "id": "0x289062",
+  "clase": "dialogo",
+  "en": "Eek! I… I feel giddy!\\nThank you so much!\\lI’ll go register us right away!",
+  "es": ""
+ },
+ {
+  "id": "0x2890AB",
+  "clase": "tabla",
+  "en": "Waaah! Don’t you feel any pity?\\nBut that makes you cooler…",
+  "es": ""
+ },
+ {
+  "id": "0x2890E6",
+  "clase": "dialogo",
+  "en": "Yeehaw! I’m {STR_VAR_1}’s\\nno. {STR_VAR_2} apprentice!\\p{STR_VAR_3}’s my name, hello, hello!",
+  "es": ""
+ },
+ {
+  "id": "0x289126",
+  "clase": "tabla",
+  "en": "My mentor {STR_VAR_3} recommended\\none {STR_VAR_1}-master {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x289150",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_1}-master\\n{STR_VAR_2}.\\pGood stuff, huh?\\nYou’ll partner with me, won’t you?",
+  "es": ""
+ },
+ {
+  "id": "0x28919A",
+  "clase": "tabla",
+  "en": "Okay, excellent!\\nI’ll get the registration done quickly!",
+  "es": ""
+ },
+ {
+  "id": "0x2891D3",
+  "clase": "tabla",
+  "en": "Gwaaah!\\nYou’re a calculating one, {PLAYER}!",
+  "es": ""
+ },
+ {
+  "id": "0x2891F9",
+  "clase": "dialogo",
+  "en": "Hey! There’s big trouble! This is\\nthe BATTLE TOWER’s last day!\\p… … … … … …\\nI’m only joking!\\pPeople call me {STR_VAR_3} and I do, too!\\nI’m {STR_VAR_1}’s 1,000th apprentice!\\lActually, I’m no. {STR_VAR_2}!",
+  "es": ""
+ },
+ {
+  "id": "0x2892A9",
+  "clase": "tabla",
+  "en": "{STR_VAR_3} gave me some advice.\\n{STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x2892D0",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} with {STR_VAR_1}.\\nI’ve got ten of each kind!\\lActually, just one of each!\\pHow about it?\\nWant to try tag battles with me?",
+  "es": ""
+ },
+ {
+  "id": "0x289342",
+  "clase": "dialogo",
+  "en": "Yippee!\\nI’ll give you a POKéMON as my thanks!\\pJust joking! But I will really go do\\nthe registration, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x2893AD",
+  "clase": "dialogo",
+  "en": "Oh, that’s so cold! I’ll have to wreck\\nthe BATTLE TOWER for that!\\pOf course I won’t!",
+  "es": ""
+ },
+ {
+  "id": "0x289402",
+  "clase": "dialogo",
+  "en": "Hey, there, I’m rockin’ and a-rollin’!\\nPOKéMON, I be controllin’!\\pI’m {STR_VAR_3} the rappin’ SAILOR.\\nDon’t be mistakin’ me for no wailer!\\pI’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice.\\nMe, you shouldn’t be quick to dismiss!",
+  "es": ""
+ },
+ {
+  "id": "0x2894C7",
+  "clase": "dialogo",
+  "en": "With the advice of {STR_VAR_3} I did\\nabide, put together my team of pride!\\lOne {STR_VAR_1}-using {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x289519",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_1}-using\\n{STR_VAR_2}!\\pOur meeting we should commemorate,\\nwith a tag-team victory to celebrate!",
+  "es": ""
+ },
+ {
+  "id": "0x289577",
+  "clase": "tabla",
+  "en": "Hey, hey, I like your style!\\nOur registration, I will go file!",
+  "es": ""
+ },
+ {
+  "id": "0x2895B6",
+  "clase": "tabla",
+  "en": "Oh, hey, {PLAYER}, now that’s cold!\\nIf I may be so bold!",
+  "es": ""
+ },
+ {
+  "id": "0x2895E9",
+  "clase": "dialogo",
+  "en": "Yippee-yahoo!\\nOh, don’t run! I was just having fun!\\pHowdy! I’m {STR_VAR_3}!\\nI’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!",
+  "es": ""
+ },
+ {
+  "id": "0x289648",
+  "clase": "tabla",
+  "en": "{STR_VAR_3} told me what to do.\\nSo one {STR_VAR_1}-using {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x289672",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_1}-using\\n{STR_VAR_2}, I did choose.\\pSo, what do you say?\\nCome on, make my day!\\pPlease, I’m begging you!\\nLet me join you, don’t leave me blue!",
+  "es": ""
+ },
+ {
+  "id": "0x2896FF",
+  "clase": "dialogo",
+  "en": "Yeahah! Luck is with me!\\nIt sure makes me happy!\\pBefore we go join the fray,\\nI’ll go register right away!",
+  "es": ""
+ },
+ {
+  "id": "0x289769",
+  "clase": "tabla",
+  "en": "You’re turning me down?\\n{PLAYER}, you’re making me frown!",
+  "es": ""
+ },
+ {
+  "id": "0x28979D",
+  "clase": "dialogo",
+  "en": "Cough!\\pOh, sorry, I have a cold.\\nMy POKéMON are fine, though.\\pMy name’s {STR_VAR_3}, {STR_VAR_1}’s\\nno. {STR_VAR_2} apprentice. Cough!",
+  "es": ""
+ },
+ {
+  "id": "0x289808",
+  "clase": "dialogo",
+  "en": "I took {STR_VAR_3}’s advice to heart\\nand put together my team of\\lone {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x289853",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\pI trained them every day,\\neven in wind and rain.\\pThat’s why I have this cold,\\nI think.\\pThat’s what I’m about.\\nWant to be my tag partner?",
+  "es": ""
+ },
+ {
+  "id": "0x2898EC",
+  "clase": "dialogo",
+  "en": "Thanks, I appreciate this!\\nCough, cough!\\lHang on while I go register.",
+  "es": ""
+ },
+ {
+  "id": "0x289932",
+  "clase": "tabla",
+  "en": "Oh, you won’t?\\n{PLAYER}, I think we’d make a good pair.",
+  "es": ""
+ },
+ {
+  "id": "0x289964",
+  "clase": "dialogo",
+  "en": "Oh, hello!\\nThis is nerve-racking.\\pI’m {STR_VAR_3}.\\nI’m the no. {STR_VAR_2} apprentice of {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x2899AF",
+  "clase": "tabla",
+  "en": "{STR_VAR_3} said this team’ll be good--\\none {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x2899E1",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\pI’m feeling self-conscious about this,\\nbut will you let me join you?",
+  "es": ""
+ },
+ {
+  "id": "0x289A36",
+  "clase": "dialogo",
+  "en": "Oh, gee, thank you!\\nI feel bashful, but I’ll do my best!\\pI’ll go get the registration done.",
+  "es": ""
+ },
+ {
+  "id": "0x289A92",
+  "clase": "tabla",
+  "en": "Oh, please don’t say no!\\nI feel self-conscious enough already…",
+  "es": ""
+ },
+ {
+  "id": "0x289AD1",
+  "clase": "tabla",
+  "en": "I am {STR_VAR_3}, and that’s no lie.\\nI am {STR_VAR_1}’s no. {STR_VAR_2} apprentice.",
+  "es": ""
+ },
+ {
+  "id": "0x289B0A",
+  "clase": "dialogo",
+  "en": "{STR_VAR_3} recommended my team.\\pSince the advice sounded sincere,\\nI decided to bring with me\\lmy {STR_VAR_1}-using {STR_VAR_2} and",
+  "es": ""
+ },
+ {
+  "id": "0x289B72",
+  "clase": "dialogo",
+  "en": "my {STR_VAR_1}-using {STR_VAR_2}.\\pIf possible, I would like you to accept\\nme as your tag-team partner.",
+  "es": ""
+ },
+ {
+  "id": "0x289BC7",
+  "clase": "dialogo",
+  "en": "You really will accept me?\\nIt would be too terrible otherwise.\\pBut since you’ve agreed, this is fine.\\nI shall go register the both of us.",
+  "es": ""
+ },
+ {
+  "id": "0x289C51",
+  "clase": "tabla",
+  "en": "Hm? Now why would you refuse?\\nIs this your idea of a joke?",
+  "es": ""
+ },
+ {
+  "id": "0x289C8C",
+  "clase": "tabla",
+  "en": "I’m {STR_VAR_1}, and I’m a LASS!",
+  "es": ""
+ },
+ {
+  "id": "0x289CA4",
+  "clase": "tabla",
+  "en": "What I have are one {STR_VAR_2}\\nthat uses {STR_VAR_1} and one",
+  "es": ""
+ },
+ {
+  "id": "0x289CD0",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} that uses {STR_VAR_1}.\\nThose are what I have with me.\\pWill you be my partner?",
+  "es": ""
+ },
+ {
+  "id": "0x289D18",
+  "clase": "tabla",
+  "en": "Thank you!\\nI’ll go do the registration!",
+  "es": ""
+ },
+ {
+  "id": "0x289D40",
+  "clase": "tabla",
+  "en": "You don’t want to be my partner?\\nYou’ll regret it later!",
+  "es": ""
+ },
+ {
+  "id": "0x289D79",
+  "clase": "dialogo",
+  "en": "Hello!\\pI’m YOUNGSTER {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x289D92",
+  "clase": "tabla",
+  "en": "Want to know what I have?\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x289DBF",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pYou’ll be my tag-team partner,\\nwon’t you?",
+  "es": ""
+ },
+ {
+  "id": "0x289DF9",
+  "clase": "tabla",
+  "en": "Yay!\\nI’ll go and register, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x289E1A",
+  "clase": "tabla",
+  "en": "Aww! If you’d form a tag team with\\nmy POKéMON, we’d be unstoppable!",
+  "es": ""
+ },
+ {
+  "id": "0x289E5E",
+  "clase": "tabla",
+  "en": "Yahoo!\\nI’m HIKER {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x289E73",
+  "clase": "tabla",
+  "en": "Know what I have with me?\\nMy {STR_VAR_1}-using {STR_VAR_2} and",
+  "es": ""
+ },
+ {
+  "id": "0x289EA0",
+  "clase": "dialogo",
+  "en": "my {STR_VAR_1}-using {STR_VAR_2}!\\pSounds good, eh?\\nWant to form a tag team?",
+  "es": ""
+ },
+ {
+  "id": "0x289EDA",
+  "clase": "tabla",
+  "en": "Yahoo!\\nI’ll go do the registering, then.",
+  "es": ""
+ },
+ {
+  "id": "0x289F03",
+  "clase": "tabla",
+  "en": "I would’ve liked to battle with you\\nat my side.",
+  "es": ""
+ },
+ {
+  "id": "0x289F33",
+  "clase": "tabla",
+  "en": "Hello!\\nI’m {STR_VAR_1}, and I’m a BEAUTY!",
+  "es": ""
+ },
+ {
+  "id": "0x289F54",
+  "clase": "tabla",
+  "en": "Do you know what I’ve been raising?\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x289F8B",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pWhat do you think?\\nWant to make a tag team together?",
+  "es": ""
+ },
+ {
+  "id": "0x289FD0",
+  "clase": "tabla",
+  "en": "Wonderful!\\nI’ll get the registration done now!",
+  "es": ""
+ },
+ {
+  "id": "0x289FFF",
+  "clase": "dialogo",
+  "en": "How disappointing!\\pWe two together--we would’ve been\\nthe best!",
+  "es": ""
+ },
+ {
+  "id": "0x28A03E",
+  "clase": "dialogo",
+  "en": "Yo!\\pYou know who I am?\\nI’m {STR_VAR_1} the FISHERMAN!",
+  "es": ""
+ },
+ {
+  "id": "0x28A06B",
+  "clase": "tabla",
+  "en": "I’ve got with me a team of one\\n{STR_VAR_1}-using {STR_VAR_2} and",
+  "es": ""
+ },
+ {
+  "id": "0x28A09A",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_1}-using {STR_VAR_2}.\\pSo, how about it?\\nWill you battle at my side?",
+  "es": ""
+ },
+ {
+  "id": "0x28A0D9",
+  "clase": "dialogo",
+  "en": "Good, good!\\nLeave it up to me!\\pI’ll go and register us now.",
+  "es": ""
+ },
+ {
+  "id": "0x28A115",
+  "clase": "tabla",
+  "en": "We matched up perfectly, too…",
+  "es": ""
+ },
+ {
+  "id": "0x28A133",
+  "clase": "tabla",
+  "en": "Glad to make your acquaintance.\\nI am {STR_VAR_1}, a LADY.",
+  "es": ""
+ },
+ {
+  "id": "0x28A164",
+  "clase": "tabla",
+  "en": "I am accompanied by a team of\\none {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28A195",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\pI hope I meet your approval.\\nFor I wish to have you as my partner.",
+  "es": ""
+ },
+ {
+  "id": "0x28A1E8",
+  "clase": "tabla",
+  "en": "I thank you sincerely.\\nI shall handle the registration.",
+  "es": ""
+ },
+ {
+  "id": "0x28A220",
+  "clase": "tabla",
+  "en": "I’m sure that you will regret not\\nhaving me as your partner.",
+  "es": ""
+ },
+ {
+  "id": "0x28A25D",
+  "clase": "tabla",
+  "en": "I’m TRIATHLETE {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28A270",
+  "clase": "tabla",
+  "en": "What I have…\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28A290",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\nThat’s my pair!\\pPlease?\\nWill you form a tag team with me?",
+  "es": ""
+ },
+ {
+  "id": "0x28A2DA",
+  "clase": "tabla",
+  "en": "Gee, thanks!\\nI’ll go register at the counter.",
+  "es": ""
+ },
+ {
+  "id": "0x28A308",
+  "clase": "tabla",
+  "en": "We two together, we would’ve been\\ntough for certain!",
+  "es": ""
+ },
+ {
+  "id": "0x28A33D",
+  "clase": "tabla",
+  "en": "Hiya!\\nI’m BUG CATCHER {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28A357",
+  "clase": "tabla",
+  "en": "Check out what I have!\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28A381",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pSo, listen!\\nDo you want to form a tag team?",
+  "es": ""
+ },
+ {
+  "id": "0x28A3BD",
+  "clase": "dialogo",
+  "en": "Gotcha!\\pI’ll go do the registration stuff\\nat the counter.",
+  "es": ""
+ },
+ {
+  "id": "0x28A3F7",
+  "clase": "tabla",
+  "en": "Aww, my POKéMON are awesome.\\nI hope you won’t regret this!",
+  "es": ""
+ },
+ {
+  "id": "0x28A432",
+  "clase": "tabla",
+  "en": "Good day!\\nI’m SCHOOL KID {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28A44F",
+  "clase": "tabla",
+  "en": "What I’ve been raising are one\\n{STR_VAR_2} that uses {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x28A47E",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_2} that uses\\n{STR_VAR_1}.\\pNot too bad, don’t you think?\\nWould you care to form a tag team?",
+  "es": ""
+ },
+ {
+  "id": "0x28A4D8",
+  "clase": "tabla",
+  "en": "Thank you very much!\\nI’ll get done with the registration.",
+  "es": ""
+ },
+ {
+  "id": "0x28A512",
+  "clase": "dialogo",
+  "en": "That’s too bad…\\pI was hoping that I could learn\\nfrom you as your partner…",
+  "es": ""
+ },
+ {
+  "id": "0x28A55C",
+  "clase": "tabla",
+  "en": "Yo! Let me tell you who I am!\\nI’m RICH BOY {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28A58B",
+  "clase": "tabla",
+  "en": "Guess what I got!\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28A5B0",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pI’m willing to offer you the chance\\nto be in a tag team with me.",
+  "es": ""
+ },
+ {
+  "id": "0x28A601",
+  "clase": "dialogo",
+  "en": "Smart move!\\pI’ll finish up the registration\\nprocess quick!",
+  "es": ""
+ },
+ {
+  "id": "0x28A63C",
+  "clase": "tabla",
+  "en": "You’d turn me of all people down?\\nYou’ll regret that decision for sure!",
+  "es": ""
+ },
+ {
+  "id": "0x28A684",
+  "clase": "tabla",
+  "en": "Hiyah!\\nI am BLACK BELT {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x28A69F",
+  "clase": "tabla",
+  "en": "As my companions, I have\\none {STR_VAR_2} using {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x28A6C8",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_2} using\\n{STR_VAR_1}.\\pPlease, grant me my wish!\\nAllow me to be your tag partner!",
+  "es": ""
+ },
+ {
+  "id": "0x28A718",
+  "clase": "tabla",
+  "en": "Hiyah!\\nI will go register forthwith!",
+  "es": ""
+ },
+ {
+  "id": "0x28A73D",
+  "clase": "tabla",
+  "en": "I see… I hope for an opportunity\\nthe next time we meet…",
+  "es": ""
+ },
+ {
+  "id": "0x28A775",
+  "clase": "tabla",
+  "en": "Hi, there!\\nI’m {STR_VAR_1}, and I’m a TUBER!",
+  "es": ""
+ },
+ {
+  "id": "0x28A799",
+  "clase": "tabla",
+  "en": "I’ll tell you what I have.\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28A7C7",
+  "clase": "tabla",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\nMay I please be on your tag team?",
+  "es": ""
+ },
+ {
+  "id": "0x28A7F9",
+  "clase": "tabla",
+  "en": "Thank you!\\nI’ll go register us now!",
+  "es": ""
+ },
+ {
+  "id": "0x28A81D",
+  "clase": "tabla",
+  "en": "If we’d become partners, we could\\nhave been so strong!",
+  "es": ""
+ },
+ {
+  "id": "0x28A854",
+  "clase": "tabla",
+  "en": "Greetings…\\nI am HEX MANIAC {STR_VAR_1}…",
+  "es": ""
+ },
+ {
+  "id": "0x28A873",
+  "clase": "tabla",
+  "en": "I bear with me one {STR_VAR_1}-using\\n{STR_VAR_2} together with one",
+  "es": ""
+ },
+ {
+  "id": "0x28A8A4",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1}-using {STR_VAR_2}…\\pI beseech you…\\nJoin me in a tag team…",
+  "es": ""
+ },
+ {
+  "id": "0x28A8D7",
+  "clase": "tabla",
+  "en": "I thank you…\\nI shall register us…",
+  "es": ""
+ },
+ {
+  "id": "0x28A8F9",
+  "clase": "tabla",
+  "en": "I so longed to join you…",
+  "es": ""
+ },
+ {
+  "id": "0x28A912",
+  "clase": "tabla",
+  "en": "How do you do? I’m {STR_VAR_1},\\nand I’m a POKéMON BREEDER!",
+  "es": ""
+ },
+ {
+  "id": "0x28A944",
+  "clase": "tabla",
+  "en": "I’m raising a couple good ones!\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28A977",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pHow about it?\\nFeel like making a tag team with me?",
+  "es": ""
+ },
+ {
+  "id": "0x28A9BA",
+  "clase": "dialogo",
+  "en": "Thank you kindly!\\pI’ll go take care of the registration\\nstuff, so you wait right here!",
+  "es": ""
+ },
+ {
+  "id": "0x28AA11",
+  "clase": "tabla",
+  "en": "I was looking forward to being\\nyour partner…",
+  "es": ""
+ },
+ {
+  "id": "0x28AA3E",
+  "clase": "tabla",
+  "en": "Well, hello!\\nI’m TRIATHLETE {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28AA5E",
+  "clase": "tabla",
+  "en": "Want to know what I run with?\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28AA8F",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pWell?\\nWant to be in a tag team with me?",
+  "es": ""
+ },
+ {
+  "id": "0x28AAC7",
+  "clase": "dialogo",
+  "en": "Good going!\\pI’ll be quick and get the registration\\nall done!",
+  "es": ""
+ },
+ {
+  "id": "0x28AB04",
+  "clase": "tabla",
+  "en": "You and me, we would’ve been tops.\\nIt’s too bad…",
+  "es": ""
+ },
+ {
+  "id": "0x28AB35",
+  "clase": "tabla",
+  "en": "Hey, there! My name’s {STR_VAR_1}!\\nI’m a TRIATHLETE!",
+  "es": ""
+ },
+ {
+  "id": "0x28AB61",
+  "clase": "tabla",
+  "en": "I go on runs with my durable team--\\none {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28AB98",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pNot too shabby, huh?\\nWe should be in a tag team together!",
+  "es": ""
+ },
+ {
+  "id": "0x28ABE2",
+  "clase": "tabla",
+  "en": "All right!\\nI’ll go register in a flash!",
+  "es": ""
+ },
+ {
+  "id": "0x28AC0A",
+  "clase": "tabla",
+  "en": "I really wanted to battle as your\\ntag-team partner…",
+  "es": ""
+ },
+ {
+  "id": "0x28AC3E",
+  "clase": "tabla",
+  "en": "I’m BATTLE GIRL {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28AC52",
+  "clase": "tabla",
+  "en": "I’ve been toughening up one\\n{STR_VAR_1}-using {STR_VAR_2} and",
+  "es": ""
+ },
+ {
+  "id": "0x28AC7E",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_1}-using {STR_VAR_2}!\\pDo you like that combo?\\nHow about you and me join up?",
+  "es": ""
+ }
+]

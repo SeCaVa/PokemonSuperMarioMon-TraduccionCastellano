@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "0x7D9270",
+  "clase": "tabla",
+  "en": "A round octopus. It surrounds itself in\\nan orb of water for protection. It can\\nshoot jets of water to attack predators\\nor propel itself through the air.",
+  "es": "Un pulpo redondo. Se rodea de una\\nesfera de agua para protegerse. Puede\\ndisparar chorros de agua contra los\\ndepredadores o impulsarse por el aire."
+ },
+ {
+  "id": "0x7D9309",
+  "clase": "tabla",
+  "en": "A self appointed royal that gets its\\nwealth by exploiting its citizens. Its full\\nname is Brigadier Mollusque-Lanceur\\nIII, Dauphin of Bubblaine.",
+  "es": "Un monarca autoproclamado que vive\\nde explotar a sus súbditos. Su nombre\\ncompleto es Brigadier Mollusque-Lanceur\\nIII, Delfín de Bubblaine."
+ },
+ {
+  "id": "0x7D9399",
+  "clase": "tabla",
+  "en": "How is this here? Does E. GADD have\\nsomething to do about it?\\nRegardless, it’s terrifying and\\nI want 6 in my party.",
+  "es": "¿Qué hace esto aquí? ¿Tiene algo\\nque ver el PROFESOR FESOR?\\nSea como sea, es aterrador y\\n¡quiero 6 en mi equipo!"
+ },
+ {
+  "id": "0x7D940D",
+  "clase": "tabla",
+  "en": "A breezy fellow that hides itself in\\nthe clouds. It attacks by creating\\nfreezing fogs, but that can be easily\\nmitigated with a nice coat.",
+  "es": "Un tipo ventoso que se esconde en\\nlas nubes. Ataca creando nieblas\\nheladas, pero se contrarresta\\nfácilmente con un buen abrigo."
+ },
+ {
+  "id": "0x7D9497",
+  "clase": "tabla",
+  "en": "A blustery cloud with winds strong enough\\nto move toads. Be careful when traveling\\non the clouds - stepping on one can be a\\none-way ticket back to the surface.",
+  "es": "Una nube ventosa con vientos capaces de\\nmover TOADS. Ten cuidado al viajar\\nsobre las nubes: pisar una puede ser\\nun billete sin retorno a la superficie."
+ },
+ {
+  "id": "0x7D9537",
+  "clase": "tabla",
+  "en": "An onion that can stretch its roots to\\nreach high platforms. It wears its pot as\\na helmet to defend itself from attacks.\\nIt is a natural gymnast.",
+  "es": "Una cebolla que puede estirar sus\\nraíces para alcanzar plataformas\\naltas. Lleva su maceta como casco\\npara defenderse. Es una gimnasta nata."
+ },
+ {
+  "id": "0x7D95C9",
+  "clase": "tabla",
+  "en": "An annoying avian and atrocious\\nadversary. It has a keen sense of valuable\\npossessions,and will do anything to take it\\nbecause it has no value in itself.",
+  "es": "Un ave molesta y un rival atroz.\\nTiene buen ojo para lo valioso, y\\nhará lo que sea para robarlo, ya que\\nno tiene valor en sí mismo."
+ },
+ {
+  "id": "0x7D9663",
+  "clase": "tabla",
+  "en": "A tropical cousin to the GOOMBA that\\nloves to swim and sunbathe. It wears a\\nbathing suit to the beach because\\nit has amazing manners.",
+  "es": "Un primo tropical del GOOMBA al que\\nle encanta nadar y tomar el sol. Lleva\\nbañador a la playa porque\\ntiene unos modales asombrosos."
+ },
+ {
+  "id": "0x7D96E9",
+  "clase": "tabla",
+  "en": "A mummy that charges at you with adorable\\nabandon. Scientists still don’t know what\\ncreature it was. It has the cutest smile,\\nbut it will never show you.",
+  "es": "Una momia que te embiste con\\nadorable desparpajo. Ni los científicos\\nsaben qué criatura era. Tiene la\\nsonrisa más mona, pero nunca te la enseña."
+ },
+ {
+  "id": "0x7D9783",
+  "clase": "tabla",
+  "en": "A fly with see-through wings. Contrary\\nto its name, it exudes an aura of grace\\nand elegance. It is easily startled but\\nrecovers quickly when disturbed.",
+  "es": "Una mosca de alas transparentes. Pese\\na su nombre, desprende un aura de\\ngracia y elegancia. Se asusta con\\nfacilidad, pero se recupera rápido."
+ },
+ {
+  "id": "0x7D981B",
+  "clase": "tabla",
+  "en": "An overgrown insect that lives deep in\\nforgotten sewers. It takes pleasure in\\nfrightening young children with its\\nuncanny smile and erratic movements.",
+  "es": "Un insecto gigante que vive en las\\nalcantarillas olvidadas. Disfruta de\\nasustar a niños con su sonrisa\\ninquietante y sus movimientos erráticos."
+ },
+ {
+  "id": "0x7D98B2",
+  "clase": "tabla",
+  "en": "An overgrown, sentient bean. Its main\\nmethod of attack is a trip-prone charge.\\nIts grinning face is a popular icon of\\nlocal culture.",
+  "es": "Una judía gigante y consciente. Su\\nprincipal ataque es una embestida\\nque hace tropezar. Su cara sonriente\\nes un icono de la cultura local."
+ },
+ {
+  "id": "0x7D9937",
+  "clase": "tabla",
+  "en": "A Beanie with wings. All known laws of\\naviation suggest that it shouldn’t be\\nable to fly, but it can. It travels\\ngreat distances to spread its seeds.",
+  "es": "Un GUISANTÓN con alas. Según las leyes\\nconocidas de la aviación, no debería\\npoder volar, pero puede. Viaja\\ngrandes distancias y dispersa semillas."
+ },
+ {
+  "id": "0x7D99CD",
+  "clase": "tabla",
+  "en": "A caterpillar with the worst temper in\\nthe world. If you ever see one moving\\nalong, choose your actions carefully.\\nIts trampling power is incomparable.",
+  "es": "Una oruga con el peor genio del\\nmundo. Si ves una avanzando,\\nelige tus acciones con cuidado.\\nSu poder de pisotón es incomparable."
+ },
+ {
+  "id": "0x7D9A65",
+  "clase": "tabla",
+  "en": "A large rock that’s back to being a rock!\\nWhen a piece of it breaks off,\\nit gets its own mind, but the C.A.P.\\ncommittee banned this power.",
+  "es": "¡Una roca grande que vuelve a ser roca!\\nCuando se desprende un trozo,\\neste adquiere mente propia, pero el\\ncomité C.A.P. prohibió este poder."
+ },
+ {
+  "id": "0x7D9AF0",
+  "clase": "tabla",
+  "en": "A small, baby, purple, GOOMBA-like alien.\\nIt takes refuge near small villages. It\\nattacks by twirling, which is often\\nconfused for a friendly dance.",
+  "es": "Un pequeño alienígena morado, parecido\\na un GOOMBA. Se refugia cerca de\\npueblos pequeños. Ataca girando, algo\\nque suele tomarse por un baile amable."
+ },
+ {
+  "id": "0x7D9B85",
+  "clase": "tabla",
+  "en": "An alien from the SHROOB planet. It\\nspeaks an unknown language. It is\\nrumored to have access to unbelievably\\nadvanced technology and weapons.",
+  "es": "Un alienígena del planeta SHROOB. Habla\\nun idioma desconocido. Se rumorea que\\ntiene acceso a tecnología y armas\\nincreíblemente avanzadas."
+ },
+ {
+  "id": "0x7D9C13",
+  "clase": "tabla",
+  "en": "A large green SHROOB that knows how\\nto work a time machine. It’s much\\nstronger than its other SHROOB\\nsiblings, and obedient to all orders.",
+  "es": "Un SHROOB verde y grande que sabe\\nmanejar una máquina del tiempo. Es\\nmucho más fuerte que sus hermanos\\nSHROOB, y obedece cualquier orden."
+ },
+ {
+  "id": "0x7D9C9E",
+  "clase": "tabla",
+  "en": "An ice mage with a heart as cold\\nas its demeanor. It is quick to\\nshow off its chilly prowess by\\nfreezing enemies immediately. ",
+  "es": "Un mago de hielo con un corazón tan\\nfrío como su carácter. Enseguida\\npresume de su gélida destreza\\ncongelando a los enemigos al instante."
+ },
+ {
+  "id": "0x7D9D1D",
+  "clase": "tabla",
+  "en": "A crow that flies with a carpet instead\\nof its wings. The carpet is the source\\nof its magic, not itself. It knows\\nhow to play the saxophone.",
+  "es": "Un cuervo que vuela con una alfombra\\nen vez de con sus alas. La alfombra es\\nla fuente de su magia, no él. Sabe\\ntocar el saxofón."
+ },
+ {
+  "id": "0x7D9DAA",
+  "clase": "tabla",
+  "en": "A cloud of stinky gas. It suffocates\\nits enemies by forcing itself onto their\\nface, but enemies will often pass out\\ndue to their smell instead.",
+  "es": "Una nube de gas apestoso. Asfixia\\na sus enemigos pegándose a la cara,\\npero estos suelen desmayarse por\\nsu olor en vez de eso."
+ },
+ {
+  "id": "0x7D9E3A",
+  "clase": "tabla",
+  "en": "A cloud monster with immense wind power.\\nIt’s theorized it grew fists to fight in hand\\nto hand combat, but has never been seen\\nto throw a punch. It is still very smelly.",
+  "es": "Un monstruo nube de viento inmenso.\\nSe teoriza que le crecieron puños para\\nel combate cuerpo a cuerpo, pero\\nnunca ha dado un puñetazo. Huele fatal."
+ },
+ {
+  "id": "0x7D9EE4",
+  "clase": "tabla",
+  "en": "A servant of a snake king. The length of\\nits body is unknown. It is said to train\\nits balance for decades in order to\\nbalance plates and bowls on its head.",
+  "es": "Un sirviente del rey serpiente. Nadie\\nconoce la longitud de su cuerpo. Dicen\\nque pasa años entrenando para sostener\\nplatos y cuencos en la cabeza."
+ },
+ {
+  "id": "0x7D9F80",
+  "clase": "tabla",
+  "en": "A snake king that leads its loyal\\nservants of minions. It often leaves\\nfighting to its minions. The most\\ncommon nickname for one is ’Gru’.",
+  "es": "Un rey serpiente que dirige a sus leales\\nsúbditos secuaces. Suele dejar\\nlas peleas en manos de sus secuaces.\\nSu apodo más común es ’Gru’."
+ },
+ {
+  "id": "0x7DA00B",
+  "clase": "tabla",
+  "en": "A mote of electricity that travels around\\nplatforms. It stores enough electricity\\nto power one industrial sized fridge,\\nor 1/10th of BOWSER’s kitchen.",
+  "es": "Una mota de electricidad que recorre\\nlas plataformas. Guarda energía para\\nun frigorífico industrial, o la\\ndécima parte de la cocina de BOWSER."
+ },
+ {
+  "id": "0x7DA0A2",
+  "clase": "tabla",
+  "en": "A charged ball of electricity. It moves\\nalong surfaces to take the static charge.\\nPOW blocks can turn it off, but good\\nluck finding one in this economy.",
+  "es": "Una bola de electricidad cargada. Se\\ndesplaza por superficies para quitar\\nla carga. Los bloques POW la apagan,\\npero, ¡suerte con esta economía!"
+ },
+ {
+  "id": "0x7DA13B",
+  "clase": "tabla",
+  "en": "A black ooze in the shape of a hand.\\nIt’ll make a sign of anyone it wishes to\\nbecome,taking its stats and moves.\\nIt loves to fingerpaint.",
+  "es": "Un fango negro con forma de mano.\\nSe transforma en quien desee,\\ntomando sus estadísticas y movimientos.\\nLe encanta pintar con los dedos."
+ },
+ {
+  "id": "0x7DA1C5",
+  "clase": "tabla",
+  "en": "A large, stripy spider. It hangs from\\nceilings by a thread of strong webbing.\\nIt swings back and forth like a pendulum\\nin order to disorient its prey.",
+  "es": "Una araña grande y rayada. Cuelga del\\ntecho con un hilo de tela resistente.\\nSe balancea como un péndulo para\\ndesorientar a sus presas."
+ },
+ {
+  "id": "0x7DA25C",
+  "clase": "tabla",
+  "en": "A giant, three-eyed spider. In folklore,\\nit is associated with outer space. It\\ndrools acid and crafts webs made of an\\nunusual, sticky type of silk.",
+  "es": "Una araña gigante de tres ojos. En el\\nfolclore se asocia con el espacio\\nexterior. Babea ácido y teje telarañas\\nde una seda rara y pegajosa."
+ },
+ {
+  "id": "0x7DA2F0",
+  "clase": "tabla",
+  "en": "A fish skeleton. It hungers for the\\nblood and flesh it once had, setting its\\nsights on first living thing in its view.\\nServed best in a bisque.",
+  "es": "Un esqueleto de pez. Ansía la sangre\\ny la carne que tuvo, y fija su vista\\nen el primer ser vivo que vea.\\nServido mejor en bisque."
+ },
+ {
+  "id": "0x7DA380",
+  "clase": "tabla",
+  "en": "A robot that prefers to be in sleep mode.\\nBecause of that, it doesn’t hold a lot of\\nelectricity. Its favorite bedtime story\\nis, ’The KOOPA and the GOOMBA’.",
+  "es": "Un robot que prefiere estar en modo\\nreposo. Por eso no almacena mucha\\nelectricidad. Su cuento favorito para\\ndormir es ’El KOOPA y el GOOMBA’."
+ },
+ {
+  "id": "0x7DA425",
+  "clase": "tabla",
+  "en": "A star creature that loves to help\\neveryone. It comes in a variety of colors,\\nbut the most common is yellow. ROSALINA\\ncares for it like its her child.",
+  "es": "Una criatura estelar que adora ayudar\\na todos. Hay de varios colores,\\npero el más común es amarillo. ESTELA\\nla cuida como a su hijo."
+ },
+ {
+  "id": "0x7DA4BC",
+  "clase": "tabla",
+  "en": "A luma with an abundance of star power.\\nIt travels the galaxy on spacecraft,\\neating star bits. It looks after Luma\\nwhen ROSALINA isn’t around.",
+  "es": "Un DESTELLO con mucho poder estelar.\\nRecorre la galaxia en naves espaciales\\ncomiendo trocitos de estrella. Cuida de\\nDESTELLO cuando ESTELA no está."
+ },
+ {
+  "id": "0x7DA54B",
+  "clase": "tabla",
+  "en": "A walking bag of star bits that’s easily\\nstartled. It has the ability to turn\\ninvisible when frightened. It’s unknown\\nhow many of the exist in the world.",
+  "es": "Una bolsa andante llena de trocitos\\nde estrella, que se asusta con\\nfacilidad. Puede volverse invisible\\nal asustarse. Se ignora cuántas hay."
+ },
+ {
+  "id": "0x7DA5E5",
+  "clase": "tabla",
+  "en": "A blue virus that causes shivers to\\nfreeze the body. It is easily\\ndestroyed with blue pills. Dr. MARIO\\nrecommends a blanket and hot cocoa.",
+  "es": "Un virus azul que provoca escalofríos\\ny congela el cuerpo. Se destruye\\nfácilmente con píldoras azules.\\nDr. MARIO recomienda manta y cacao."
+ },
+ {
+  "id": "0x7DA670",
+  "clase": "tabla",
+  "en": "A red virus that causes overheating to\\nmake you faint. It is easily destroyed\\nwith red pills. Dr. MARIO recommends\\na cold compress and ice water.",
+  "es": "Un virus rojo que causa un calor\\nexcesivo y desmayos. Se destruye\\ncon píldoras rojas. Dr. MARIO\\nrecomienda compresas y agua helada."
+ },
+ {
+  "id": "0x7DA702",
+  "clase": "tabla",
+  "en": "A yellow virus that causes nausea to\\neventually make you bedridden. It is\\neasily destroyed with yellow pills. Dr.\\nMARIO recommends ginger tea and sleep.",
+  "es": "Un virus amarillo que causa náuseas\\ny acaba dejándote postrado en cama.\\nSe destruye con píldoras amarillas.\\nDr. MARIO recomienda jengibre y reposo."
+ },
+ {
+  "id": "0x7DA79B",
+  "clase": "tabla",
+  "en": "A ghostly dinosaur that roams around\\naimlessly. It is rather docile, and\\noften inflicts damage when others\\ninteract with it by accident. ",
+  "es": "Un dinosaurio fantasmal que deambula\\nsin rumbo. Es bastante dócil, y\\na menudo causa daño cuando otros\\ninteractúan con él por accidente."
+ },
+ {
+  "id": "0x7DA825",
+  "clase": "tabla",
+  "en": "A tiny little plant. It is known to walk\\naround, leap into the air, and even\\nbreathe fire. It does this to protect\\nitself while it is still in its infancy.",
+  "es": "Una planta diminuta. Se sabe que anda\\npor ahí, salta por los aires e incluso\\nescupe fuego. Lo hace para protegerse\\nmientras aún está en su infancia."
+ },
+ {
+  "id": "0x7DA8C1",
+  "clase": "tabla",
+  "en": "A black chomping plant. Fully grown, it\\ntakes root and remains stationary. Its\\nbody is unusually firm and offers great\\nresistance to would-be tramplers.",
+  "es": "Una planta negra y mordedora. Ya\\ncrecida, echa raíces y se queda\\ninmóvil. Su cuerpo es muy firme y\\nofrece gran resistencia a los pisotones."
+ },
+ {
+  "id": "0x7DA95A",
+  "clase": "tabla",
+  "en": "A bro that spent all its life honing its\\nbody for the art of sumo wrestling. Like\\nmost sumo matches, it has a hard time\\nsurviving for more than 10 seconds.",
+  "es": "Un colega que dedicó su vida a pulir\\nsu cuerpo para el arte del sumo.\\nComo la mayoría de combates de sumo,\\nle cuesta aguantar más de 10 segundos."
+ },
+ {
+  "id": "0x7DA9F6",
+  "clase": "tabla",
+  "en": "A terrible toy that was created by the\\nmost maniacal of men. It’s wound up with\\na key on its back, and can start itself.\\nThis is BOWSER JR.’s favorite toy.",
+  "es": "Un juguete terrible creado por el más\\nmaniático de los hombres. Tiene cuerda\\ncon llave en la espalda y se pone en\\nmarcha solo. Es el favorito de BOWSY."
+ },
+ {
+  "id": "0x7DAA92",
+  "clase": "tabla",
+  "en": "A good boy. It uses its optical sensors\\nto seek out the best scritches. Be\\nwarned, it charges electrical energy\\nby wagging its tail.",
+  "es": "Un buen perro. Usa sus sensores\\nópticos para buscar los mejores\\nmimos. ¡Ojo, se carga de energía\\neléctrica moviendo la cola!"
+ },
+ {
+  "id": "0x7DAB17",
+  "clase": "tabla",
+  "en": "A mascot made to appeal to a wide\\naudience. It appears in a variety of\\nvideo game titles, and often has\\nWARIO fight for a market share. ",
+  "es": "Una mascota creada para atraer a un\\npúblico amplio. Aparece en varios\\nvideojuegos y a menudo hace que\\nWARIO pelee por cuota de mercado."
+ },
+ {
+  "id": "0x7DABA0",
+  "clase": "tabla",
+  "en": "A KOOPA that learned flight through\\nmagical means. It spends most of its time\\nstudying to become a full MAGIKOOPA\\nand kidnapping babies.",
+  "es": "Un KOOPA que aprendió a volar por\\nmedios mágicos. Pasa casi todo su\\ntiempo estudiando para ser KAMEK\\nde pleno derecho y secuestrando bebés."
+ },
+ {
+  "id": "0x7DAC29",
+  "clase": "tabla",
+  "en": "A powerful magician with abilities\\nbeyond our imagination. A light blue\\nMAGIKOOPA shouldn’t be confused with\\nKAMEK, a light blue MAGIKOOPA.",
+  "es": "Un poderoso mago con habilidades\\nmás allá de lo imaginable. Un\\nMAGIKOOPA azul claro no debe confundirse\\ncon KAMEK, otro KAMEK azul claro."
+ },
+ {
+  "id": "0x7DACB5",
+  "clase": "tabla",
+  "en": "A piano that gained sentience while\\ninside a ghost house. Rumors say that it\\nfeasts on the souls of those it\\nscares. It is surprisingly in tune.",
+  "es": "Un piano que cobró conciencia dentro\\nde una casa fantasma. Se rumorea que\\nse alimenta de las almas de quienes\\nasusta. Sorprendentemente, está afinado."
+ },
+ {
+  "id": "0x7DAD46",
+  "clase": "tabla",
+  "en": "An enemy of pure ice. It freezes any\\nliving thing it touches. Locals are warned\\nto stay away from them, but a nice\\nhot bath can easily defrost anyone.",
+  "es": "Un enemigo de puro hielo. Congela\\na todo ser vivo que toca. Los lugareños\\navisan de alejarse,\\npero un baño caliente descongela a todos."
+ },
+ {
+  "id": "0x7DADDD",
+  "clase": "tabla",
+  "en": "A snowman that loves spreading cheer.\\nIt does so to lure enemies into a false\\nsense of security before freezing them.\\nSuper friendly!",
+  "es": "Un muñeco de nieve que adora repartir\\nalegría. Lo hace para atraer a los\\nenemigos con falsa seguridad antes de\\ncongelarlos. ¡Súper simpático!"
+ },
+ {
+  "id": "0x7DAE63",
+  "clase": "tabla",
+  "en": "A machine built to carry and launch\\nheavy objects. If it sees anyone\\napproaching, it will eagerly wait for\\nthem to step on to send them flying.",
+  "es": "Una máquina para cargar y lanzar\\nobjetos pesados. Si ve a alguien\\nacercarse, espera impaciente a que\\nlo pise y lo mande por los aires."
+ },
+ {
+  "id": "0x7DAEF6",
+  "clase": "tabla",
+  "en": "A moray eel that terrorizes the deep\\nseas. It lives in underwater caverns,\\nwaiting for any unfortunate soul to\\npass it, chasing it down for a meal.",
+  "es": "Una morena que aterroriza los mares\\nprofundos. Vive en cuevas submarinas\\na la espera de que pase algún infeliz\\npara perseguirlo y comérselo."
+ },
+ {
+  "id": "0x7DAF8A",
+  "clase": "tabla",
+  "en": "A cute monkey that loves to play games.\\nIt will often stay in trees and look for\\nthings to steal from people. With enough\\npersistence, it’ll give it back.",
+  "es": "Un mono adorable al que le encantan\\nlos juegos. Suele quedarse en los\\nárboles buscando cosas que robar a\\nla gente. Si insistes, lo devuelve."
+ },
+ {
+  "id": "0x7DB025",
+  "clase": "tabla",
+  "en": "A water-dwelling insect that is light\\nenough to stand on the water’s surface.\\nIts aura is said to negatively affect\\nthe emotions of nearby trainers.",
+  "es": "Un insecto acuático, tan ligero que\\npuede posarse en la superficie del\\nagua. Se dice que su aura altera las\\nemociones de los entrenadores cercanos."
+ },
+ {
+  "id": "0x7DB0BA",
+  "clase": "tabla",
+  "en": "A marble-glazed pest found in hazardous\\ncaves. It is the subject of fantastical\\nsuperstitions and rumors, and behaves\\nstrangely when one leaves the room.",
+  "es": "Una plaga con brillo de mármol que\\nse halla en cuevas peligrosas. Es\\nobjeto de supersticiones y rumores, y\\nactúa raro si alguien sale de la sala."
+ },
+ {
+  "id": "0x7DB154",
+  "clase": "tabla",
+  "en": "A flower that yearns for flight. When it\\nblooms, it’ll spin around and create a\\nplatforms for others to jump and launch\\nfrom, spreading its pollen.",
+  "es": "Una flor que anhela volar. Cuando\\nflorece, gira y crea plataformas\\npara que otros salten y se impulsen\\ndesde ellas, esparciendo su polen."
+ },
+ {
+  "id": "0x7DB1E8",
+  "clase": "tabla",
+  "en": "A floating flower that finally figured\\nout flight. It spins the petals on its\\nhead to hover, mainly using the wind\\nto move around.  ",
+  "es": "Una flor flotante que por fin aprendió\\na volar. Hace girar los pétalos de su\\ncabeza para flotar, usando sobre todo\\nel viento para desplazarse."
+ },
+ {
+  "id": "0x7DB26D",
+  "clase": "tabla",
+  "en": "A Shy Guy who steals things. Its mask\\nshows a permanent sneaky grin. It is\\nbelieved that half of all petty theft\\nreports are caused by Bandits.",
+  "es": "Un SHY GUY que roba cosas. Su máscara\\nmuestra una sonrisa pícara permanente.\\nSe cree que la mitad de los robos\\nmenores son obra de BANDIDOS."
+ },
+ {
+  "id": "0x7DB2FD",
+  "clase": "tabla",
+  "en": "A loyal peon to Lord Crump. It works\\nbetter with in a group, so it has been\\na really effective party member\\nfor the C.A.P. Challenge.",
+  "es": "Un peón leal de LORD CRUMP. Funciona\\nmejor en grupo, así que ha sido un\\nmiembro del equipo muy eficaz para el\\nDESAFÍO C.A.P."
+ },
+ {
+  "id": "0x7DB383",
+  "clase": "tabla",
+  "en": "A higher up in Lord Crump’s platoon.\\nThey are far more tough, cunning, and\\nsilly than their counterparts.\\nThey have excellent dance moves.",
+  "es": "Un superior del pelotón de LORD CRUMP.\\nSon mucho más duros, astutos y\\ngraciosos que sus homólogos. Tienen\\nexcelentes movimientos de baile."
+ },
+ {
+  "id": "0x7DB40E",
+  "clase": "tabla",
+  "en": "A tiny mosquito-like creature. In its\\nyouth, it is prone to cowardice. It takes\\nlodge inside the trunks of great trees\\nand is rumored to hide in bushes.",
+  "es": "Una criatura diminuta parecida a un\\nmosquito. De joven es cobarde y se\\naloja en troncos de grandes árboles.\\nSe rumorea que se esconde en arbustos."
+ },
+ {
+  "id": "0x7DB4A7",
+  "clase": "tabla",
+  "en": "A large, mature mosquito. Its body grows\\nstubby hairs that allow it an enhanced\\nsense of touch. It is known to be very\\nterritorial and even wage tiny wars.",
+  "es": "Un mosquito grande y adulto. Su cuerpo\\ndesarrolla pelos cortos que le dan un\\ntacto más agudo. Es muy\\nterritorial y libra pequeñas guerras."
+ },
+ {
+  "id": "0x7DB543",
+  "clase": "tabla",
+  "en": "The wandering spirit of a mouse. Its\\nphysical form is weak and can be\\ndispersed effortlessly. It inhabits old\\nhallways and rooms in spooky mansions.",
+  "es": "El espíritu errante de un ratón. Su\\ncuerpo físico es débil y se dispersa\\nsin esfuerzo. Habita pasillos y salas\\nviejas de mansiones tenebrosas."
+ },
+ {
+  "id": "0x7DB5D8",
+  "clase": "tabla",
+  "en": "A large ghost. It is known to strike the\\nfloor, making a racket and creating a\\nshockwave attack. Strangely, it has a\\nfear of household vacuum cleaners.",
+  "es": "Un gran fantasma. Se sabe que golpea el\\nsuelo, armando alboroto y creando una\\nonda expansiva. Curiosamente, le tiene\\nmiedo a las aspiradoras domésticas."
+ },
+ {
+  "id": "0x7DB670",
+  "clase": "tabla",
+  "en": "A living boulder with eyes and arms. It\\nrolls around, trampling plants and bugs\\nin its path. In groups, it is known for\\na strong sense of camaraderie.",
+  "es": "Una roca viviente con ojos y brazos.\\nRueda por ahí, pisoteando plantas\\ne insectos a su paso. En grupo es\\nconocida por su gran camaradería."
+ },
+ {
+  "id": "0x7DB707",
+  "clase": "tabla",
+  "en": "A boulder formed with a molten core.\\nIt leaves behind a trail of lava when\\nrolling around. Despite its shape it\\nshould not be used for soccer.",
+  "es": "Una roca con núcleo fundido.\\nDeja un rastro de lava al rodar.\\nPese a su forma, no debe usarse\\npara jugar al fútbol."
+ },
+ {
+  "id": "0x7DB796",
+  "clase": "tabla",
+  "en": "A mask that is found guarding treasure.\\nPeople seek out areas where it\\nis found, as riches are known\\nto be lurking nearby.",
+  "es": "Una máscara que custodia tesoros.\\nLa gente busca zonas donde\\naparece, pues se sabe que hay\\nriquezas al acecho cerca."
+ },
+ {
+  "id": "0x7DB811",
+  "clase": "tabla",
+  "en": "A living tornado that whipped up sand\\nto become a dust devil. It has\\na hard time damaging enemies directly.\\nIt is great for parties.",
+  "es": "Un tornado viviente que levantó arena\\npara convertirse en remolino. Le\\ncuesta dañar enemigos directamente.\\nEs ideal para las fiestas."
+ },
+ {
+  "id": "0x7DB896",
+  "clase": "tabla",
+  "en": "A creation from the X-NAUT army\\nmeant to help out YUX. Its shape\\nmakes it a sturdy foe because triangle\\nis the best shape ever. Period.",
+  "es": "Una creación del ejército de\\nSOLDADOS X para ayudar a CENTINELA X.\\nSu forma lo hace un rival robusto,\\nporque el triángulo es lo mejor. ¡Punto!"
+ },
+ {
+  "id": "0x7DB91E",
+  "clase": "tabla",
+  "en": "A living barrier. These alien\\ncreatures form locks on walls.\\nI mean, what else do I write here?\\nI’m not an alien expert, ok?",
+  "es": "Una barrera viviente. Estas criaturas\\nalienígenas forman cerraduras en\\nlas paredes. ¿Qué más escribo aquí?\\nNo soy experto en alienígenas, ¿vale?"
+ },
+ {
+  "id": "0x7DB99B",
+  "clase": "tabla",
+  "en": "A sword that’s a little too proud.\\nIt can connect the MUSHROOM KINGDOM\\nto the WEAPON WORLD, but good\\nluck trying to get it to do so.",
+  "es": "Una espada algo demasiado orgullosa.\\nPuede conectar el REINO CHAMPIÑÓN\\ncon el MUNDO DE LAS ARMAS, pero buena\\nsuerte para lograr que lo haga."
+ },
+ {
+  "id": "0x7DBA20",
+  "clase": "tabla",
+  "en": "A dragon that was once a pet to\\nthe SHADOW QUEEN with her two siblings.\\nShe will eat anyone, and claims\\nshe has world-renowned feet.",
+  "es": "Una dragona que fue mascota de la\\nSHADOW QUEEN junto a sus dos hermanos.\\nSe come a cualquiera y presume de\\npies de fama mundial."
+ },
+ {
+  "id": "0x7DBAA5",
+  "clase": "tabla",
+  "en": "A dragon that was once a pet to\\nthe SHADOW QUEEN with his two siblings.\\nHe is sworn to his family, and\\nwill avenge anyone he cares for.",
+  "es": "Un dragón que fue mascota de la\\nSHADOW QUEEN junto a sus dos hermanos.\\nJura lealtad a su familia y vengará\\na quienes aprecia."
+ },
+ {
+  "id": "0x7DBB2D",
+  "clase": "tabla",
+  "en": "A dragon that was once a pet to\\nthe SHADOW QUEEN with her two siblings.\\nHer cause of death is unknown, but\\nshe lives on through fighting.",
+  "es": "Una dragona que fue mascota de la\\nSHADOW QUEEN junto a sus dos hermanos.\\nSe desconoce su causa de muerte, pero\\nsigue viva combatiendo."
+ },
+ {
+  "id": "0x7DBBB7",
+  "clase": "tabla",
+  "en": "A blue hedgehog and the fastest thing\\nalive. A friend to all, and if backed\\ninto a corner, he’ll unleash an ultimate\\npower with the 7 CHAOS EMERALDS.",
+  "es": "Un erizo azul y lo más rápido del\\nmundo. Amigo de todos, y si lo acorralan,\\ndesatará un poder definitivo con las\\n7 CHAOS EMERALD."
+ },
+ {
+  "id": "0x7DBC77",
+  "clase": "tabla",
+  "en": "The king of the Koopas! This\\nheavily armored turtle can withstand\\nincredible blows like it was nothing.\\nHe has a strange fixation to PEACH.",
+  "es": "¡El rey de los KOOPA! Esta\\ntortuga muy blindada aguanta golpes\\nincreíbles como si nada.\\nTiene una extraña obsesión con PEACH."
+ },
+ {
+  "id": "0x7DBD03",
+  "clase": "tabla",
+  "en": "A two legged salamander with an endless\\nappetite. It opens its mouth wide and\\ncharges towards its next dinner. It is\\nmy best friend and perfect in every way.",
+  "es": "Una salamandra bípeda con un apetito\\ninsaciable. Abre mucho la boca y\\ncarga hacia su próxima cena. Es\\nmi mejor amiga y perfecta en todo."
+ },
+ {
+  "id": "0x7DBDA1",
+  "clase": "tabla",
+  "en": "The robotic recreation of an old friend\\ncreated by Professor E. GADD. Designed\\nto have infinite wisdom and the ability\\nto reveal hidden entrances.",
+  "es": "La recreación robótica de un viejo amigo\\ncreada por el PROFESOR FESOR. Diseñada\\npara tener sabiduría infinita y la\\ncapacidad de revelar entradas ocultas."
+ },
+ {
+  "id": "0x7DBE34",
+  "clase": "tabla",
+  "en": "A bat that fed on the nightmares\\nof a PI’ILLO. Once attempted to be\\nsealed in the DREAM WORLD, he escaped\\nand brought havok to all PI’ILLOs.",
+  "es": "Un murciélago que se alimentaba de\\nlas pesadillas de una ALMOHADA.\\nLo sellaron en el MUNDO DE LOS SUEÑOS\\ny huyó sembrando el caos."
+ },
+ {
+  "id": "0x7EA0DC",
+  "clase": "suelto",
+  "en": "Unknown",
+  "es": "Ignoto"
+ },
+ {
+  "id": "0x8030B0",
+  "clase": "suelto",
+  "en": "PIT FLOOR 2",
+  "es": "PIT FLOOR 2"
+ },
+ {
+  "id": "0x8030BC",
+  "clase": "suelto",
+  "en": "PIT FLOOR 3",
+  "es": "PIT FLOOR 3"
+ },
+ {
+  "id": "0x8030C8",
+  "clase": "suelto",
+  "en": "PIT FLOOR 4",
+  "es": "PIT FLOOR 4"
+ },
+ {
+  "id": "0x8030D4",
+  "clase": "suelto",
+  "en": "PIT FLOOR 5",
+  "es": "PIT FLOOR 5"
+ },
+ {
+  "id": "0x8030E0",
+  "clase": "suelto",
+  "en": "PIT FLOOR 6",
+  "es": "PIT FLOOR 6"
+ },
+ {
+  "id": "0x8030EC",
+  "clase": "suelto",
+  "en": "PIT FLOOR 7",
+  "es": "PIT FLOOR 7"
+ },
+ {
+  "id": "0x8030F8",
+  "clase": "suelto",
+  "en": "PIT",
+  "es": "PIT"
+ },
+ {
+  "id": "0x803B2A",
+  "clase": "tabla",
+  "en": "Standard issue\\nGadd Science\\nrecruitment CAP.",
+  "es": "GORRA estándar de\\nInventos Fesor, S.L.\\npara reclutar."
+ },
+ {
+  "id": "0x803B57",
+  "clase": "tabla",
+  "en": "A good CAP with a\\nhigher catch rate\\nthan a Plumber Cap.",
+  "es": "Buena GORRA con más\\ntasa de captura que\\nuna Plumber Cap."
+ },
+ {
+  "id": "0x803B8F",
+  "clase": "tabla",
+  "en": "A better CAP with\\na higher catch rate\\nthan a Plumber Cap.",
+  "es": "Mejor GORRA, con más\\ntasa de captura que\\nuna Plumber Cap."
+ },
+ {
+  "id": "0x803BC9",
+  "clase": "tabla",
+  "en": "The best CAP that\\nrecruits a CAPTURE\\nwithout fail.",
+  "es": "La mejor GORRA, que\\nrecluta una CAPTURA\\nsin fallar."
+ },
+ {
+  "id": "0x803BFC",
+  "clase": "tabla",
+  "en": "An original CAP\\nmade to show your\\ncustomer loyalty.",
+  "es": "Una GORRA original\\npara fidelizar al\\ncliente."
+ },
+ {
+  "id": "0x803C30",
+  "clase": "tabla",
+  "en": "A remedial CAP\\nthat restores\\nrecruited CAPTURES.",
+  "es": "Una GORRA reparadora\\nque restaura las\\nCAPTURAS reclutadas."
+ },
+ {
+  "id": "0x803C61",
+  "clase": "tabla",
+  "en": "A CAP that works\\nwell on Water- and\\nBug-type CAPTURES.",
+  "es": "Una GORRA eficaz con\\nCAPTURAS de tipo\\nAgua y Bicho."
+ },
+ {
+  "id": "0x803C98",
+  "clase": "tabla",
+  "en": "A CAP that works\\nbetter on lower\\nleveled CAPTURES.",
+  "es": "Una GORRA que rinde\\nmás con CAPTURAS de\\nnivel bajo."
+ },
+ {
+  "id": "0x803CCB",
+  "clase": "tabla",
+  "en": "A CAP that works\\nbetter on CAPTURES\\nin the water.",
+  "es": "Una GORRA que rinde\\nmás con CAPTURAS en\\nel agua."
+ },
+ {
+  "id": "0x803CFD",
+  "clase": "tabla",
+  "en": "A CAP that works\\nwell if used in a\\ndark place.",
+  "es": "Una GORRA que rinde\\nbien en lugares\\noscuros."
+ },
+ {
+  "id": "0x803D2C",
+  "clase": "tabla",
+  "en": "A CAP that gains\\npower in battles\\ntaking many turns.",
+  "es": "Una GORRA que gana\\npoder en combates\\nlargos."
+ },
+ {
+  "id": "0x803D61",
+  "clase": "tabla",
+  "en": "A CAP that works\\nwell if used on\\nthe first turn.",
+  "es": "Una GORRA que rinde\\nbien en el primer\\nturno."
+ },
+ {
+  "id": "0x803D92",
+  "clase": "tabla",
+  "en": "A CAP that works\\nbetter on CAPTURES\\nrecruited before.",
+  "es": "Una GORRA que rinde\\nmás con CAPTURAS\\nya reclutadas."
+ },
+ {
+  "id": "0x803DC8",
+  "clase": "tabla",
+  "en": "A CAP that makes \\nCAPTURES more\\nfriendly and fancy.",
+  "es": "Una GORRA que hace\\nlas CAPTURAS más\\namables y finas."
+ },
+ {
+  "id": "0x803DFC",
+  "clase": "tabla",
+  "en": "A Ball that works\\nwell on lower\\nlevel Pokémon.",
+  "es": "Una Ball que funciona\\nbien con CAPTURAS\\nde nivel bajo."
+ },
+ {
+  "id": "0x803E2B",
+  "clase": "tabla",
+  "en": "A Ball that works\\nwell on fished\\nup Pokémon.",
+  "es": "Una Ball que funciona\\nbien con CAPTURAS\\npescadas."
+ },
+ {
+  "id": "0x803E58",
+  "clase": "tabla",
+  "en": "A Ball that works\\nwell on Moon\\nStone users.",
+  "es": "Una Ball eficaz con\\nquien usa la\\nPiedra Lunar."
+ },
+ {
+  "id": "0x803E84",
+  "clase": "tabla",
+  "en": "A Ball that makes\\na Pokémon friendly\\nwhen caught.",
+  "es": "Una Ball que vuelve\\namigable a la CAPTURA\\nal atraparla."
+ },
+ {
+  "id": "0x803EB6",
+  "clase": "tabla",
+  "en": "Works well on\\nPokémon of the\\nopposite gender.",
+  "es": "Funciona bien con\\nCAPTURAS del sexo\\nopuesto."
+ },
+ {
+  "id": "0x803EE4",
+  "clase": "tabla",
+  "en": "Works well on\\nvery fast\\nPokémon.",
+  "es": "Funciona bien con\\nCAPTURAS muy\\nrápidas."
+ },
+ {
+  "id": "0x803F05",
+  "clase": "tabla",
+  "en": "Works well on\\nvery heavy\\nPokémon.",
+  "es": "Funciona bien con\\nCAPTURAS muy\\npesadas."
+ },
+ {
+  "id": "0x803F27",
+  "clase": "tabla",
+  "en": "A Ball that works\\nwell on sleeping\\nPokémon.",
+  "es": "Una Ball que funciona\\nbien con CAPTURAS\\ndormidas."
+ },
+ {
+  "id": "0x803F53",
+  "clase": "tabla",
+  "en": "A CAP specially\\nmade for\\nCAPTAIN TOAD.",
+  "es": "Una GORRA hecha\\nespecialmente para\\nCAPITÁN TOAD."
+ },
+ {
+  "id": "0x803F7A",
+  "clase": "tabla",
+  "en": "A special Ball used\\nin the Bug-Catching\\nContest.",
+  "es": "Ball especial usada\\nen el Bug-Catching\\nContest."
+ },
+ {
+  "id": "0x803FAB",
+  "clase": "tabla",
+  "en": "A special Ball for\\nthe Pal Park.",
+  "es": "Ball especial para\\nel Pal Park."
+ },
+ {
+  "id": "0x803FCC",
+  "clase": "tabla",
+  "en": "A Ball designed to\\ncatch Ultra Beasts.",
+  "es": "Ball para atrapar\\nUltra Beasts."
+ },
+ {
+  "id": "0x803FF3",
+  "clase": "tabla",
+  "en": "A rare CAP made\\nin commemoration\\nof some event.",
+  "es": "Una GORRA rara hecha\\nen conmemoración\\nde algún evento."
+ },
+ {
+  "id": "0x804023",
+  "clase": "tabla",
+  "en": "A fun fungus that\\nrestores HP by\\n20 points.",
+  "es": "Un hongo divertido\\nque restaura\\n20 PS."
+ },
+ {
+  "id": "0x80404F",
+  "clase": "tabla",
+  "en": "Superior superfood\\nthat restores HP by\\n60 points.",
+  "es": "Un superalimento\\nque restaura\\n60 PS."
+ },
+ {
+  "id": "0x804081",
+  "clase": "tabla",
+  "en": "Ult of umami that\\nrestores HP by\\n120 points.",
+  "es": "Lo último en umami\\nque restaura\\n120 PS."
+ },
+ {
+  "id": "0x8040AE",
+  "clase": "tabla",
+  "en": "A monster meal that\\nfamously refuels\\nHP fully.",
+  "es": "Comida monstruosa\\nque restaura\\nlos PS al completo."
+ },
+ {
+  "id": "0x8040DD",
+  "clase": "tabla",
+  "en": "Gourmet gold that\\ngladly rejuvenates\\nHP and status.",
+  "es": "Oro gourmet que\\nrestaura PS y\\nproblemas de estado."
+ },
+ {
+  "id": "0x804111",
+  "clase": "tabla",
+  "en": "A one-of-a-kind\\norganism(?) that \\nrevives to half HP.",
+  "es": "Un organismo único\\n(?) que revive con\\nla mitad de PS."
+ },
+ {
+  "id": "0x804147",
+  "clase": "tabla",
+  "en": "A delicious\\nexperiment that\\nrevives to full HP.",
+  "es": "Un experimento\\ndelicioso que revive\\ncon todos los PS."
+ },
+ {
+  "id": "0x804177",
+  "clase": "tabla",
+  "en": "A nutritious nut\\nthat restores HP\\nby 30 points.",
+  "es": "Una nuez nutritiva\\nque restaura\\n30 PS."
+ },
+ {
+  "id": "0x8041A7",
+  "clase": "tabla",
+  "en": "A delicious drupe\\nthat restores HP\\nby 50 points.",
+  "es": "Una drupa deliciosa\\nque restaura\\n50 PS."
+ },
+ {
+  "id": "0x8041D8",
+  "clase": "tabla",
+  "en": "A food, full of fat,\\nthat restores HP\\nby 70 points.",
+  "es": "Un alimento graso\\nque restaura\\n70 PS."
+ },
+ {
+  "id": "0x80420C",
+  "clase": "tabla",
+  "en": "A legendary legume\\nthat restores HP\\nby 100 points.",
+  "es": "Una legumbre\\nlegendaria que\\nrestaura 100 PS."
+ },
+ {
+  "id": "0x80423F",
+  "clase": "tabla",
+  "en": "A bitter powder\\nthat restores HP\\nby 60 points.",
+  "es": "Un polvo amargo\\nque restaura\\n60 PS."
+ },
+ {
+  "id": "0x80426E",
+  "clase": "tabla",
+  "en": "A bitter root\\nthat restores HP\\nby 120 points.",
+  "es": "Una raíz amarga\\nque restaura\\n120 PS."
+ },
+ {
+  "id": "0x8042CC",
+  "clase": "tabla",
+  "en": "A very bitter herb\\nthat revives a\\nfainted CAPTURE.",
+  "es": "Hierba muy amarga\\nque revive a una\\nCAPTURA debilitada."
+ },
+ {
+  "id": "0x8042FF",
+  "clase": "tabla",
+  "en": "Heals a poisoned\\nCAPTURE.",
+  "es": "Cura a una\\nCAPTURA envenenada."
+ },
+ {
+  "id": "0x804319",
+  "clase": "tabla",
+  "en": "Heals a paralyzed\\nCAPTURE.",
+  "es": "Cura a una CAPTURA\\nparalizada."
+ },
+ {
+  "id": "0x804334",
+  "clase": "tabla",
+  "en": "Heals CAPTURE\\nof a burn.",
+  "es": "Cura a una CAPTURA\\nde una quemadura."
+ },
+ {
+  "id": "0x80434D",
+  "clase": "tabla",
+  "en": "Defrosts a frozen\\nCAPTURE.",
+  "es": "Descongela a una\\nCAPTURA congelada."
+ },
+ {
+  "id": "0x804368",
+  "clase": "tabla",
+  "en": "Awakens a sleeping\\nCAPTURE.",
+  "es": "Despierta a una\\nCAPTURA dormida."
+ },
+ {
+  "id": "0x804384",
+  "clase": "tabla",
+  "en": "Heals all the\\nstatus problems of\\none CAPTURE.",
+  "es": "Cura todos los\\nproblemas de estado\\nde una CAPTURA."
+ },
+ {
+  "id": "0x80442A",
+  "clase": "tabla",
+  "en": "Fully restores the\\nPP of a CAPTURE’s\\nmoves.",
+  "es": "Restaura los PP de\\nlos movimientos de\\nuna CAPTURA."
+ },
+ {
+  "id": "0x804487",
+  "clase": "tabla",
+  "en": "Fully revives and\\nrestores all\\nfainted CAPTURES.",
+  "es": "Revive y restaura\\ntodas las CAPTURAS\\ndebilitadas."
+ },
+ {
+  "id": "0x8044B8",
+  "clase": "tabla",
+  "en": "A sweet chocolate\\nthat restores HP\\nby 20 points.",
+  "es": "Un chocolate dulce\\nque restaura\\n20 PS."
+ },
+ {
+  "id": "0x8044E9",
+  "clase": "tabla",
+  "en": "Revives a fainted\\nCAPTURE with all\\nits HP.",
+  "es": "Revive a una CAPTURA\\ndebilitada con todos\\nsus PS."
+ },
+ {
+  "id": "0x804514",
+  "clase": "tabla",
+  "en": "Heals all the\\nstatus problems of\\none CAPTURE.",
+  "es": "Cura todos los\\nproblemas de estado\\nde una CAPTURA."
+ },
+ {
+  "id": "0x804542",
+  "clase": "tabla",
+  "en": "Heals all the\\nstatus problems of\\none CAPTURE.",
+  "es": "Cura todos los\\nproblemas de estado\\nde una CAPTURA."
+ },
+ {
+  "id": "0x8045A2",
+  "clase": "tabla",
+  "en": "Has an odd face\\nbut you can’t help\\nbut feel inspired.",
+  "es": "Tiene una cara rara,\\npero es imposible no\\nsentirse inspirado."
+ },
+ {
+  "id": "0x8045D8",
+  "clase": "tabla",
+  "en": "A device that can\\nplay any music\\nyou desire. Mostly.",
+  "es": "Reproduce la música\\nque quieras.\\nMás o menos."
+ },
+ {
+  "id": "0x80460D",
+  "clase": "tabla",
+  "en": "A device that can\\nrecord a battle at\\na Battle Facility.",
+  "es": "Aparato que graba\\ncombates en la\\nFÁBRICA BATALLA."
+ },
+ {
+  "id": "0x804645",
+  "clase": "tabla",
+  "en": "Heals all the\\nstatus problems of\\none CAPTURE.",
+  "es": "Cura todos los\\nproblemas de estado\\nde una CAPTURA."
+ },
+ {
+  "id": "0x804673",
+  "clase": "tabla",
+  "en": "Heals all the\\nstatus problems of\\none CAPTURE.",
+  "es": "Cura todos los\\nproblemas de estado\\nde una CAPTURA."
+ },
+ {
+  "id": "0x8046A1",
+  "clase": "tabla",
+  "en": "Heals all the\\nstatus problems of\\none CAPTURE.",
+  "es": "Cura todos los\\nproblemas de estado\\nde una CAPTURA."
+ },
+ {
+  "id": "0x8046CF",
+  "clase": "tabla",
+  "en": "Heals all the\\nstatus problems of\\none CAPTURE.",
+  "es": "Cura todos los\\nproblemas de estado\\nde una CAPTURA."
+ },
+ {
+  "id": "0x8046FD",
+  "clase": "tabla",
+  "en": "Heals all the\\nstatus problems of\\none CAPTURE.",
+  "es": "Cura todos los\\nproblemas de estado\\nde una CAPTURA."
+ },
+ {
+  "id": "0x80472B",
+  "clase": "tabla",
+  "en": "Raises the base HP\\nof one CAPTURE.",
+  "es": "Aumenta los PS base\\nde una CAPTURA."
+ },
+ {
+  "id": "0x80474E",
+  "clase": "tabla",
+  "en": "Raises the base\\nAttack stat of one\\nCAPTURE.",
+  "es": "Aumenta el Ataque\\nbase de una\\nCAPTURA."
+ },
+ {
+  "id": "0x80477A",
+  "clase": "tabla",
+  "en": "Raises the base\\nDefense stat of\\none CAPTURE.",
+  "es": "Aumenta la Defensa\\nbase de una\\nCAPTURA."
+ },
+ {
+  "id": "0x8047A7",
+  "clase": "tabla",
+  "en": "Raises the base\\nSp. Atk stat of one\\nCAPTURE.",
+  "es": "Aumenta el Ataque\\nEsp. base de una\\nCAPTURA."
+ },
+ {
+  "id": "0x8047D4",
+  "clase": "tabla",
+  "en": "Raises the base\\nSp. Def stat of one\\nCAPTURE.",
+  "es": "Aumenta la Defensa\\nEsp. base de una\\nCAPTURA."
+ },
+ {
+  "id": "0x804801",
+  "clase": "tabla",
+  "en": "Raises the base\\nSpeed stat of one\\nCAPTURE.",
+  "es": "Aumenta la Velocidad\\nbase de una\\nCAPTURA."
+ },
+ {
+  "id": "0x804885",
+  "clase": "tabla",
+  "en": "An item that raises\\nthe base HP of\\na CAPTURE.",
+  "es": "Objeto que aumenta\\nlos PS base de\\nuna CAPTURA."
+ },
+ {
+  "id": "0x8048B3",
+  "clase": "tabla",
+  "en": "An item that raises\\nthe base Attack of\\na CAPTURE.",
+  "es": "Objeto que aumenta\\nel Ataque base de\\nuna CAPTURA."
+ },
+ {
+  "id": "0x8048E5",
+  "clase": "tabla",
+  "en": "An item that raises\\nthe base Defense\\nof a CAPTURE.",
+  "es": "Objeto que aumenta\\nla Defensa base\\nde una CAPTURA."
+ },
+ {
+  "id": "0x804918",
+  "clase": "tabla",
+  "en": "An item that raises\\nthe base Sp. Atk.\\nof a CAPTURE.",
+  "es": "Objeto que aumenta\\nel Ataque Esp.\\nbase de una CAPTURA."
+ },
+ {
+  "id": "0x80494C",
+  "clase": "tabla",
+  "en": "An item that raises\\nthe base Sp. Def.\\nof a CAPTURE.",
+  "es": "Objeto que aumenta\\nla Defensa Esp.\\nbase de una CAPTURA."
+ },
+ {
+  "id": "0x804980",
+  "clase": "tabla",
+  "en": "An item that raises\\nthe base Speed of\\na CAPTURE.",
+  "es": "Objeto que aumenta\\nla Velocidad base\\nde una CAPTURA."
+ },
+ {
+  "id": "0x8049B1",
+  "clase": "tabla",
+  "en": "Switches a CAP-\\nTURE’s ability.",
+  "es": "Cambia la habilidad\\nde una CAPTURA."
+ },
+ {
+  "id": "0x8049D1",
+  "clase": "tabla",
+  "en": "Turns the ability\\nof a CAPTURE into\\na rare ability.",
+  "es": "Cambia la habilidad\\nde una CAPTURA por\\nuna habilidad rara."
+ },
+ {
+  "id": "0x804A05",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Attack, but\\nreduces Defense.",
+  "es": "Huele fuerte. Sube\\nel Ataque, pero baja\\nla Defensa."
+ },
+ {
+  "id": "0x804A39",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Attack, but\\nreduces Sp. Atk.",
+  "es": "Huele fuerte. Sube\\nel Ataque, pero baja\\nel Ataque Esp."
+ },
+ {
+  "id": "0x804A6D",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Attack, but\\nreduces Sp. Def.",
+  "es": "Huele fuerte. Sube\\nel Ataque, pero baja\\nla Defensa Esp."
+ },
+ {
+  "id": "0x804AA1",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Attack, but\\nreduces Speed.",
+  "es": "Huele fuerte. Sube\\nel Ataque, pero baja\\nla Velocidad."
+ },
+ {
+  "id": "0x804AD3",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Defense, but\\nreduces Attack.",
+  "es": "Huele fuerte. Sube\\nla Defensa, pero baja\\nel Ataque."
+ },
+ {
+  "id": "0x804B07",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Defense, but\\nreduces Sp. Atk.",
+  "es": "Huele fuerte. Sube\\nla Defensa, pero baja\\nel Ataque Esp."
+ },
+ {
+  "id": "0x804B3C",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Defense, but\\nreduces Sp. Def.",
+  "es": "Huele fuerte. Sube\\nla Defensa, pero baja\\nla Defensa Esp."
+ },
+ {
+  "id": "0x804B71",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Defense, but\\nreduces Speed.",
+  "es": "Huele fuerte. Sube\\nla Defensa, pero baja\\nla Velocidad."
+ },
+ {
+  "id": "0x804BA4",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Sp. Atk, but\\nreduces Attack.",
+  "es": "Huele fuerte. Sube\\nel Ataque Esp., pero\\nbaja el Ataque."
+ },
+ {
+  "id": "0x804BD8",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Sp. Atk, but\\nreduces Defense.",
+  "es": "Huele fuerte. Sube\\nel Ataque Esp., pero\\nbaja la Defensa."
+ },
+ {
+  "id": "0x804C0D",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Sp. Atk, but\\nreduces Sp. Def.",
+  "es": "Huele fuerte. Sube\\nel Ataque Esp., pero\\nbaja la Defensa Esp."
+ },
+ {
+  "id": "0x804C42",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Sp. Atk, but\\nreduces Speed.",
+  "es": "Huele fuerte. Sube\\nel Ataque Esp., pero\\nbaja la Velocidad."
+ },
+ {
+  "id": "0x804C75",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Sp. Def, but\\nreduces Attack.",
+  "es": "Huele fuerte. Sube\\nla Defensa Esp., pero\\nbaja el Ataque."
+ },
+ {
+  "id": "0x804CA9",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Sp. Def, but\\nreduces Defense.",
+  "es": "Huele fuerte. Sube\\nla Defensa Esp., pero\\nbaja la Defensa."
+ },
+ {
+  "id": "0x804CDE",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Sp. Def, but\\nreduces Sp. Atk.",
+  "es": "Huele fuerte. Sube\\nla Defensa Esp., pero\\nbaja el Ataque Esp."
+ },
+ {
+  "id": "0x804D13",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Sp. Def, but\\nreduces Speed.",
+  "es": "Huele fuerte. Sube\\nla Defensa Esp., pero\\nbaja la Velocidad."
+ },
+ {
+  "id": "0x804D46",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Speed, but\\nreduces Attack.",
+  "es": "Huele fuerte. Sube\\nla Velocidad, pero\\nbaja el Ataque."
+ },
+ {
+  "id": "0x804D78",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Speed, but\\nreduces Defense.",
+  "es": "Huele fuerte. Sube\\nla Velocidad, pero\\nbaja la Defensa."
+ },
+ {
+  "id": "0x804DAB",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Speed, but\\nreduces Sp. Atk.",
+  "es": "Huele fuerte. Sube\\nla Velocidad, pero\\nbaja el Ataque Esp."
+ },
+ {
+  "id": "0x804DDE",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Speed, but\\nreduces Sp. Def.",
+  "es": "Huele fuerte. Sube\\nla Velocidad, pero\\nbaja la Defensa Esp."
+ },
+ {
+  "id": "0x804E11",
+  "clase": "tabla",
+  "en": "Can be smelled. It\\nups Speed, but\\nreduces Attack.",
+  "es": "Huele fuerte. Sube\\nla Velocidad, pero\\nbaja el Ataque."
+ },
+ {
+  "id": "0x804E43",
+  "clase": "tabla",
+  "en": "Raises the level\\nof a CAPTURE by\\none.",
+  "es": "Sube el nivel de\\nuna CAPTURA en\\nuno."
+ },
+ {
+  "id": "0x804E69",
+  "clase": "tabla",
+  "en": "Gives a very small\\namount of Exp. to\\na single CAPTURE.",
+  "es": "Da muy poca\\nexperiencia a una\\nsola CAPTURA."
+ },
+ {
+  "id": "0x804EA0",
+  "clase": "tabla",
+  "en": "Gives a small\\namount of Exp. to\\na single CAPTURE.",
+  "es": "Da poca\\nexperiencia a una\\nsola CAPTURA."
+ },
+ {
+  "id": "0x804ED2",
+  "clase": "tabla",
+  "en": "Gives a moderate\\namount of Exp. to\\na single CAPTURE.",
+  "es": "Da experiencia\\nmoderada a una\\nsola CAPTURA."
+ },
+ {
+  "id": "0x804F07",
+  "clase": "tabla",
+  "en": "Gives a large\\namount of Exp. to\\na single CAPTURE.",
+  "es": "Da bastante\\nexperiencia a una\\nsola CAPTURA."
+ },
+ {
+  "id": "0x804F39",
+  "clase": "tabla",
+  "en": "Gives a very large\\namount of Exp. to\\na single CAPTURE.",
+  "es": "Da muchísima\\nexperiencia a una\\nsola CAPTURA."
+ },
+ {
+  "id": "0x804F70",
+  "clase": "tabla",
+  "en": "Raises the Dynamax\\nLevel of a single\\nCAPTURE by one.",
+  "es": "Sube el nivel\\nDinamax de una sola\\nCAPTURA en uno."
+ },
+ {
+  "id": "0x804FA5",
+  "clase": "tabla",
+  "en": "A glass flute that\\nawakens sleeping\\nCAPTURES.",
+  "es": "Flauta de cristal\\nque despierta a las\\nCAPTURAS dormidas."
+ },
+ {
+  "id": "0x804FD3",
+  "clase": "tabla",
+  "en": "A glass flute that\\nsnaps CAPTURES\\nout of confusion.",
+  "es": "Flauta de cristal que\\nquita la confusión\\na CAPTURAS."
+ },
+ {
+  "id": "0x805007",
+  "clase": "tabla",
+  "en": "A glass flute that\\nsnaps CAPTURES\\nout of attraction.",
+  "es": "Flauta de cristal que\\nquita la atracción\\na CAPTURAS."
+ },
+ {
+  "id": "0x80503C",
+  "clase": "tabla",
+  "en": "A glass flute that\\nkeeps away wild\\nCAPTURES.",
+  "es": "Flauta de cristal\\nque aleja a las\\nCAPTURAS salvajes."
+ },
+ {
+  "id": "0x805069",
+  "clase": "tabla",
+  "en": "A glass flute that\\nlures wild CAPTURES.",
+  "es": "Flauta que atrae\\nCAPTURAS salvajes."
+ },
+ {
+  "id": "0x805091",
+  "clase": "tabla",
+  "en": "Repels weak\\nCAPTURES for 100\\nsteps.",
+  "es": "Repele CAPTURAS\\ndébiles durante\\n100 pasos."
+ },
+ {
+  "id": "0x8050B5",
+  "clase": "tabla",
+  "en": "Repels weak \\nCAPTURES for 200\\nsteps.",
+  "es": "Repele CAPTURAS\\ndébiles durante\\n200 pasos."
+ },
+ {
+  "id": "0x8050DA",
+  "clase": "tabla",
+  "en": "Repels weak \\nCAPTURES for 250\\nsteps.",
+  "es": "Repele CAPTURAS\\ndébiles durante\\n250 pasos."
+ },
+ {
+  "id": "0x8050FF",
+  "clase": "tabla",
+  "en": "CAPTURES are more\\nlikely to appear\\nfor 100 steps.",
+  "es": "Aumenta la prob. de\\nCAPTURAS durante\\n100 pasos."
+ },
+ {
+  "id": "0x805131",
+  "clase": "tabla",
+  "en": "CAPTURES are more\\nlikely to appear\\nfor 200 steps.",
+  "es": "Aumenta la prob. de\\nCAPTURAS durante\\n200 pasos."
+ },
+ {
+  "id": "0x805163",
+  "clase": "tabla",
+  "en": "CAPTURES are more\\nlikely to appear\\nfor 250 steps.",
+  "es": "Aumenta la prob. de\\nCAPTURAS durante\\n250 pasos."
+ },
+ {
+  "id": "0x8051C7",
+  "clase": "tabla",
+  "en": "Sharply raises stat\\nAttack during\\none battle.",
+  "es": "Sube mucho el\\nAtaque durante un\\ncombate."
+ },
+ {
+  "id": "0x8051F5",
+  "clase": "tabla",
+  "en": "Sharply raises stat\\nDefense during\\none battle.",
+  "es": "Sube mucho la\\nDefensa durante un\\ncombate."
+ },
+ {
+  "id": "0x805224",
+  "clase": "tabla",
+  "en": "Sharply raises stat\\nSp. Atk during\\none battle.",
+  "es": "Sube mucho el\\nAtaque Esp. durante\\nun combate."
+ },
+ {
+  "id": "0x805253",
+  "clase": "tabla",
+  "en": "Sharply raises stat\\nSp. Def during\\none battle.",
+  "es": "Sube mucho la\\nDefensa Esp. durante\\nun combate."
+ },
+ {
+  "id": "0x805282",
+  "clase": "tabla",
+  "en": "Sharply raises stat\\nSpeed during\\none battle.",
+  "es": "Sube mucho la\\nVelocidad durante\\nun combate."
+ },
+ {
+  "id": "0x8052AF",
+  "clase": "tabla",
+  "en": "Sharply raises move\\naccuracy during\\none battle.",
+  "es": "Sube mucho la\\nprecisión durante\\nun combate."
+ },
+ {
+  "id": "0x80533D",
+  "clase": "tabla",
+  "en": "Use to flee from\\nany battle with\\na wild CAPTURE.",
+  "es": "Sirve para huir de\\ncualquier combate\\ncon CAPTURA salvaje."
+ },
+ {
+  "id": "0x80536E",
+  "clase": "tabla",
+  "en": "Use to flee from\\nany battle with\\na wild CAPTURE.",
+  "es": "Sirve para huir de\\ncualquier combate\\ncon CAPTURA salvaje."
+ },
+ {
+  "id": "0x80539F",
+  "clase": "tabla",
+  "en": "Use to flee from\\nany battle with\\na wild CAPTURE.",
+  "es": "Sirve para huir de\\ncualquier combate\\ncon CAPTURA salvaje."
+ },
+ {
+  "id": "0x8053D0",
+  "clase": "tabla",
+  "en": "Raises every stat\\nduring one battle\\nby one stage.",
+  "es": "Sube un nivel todas\\nlas estadísticas en\\nun combate."
+ },
+ {
+  "id": "0x805402",
+  "clase": "tabla",
+  "en": "A beautiful bottle\\ncap that gives off\\na silver gleam.",
+  "es": "Una bonita chapa\\nque irradia un brillo\\nplateado."
+ },
+ {
+  "id": "0x805438",
+  "clase": "tabla",
+  "en": "A beautiful bottle\\ncap that gives off\\na golden gleam.",
+  "es": "Una bonita chapa\\nque irradia un brillo\\ndorado."
+ },
+ {
+  "id": "0x8054A2",
+  "clase": "tabla",
+  "en": "A big nugget made\\nof gold, sellable\\nat a high price.",
+  "es": "Gran pepita de oro\\nque se vende a\\nbuen precio."
+ },
+ {
+  "id": "0x8055D3",
+  "clase": "tabla",
+  "en": "Very large pearls\\nthat would sell at a\\nhigh price.",
+  "es": "Perlas muy grandes\\nque se venderían a\\nbuen precio."
+ },
+ {
+  "id": "0x80566D",
+  "clase": "tabla",
+  "en": "A comet’s shard.\\nIt would sell for a\\nhigh price.",
+  "es": "Fragmento de cometa.\\nSe vendería a\\nbuen precio."
+ },
+ {
+  "id": "0x80569E",
+  "clase": "tabla",
+  "en": "Salt obtained from\\ndeep inside the\\nShoal Cave.",
+  "es": "Sal obtenida en lo\\nmás profundo de la\\nCUEVA CARDUMEN."
+ },
+ {
+  "id": "0x8056CD",
+  "clase": "tabla",
+  "en": "A seashell found\\ndeep inside the\\nShoal Cave.",
+  "es": "Concha hallada en lo\\nmás profundo de la\\nCUEVA CARDUMEN."
+ },
+ {
+  "id": "0x8057F3",
+  "clase": "tabla",
+  "en": "Sweet honey that\\nattracts wild\\nCAPTURE when used.",
+  "es": "Miel dulce que atrae\\na CAPTURAS salvajes\\nal usarla."
+ },
+ {
+  "id": "0x805825",
+  "clase": "tabla",
+  "en": "A very rare bone.\\nIt can be sold at\\na high price.",
+  "es": "Un hueso muy raro.\\nSe puede vender a\\nbuen precio."
+ },
+ {
+  "id": "0x805857",
+  "clase": "tabla",
+  "en": "Voices can be heard\\nfrom this odd stone\\noccasionally.",
+  "es": "Se oyen voces de\\nesta extraña piedra\\nde vez en cuando."
+ },
+ {
+  "id": "0x80588D",
+  "clase": "tabla",
+  "en": "A beautiful yet\\nplain feather that\\ndoes nothing.",
+  "es": "Una pluma bonita\\npero sencilla que\\nno hace nada."
+ },
+ {
+  "id": "0x8058BE",
+  "clase": "tabla",
+  "en": "A copper coin used\\nlong ago. It sells\\nat a high price.",
+  "es": "Una moneda de cobre\\nantigua. Se vende\\na buen precio."
+ },
+ {
+  "id": "0x8058F5",
+  "clase": "tabla",
+  "en": "A silver coin used\\nlong ago. It sells\\nat a high price.",
+  "es": "Una moneda de plata\\nantigua. Se vende\\na buen precio."
+ },
+ {
+  "id": "0x80592C",
+  "clase": "tabla",
+  "en": "A gold coin used\\nlong ago. It sells\\nat a high price.",
+  "es": "Una moneda de oro\\nantigua. Se vende\\na buen precio."
+ },
+ {
+  "id": "0x805961",
+  "clase": "tabla",
+  "en": "A vase made long\\nago. It sells at\\na high price.",
+  "es": "Un jarrón antiguo.\\nSe vende a\\nbuen precio."
+ },
+ {
+  "id": "0x805991",
+  "clase": "tabla",
+  "en": "An old bracelet.\\nIt sells at a\\nhigh price.",
+  "es": "Una pulsera antigua.\\nSe vende a\\nbuen precio."
+ },
+ {
+  "id": "0x8059BC",
+  "clase": "tabla",
+  "en": "An old statue.\\nIt sells at a\\nhigh price.",
+  "es": "Una estatua antigua.\\nSe vende a\\nbuen precio."
+ },
+ {
+  "id": "0x8059E5",
+  "clase": "tabla",
+  "en": "An old crown.\\nIt sells at a\\nhigh price.",
+  "es": "Una corona antigua.\\nSe vende a\\nbuen precio."
+ },
+ {
+  "id": "0x805A0D",
+  "clase": "tabla",
+  "en": "An ornament that\\ndepicts a Pokémon\\nfrom Alola.",
+  "es": "Adorno con forma de\\nuna CAPTURA de Alola."
+ },
+ {
+  "id": "0x805A3C",
+  "clase": "tabla",
+  "en": "A piece of an\\nancient marine\\nPokémon’s seashell.",
+  "es": "Trozo de concha de\\nuna CAPTURA marina\\nantigua."
+ },
+ {
+  "id": "0x805A6D",
+  "clase": "tabla",
+  "en": "A piece of an\\nancient marine\\nPokémon’s shell.",
+  "es": "Trozo de caparazón\\nde CAPTURA marina\\nantigua."
+ },
+ {
+  "id": "0x805A9B",
+  "clase": "tabla",
+  "en": "A stone containing\\nthe genes of an\\nancient Pokémon.",
+  "es": "Piedra con los genes\\nde una CAPTURA\\nantigua."
+ },
+ {
+  "id": "0x805ACF",
+  "clase": "tabla",
+  "en": "A fossil of an\\nancient, seafloor-\\ndwelling Pokémon.",
+  "es": "Fósil de una CAPTURA\\nantigua del fondo\\nmarino."
+ },
+ {
+  "id": "0x805B03",
+  "clase": "tabla",
+  "en": "A fossil of an\\nancient, seafloor-\\ndwelling Pokémon.",
+  "es": "Fósil de una CAPTURA\\nantigua del fondo\\nmarino."
+ },
+ {
+  "id": "0x805B37",
+  "clase": "tabla",
+  "en": "A piece of a\\nprehistoric Poké-\\nmon’s head.",
+  "es": "Trozo de la cabeza\\nde una CAPTURA\\nprehistórica."
+ },
+ {
+  "id": "0x805B62",
+  "clase": "tabla",
+  "en": "A piece of a\\nprehistoric Poké-\\nmon’s head.",
+  "es": "Trozo de la cabeza\\nde una CAPTURA\\nprehistórica."
+ },
+ {
+  "id": "0x805B8D",
+  "clase": "tabla",
+  "en": "A piece of a\\nprehistoric Poké-\\nmon’s back.",
+  "es": "Trozo del lomo de\\nuna CAPTURA\\nprehistórica."
+ },
+ {
+  "id": "0x805BB8",
+  "clase": "tabla",
+  "en": "A piece of a\\nprehistoric Poké-\\nmon’s wing.",
+  "es": "Trozo del ala de\\nuna CAPTURA\\nprehistórica."
+ },
+ {
+  "id": "0x805BE3",
+  "clase": "tabla",
+  "en": "A piece of a prehis-\\ntoric Pokémon’s\\nlarge jaw.",
+  "es": "Trozo de mandíbula\\nde una CAPTURA\\nprehistórica."
+ },
+ {
+  "id": "0x805C13",
+  "clase": "tabla",
+  "en": "A piece of a prehis-\\ntoric Pokémon’s\\nskin sail.",
+  "es": "Trozo de vela de piel\\nde una CAPTURA\\nprehistórica."
+ },
+ {
+  "id": "0x805C43",
+  "clase": "tabla",
+  "en": "A fossil of an\\nancient, sky-\\nsoaring Pokémon.",
+  "es": "Fósil de una CAPTURA\\nantigua que surcaba\\nel cielo."
+ },
+ {
+  "id": "0x805C71",
+  "clase": "tabla",
+  "en": "A fossil of an\\nancient, sea-\\ndwelling Pokémon.",
+  "es": "Fósil de una CAPTURA\\nantigua que habitaba\\nel mar."
+ },
+ {
+  "id": "0x805CA0",
+  "clase": "tabla",
+  "en": "A fossil of an\\nancient, land-\\nroaming Pokémon.",
+  "es": "Fósil de una CAPTURA\\nantigua que vagaba\\npor tierra."
+ },
+ {
+  "id": "0x805CCF",
+  "clase": "tabla",
+  "en": "A fossil of an\\nancient, sea-\\ndwelling Pokémon.",
+  "es": "Fósil de una CAPTURA\\nantigua que habitaba\\nel mar."
+ },
+ {
+  "id": "0x805CFE",
+  "clase": "tabla",
+  "en": "A fertilizer that\\naccelerates the\\ngrowth of Berries.",
+  "es": "Abono que acelera\\nel crecimiento de\\nlas BAYAS."
+ },
+ {
+  "id": "0x805D33",
+  "clase": "tabla",
+  "en": "A fertilizer that\\ndecelerates the\\ngrowth of Berries.",
+  "es": "Abono que ralentiza\\nel crecimiento de\\nlas BAYAS."
+ },
+ {
+  "id": "0x805D68",
+  "clase": "tabla",
+  "en": "A fertilizer that\\nups the life time\\nof Berry trees.",
+  "es": "Fertilizante que\\naumenta la vida de\\nlos árboles de BAYA."
+ },
+ {
+  "id": "0x805D9C",
+  "clase": "tabla",
+  "en": "A fertilizer that\\nmakes more Berries\\nregrow after fall.",
+  "es": "Abono que hace que\\ncrezcan más BAYAS\\ntras la caída."
+ },
+ {
+  "id": "0x805DD4",
+  "clase": "tabla",
+  "en": "A fertilizer that\\nups the number of\\nBerries harvested.",
+  "es": "Fertilizante que\\naumenta el número de\\nBAYAS cosechadas."
+ },
+ {
+  "id": "0x805E0B",
+  "clase": "tabla",
+  "en": "A fertilizer that\\nups the chance of\\nBerry mutations.",
+  "es": "Abono que aumenta\\nlas mutaciones de\\nlas BAYAS."
+ }
+]

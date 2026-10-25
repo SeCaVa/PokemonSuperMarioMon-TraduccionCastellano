@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x88502E",
+  "clase": "tabla",
+  "en": "TALLEST MODE",
+  "es": ""
+ },
+ {
+  "id": "0x88503B",
+  "clase": "tabla",
+  "en": "SMALLEST MODE",
+  "es": ""
+ },
+ {
+  "id": "0x885049",
+  "clase": "tabla",
+  "en": "ABC",
+  "es": ""
+ },
+ {
+  "id": "0x88504D",
+  "clase": "tabla",
+  "en": "DEF",
+  "es": ""
+ },
+ {
+  "id": "0x885051",
+  "clase": "tabla",
+  "en": "GHI",
+  "es": ""
+ },
+ {
+  "id": "0x885055",
+  "clase": "tabla",
+  "en": "JKL",
+  "es": ""
+ },
+ {
+  "id": "0x885059",
+  "clase": "tabla",
+  "en": "MNO",
+  "es": ""
+ },
+ {
+  "id": "0x88505D",
+  "clase": "tabla",
+  "en": "PQR",
+  "es": ""
+ },
+ {
+  "id": "0x885061",
+  "clase": "tabla",
+  "en": "STU",
+  "es": ""
+ },
+ {
+  "id": "0x885065",
+  "clase": "tabla",
+  "en": "VWX",
+  "es": ""
+ },
+ {
+  "id": "0x885069",
+  "clase": "tabla",
+  "en": "YZ",
+  "es": ""
+ },
+ {
+  "id": "0x88506C",
+  "clase": "tabla",
+  "en": "RED",
+  "es": ""
+ },
+ {
+  "id": "0x885070",
+  "clase": "tabla",
+  "en": "BLUE",
+  "es": ""
+ },
+ {
+  "id": "0x885075",
+  "clase": "tabla",
+  "en": "YELLOW",
+  "es": ""
+ },
+ {
+  "id": "0x88507C",
+  "clase": "tabla",
+  "en": "GREEN",
+  "es": ""
+ },
+ {
+  "id": "0x885082",
+  "clase": "tabla",
+  "en": "BLACK",
+  "es": ""
+ },
+ {
+  "id": "0x885088",
+  "clase": "tabla",
+  "en": "BROWN",
+  "es": ""
+ },
+ {
+  "id": "0x88508E",
+  "clase": "tabla",
+  "en": "PURPLE",
+  "es": ""
+ },
+ {
+  "id": "0x885095",
+  "clase": "tabla",
+  "en": "GRAY",
+  "es": ""
+ },
+ {
+  "id": "0x88509A",
+  "clase": "tabla",
+  "en": "WHITE",
+  "es": ""
+ },
+ {
+  "id": "0x8850A0",
+  "clase": "tabla",
+  "en": "PINK",
+  "es": ""
+ },
+ {
+  "id": "0x8850A5",
+  "clase": "suelto",
+  "en": "MUSHROOM KINGDOM’s TATTLEDEX",
+  "es": ""
+ },
+ {
+  "id": "0x8850C2",
+  "clase": "suelto",
+  "en": "National edition POKéDEX",
+  "es": ""
+ },
+ {
+  "id": "0x8850DB",
+  "clase": "tabla",
+  "en": "CAPTURES are listed according to their\\nnumber.",
+  "es": ""
+ },
+ {
+  "id": "0x88510A",
+  "clase": "tabla",
+  "en": "Spotted and owned CAPTURES are listed\\nalphabetically.",
+  "es": ""
+ },
+ {
+  "id": "0x885140",
+  "clase": "tabla",
+  "en": "Owned CAPTURES are listed from the\\nheaviest to the lightest.",
+  "es": ""
+ },
+ {
+  "id": "0x88517D",
+  "clase": "tabla",
+  "en": "Owned CAPTURES are listed from the\\nlightest to the heaviest.",
+  "es": ""
+ },
+ {
+  "id": "0x8851BA",
+  "clase": "tabla",
+  "en": "Owned CAPTURES are listed from the\\ntallest to the smallest.",
+  "es": ""
+ },
+ {
+  "id": "0x8851F6",
+  "clase": "tabla",
+  "en": "Owned CAPTURES are listed from the\\nsmallest to the tallest.",
+  "es": ""
+ },
+ {
+  "id": "0x885233",
+  "clase": "tabla",
+  "en": "DON’T SPECIFY.",
+  "es": ""
+ },
+ {
+  "id": "0x885242",
+  "clase": "tabla",
+  "en": "NONE",
+  "es": ""
+ },
+ {
+  "id": "0x88524B",
+  "clase": "suelto",
+  "en": "Welcome to the HALL OF FAME!",
+  "es": ""
+ },
+ {
+  "id": "0x8852EB",
+  "clase": "suelto",
+  "en": "The HALL OF FAME data is corrupted.",
+  "es": ""
+ },
+ {
+  "id": "0x88530F",
+  "clase": "suelto",
+  "en": "HALL OF FAME No. {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x885323",
+  "clase": "suelto",
+  "en": "C.A.P. CHALLENGE CHAMPION!\\nCONGRATULATIONS!",
+  "es": ""
+ },
+ {
+  "id": "0x88534F",
+  "clase": "suelto",
+  "en": "No. ",
+  "es": ""
+ },
+ {
+  "id": "0x885354",
+  "clase": "suelto",
+  "en": "Lv. ",
+  "es": ""
+ },
+ {
+  "id": "0x885361",
+  "clase": "suelto",
+  "en": "NAME",
+  "es": ""
+ },
+ {
+  "id": "0x885366",
+  "clase": "suelto",
+  "en": "IDNo.",
+  "es": ""
+ },
+ {
+  "id": "0x88536C",
+  "clase": "suelto",
+  "en": "PROF. BIRCH is in trouble!\\nRelease a POKéMON and rescue him!",
+  "es": ""
+ },
+ {
+  "id": "0x8853A9",
+  "clase": "suelto",
+  "en": "Do you choose this POKéMON?",
+  "es": ""
+ },
+ {
+  "id": "0x8853CD",
+  "clase": "suelto",
+  "en": "WARP to where?",
+  "es": ""
+ },
+ {
+  "id": "0x8853DC",
+  "clase": "tabla",
+  "en": "USE",
+  "es": ""
+ },
+ {
+  "id": "0x8853E0",
+  "clase": "tabla",
+  "en": "TOSS",
+  "es": ""
+ },
+ {
+  "id": "0x8853E5",
+  "clase": "tabla",
+  "en": "REGISTER",
+  "es": ""
+ },
+ {
+  "id": "0x8853EE",
+  "clase": "tabla",
+  "en": "GIVE",
+  "es": ""
+ },
+ {
+  "id": "0x8853F3",
+  "clase": "tabla",
+  "en": "CHECK TAG",
+  "es": ""
+ },
+ {
+  "id": "0x8853FD",
+  "clase": "tabla",
+  "en": "CONFIRM",
+  "es": ""
+ },
+ {
+  "id": "0x885405",
+  "clase": "tabla",
+  "en": "WALK",
+  "es": ""
+ },
+ {
+  "id": "0x88540A",
+  "clase": "suelto",
+  "en": "CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x885411",
+  "clase": "tabla",
+  "en": "CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x885418",
+  "clase": "tabla",
+  "en": "SHOW",
+  "es": ""
+ },
+ {
+  "id": "0x885425",
+  "clase": "tabla",
+  "en": "ITEM",
+  "es": ""
+ },
+ {
+  "id": "0x88542A",
+  "clase": "tabla",
+  "en": "MAIL",
+  "es": ""
+ },
+ {
+  "id": "0x88542F",
+  "clase": "tabla",
+  "en": "TAKE",
+  "es": ""
+ },
+ {
+  "id": "0x885434",
+  "clase": "tabla",
+  "en": "STORE",
+  "es": ""
+ },
+ {
+  "id": "0x88543A",
+  "clase": "tabla",
+  "en": "CHECK",
+  "es": ""
+ },
+ {
+  "id": "0x885440",
+  "clase": "suelto",
+  "en": "NONE",
+  "es": ""
+ },
+ {
+  "id": "0x885445",
+  "clase": "tabla",
+  "en": "DESELECT",
+  "es": ""
+ },
+ {
+  "id": "0x88547C",
+  "clase": "tabla",
+  "en": "Go back to the\\nprevious menu.",
+  "es": ""
+ },
+ {
+  "id": "0x88549A",
+  "clase": "suelto",
+  "en": "What would you like to do?",
+  "es": ""
+ },
+ {
+  "id": "0x8854B5",
+  "clase": "tabla",
+  "en": "GIVE",
+  "es": ""
+ },
+ {
+  "id": "0x8854C5",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} COINS",
+  "es": ""
+ },
+ {
+  "id": "0x8854CE",
+  "clase": "suelto",
+  "en": "CLOSE BAG",
+  "es": ""
+ },
+ {
+  "id": "0x8854D8",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} is\\nselected.",
+  "es": ""
+ },
+ {
+  "id": "0x8854E8",
+  "clase": "suelto",
+  "en": "You can’t write\\nMAIL here.",
+  "es": ""
+ },
+ {
+  "id": "0x885503",
+  "clase": "suelto",
+  "en": "There are no\\nCAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x88551A",
+  "clase": "tabla",
+  "en": "Move the\\n{STR_VAR_1}\\nwhere?",
+  "es": ""
+ },
+ {
+  "id": "0x88552D",
+  "clase": "suelto",
+  "en": "The {STR_VAR_1} can’t be held.",
+  "es": ""
+ },
+ {
+  "id": "0x885543",
+  "clase": "suelto",
+  "en": "The {STR_VAR_1} can’t be held\\nhere.",
+  "es": ""
+ },
+ {
+  "id": "0x88555E",
+  "clase": "suelto",
+  "en": "Deposit how many\\n{STR_VAR_1}(s)?",
+  "es": ""
+ },
+ {
+  "id": "0x885576",
+  "clase": "suelto",
+  "en": "Deposited {STR_VAR_2}\\n{STR_VAR_1}(s).",
+  "es": ""
+ },
+ {
+  "id": "0x88558A",
+  "clase": "suelto",
+  "en": "There’s no room to\\nstore items.",
+  "es": ""
+ },
+ {
+  "id": "0x8855AA",
+  "clase": "suelto",
+  "en": "Important items\\ncan’t be stored in\\nthe PC!",
+  "es": ""
+ },
+ {
+  "id": "0x8855D5",
+  "clase": "tabla",
+  "en": "That’s much too\\nimportant to toss\\nout!",
+  "es": ""
+ },
+ {
+  "id": "0x8855FC",
+  "clase": "tabla",
+  "en": "Toss out how many\\n{STR_VAR_1}(s)?",
+  "es": ""
+ },
+ {
+  "id": "0x885615",
+  "clase": "tabla",
+  "en": "Threw away {STR_VAR_2}\\n{STR_VAR_1}(s).",
+  "es": ""
+ },
+ {
+  "id": "0x88562A",
+  "clase": "tabla",
+  "en": "Is it okay to\\nthrow away {STR_VAR_2}\\n{STR_VAR_1}(s)?",
+  "es": ""
+ },
+ {
+  "id": "0x885687",
+  "clase": "suelto",
+  "en": "LUIGI’s advice…\\nMARIO, now’s not the time or place!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8856BD",
+  "clase": "suelto",
+  "en": "You can’t use CANDIES from the overworld!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8856E9",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD: MARIO! You can’t use\\nthat while I’m following you!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88572C",
+  "clase": "suelto",
+  "en": "You can’t dismount your KART here.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885751",
+  "clase": "suelto",
+  "en": "You don’t have a saved battle!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885772",
+  "clase": "dialogo",
+  "en": "Huh?\\nThe ITEMFINDER’s responding!\\pThere’s an item buried around here!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8857BA",
+  "clase": "suelto",
+  "en": "Oh!\\nThe ITEMFINDER’s shaking wildly!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8857E1",
+  "clase": "suelto",
+  "en": "… … … …Nope!\\nThere’s no response.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885805",
+  "clase": "suelto",
+  "en": "Your COINS:\\n{STR_VAR_1}{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885816",
+  "clase": "suelto",
+  "en": "Booted up a TM.",
+  "es": ""
+ },
+ {
+  "id": "0x885826",
+  "clase": "suelto",
+  "en": "Booted up an HM.",
+  "es": ""
+ },
+ {
+  "id": "0x885837",
+  "clase": "dialogo",
+  "en": "It contained\\n{STR_VAR_1}.\\pTeach {STR_VAR_1}\\nto a CAPTURE?",
+  "es": ""
+ },
+ {
+  "id": "0x88585F",
+  "clase": "suelto",
+  "en": "MARIO used the\\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885874",
+  "clase": "suelto",
+  "en": "But the effects of a REPEL\\nlingered from earlier.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8858A8",
+  "clase": "suelto",
+  "en": "But the effects of a Lure\\nlingered from earlier.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8858DB",
+  "clase": "dialogo",
+  "en": "MARIO used the\\n{STR_VAR_2}.\\pWild CAPTURES will be lured.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88590D",
+  "clase": "dialogo",
+  "en": "MARIO used the\\n{STR_VAR_2}.\\pWild CAPTURES will be repelled.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885942",
+  "clase": "suelto",
+  "en": "The BOX is full.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885955",
+  "clase": "suelto",
+  "en": "POWDER QTY: {STR_VAR_1}{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885966",
+  "clase": "tabla",
+  "en": "the field",
+  "es": ""
+ },
+ {
+  "id": "0x885970",
+  "clase": "tabla",
+  "en": "the battle",
+  "es": ""
+ },
+ {
+  "id": "0x88597B",
+  "clase": "tabla",
+  "en": "the CAPTURE LIST",
+  "es": ""
+ },
+ {
+  "id": "0x88598C",
+  "clase": "tabla",
+  "en": "the shop",
+  "es": ""
+ },
+ {
+  "id": "0x885995",
+  "clase": "tabla",
+  "en": "the PC",
+  "es": ""
+ },
+ {
+  "id": "0x88599C",
+  "clase": "suelto",
+  "en": "The GADD-PEL has been turned on.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8859BF",
+  "clase": "suelto",
+  "en": "The GADD-PEL has been turned off.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885A32",
+  "clase": "suelto",
+  "en": "ITEMS",
+  "es": ""
+ },
+ {
+  "id": "0x885A38",
+  "clase": "suelto",
+  "en": "CAPS",
+  "es": ""
+ },
+ {
+  "id": "0x885A3D",
+  "clase": "suelto",
+  "en": "TMs & HMs",
+  "es": ""
+ },
+ {
+  "id": "0x885A47",
+  "clase": "suelto",
+  "en": "BERRIES",
+  "es": ""
+ },
+ {
+  "id": "0x885A4F",
+  "clase": "suelto",
+  "en": "KEY ITEMS",
+  "es": ""
+ },
+ {
+  "id": "0x885A59",
+  "clase": "tabla",
+  "en": "MEDICINE",
+  "es": ""
+ },
+ {
+  "id": "0x885A91",
+  "clase": "suelto",
+  "en": "SIZE /",
+  "es": ""
+ },
+ {
+  "id": "0x885A98",
+  "clase": "suelto",
+  "en": "FIRM /",
+  "es": ""
+ },
+ {
+  "id": "0x885AA6",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}.{STR_VAR_2}cm",
+  "es": ""
+ },
+ {
+  "id": "0x885AAE",
+  "clase": "suelto",
+  "en": "Very soft",
+  "es": ""
+ },
+ {
+  "id": "0x885AB8",
+  "clase": "suelto",
+  "en": "Soft",
+  "es": ""
+ },
+ {
+  "id": "0x885ABD",
+  "clase": "suelto",
+  "en": "Hard",
+  "es": ""
+ },
+ {
+  "id": "0x885AC2",
+  "clase": "suelto",
+  "en": "Very hard",
+  "es": ""
+ },
+ {
+  "id": "0x885ACC",
+  "clase": "suelto",
+  "en": "Super hard",
+  "es": ""
+ },
+ {
+  "id": "0x885ADF",
+  "clase": "suelto",
+  "en": "BERRY TAG",
+  "es": ""
+ },
+ {
+  "id": "0x885AE9",
+  "clase": "tabla",
+  "en": "RED {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885AF3",
+  "clase": "tabla",
+  "en": "BLUE {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885AFE",
+  "clase": "tabla",
+  "en": "PINK {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B09",
+  "clase": "tabla",
+  "en": "GREEN {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B15",
+  "clase": "tabla",
+  "en": "YELLOW {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B22",
+  "clase": "tabla",
+  "en": "PURPLE {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B2F",
+  "clase": "tabla",
+  "en": "INDIGO {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B3C",
+  "clase": "tabla",
+  "en": "BROWN {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B48",
+  "clase": "tabla",
+  "en": "LITEBLUE {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B57",
+  "clase": "tabla",
+  "en": "OLIVE {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B63",
+  "clase": "tabla",
+  "en": "GRAY {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B6E",
+  "clase": "tabla",
+  "en": "BLACK {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B7A",
+  "clase": "tabla",
+  "en": "WHITE {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B86",
+  "clase": "tabla",
+  "en": "GOLD {PO}{KE}{BL}{OC}{K}",
+  "es": ""
+ },
+ {
+  "id": "0x885B91",
+  "clase": "suelto",
+  "en": "SPICY",
+  "es": ""
+ },
+ {
+  "id": "0x885B97",
+  "clase": "suelto",
+  "en": "DRY",
+  "es": ""
+ },
+ {
+  "id": "0x885B9B",
+  "clase": "suelto",
+  "en": "SWEET",
+  "es": ""
+ },
+ {
+  "id": "0x885BA1",
+  "clase": "suelto",
+  "en": "BITTER",
+  "es": ""
+ },
+ {
+  "id": "0x885BA8",
+  "clase": "suelto",
+  "en": "SOUR",
+  "es": ""
+ },
+ {
+  "id": "0x885BB8",
+  "clase": "suelto",
+  "en": "Stow CASE.",
+  "es": ""
+ },
+ {
+  "id": "0x885BC7",
+  "clase": "suelto",
+  "en": "Throw away this\\n{STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x885BDB",
+  "clase": "suelto",
+  "en": "The {STR_VAR_1}\\nwas thrown away.",
+  "es": ""
+ },
+ {
+  "id": "0x885BF3",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} ate the\\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885C04",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} happily ate the\\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885C1D",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} disdainfully ate the\\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885C3B",
+  "clase": "suelto",
+  "en": "BUY",
+  "es": ""
+ },
+ {
+  "id": "0x885C3F",
+  "clase": "suelto",
+  "en": "SELL",
+  "es": ""
+ },
+ {
+  "id": "0x885C44",
+  "clase": "suelto",
+  "en": "QUIT",
+  "es": ""
+ },
+ {
+  "id": "0x885C49",
+  "clase": "suelto",
+  "en": "I’m sorry, but that item is sold out.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885C71",
+  "clase": "suelto",
+  "en": "SOLD OUT",
+  "es": ""
+ },
+ {
+  "id": "0x885C7A",
+  "clase": "suelto",
+  "en": "IN BAG: {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x885C85",
+  "clase": "suelto",
+  "en": "Quit shopping.",
+  "es": ""
+ },
+ {
+  "id": "0x885C94",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}? Certainly.\\nHow many would you like?",
+  "es": ""
+ },
+ {
+  "id": "0x885CBC",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}? Certainly.\\nHow many would you like?",
+  "es": ""
+ },
+ {
+  "id": "0x885CE4",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}? And you wanted {STR_VAR_2}?\\nThat will be ¥{STR_VAR_3}.",
+  "es": ""
+ },
+ {
+  "id": "0x885D0D",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}, is it?\\nThat’ll be ¥{STR_VAR_2}. Do you want it?",
+  "es": ""
+ },
+ {
+  "id": "0x885D38",
+  "clase": "suelto",
+  "en": "You wanted {STR_VAR_1}?\\nThat’ll be ¥{STR_VAR_2}. Will that be okay?",
+  "es": ""
+ },
+ {
+  "id": "0x885D6A",
+  "clase": "suelto",
+  "en": "Here you go!\\nThank you very much.",
+  "es": ""
+ },
+ {
+  "id": "0x885D8C",
+  "clase": "suelto",
+  "en": "Thank you!\\nI’ll send it to your home PC.",
+  "es": ""
+ },
+ {
+  "id": "0x885DB5",
+  "clase": "suelto",
+  "en": "Thanks!\\nI’ll send it to your PC at home.",
+  "es": ""
+ },
+ {
+  "id": "0x885DDE",
+  "clase": "suelto",
+  "en": "You don’t have enough money.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885DFD",
+  "clase": "suelto",
+  "en": "You have no more room for this\\nitem.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885E24",
+  "clase": "suelto",
+  "en": "The space for {STR_VAR_1} is full.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885E40",
+  "clase": "suelto",
+  "en": "Is there anything else I can help\\nyou with?",
+  "es": ""
+ },
+ {
+  "id": "0x885E6C",
+  "clase": "suelto",
+  "en": "Can I help you with anything else?",
+  "es": ""
+ },
+ {
+  "id": "0x885E8F",
+  "clase": "suelto",
+  "en": "I’ll throw in {STR_VAR_1} EMPLOYEE CAPS, too.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885EB6",
+  "clase": "suelto",
+  "en": "{STR_VAR_2}? Oh, no.\\nI can’t buy that.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885ED6",
+  "clase": "suelto",
+  "en": "{STR_VAR_2}?\\nHow many would you like to sell?",
+  "es": ""
+ },
+ {
+  "id": "0x885EFB",
+  "clase": "suelto",
+  "en": "I can pay ¥{STR_VAR_1}.\\nWould that be okay?",
+  "es": ""
+ },
+ {
+  "id": "0x885F1E",
+  "clase": "suelto",
+  "en": "Turned over the {STR_VAR_2}\\nand received ¥{STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x885F47",
+  "clase": "tabla",
+  "en": "SHIFT",
+  "es": ""
+ },
+ {
+  "id": "0x885F4D",
+  "clase": "tabla",
+  "en": "SEND OUT",
+  "es": ""
+ },
+ {
+  "id": "0x885F56",
+  "clase": "tabla",
+  "en": "SWITCH",
+  "es": ""
+ },
+ {
+  "id": "0x885F5D",
+  "clase": "tabla",
+  "en": "SUMMARY",
+  "es": ""
+ },
+ {
+  "id": "0x885F6B",
+  "clase": "tabla",
+  "en": "ENTER",
+  "es": ""
+ },
+ {
+  "id": "0x885F71",
+  "clase": "tabla",
+  "en": "NO ENTRY",
+  "es": ""
+ },
+ {
+  "id": "0x885F7A",
+  "clase": "tabla",
+  "en": "TAKE",
+  "es": ""
+ },
+ {
+  "id": "0x885F7F",
+  "clase": "tabla",
+  "en": "READ",
+  "es": ""
+ },
+ {
+  "id": "0x885F84",
+  "clase": "tabla",
+  "en": "TRADE",
+  "es": ""
+ },
+ {
+  "id": "0x885F8A",
+  "clase": "suelto",
+  "en": "HP",
+  "es": ""
+ },
+ {
+  "id": "0x885F8D",
+  "clase": "suelto",
+  "en": "SP. ATK",
+  "es": ""
+ },
+ {
+  "id": "0x885F95",
+  "clase": "suelto",
+  "en": "SP. DEF",
+  "es": ""
+ },
+ {
+  "id": "0x885F9D",
+  "clase": "suelto",
+  "en": "It won’t have any effect.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885FB9",
+  "clase": "suelto",
+  "en": "This can’t be used on\\nthat CAPTURE.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885FDF",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} can’t be switched\\nout!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x885FFB",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} is already\\nin battle!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886016",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} has already been\\nselected.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886036",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} has no energy\\nleft to battle!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886059",
+  "clase": "suelto",
+  "en": "You can’t switch {STR_VAR_1}’s\\nCAPTURE with one of yours!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88608C",
+  "clase": "suelto",
+  "en": "An EGG can’t battle!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8860D7",
+  "clase": "suelto",
+  "en": "No more than {STR_VAR_1} CAPTURE\\nmay enter.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8860FC",
+  "clase": "suelto",
+  "en": "Send the removed MAIL to\\nyour PC?",
+  "es": ""
+ },
+ {
+  "id": "0x88611E",
+  "clase": "suelto",
+  "en": "The MAIL was sent to your PC.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88613E",
+  "clase": "suelto",
+  "en": "Your PC’s MAILBOX is full.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88615B",
+  "clase": "suelto",
+  "en": "If the MAIL is removed, the\\nmessage will be lost. Okay?",
+  "es": ""
+ },
+ {
+  "id": "0x886193",
+  "clase": "suelto",
+  "en": "MAIL must be removed before\\nholding an item.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8861C2",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} was given the\\n{STR_VAR_2} to hold.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8861E1",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} is already holding\\none {STR_VAR_2}.\\pWould you like to switch the\\ntwo items?",
+  "es": ""
+ },
+ {
+  "id": "0x886227",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} isn’t holding\\nanything.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886244",
+  "clase": "suelto",
+  "en": "Received the {STR_VAR_2}\\nfrom {STR_VAR_1}.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88625F",
+  "clase": "suelto",
+  "en": "MAIL was taken from the\\nCAPTURE.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886282",
+  "clase": "suelto",
+  "en": "The {STR_VAR_2} was taken and\\nreplaced with the {STR_VAR_1}.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8862AF",
+  "clase": "suelto",
+  "en": "This CAPTURE is holding an\\nitem. It cannot hold MAIL.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8862E7",
+  "clase": "suelto",
+  "en": "MAIL was transferred from\\nthe MAILBOX.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886310",
+  "clase": "suelto",
+  "en": "The BAG is full. The CAPTURE’s\\nitem could not be removed.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88634C",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} learned\\n{STR_VAR_2}!",
+  "es": ""
+ },
+ {
+  "id": "0x88635B",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} and {STR_VAR_2}\\nare not compatible.\\p{STR_VAR_2} can’t be\\nlearned.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886390",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} wants to learn the\\nmove {STR_VAR_2}.\\pHowever, {STR_VAR_1} already\\nknows four moves.\\pShould a move be deleted and\\nreplaced with {STR_VAR_2}?",
+  "es": ""
+ },
+ {
+  "id": "0x886404",
+  "clase": "suelto",
+  "en": "Stop trying to teach\\n{STR_VAR_2}?",
+  "es": ""
+ },
+ {
+  "id": "0x88641D",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} did not learn the\\nmove {STR_VAR_2}.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88643D",
+  "clase": "suelto",
+  "en": "Which move should be forgotten?{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88645F",
+  "clase": "dialogo",
+  "en": "1, {PAUSE 0F}2, and{PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 38 00}Poof!\\p{STR_VAR_1} forgot how to\\nuse {STR_VAR_2}.\\pAnd…{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8864A7",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} already knows\\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8864BE",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s HP was restored\\nby {STR_VAR_2} point(s).{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8864E5",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} was cured of its\\npoisoning.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886506",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} was cured of\\nparalysis.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886523",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} woke up.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886531",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s burn was healed.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886549",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s frostbite was healed.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886566",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} was thawed out.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88657B",
+  "clase": "suelto",
+  "en": "PP was restored.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8865A4",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} became healthy.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8865B9",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s PP increased.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8865CE",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} was elevated to\\nLv. {STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x8865E9",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} gained {STR_VAR_2} Exp. Points!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886605",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} gained {STR_VAR_2} Exp. Points\\nand was elevated to Lv. {STR_VAR_3}!",
+  "es": ""
+ },
+ {
+  "id": "0x88663A",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s base {STR_VAR_2}\\nstat was raised.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88665A",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} turned friendly.\\nThe base {STR_VAR_2} fell!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886682",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} adores you!\\nThe base {STR_VAR_2} fell!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8866A5",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} turned friendly.\\nThe base {STR_VAR_2} can’t fall!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8866D3",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} snapped out of its\\nconfusion.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x8866F6",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} got over its\\ninfatuation.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886715",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} transformed!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886727",
+  "clase": "suelto",
+  "en": "Throw away this\\n{STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x88673B",
+  "clase": "suelto",
+  "en": "The {STR_VAR_1}\\nwas thrown away.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88676A",
+  "clase": "tabla",
+  "en": "Choose a CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x88677C",
+  "clase": "tabla",
+  "en": "Move to where?",
+  "es": ""
+ },
+ {
+  "id": "0x88678B",
+  "clase": "tabla",
+  "en": "Teach which CAPTURE?",
+  "es": ""
+ },
+ {
+  "id": "0x8867A0",
+  "clase": "tabla",
+  "en": "Use on which CAPTURE?",
+  "es": ""
+ },
+ {
+  "id": "0x8867B6",
+  "clase": "tabla",
+  "en": "Give to which CAPTURE?",
+  "es": ""
+ },
+ {
+  "id": "0x8867CD",
+  "clase": "tabla",
+  "en": "Do what with this {PK}{MN}?",
+  "es": ""
+ },
+ {
+  "id": "0x8867E3",
+  "clase": "tabla",
+  "en": "There’s nothing to CUT.",
+  "es": ""
+ },
+ {
+  "id": "0x8867FB",
+  "clase": "tabla",
+  "en": "You can’t SURF here.",
+  "es": ""
+ },
+ {
+  "id": "0x886810",
+  "clase": "tabla",
+  "en": "You’re already SURFING.",
+  "es": ""
+ },
+ {
+  "id": "0x886828",
+  "clase": "tabla",
+  "en": "Can’t use that here.",
+  "es": ""
+ },
+ {
+  "id": "0x88683D",
+  "clase": "tabla",
+  "en": "Restore which move?",
+  "es": ""
+ },
+ {
+  "id": "0x886851",
+  "clase": "tabla",
+  "en": "Boost PP of which move?",
+  "es": ""
+ },
+ {
+  "id": "0x886869",
+  "clase": "tabla",
+  "en": "Do what with an item?",
+  "es": ""
+ },
+ {
+  "id": "0x88687F",
+  "clase": "tabla",
+  "en": "No CAPTURE for battle!",
+  "es": ""
+ },
+ {
+  "id": "0x886896",
+  "clase": "tabla",
+  "en": "Choose a CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x8868A8",
+  "clase": "tabla",
+  "en": "Not enough HP…",
+  "es": ""
+ },
+ {
+  "id": "0x8868B7",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} CAPTURE are needed.",
+  "es": ""
+ },
+ {
+  "id": "0x8868CE",
+  "clase": "tabla",
+  "en": "CAPTURE can’t be the same.",
+  "es": ""
+ },
+ {
+  "id": "0x8868E9",
+  "clase": "tabla",
+  "en": "No identical hold items.",
+  "es": ""
+ },
+ {
+  "id": "0x886902",
+  "clase": "tabla",
+  "en": "GEMS are not allowed.",
+  "es": ""
+ },
+ {
+  "id": "0x886918",
+  "clase": "tabla",
+  "en": "The current is much too fast!",
+  "es": ""
+ },
+ {
+  "id": "0x886936",
+  "clase": "tabla",
+  "en": "Do what with the MAIL?",
+  "es": ""
+ },
+ {
+  "id": "0x88694D",
+  "clase": "tabla",
+  "en": "Choose CAPTURE or CANCEL.",
+  "es": ""
+ },
+ {
+  "id": "0x886967",
+  "clase": "tabla",
+  "en": "Choose CAPTURE and confirm.",
+  "es": ""
+ },
+ {
+  "id": "0x886983",
+  "clase": "tabla",
+  "en": "Let’s enjoy cycling!",
+  "es": ""
+ },
+ {
+  "id": "0x886998",
+  "clase": "tabla",
+  "en": "This is in use already.",
+  "es": ""
+ },
+ {
+  "id": "0x8869B0",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} is already holding\\none {STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x8869CE",
+  "clase": "tabla",
+  "en": "No use.",
+  "es": ""
+ },
+ {
+  "id": "0x8869D6",
+  "clase": "tabla",
+  "en": "ABLE",
+  "es": ""
+ },
+ {
+  "id": "0x8869DB",
+  "clase": "tabla",
+  "en": "FIRST",
+  "es": ""
+ },
+ {
+  "id": "0x8869E1",
+  "clase": "tabla",
+  "en": "SECOND",
+  "es": ""
+ },
+ {
+  "id": "0x8869E8",
+  "clase": "tabla",
+  "en": "THIRD",
+  "es": ""
+ },
+ {
+  "id": "0x8869EE",
+  "clase": "tabla",
+  "en": "ABLE",
+  "es": ""
+ },
+ {
+  "id": "0x8869F3",
+  "clase": "tabla",
+  "en": "NOT ABLE",
+  "es": ""
+ },
+ {
+  "id": "0x8869FC",
+  "clase": "tabla",
+  "en": "ABLE!",
+  "es": ""
+ },
+ {
+  "id": "0x886A02",
+  "clase": "tabla",
+  "en": "NOT ABLE!",
+  "es": ""
+ },
+ {
+  "id": "0x886A0C",
+  "clase": "tabla",
+  "en": "LEARNED",
+  "es": ""
+ },
+ {
+  "id": "0x886A14",
+  "clase": "tabla",
+  "en": "HAVE",
+  "es": ""
+ },
+ {
+  "id": "0x886A19",
+  "clase": "tabla",
+  "en": "DON’T HAVE",
+  "es": ""
+ },
+ {
+  "id": "0x886A24",
+  "clase": "tabla",
+  "en": "FOURTH",
+  "es": ""
+ },
+ {
+  "id": "0x886A2B",
+  "clase": "suelto",
+  "en": "That CAPTURE can’t participate.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x886A4D",
+  "clase": "suelto",
+  "en": "Cancel participation?",
+  "es": ""
+ },
+ {
+  "id": "0x886A63",
+  "clase": "suelto",
+  "en": "Cancel the battle?",
+  "es": ""
+ },
+ {
+  "id": "0x886A76",
+  "clase": "suelto",
+  "en": "Return to the WAITING ROOM?",
+  "es": ""
+ },
+ {
+  "id": "0x886A92",
+  "clase": "suelto",
+  "en": "Cancel the challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x886AA8",
+  "clase": "suelto",
+  "en": "Want to escape from here and return\\nto {STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x886AD3",
+  "clase": "suelto",
+  "en": "Want to return to the healing spot\\nused last in {STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x886B28",
+  "clase": "tabla",
+  "en": "That’s your only\\nCAPTURE for battle.",
+  "es": ""
+ },
+ {
+  "id": "0x886B50",
+  "clase": "tabla",
+  "en": "That CAPTURE can’t be traded\\nnow.",
+  "es": ""
+ },
+ {
+  "id": "0x886B74",
+  "clase": "tabla",
+  "en": "That CAPTURE can’t be traded.",
+  "es": ""
+ },
+ {
+  "id": "0x886B94",
+  "clase": "tabla",
+  "en": "An EGG can’t be traded now.",
+  "es": ""
+ },
+ {
+  "id": "0x886BB0",
+  "clase": "tabla",
+  "en": "The other TRAINER’s CAPTURE\\ncan’t be traded now.",
+  "es": ""
+ },
+ {
+  "id": "0x886BE4",
+  "clase": "tabla",
+  "en": "The other TRAINER can’t accept\\nthat CAPTURE now.",
+  "es": ""
+ },
+ {
+  "id": "0x886C18",
+  "clase": "tabla",
+  "en": "You can’t trade with that\\nTRAINER now.",
+  "es": ""
+ },
+ {
+  "id": "0x886C40",
+  "clase": "tabla",
+  "en": "That isn’t the type of CAPTURE\\nthat the other TRAINER wants.",
+  "es": ""
+ },
+ {
+  "id": "0x886C80",
+  "clase": "tabla",
+  "en": "That isn’t an EGG.",
+  "es": ""
+ },
+ {
+  "id": "0x886C93",
+  "clase": "tabla",
+  "en": "REGISTER",
+  "es": ""
+ },
+ {
+  "id": "0x886C9C",
+  "clase": "tabla",
+  "en": "ATTACK",
+  "es": ""
+ },
+ {
+  "id": "0x886CA3",
+  "clase": "tabla",
+  "en": "DEFENSE",
+  "es": ""
+ },
+ {
+  "id": "0x886CAB",
+  "clase": "tabla",
+  "en": "SP. ATK",
+  "es": ""
+ },
+ {
+  "id": "0x886CB3",
+  "clase": "tabla",
+  "en": "SP. DEF",
+  "es": ""
+ },
+ {
+  "id": "0x886CBB",
+  "clase": "tabla",
+  "en": "SPEED",
+  "es": ""
+ },
+ {
+  "id": "0x886CC1",
+  "clase": "tabla",
+  "en": "HP",
+  "es": ""
+ },
+ {
+  "id": "0x886CC5",
+  "clase": "suelto",
+  "en": "OT/",
+  "es": ""
+ },
+ {
+  "id": "0x886CC9",
+  "clase": "tabla",
+  "en": "RENTAL CAPTURE",
+  "es": ""
+ },
+ {
+  "id": "0x886CD8",
+  "clase": "tabla",
+  "en": "TYPE/",
+  "es": ""
+ }
+]

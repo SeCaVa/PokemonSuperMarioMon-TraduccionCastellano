@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x832524",
+  "clase": "tabla",
+  "en": "CRUSH",
+  "es": ""
+ },
+ {
+  "id": "0x83252A",
+  "clase": "tabla",
+  "en": "DIRECT",
+  "es": ""
+ },
+ {
+  "id": "0x832531",
+  "clase": "tabla",
+  "en": "TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x832537",
+  "clase": "tabla",
+  "en": "UNION",
+  "es": ""
+ },
+ {
+  "id": "0x83253D",
+  "clase": "tabla",
+  "en": "ROOM",
+  "es": ""
+ },
+ {
+  "id": "0x832542",
+  "clase": "tabla",
+  "en": "WIRELESS",
+  "es": ""
+ },
+ {
+  "id": "0x832947",
+  "clase": "tabla",
+  "en": "YES, SIR!",
+  "es": ""
+ },
+ {
+  "id": "0x832951",
+  "clase": "tabla",
+  "en": "AVANT GARDE",
+  "es": ""
+ },
+ {
+  "id": "0x83295D",
+  "clase": "tabla",
+  "en": "COUPLE",
+  "es": ""
+ },
+ {
+  "id": "0x832964",
+  "clase": "tabla",
+  "en": "MUCH OBLIGED",
+  "es": ""
+ },
+ {
+  "id": "0x832971",
+  "clase": "tabla",
+  "en": "YEEHAW!",
+  "es": ""
+ },
+ {
+  "id": "0x832979",
+  "clase": "tabla",
+  "en": "MEGA",
+  "es": ""
+ },
+ {
+  "id": "0x83297E",
+  "clase": "tabla",
+  "en": "1-HIT KO!",
+  "es": ""
+ },
+ {
+  "id": "0x832988",
+  "clase": "tabla",
+  "en": "DESTINY",
+  "es": ""
+ },
+ {
+  "id": "0x832990",
+  "clase": "tabla",
+  "en": "CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x832997",
+  "clase": "tabla",
+  "en": "NEW",
+  "es": ""
+ },
+ {
+  "id": "0x83299B",
+  "clase": "tabla",
+  "en": "FLATTEN",
+  "es": ""
+ },
+ {
+  "id": "0x8329A3",
+  "clase": "tabla",
+  "en": "KIDDING",
+  "es": ""
+ },
+ {
+  "id": "0x8329AB",
+  "clase": "tabla",
+  "en": "LOSER",
+  "es": ""
+ },
+ {
+  "id": "0x8329B1",
+  "clase": "tabla",
+  "en": "LOSING",
+  "es": ""
+ },
+ {
+  "id": "0x8329B8",
+  "clase": "tabla",
+  "en": "HAPPENING",
+  "es": ""
+ },
+ {
+  "id": "0x8329C2",
+  "clase": "tabla",
+  "en": "HIP AND",
+  "es": ""
+ },
+ {
+  "id": "0x8329CA",
+  "clase": "tabla",
+  "en": "SHAKE",
+  "es": ""
+ },
+ {
+  "id": "0x8329D0",
+  "clase": "tabla",
+  "en": "SHADY",
+  "es": ""
+ },
+ {
+  "id": "0x8329D6",
+  "clase": "tabla",
+  "en": "UPBEAT",
+  "es": ""
+ },
+ {
+  "id": "0x8329DD",
+  "clase": "tabla",
+  "en": "MODERN",
+  "es": ""
+ },
+ {
+  "id": "0x8329E4",
+  "clase": "tabla",
+  "en": "SMELL YA",
+  "es": ""
+ },
+ {
+  "id": "0x8329ED",
+  "clase": "tabla",
+  "en": "BANG",
+  "es": ""
+ },
+ {
+  "id": "0x8329F2",
+  "clase": "tabla",
+  "en": "KNOCKOUT",
+  "es": ""
+ },
+ {
+  "id": "0x8329FB",
+  "clase": "tabla",
+  "en": "HASSLE",
+  "es": ""
+ },
+ {
+  "id": "0x832A02",
+  "clase": "tabla",
+  "en": "WINNER",
+  "es": ""
+ },
+ {
+  "id": "0x832A09",
+  "clase": "tabla",
+  "en": "FEVER",
+  "es": ""
+ },
+ {
+  "id": "0x832A0F",
+  "clase": "tabla",
+  "en": "WANNABE",
+  "es": ""
+ },
+ {
+  "id": "0x832A17",
+  "clase": "tabla",
+  "en": "BABY",
+  "es": ""
+ },
+ {
+  "id": "0x832A1C",
+  "clase": "tabla",
+  "en": "HEART",
+  "es": ""
+ },
+ {
+  "id": "0x832A22",
+  "clase": "tabla",
+  "en": "OLD",
+  "es": ""
+ },
+ {
+  "id": "0x832A26",
+  "clase": "tabla",
+  "en": "YOUNG",
+  "es": ""
+ },
+ {
+  "id": "0x832A2C",
+  "clase": "tabla",
+  "en": "UGLY",
+  "es": ""
+ },
+ {
+  "id": "0x836758",
+  "clase": "tabla",
+  "en": "PEACH’S CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x836767",
+  "clase": "tabla",
+  "en": "CLOUD CAP",
+  "es": ""
+ },
+ {
+  "id": "0x836771",
+  "clase": "tabla",
+  "en": "LAVARIDGE TOWN",
+  "es": ""
+ },
+ {
+  "id": "0x836780",
+  "clase": "tabla",
+  "en": "TOSTARENA",
+  "es": ""
+ },
+ {
+  "id": "0x83678A",
+  "clase": "tabla",
+  "en": "KONG KAPITAL",
+  "es": ""
+ },
+ {
+  "id": "0x836797",
+  "clase": "tabla",
+  "en": "PACIFIDLOG TOWN",
+  "es": ""
+ },
+ {
+  "id": "0x8367A7",
+  "clase": "tabla",
+  "en": "DAISY’S CRUISER",
+  "es": ""
+ },
+ {
+  "id": "0x8367B7",
+  "clase": "tabla",
+  "en": "SLATEPORT CITY",
+  "es": ""
+ },
+ {
+  "id": "0x8367C6",
+  "clase": "tabla",
+  "en": "MAIN STREET",
+  "es": ""
+ },
+ {
+  "id": "0x8367D2",
+  "clase": "tabla",
+  "en": "RUSTBORO CITY",
+  "es": ""
+ },
+ {
+  "id": "0x8367E0",
+  "clase": "tabla",
+  "en": "JUNGLE VILLAGE",
+  "es": ""
+ },
+ {
+  "id": "0x8367EF",
+  "clase": "tabla",
+  "en": "LILYCOVE CITY",
+  "es": ""
+ },
+ {
+  "id": "0x8367FD",
+  "clase": "tabla",
+  "en": "COMET OBSERVATORY",
+  "es": ""
+ },
+ {
+  "id": "0x83680F",
+  "clase": "tabla",
+  "en": "BOWSER’S CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x83681F",
+  "clase": "tabla",
+  "en": "MUSHROOM HILL",
+  "es": ""
+ },
+ {
+  "id": "0x83682D",
+  "clase": "tabla",
+  "en": "ROUTE 101",
+  "es": ""
+ },
+ {
+  "id": "0x836837",
+  "clase": "tabla",
+  "en": "WORLD 1-2",
+  "es": ""
+ },
+ {
+  "id": "0x836841",
+  "clase": "tabla",
+  "en": "CASTLE GARDENS",
+  "es": ""
+ },
+ {
+  "id": "0x836850",
+  "clase": "tabla",
+  "en": "ROUTE 104",
+  "es": ""
+ },
+ {
+  "id": "0x83685A",
+  "clase": "tabla",
+  "en": "ROUTE 105",
+  "es": ""
+ },
+ {
+  "id": "0x836864",
+  "clase": "tabla",
+  "en": "ROUTE 106",
+  "es": ""
+ },
+ {
+  "id": "0x83686E",
+  "clase": "tabla",
+  "en": "WORLD 7-2",
+  "es": ""
+ },
+ {
+  "id": "0x836878",
+  "clase": "tabla",
+  "en": "B. CASTLE 1F",
+  "es": ""
+ },
+ {
+  "id": "0x836885",
+  "clase": "tabla",
+  "en": "B. CASTLE 2F",
+  "es": ""
+ },
+ {
+  "id": "0x836892",
+  "clase": "tabla",
+  "en": "WORLD 5-2",
+  "es": ""
+ },
+ {
+  "id": "0x83689C",
+  "clase": "tabla",
+  "en": "CASTLE REST AREA",
+  "es": ""
+ },
+ {
+  "id": "0x8368AD",
+  "clase": "tabla",
+  "en": "ROUTE 121",
+  "es": ""
+ },
+ {
+  "id": "0x8368B7",
+  "clase": "tabla",
+  "en": "ROUTE 122",
+  "es": ""
+ },
+ {
+  "id": "0x8368C1",
+  "clase": "tabla",
+  "en": "ROUTE 123",
+  "es": ""
+ },
+ {
+  "id": "0x8368CB",
+  "clase": "tabla",
+  "en": "ROUTE 124",
+  "es": ""
+ },
+ {
+  "id": "0x8368D5",
+  "clase": "tabla",
+  "en": "ROUTE 125",
+  "es": ""
+ },
+ {
+  "id": "0x8368DF",
+  "clase": "tabla",
+  "en": "ROUTE 126",
+  "es": ""
+ },
+ {
+  "id": "0x8368E9",
+  "clase": "tabla",
+  "en": "NATURE RESERVE",
+  "es": ""
+ },
+ {
+  "id": "0x8368F8",
+  "clase": "tabla",
+  "en": "ROUTE 128",
+  "es": ""
+ },
+ {
+  "id": "0x836902",
+  "clase": "tabla",
+  "en": "ROUTE 129",
+  "es": ""
+ },
+ {
+  "id": "0x83690C",
+  "clase": "tabla",
+  "en": "ROUTE 130",
+  "es": ""
+ },
+ {
+  "id": "0x836916",
+  "clase": "tabla",
+  "en": "ROUTE 131",
+  "es": ""
+ },
+ {
+  "id": "0x836920",
+  "clase": "tabla",
+  "en": "ROUTE 132",
+  "es": ""
+ },
+ {
+  "id": "0x83692A",
+  "clase": "tabla",
+  "en": "ROUTE 133",
+  "es": ""
+ },
+ {
+  "id": "0x836934",
+  "clase": "tabla",
+  "en": "ROUTE 134",
+  "es": ""
+ },
+ {
+  "id": "0x83693E",
+  "clase": "tabla",
+  "en": "UNDERWATER",
+  "es": ""
+ },
+ {
+  "id": "0x836949",
+  "clase": "tabla",
+  "en": "GRANITE CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x836956",
+  "clase": "tabla",
+  "en": "MT. CHIMNEY",
+  "es": ""
+ },
+ {
+  "id": "0x836962",
+  "clase": "tabla",
+  "en": "SAFARI ZONE",
+  "es": ""
+ },
+ {
+  "id": "0x83696E",
+  "clase": "tabla",
+  "en": "NEW DONK CITY",
+  "es": ""
+ },
+ {
+  "id": "0x83697C",
+  "clase": "tabla",
+  "en": "PETALBURG WOODS",
+  "es": ""
+ },
+ {
+  "id": "0x83698C",
+  "clase": "tabla",
+  "en": "RUSTURF TUNNEL",
+  "es": ""
+ },
+ {
+  "id": "0x83699B",
+  "clase": "tabla",
+  "en": "ABANDONED SHIP",
+  "es": ""
+ },
+ {
+  "id": "0x8369AA",
+  "clase": "tabla",
+  "en": "NEW MAUVILLE",
+  "es": ""
+ },
+ {
+  "id": "0x8369B7",
+  "clase": "tabla",
+  "en": "METEOR FALLS",
+  "es": ""
+ },
+ {
+  "id": "0x8369C4",
+  "clase": "tabla",
+  "en": "MT. PYRE",
+  "es": ""
+ },
+ {
+  "id": "0x8369CD",
+  "clase": "tabla",
+  "en": "{AQUA} HIDEOUT",
+  "es": ""
+ },
+ {
+  "id": "0x8369D8",
+  "clase": "tabla",
+  "en": "SHOAL CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x8369E3",
+  "clase": "tabla",
+  "en": "SEAFLOOR CAVERN",
+  "es": ""
+ },
+ {
+  "id": "0x8369F3",
+  "clase": "tabla",
+  "en": "RAINBOW ROAD",
+  "es": ""
+ },
+ {
+  "id": "0x836A00",
+  "clase": "tabla",
+  "en": "MIRAGE ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836A0E",
+  "clase": "tabla",
+  "en": "CAVE OF ORIGIN",
+  "es": ""
+ },
+ {
+  "id": "0x836A1D",
+  "clase": "tabla",
+  "en": "SOUTHERN ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836A2D",
+  "clase": "tabla",
+  "en": "FIERY PATH",
+  "es": ""
+ },
+ {
+  "id": "0x836A38",
+  "clase": "tabla",
+  "en": "JAGGED PASS",
+  "es": ""
+ },
+ {
+  "id": "0x836A44",
+  "clase": "tabla",
+  "en": "TOAD TOWN SEWER",
+  "es": ""
+ },
+ {
+  "id": "0x836A54",
+  "clase": "tabla",
+  "en": "SCORCHED SLAB",
+  "es": ""
+ },
+ {
+  "id": "0x836A62",
+  "clase": "tabla",
+  "en": "ISLAND CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x836A6E",
+  "clase": "tabla",
+  "en": "WORLD 6-1",
+  "es": ""
+ },
+ {
+  "id": "0x836A78",
+  "clase": "tabla",
+  "en": "ANCIENT TOMB",
+  "es": ""
+ },
+ {
+  "id": "0x836A85",
+  "clase": "tabla",
+  "en": "INSIDE OF TRUCK",
+  "es": ""
+ },
+ {
+  "id": "0x836A95",
+  "clase": "tabla",
+  "en": "SKY PILLAR",
+  "es": ""
+ },
+ {
+  "id": "0x836AA0",
+  "clase": "tabla",
+  "en": "SECRET BASE",
+  "es": ""
+ },
+ {
+  "id": "0x836AAD",
+  "clase": "tabla",
+  "en": "MARIO’s PAD",
+  "es": ""
+ },
+ {
+  "id": "0x836AB9",
+  "clase": "tabla",
+  "en": "VIRIDIAN CITY",
+  "es": ""
+ },
+ {
+  "id": "0x836AC7",
+  "clase": "tabla",
+  "en": "PEWTER CITY",
+  "es": ""
+ },
+ {
+  "id": "0x836AD3",
+  "clase": "tabla",
+  "en": "CERULEAN CITY",
+  "es": ""
+ },
+ {
+  "id": "0x836AE1",
+  "clase": "tabla",
+  "en": "ASHLEY’S HOUSE",
+  "es": ""
+ },
+ {
+  "id": "0x836AF0",
+  "clase": "tabla",
+  "en": "VERMILION CITY",
+  "es": ""
+ },
+ {
+  "id": "0x836AFF",
+  "clase": "tabla",
+  "en": "DIAMOND CITY",
+  "es": ""
+ },
+ {
+  "id": "0x836B0C",
+  "clase": "tabla",
+  "en": "RAINBOW ROAD PEAK",
+  "es": ""
+ },
+ {
+  "id": "0x836B1E",
+  "clase": "tabla",
+  "en": "CINNABAR ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836B2E",
+  "clase": "tabla",
+  "en": "INDIGO PLATEAU",
+  "es": ""
+ },
+ {
+  "id": "0x836B3D",
+  "clase": "tabla",
+  "en": "SAFFRON CITY",
+  "es": ""
+ },
+ {
+  "id": "0x836B4A",
+  "clase": "tabla",
+  "en": "ROUTE 4",
+  "es": ""
+ },
+ {
+  "id": "0x836B52",
+  "clase": "tabla",
+  "en": "ROUTE 10",
+  "es": ""
+ },
+ {
+  "id": "0x836B5B",
+  "clase": "tabla",
+  "en": "WORLD 1-1",
+  "es": ""
+ },
+ {
+  "id": "0x836B65",
+  "clase": "tabla",
+  "en": "WORLD 6-2",
+  "es": ""
+ },
+ {
+  "id": "0x836B6F",
+  "clase": "tabla",
+  "en": "WORLD 3-1",
+  "es": ""
+ },
+ {
+  "id": "0x836B79",
+  "clase": "tabla",
+  "en": "WORLD 4-1",
+  "es": ""
+ },
+ {
+  "id": "0x836B83",
+  "clase": "tabla",
+  "en": "WORLD 5-1",
+  "es": ""
+ },
+ {
+  "id": "0x836B8D",
+  "clase": "tabla",
+  "en": "ROUTE 6",
+  "es": ""
+ },
+ {
+  "id": "0x836B95",
+  "clase": "tabla",
+  "en": "WORLD 7-1",
+  "es": ""
+ },
+ {
+  "id": "0x836B9F",
+  "clase": "tabla",
+  "en": "ROUTE 8",
+  "es": ""
+ },
+ {
+  "id": "0x836BA7",
+  "clase": "tabla",
+  "en": "ROUTE 9",
+  "es": ""
+ },
+ {
+  "id": "0x836BAF",
+  "clase": "tabla",
+  "en": "ROUTE 11",
+  "es": ""
+ },
+ {
+  "id": "0x836BB8",
+  "clase": "tabla",
+  "en": "ROUTE 12",
+  "es": ""
+ },
+ {
+  "id": "0x836BC1",
+  "clase": "tabla",
+  "en": "ROUTE 13",
+  "es": ""
+ },
+ {
+  "id": "0x836BCA",
+  "clase": "tabla",
+  "en": "WORLD 4-2",
+  "es": ""
+ },
+ {
+  "id": "0x836BD4",
+  "clase": "tabla",
+  "en": "ROUTE 15",
+  "es": ""
+ },
+ {
+  "id": "0x836BDD",
+  "clase": "tabla",
+  "en": "ROUTE 16",
+  "es": ""
+ },
+ {
+  "id": "0x836BE6",
+  "clase": "tabla",
+  "en": "SHINY GALAXY",
+  "es": ""
+ },
+ {
+  "id": "0x836BF3",
+  "clase": "tabla",
+  "en": "ROUTE 18",
+  "es": ""
+ },
+ {
+  "id": "0x836BFC",
+  "clase": "tabla",
+  "en": "ROUTE 19",
+  "es": ""
+ },
+ {
+  "id": "0x836C05",
+  "clase": "tabla",
+  "en": "ROUTE 20",
+  "es": ""
+ },
+ {
+  "id": "0x836C0E",
+  "clase": "tabla",
+  "en": "WORLD 2-1",
+  "es": ""
+ },
+ {
+  "id": "0x836C18",
+  "clase": "tabla",
+  "en": "WORLD 2-2",
+  "es": ""
+ },
+ {
+  "id": "0x836C22",
+  "clase": "tabla",
+  "en": "ROUTE 23",
+  "es": ""
+ },
+ {
+  "id": "0x836C2B",
+  "clase": "tabla",
+  "en": "ROUTE 24",
+  "es": ""
+ },
+ {
+  "id": "0x836C34",
+  "clase": "tabla",
+  "en": "ROUTE 25",
+  "es": ""
+ },
+ {
+  "id": "0x836C3D",
+  "clase": "tabla",
+  "en": "VIRIDIAN FOREST",
+  "es": ""
+ },
+ {
+  "id": "0x836C4D",
+  "clase": "tabla",
+  "en": "W. 1 UNDERGROUND",
+  "es": ""
+ },
+ {
+  "id": "0x836C5E",
+  "clase": "tabla",
+  "en": "S.S. ANNE",
+  "es": ""
+ },
+ {
+  "id": "0x836C68",
+  "clase": "tabla",
+  "en": "UNDERGROUND PATH",
+  "es": ""
+ },
+ {
+  "id": "0x836C79",
+  "clase": "tabla",
+  "en": "DIGLETT’S CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x836C88",
+  "clase": "tabla",
+  "en": "VICTORY ROAD",
+  "es": ""
+ },
+ {
+  "id": "0x836C95",
+  "clase": "tabla",
+  "en": "NEW DONK SEWERS",
+  "es": ""
+ },
+ {
+  "id": "0x836CA5",
+  "clase": "tabla",
+  "en": "SILPH CO.",
+  "es": ""
+ },
+ {
+  "id": "0x836CAF",
+  "clase": "tabla",
+  "en": "BANANA TEMPLE",
+  "es": ""
+ },
+ {
+  "id": "0x836CBD",
+  "clase": "tabla",
+  "en": "POKéMON LEAGUE",
+  "es": ""
+ },
+ {
+  "id": "0x836CCC",
+  "clase": "tabla",
+  "en": "GLITTERING CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x836CDC",
+  "clase": "tabla",
+  "en": "SEAFOAM ISLANDS",
+  "es": ""
+ },
+ {
+  "id": "0x836CEC",
+  "clase": "tabla",
+  "en": "POKéMON TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x836CFA",
+  "clase": "tabla",
+  "en": "GREEN HILL ZONE",
+  "es": ""
+ },
+ {
+  "id": "0x836D0A",
+  "clase": "tabla",
+  "en": "POWER PLANT",
+  "es": ""
+ },
+ {
+  "id": "0x836D16",
+  "clase": "tabla",
+  "en": "ONE ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836D21",
+  "clase": "tabla",
+  "en": "TWO ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836D2C",
+  "clase": "tabla",
+  "en": "THREE ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836D39",
+  "clase": "tabla",
+  "en": "FOUR ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836D45",
+  "clase": "tabla",
+  "en": "FIVE ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836D51",
+  "clase": "tabla",
+  "en": "SEVEN ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836D5E",
+  "clase": "tabla",
+  "en": "SIX ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836D69",
+  "clase": "tabla",
+  "en": "KINDLE ROAD",
+  "es": ""
+ },
+ {
+  "id": "0x836D75",
+  "clase": "tabla",
+  "en": "TREASURE BEACH",
+  "es": ""
+ },
+ {
+  "id": "0x836D84",
+  "clase": "tabla",
+  "en": "CAPE BRINK",
+  "es": ""
+ },
+ {
+  "id": "0x836D8F",
+  "clase": "tabla",
+  "en": "BOND BRIDGE",
+  "es": ""
+ },
+ {
+  "id": "0x836D9B",
+  "clase": "tabla",
+  "en": "THREE ISLE PORT",
+  "es": ""
+ },
+ {
+  "id": "0x836DAB",
+  "clase": "tabla",
+  "en": "SEVII ISLE 6",
+  "es": ""
+ },
+ {
+  "id": "0x836DB8",
+  "clase": "tabla",
+  "en": "SEVII ISLE 7",
+  "es": ""
+ },
+ {
+  "id": "0x836DC5",
+  "clase": "tabla",
+  "en": "SEVII ISLE 8",
+  "es": ""
+ },
+ {
+  "id": "0x836DD2",
+  "clase": "tabla",
+  "en": "SEVII ISLE 9",
+  "es": ""
+ },
+ {
+  "id": "0x836DDF",
+  "clase": "tabla",
+  "en": "RESORT GORGEOUS",
+  "es": ""
+ },
+ {
+  "id": "0x836DEF",
+  "clase": "tabla",
+  "en": "WATER LABYRINTH",
+  "es": ""
+ },
+ {
+  "id": "0x836DFF",
+  "clase": "tabla",
+  "en": "FIVE ISLE MEADOW",
+  "es": ""
+ },
+ {
+  "id": "0x836E10",
+  "clase": "tabla",
+  "en": "MEMORIAL PILLAR",
+  "es": ""
+ },
+ {
+  "id": "0x836E20",
+  "clase": "tabla",
+  "en": "OUTCAST ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836E2F",
+  "clase": "tabla",
+  "en": "GREEN PATH",
+  "es": ""
+ },
+ {
+  "id": "0x836E3A",
+  "clase": "tabla",
+  "en": "WATER PATH",
+  "es": ""
+ },
+ {
+  "id": "0x836E45",
+  "clase": "tabla",
+  "en": "RUIN VALLEY",
+  "es": ""
+ },
+ {
+  "id": "0x836E51",
+  "clase": "tabla",
+  "en": "GLITZ PIT",
+  "es": ""
+ },
+ {
+  "id": "0x836E5B",
+  "clase": "tabla",
+  "en": "CANYON ENTRANCE",
+  "es": ""
+ },
+ {
+  "id": "0x836E6B",
+  "clase": "tabla",
+  "en": "SEVAULT CANYON",
+  "es": ""
+ },
+ {
+  "id": "0x836E7A",
+  "clase": "tabla",
+  "en": "TANOBY RUINS",
+  "es": ""
+ },
+ {
+  "id": "0x836E87",
+  "clase": "tabla",
+  "en": "SEVII ISLE 22",
+  "es": ""
+ },
+ {
+  "id": "0x836E95",
+  "clase": "tabla",
+  "en": "SEVII ISLE 23",
+  "es": ""
+ },
+ {
+  "id": "0x836EA3",
+  "clase": "tabla",
+  "en": "SEVII ISLE 24",
+  "es": ""
+ },
+ {
+  "id": "0x836EB1",
+  "clase": "tabla",
+  "en": "NAVEL ROCK",
+  "es": ""
+ },
+ {
+  "id": "0x836EBC",
+  "clase": "tabla",
+  "en": "MT. EMBER",
+  "es": ""
+ },
+ {
+  "id": "0x836EC6",
+  "clase": "tabla",
+  "en": "BERRY FOREST",
+  "es": ""
+ },
+ {
+  "id": "0x836ED3",
+  "clase": "tabla",
+  "en": "ICEFALL CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x836EE0",
+  "clase": "tabla",
+  "en": "ROCKET WAREHOUSE",
+  "es": ""
+ },
+ {
+  "id": "0x836EF1",
+  "clase": "tabla",
+  "en": "TRAINER TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x836EFF",
+  "clase": "tabla",
+  "en": "DOTTED HOLE",
+  "es": ""
+ },
+ {
+  "id": "0x836F0B",
+  "clase": "tabla",
+  "en": "LOST CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x836F15",
+  "clase": "tabla",
+  "en": "PATTERN BUSH",
+  "es": ""
+ },
+ {
+  "id": "0x836F22",
+  "clase": "tabla",
+  "en": "NIGHTMARE",
+  "es": ""
+ },
+ {
+  "id": "0x836F2C",
+  "clase": "tabla",
+  "en": "TANOBY CHAMBERS",
+  "es": ""
+ },
+ {
+  "id": "0x836F3C",
+  "clase": "tabla",
+  "en": "THREE ISLE PATH",
+  "es": ""
+ },
+ {
+  "id": "0x836F4C",
+  "clase": "tabla",
+  "en": "TANOBY KEY",
+  "es": ""
+ },
+ {
+  "id": "0x836F57",
+  "clase": "tabla",
+  "en": "BIRTH ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x836F64",
+  "clase": "tabla",
+  "en": "MONEAN CHAMBER",
+  "es": ""
+ },
+ {
+  "id": "0x836F73",
+  "clase": "tabla",
+  "en": "LIPTOO CHAMBER",
+  "es": ""
+ },
+ {
+  "id": "0x836F82",
+  "clase": "tabla",
+  "en": "WEEPTH CHAMBER",
+  "es": ""
+ },
+ {
+  "id": "0x836F91",
+  "clase": "tabla",
+  "en": "DILFORD CHAMBER",
+  "es": ""
+ },
+ {
+  "id": "0x836FA1",
+  "clase": "tabla",
+  "en": "SCUFIB CHAMBER",
+  "es": ""
+ },
+ {
+  "id": "0x836FB0",
+  "clase": "tabla",
+  "en": "RIXY CHAMBER",
+  "es": ""
+ },
+ {
+  "id": "0x836FBD",
+  "clase": "tabla",
+  "en": "VIAPOIS CHAMBER",
+  "es": ""
+ },
+ {
+  "id": "0x836FCD",
+  "clase": "tabla",
+  "en": "EMBER SPA",
+  "es": ""
+ },
+ {
+  "id": "0x836FD7",
+  "clase": "tabla",
+  "en": "SPECIAL AREA",
+  "es": ""
+ },
+ {
+  "id": "0x836FE4",
+  "clase": "tabla",
+  "en": "AQUA HIDEOUT",
+  "es": ""
+ },
+ {
+  "id": "0x836FF1",
+  "clase": "tabla",
+  "en": "TOSTARENA APEX",
+  "es": ""
+ },
+ {
+  "id": "0x837000",
+  "clase": "tabla",
+  "en": "FARAWAY ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x83700F",
+  "clase": "tabla",
+  "en": "ARTISAN CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x83701C",
+  "clase": "tabla",
+  "en": "MARINE CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x837028",
+  "clase": "tabla",
+  "en": "TERRA CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x837033",
+  "clase": "tabla",
+  "en": "TOSTARENA TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x837043",
+  "clase": "tabla",
+  "en": "ALTERING CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x837051",
+  "clase": "tabla",
+  "en": "TRAINER HILL",
+  "es": ""
+ },
+ {
+  "id": "0x83A4B8",
+  "clase": "tabla",
+  "en": "A small desk built in\\nthe shape of a POKé\\nBALL.",
+  "es": ""
+ },
+ {
+  "id": "0x83A4E8",
+  "clase": "tabla",
+  "en": "A large desk made\\nof steel. Put some\\ndecorations on it.",
+  "es": ""
+ },
+ {
+  "id": "0x83A520",
+  "clase": "tabla",
+  "en": "A large desk made\\nof wood. Put some\\ndecorations on it.",
+  "es": ""
+ },
+ {
+  "id": "0x83A557",
+  "clase": "tabla",
+  "en": "A large desk made\\nof leaves. Put some\\ndecorations on it.",
+  "es": ""
+ },
+ {
+  "id": "0x83A590",
+  "clase": "tabla",
+  "en": "A huge desk made\\nof glass. Holds lots\\nof decorations.",
+  "es": ""
+ },
+ {
+  "id": "0x83A5C6",
+  "clase": "tabla",
+  "en": "A huge desk made\\nof brick. Holds lots\\nof decorations.",
+  "es": ""
+ },
+ {
+  "id": "0x83A5FC",
+  "clase": "tabla",
+  "en": "A huge desk made\\nof logs. Put lots of\\ndecorations on it.",
+  "es": ""
+ },
+ {
+  "id": "0x83A635",
+  "clase": "tabla",
+  "en": "A huge desk made\\nof rocks. Holds\\nmany decorations.",
+  "es": ""
+ },
+ {
+  "id": "0x83A668",
+  "clase": "tabla",
+  "en": "A small chair made\\nfor one.",
+  "es": ""
+ },
+ {
+  "id": "0x83A684",
+  "clase": "tabla",
+  "en": "A small chair built\\nin the shape of a\\nPOKé BALL.",
+  "es": ""
+ },
+ {
+  "id": "0x83A6B5",
+  "clase": "tabla",
+  "en": "A small chair made\\nof steel.",
+  "es": ""
+ },
+ {
+  "id": "0x83A6D2",
+  "clase": "tabla",
+  "en": "A small chair made\\nof glass.",
+  "es": ""
+ },
+ {
+  "id": "0x83A6EF",
+  "clase": "tabla",
+  "en": "A small chair made\\nof leaves.",
+  "es": ""
+ },
+ {
+  "id": "0x83A70D",
+  "clase": "tabla",
+  "en": "A small chair made\\nof wood.",
+  "es": ""
+ },
+ {
+  "id": "0x83A729",
+  "clase": "tabla",
+  "en": "A small chair made\\nof brick.",
+  "es": ""
+ },
+ {
+  "id": "0x83A746",
+  "clase": "tabla",
+  "en": "A small chair made\\nof logs.",
+  "es": ""
+ },
+ {
+  "id": "0x83A762",
+  "clase": "tabla",
+  "en": "A small chair made\\nof rock.",
+  "es": ""
+ },
+ {
+  "id": "0x83A77E",
+  "clase": "tabla",
+  "en": "A vivid red potted\\nplant.",
+  "es": ""
+ },
+ {
+  "id": "0x83A798",
+  "clase": "tabla",
+  "en": "A flowering tropical\\nplant in a pot.",
+  "es": ""
+ },
+ {
+  "id": "0x83A7BD",
+  "clase": "tabla",
+  "en": "A pot of cute\\nflowers.",
+  "es": ""
+ },
+ {
+  "id": "0x83A7D4",
+  "clase": "tabla",
+  "en": "A large pot with\\nmany colorful\\nflowers.",
+  "es": ""
+ },
+ {
+  "id": "0x83A7FC",
+  "clase": "tabla",
+  "en": "A large, umbrella-\\nshaped plant in a\\nbig pot.",
+  "es": ""
+ },
+ {
+  "id": "0x83A82A",
+  "clase": "tabla",
+  "en": "A large, impressive\\nplant in a big pot.",
+  "es": ""
+ },
+ {
+  "id": "0x83A852",
+  "clase": "tabla",
+  "en": "A red-colored brick.\\nDecorations can be\\nplaced on top.",
+  "es": ""
+ },
+ {
+  "id": "0x83A889",
+  "clase": "tabla",
+  "en": "A yellow-colored\\nbrick. Put some\\ndecorations on top.",
+  "es": ""
+ },
+ {
+  "id": "0x83A8BE",
+  "clase": "tabla",
+  "en": "A blue-colored\\nbrick. Put some\\ndecorations on top.",
+  "es": ""
+ },
+ {
+  "id": "0x83A8F1",
+  "clase": "tabla",
+  "en": "A red balloon filled\\nwith water. Bursts\\nif stepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83A928",
+  "clase": "tabla",
+  "en": "A blue balloon filled\\nwith water. Bursts\\nif stepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83A960",
+  "clase": "tabla",
+  "en": "A yellow balloon\\nfilled with water.\\nPops if stepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83A998",
+  "clase": "tabla",
+  "en": "A large red tent.\\nYou can hide inside\\nit.",
+  "es": ""
+ },
+ {
+  "id": "0x83A9C2",
+  "clase": "tabla",
+  "en": "A large blue tent.\\nYou can hide inside\\nit.",
+  "es": ""
+ },
+ {
+  "id": "0x83A9ED",
+  "clase": "tabla",
+  "en": "Place over a hole to\\ncross to the other\\nside.",
+  "es": ""
+ },
+ {
+  "id": "0x83AA1B",
+  "clase": "tabla",
+  "en": "Use to slide down\\nfrom the platform.",
+  "es": ""
+ },
+ {
+  "id": "0x83AA40",
+  "clase": "tabla",
+  "en": "A small fence that\\nblocks passage.",
+  "es": ""
+ },
+ {
+  "id": "0x83AA63",
+  "clase": "tabla",
+  "en": "A small fence that\\nblocks passage.",
+  "es": ""
+ },
+ {
+  "id": "0x83AA86",
+  "clase": "tabla",
+  "en": "An old large tire.\\nDecorations can be\\nplaced on top.",
+  "es": ""
+ },
+ {
+  "id": "0x83AABB",
+  "clase": "tabla",
+  "en": "A large pedestal\\nwith steps.",
+  "es": ""
+ },
+ {
+  "id": "0x83AAD8",
+  "clase": "tabla",
+  "en": "A large ball of mud.\\nCrumbles if stepped\\non.",
+  "es": ""
+ },
+ {
+  "id": "0x83AB05",
+  "clase": "tabla",
+  "en": "A weird door that\\npeople can walk\\nright through.",
+  "es": ""
+ },
+ {
+  "id": "0x83AB36",
+  "clase": "tabla",
+  "en": "An ornament made\\nof sand. Crumbles if\\ntouched.",
+  "es": ""
+ },
+ {
+  "id": "0x83AB65",
+  "clase": "tabla",
+  "en": "Awarded for 50\\nstraight wins at\\nthe BATTLE TOWER.",
+  "es": ""
+ },
+ {
+  "id": "0x83AB97",
+  "clase": "tabla",
+  "en": "Awarded for 100\\nstraight wins at\\nthe BATTLE TOWER.",
+  "es": ""
+ },
+ {
+  "id": "0x83ABCA",
+  "clase": "tabla",
+  "en": "A glass replica of\\na famous sculpture\\nat the ART MUSEUM.",
+  "es": ""
+ },
+ {
+  "id": "0x83AC03",
+  "clase": "tabla",
+  "en": "A small, gray-\\ncolored toy TV.",
+  "es": ""
+ },
+ {
+  "id": "0x83AC22",
+  "clase": "tabla",
+  "en": "A toy TV modeled\\nin the image of a\\nSEEDOT.",
+  "es": ""
+ },
+ {
+  "id": "0x83AC4D",
+  "clase": "tabla",
+  "en": "A toy TV modeled\\nin the image of a\\nSKITTY.",
+  "es": ""
+ },
+ {
+  "id": "0x83AC78",
+  "clase": "tabla",
+  "en": "An odd mat that\\nglitters if stepped\\non.",
+  "es": ""
+ },
+ {
+  "id": "0x83ACA0",
+  "clase": "tabla",
+  "en": "A trick mat that\\njumps when it is\\nstepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83ACCE",
+  "clase": "tabla",
+  "en": "A trick mat that\\nspins around when\\nstepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83ACFD",
+  "clase": "tabla",
+  "en": "A mat that plays\\na low C note when\\nstepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83AD2C",
+  "clase": "tabla",
+  "en": "A mat that plays\\na D note when\\nstepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83AD57",
+  "clase": "tabla",
+  "en": "A mat that plays\\nan E note when\\nstepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83AD83",
+  "clase": "tabla",
+  "en": "A mat that plays\\nan F note when\\nstepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83ADAF",
+  "clase": "tabla",
+  "en": "A mat that plays\\na G note when\\nstepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83ADDA",
+  "clase": "tabla",
+  "en": "A mat that plays\\nan A note when\\nstepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83AE06",
+  "clase": "tabla",
+  "en": "A mat that plays\\na B note when\\nstepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83AE31",
+  "clase": "tabla",
+  "en": "A mat that plays\\na high C note when\\nstepped on.",
+  "es": ""
+ },
+ {
+  "id": "0x83AE61",
+  "clase": "tabla",
+  "en": "A mat designed with\\na SURF image.\\nPut items on top.",
+  "es": ""
+ },
+ {
+  "id": "0x83AE95",
+  "clase": "tabla",
+  "en": "A mat designed with\\na THUNDER image.\\nPut items on top.",
+  "es": ""
+ },
+ {
+  "id": "0x83AECC",
+  "clase": "tabla",
+  "en": "A mat designed with\\na FIRE BLAST image.\\nPut items on top.",
+  "es": ""
+ },
+ {
+  "id": "0x83AF06",
+  "clase": "tabla",
+  "en": "A mat with a POWDER\\nSNOW image design.\\nPut items on top.",
+  "es": ""
+ },
+ {
+  "id": "0x83AF3F",
+  "clase": "tabla",
+  "en": "A mat designed with\\nan ATTRACT image.\\nPut items on top.",
+  "es": ""
+ },
+ {
+  "id": "0x83AF77",
+  "clase": "tabla",
+  "en": "A mat designed with\\na FISSURE image.\\nPut items on top.",
+  "es": ""
+ },
+ {
+  "id": "0x83AFAE",
+  "clase": "tabla",
+  "en": "A mat designed with\\na SPIKES image.\\nPut items on top.",
+  "es": ""
+ },
+ {
+  "id": "0x83AFE4",
+  "clase": "tabla",
+  "en": "A small poster\\nprinted with POKé\\nBALLS.",
+  "es": ""
+ },
+ {
+  "id": "0x83B00C",
+  "clase": "tabla",
+  "en": "A small poster with\\na TREECKO print.",
+  "es": ""
+ },
+ {
+  "id": "0x83B031",
+  "clase": "tabla",
+  "en": "A small poster with\\na TORCHIC print.",
+  "es": ""
+ },
+ {
+  "id": "0x83B056",
+  "clase": "tabla",
+  "en": "A small poster with\\na MUDKIP print.",
+  "es": ""
+ },
+ {
+  "id": "0x83B07A",
+  "clase": "tabla",
+  "en": "A small poster with\\nan AZURILL print.",
+  "es": ""
+ },
+ {
+  "id": "0x83B0A0",
+  "clase": "tabla",
+  "en": "A large poster with\\na PIKACHU and\\nPICHU print.",
+  "es": ""
+ },
+ {
+  "id": "0x83B0CF",
+  "clase": "tabla",
+  "en": "A large poster with\\na SEVIPER print.",
+  "es": ""
+ },
+ {
+  "id": "0x83B0F4",
+  "clase": "tabla",
+  "en": "A large poster with\\na RELICANTH print.",
+  "es": ""
+ },
+ {
+  "id": "0x83B11B",
+  "clase": "tabla",
+  "en": "A large poster with\\na WINGULL print.",
+  "es": ""
+ },
+ {
+  "id": "0x83B140",
+  "clase": "tabla",
+  "en": "A large poster with\\na SMOOCHUM print.",
+  "es": ""
+ },
+ {
+  "id": "0x83B166",
+  "clase": "tabla",
+  "en": "A PICHU doll.\\nPlace it on a mat\\nor a desk.",
+  "es": ""
+ },
+ {
+  "id": "0x83B191",
+  "clase": "tabla",
+  "en": "A PIKACHU doll.\\nPlace it on a mat\\nor a desk.",
+  "es": ""
+ },
+ {
+  "id": "0x83B1BE",
+  "clase": "tabla",
+  "en": "A MARILL doll.\\nPlace it on a mat\\nor a desk.",
+  "es": ""
+ },
+ {
+  "id": "0x83B1EA",
+  "clase": "tabla",
+  "en": "A TOGEPI doll.\\nPlace it on a mat\\nor a desk.",
+  "es": ""
+ },
+ {
+  "id": "0x83B216",
+  "clase": "tabla",
+  "en": "A CYNDAQUIL doll.\\nPlace it on a mat\\nor a desk.",
+  "es": ""
+ }
+]

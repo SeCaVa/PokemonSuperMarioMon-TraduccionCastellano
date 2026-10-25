@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x86159C",
+  "clase": "combate",
+  "en": "{PH_0F} can’t use\\n{PH_14} after the Taunt!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x8615BE",
+  "clase": "combate",
+  "en": "{PH_0F} can’t use the\\nsealed {PH_14}!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x8615DB",
+  "clase": "combate",
+  "en": "{PH_0F} can’t use\\n{PH_14} due to Throat Chop!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x861600",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nmade it rain!",
+  "es": ""
+ },
+ {
+  "id": "0x861616",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nraised its SPEED!",
+  "es": ""
+ },
+ {
+  "id": "0x861630",
+  "clase": "combate",
+  "en": "{PH_10} was protected\\nby {PH_19}!",
+  "es": ""
+ },
+ {
+  "id": "0x861648",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nprevents {PH_0F}\\lfrom using {PH_14}!",
+  "es": ""
+ },
+ {
+  "id": "0x86166B",
+  "clase": "combate",
+  "en": "{PH_10} restored HP\\nusing its {PH_19}!",
+  "es": ""
+ },
+ {
+  "id": "0x861688",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nmade {PH_14} useless!",
+  "es": ""
+ },
+ {
+  "id": "0x8616A1",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nmade it the {PH_00} type!",
+  "es": ""
+ },
+ {
+  "id": "0x8616BE",
+  "clase": "combate",
+  "en": "{PH_11}’s {PH_19}\\nprevents paralysis!",
+  "es": ""
+ },
+ {
+  "id": "0x8616DA",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nprevents romance!",
+  "es": ""
+ },
+ {
+  "id": "0x8616F4",
+  "clase": "combate",
+  "en": "{PH_11}’s {PH_19}\\nprevents poisoning!",
+  "es": ""
+ },
+ {
+  "id": "0x861710",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nprevents confusion!",
+  "es": ""
+ },
+ {
+  "id": "0x86172C",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nraised its FIRE power!",
+  "es": ""
+ },
+ {
+  "id": "0x86174B",
+  "clase": "combate",
+  "en": "{PH_10} anchors\\nitself with {PH_19}!",
+  "es": ""
+ },
+ {
+  "id": "0x861766",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\ncuts {PH_10}’s attack!",
+  "es": ""
+ },
+ {
+  "id": "0x861780",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nprevents stat loss!",
+  "es": ""
+ },
+ {
+  "id": "0x86179C",
+  "clase": "combate",
+  "en": "{PH_0F} was hurt by\\n{PH_10}’s {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x8617B4",
+  "clase": "combate",
+  "en": "{PH_13} TRACED\\n{PH_00}’s {PLAYER}!",
+  "es": ""
+ },
+ {
+  "id": "0x8617C7",
+  "clase": "combate",
+  "en": "{PH_11}’s {PH_1B}\\nprevents burns!",
+  "es": ""
+ },
+ {
+  "id": "0x8617DF",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nblocks {PH_14}!",
+  "es": ""
+ },
+ {
+  "id": "0x8617F2",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nblocks {PH_14}!",
+  "es": ""
+ },
+ {
+  "id": "0x861805",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_18}\\nrestored its HP a little!",
+  "es": ""
+ },
+ {
+  "id": "0x861827",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nwhipped up a sandstorm!",
+  "es": ""
+ },
+ {
+  "id": "0x861847",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nintensified the sun’s rays!",
+  "es": ""
+ },
+ {
+  "id": "0x86186B",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nprevents {PH_00} loss!",
+  "es": ""
+ },
+ {
+  "id": "0x861885",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\ninfatuated {PH_0F}!",
+  "es": ""
+ },
+ {
+  "id": "0x86189C",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nmade {PH_14} ineffective!",
+  "es": ""
+ },
+ {
+  "id": "0x8618B9",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\ncured its {PH_00} problem!",
+  "es": ""
+ },
+ {
+  "id": "0x8618D7",
+  "clase": "tabla",
+  "en": "It sucked up the\\nLIQUID OOZE!",
+  "es": ""
+ },
+ {
+  "id": "0x8618F5",
+  "clase": "combate",
+  "en": "{PH_13} transformed!",
+  "es": ""
+ },
+ {
+  "id": "0x861905",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\ntook the attack!",
+  "es": ""
+ },
+ {
+  "id": "0x86191E",
+  "clase": "combate",
+  "en": "{PH_00}’s {PH_17}\\nprevents switching!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x86193B",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nprevented {PH_13}’s\\l{PH_00} from working!",
+  "es": ""
+ },
+ {
+  "id": "0x861963",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nmade it ineffective!",
+  "es": ""
+ },
+ {
+  "id": "0x861980",
+  "clase": "combate",
+  "en": "{PH_11}’s {PH_1B}\\nprevents flinching!",
+  "es": ""
+ },
+ {
+  "id": "0x86199C",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_18}\\nprevents {PH_10}’s\\l{PH_19} from working!",
+  "es": ""
+ },
+ {
+  "id": "0x8619C3",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nprevents {PH_10}’s\\l{PH_19} from working!",
+  "es": ""
+ },
+ {
+  "id": "0x8619EA",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\ncured its {PH_00} problem!",
+  "es": ""
+ },
+ {
+  "id": "0x861A08",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nhad no effect on {PH_11}!",
+  "es": ""
+ },
+ {
+  "id": "0x861A25",
+  "clase": "tabla",
+  "en": "sharply ",
+  "es": ""
+ },
+ {
+  "id": "0x861A2E",
+  "clase": "tabla",
+  "en": "rose!",
+  "es": ""
+ },
+ {
+  "id": "0x861A34",
+  "clase": "tabla",
+  "en": "harshly ",
+  "es": ""
+ },
+ {
+  "id": "0x861A3D",
+  "clase": "tabla",
+  "en": "fell!",
+  "es": ""
+ },
+ {
+  "id": "0x861A59",
+  "clase": "combate",
+  "en": "Using {PH_16}, the {PH_00}\\nof {PH_13} {PLAYER}",
+  "es": ""
+ },
+ {
+  "id": "0x861A89",
+  "clase": "combate",
+  "en": "{PH_0F}’s stats won’t\\ngo any higher!",
+  "es": ""
+ },
+ {
+  "id": "0x861AA9",
+  "clase": "combate",
+  "en": "{PH_10}’s stats won’t\\ngo any lower!",
+  "es": ""
+ },
+ {
+  "id": "0x861AC8",
+  "clase": "suelto",
+  "en": "A critical hit!",
+  "es": ""
+ },
+ {
+  "id": "0x861AD8",
+  "clase": "suelto",
+  "en": "It’s a one-hit KO!",
+  "es": ""
+ },
+ {
+  "id": "0x861B17",
+  "clase": "dialogo",
+  "en": "And…\\p",
+  "es": ""
+ },
+ {
+  "id": "0x861B1D",
+  "clase": "dialogo",
+  "en": "HM moves can’t be\\nforgotten now.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x861B3F",
+  "clase": "tabla",
+  "en": "It’s not very effective…",
+  "es": ""
+ },
+ {
+  "id": "0x861B58",
+  "clase": "tabla",
+  "en": "It’s super effective!",
+  "es": ""
+ },
+ {
+  "id": "0x861B6E",
+  "clase": "dialogo",
+  "en": "{PLAY_SE 11 00}Got away safely!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x861B84",
+  "clase": "combate",
+  "en": "{PLAY_SE 11 00}{PH_0F} fled\\nusing its {PH_16}!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x861B9F",
+  "clase": "combate",
+  "en": "{PLAY_SE 11 00}{PH_0F} fled\\nusing {PH_18}!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x861BB6",
+  "clase": "tabla",
+  "en": "{PLAY_SE 11 00}Wild {PH_00} fled!",
+  "es": ""
+ },
+ {
+  "id": "0x861BC8",
+  "clase": "combate",
+  "en": "Player defeated\\n{PH_20}!",
+  "es": ""
+ },
+ {
+  "id": "0x861BDC",
+  "clase": "combate",
+  "en": "Player beat {PH_20}\\nand {PH_21}!",
+  "es": ""
+ },
+ {
+  "id": "0x861BF3",
+  "clase": "combate",
+  "en": "Player lost against\\n{PH_20}!",
+  "es": ""
+ },
+ {
+  "id": "0x861C0B",
+  "clase": "combate",
+  "en": "Player lost to {PH_20}\\nand {PH_21}!",
+  "es": ""
+ },
+ {
+  "id": "0x861C25",
+  "clase": "combate",
+  "en": "Player battled to a draw against\\n{PH_20}!",
+  "es": ""
+ },
+ {
+  "id": "0x861C4A",
+  "clase": "combate",
+  "en": "Player battled to a draw against\\n{PH_20} and {PH_21}!",
+  "es": ""
+ },
+ {
+  "id": "0x861C76",
+  "clase": "combate",
+  "en": "{PLAY_SE 11 00}{PH_20} fled!",
+  "es": ""
+ },
+ {
+  "id": "0x861C83",
+  "clase": "combate",
+  "en": "{PLAY_SE 11 00}{PH_20} and\\n{PH_21} fled!",
+  "es": ""
+ },
+ {
+  "id": "0x861C97",
+  "clase": "dialogo",
+  "en": "No! There’s no running\\nfrom a TRAINER battle!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x861CC6",
+  "clase": "dialogo",
+  "en": "Can’t escape!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x861CD5",
+  "clase": "dialogo",
+  "en": "PROF. BIRCH: Don’t leave me like this!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x861CFD",
+  "clase": "tabla",
+  "en": "But nothing happened!",
+  "es": ""
+ },
+ {
+  "id": "0x861D13",
+  "clase": "tabla",
+  "en": "But it failed!",
+  "es": ""
+ },
+ {
+  "id": "0x861D22",
+  "clase": "tabla",
+  "en": "It hurt itself in its\\nconfusion!",
+  "es": ""
+ },
+ {
+  "id": "0x861D43",
+  "clase": "tabla",
+  "en": "The Mirror Move failed!",
+  "es": ""
+ },
+ {
+  "id": "0x861D5B",
+  "clase": "tabla",
+  "en": "It started to rain!",
+  "es": ""
+ },
+ {
+  "id": "0x861D6F",
+  "clase": "tabla",
+  "en": "A downpour started!",
+  "es": ""
+ },
+ {
+  "id": "0x861D83",
+  "clase": "tabla",
+  "en": "Rain continues to fall.",
+  "es": ""
+ },
+ {
+  "id": "0x861D9B",
+  "clase": "tabla",
+  "en": "The downpour continues.",
+  "es": ""
+ },
+ {
+  "id": "0x861DB3",
+  "clase": "tabla",
+  "en": "The rain stopped.",
+  "es": ""
+ },
+ {
+  "id": "0x861DC5",
+  "clase": "tabla",
+  "en": "A sandstorm brewed!",
+  "es": ""
+ },
+ {
+  "id": "0x861DD9",
+  "clase": "tabla",
+  "en": "The sandstorm rages.",
+  "es": ""
+ },
+ {
+  "id": "0x861DEE",
+  "clase": "tabla",
+  "en": "The sandstorm subsided.",
+  "es": ""
+ },
+ {
+  "id": "0x861E06",
+  "clase": "tabla",
+  "en": "The sunlight got bright!",
+  "es": ""
+ },
+ {
+  "id": "0x861E1F",
+  "clase": "tabla",
+  "en": "The sunlight is strong.",
+  "es": ""
+ },
+ {
+  "id": "0x861E37",
+  "clase": "tabla",
+  "en": "The sunlight faded.",
+  "es": ""
+ },
+ {
+  "id": "0x861E4B",
+  "clase": "tabla",
+  "en": "It started to hail!",
+  "es": ""
+ },
+ {
+  "id": "0x861E5F",
+  "clase": "tabla",
+  "en": "Hail continues to fall.",
+  "es": ""
+ },
+ {
+  "id": "0x861E77",
+  "clase": "tabla",
+  "en": "The hail stopped.",
+  "es": ""
+ },
+ {
+  "id": "0x861E89",
+  "clase": "tabla",
+  "en": "It started to snow!",
+  "es": ""
+ },
+ {
+  "id": "0x861E9D",
+  "clase": "tabla",
+  "en": "Snow continues to fall.",
+  "es": ""
+ },
+ {
+  "id": "0x861EB5",
+  "clase": "tabla",
+  "en": "The snow stopped.",
+  "es": ""
+ },
+ {
+  "id": "0x861EC7",
+  "clase": "tabla",
+  "en": "But it failed to spit up\\na thing!",
+  "es": ""
+ },
+ {
+  "id": "0x861EE9",
+  "clase": "tabla",
+  "en": "But it failed to swallow\\na thing!",
+  "es": ""
+ },
+ {
+  "id": "0x861F0B",
+  "clase": "tabla",
+  "en": "The wind turned into a\\nHEAT WAVE!",
+  "es": ""
+ },
+ {
+  "id": "0x861F2D",
+  "clase": "tabla",
+  "en": "All stat changes were\\neliminated!",
+  "es": ""
+ },
+ {
+  "id": "0x861F4F",
+  "clase": "tabla",
+  "en": "Coins scattered everywhere!",
+  "es": ""
+ },
+ {
+  "id": "0x861F6B",
+  "clase": "tabla",
+  "en": "It was too weak to make\\na SUBSTITUTE!",
+  "es": ""
+ },
+ {
+  "id": "0x861F91",
+  "clase": "tabla",
+  "en": "The battlers shared\\ntheir pain!",
+  "es": ""
+ },
+ {
+  "id": "0x861FB1",
+  "clase": "tabla",
+  "en": "A bell chimed!",
+  "es": ""
+ },
+ {
+  "id": "0x861FC0",
+  "clase": "tabla",
+  "en": "All affected CAPTURES will\\nfaint in three turns!",
+  "es": ""
+ },
+ {
+  "id": "0x861FF1",
+  "clase": "dialogo",
+  "en": "There’s no PP left for\\nthis move!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x862014",
+  "clase": "tabla",
+  "en": "But there was no PP left\\nfor the move!",
+  "es": ""
+ },
+ {
+  "id": "0x86203B",
+  "clase": "combate",
+  "en": "{PH_0F} ignored\\norders while asleep!",
+  "es": ""
+ },
+ {
+  "id": "0x86205B",
+  "clase": "combate",
+  "en": "{PH_0F} ignored\\norders!",
+  "es": ""
+ },
+ {
+  "id": "0x86206E",
+  "clase": "combate",
+  "en": "{PH_0F} began to nap!",
+  "es": ""
+ },
+ {
+  "id": "0x86207F",
+  "clase": "combate",
+  "en": "{PH_0F} is\\nloafing around!",
+  "es": ""
+ },
+ {
+  "id": "0x862095",
+  "clase": "combate",
+  "en": "{PH_0F} won’t\\nobey!",
+  "es": ""
+ },
+ {
+  "id": "0x8620A4",
+  "clase": "combate",
+  "en": "{PH_0F} turned away!",
+  "es": ""
+ },
+ {
+  "id": "0x8620B4",
+  "clase": "combate",
+  "en": "{PH_0F} pretended\\nnot to notice!",
+  "es": ""
+ },
+ {
+  "id": "0x8620D0",
+  "clase": "combate",
+  "en": "{PH_1C} {PH_1D} is\\nabout to use {PLAYER}.\\pWill MARIO change\\nCAPTURES?",
+  "es": ""
+ },
+ {
+  "id": "0x862106",
+  "clase": "combate",
+  "en": "{PH_0F} learned\\n{PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x862115",
+  "clase": "combate",
+  "en": "Player defeated\\n{PH_1C} {PH_1D}!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x86212D",
+  "clase": "combate",
+  "en": "{PH_23} crept closer to\\n{RIVAL}!",
+  "es": ""
+ },
+ {
+  "id": "0x862144",
+  "clase": "combate",
+  "en": "{PH_23} can’t get any closer!",
+  "es": ""
+ },
+ {
+  "id": "0x86215D",
+  "clase": "tabla",
+  "en": "{RIVAL} is watching\\ncarefully!",
+  "es": ""
+ },
+ {
+  "id": "0x862177",
+  "clase": "tabla",
+  "en": "{RIVAL} is curious about\\nthe {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x862193",
+  "clase": "tabla",
+  "en": "{RIVAL} is enthralled by\\nthe {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x8621AF",
+  "clase": "tabla",
+  "en": "{RIVAL} completely ignored\\nthe {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x8621CD",
+  "clase": "combate",
+  "en": "{PH_23} threw a {PO}{KE}{BL}{OC}{K}\\nat the {RIVAL}!",
+  "es": ""
+ },
+ {
+  "id": "0x8621E9",
+  "clase": "dialogo",
+  "en": "{PLAY_SE 49 00}ANNOUNCER: You’re out of\\nSAFARI BALLS! Game over!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x86222E",
+  "clase": "dialogo",
+  "en": "Wild {RIVAL} appeared!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x862241",
+  "clase": "dialogo",
+  "en": "{RIVAL} appeared!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x86224F",
+  "clase": "suelto",
+  "en": "Wild {RIVAL} appeared!{PAUSE 7F}",
+  "es": ""
+ },
+ {
+  "id": "0x862264",
+  "clase": "dialogo",
+  "en": "Wild {RIVAL} and\\n{AQUA} appeared!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x86227E",
+  "clase": "combate",
+  "en": "{PH_1C} {PH_1D}\\nwould like to battle!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x86229B",
+  "clase": "combate",
+  "en": "{PH_20}\\nwants to battle!",
+  "es": ""
+ },
+ {
+  "id": "0x8622AF",
+  "clase": "combate",
+  "en": "{PH_20} and {PH_21}\\nwant to battle!",
+  "es": ""
+ },
+ {
+  "id": "0x8622C9",
+  "clase": "combate",
+  "en": "{PH_1C} {PH_1D} sent\\nout {RIVAL}!",
+  "es": ""
+ },
+ {
+  "id": "0x8622DC",
+  "clase": "combate",
+  "en": "{PH_1C} {PH_1D} sent\\nout {RIVAL} and {AQUA}!",
+  "es": ""
+ },
+ {
+  "id": "0x8622F6",
+  "clase": "combate",
+  "en": "{PH_1C} {PH_1D} sent\\nout {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x862309",
+  "clase": "combate",
+  "en": "{PH_20} sent out\\n{RIVAL}!",
+  "es": ""
+ },
+ {
+  "id": "0x862319",
+  "clase": "combate",
+  "en": "{PH_20} sent out\\n{RIVAL} and {AQUA}!",
+  "es": ""
+ },
+ {
+  "id": "0x862330",
+  "clase": "combate",
+  "en": "{PH_20} sent out {ARCHIE}!\\n{PH_21} sent out {KYOGRE}!",
+  "es": ""
+ },
+ {
+  "id": "0x862350",
+  "clase": "combate",
+  "en": "{PH_20} sent out\\n{PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x862360",
+  "clase": "combate",
+  "en": "{PH_22} sent out\\n{PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x862378",
+  "clase": "suelto",
+  "en": "Go! {KUN} and\\n{VERSION}!",
+  "es": ""
+ },
+ {
+  "id": "0x86238F",
+  "clase": "suelto",
+  "en": "Do it! {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x86239A",
+  "clase": "suelto",
+  "en": "Go for it, {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x8623A9",
+  "clase": "suelto",
+  "en": "Your foe’s weak!\\nGet ’em, {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x8623C7",
+  "clase": "combate",
+  "en": "{PH_1F} sent out {MAXIE}!\\nGo! {MAGMA}!",
+  "es": ""
+ },
+ {
+  "id": "0x8623DF",
+  "clase": "suelto",
+  "en": "{PH_00}, that’s enough!\\nCome back!",
+  "es": ""
+ },
+ {
+  "id": "0x8623FD",
+  "clase": "suelto",
+  "en": "{PH_00}, come back!",
+  "es": ""
+ },
+ {
+  "id": "0x86240C",
+  "clase": "suelto",
+  "en": "{PH_00}, OK!\\nCome back!",
+  "es": ""
+ },
+ {
+  "id": "0x86241F",
+  "clase": "suelto",
+  "en": "{PH_00}, good!\\nCome back!",
+  "es": ""
+ },
+ {
+  "id": "0x862434",
+  "clase": "combate",
+  "en": "{PH_1C} {PH_1D}\\nwithdrew {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x862447",
+  "clase": "combate",
+  "en": "{PH_20} withdrew\\n{PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x862457",
+  "clase": "combate",
+  "en": "{PH_22} withdrew\\n{PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x862467",
+  "clase": "suelto",
+  "en": "Wild ",
+  "es": ""
+ },
+ {
+  "id": "0x86246D",
+  "clase": "suelto",
+  "en": "Foe ",
+  "es": ""
+ },
+ {
+  "id": "0x862473",
+  "clase": "suelto",
+  "en": "Foe",
+  "es": ""
+ },
+ {
+  "id": "0x862477",
+  "clase": "suelto",
+  "en": "Ally",
+  "es": ""
+ },
+ {
+  "id": "0x86247C",
+  "clase": "suelto",
+  "en": "Foe",
+  "es": ""
+ },
+ {
+  "id": "0x862480",
+  "clase": "suelto",
+  "en": "Ally",
+  "es": ""
+ },
+ {
+  "id": "0x862485",
+  "clase": "suelto",
+  "en": "Foe",
+  "es": ""
+ },
+ {
+  "id": "0x862489",
+  "clase": "suelto",
+  "en": "Ally",
+  "es": ""
+ },
+ {
+  "id": "0x86248E",
+  "clase": "combate",
+  "en": "{PH_0F} used\\n{PH_34}!",
+  "es": ""
+ },
+ {
+  "id": "0x8624A4",
+  "clase": "tabla",
+  "en": "HP",
+  "es": ""
+ },
+ {
+  "id": "0x8624A7",
+  "clase": "tabla",
+  "en": "Attack",
+  "es": ""
+ },
+ {
+  "id": "0x8624AE",
+  "clase": "tabla",
+  "en": "Defense",
+  "es": ""
+ },
+ {
+  "id": "0x8624B6",
+  "clase": "tabla",
+  "en": "Speed",
+  "es": ""
+ },
+ {
+  "id": "0x8624BC",
+  "clase": "tabla",
+  "en": "Sp. Atk",
+  "es": ""
+ },
+ {
+  "id": "0x8624C4",
+  "clase": "tabla",
+  "en": "Sp. Def",
+  "es": ""
+ },
+ {
+  "id": "0x8624CC",
+  "clase": "tabla",
+  "en": "accuracy",
+  "es": ""
+ },
+ {
+  "id": "0x8624D5",
+  "clase": "tabla",
+  "en": "evasiveness",
+  "es": ""
+ },
+ {
+  "id": "0x862513",
+  "clase": "suelto",
+  "en": "was too dry!",
+  "es": ""
+ },
+ {
+  "id": "0x862520",
+  "clase": "suelto",
+  "en": "was too sweet!",
+  "es": ""
+ },
+ {
+  "id": "0x86252F",
+  "clase": "suelto",
+  "en": "was too bitter!",
+  "es": ""
+ },
+ {
+  "id": "0x86253F",
+  "clase": "suelto",
+  "en": "was too sour!",
+  "es": ""
+ },
+ {
+  "id": "0x862571",
+  "clase": "combate",
+  "en": "WALLY used\\n{PH_16}!",
+  "es": ""
+ },
+ {
+  "id": "0x862580",
+  "clase": "combate",
+  "en": "{PH_36} {PH_35}\\nused {PH_16}!",
+  "es": ""
+ },
+ {
+  "id": "0x86258F",
+  "clase": "tabla",
+  "en": "The TRAINER blocked the CAP!",
+  "es": ""
+ },
+ {
+  "id": "0x8625AC",
+  "clase": "tabla",
+  "en": "Don’t be a thief!",
+  "es": ""
+ },
+ {
+  "id": "0x8625BE",
+  "clase": "tabla",
+  "en": "It dodged the thrown CAP!\\nThis CAPTURE can’t be caught!",
+  "es": ""
+ },
+ {
+  "id": "0x8625F6",
+  "clase": "tabla",
+  "en": "You missed the CAPTURE!",
+  "es": ""
+ },
+ {
+  "id": "0x86260E",
+  "clase": "tabla",
+  "en": "Oh, no!\\nThe CAPTURE broke free!",
+  "es": ""
+ },
+ {
+  "id": "0x86262E",
+  "clase": "tabla",
+  "en": "Aww!\\nIt appeared to be caught!",
+  "es": ""
+ },
+ {
+  "id": "0x86264D",
+  "clase": "tabla",
+  "en": "Aargh!\\nAlmost had it!",
+  "es": ""
+ },
+ {
+  "id": "0x862663",
+  "clase": "tabla",
+  "en": "Shoot!\\nIt was so close, too!",
+  "es": ""
+ },
+ {
+  "id": "0x862680",
+  "clase": "combate",
+  "en": "Gotcha!\\n{PH_39} was caught!{WAIT_SE}{PLAY_BGM 60 01}\\p",
+  "es": ""
+ },
+ {
+  "id": "0x86269E",
+  "clase": "combate",
+  "en": "Gotcha!\\n{PH_39} was caught!{WAIT_SE}{PLAY_BGM 60 01}{PAUSE 7F}",
+  "es": ""
+ },
+ {
+  "id": "0x8626BE",
+  "clase": "combate",
+  "en": "Give a nickname to the\\ncaptured {PH_39}?",
+  "es": ""
+ },
+ {
+  "id": "0x8626E2",
+  "clase": "combate",
+  "en": "{PH_39} was sent to\\n{PH_27} PC.",
+  "es": ""
+ },
+ {
+  "id": "0x8626F8",
+  "clase": "suelto",
+  "en": "someone’s",
+  "es": ""
+ },
+ {
+  "id": "0x862702",
+  "clase": "suelto",
+  "en": "E. GADD’s",
+  "es": ""
+ },
+ {
+  "id": "0x86270C",
+  "clase": "combate",
+  "en": "{PH_39}’s data was\\nadded to the TATTLEDEX.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x862733",
+  "clase": "tabla",
+  "en": "It is raining.",
+  "es": ""
+ },
+ {
+  "id": "0x862742",
+  "clase": "tabla",
+  "en": "A sandstorm is raging.",
+  "es": ""
+ },
+ {
+  "id": "0x862759",
+  "clase": "dialogo",
+  "en": "The BOX is full!\\nYou can’t catch any more!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x862785",
+  "clase": "suelto",
+  "en": "ENIGMA BERRY",
+  "es": ""
+ },
+ {
+  "id": "0x862799",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\ncured paralysis!",
+  "es": ""
+ },
+ {
+  "id": "0x8627B2",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\ncured poison!",
+  "es": ""
+ },
+ {
+  "id": "0x8627C8",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\nhealed its burn!",
+  "es": ""
+ },
+ {
+  "id": "0x8627E1",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\nhealed its frostbite!",
+  "es": ""
+ },
+ {
+  "id": "0x8627FF",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\ndefrosted it!",
+  "es": ""
+ },
+ {
+  "id": "0x862815",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\nwoke it from its sleep!",
+  "es": ""
+ },
+ {
+  "id": "0x862835",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\nsnapped it out of confusion!",
+  "es": ""
+ },
+ {
+  "id": "0x86285A",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\ncured its {PH_00} problem!",
+  "es": ""
+ },
+ {
+  "id": "0x862878",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\nnormalized its status!",
+  "es": ""
+ },
+ {
+  "id": "0x862897",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\nrestored health!",
+  "es": ""
+ },
+ {
+  "id": "0x8628B0",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\nrestored {PH_00}’s PP!",
+  "es": ""
+ },
+ {
+  "id": "0x8628CA",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\nrestored its status!",
+  "es": ""
+ },
+ {
+  "id": "0x8628E7",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\nrestored its HP a little!",
+  "es": ""
+ },
+ {
+  "id": "0x862909",
+  "clase": "combate",
+  "en": "{PH_16} allows the\\nuse of only {PH_14}!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x862928",
+  "clase": "combate",
+  "en": "{PH_10} hung on\\nusing its {PH_16}!",
+  "es": ""
+ },
+ {
+  "id": "0x862942",
+  "clase": "tabla",
+  "en": "You throw a BALL now, right?\\nI… I’ll do my best!",
+  "es": ""
+ },
+ {
+  "id": "0x862973",
+  "clase": "dialogo",
+  "en": "SONIC endured\\nthe hit through sheer will!\\pSONIC is weakened, now’s your chance!\\nThrow CAPs!{PAUSE 40}",
+  "es": ""
+ },
+ {
+  "id": "0x8629D2",
+  "clase": "combate",
+  "en": "{PH_10} endured\\nthe hit using {PH_19}!",
+  "es": ""
+ },
+ {
+  "id": "0x8629EF",
+  "clase": "combate",
+  "en": "{PH_0F} became fully charged\\ndue to its {PH_16}!",
+  "es": ""
+ },
+ {
+  "id": "0x862A16",
+  "clase": "combate",
+  "en": "{PH_0F} was hurt\\nby its {PH_16}!",
+  "es": ""
+ },
+ {
+  "id": "0x862A2D",
+  "clase": "combate",
+  "en": "{PH_11} was badly\\npoisoned by the {PH_16}!",
+  "es": ""
+ },
+ {
+  "id": "0x862A4E",
+  "clase": "combate",
+  "en": "{PH_11} was burned\\nby the {PH_16}!",
+  "es": ""
+ },
+ {
+  "id": "0x862A67",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19} activates!",
+  "es": ""
+ },
+ {
+  "id": "0x862A7A",
+  "clase": "tabla",
+  "en": "Gravity intensified!",
+  "es": ""
+ },
+ {
+  "id": "0x862A8F",
+  "clase": "combate",
+  "en": "{PH_10} was\\nidentified!",
+  "es": ""
+ },
+ {
+  "id": "0x862AA2",
+  "clase": "combate",
+  "en": "{PH_10} woke up!",
+  "es": ""
+ },
+ {
+  "id": "0x862AAE",
+  "clase": "combate",
+  "en": "{PH_0F} stole and\\nate {PH_10}’s {PH_16}!",
+  "es": ""
+ },
+ {
+  "id": "0x862AC8",
+  "clase": "combate",
+  "en": "The tailwind blew from\\nbehind {PH_38} team!",
+  "es": ""
+ },
+ {
+  "id": "0x862AEF",
+  "clase": "combate",
+  "en": "{PH_0F} went back\\nto {PH_36} {PH_35}!",
+  "es": ""
+ },
+ {
+  "id": "0x862B06",
+  "clase": "combate",
+  "en": "{PH_10} can’t use\\nitems anymore!",
+  "es": ""
+ },
+ {
+  "id": "0x862B22",
+  "clase": "combate",
+  "en": "{PH_0F} flung its\\n{PH_16}!",
+  "es": ""
+ },
+ {
+  "id": "0x862B33",
+  "clase": "combate",
+  "en": "{PH_10} was prevented\\nfrom healing!",
+  "es": ""
+ },
+ {
+  "id": "0x862B52",
+  "clase": "combate",
+  "en": "{PH_0F} switched its\\nAttack and Defense!",
+  "es": ""
+ },
+ {
+  "id": "0x862B76",
+  "clase": "combate",
+  "en": "{PH_10}’s ability\\nwas suppressed!",
+  "es": ""
+ },
+ {
+  "id": "0x862B93",
+  "clase": "combate",
+  "en": "The {PH_14} shielded {PH_38}\\nteam from critical hits!",
+  "es": ""
+ },
+ {
+  "id": "0x862BBF",
+  "clase": "combate",
+  "en": "{PH_0F} switched all its\\nchanges to its Attack and\\pSp. Atk with the target!",
+  "es": ""
+ },
+ {
+  "id": "0x862C06",
+  "clase": "combate",
+  "en": "{PH_0F} switched all its\\nchanges to its Defense and\\pSp. Def with the target!",
+  "es": ""
+ },
+ {
+  "id": "0x862C4E",
+  "clase": "combate",
+  "en": "{PH_10} acquired\\n{PH_19}!",
+  "es": ""
+ },
+ {
+  "id": "0x862C5E",
+  "clase": "tabla",
+  "en": "Poison Spikes were scattered all\\naround the opposing team’s feet!",
+  "es": ""
+ },
+ {
+  "id": "0x862CA0",
+  "clase": "combate",
+  "en": "{PH_0F} switched stat changes\\nwith the target!",
+  "es": ""
+ },
+ {
+  "id": "0x862CCA",
+  "clase": "combate",
+  "en": "{PH_0F} surrounded itself\\nwith a veil of water!",
+  "es": ""
+ },
+ {
+  "id": "0x862CF5",
+  "clase": "combate",
+  "en": "{PH_0F} levitated on\\nelectromagnetism!",
+  "es": ""
+ },
+ {
+  "id": "0x862D17",
+  "clase": "combate",
+  "en": "{PH_0F} twisted\\nthe dimensions!",
+  "es": ""
+ },
+ {
+  "id": "0x862D32",
+  "clase": "combate",
+  "en": "Pointed stones float in the air\\naround {PH_3B} team!",
+  "es": ""
+ },
+ {
+  "id": "0x862D62",
+  "clase": "tabla",
+  "en": "It became cloaked in mystical\\nmoonlight!",
+  "es": ""
+ },
+ {
+  "id": "0x862D8B",
+  "clase": "combate",
+  "en": "{PH_10} became\\ntrapped by swirling magma!",
+  "es": ""
+ },
+ {
+  "id": "0x862DB0",
+  "clase": "combate",
+  "en": "{PH_0F} vanished\\ninstantly!",
+  "es": ""
+ },
+ {
+  "id": "0x862DC7",
+  "clase": "combate",
+  "en": "{PH_14} protected\\n{PH_38} team!",
+  "es": ""
+ },
+ {
+  "id": "0x862DDD",
+  "clase": "combate",
+  "en": "{PH_0F} shared its\\nguard with the target!",
+  "es": ""
+ },
+ {
+  "id": "0x862E02",
+  "clase": "combate",
+  "en": "{PH_0F} shared its\\npower with the target!",
+  "es": ""
+ },
+ {
+  "id": "0x862E27",
+  "clase": "tabla",
+  "en": "It created a bizarre area in which the\\nDefense and Sp. Def stats are swapped!",
+  "es": ""
+ },
+ {
+  "id": "0x862E75",
+  "clase": "combate",
+  "en": "{PH_0F} became nimble!",
+  "es": ""
+ },
+ {
+  "id": "0x862E87",
+  "clase": "combate",
+  "en": "{PH_10} was hurled\\ninto the air!",
+  "es": ""
+ },
+ {
+  "id": "0x862EA3",
+  "clase": "tabla",
+  "en": "It created a bizarre area in which\\nPokémon’s held items lose their effects!",
+  "es": ""
+ },
+ {
+  "id": "0x862EEF",
+  "clase": "combate",
+  "en": "{PH_10} fell\\nstraight down!",
+  "es": ""
+ },
+ {
+  "id": "0x862F06",
+  "clase": "combate",
+  "en": "{PH_10} transformed\\ninto the {PH_00} type!",
+  "es": ""
+ },
+ {
+  "id": "0x862F27",
+  "clase": "combate",
+  "en": "{PH_10} acquired\\nSimple!",
+  "es": ""
+ },
+ {
+  "id": "0x862F3B",
+  "clase": "combate",
+  "en": "{PH_10}\\ntook the kind offer!",
+  "es": ""
+ },
+ {
+  "id": "0x862F53",
+  "clase": "combate",
+  "en": "{PH_10}’s stat changes\\nwere removed!",
+  "es": ""
+ },
+ {
+  "id": "0x862F73",
+  "clase": "combate",
+  "en": "{PH_0F} and\\n{PH_13} switched places!",
+  "es": ""
+ },
+ {
+  "id": "0x862F8E",
+  "clase": "combate",
+  "en": "{PH_10}’s HP was restored!",
+  "es": ""
+ },
+ {
+  "id": "0x862FA4",
+  "clase": "combate",
+  "en": "{PH_0F} took\\n{PH_10} into the sky!",
+  "es": ""
+ },
+ {
+  "id": "0x862FBD",
+  "clase": "combate",
+  "en": "{PH_10} was freed\\nfrom the Sky Drop!",
+  "es": ""
+ },
+ {
+  "id": "0x862FDD",
+  "clase": "combate",
+  "en": "{PH_10}’s move\\nwas postponed!",
+  "es": ""
+ },
+ {
+  "id": "0x862FF6",
+  "clase": "combate",
+  "en": "{PH_0F}’s type\\nchanged to match the {PH_10}’s!",
+  "es": ""
+ },
+ {
+  "id": "0x86301B",
+  "clase": "combate",
+  "en": "{PH_10} received {PH_16}\\nfrom {PH_0F}",
+  "es": ""
+ },
+ {
+  "id": "0x863032",
+  "clase": "combate",
+  "en": "{PH_0F} can\\nuse items again!",
+  "es": ""
+ },
+ {
+  "id": "0x86304A",
+  "clase": "tabla",
+  "en": "electromagnetism",
+  "es": ""
+ },
+ {
+  "id": "0x86305B",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_00}\\nwore off!",
+  "es": ""
+ },
+ {
+  "id": "0x86306D",
+  "clase": "combate",
+  "en": "{PH_0F} can\\nuse sound-based moves again!",
+  "es": ""
+ },
+ {
+  "id": "0x863091",
+  "clase": "combate",
+  "en": "{PH_0F} was freed\\nfrom the telekinesis!",
+  "es": ""
+ },
+ {
+  "id": "0x8630B4",
+  "clase": "combate",
+  "en": "{PH_37} team’s tailwind\\npetered out!",
+  "es": ""
+ },
+ {
+  "id": "0x8630D4",
+  "clase": "combate",
+  "en": "{PH_37} team’s Lucky Chant\\nwore off!",
+  "es": ""
+ },
+ {
+  "id": "0x8630F4",
+  "clase": "tabla",
+  "en": "The twisted dimensions returned to\\nnormal!",
+  "es": ""
+ },
+ {
+  "id": "0x86311F",
+  "clase": "tabla",
+  "en": "Wonder Room wore off, and Defense\\nand Sp. Def stats returned to normal!",
+  "es": ""
+ },
+ {
+  "id": "0x863167",
+  "clase": "tabla",
+  "en": "Magic Room wore off, and held items’\\neffects returned to normal!",
+  "es": ""
+ },
+ {
+  "id": "0x8631A8",
+  "clase": "tabla",
+  "en": "The effects of Mud Sport have faded.",
+  "es": ""
+ },
+ {
+  "id": "0x8631CD",
+  "clase": "tabla",
+  "en": "The effects of Water Sport have faded.",
+  "es": ""
+ },
+ {
+  "id": "0x8631F4",
+  "clase": "tabla",
+  "en": "Gravity returned to normal!",
+  "es": ""
+ },
+ {
+  "id": "0x863210",
+  "clase": "combate",
+  "en": "Aqua Ring restored\\n{PH_0F}’s HP!",
+  "es": ""
+ },
+ {
+  "id": "0x86322C",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nraised its {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x863243",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nlowered its {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x86325B",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_18}\\nraised its {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x863272",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nraised its {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x863289",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nwore off!",
+  "es": ""
+ },
+ {
+  "id": "0x86329B",
+  "clase": "tabla",
+  "en": "The electricity disappeared\\nfrom the battlefield.",
+  "es": ""
+ },
+ {
+  "id": "0x8632CD",
+  "clase": "tabla",
+  "en": "The mist disappeared\\nfrom the battlefield.",
+  "es": ""
+ },
+ {
+  "id": "0x8632F8",
+  "clase": "tabla",
+  "en": "The weirdness disappeared\\nfrom the battlefield.",
+  "es": ""
+ },
+ {
+  "id": "0x863328",
+  "clase": "tabla",
+  "en": "The grass disappeared\\nfrom the battlefield.",
+  "es": ""
+ },
+ {
+  "id": "0x863354",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19} maxed\\nits {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x86336A",
+  "clase": "combate",
+  "en": "The poisoning healed {PH_0F}\\na little bit!",
+  "es": ""
+ },
+ {
+  "id": "0x863390",
+  "clase": "combate",
+  "en": "{PH_10} is tormented!",
+  "es": ""
+ },
+ {
+  "id": "0x8633A1",
+  "clase": "combate",
+  "en": "{PH_13} breaks the mold!",
+  "es": ""
+ },
+ {
+  "id": "0x8633B5",
+  "clase": "combate",
+  "en": "{PH_13} is radiating\\na bursting aura!",
+  "es": ""
+ },
+ {
+  "id": "0x8633D6",
+  "clase": "combate",
+  "en": "{PH_13} is radiating\\na blazing aura!",
+  "es": ""
+ },
+ {
+  "id": "0x8633F6",
+  "clase": "combate",
+  "en": "{PH_13} can’t get it going!",
+  "es": ""
+ },
+ {
+  "id": "0x86340D",
+  "clase": "combate",
+  "en": "{PH_0F} finally got\\nits act together!",
+  "es": ""
+ },
+ {
+  "id": "0x86342E",
+  "clase": "combate",
+  "en": "The {PH_0F}’s {PH_18}\\ntakes its toll!",
+  "es": ""
+ },
+ {
+  "id": "0x86344A",
+  "clase": "combate",
+  "en": "{PH_0F} is hurt!",
+  "es": ""
+ },
+ {
+  "id": "0x863456",
+  "clase": "combate",
+  "en": "{PH_13} shuddered\\nin anticipation!",
+  "es": ""
+ },
+ {
+  "id": "0x863474",
+  "clase": "combate",
+  "en": "{PH_1A} alerted {PH_13}\\nto the {PH_10}’s {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x863492",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_18}\\nhealed it a little bit!",
+  "es": ""
+ },
+ {
+  "id": "0x8634B2",
+  "clase": "tabla",
+  "en": "It started to hail!",
+  "es": ""
+ },
+ {
+  "id": "0x8634C6",
+  "clase": "tabla",
+  "en": "It started to snow!",
+  "es": ""
+ },
+ {
+  "id": "0x8634DA",
+  "clase": "combate",
+  "en": "{PH_0F} frisked {PH_10} and\\nfound its {PH_16}!",
+  "es": ""
+ },
+ {
+  "id": "0x8634FA",
+  "clase": "tabla",
+  "en": "The opposing team is too nervous\\nto eat Berries!",
+  "es": ""
+ },
+ {
+  "id": "0x86352B",
+  "clase": "combate",
+  "en": "{PH_0F} harvested\\nits {PH_16}!",
+  "es": ""
+ },
+ {
+  "id": "0x863540",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_17}\\nraised its {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x863557",
+  "clase": "combate",
+  "en": "The {PH_10} bounced the\\n{PH_0F} back!",
+  "es": ""
+ },
+ {
+  "id": "0x863573",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_18} transformed\\nit into the {PH_00} type!",
+  "es": ""
+ },
+ {
+  "id": "0x86359C",
+  "clase": "combate",
+  "en": "{PH_13} passed its {PH_16}\\nto {PH_0F} through {PH_17}!",
+  "es": ""
+ },
+ {
+  "id": "0x8635BF",
+  "clase": "combate",
+  "en": "Pointed stones dug into\\n{PH_13}!",
+  "es": ""
+ }
+]

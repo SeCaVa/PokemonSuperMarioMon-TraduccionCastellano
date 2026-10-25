@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x867144",
+  "clase": "suelto",
+  "en": "love",
+  "es": ""
+ },
+ {
+  "id": "0x867158",
+  "clase": "suelto",
+  "en": "are",
+  "es": ""
+ },
+ {
+  "id": "0x86715C",
+  "clase": "suelto",
+  "en": "are",
+  "es": ""
+ },
+ {
+  "id": "0x867160",
+  "clase": "suelto",
+  "en": "Bad EGG",
+  "es": ""
+ },
+ {
+  "id": "0x867168",
+  "clase": "suelto",
+  "en": "RED",
+  "es": ""
+ },
+ {
+  "id": "0x867175",
+  "clase": "suelto",
+  "en": "{HIGHLIGHT 00}Win",
+  "es": ""
+ },
+ {
+  "id": "0x86717C",
+  "clase": "suelto",
+  "en": "{HIGHLIGHT 00}Loss",
+  "es": ""
+ },
+ {
+  "id": "0x867184",
+  "clase": "suelto",
+  "en": "{HIGHLIGHT 00}Draw",
+  "es": ""
+ },
+ {
+  "id": "0x867193",
+  "clase": "suelto",
+  "en": "a NORMAL move",
+  "es": ""
+ },
+ {
+  "id": "0x8672D6",
+  "clase": "suelto",
+  "en": "BATTLE TOURNEY",
+  "es": ""
+ },
+ {
+  "id": "0x8672E5",
+  "clase": "suelto",
+  "en": "Round 1",
+  "es": ""
+ },
+ {
+  "id": "0x8672ED",
+  "clase": "suelto",
+  "en": "Round 2",
+  "es": ""
+ },
+ {
+  "id": "0x8672F5",
+  "clase": "suelto",
+  "en": "Semifinal",
+  "es": ""
+ },
+ {
+  "id": "0x8672FF",
+  "clase": "suelto",
+  "en": "Final",
+  "es": ""
+ },
+ {
+  "id": "0x86739D",
+  "clase": "suelto",
+  "en": "VS",
+  "es": ""
+ },
+ {
+  "id": "0x8673A3",
+  "clase": "suelto",
+  "en": "Mind",
+  "es": ""
+ },
+ {
+  "id": "0x8673A8",
+  "clase": "suelto",
+  "en": "Skill",
+  "es": ""
+ },
+ {
+  "id": "0x8673AE",
+  "clase": "suelto",
+  "en": "Body",
+  "es": ""
+ },
+ {
+  "id": "0x8673B3",
+  "clase": "suelto",
+  "en": "{PH_00}{CLEAR 0D}Judgment{CLEAR 0D}{PLAYER}",
+  "es": ""
+ },
+ {
+  "id": "0x8673C6",
+  "clase": "combate",
+  "en": "{PH_1C} {PH_1D} sent\\nout {RIVAL}!\\p{PH_2E} {PH_2F} sent\\nout {AQUA}!",
+  "es": ""
+ },
+ {
+  "id": "0x8673EC",
+  "clase": "combate",
+  "en": "{PH_2E} {PH_2F} sent\\nout {PH_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x8673FF",
+  "clase": "combate",
+  "en": "{PH_1C} {PH_1D} and\\n{PH_2E} {PH_2F}\\lwant to battle!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x867420",
+  "clase": "combate",
+  "en": "{PH_32} {PH_33} sent\\nout {VERSION}!\\lGo, {KUN}!",
+  "es": ""
+ },
+ {
+  "id": "0x86743B",
+  "clase": "combate",
+  "en": "{PH_1C} {PH_1D} and\\n{PH_2E} {PH_2F}\\lwere defeated!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x86745E",
+  "clase": "combate",
+  "en": "{PH_0F} appears incapable\\nof using its power!",
+  "es": ""
+ },
+ {
+  "id": "0x867487",
+  "clase": "combate",
+  "en": "A glint appears in\\n{PH_13}’s eyes!",
+  "es": ""
+ },
+ {
+  "id": "0x8674A5",
+  "clase": "combate",
+  "en": "{PH_13} is getting into\\nposition!",
+  "es": ""
+ },
+ {
+  "id": "0x8674C2",
+  "clase": "combate",
+  "en": "{PH_13} began growling deeply!",
+  "es": ""
+ },
+ {
+  "id": "0x8674DC",
+  "clase": "combate",
+  "en": "{PH_13} is eager for more!",
+  "es": ""
+ },
+ {
+  "id": "0x86753C",
+  "clase": "tabla",
+  "en": "REFEREE: That’s it! We will now go to\\njudging to determine the winner!",
+  "es": ""
+ },
+ {
+  "id": "0x867583",
+  "clase": "dialogo",
+  "en": "REFEREE: Judging category 1, Mind!\\nThe POKéMON showing the most guts!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x8675CA",
+  "clase": "dialogo",
+  "en": "REFEREE: Judging category 2, Skill!\\nThe POKéMON using moves the best!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x867611",
+  "clase": "dialogo",
+  "en": "REFEREE: Judging category 3, Body!\\nThe POKéMON with the most vitality!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x867659",
+  "clase": "combate",
+  "en": "REFEREE: Judgment: {PH_00} to {PLAYER}!\\nThe winner is {PH_23}’s {KUN}!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x86768E",
+  "clase": "combate",
+  "en": "REFEREE: Judgment: {PH_00} to {PLAYER}!\\nThe winner is {PH_1D}’s {RIVAL}!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x8676C3",
+  "clase": "dialogo",
+  "en": "REFEREE: Judgment: 3 to 3!\\nWe have a draw!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x8676EF",
+  "clase": "tabla",
+  "en": "{KUN} defeated the opponent\\n{RIVAL} in a REFEREE’s decision!",
+  "es": ""
+ },
+ {
+  "id": "0x867724",
+  "clase": "tabla",
+  "en": "{KUN} lost to the opponent\\n{RIVAL} in a REFEREE’s decision!",
+  "es": ""
+ },
+ {
+  "id": "0x867758",
+  "clase": "tabla",
+  "en": "{KUN} tied the opponent\\n{RIVAL} in a REFEREE’s decision!",
+  "es": ""
+ },
+ {
+  "id": "0x867789",
+  "clase": "tabla",
+  "en": "REFEREE: {KUN} VS {RIVAL}!\\nCommence battling!",
+  "es": ""
+ },
+ {
+  "id": "0x867806",
+  "clase": "combate",
+  "en": "{PH_23} forfeited the match!",
+  "es": ""
+ },
+ {
+  "id": "0x867834",
+  "clase": "combate",
+  "en": "Player lost against\\n{PH_1C} {PH_1D}!",
+  "es": ""
+ },
+ {
+  "id": "0x86784F",
+  "clase": "combate",
+  "en": "Player battled to a draw against\\n{PH_1C} {PH_1D}!",
+  "es": ""
+ },
+ {
+  "id": "0x867877",
+  "clase": "suelto",
+  "en": "Would you like to record your battle\\non your FRONTIER PASS?",
+  "es": ""
+ },
+ {
+  "id": "0x8678B3",
+  "clase": "combate",
+  "en": "{PH_23}’s battle result was recorded\\non the FRONTIER PASS.",
+  "es": ""
+ },
+ {
+  "id": "0x8678E9",
+  "clase": "combate",
+  "en": "{PH_20}\\nwants to battle!{PAUSE 31}",
+  "es": ""
+ },
+ {
+  "id": "0x867900",
+  "clase": "combate",
+  "en": "{PH_20} and {PH_21}\\nwant to battle!{PAUSE 31}",
+  "es": ""
+ },
+ {
+  "id": "0x86791D",
+  "clase": "suelto",
+  "en": "Your",
+  "es": ""
+ },
+ {
+  "id": "0x867922",
+  "clase": "suelto",
+  "en": "The opposing",
+  "es": ""
+ },
+ {
+  "id": "0x86792F",
+  "clase": "suelto",
+  "en": "your",
+  "es": ""
+ },
+ {
+  "id": "0x867934",
+  "clase": "suelto",
+  "en": "the opposing",
+  "es": ""
+ },
+ {
+  "id": "0x869B94",
+  "clase": "suelto",
+  "en": "¡   BRADY",
+  "es": ""
+ },
+ {
+  "id": "0x879538",
+  "clase": "suelto",
+  "en": "%   JOLIE",
+  "es": ""
+ },
+ {
+  "id": "0x87A968",
+  "clase": "suelto",
+  "en": "%   BRENNA",
+  "es": ""
+ },
+ {
+  "id": "0x87B6D8",
+  "clase": "suelto",
+  "en": "%   AMBER",
+  "es": ""
+ },
+ {
+  "id": "0x882910",
+  "clase": "tabla",
+  "en": "MARIOMON",
+  "es": ""
+ },
+ {
+  "id": "0x882919",
+  "clase": "tabla",
+  "en": "Credits",
+  "es": ""
+ },
+ {
+  "id": "0x882921",
+  "clase": "tabla",
+  "en": "Executive Director",
+  "es": ""
+ },
+ {
+  "id": "0x882934",
+  "clase": "tabla",
+  "en": "Director",
+  "es": ""
+ },
+ {
+  "id": "0x88293D",
+  "clase": "tabla",
+  "en": "Art Director",
+  "es": ""
+ },
+ {
+  "id": "0x88294A",
+  "clase": "tabla",
+  "en": "Battle Director",
+  "es": ""
+ },
+ {
+  "id": "0x88295A",
+  "clase": "tabla",
+  "en": "Main Programmer",
+  "es": ""
+ },
+ {
+  "id": "0x88296A",
+  "clase": "tabla",
+  "en": "Battle System Programmers",
+  "es": ""
+ },
+ {
+  "id": "0x882984",
+  "clase": "tabla",
+  "en": "Field System Programmer",
+  "es": ""
+ },
+ {
+  "id": "0x88299C",
+  "clase": "tabla",
+  "en": "Programmers",
+  "es": ""
+ },
+ {
+  "id": "0x8829A8",
+  "clase": "tabla",
+  "en": "Main Graphic Designer",
+  "es": ""
+ },
+ {
+  "id": "0x8829BE",
+  "clase": "tabla",
+  "en": "Graphic Designers",
+  "es": ""
+ },
+ {
+  "id": "0x8829D0",
+  "clase": "tabla",
+  "en": "POKéMON Designers",
+  "es": ""
+ },
+ {
+  "id": "0x8829E2",
+  "clase": "tabla",
+  "en": "Music",
+  "es": ""
+ },
+ {
+  "id": "0x8829E8",
+  "clase": "tabla",
+  "en": "Sound Effects & POKéMON Voices",
+  "es": ""
+ },
+ {
+  "id": "0x882A07",
+  "clase": "tabla",
+  "en": "Game Designers",
+  "es": ""
+ },
+ {
+  "id": "0x882A16",
+  "clase": "tabla",
+  "en": "Scenario Plot",
+  "es": ""
+ },
+ {
+  "id": "0x882A24",
+  "clase": "tabla",
+  "en": "Scenario",
+  "es": ""
+ },
+ {
+  "id": "0x882A2D",
+  "clase": "tabla",
+  "en": "Script Designers",
+  "es": ""
+ },
+ {
+  "id": "0x882A3E",
+  "clase": "tabla",
+  "en": "Map Designers",
+  "es": ""
+ },
+ {
+  "id": "0x882A4C",
+  "clase": "tabla",
+  "en": "Map Data Designers",
+  "es": ""
+ },
+ {
+  "id": "0x882A5F",
+  "clase": "tabla",
+  "en": "Parametric Designers",
+  "es": ""
+ },
+ {
+  "id": "0x882A74",
+  "clase": "tabla",
+  "en": "POKéDEX Text",
+  "es": ""
+ },
+ {
+  "id": "0x882A81",
+  "clase": "tabla",
+  "en": "Environment & Tool Programmers",
+  "es": ""
+ },
+ {
+  "id": "0x882AA0",
+  "clase": "tabla",
+  "en": "NCL Product Testing",
+  "es": ""
+ },
+ {
+  "id": "0x882AB4",
+  "clase": "tabla",
+  "en": "Special Thanks",
+  "es": ""
+ },
+ {
+  "id": "0x882AC3",
+  "clase": "tabla",
+  "en": "Coordinators",
+  "es": ""
+ },
+ {
+  "id": "0x882AD0",
+  "clase": "tabla",
+  "en": "Producers",
+  "es": ""
+ },
+ {
+  "id": "0x882ADA",
+  "clase": "tabla",
+  "en": "Executive Producers",
+  "es": ""
+ },
+ {
+  "id": "0x882AEE",
+  "clase": "tabla",
+  "en": "Information Supervisors",
+  "es": ""
+ },
+ {
+  "id": "0x882B06",
+  "clase": "tabla",
+  "en": "Task Managers",
+  "es": ""
+ },
+ {
+  "id": "0x882B14",
+  "clase": "tabla",
+  "en": "Braille Code Check",
+  "es": ""
+ },
+ {
+  "id": "0x882B27",
+  "clase": "tabla",
+  "en": "World Director",
+  "es": ""
+ },
+ {
+  "id": "0x882B36",
+  "clase": "tabla",
+  "en": "Rental Facility Data",
+  "es": ""
+ },
+ {
+  "id": "0x882B4B",
+  "clase": "tabla",
+  "en": "Support Programmers",
+  "es": ""
+ },
+ {
+  "id": "0x882B5F",
+  "clase": "tabla",
+  "en": "Artwork",
+  "es": ""
+ },
+ {
+  "id": "0x882B67",
+  "clase": "tabla",
+  "en": "Lead Programmers",
+  "es": ""
+ },
+ {
+  "id": "0x882B78",
+  "clase": "tabla",
+  "en": "Lead Graphic Artist",
+  "es": ""
+ },
+ {
+  "id": "0x882B8C",
+  "clase": "tabla",
+  "en": "Satoshi Tajiri",
+  "es": ""
+ },
+ {
+  "id": "0x882B9B",
+  "clase": "tabla",
+  "en": "Junichi Masuda",
+  "es": ""
+ },
+ {
+  "id": "0x882BAA",
+  "clase": "tabla",
+  "en": "Ken Sugimori",
+  "es": ""
+ },
+ {
+  "id": "0x882BB7",
+  "clase": "tabla",
+  "en": "Shigeki Morimoto",
+  "es": ""
+ },
+ {
+  "id": "0x882BC8",
+  "clase": "tabla",
+  "en": "Tetsuya Watanabe",
+  "es": ""
+ },
+ {
+  "id": "0x882BD9",
+  "clase": "tabla",
+  "en": "Hisashi Sogabe",
+  "es": ""
+ },
+ {
+  "id": "0x882BE8",
+  "clase": "tabla",
+  "en": "Sosuke Tamada",
+  "es": ""
+ },
+ {
+  "id": "0x882BF6",
+  "clase": "tabla",
+  "en": "Akito Mori",
+  "es": ""
+ },
+ {
+  "id": "0x882C01",
+  "clase": "tabla",
+  "en": "Keita Kagaya",
+  "es": ""
+ },
+ {
+  "id": "0x882C0E",
+  "clase": "tabla",
+  "en": "Yoshinori Matsuda",
+  "es": ""
+ },
+ {
+  "id": "0x882C20",
+  "clase": "tabla",
+  "en": "Hiroyuki Nakamura",
+  "es": ""
+ },
+ {
+  "id": "0x882C32",
+  "clase": "tabla",
+  "en": "Masao Taya",
+  "es": ""
+ },
+ {
+  "id": "0x882C3D",
+  "clase": "tabla",
+  "en": "Satoshi Nohara",
+  "es": ""
+ },
+ {
+  "id": "0x882C4C",
+  "clase": "tabla",
+  "en": "Tomomichi Ohta",
+  "es": ""
+ },
+ {
+  "id": "0x882C5B",
+  "clase": "tabla",
+  "en": "Miyuki Iwasawa",
+  "es": ""
+ },
+ {
+  "id": "0x882C6A",
+  "clase": "tabla",
+  "en": "Takenori Ohta",
+  "es": ""
+ },
+ {
+  "id": "0x882C78",
+  "clase": "tabla",
+  "en": "Hironobu Yoshida",
+  "es": ""
+ },
+ {
+  "id": "0x882C89",
+  "clase": "tabla",
+  "en": "Motofumi Fujiwara",
+  "es": ""
+ },
+ {
+  "id": "0x882C9B",
+  "clase": "tabla",
+  "en": "Satoshi Ohta",
+  "es": ""
+ },
+ {
+  "id": "0x882CA8",
+  "clase": "tabla",
+  "en": "Asuka Iwashita",
+  "es": ""
+ },
+ {
+  "id": "0x882CB7",
+  "clase": "tabla",
+  "en": "Aimi Tomita",
+  "es": ""
+ },
+ {
+  "id": "0x882CC3",
+  "clase": "tabla",
+  "en": "Takao Unno",
+  "es": ""
+ },
+ {
+  "id": "0x882CCE",
+  "clase": "tabla",
+  "en": "Kanako Eo",
+  "es": ""
+ },
+ {
+  "id": "0x882CD8",
+  "clase": "tabla",
+  "en": "Jun Okutani",
+  "es": ""
+ },
+ {
+  "id": "0x882CE4",
+  "clase": "tabla",
+  "en": "Atsuko Nishida",
+  "es": ""
+ },
+ {
+  "id": "0x882CF3",
+  "clase": "tabla",
+  "en": "Muneo Saito",
+  "es": ""
+ },
+ {
+  "id": "0x882CFF",
+  "clase": "tabla",
+  "en": "Rena Yoshikawa",
+  "es": ""
+ },
+ {
+  "id": "0x882D0E",
+  "clase": "tabla",
+  "en": "GAMEFREAK for Emerald/FRLG OST",
+  "es": ""
+ },
+ {
+  "id": "0x882D2D",
+  "clase": "tabla",
+  "en": "Morikazu Aoki",
+  "es": ""
+ },
+ {
+  "id": "0x882D3B",
+  "clase": "tabla",
+  "en": "Koji Nishino",
+  "es": ""
+ },
+ {
+  "id": "0x882D48",
+  "clase": "tabla",
+  "en": "Kenji Matsushima",
+  "es": ""
+ },
+ {
+  "id": "0x882D59",
+  "clase": "tabla",
+  "en": "Tetsuji Ohta",
+  "es": ""
+ },
+ {
+  "id": "0x882D66",
+  "clase": "tabla",
+  "en": "Hitomi Sato",
+  "es": ""
+ },
+ {
+  "id": "0x882D72",
+  "clase": "tabla",
+  "en": "Takeshi Kawachimaru",
+  "es": ""
+ },
+ {
+  "id": "0x882D86",
+  "clase": "tabla",
+  "en": "Teruyuki Shimoyamada",
+  "es": ""
+ },
+ {
+  "id": "0x882D9B",
+  "clase": "tabla",
+  "en": "Shigeru Ohmori",
+  "es": ""
+ },
+ {
+  "id": "0x882DAA",
+  "clase": "tabla",
+  "en": "Tadashi Takahashi",
+  "es": ""
+ },
+ {
+  "id": "0x882DBC",
+  "clase": "tabla",
+  "en": "Toshinobu Matsumiya",
+  "es": ""
+ },
+ {
+  "id": "0x882DD0",
+  "clase": "tabla",
+  "en": "Akihito Tomisawa",
+  "es": ""
+ },
+ {
+  "id": "0x882DE1",
+  "clase": "tabla",
+  "en": "Hiroki Enomoto",
+  "es": ""
+ },
+ {
+  "id": "0x882DF0",
+  "clase": "tabla",
+  "en": "Kazuyuki Terada",
+  "es": ""
+ },
+ {
+  "id": "0x882E00",
+  "clase": "tabla",
+  "en": "Yuri Sakurai",
+  "es": ""
+ },
+ {
+  "id": "0x882E0D",
+  "clase": "tabla",
+  "en": "Hiromi Sagawa",
+  "es": ""
+ },
+ {
+  "id": "0x882E1B",
+  "clase": "tabla",
+  "en": "Kenji Tominaga",
+  "es": ""
+ },
+ {
+  "id": "0x882E2A",
+  "clase": "tabla",
+  "en": "Yoshio Tajiri",
+  "es": ""
+ },
+ {
+  "id": "0x882E38",
+  "clase": "tabla",
+  "en": "Teiko Sasaki",
+  "es": ""
+ },
+ {
+  "id": "0x882E45",
+  "clase": "tabla",
+  "en": "Sachiko Hamano",
+  "es": ""
+ },
+ {
+  "id": "0x882E54",
+  "clase": "tabla",
+  "en": "Chie Matsumiya",
+  "es": ""
+ },
+ {
+  "id": "0x882E63",
+  "clase": "tabla",
+  "en": "Akiko Shinozaki",
+  "es": ""
+ },
+ {
+  "id": "0x882E73",
+  "clase": "tabla",
+  "en": "Astuko Fujii",
+  "es": ""
+ },
+ {
+  "id": "0x882E80",
+  "clase": "tabla",
+  "en": "Nozomu Saito",
+  "es": ""
+ },
+ {
+  "id": "0x882E8D",
+  "clase": "tabla",
+  "en": "Kenkichi Toyama",
+  "es": ""
+ },
+ {
+  "id": "0x882E9D",
+  "clase": "tabla",
+  "en": "Suguru Nakatsui",
+  "es": ""
+ },
+ {
+  "id": "0x882EAD",
+  "clase": "tabla",
+  "en": "Yumi Funasaka",
+  "es": ""
+ },
+ {
+  "id": "0x882EBB",
+  "clase": "tabla",
+  "en": "Naoko Yanase",
+  "es": ""
+ },
+ {
+  "id": "0x882EC8",
+  "clase": "tabla",
+  "en": "NCL Super Mario Club",
+  "es": ""
+ },
+ {
+  "id": "0x882EDD",
+  "clase": "tabla",
+  "en": "Atsushi Tada",
+  "es": ""
+ },
+ {
+  "id": "0x882EEA",
+  "clase": "tabla",
+  "en": "Takahiro Ohnishi",
+  "es": ""
+ },
+ {
+  "id": "0x882EFB",
+  "clase": "tabla",
+  "en": "Norihide Okamura",
+  "es": ""
+ },
+ {
+  "id": "0x882F0C",
+  "clase": "tabla",
+  "en": "Hiro Nakamura",
+  "es": ""
+ },
+ {
+  "id": "0x882F1A",
+  "clase": "tabla",
+  "en": "Hiroyuki Uesugi",
+  "es": ""
+ },
+ {
+  "id": "0x882F2A",
+  "clase": "tabla",
+  "en": "Teruki Murakawa",
+  "es": ""
+ },
+ {
+  "id": "0x882F3A",
+  "clase": "tabla",
+  "en": "Akira Kinashi",
+  "es": ""
+ },
+ {
+  "id": "0x882F48",
+  "clase": "tabla",
+  "en": "Michiko Takizawa",
+  "es": ""
+ },
+ {
+  "id": "0x882F59",
+  "clase": "tabla",
+  "en": "Makiko Takada",
+  "es": ""
+ },
+ {
+  "id": "0x882F67",
+  "clase": "tabla",
+  "en": "Takanao Kondo",
+  "es": ""
+ },
+ {
+  "id": "0x882F75",
+  "clase": "tabla",
+  "en": "Ai Mashima",
+  "es": ""
+ },
+ {
+  "id": "0x882F80",
+  "clase": "tabla",
+  "en": "Gakuji Nomoto",
+  "es": ""
+ },
+ {
+  "id": "0x882F8E",
+  "clase": "tabla",
+  "en": "Takehiro Izushi",
+  "es": ""
+ },
+ {
+  "id": "0x882F9E",
+  "clase": "tabla",
+  "en": "Hitoshi Yamagami",
+  "es": ""
+ },
+ {
+  "id": "0x882FAF",
+  "clase": "tabla",
+  "en": "Kyoko Watanabe",
+  "es": ""
+ },
+ {
+  "id": "0x882FBE",
+  "clase": "tabla",
+  "en": "Takao Nakano",
+  "es": ""
+ },
+ {
+  "id": "0x882FCB",
+  "clase": "tabla",
+  "en": "Hiroyuki Jinnai",
+  "es": ""
+ },
+ {
+  "id": "0x882FDB",
+  "clase": "tabla",
+  "en": "Hiroaki Tsuru",
+  "es": ""
+ },
+ {
+  "id": "0x882FE9",
+  "clase": "tabla",
+  "en": "Tsunekaz Ishihara",
+  "es": ""
+ },
+ {
+  "id": "0x882FFB",
+  "clase": "tabla",
+  "en": "Satoru Iwata",
+  "es": ""
+ },
+ {
+  "id": "0x883008",
+  "clase": "tabla",
+  "en": "Kazuya Suyama",
+  "es": ""
+ },
+ {
+  "id": "0x883016",
+  "clase": "tabla",
+  "en": "Satoshi Mitsuhara",
+  "es": ""
+ },
+ {
+  "id": "0x883028",
+  "clase": "tabla",
+  "en": "Japan Braille Library",
+  "es": ""
+ },
+ {
+  "id": "0x88303E",
+  "clase": "tabla",
+  "en": "Tomotaka Komura",
+  "es": ""
+ },
+ {
+  "id": "0x88304E",
+  "clase": "tabla",
+  "en": "Mikiko Ohhashi",
+  "es": ""
+ },
+ {
+  "id": "0x88305D",
+  "clase": "tabla",
+  "en": "Daisuke Hoshino",
+  "es": ""
+ },
+ {
+  "id": "0x88306D",
+  "clase": "tabla",
+  "en": "Kenjiro Ito",
+  "es": ""
+ },
+ {
+  "id": "0x883079",
+  "clase": "tabla",
+  "en": "Rui Kawaguchi",
+  "es": ""
+ },
+ {
+  "id": "0x883087",
+  "clase": "tabla",
+  "en": "Shunsuke Kohori",
+  "es": ""
+ },
+ {
+  "id": "0x883097",
+  "clase": "tabla",
+  "en": "Sachiko Nakamichi",
+  "es": ""
+ },
+ {
+  "id": "0x8830A9",
+  "clase": "tabla",
+  "en": "Fujiko Nomura",
+  "es": ""
+ },
+ {
+  "id": "0x8830B7",
+  "clase": "tabla",
+  "en": "Kazuki Yoshihara",
+  "es": ""
+ },
+ {
+  "id": "0x8830C8",
+  "clase": "tabla",
+  "en": "Retsuji Nomoto",
+  "es": ""
+ },
+ {
+  "id": "0x8830D7",
+  "clase": "tabla",
+  "en": "Azusa Tajima",
+  "es": ""
+ },
+ {
+  "id": "0x8830E4",
+  "clase": "tabla",
+  "en": "Shusaku Egami",
+  "es": ""
+ },
+ {
+  "id": "0x8830F2",
+  "clase": "tabla",
+  "en": "Package & Manual Illustration",
+  "es": ""
+ },
+ {
+  "id": "0x883110",
+  "clase": "tabla",
+  "en": "English Version Coordinators",
+  "es": ""
+ },
+ {
+  "id": "0x88312D",
+  "clase": "tabla",
+  "en": "Translator",
+  "es": ""
+ },
+ {
+  "id": "0x883138",
+  "clase": "tabla",
+  "en": "Text Editor",
+  "es": ""
+ },
+ {
+  "id": "0x883144",
+  "clase": "tabla",
+  "en": "NCL Coordinator",
+  "es": ""
+ },
+ {
+  "id": "0x883154",
+  "clase": "tabla",
+  "en": "Graphic Designer",
+  "es": ""
+ },
+ {
+  "id": "0x883165",
+  "clase": "tabla",
+  "en": "NOA Product Testing",
+  "es": ""
+ },
+ {
+  "id": "0x883179",
+  "clase": "tabla",
+  "en": "Hideyuki Nakajima",
+  "es": ""
+ },
+ {
+  "id": "0x88318B",
+  "clase": "tabla",
+  "en": "Hidenori Saeki",
+  "es": ""
+ },
+ {
+  "id": "0x88319A",
+  "clase": "tabla",
+  "en": "Yoko Watanabe",
+  "es": ""
+ },
+ {
+  "id": "0x8831A8",
+  "clase": "tabla",
+  "en": "Sakae Kimura",
+  "es": ""
+ },
+ {
+  "id": "0x8831B5",
+  "clase": "tabla",
+  "en": "Chiaki Shinkai",
+  "es": ""
+ },
+ {
+  "id": "0x8831C4",
+  "clase": "tabla",
+  "en": "Seth McMahill",
+  "es": ""
+ },
+ {
+  "id": "0x8831D2",
+  "clase": "tabla",
+  "en": "Nob Ogasawara",
+  "es": ""
+ },
+ {
+  "id": "0x8831E0",
+  "clase": "tabla",
+  "en": "Teresa Lillygren",
+  "es": ""
+ },
+ {
+  "id": "0x8831F1",
+  "clase": "tabla",
+  "en": "Kimiko Nakamichi",
+  "es": ""
+ },
+ {
+  "id": "0x883202",
+  "clase": "tabla",
+  "en": "Souichi Yamamoto",
+  "es": ""
+ },
+ {
+  "id": "0x883213",
+  "clase": "tabla",
+  "en": "Yuichiro Ito",
+  "es": ""
+ },
+ {
+  "id": "0x883220",
+  "clase": "tabla",
+  "en": "Thomas Hertzog",
+  "es": ""
+ },
+ {
+  "id": "0x88322F",
+  "clase": "tabla",
+  "en": "Mika Kurosawa",
+  "es": ""
+ },
+ {
+  "id": "0x88323D",
+  "clase": "tabla",
+  "en": "National Federation of the Blind",
+  "es": ""
+ },
+ {
+  "id": "0x88325E",
+  "clase": "tabla",
+  "en": "Patricia A. Maurer",
+  "es": ""
+ },
+ {
+  "id": "0x883271",
+  "clase": "tabla",
+  "en": "European Blind Union",
+  "es": ""
+ },
+ {
+  "id": "0x883286",
+  "clase": "tabla",
+  "en": "Australian Braille Authority",
+  "es": ""
+ },
+ {
+  "id": "0x8832A3",
+  "clase": "tabla",
+  "en": "Royal New Zealand Federation for the Blind",
+  "es": ""
+ },
+ {
+  "id": "0x8832CE",
+  "clase": "tabla",
+  "en": "Motoyasu Tojima",
+  "es": ""
+ },
+ {
+  "id": "0x8832DE",
+  "clase": "tabla",
+  "en": "Nicola Pratt-Barlow",
+  "es": ""
+ },
+ {
+  "id": "0x8832F2",
+  "clase": "tabla",
+  "en": "Shellie Dow",
+  "es": ""
+ },
+ {
+  "id": "0x8832FE",
+  "clase": "tabla",
+  "en": "Erik Johnson",
+  "es": ""
+ },
+ {
+  "id": "0x88380D",
+  "clase": "tabla",
+  "en": "Alaina ’Kobazco’ Robsahm",
+  "es": ""
+ },
+ {
+  "id": "0x883826",
+  "clase": "tabla",
+  "en": "marinepez",
+  "es": ""
+ },
+ {
+  "id": "0x883830",
+  "clase": "tabla",
+  "en": "Lux ’Cannons’ Thornton",
+  "es": ""
+ },
+ {
+  "id": "0x883847",
+  "clase": "tabla",
+  "en": "Jordanos",
+  "es": ""
+ },
+ {
+  "id": "0x883850",
+  "clase": "tabla",
+  "en": "Animal-nel",
+  "es": ""
+ },
+ {
+  "id": "0x88385B",
+  "clase": "tabla",
+  "en": "Muno",
+  "es": ""
+ },
+ {
+  "id": "0x883860",
+  "clase": "tabla",
+  "en": "Haxxi",
+  "es": ""
+ },
+ {
+  "id": "0x883866",
+  "clase": "tabla",
+  "en": "Ruby",
+  "es": ""
+ },
+ {
+  "id": "0x88386B",
+  "clase": "tabla",
+  "en": "Captain Kidd",
+  "es": ""
+ },
+ {
+  "id": "0x883878",
+  "clase": "tabla",
+  "en": "NyxTheShield",
+  "es": ""
+ },
+ {
+  "id": "0x883885",
+  "clase": "tabla",
+  "en": "Mimi",
+  "es": ""
+ },
+ {
+  "id": "0x88388A",
+  "clase": "tabla",
+  "en": "MelonSpeedruns",
+  "es": ""
+ },
+ {
+  "id": "0x8848D5",
+  "clase": "tabla",
+  "en": "EMERALD",
+  "es": ""
+ },
+ {
+  "id": "0x8848DD",
+  "clase": "tabla",
+  "en": "AQUA",
+  "es": ""
+ },
+ {
+  "id": "0x8848E2",
+  "clase": "tabla",
+  "en": "MAGMA",
+  "es": ""
+ },
+ {
+  "id": "0x8848E8",
+  "clase": "tabla",
+  "en": "ARCHIE",
+  "es": ""
+ },
+ {
+  "id": "0x8848EF",
+  "clase": "tabla",
+  "en": "MAXIE",
+  "es": ""
+ },
+ {
+  "id": "0x8848F5",
+  "clase": "tabla",
+  "en": "KYOGRE",
+  "es": ""
+ },
+ {
+  "id": "0x8848FC",
+  "clase": "tabla",
+  "en": "GROUDON",
+  "es": ""
+ },
+ {
+  "id": "0x884904",
+  "clase": "tabla",
+  "en": "BRENDAN",
+  "es": ""
+ },
+ {
+  "id": "0x88490C",
+  "clase": "tabla",
+  "en": "MAY",
+  "es": ""
+ },
+ {
+  "id": "0x884910",
+  "clase": "suelto",
+  "en": "EGG",
+  "es": ""
+ },
+ {
+  "id": "0x884914",
+  "clase": "suelto",
+  "en": "CAPTURE",
+  "es": ""
+ },
+ {
+  "id": "0x88491C",
+  "clase": "suelto",
+  "en": "PROF. BIRCH",
+  "es": ""
+ },
+ {
+  "id": "0x884928",
+  "clase": "suelto",
+  "en": "NEW GAME",
+  "es": ""
+ },
+ {
+  "id": "0x884931",
+  "clase": "suelto",
+  "en": "CONTINUE                                          v1.5.2",
+  "es": ""
+ },
+ {
+  "id": "0x88496A",
+  "clase": "suelto",
+  "en": "OPTION",
+  "es": ""
+ },
+ {
+  "id": "0x884971",
+  "clase": "suelto",
+  "en": "MYSTERY GIFT",
+  "es": ""
+ },
+ {
+  "id": "0x88497E",
+  "clase": "suelto",
+  "en": "MYSTERY GIFT",
+  "es": ""
+ },
+ {
+  "id": "0x88498B",
+  "clase": "suelto",
+  "en": "MYSTERY EVENTS",
+  "es": ""
+ },
+ {
+  "id": "0x88499A",
+  "clase": "suelto",
+  "en": "The Wireless Adapter is not\\nconnected.",
+  "es": ""
+ },
+ {
+  "id": "0x8849C1",
+  "clase": "suelto",
+  "en": "MYSTERY GIFT can’t be used while\\nthe Wireless Adapter is attached.",
+  "es": ""
+ },
+ {
+  "id": "0x884A04",
+  "clase": "suelto",
+  "en": "MYSTERY EVENTS can’t be used while\\nthe Wireless Adapter is attached.",
+  "es": ""
+ },
+ {
+  "id": "0x884A9E",
+  "clase": "suelto",
+  "en": "The save file is corrupted. The\\nprevious save file will be loaded.",
+  "es": ""
+ },
+ {
+  "id": "0x884AE1",
+  "clase": "suelto",
+  "en": "The save file has been erased\\ndue to corruption or damage.",
+  "es": ""
+ },
+ {
+  "id": "0x884B2F",
+  "clase": "dialogo",
+  "en": "The internal battery has run dry.\\nThe game can be played.\\pHowever, clock-based events will\\nno longer occur.",
+  "es": ""
+ },
+ {
+  "id": "0x884BAC",
+  "clase": "suelto",
+  "en": "TIME",
+  "es": ""
+ },
+ {
+  "id": "0x884C38",
+  "clase": "suelto",
+  "en": "{KEY_0A}PICK {KEY_00}NEXT {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x884C50",
+  "clase": "suelto",
+  "en": "{KEY_0A}PICK {KEY_00}{KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x884C64",
+  "clase": "suelto",
+  "en": "{KEY_00}EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x884C6B",
+  "clase": "suelto",
+  "en": "BOY",
+  "es": ""
+ },
+ {
+  "id": "0x884C6F",
+  "clase": "suelto",
+  "en": "GIRL",
+  "es": ""
+ },
+ {
+  "id": "0x884C74",
+  "clase": "tabla",
+  "en": "MARIO",
+  "es": ""
+ },
+ {
+  "id": "0x884CF0",
+  "clase": "tabla",
+  "en": "KIMMY",
+  "es": ""
+ },
+ {
+  "id": "0x884CF6",
+  "clase": "tabla",
+  "en": "TIARA",
+  "es": ""
+ },
+ {
+  "id": "0x884CFC",
+  "clase": "tabla",
+  "en": "BELLA",
+  "es": ""
+ },
+ {
+  "id": "0x884D02",
+  "clase": "tabla",
+  "en": "JAYLA",
+  "es": ""
+ },
+ {
+  "id": "0x884D08",
+  "clase": "tabla",
+  "en": "ALLIE",
+  "es": ""
+ },
+ {
+  "id": "0x884D0E",
+  "clase": "tabla",
+  "en": "LIANNA",
+  "es": ""
+ },
+ {
+  "id": "0x884D15",
+  "clase": "tabla",
+  "en": "SARA",
+  "es": ""
+ },
+ {
+  "id": "0x884D1A",
+  "clase": "tabla",
+  "en": "MONICA",
+  "es": ""
+ },
+ {
+  "id": "0x884D21",
+  "clase": "tabla",
+  "en": "CAMILA",
+  "es": ""
+ },
+ {
+  "id": "0x884D28",
+  "clase": "tabla",
+  "en": "AUBREE",
+  "es": ""
+ },
+ {
+  "id": "0x884D2F",
+  "clase": "tabla",
+  "en": "RUTHIE",
+  "es": ""
+ },
+ {
+  "id": "0x884D36",
+  "clase": "tabla",
+  "en": "HAZEL",
+  "es": ""
+ },
+ {
+  "id": "0x884D3C",
+  "clase": "tabla",
+  "en": "NADINE",
+  "es": ""
+ },
+ {
+  "id": "0x884D43",
+  "clase": "tabla",
+  "en": "TANJA",
+  "es": ""
+ },
+ {
+  "id": "0x884D49",
+  "clase": "tabla",
+  "en": "YASMIN",
+  "es": ""
+ },
+ {
+  "id": "0x884D50",
+  "clase": "tabla",
+  "en": "NICOLA",
+  "es": ""
+ },
+ {
+  "id": "0x884D57",
+  "clase": "tabla",
+  "en": "LILLIE",
+  "es": ""
+ },
+ {
+  "id": "0x884D5E",
+  "clase": "tabla",
+  "en": "TERRA",
+  "es": ""
+ },
+ {
+  "id": "0x884D64",
+  "clase": "tabla",
+  "en": "LUCY",
+  "es": ""
+ },
+ {
+  "id": "0x884D69",
+  "clase": "tabla",
+  "en": "HALIE",
+  "es": ""
+ },
+ {
+  "id": "0x884D9A",
+  "clase": "suelto",
+  "en": "????? CAPTURE",
+  "es": ""
+ },
+ {
+  "id": "0x884DFD",
+  "clase": "suelto",
+  "en": "CRY OF",
+  "es": ""
+ },
+ {
+  "id": "0x884E05",
+  "clase": "suelto",
+  "en": "SIZE COMPARED TO MARIO",
+  "es": ""
+ },
+ {
+  "id": "0x884E1C",
+  "clase": "suelto",
+  "en": "TATTLEDEX registration completed.",
+  "es": ""
+ },
+ {
+  "id": "0x884E3E",
+  "clase": "suelto",
+  "en": "HT",
+  "es": ""
+ },
+ {
+  "id": "0x884E41",
+  "clase": "suelto",
+  "en": "WT",
+  "es": ""
+ },
+ {
+  "id": "0x884E44",
+  "clase": "suelto",
+  "en": "Searching…\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x884E5C",
+  "clase": "suelto",
+  "en": "Search completed.",
+  "es": ""
+ },
+ {
+  "id": "0x884E6E",
+  "clase": "suelto",
+  "en": "No matching CAPTURES were found.",
+  "es": ""
+ },
+ {
+  "id": "0x884E8F",
+  "clase": "suelto",
+  "en": "Search for CAPTURES based on\\nselected parameters.",
+  "es": ""
+ },
+ {
+  "id": "0x884EC1",
+  "clase": "suelto",
+  "en": "Switch TATTLEDEX listings.",
+  "es": ""
+ },
+ {
+  "id": "0x884EDC",
+  "clase": "suelto",
+  "en": "Return to the TATTLEDEX.",
+  "es": ""
+ },
+ {
+  "id": "0x884EF5",
+  "clase": "suelto",
+  "en": "Select the TATTLEDEX mode.",
+  "es": ""
+ },
+ {
+  "id": "0x884F10",
+  "clase": "suelto",
+  "en": "Select the TATTLEDEX listing mode.",
+  "es": ""
+ },
+ {
+  "id": "0x884F33",
+  "clase": "suelto",
+  "en": "List by the first letter in the name.\\nSpotted CAPTURES only.",
+  "es": ""
+ },
+ {
+  "id": "0x884F70",
+  "clase": "suelto",
+  "en": "List by body color.\\nSpotted CAPTURES only.",
+  "es": ""
+ },
+ {
+  "id": "0x884F9B",
+  "clase": "suelto",
+  "en": "List by type.\\nOwned CAPTURES only.",
+  "es": ""
+ },
+ {
+  "id": "0x884FBE",
+  "clase": "suelto",
+  "en": "Execute search/switch.",
+  "es": ""
+ },
+ {
+  "id": "0x884FD5",
+  "clase": "suelto",
+  "en": "MUSHROOM KINGDOM DEX",
+  "es": ""
+ },
+ {
+  "id": "0x884FEA",
+  "clase": "suelto",
+  "en": "NATIONAL DEX",
+  "es": ""
+ },
+ {
+  "id": "0x884FF7",
+  "clase": "tabla",
+  "en": "NUMERICAL MODE",
+  "es": ""
+ },
+ {
+  "id": "0x885006",
+  "clase": "tabla",
+  "en": "A TO Z MODE",
+  "es": ""
+ },
+ {
+  "id": "0x885012",
+  "clase": "tabla",
+  "en": "HEAVIEST MODE",
+  "es": ""
+ },
+ {
+  "id": "0x885020",
+  "clase": "tabla",
+  "en": "LIGHTEST MODE",
+  "es": ""
+ }
+]

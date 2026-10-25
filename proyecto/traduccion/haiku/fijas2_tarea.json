@@ -1,0 +1,1250 @@
+[
+ {
+  "tabla": "categoria",
+  "i": 0,
+  "en": "Unknown",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 1,
+  "en": "Flytrap",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 2,
+  "en": "Tantrum",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 3,
+  "en": "Mutant Plant",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 4,
+  "en": "Inky",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 5,
+  "en": "WaterBalloon",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 6,
+  "en": "Giant Squid",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 7,
+  "en": "Explosive",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 8,
+  "en": "Chucking",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 9,
+  "en": "Royal",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 10,
+  "en": "Chestnut",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 11,
+  "en": "Quad Nut",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 12,
+  "en": "Marching",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 13,
+  "en": "Charging",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 14,
+  "en": "Fishy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 15,
+  "en": "Chomping",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 16,
+  "en": "Pin Fish",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 17,
+  "en": "Lava Bubble",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 18,
+  "en": "Lava Dino",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 19,
+  "en": "Buddy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 20,
+  "en": "Triple Bud",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 21,
+  "en": "Masked",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 22,
+  "en": "Artillery",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 23,
+  "en": "Swarming",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 24,
+  "en": ":3",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 25,
+  "en": "Digging",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 26,
+  "en": "Digging",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 27,
+  "en": "Mining",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 28,
+  "en": "Sad Stone",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 29,
+  "en": "URGH!",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 30,
+  "en": "Walking Wall",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 31,
+  "en": "Tricky",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 32,
+  "en": "Hot Air",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 33,
+  "en": "Royal",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 34,
+  "en": "Fire Breath",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 35,
+  "en": "Stomp Dino",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 36,
+  "en": "Tiny Dragon",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 37,
+  "en": "Chubby Dino",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 38,
+  "en": "Friend",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 39,
+  "en": "Chonky Dino",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 40,
+  "en": "Red Friend",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 41,
+  "en": "Blue Friend",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 42,
+  "en": "YellowFriend",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 43,
+  "en": "Iconic",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 44,
+  "en": "Fab Flower",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 45,
+  "en": "Gold Flower",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 46,
+  "en": "Bat",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 47,
+  "en": "Bat",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 48,
+  "en": "Rock Hard",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 49,
+  "en": "Steel Clad",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 50,
+  "en": "Sharp Steel",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 51,
+  "en": "Ammunition",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 52,
+  "en": "Ammunition",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 53,
+  "en": "Identity",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 54,
+  "en": "Reckless",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 55,
+  "en": "A. Football",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 56,
+  "en": "Penguin",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 57,
+  "en": "Penguin",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 58,
+  "en": "Cave",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 59,
+  "en": "Ambush",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 60,
+  "en": "Ouchie",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 61,
+  "en": "Spectator",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 62,
+  "en": "Spit-up",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 63,
+  "en": "Clubbing",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 64,
+  "en": "Sand Cactus",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 65,
+  "en": "Venom Spine",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 66,
+  "en": "Loyal",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 67,
+  "en": "Loyal",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 68,
+  "en": "Undying",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 69,
+  "en": "Flipping",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 70,
+  "en": "Tropical",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 71,
+  "en": "Cute Doggy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 72,
+  "en": "Bro",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 73,
+  "en": "Bully",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 74,
+  "en": "Chilly",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 75,
+  "en": "Jet",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 76,
+  "en": "Royal",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 77,
+  "en": "Real Dino",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 78,
+  "en": "Breezy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 79,
+  "en": "Gusty",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 80,
+  "en": "Stretchy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 81,
+  "en": "Annoying",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 82,
+  "en": "Bloated",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 83,
+  "en": "Spooky",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 84,
+  "en": "Pest",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 85,
+  "en": "Super Pest",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 86,
+  "en": "Veggie",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 87,
+  "en": "Veggie",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 88,
+  "en": "Stomping",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 89,
+  "en": "Giant Rock",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 90,
+  "en": "Wonder",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 91,
+  "en": "Mini Shroom",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 92,
+  "en": "ZombieShroom",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 93,
+  "en": "Alien Shroom",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 94,
+  "en": "Ice Wizard",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 95,
+  "en": "Magic",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 96,
+  "en": "Gassy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 97,
+  "en": "Gassy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 98,
+  "en": "Loyal",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 99,
+  "en": "Royal",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 100,
+  "en": "Charge",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 101,
+  "en": "Supercharge",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 102,
+  "en": "Imposter",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 103,
+  "en": "Web Slinging",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 104,
+  "en": "Web Slinging",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 105,
+  "en": "Undead",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 106,
+  "en": "Sleep Mode",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 107,
+  "en": ":D",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 108,
+  "en": ">:(",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 109,
+  "en": "Star Friend",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 110,
+  "en": "Star Friend",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 111,
+  "en": "Scaredy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 112,
+  "en": "Hated by Dr.",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 113,
+  "en": "Ghost Dino",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 114,
+  "en": "Nippy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 115,
+  "en": "Munchy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 116,
+  "en": "Combat Ready",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 117,
+  "en": "Terrible Toy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 118,
+  "en": "Good Boy",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 119,
+  "en": "I.P.",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 120,
+  "en": "Kidnapper",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 121,
+  "en": "Sorcerer",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 122,
+  "en": "Jump Scare",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 123,
+  "en": "Frostbite",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 124,
+  "en": "Frosty The",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 125,
+  "en": "Launching",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 126,
+  "en": "Staring",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 127,
+  "en": "Disaster",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 128,
+  "en": "Chimp",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 129,
+  "en": "Water Skater",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 130,
+  "en": "Water Skater",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 131,
+  "en": "Flower",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 132,
+  "en": "Spinning",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 133,
+  "en": "Thieving",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 134,
+  "en": "Awesome",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 135,
+  "en": "Awesome",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 136,
+  "en": "Pest",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 137,
+  "en": "Pest",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 138,
+  "en": "Glue Trap",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 139,
+  "en": "Just a Ghost",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 140,
+  "en": "Rolling",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 141,
+  "en": "Rolling",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 142,
+  "en": "Persona 5",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 143,
+  "en": "Dusty",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 144,
+  "en": "Locking",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 145,
+  "en": "Formation",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 146,
+  "en": "King’s Sword",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 147,
+  "en": "Paper Dragon",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 148,
+  "en": "Dark Dragon",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 149,
+  "en": "Bone Dragon",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 150,
+  "en": "Nightmare",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 151,
+  "en": "Hedgehog",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 152,
+  "en": "Robot",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 153,
+  "en": "Hated by Dr.",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 154,
+  "en": "Hated by Dr.",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ },
+ {
+  "tabla": "categoria",
+  "i": 155,
+  "en": "Frank",
+  "oficial_completo": "",
+  "max_letras": 12,
+  "nota": "categoría de la TATTLEDEX («CAPTURA X»): tipo «Seed»→«Semilla». Mantén «Unknown»→«Desconocido» si cabe"
+ }
+]

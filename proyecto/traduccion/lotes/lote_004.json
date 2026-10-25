@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x247AA1",
+  "clase": "dialogo",
+  "en": "If a POKéMON likes you a lot, RETURN’s\\npower is enhanced.\\pIf it doesn’t like you, FRUSTRATION’s\\npower goes up.",
+  "es": ""
+ },
+ {
+  "id": "0x247B10",
+  "clase": "dialogo",
+  "en": "Oh, yes. In about {STR_VAR_1} or so days,\\nI should be getting a good TM or two.\\pYou should come see me then.\\nI’ll give you a TM that’s suitable for\\lyour POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x247BA9",
+  "clase": "dialogo",
+  "en": "AZURILL: Rurii.",
+  "es": ""
+ },
+ {
+  "id": "0x247BB9",
+  "clase": "dialogo",
+  "en": "It appears to be very friendly with the\\nTRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x247BEA",
+  "clase": "dialogo",
+  "en": "AZURILL: Rururi!",
+  "es": ""
+ },
+ {
+  "id": "0x247BFB",
+  "clase": "dialogo",
+  "en": "It doesn’t appear to like the TRAINER\\nvery much.",
+  "es": ""
+ },
+ {
+  "id": "0x247DA3",
+  "clase": "dialogo",
+  "en": "Oh, so this is a {STR_VAR_1}?\\pIt’s sort of like a {STR_VAR_2},\\nand yet it’s subtly different.\\pThank you!",
+  "es": ""
+ },
+ {
+  "id": "0x247DFA",
+  "clase": "dialogo",
+  "en": "No, no, no! I won’t accept any\\nless than a real {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x247E2E",
+  "clase": "dialogo",
+  "en": "Oh, so you’re not going to go through\\nwith this?\\pThat’s cool. I’m not desperate to make\\na trade or anything.",
+  "es": ""
+ },
+ {
+  "id": "0x247E9B",
+  "clase": "dialogo",
+  "en": "I know I could go looking for one\\non my own, but…\\pBut I really wanted to get a BAGON\\nthat another TRAINER caught…",
+  "es": ""
+ },
+ {
+  "id": "0x247F0D",
+  "clase": "dialogo",
+  "en": "Is that a POKéDEX?\\pDid you get to meet a lot of different\\nPOKéMON?\\pI wish I was like you.",
+  "es": ""
+ },
+ {
+  "id": "0x248033",
+  "clase": "dialogo",
+  "en": "A sky POKéMON!\\nA sky POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x248051",
+  "clase": "dialogo",
+  "en": "Where did you come from?",
+  "es": ""
+ },
+ {
+  "id": "0x24806A",
+  "clase": "dialogo",
+  "en": "Yes?\\nYES TOWN?\\pI’ve never heard of a place like that.",
+  "es": ""
+ },
+ {
+  "id": "0x2480A0",
+  "clase": "dialogo",
+  "en": "No? That doesn’t make any sense.\\nYou have to come from somewhere.\\pOh! Wait! You’re not going to say you\\nwere born at the bottom of the sea?",
+  "es": ""
+ },
+ {
+  "id": "0x24817D",
+  "clase": "dialogo",
+  "en": "Oh! Oh my!\\nI can see MIRAGE ISLAND today!",
+  "es": ""
+ },
+ {
+  "id": "0x2481A7",
+  "clase": "dialogo",
+  "en": "MIRAGE ISLAND…\\pIt must become visible and invisible\\ndepending on the weather conditions\\lthat make mirages appear.\\pOr is it really appearing and\\ndisappearing?",
+  "es": ""
+ },
+ {
+  "id": "0x248469",
+  "clase": "dialogo",
+  "en": "I wonder how our WALLY is doing?",
+  "es": ""
+ },
+ {
+  "id": "0x24848A",
+  "clase": "dialogo",
+  "en": "{PLAYER}{KUN}! Please excuse us for\\ndragging you here this way.\\pBut our WALLY’s become very healthy\\nsince he went to VERDANTURF TOWN.\\pWe owe it all to you!\\pWhen WALLY left town, you helped\\nhim catch a POKéMON, right?\\pI think that made WALLY really\\nhappy.\\pActually, not just WALLY.\\nIt made me, his father, happy too.\\pHappy that he’s gained such a great\\nfriend as you.\\pThis isn’t a bribe or anything, but\\nI’d really like you to have this.",
+  "es": ""
+ },
+ {
+  "id": "0x248636",
+  "clase": "dialogo",
+  "en": "If your POKéMON can SURF, you’ll be\\nable to go to all sorts of places.",
+  "es": ""
+ },
+ {
+  "id": "0x24867D",
+  "clase": "dialogo",
+  "en": "WALLY’s coming home soon.\\nI’m looking forward to that.",
+  "es": ""
+ },
+ {
+  "id": "0x2486B4",
+  "clase": "dialogo",
+  "en": "Oh? You met WALLY in\\nEVER GRANDE CITY?\\pOh, {PLAYER}{KUN}, don’t be silly.\\pHe may have gotten healthy, but he\\ncan’t go somewhere far away like\\lthat all by himself.",
+  "es": ""
+ },
+ {
+  "id": "0x24874E",
+  "clase": "dialogo",
+  "en": "WALLY was really happy when he told\\nus that he caught a POKéMON.\\pIt’s been ages since I’ve seen him\\nsmile like that.",
+  "es": ""
+ },
+ {
+  "id": "0x2487C3",
+  "clase": "dialogo",
+  "en": "I want you to keep this a secret\\nfrom my husband…\\pBut our WALLY left VERDANTURF TOWN\\nwithout telling anyone.\\pYou know, WALLY is frail, but\\nhe’s surprisingly strong-willed.\\pI’m sure that he’ll come back safe\\nand sound one day!",
+  "es": ""
+ },
+ {
+  "id": "0x2498CD",
+  "clase": "dialogo",
+  "en": "Um… I…\\nI’d like to get a POKéMON, please…",
+  "es": ""
+ },
+ {
+  "id": "0x2498F7",
+  "clase": "dialogo",
+  "en": "DAD: Hm? You’re… Uh… Oh, right.\\nYou’re WALLY, right?",
+  "es": ""
+ },
+ {
+  "id": "0x24992C",
+  "clase": "dialogo",
+  "en": "WALLY: I’m going to go stay with my\\nrelatives in VERDANTURF TOWN.\\pI thought I would be lonely by myself,\\nso I wanted to take a POKéMON along.\\pBut I’ve never caught a POKéMON before.\\nI don’t know how…",
+  "es": ""
+ },
+ {
+  "id": "0x2499F4",
+  "clase": "dialogo",
+  "en": "DAD: Hm. I see.",
+  "es": ""
+ },
+ {
+  "id": "0x249A04",
+  "clase": "dialogo",
+  "en": "DAD: {PLAYER}, you heard that,\\nright?\\pGo with WALLY and make sure that he\\nsafely catches a POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x249A62",
+  "clase": "dialogo",
+  "en": "WALLY, here, I’ll loan you my POKéMON.\\pWALLY received a ZIGZAGOON!",
+  "es": ""
+ },
+ {
+  "id": "0x249AA5",
+  "clase": "dialogo",
+  "en": "WALLY: Oh, wow!\\nA POKéMON!\\pDAD: Hm. I’ll give you a POKé BALL, too.\\nGo for it!\\pWALLY received a POKé BALL!",
+  "es": ""
+ },
+ {
+  "id": "0x249B10",
+  "clase": "dialogo",
+  "en": "WALLY: Oh, wow!\\nThank you!",
+  "es": ""
+ },
+ {
+  "id": "0x249B2B",
+  "clase": "dialogo",
+  "en": "{PLAYER}… Would you really come\\nwith me?",
+  "es": ""
+ },
+ {
+  "id": "0x249B4E",
+  "clase": "dialogo",
+  "en": "DAD: So, did it work out?",
+  "es": ""
+ },
+ {
+  "id": "0x249B68",
+  "clase": "dialogo",
+  "en": "WALLY: Thank you, yes, it did.\\nHere’s your POKéMON back.\\p{PLAYER}, thank you for coming along\\nwith me.\\pYou two are why I was able to catch\\nmy POKéMON.\\pI promise I’ll take really good\\ncare of it.\\pOh! My mom’s waiting for me,\\nso I have to go!\\pBye, {PLAYER}!",
+  "es": ""
+ },
+ {
+  "id": "0x249C5C",
+  "clase": "dialogo",
+  "en": "DAD: Now…\\p{PLAYER}, if you want to become a\\nstrong TRAINER, here’s my advice.\\pHead for RUSTBORO CITY beyond this\\ntown.\\pThere, you should challenge\\nthe GYM LEADER, ROXANNE.\\pAfter her, go on to other POKéMON\\nGYMS and defeat their LEADERS.\\pCollect BADGES from them,\\nunderstood?\\pOf course, I’m a GYM LEADER, too.\\nWe’ll battle one day, {PLAYER}.\\pBut that’s only after you become\\nstronger.",
+  "es": ""
+ },
+ {
+  "id": "0x249DD0",
+  "clase": "dialogo",
+  "en": "DAD: Hm? Aren’t you going to the\\nPOKéMON GYM in RUSTBORO CITY?\\pThere’s no challenge for me to\\nbattle a greenhorn TRAINER.\\p{PLAYER}, I want you to challenge me\\nwhen you become a lot stronger.\\pI’ll battle you, {PLAYER}, when you\\ncan show me four GYM BADGES, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x249ECA",
+  "clase": "dialogo",
+  "en": "DAD: I see… So, you’ve beaten\\nthe GYM LEADER in RUSTBORO CITY.\\pBut there are many more TRAINERS\\nwho are stronger than you, {PLAYER}.\\pAcross the sea in DEWFORD TOWN is a\\nGYM LEADER named BRAWLY.\\pYou should go challenge him.",
+  "es": ""
+ },
+ {
+  "id": "0x249FA3",
+  "clase": "dialogo",
+  "en": "DAD: Hm… {PLAYER}, you have gotten\\nstronger.\\pI can tell by the number of BADGES\\nthat you’ve earned.",
+  "es": ""
+ },
+ {
+  "id": "0x24A001",
+  "clase": "dialogo",
+  "en": "DAD: Hm…\\nSo, you did get four GYM BADGES.\\pFine, as I promised, we will have\\na POKéMON battle.\\p{PLAYER}…\\pI’m so happy that I can have\\na real battle with my own child.\\pBut, a battle is a battle!\\pI will do everything in my power as\\na GYM LEADER to win.\\p{PLAYER}, you’d better give it your\\nbest shot, too!",
+  "es": ""
+ },
+ {
+  "id": "0x24A123",
+  "clase": "dialogo",
+  "en": "…\\pI… I can’t…\\pI can’t believe it. {PLAYER}…\\pI lost to {PLAYER}?\\pBut, rules are rules!\\nHere, take this.",
+  "es": ""
+ },
+ {
+  "id": "0x24A17E",
+  "clase": "dialogo",
+  "en": "{PLAYER} received the BALANCE BADGE\\nfrom DAD!",
+  "es": ""
+ },
+ {
+  "id": "0x24A1A6",
+  "clase": "dialogo",
+  "en": "DAD: With that BADGE, the DEFENSE\\nof all your POKéMON will increase.\\pPOKéMON that know the HM move SURF\\nwill be able to travel over water.\\pThis is my gift to you. {PLAYER}, I’m\\nsure you can use it correctly.",
+  "es": ""
+ },
+ {
+  "id": "0x24A270",
+  "clase": "dialogo",
+  "en": "DAD: TM42 contains FACADE.\\pIt doubles the power of moves if\\nthe POKéMON is poisoned, paralyzed,\\lor burned.\\pIt might be able to turn a bad\\nsituation into an advantage.",
+  "es": ""
+ },
+ {
+  "id": "0x24A317",
+  "clase": "dialogo",
+  "en": "DAD: As the GYM LEADER, I can’t\\nexpress how upset I am…\\pBut as a father, it makes me both\\nhappy and a little sad. It’s odd…",
+  "es": ""
+ },
+ {
+  "id": "0x24A393",
+  "clase": "dialogo",
+  "en": "Ah, there you are, {PLAYER}{KUN}!\\pPlease come with me.\\nI have something I want you to have.",
+  "es": ""
+ },
+ {
+  "id": "0x24A3E6",
+  "clase": "dialogo",
+  "en": "NORMAN, you don’t mind, do you?\\pLet me borrow your {PLAYER}{KUN} for\\na minute or two.",
+  "es": ""
+ },
+ {
+  "id": "0x24A433",
+  "clase": "dialogo",
+  "en": "DAD: {PLAYER}, you should go visit\\nyour mother every so often.\\pI’m going to stay here and redouble\\nmy training.\\pIt would bother me as a TRAINER to\\nnot avenge my loss to you, {PLAYER}!",
+  "es": ""
+ },
+ {
+  "id": "0x24A4DF",
+  "clase": "dialogo",
+  "en": "DAD: {PLAYER}, how are things going?\\pThe world of POKéMON is deep.\\pI honestly think that no amount of\\ntraining would ever be enough.",
+  "es": ""
+ },
+ {
+  "id": "0x24A55E",
+  "clase": "dialogo",
+  "en": "Hey, how’s it going, CHAMPION-\\nbound {PLAYER}?\\pThe doors in this GYM open when you\\nbeat the awaiting TRAINERS.\\pWhoops! The doors in this room are\\nalready open, so don’t attack me!\\pThe TRAINERS of PETALBURG GYM\\nuse all kinds of items.\\pThe door at the left leads to\\nthe SPEED ROOM.\\pThe door at the right leads to\\nthe ACCURACY ROOM.\\pThe room’s name will be on\\nthe door, so choose carefully.\\pOnce you’ve chosen the door…\\nWell, hey, go for it!",
+  "es": ""
+ },
+ {
+  "id": "0x24A70F",
+  "clase": "dialogo",
+  "en": "{PLAYER}! Whoa! You’ve overcome even\\nyour own father!\\pLike, whoa!\\nWhat a stunning turn of events!",
+  "es": ""
+ },
+ {
+  "id": "0x24A76B",
+  "clase": "dialogo",
+  "en": "The ability to attack before the\\nopponent…\\pJust that alone puts me at a great\\nadvantage, don’t you agree?",
+  "es": ""
+ },
+ {
+  "id": "0x24A7D5",
+  "clase": "dialogo",
+  "en": "That was a magnificent battle!",
+  "es": ""
+ },
+ {
+  "id": "0x24A7F4",
+  "clase": "dialogo",
+  "en": "Go on to the next room where a new\\nchallenge awaits you.\\pAt the left is the CONFUSION ROOM.\\pThe right door leads to the DEFENSE\\nROOM.",
+  "es": ""
+ },
+ {
+  "id": "0x24A87A",
+  "clase": "dialogo",
+  "en": "Whomever you beat, and whomever you\\nmay lose to, you never shirk from\\ltraining yourself and your POKéMON.\\pThat’s what I think being a\\nGYM LEADER is all about.",
+  "es": ""
+ },
+ {
+  "id": "0x24A919",
+  "clase": "dialogo",
+  "en": "This is the CONFUSION ROOM.\\pLet me see how well bonded you are\\nwith your POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x24A96B",
+  "clase": "dialogo",
+  "en": "I couldn’t confuse your team enough…\\nYou share a strong bond together.",
+  "es": ""
+ },
+ {
+  "id": "0x24A9B2",
+  "clase": "dialogo",
+  "en": "The next room is the STRENGTH ROOM.\\nCan you withstand brute force?",
+  "es": ""
+ },
+ {
+  "id": "0x24A9F5",
+  "clase": "dialogo",
+  "en": "After you beat our LEADER, the\\ntraining has become a lot tougher.",
+  "es": ""
+ },
+ {
+  "id": "0x24AA37",
+  "clase": "dialogo",
+  "en": "Just when you think you’re going to\\nwin, your opponent restores HP…\\pCan you just imagine how awful that\\nmust feel?\\pI’ll show you exactly how awful it\\nfeels!",
+  "es": ""
+ },
+ {
+  "id": "0x24AAD4",
+  "clase": "dialogo",
+  "en": "I couldn’t restore HP enough…\\nWhat ATTACK power…",
+  "es": ""
+ },
+ {
+  "id": "0x24AB05",
+  "clase": "dialogo",
+  "en": "I should have expected no less from\\nour LEADER’s kid.\\pNo, wait! A TRAINER’s abilities are\\nearned only through effort.\\pI lost because my own efforts\\nweren’t enough.\\pGo on! The ONE-HIT KO ROOM is next.",
+  "es": ""
+ },
+ {
+  "id": "0x24ABCD",
+  "clase": "dialogo",
+  "en": "I’m going to keep training at GYMS.\\nOne day, I’ll become a LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x24AC10",
+  "clase": "dialogo",
+  "en": "I’m not going to take it easy just\\nbecause you’re our LEADER’s kid.\\pI’ll show you how horrid it is for\\na POKéMON to take a critical hit!",
+  "es": ""
+ },
+ {
+  "id": "0x24AC99",
+  "clase": "dialogo",
+  "en": "Your power…\\nYou’re the real deal.",
+  "es": ""
+ },
+ {
+  "id": "0x24ACBB",
+  "clase": "dialogo",
+  "en": "Your father really is strong.\\nHe’s a TRAINER worth my respect.\\pAnd, I sense the same glow coming\\nfrom you as your father.\\pI hope that you’ll stage a terrific\\nbattle with your father!",
+  "es": ""
+ },
+ {
+  "id": "0x24AD72",
+  "clase": "dialogo",
+  "en": "Since your dad became the LEADER,\\nthe TRAINERS of PETALBURG CITY have\\lbecome a lot tougher.",
+  "es": ""
+ },
+ {
+  "id": "0x24ADCE",
+  "clase": "dialogo",
+  "en": "Giggle…\\nThis is the ACCURACY ROOM.\\pIt’s pretty nasty when every attack\\nlands without fail.",
+  "es": ""
+ },
+ {
+  "id": "0x24AE29",
+  "clase": "dialogo",
+  "en": "You were a cut above me…",
+  "es": ""
+ },
+ {
+  "id": "0x24AE42",
+  "clase": "dialogo",
+  "en": "There are some even stronger\\nTRAINERS waiting for you.\\pThe left is the DEFENSE ROOM, and\\nthe right is the RECOVERY ROOM.\\pYour POKéMON’s ATTACK power will be\\non trial either way.",
+  "es": ""
+ },
+ {
+  "id": "0x24AEF4",
+  "clase": "dialogo",
+  "en": "Do you know what we’re trying to\\nachieve as TRAINERS?\\pWe’re striving to become soul mates\\nwith our POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x24AF60",
+  "clase": "dialogo",
+  "en": "The higher the DEFENSE, the more\\nreckless I can be in attack.",
+  "es": ""
+ },
+ {
+  "id": "0x24AF9E",
+  "clase": "dialogo",
+  "en": "Our defenses weren’t enough…",
+  "es": ""
+ },
+ {
+  "id": "0x24AFBB",
+  "clase": "dialogo",
+  "en": "I think you’ve taught me a valuable\\nlesson here.\\pNow, go on! The left door goes to\\nthe STRENGTH ROOM.\\pThe right door opens to\\nthe ONE-HIT KO ROOM.\\pBoth of them have TRAINERS who are\\nskilled at offense.",
+  "es": ""
+ },
+ {
+  "id": "0x24B085",
+  "clase": "dialogo",
+  "en": "Hi! Have you tried using SURF?",
+  "es": ""
+ },
+ {
+  "id": "0x24B0A4",
+  "clase": "dialogo",
+  "en": "Our GYM LEADER told us to go all out\\nand beat you.\\pEven if you happen to be the\\nLEADER’s kid!",
+  "es": ""
+ },
+ {
+  "id": "0x24B102",
+  "clase": "dialogo",
+  "en": "But… I went all out!",
+  "es": ""
+ },
+ {
+  "id": "0x24B117",
+  "clase": "dialogo",
+  "en": "The way you use your POKéMON…\\nIt’s like your father’s style.\\pGo on through! The GYM LEADER, your\\nfather, is waiting!",
+  "es": ""
+ },
+ {
+  "id": "0x24B18C",
+  "clase": "dialogo",
+  "en": "Sure, it’s fine to make your POKéMON\\nstronger.\\pBut what decides the winner?\\pWhy, it’s the feelings TRAINERS have\\nfor their POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x24B210",
+  "clase": "dialogo",
+  "en": "This door appears to be locked\\nright now…",
+  "es": ""
+ },
+ {
+  "id": "0x24B23A",
+  "clase": "dialogo",
+  "en": "“SPEED ROOM,” the sign says.\\pDo you want to go through?",
+  "es": ""
+ },
+ {
+  "id": "0x24B29C",
+  "clase": "dialogo",
+  "en": "“ACCURACY ROOM,” the sign says.\\pDo you want to go through?",
+  "es": ""
+ },
+ {
+  "id": "0x24B2D7",
+  "clase": "dialogo",
+  "en": "“CONFUSION ROOM,” the sign says.\\pDo you want to go through?",
+  "es": ""
+ },
+ {
+  "id": "0x24B313",
+  "clase": "dialogo",
+  "en": "“DEFENSE ROOM,” the sign says.\\pDo you want to go through?",
+  "es": ""
+ },
+ {
+  "id": "0x24B34D",
+  "clase": "dialogo",
+  "en": "“RECOVERY ROOM,” the sign says.\\pDo you want to go through?",
+  "es": ""
+ },
+ {
+  "id": "0x24B388",
+  "clase": "dialogo",
+  "en": "“STRENGTH ROOM,” the sign says.\\pDo you want to go through?",
+  "es": ""
+ },
+ {
+  "id": "0x24B3C3",
+  "clase": "dialogo",
+  "en": "“ONE-HIT KO ROOM,” the sign says.\\pDo you want to go through?",
+  "es": ""
+ },
+ {
+  "id": "0x24B400",
+  "clase": "dialogo",
+  "en": "“GYM LEADER’S ROOM\\p“See for yourself what POKéMON await\\nyou!” the sign says.\\pDo you want to go through?",
+  "es": ""
+ },
+ {
+  "id": "0x24B468",
+  "clase": "dialogo",
+  "en": "PETALBURG CITY POKéMON GYM",
+  "es": ""
+ },
+ {
+  "id": "0x24B483",
+  "clase": "dialogo",
+  "en": "PETALBURG CITY POKéMON GYM\\pNORMAN’S CERTIFIED TRAINERS:\\n{PLAYER}",
+  "es": ""
+ },
+ {
+  "id": "0x24B4BE",
+  "clase": "dialogo",
+  "en": "DAD: {PLAYER}…\\nI had a feeling that you would come.\\pI would never refuse to accept\\na challenge from you.\\pYou do understand, don’t you?\\pInside a GYM, it doesn’t matter that\\nwe are a parent and child.\\p…No, because we are parent and child,\\nwe owe it to each other to do the best\\lwe can. Isn’t that right, {PLAYER}?",
+  "es": ""
+ },
+ {
+  "id": "0x24B5EA",
+  "clase": "dialogo",
+  "en": "Uh… Haha…\\nMaybe that was going too hard…",
+  "es": ""
+ },
+ {
+  "id": "0x24B613",
+  "clase": "dialogo",
+  "en": "DAD: {PLAYER}…\\nWhat is your dream?\\pMy dream…\\nHahaha…\\lIt has already come true, actually.",
+  "es": ""
+ },
+ {
+  "id": "0x24B666",
+  "clase": "dialogo",
+  "en": "DAD: {PLAYER}…\\nI had a feeling that you would come.\\pI would never refuse to accept\\na challenge from you.\\pYou do understand, don’t you?\\pInside a GYM, it doesn’t matter that\\nwe are a parent and child.\\pHm? Wait a second, {PLAYER}.\\pDo you only have one POKéMON that is\\ncapable of battle?\\pSorry, but you’ll have to come back\\nwith at least two POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x24B817",
+  "clase": "dialogo",
+  "en": "Sigh…\\pI wish I could go on an adventure\\nwith some POKéMON…\\pCrawl through some damp grass…\\nClimb rocky, rugged mountains…\\pCross the raging seas…\\nWander about in dark caves…\\pAnd, sometimes, even get a little\\nhomesick…\\pIt must be fabulous to travel!",
+  "es": ""
+ },
+ {
+  "id": "0x24B985",
+  "clase": "dialogo",
+  "en": "I battled NORMAN once, but, whew,\\nhe was way too strong.\\pHow would I put it?\\pI just got the feeling that he\\nlives for POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x24BAF2",
+  "clase": "dialogo",
+  "en": "When my POKéMON ate an\\nORAN BERRY, it regained HP!",
+  "es": ""
+ },
+ {
+  "id": "0x24BB25",
+  "clase": "dialogo",
+  "en": "There are many types of POKéMON.\\pAll types have their strengths and\\nweaknesses against other types.\\pDepending on the types of POKéMON,\\na battle could be easy or hard.",
+  "es": ""
+ },
+ {
+  "id": "0x24BBCC",
+  "clase": "dialogo",
+  "en": "For example, your TREECKO\\nis a GRASS type.\\pIt’s strong against the WATER and\\nGROUND types.\\pBut, it’s weak against FIRE-type\\nPOKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x24BC51",
+  "clase": "dialogo",
+  "en": "For example, your TORCHIC\\nis a FIRE type.\\pIt’s strong against the GRASS and\\nBUG types.\\pBut, it’s weak against WATER-type\\nPOKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x24BCD3",
+  "clase": "dialogo",
+  "en": "For example, your MUDKIP\\nis a WATER type.\\pIt’s strong against the FIRE type.\\pBut, it’s weak against GRASS-type\\nand ELECTRIC-type POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x24BE7C",
+  "clase": "dialogo",
+  "en": "Do you use REPEL?\\nIt keeps POKéMON away, so it’s\\luseful when you’re in a hurry.",
+  "es": ""
+ },
+ {
+  "id": "0x24BECC",
+  "clase": "dialogo",
+  "en": "Do you have any ANTIDOTES with\\nyou?\\pIf you walk around with a poisoned\\nPOKéMON, it will lose HP until it faints.\\lTake some ANTIDOTES with you.",
+  "es": ""
+ },
+ {
+  "id": "0x24C0C1",
+  "clase": "dialogo",
+  "en": "Hm?\\nHi, I’m DOCK.\\pCAPT. STERN commissioned me to\\ndesign a ferry.\\pOh! That there…\\nAre they DEVON GOODS?\\pBut, hmm…\\nThis won’t do…\\pCAPT. STERN went off somewhere.\\nHe said he had some work to do.\\pCould I get you to go find CAPT.\\nSTERN and deliver that to him?",
+  "es": ""
+ },
+ {
+  "id": "0x24C1C1",
+  "clase": "dialogo",
+  "en": "DOCK: Where could CAPT. STERN have\\ngone off to?\\pCould you go find CAPT. STERN and\\ndeliver that parcel to him?",
+  "es": ""
+ },
+ {
+  "id": "0x24C22F",
+  "clase": "dialogo",
+  "en": "DOCK: Shipbuilding is an art.\\pA lot of things can’t be figured out\\njust by calculating.\\pI really could use advice from a veteran\\nwho knows the seas…",
+  "es": ""
+ },
+ {
+  "id": "0x24C2C4",
+  "clase": "dialogo",
+  "en": "DOCK: Hi! MR. BRINEY’s joined us to\\nlend us his help.\\pThanks to the veteran sailor, the\\nferry is steadily coming together.",
+  "es": ""
+ },
+ {
+  "id": "0x24C33F",
+  "clase": "dialogo",
+  "en": "DOCK: The ferry is finally ready!\\pThe new S.S. TIDAL is truly a marvel\\nof technology!\\pBut, I get the feeling that we can\\nmake something even better.\\pYou know, there’s never an end to\\ntechnology’s march.",
+  "es": ""
+ },
+ {
+  "id": "0x24C574",
+  "clase": "dialogo",
+  "en": "The seasons, the weather, where\\nthe moon sits in the sky…\\pThese and other conditions make\\nthe sea change its expression.\\pThat’s right!\\nThe sea is like a living thing!",
+  "es": ""
+ },
+ {
+  "id": "0x24C61B",
+  "clase": "dialogo",
+  "en": "I get seasick real easily.\\nSo I get to help out here instead.",
+  "es": ""
+ },
+ {
+  "id": "0x24C6D6",
+  "clase": "dialogo",
+  "en": "Don’t you think it’s strange that\\na ship made of heavy iron floats?\\pIt floats because of a principle\\ncalled buoyancy.",
+  "es": ""
+ },
+ {
+  "id": "0x24CC78",
+  "clase": "dialogo",
+  "en": "That’s, like, TM41, you know?\\nHey, it’s TORMENT, you hearing me?\\pLike, it won’t let the other guy\\nuse the same move twice in a row, see?\\pHey, now, you listen here, like,\\nI’m not laying a torment on you!",
+  "es": ""
+ },
+ {
+  "id": "0x24CD43",
+  "clase": "dialogo",
+  "en": "I don’t really like BUG POKéMON,\\nbut maybe I’ll try using some for\\la change of pace.\\pWho knows, I might even get to like\\nthem!",
+  "es": ""
+ },
+ {
+  "id": "0x24CDC2",
+  "clase": "dialogo",
+  "en": "You can battle all you want here even\\nif you don’t have any tough POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x24CE0D",
+  "clase": "dialogo",
+  "en": "Wouldn’t it be nice if they had more of\\na selection?",
+  "es": ""
+ },
+ {
+  "id": "0x24DC1B",
+  "clase": "dialogo",
+  "en": "Which POKéMON’s nickname should\\nI critique?",
+  "es": ""
+ },
+ {
+  "id": "0x24DC47",
+  "clase": "dialogo",
+  "en": "Hmmm… {STR_VAR_1}, is it? That is\\nquite a fine name you bestowed.\\pBut! What say you, if I were to\\nsuggest a slightly better name?",
+  "es": ""
+ },
+ {
+  "id": "0x24DCC0",
+  "clase": "dialogo",
+  "en": "Ah, good. Then, what shall the new\\nnickname be?",
+  "es": ""
+ },
+ {
+  "id": "0x24DCF0",
+  "clase": "dialogo",
+  "en": "Done! From now on, this POKéMON\\nshall be known as {STR_VAR_1}!\\pIt is a better name than before!\\nHow fortunate for you!",
+  "es": ""
+ },
+ {
+  "id": "0x24DD5E",
+  "clase": "dialogo",
+  "en": "I see.\\nDo come visit again.",
+  "es": ""
+ },
+ {
+  "id": "0x24DD7A",
+  "clase": "dialogo",
+  "en": "Done! From now on, this POKéMON\\nshall be known as {STR_VAR_1}!\\pIt looks no different from before,\\nand yet, this is vastly superior!\\pHow fortunate for you!",
+  "es": ""
+ },
+ {
+  "id": "0x24DE0C",
+  "clase": "dialogo",
+  "en": "Hmmm… {STR_VAR_1} it is!\\pThis is a magnificent nickname!\\nIt is impeccably beyond reproach!\\pYou’ll do well to cherish your\\n{STR_VAR_1} now and beyond.",
+  "es": ""
+ },
+ {
+  "id": "0x24DE90",
+  "clase": "dialogo",
+  "en": "Now, now.\\nThat is merely an EGG!",
+  "es": ""
+ },
+ {
+  "id": "0x24E461",
+  "clase": "dialogo",
+  "en": "Er-hem! I see you’ve participated in\\na POKéMON CONTEST!\\pPlease! Allow me to examine how you\\nhave raised your POKéMON.\\pIt delights me no end to see POKéMON\\nraised by other TRAINERS.\\pThe happy expressions of POKéMON\\nraised with proper care…\\pThe kindly eyes of the TRAINER that\\nnurtured and raised the POKéMON…\\pThe very thought fills my heart to\\noverwhelming with joy.\\pOh! I do beg your pardon!\\nForgive me for prattling on so!\\pPlease! Allow me to examine how much\\nyour POKéMON has grown!",
+  "es": ""
+ },
+ {
+  "id": "0x24E646",
+  "clase": "dialogo",
+  "en": "How is your POKéMON growing?\\nAllow me to examine it.",
+  "es": ""
+ },
+ {
+  "id": "0x24E67B",
+  "clase": "dialogo",
+  "en": "Hm, hm…\\nI see…",
+  "es": ""
+ },
+ {
+  "id": "0x24E68A",
+  "clase": "dialogo",
+  "en": "Hmmm… It’s not bad, but it’s not\\ngood, either…\\pYou, the TRAINER, must put more\\neffort into raising this POKéMON!\\pFor instance, may I suggest that\\nyou give it more {PO}{KE}{BL}{OC}{K}S?",
+  "es": ""
+ },
+ {
+  "id": "0x24E735",
+  "clase": "dialogo",
+  "en": "Oh, my…\\pYour POKéMON is growing quite well,\\nso you deserve a reward.\\pUnfortunately, you have no space for\\nthis in your BAG.",
+  "es": ""
+ },
+ {
+  "id": "0x24E7B1",
+  "clase": "dialogo",
+  "en": "Your {STR_VAR_1}, it is growing in\\na most impressive manner!\\lIt is one fine specimen!\\pBut! If you were to give it this,\\nit would grow even better! Indeed!",
+  "es": ""
+ },
+ {
+  "id": "0x24E843",
+  "clase": "dialogo",
+  "en": "Let a POKéMON hold that RED SCARF.\\pEveryone will recognize the coolness\\nof that POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x24E89C",
+  "clase": "dialogo",
+  "en": "Let a POKéMON hold that BLUE SCARF.\\pIts beauty will be accentuated much\\nmore than now!",
+  "es": ""
+ },
+ {
+  "id": "0x24E8F3",
+  "clase": "dialogo",
+  "en": "Let a POKéMON hold that PINK SCARF.\\pIt will draw out the cuteness of\\nthe POKéMON some more!",
+  "es": ""
+ },
+ {
+  "id": "0x24E94F",
+  "clase": "dialogo",
+  "en": "Let a POKéMON hold that GREEN SCARF.\\pThat will enhance the\\nsmartness of POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x24E9A0",
+  "clase": "dialogo",
+  "en": "Let a POKéMON hold that YELLOW SCARF.\\pIt will bolster your POKéMON’s\\ntoughness so much more!",
+  "es": ""
+ },
+ {
+  "id": "0x24E9FD",
+  "clase": "dialogo",
+  "en": "I’m sorry, but I’ve nothing else to\\ngive you! None at all!\\pAfter all, you’re blessed with the gift\\nof raising POKéMON without resorting\\lto any items!",
+  "es": ""
+ },
+ {
+  "id": "0x24EA93",
+  "clase": "dialogo",
+  "en": "I love seeing POKéMON that love\\ntheir TRAINERS.\\pPOKéMON are very sensitive to\\nthe feelings of their TRAINERS.\\pIf you treat your POKéMON with love\\nand care, they’ll love you back.\\pWhen your POKéMON grow to love you,\\nplease come show me.",
+  "es": ""
+ },
+ {
+  "id": "0x24EB7F",
+  "clase": "dialogo",
+  "en": "Your POKéMON really adores you.\\pFor you, a most compassionate\\nTRAINER, a gift from the FAN CLUB!",
+  "es": ""
+ },
+ {
+  "id": "0x24EBE0",
+  "clase": "dialogo",
+  "en": "POKéMON are very sensitive to\\nthe feelings of their TRAINERS.\\pIf you treat your POKéMON with love\\nand care, they’ll love you back.",
+  "es": ""
+ },
+ {
+  "id": "0x24EC63",
+  "clase": "dialogo",
+  "en": "If you keep letting a POKéMON faint\\nin battle, it’ll come to resent it.\\pSoon, it will become less trusting\\nof the TRAINER.\\pIn other words, it certainly won’t\\nlike you very much.",
+  "es": ""
+ },
+ {
+  "id": "0x24ED15",
+  "clase": "dialogo",
+  "en": "Do POKéMON enjoy having items used\\non them?\\pMine acted really happy when I gave\\nit some PROTEIN.",
+  "es": ""
+ },
+ {
+  "id": "0x24ED76",
+  "clase": "dialogo",
+  "en": "SKITTY: Fffnyaaaah…",
+  "es": ""
+ },
+ {
+  "id": "0x24ED8A",
+  "clase": "dialogo",
+  "en": "ZIGZAGOON: Kyuuu…",
+  "es": ""
+ },
+ {
+  "id": "0x24ED9C",
+  "clase": "dialogo",
+  "en": "AZUMARILL: Marimari?",
+  "es": ""
+ },
+ {
+  "id": "0x24EFF1",
+  "clase": "dialogo",
+  "en": "Welcome to the OCEANIC MUSEUM.\\pThe entrance fee is ¥50.\\nWould you like to enter?",
+  "es": ""
+ },
+ {
+  "id": "0x24F042",
+  "clase": "dialogo",
+  "en": "Please enjoy yourself.",
+  "es": ""
+ },
+ {
+  "id": "0x24F059",
+  "clase": "dialogo",
+  "en": "Oh? I’m sorry, but you don’t seem to\\nhave enough money.",
+  "es": ""
+ },
+ {
+  "id": "0x24F091",
+  "clase": "dialogo",
+  "en": "Oh? You’re with that group that\\nwent in earlier?\\pYou’re the only one who’s late.\\nYou’d better go catch up to them!",
+  "es": ""
+ },
+ {
+  "id": "0x24F104",
+  "clase": "dialogo",
+  "en": "We, TEAM AQUA, exist for the good\\nof all!",
+  "es": ""
+ },
+ {
+  "id": "0x24F12E",
+  "clase": "dialogo",
+  "en": "We were told to assemble here,\\nso we did, but…\\pOur BOSS, the linchpin, isn’t here.",
+  "es": ""
+ },
+ {
+  "id": "0x24F181",
+  "clase": "dialogo",
+  "en": "If I ripped off the stuff here,\\nwould it make me rich?",
+  "es": ""
+ },
+ {
+  "id": "0x24F1B8",
+  "clase": "dialogo",
+  "en": "What I learn here, I can put to use on\\nnefarious deeds…",
+  "es": ""
+ },
+ {
+  "id": "0x24F1F0",
+  "clase": "dialogo",
+  "en": "If our goons didn’t bungle things\\nin RUSTBORO, we wouldn’t be here!",
+  "es": ""
+ },
+ {
+  "id": "0x24F234",
+  "clase": "dialogo",
+  "en": "I didn’t have ¥50, so it took a long\\ntime getting by the receptionist.",
+  "es": ""
+ },
+ {
+  "id": "0x24F27B",
+  "clase": "dialogo",
+  "en": "I want to learn about the sea and\\nuse that knowledge for battling.",
+  "es": ""
+ },
+ {
+  "id": "0x24F2BE",
+  "clase": "dialogo",
+  "en": "I get all giddy and gooey when\\nI see the sea!\\pFor me, CAPT. STERN is the number\\none role model!",
+  "es": ""
+ },
+ {
+  "id": "0x24F31E",
+  "clase": "dialogo",
+  "en": "The sea is vast without end, and\\ninfinitely deep…\\pThere must be many POKéMON that\\nwe don’t know about.",
+  "es": ""
+ },
+ {
+  "id": "0x24F385",
+  "clase": "dialogo",
+  "en": "I want a sea POKéMON.\\pI think it would feel cool and nice\\nto hug.",
+  "es": ""
+ },
+ {
+  "id": "0x24F3C7",
+  "clase": "dialogo",
+  "en": "Aiyeeeh!\\nWhat are you doing here?\\pMe? I’m the TEAM AQUA member\\nyou thumped before, remember?\\lBack in RUSTURF TUNNEL?\\pHere, take this!\\nYou have to forgive me!",
+  "es": ""
+ },
+ {
+  "id": "0x24F465",
+  "clase": "dialogo",
+  "en": "That TM, it suits you more than it\\ndoes me.\\pHope I never see you again!\\nWahahaha!",
+  "es": ""
+ },
+ {
+  "id": "0x24F4B7",
+  "clase": "dialogo",
+  "en": "Awww, come on!\\nYou have to take this and let me go!",
+  "es": ""
+ },
+ {
+  "id": "0x24F4EB",
+  "clase": "dialogo",
+  "en": "A blue fluid is spiraling inside\\na glass vessel.\\p“This is an experiment to create a\\nWHIRLPOOL artificially using wind.”",
+  "es": ""
+ },
+ {
+  "id": "0x24F563",
+  "clase": "dialogo",
+  "en": "A red ball is bobbing up and down\\ninside a glass vessel.\\p“This is an experiment simulating a\\nWATERFALL using the ball’s buoyancy.”",
+  "es": ""
+ },
+ {
+  "id": "0x24F5E6",
+  "clase": "dialogo",
+  "en": "It’s a sample of soil from the ocean\\nfloor.\\p“Over many years, the remains of\\nlife-forms settle at the bottom of\\lthe sea, making sedimentary layers.\\p“By analyzing these layers, the\\nancient past is revealed.”",
+  "es": ""
+ },
+ {
+  "id": "0x24F6B5",
+  "clase": "dialogo",
+  "en": "It’s a sample of beach sand.\\p“Stones from mountains are washed\\ndown by rivers where they are\\lchipped and ground down.\\p“They are reduced to grains and end\\nup as sand on beaches.”",
+  "es": ""
+ },
+ {
+  "id": "0x24F767",
+  "clase": "dialogo",
+  "en": "“OCEANIC MINIFACT 1\\nWhy is seawater blue?\\p“Light is composed of many colors.\\p“When light passes through water,\\nmost kinds of light lose color.\\p“However, blue light retains its\\ncolor, making the sea appear blue.”",
+  "es": ""
+ },
+ {
+  "id": "0x24F83B",
+  "clase": "dialogo",
+  "en": "“OCEANIC MINIFACT 2\\nWhy is the sea salty?\\p“Seawater contains dissolved salt in\\nthe form of sodium and chlorine ions.\\p“These ions leech out of rocks\\nand are carried out to sea by rain.\\p“The concentration of dissolved salt\\nmakes the sea salty.”",
+  "es": ""
+ },
+ {
+  "id": "0x24F92E",
+  "clase": "dialogo",
+  "en": "“OCEANIC MINIFACT 3\\nWhich is bigger? The sea or land?\\p“The sea covers about 70% of\\nthe planet, and the rest is land.\\p“The sea is therefore more than twice\\nthe size of land.”",
+  "es": ""
+ },
+ {
+  "id": "0x24F9DC",
+  "clase": "dialogo",
+  "en": "It’s a fossil with wavy ridges on it.\\p“Soil on the ocean floor gets scoured\\nby the tide.\\p“The flowing seawater marks the soil\\nwith small ridges and valleys.\\p“If this soil becomes fossilized, it is\\ncalled a ripple mark.”",
+  "es": ""
+ },
+ {
+  "id": "0x24FAB8",
+  "clase": "dialogo",
+  "en": "A strange machine is rotating under\\na glass dome.\\pMaybe it’s for measuring the depth\\nof something…",
+  "es": ""
+ },
+ {
+  "id": "0x24FE5C",
+  "clase": "dialogo",
+  "en": "Hehehe, hold it!\\nWe’ll take those parts!",
+  "es": ""
+ },
+ {
+  "id": "0x24FE85",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: Wh-what?\\nWho are you people?",
+  "es": ""
+ },
+ {
+  "id": "0x24FEAF",
+  "clase": "dialogo",
+  "en": "We’re TEAM AQUA!\\pOur BOSS wants those parts!\\nShut your yap and fork them over!",
+  "es": ""
+ },
+ {
+  "id": "0x24FEFE",
+  "clase": "dialogo",
+  "en": "Awaaaah!\\nA kid beat me!",
+  "es": ""
+ },
+ {
+  "id": "0x24FF16",
+  "clase": "dialogo",
+  "en": "Oh, man, what a disaster…\\nThe BOSS is going to be furious…",
+  "es": ""
+ },
+ {
+  "id": "0x24FF51",
+  "clase": "dialogo",
+  "en": "Humph, sniveling wimp!\\nLet me take care of this!",
+  "es": ""
+ },
+ {
+  "id": "0x24FF82",
+  "clase": "dialogo",
+  "en": "What?!\\nI lost, too!",
+  "es": ""
+ },
+ {
+  "id": "0x24FF96",
+  "clase": "dialogo",
+  "en": "Now what? If we don’t get the parts,\\nwe’re in for it!\\pArrgh, I didn’t count on being meddled\\nwith by some meddling kid!",
+  "es": ""
+ },
+ {
+  "id": "0x25000E",
+  "clase": "dialogo",
+  "en": "I came to see what was taking so\\nlong to snatch some parts, and you\\lsimps are held up by a mere child?",
+  "es": ""
+ },
+ {
+  "id": "0x250075",
+  "clase": "dialogo",
+  "en": "We are TEAM AQUA,\\nand we love the sea!\\pAnd I am TEAM AQUA’s leader,\\nARCHIE!\\pWhat makes you interfere with us?\\p…No! You can’t be!\\nYou’re not one of TEAM MAGMA?\\pWait, that can’t be right.\\nYou’re not dressed for the part.\\p… … … … … …\\n… … … … … …\\pPOKéMON, people… All life depends on\\nthe sea.\\pSo, TEAM AQUA is dedicated to\\nthe expansion of the sea.\\pDon’t you agree? What we are doing\\nis a magnificent undertaking.\\pAh, fine…\\nYou’re still too young to understand\\lour noble objective.\\pBut, I warn you, don’t even consider\\ninterfering with our plans again.\\pThe consequences will cost you\\ndearly!\\pAnd don’t you forget it!",
+  "es": ""
+ },
+ {
+  "id": "0x2502DA",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: You’re…\\nAh, okay, you’re {PLAYER}{KUN}…\\pAnyway, that was a tense situation!\\nThank you for saving us!\\pOh, yes, I almost forgot that you\\neven brought the parts from DEVON!",
+  "es": ""
+ },
+ {
+  "id": "0x250388",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: Whoops!\\nThere’s no time to lose!\\pWe have to set out on our ocean-floor\\nexpedition really soon.\\pThanks again, but now I’ve got\\nto go!\\pFeel free to wander around and check\\nout our facilities, though.",
+  "es": ""
+ },
+ {
+  "id": "0x25045B",
+  "clase": "dialogo",
+  "en": "I saw a model of a ship here.\\pIt reminded me of the ABANDONED SHIP\\nnear DEWFORD TOWN…",
+  "es": ""
+ },
+ {
+  "id": "0x2504B1",
+  "clase": "dialogo",
+  "en": "Don’t you dare run around inside\\nthe MUSEUM!",
+  "es": ""
+ },
+ {
+  "id": "0x2504DE",
+  "clase": "dialogo",
+  "en": "Wow, the submarine’s awesome!\\nI want to go for a ride!",
+  "es": ""
+ },
+ {
+  "id": "0x250515",
+  "clase": "dialogo",
+  "en": "“WATER QUALITY SAMPLE 1,” the\\nlabel says.\\pThe sea is all connected, but the\\nwater seems to differ by region.",
+  "es": ""
+ },
+ {
+  "id": "0x250582",
+  "clase": "dialogo",
+  "en": "“WATER QUALITY SAMPLE 2,” the\\nlabel says.\\pDoes the saltiness of seawater differ\\nby region, too?",
+  "es": ""
+ },
+ {
+  "id": "0x2505E2",
+  "clase": "dialogo",
+  "en": "A rubber ball is expanding and\\nshrinking.\\p“In the sea, the weight of water itself\\nexerts pressure.\\p“In shallow water, the pressure is not\\nvery heavy.\\p“However, in extremely deep water,\\nthe pressure can reach even tens of\\lthousands of tons on a small area.”",
+  "es": ""
+ },
+ {
+  "id": "0x2506E3",
+  "clase": "dialogo",
+  "en": "“MODEL OF HOENN REGION”\\pIt’s a miniature diorama of the\\nHOENN region.\\pWhere is LITTLEROOT TOWN on this?",
+  "es": ""
+ },
+ {
+  "id": "0x25074B",
+  "clase": "dialogo",
+  "en": "It’s a display on the flow of seawater.\\p“Near the bottom of the sea, water\\nflows due to differences in such\\lfactors as temperature and salinity.”",
+  "es": ""
+ },
+ {
+  "id": "0x2507DD",
+  "clase": "dialogo",
+  "en": "It’s a display on the flow of seawater.\\p“Toward the surface, seawater flows\\nas currents driven by the winds.”",
+  "es": ""
+ },
+ {
+  "id": "0x25084B",
+  "clase": "dialogo",
+  "en": "“THE FERRY S.S. TIDAL\\p“A scale replica of the ship under\\nconstruction at STERN’S SHIPYARD.”",
+  "es": ""
+ },
+ {
+  "id": "0x2508A7",
+  "clase": "dialogo",
+  "en": "“SUBMARINE EXPLORER 1\\p“A replica of the high-performance\\nocean floor exploration submarine.”",
+  "es": ""
+ },
+ {
+  "id": "0x250904",
+  "clase": "dialogo",
+  "en": "“SUBMERSIBLE POD\\p“A replica of a compact, unmanned\\npod for seafloor exploration.”",
+  "es": ""
+ },
+ {
+  "id": "0x250956",
+  "clase": "dialogo",
+  "en": "“S.S. ANNE\\p“A replica of the luxury liner that\\ncircles the globe.”",
+  "es": ""
+ },
+ {
+  "id": "0x250EA3",
+  "clase": "dialogo",
+  "en": "Hello, are you here for the ferry?\\nMay I see your TICKET?",
+  "es": ""
+ },
+ {
+  "id": "0x250EDD",
+  "clase": "dialogo",
+  "en": "{PLAYER} doesn’t have the TICKET…\\pI’m terribly sorry.\\pYou must have a TICKET to board\\nthe ferry.",
+  "es": ""
+ },
+ {
+  "id": "0x250F38",
+  "clase": "dialogo",
+  "en": "{PLAYER} flashed the TICKET.\\pPerfect! That’s all you need!\\pAnd where would you like to go?",
+  "es": ""
+ },
+ {
+  "id": "0x250F8D",
+  "clase": "dialogo",
+  "en": "Please sail with us another time!",
+  "es": ""
+ },
+ {
+  "id": "0x250FAF",
+  "clase": "dialogo",
+  "en": "LILYCOVE CITY it is, then!",
+  "es": ""
+ },
+ {
+  "id": "0x250FCA",
+  "clase": "dialogo",
+  "en": "BATTLE FRONTIER it is, then!",
+  "es": ""
+ },
+ {
+  "id": "0x250FE7",
+  "clase": "dialogo",
+  "en": "Please board the ferry and wait for\\ndeparture.",
+  "es": ""
+ },
+ {
+  "id": "0x251016",
+  "clase": "dialogo",
+  "en": "Then, where would you like to go?",
+  "es": ""
+ },
+ {
+  "id": "0x251038",
+  "clase": "dialogo",
+  "en": "A journey to the bottom of the sea…\\nI wonder what it’d be like?\\pI’d love to go deep underwater like\\nthat someday.",
+  "es": ""
+ },
+ {
+  "id": "0x2510AA",
+  "clase": "dialogo",
+  "en": "For a ship to sail safely, we need to\\nknow about the weather!\\pSpeaking of weather, I heard something\\nfrom a guy at the WEATHER INSTITUTE.\\pHe was saying abnormal weather has\\nbeen reported all over the place!\\pYou should visit the WEATHER INSTITUTE\\nand ask around!",
+  "es": ""
+ },
+ {
+  "id": "0x2511B0",
+  "clase": "dialogo",
+  "en": "I wanted to go with CAPT. STERN on\\nthe ocean floor exploration.\\pBut the sub’s too small for me.\\pIf I squeezed in, there wouldn’t be\\nany room for the CAPTAIN…",
+  "es": ""
+ },
+ {
+  "id": "0x25124E",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: Those thugs…\\pThey’re the same lot who tried to rob\\nthe DEVON GOODS at the MUSEUM.",
+  "es": ""
+ },
+ {
+  "id": "0x2512AD",
+  "clase": "dialogo",
+  "en": "ARCHIE: Oh?\\nNot you again…\\pYou are tenacious to track us here,\\nthat much I will give you.\\pBut now…\\nNo one can stop us! No one!\\pOr, will you follow us back to our\\nHIDEOUT in LILYCOVE CITY?\\pFwahahahaha…",
+  "es": ""
+ },
+ {
+  "id": "0x251376",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: Why…\\pWhy would TEAM AQUA steal my\\nSUBMARINE EXPLORER 1?\\pThey can’t be after the slumbering\\nPOKéMON at the bottom of the sea…\\pBut even if I were to chase them,\\nI don’t stand a chance against them…",
+  "es": ""
+ },
+ {
+  "id": "0x251447",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: Oh, {PLAYER}{KUN}…\\pOkay… So TEAM AQUA left before you\\ncould stop them…\\pOh, no, don’t blame yourself.\\nYou’re not responsible for this.\\pTrying to catch a submarine…\\nIt’s impossible for most people.\\pYou would need a POKéMON that knows\\nhow to DIVE…\\pPerhaps if you went out to\\nMOSSDEEP CITY…\\pA lot of divers live out there, so\\nsomeone might teach you…",
+  "es": ""
+ },
+ {
+  "id": "0x2515A6",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: Trying to catch a\\nsubmarine… It’s impossible.\\pYou would need a POKéMON that knows\\nhow to DIVE…\\pPerhaps if you went out to\\nMOSSDEEP CITY…\\pA lot of divers live out there, so\\nsomeone might teach you…",
+  "es": ""
+ },
+ {
+  "id": "0x251678",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: Oh, yes.\\nMR. BRINEY came to our SHIPYARD.\\pIt won’t be long now before we finish\\nmaking the ferry!",
+  "es": ""
+ },
+ {
+  "id": "0x2516E7",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: {PLAYER}{KUN}!\\pWe finally finished making the ferry\\nS.S. TIDAL!\\pWe couldn’t have done it without\\nyour friend MR. BRINEY.\\pPlease go for a short cruise on it!",
+  "es": ""
+ },
+ {
+  "id": "0x251788",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: Oh?\\n{PLAYER}{KUN}, that item you have…\\pThat’s a SCANNER! That would sure\\nhelp us on our explorations.\\p{PLAYER}{KUN}, would you trade your\\nSCANNER for something?\\pLike, say, a DEEPSEATOOTH or\\na DEEPSEASCALE that I have?",
+  "es": ""
+ },
+ {
+  "id": "0x25185D",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: Are you certain?\\nIt’s useless to you, {PLAYER}{KUN}…\\pWell, okay, then. If you want to trade\\nyour SCANNER, let me know.",
+  "es": ""
+ },
+ {
+  "id": "0x2518D8",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: So you’ll trade it for\\nmy DEEPSEATOOTH?",
+  "es": ""
+ },
+ {
+  "id": "0x25190D",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: So you’ll trade it for\\nmy DEEPSEASCALE?",
+  "es": ""
+ },
+ {
+  "id": "0x251942",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: Which one do you want?",
+  "es": ""
+ },
+ {
+  "id": "0x251966",
+  "clase": "dialogo",
+  "en": "{PLAYER} handed the SCANNER to\\nCAPT. STERN.",
+  "es": ""
+ },
+ {
+  "id": "0x25198C",
+  "clase": "dialogo",
+  "en": "CAPT. STERN: Thanks, {PLAYER}{KUN}!\\nThis will help our research a lot!",
+  "es": ""
+ },
+ {
+  "id": "0x251A75",
+  "clase": "dialogo",
+  "en": "You’re a TRAINER, aren’t you?\\pSince you came to SLATEPORT CITY,\\nyou must be going to the BATTLE TENT.",
+  "es": ""
+ },
+ {
+  "id": "0x251BD8",
+  "clase": "dialogo",
+  "en": "I trade POKéMON with my friends.\\pIf a traded POKéMON is holding an\\nitem, it makes me twice as happy!",
+  "es": ""
+ },
+ {
+  "id": "0x251D14",
+  "clase": "dialogo",
+  "en": "A GREAT BALL is better than a POKé BALL\\nat catching POKéMON.\\pWith this, I should be able to get that\\nelusive POKéMON…",
+  "es": ""
+ },
+ {
+  "id": "0x2521B5",
+  "clase": "dialogo",
+  "en": "Whoa, you’re electrifying!\\nYou’ve powered the door open!",
+  "es": ""
+ },
+ {
+  "id": "0x2521EE",
+  "clase": "dialogo",
+  "en": "My electric soul, it’ll shatter your\\ndreams whole, whoa-yeahah!",
+  "es": ""
+ },
+ {
+  "id": "0x25222E",
+  "clase": "dialogo",
+  "en": "That was plugged in, amped up,\\nover-driven electric, man!",
+  "es": ""
+ },
+ {
+  "id": "0x252268",
+  "clase": "dialogo",
+  "en": "POKéMON and rock, it’s all about heart,\\nwhoa-yeah!",
+  "es": ""
+ },
+ {
+  "id": "0x25229B",
+  "clase": "dialogo",
+  "en": "I trained under WATTSON!\\nThere ain’t no way I’ll lose easily!",
+  "es": ""
+ },
+ {
+  "id": "0x2522D9",
+  "clase": "dialogo",
+  "en": "Unplugged and turned off…",
+  "es": ""
+ },
+ {
+  "id": "0x2522F3",
+  "clase": "dialogo",
+  "en": "WATTSON, our GYM LEADER, has been\\naround for a long, long time.\\pHe was battling even before your\\ndaddy was born, that tough coot.",
+  "es": ""
+ },
+ {
+  "id": "0x252375",
+  "clase": "dialogo",
+  "en": "This GYM’s got puzzles!\\nIsn’t it fun?",
+  "es": ""
+ },
+ {
+  "id": "0x25239B",
+  "clase": "dialogo",
+  "en": "It’s no fun to lose…",
+  "es": ""
+ },
+ {
+  "id": "0x2523B0",
+  "clase": "dialogo",
+  "en": "WATTSON says he likes setting up\\nlittle traps with switches.",
+  "es": ""
+ },
+ {
+  "id": "0x2523ED",
+  "clase": "dialogo",
+  "en": "With my charm and my POKéMON’s moves,\\nyou’ll be shocked!",
+  "es": ""
+ },
+ {
+  "id": "0x252426",
+  "clase": "dialogo",
+  "en": "I’m shocked by your power!",
+  "es": ""
+ },
+ {
+  "id": "0x252441",
+  "clase": "dialogo",
+  "en": "I’ve heard that MAUVILLE was founded\\nby WATTSON.\\pHe was a TRAINER long before we\\nbecame TRAINERS.\\lHe must know all sorts of things!",
+  "es": ""
+ },
+ {
+  "id": "0x2524C5",
+  "clase": "dialogo",
+  "en": "I love shiny things!",
+  "es": ""
+ },
+ {
+  "id": "0x2524DA",
+  "clase": "dialogo",
+  "en": "Oh…\\nMy eyes are frazzled…",
+  "es": ""
+ },
+ {
+  "id": "0x2524F4",
+  "clase": "dialogo",
+  "en": "MAUVILLE GYM’s WATTSON has a shiny\\nforehead. It makes me happy!",
+  "es": ""
+ },
+ {
+  "id": "0x252534",
+  "clase": "dialogo",
+  "en": "I’ve given up on my plans to convert\\nthe city, I have.\\pAnd so, I put my time into making\\ndoor traps in my GYM.\\pOh? Now, what are you doing here?\\pWhat’s that? You say you’ve gotten\\npast all my rigged doors?\\pWahahahah!\\nNow, that is amusing!\\pThen, I, WATTSON, the LEADER of\\nMAUVILLE GYM, shall electrify you!",
+  "es": ""
+ },
+ {
+  "id": "0x252666",
+  "clase": "dialogo",
+  "en": "Wahahahah!\\nFine, I lost!\\pYou ended up giving me a thrill!\\nTake this BADGE!",
+  "es": ""
+ },
+ {
+  "id": "0x2526B1",
+  "clase": "dialogo",
+  "en": "{PLAYER} received the DYNAMO BADGE\\nfrom WATTSON.",
+  "es": ""
+ },
+ {
+  "id": "0x2526DC",
+  "clase": "dialogo",
+  "en": "With the DYNAMO BADGE, POKéMON can\\nuse ROCK SMASH out of battle.\\pAnd, it will make your POKéMON a little\\nbit faster, too.\\pHmm…\\nYou should take this, too!",
+  "es": ""
+ },
+ {
+  "id": "0x252776",
+  "clase": "dialogo",
+  "en": "That TM34 there contains SHOCK WAVE.\\pIt’s a trustworthy move that never\\nmisses! You can count on it!\\p… … … … … …",
+  "es": ""
+ },
+ {
+  "id": "0x2527E7",
+  "clase": "dialogo",
+  "en": "Registered GYM LEADER WATTSON\\nin the POKéNAV.",
+  "es": ""
+ },
+ {
+  "id": "0x252815",
+  "clase": "dialogo",
+  "en": "I swell with optimism, seeing a promising\\nyoung TRAINER like you!",
+  "es": ""
+ },
+ {
+  "id": "0x252857",
+  "clase": "dialogo",
+  "en": "Wahahahah!\\nGo forth and endeavor, youngster!",
+  "es": ""
+ },
+ {
+  "id": "0x252884",
+  "clase": "dialogo",
+  "en": "MAUVILLE CITY POKéMON GYM",
+  "es": ""
+ },
+ {
+  "id": "0x25289E",
+  "clase": "dialogo",
+  "en": "MAUVILLE CITY POKéMON GYM\\pWATTSON’S CERTIFIED TRAINERS:\\n{PLAYER}",
+  "es": ""
+ },
+ {
+  "id": "0x2528D9",
+  "clase": "dialogo",
+  "en": "WATTSON: Ah-ha! Here at last!\\nI know what you want.\\lYou want to battle my POKéMON!\\pWahahahaha!\\pI’ll make sparks fly from you!\\nDon’t say I didn’t warn you!",
+  "es": ""
+ },
+ {
+  "id": "0x252974",
+  "clase": "dialogo",
+  "en": "Oof…\\nOur batteries ran dry…",
+  "es": ""
+ },
+ {
+  "id": "0x252990",
+  "clase": "dialogo",
+  "en": "WATTSON: We’ll have to recharge our\\nbatteries again.\\pWhen we’re fully charged up, we’ll\\ngladly accept your challenge.\\pSo, come back again sometime,\\nwon’t you?",
+  "es": ""
+ },
+ {
+  "id": "0x252A2F",
+  "clase": "dialogo",
+  "en": "WATTSON: Ah-ha! Here at last!\\nI know what you want.\\lYou want to battle my POKéMON!\\pWahahahaha!\\pOops! Wait!\\nYou’ve only one POKéMON with you!\\pCome see me with two or more\\nPOKéMON, all right?",
+  "es": ""
+ },
+ {
+  "id": "0x252DCB",
+  "clase": "dialogo",
+  "en": "RYDEL: Your RUNNING SHOES…\\nThey’re awfully filthy.\\pDid you come from far away?",
+  "es": ""
+ },
+ {
+  "id": "0x252E1A",
+  "clase": "dialogo",
+  "en": "RYDEL: Is that right?\\pThen, I guess you have no need for\\nany of my BIKES.",
+  "es": ""
+ },
+ {
+  "id": "0x252E64",
+  "clase": "dialogo",
+  "en": "RYDEL: Hm, hm… … … … …\\pYou’re saying that you came all this\\nway from LITTLEROOT?\\pMy goodness!\\nThat’s ridiculously far!\\pIf you had one of my BIKES, you could\\ngo anywhere easily while feeling the\\lgentle caress of the wind!\\pI’ll tell you what!\\nI’ll give you a BIKE!\\pOh, wait a second!\\pI forgot to tell you that there are\\ntwo kinds of BIKES!\\pThey are the MACH BIKE and\\nthe ACRO BIKE!\\pThe MACH BIKE is for cyclists who want\\nto feel the wind with their bodies!\\pAnd an ACRO BIKE is for those who\\nprefer technical rides!\\pI’m a real sweetheart, so you can\\nhave whichever one you like!\\pWhich one will you choose?",
+  "es": ""
+ },
+ {
+  "id": "0x2530BF",
+  "clase": "dialogo",
+  "en": "{PLAYER} chose the MACH BIKE.",
+  "es": ""
+ },
+ {
+  "id": "0x2530D7",
+  "clase": "dialogo",
+  "en": "{PLAYER} chose the ACRO BIKE.",
+  "es": ""
+ },
+ {
+  "id": "0x2530EF",
+  "clase": "dialogo",
+  "en": "RYDEL: If you get the urge to switch\\nBIKES, just come see me!",
+  "es": ""
+ },
+ {
+  "id": "0x25312D",
+  "clase": "dialogo",
+  "en": "RYDEL: Oh? Were you thinking about\\nswitching BIKES?",
+  "es": ""
+ },
+ {
+  "id": "0x253161",
+  "clase": "dialogo",
+  "en": "RYDEL: Okay, no problem!\\nI’ll switch BIKES for you!",
+  "es": ""
+ },
+ {
+  "id": "0x253195",
+  "clase": "dialogo",
+  "en": "{PLAYER} got the MACH BIKE exchanged\\nfor an ACRO BIKE.",
+  "es": ""
+ },
+ {
+  "id": "0x2531C6",
+  "clase": "dialogo",
+  "en": "{PLAYER} got the ACRO BIKE exchanged\\nfor a MACH BIKE.",
+  "es": ""
+ },
+ {
+  "id": "0x2531F6",
+  "clase": "dialogo",
+  "en": "RYDEL: Good, good!\\nI’m happy that you like it!",
+  "es": ""
+ },
+ {
+  "id": "0x253225",
+  "clase": "dialogo",
+  "en": "Oh? What happened to that BIKE\\nI gave you?\\pOh, I get it, you stored it using your PC.\\pWell, take it out of PC storage,\\nand I’ll be happy to exchange it!\\pMay the wind always be at your back\\non your adventure!",
+  "es": ""
+ },
+ {
+  "id": "0x2532F5",
+  "clase": "dialogo",
+  "en": "I’m learning about BIKES while\\nI work here.\\pIf you need advice on how to ride your\\nBIKE, there’re a couple handbooks in\\lthe back.",
+  "es": ""
+ },
+ {
+  "id": "0x253377",
+  "clase": "dialogo",
+  "en": "It’s a handbook on the MACH BIKE.\\pWhich page do you want to read?",
+  "es": ""
+ },
+ {
+  "id": "0x2533B9",
+  "clase": "dialogo",
+  "en": "A BIKE moves in the direction that\\nthe + Control Pad is pressed.\\pIt will speed up once it gets rolling.\\pTo stop, release the + Control Pad.\\nThe BIKE will slow to a stop.\\pWant to read a different page?",
+  "es": ""
+ },
+ {
+  "id": "0x253482",
+  "clase": "dialogo",
+  "en": "A MACH BIKE is speedy, but it can’t\\nstop very quickly.\\pIt gets a little tricky to get around\\na corner.\\pRelease the + Control Pad a little\\nbefore the corner and slow down.\\pWant to read a different page?",
+  "es": ""
+ },
+ {
+  "id": "0x25354C",
+  "clase": "dialogo",
+  "en": "There are small sandy slopes\\nthroughout the HOENN region.\\pThe loose, crumbly sand makes it\\nimpossible to climb normally.\\pBut if you have a MACH BIKE, you can\\nzip up a sandy slope.\\pWant to read a different page?",
+  "es": ""
+ },
+ {
+  "id": "0x25361F",
+  "clase": "dialogo",
+  "en": "It’s a handbook on the ACRO BIKE.\\pWhich page do you want to read?",
+  "es": ""
+ },
+ {
+  "id": "0x253661",
+  "clase": "dialogo",
+  "en": "Press the B Button while riding,\\nand the front wheel lifts up.\\pYou can zip around with the front\\nwheel up using the + Control Pad.\\pThis technique is called a wheelie.\\pWant to read a different page?",
+  "es": ""
+ },
+ {
+  "id": "0x253727",
+  "clase": "dialogo",
+  "en": "Keeping the B Button pressed,\\nyour BIKE can hop on the spot.\\pThis technique is called a bunny hop.\\pYou can ride while hopping, too.\\pWant to read a different page?",
+  "es": ""
+ },
+ {
+  "id": "0x2537CA",
+  "clase": "dialogo",
+  "en": "Press the B Button and the + Control\\nPad at the same time to jump.\\pPress the + Control Pad to the side\\nto jump sideways.\\pPress it backwards to make the BIKE\\nchange directions while jumping.\\pWant to read a different page?",
+  "es": ""
+ },
+ {
+  "id": "0x2539DB",
+  "clase": "dialogo",
+  "en": "That HM contains ROCK SMASH.\\pIf you come across large boulders\\nthat block your path…\\pWell, use that HM move and smash\\nthem right out of your way!\\pYes, sir! Smash rocks aside, I say!\\nWoohoo!",
+  "es": ""
+ },
+ {
+  "id": "0x253A99",
+  "clase": "dialogo",
+  "en": "Oh, yes, if you smash a rock, a POKéMON\\ncould come flying out of hiding.\\pWoohoo!",
+  "es": ""
+ },
+ {
+  "id": "0x2543B0",
+  "clase": "dialogo",
+  "en": "Okay, you wanted some COINS for\\nthe games?\\pBut you don’t have a COIN CASE for\\nstowing the COINS.",
+  "es": ""
+ },
+ {
+  "id": "0x254411",
+  "clase": "dialogo",
+  "en": "Were you looking for COINS?\\pIt’s ¥1000 for 50 COINS.\\nWould you like some?",
+  "es": ""
+ },
+ {
+  "id": "0x25445B",
+  "clase": "dialogo",
+  "en": "Thank you very much!\\nHere are your COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x254485",
+  "clase": "dialogo",
+  "en": "Um… You don’t appear to have\\nenough money…",
+  "es": ""
+ },
+ {
+  "id": "0x2544B0",
+  "clase": "dialogo",
+  "en": "Oh?\\nYour COIN CASE is full.",
+  "es": ""
+ },
+ {
+  "id": "0x2544CC",
+  "clase": "dialogo",
+  "en": "Oh… You don’t need COINS, then?\\nGood luck on your adventure!",
+  "es": ""
+ },
+ {
+  "id": "0x254509",
+  "clase": "dialogo",
+  "en": "Welcome.\\pYou can exchange your COINS for\\nprizes here.",
+  "es": ""
+ },
+ {
+  "id": "0x25453F",
+  "clase": "dialogo",
+  "en": "Which prize would you like?",
+  "es": ""
+ },
+ {
+  "id": "0x25455B",
+  "clase": "dialogo",
+  "en": "So your choice is\\nthe {STR_VAR_1} {STR_VAR_2}?",
+  "es": ""
+ },
+ {
+  "id": "0x254578",
+  "clase": "dialogo",
+  "en": "Thank you!\\nWe’ll send it to your PC at home.",
+  "es": ""
+ },
+ {
+  "id": "0x2545A5",
+  "clase": "dialogo",
+  "en": "You don’t have enough COINS.",
+  "es": ""
+ },
+ {
+  "id": "0x2545F1",
+  "clase": "dialogo",
+  "en": "Oh, is that so? \\nYou need to save some COINS before\\lcoming back here.",
+  "es": ""
+ },
+ {
+  "id": "0x254637",
+  "clase": "dialogo",
+  "en": "So your choice is {STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x25464D",
+  "clase": "dialogo",
+  "en": "Here you go!",
+  "es": ""
+ },
+ {
+  "id": "0x254682",
+  "clase": "dialogo",
+  "en": "I made a mistake and got two of\\nthe same DOLLS.\\pWould you like one of them?",
+  "es": ""
+ },
+ {
+  "id": "0x2546CE",
+  "clase": "dialogo",
+  "en": "Here you go!",
+  "es": ""
+ },
+ {
+  "id": "0x2546DB",
+  "clase": "dialogo",
+  "en": "Huh?\\nYou want it, but not right now?",
+  "es": ""
+ },
+ {
+  "id": "0x254700",
+  "clase": "dialogo",
+  "en": "Oh, don’t be so negative!\\nYou can have this!",
+  "es": ""
+ },
+ {
+  "id": "0x25472D",
+  "clase": "dialogo",
+  "en": "There’s a prize I want, but I can’t win\\nthe jackpot.",
+  "es": ""
+ },
+ {
+  "id": "0x254762",
+  "clase": "dialogo",
+  "en": "Hey, kid, if you want to play here,\\nyou need a COIN CASE.\\pI think the young lady next door\\nhad one. Go see her!",
+  "es": ""
+ },
+ {
+  "id": "0x2547D2",
+  "clase": "dialogo",
+  "en": "My luck can only last so long.\\nThis is too much for me.\\lHere, take some COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x254821",
+  "clase": "dialogo",
+  "en": "MAUVILLE has something for\\neveryone.\\pFor me, it’s the GAME CORNER.",
+  "es": ""
+ },
+ {
+  "id": "0x254864",
+  "clase": "dialogo",
+  "en": "The ROULETTE tables have different\\nrates.\\pCheck your COINS if you’re going to\\npick a table.",
+  "es": ""
+ },
+ {
+  "id": "0x2548C0",
+  "clase": "dialogo",
+  "en": "It’s easy to lose track of time in here. \\nI should get back to work.",
+  "es": ""
+ },
+ {
+  "id": "0x254905",
+  "clase": "dialogo",
+  "en": "COINS are needed to play here\\nin the GAME CORNER.",
+  "es": ""
+ }
+]

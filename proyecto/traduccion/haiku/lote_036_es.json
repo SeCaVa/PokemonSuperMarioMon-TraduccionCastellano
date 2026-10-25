@@ -1,0 +1,332 @@
+[
+ {
+  "id": "0x2B5BC1",
+  "clase": "dialogo",
+  "en": "Feature unavailable!\\nPlease define a usable flag in:\\l’include/config/battle.h’!",
+  "es": "¡Función no disponible! ¡Define un indicador válido en: ’include/config/battle.h’!"
+ },
+ {
+  "id": "0x2C421A",
+  "clase": "dialogo",
+  "en": "Your team looks rather tired… Would you\\nlike to rest here for a bit?",
+  "es": "Tu equipo parece bastante agotado… ¿Quieres descansar aquí un rato?"
+ },
+ {
+  "id": "0x355A58",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD"
+ },
+ {
+  "id": "0x35B698",
+  "clase": "suelto",
+  "en": "I love SUPER MARIO BROS. 3!",
+  "es": "¡Me encanta SUPER MARIO BROS. 3!"
+ },
+ {
+  "id": "0x36A7E5",
+  "clase": "dialogo",
+  "en": "There’s no need to turn this switch\\nback ON.",
+  "es": "No hace falta volver a activar este interruptor."
+ },
+ {
+  "id": "0x3732C2",
+  "clase": "suelto",
+  "en": "ROSALINA",
+  "es": "ESTELA"
+ },
+ {
+  "id": "0x37F229",
+  "clase": "dialogo",
+  "en": "Wait, is there a PHYSICAL/SPECIAL\\nsplit, or is it TYPE-based in this game?",
+  "es": "Espera, ¿hay una división físico/especial, o en este juego se decide por TIPO?"
+ },
+ {
+  "id": "0x3D6E44",
+  "clase": "suelto",
+  "en": "1 player\\nneeded.",
+  "es": "Falta 1\\njugador."
+ },
+ {
+  "id": "0x3D70BC",
+  "clase": "dialogo",
+  "en": "The {STR_VAR_1} MODE with\\nthese members will be canceled.{PAUSE 3C}",
+  "es": "El MODO {STR_VAR_1} con estos miembros se cancelará.{PAUSE 3C}"
+ },
+ {
+  "id": "0x3D7130",
+  "clase": "dialogo",
+  "en": "The other TRAINER appears\\nunavailable…\\p",
+  "es": "Parece que el otro ENTRENADOR no está disponible…\\p"
+ },
+ {
+  "id": "0x3D7228",
+  "clase": "dialogo",
+  "en": "The WIRELESS COMMUNICATION\\nSYSTEM link has been established.",
+  "es": "Se ha establecido la conexión del SISTEMA de COMUNICACIÓN INALÁMBRICA."
+ },
+ {
+  "id": "0x3D74EC",
+  "clase": "dialogo",
+  "en": "Hiya! Is there something that you\\nwanted to do?",
+  "es": "¡Eh, hola! ¿Hay algo que quieras hacer?"
+ },
+ {
+  "id": "0x3D75C0",
+  "clase": "suelto",
+  "en": "Want to do something?",
+  "es": "¿Quieres hacer algo?"
+ },
+ {
+  "id": "0x3D764C",
+  "clase": "suelto",
+  "en": "Somebody has contacted you.{PAUSE 3C}",
+  "es": "Alguien te ha contactado.{PAUSE 3C}"
+ },
+ {
+  "id": "0x3D7690",
+  "clase": "dialogo",
+  "en": "Awaiting a response from\\nthe other TRAINER…",
+  "es": "Esperando respuesta del otro ENTRENADOR…"
+ },
+ {
+  "id": "0x3D76E4",
+  "clase": "dialogo",
+  "en": "The other TRAINER showed\\nyou their TRAINER CARD.\\pWould you like to show your\\nTRAINER CARD?",
+  "es": "El otro ENTRENADOR te ha enseñado su FICHA de ENTRENADOR.\\p¿Quieres enseñarle tu FICHA de ENTRENADOR?"
+ },
+ {
+  "id": "0x3D7924",
+  "clase": "dialogo",
+  "en": "Oh, hey! We’re in a chat right now.\\nWant to join us?",
+  "es": "¡Eh, hola! Ahora mismo estamos chateando. ¿Quieres unirte?"
+ },
+ {
+  "id": "0x3D7A2C",
+  "clase": "dialogo",
+  "en": "……\\nThe TRAINER appears to be busy…\\p",
+  "es": "…… Parece que el ENTRENADOR está ocupado…\\p"
+ },
+ {
+  "id": "0x3D7D18",
+  "clase": "dialogo",
+  "en": "Sorry! My POKéMON don’t seem to\\nbe feeling too well right now.\\lLet me battle you another time.\\p",
+  "es": "¡Lo siento! Mis POKéMON no parecen estar muy bien ahora mismo. ¡Ya lucharemos otro día!\\p"
+ },
+ {
+  "id": "0x3D7DD4",
+  "clase": "dialogo",
+  "en": "Huh? My TRAINER CARD…\\nWhere’d it go now?\\lSorry! I’ll show you another time!\\p",
+  "es": "¿Eh? Mi FICHA de ENTRENADOR… ¿Dónde la habré metido? ¡Lo siento! ¡Te la enseñaré otro día!\\p"
+ },
+ {
+  "id": "0x3D7E74",
+  "clase": "dialogo",
+  "en": "If you want to do something with\\nme, just give me a shout!\\p",
+  "es": "Si quieres hacer algo conmigo, ¡solo tienes que llamarme!\\p"
+ },
+ {
+  "id": "0x3D7EEC",
+  "clase": "dialogo",
+  "en": "Whoops! Sorry, but I have to do\\nsomething else.\\lAnother time, okay?\\p",
+  "es": "¡Huy! Lo siento, pero tengo que hacer otra cosa. ¿Otro día, vale?\\p"
+ },
+ {
+  "id": "0x3D8008",
+  "clase": "dialogo",
+  "en": "Oh, sorry!\\nI just can’t right this instant.\\lLet’s chat another time.\\p",
+  "es": "¡Ay, perdona! Ahora mismo no puedo. ¡Hablamos en otra ocasión!\\p"
+ },
+ {
+  "id": "0x3D80A8",
+  "clase": "dialogo",
+  "en": "Whoa!\\nI can tell you’re pretty tough!\\p",
+  "es": "¡Vaya! ¡Se nota que eres de los duros!\\p"
+ },
+ {
+  "id": "0x3D8230",
+  "clase": "dialogo",
+  "en": "Oh, I see!\\nThis is educational!\\p",
+  "es": "¡Ah, ya veo! ¡Esto es muy instructivo!\\p"
+ },
+ {
+  "id": "0x3D8394",
+  "clase": "dialogo",
+  "en": "I’m just showing my TRAINER CARD\\nas my way of greeting.\\p",
+  "es": "Solo te estoy enseñando mi FICHA de ENTRENADOR como saludo.\\p"
+ },
+ {
+  "id": "0x3D8474",
+  "clase": "dialogo",
+  "en": "Yeahah!\\nI really wanted this POKéMON!\\p",
+  "es": "¡Sííí! ¡De verdad quería este POKéMON!\\p"
+ },
+ {
+  "id": "0x3D8B14",
+  "clase": "dialogo",
+  "en": "Your trade offer was rejected.\\p",
+  "es": "Tu oferta de intercambio ha sido rechazada.\\p"
+ },
+ {
+  "id": "0x3D8F2C",
+  "clase": "dialogo",
+  "en": "Searching for a WIRELESS\\nCOMMUNICATION SYSTEM. Wait...",
+  "es": "Buscando un SISTEMA de COMUNICACIÓN INALÁMBRICA. Espera…"
+ },
+ {
+  "id": "0x3D90C4",
+  "clase": "suelto",
+  "en": "BATTLE",
+  "es": "COMBATE"
+ },
+ {
+  "id": "0x3DBED8",
+  "clase": "suelto",
+  "en": "Canceled reading\\nthe Card.",
+  "es": "Lectura cancelada\\nde la FICHA."
+ },
+ {
+  "id": "0x430AC4",
+  "clase": "suelto",
+  "en": "Hold Effect",
+  "es": "EFECTO"
+ },
+ {
+  "id": "0x862504",
+  "clase": "suelto",
+  "en": "was too spicy!",
+  "es": "demasiado picante!"
+ },
+ {
+  "id": "0x862564",
+  "clase": "suelto",
+  "en": "You used\\n{PH_16}!",
+  "es": "¡Has usado\\n{PH_16}!"
+ },
+ {
+  "id": "0x8670FC",
+  "clase": "suelto",
+  "en": "{HIGHLIGHT 02}SAFARI BALLS",
+  "es": "{HIGHLIGHT 02}SAFARI BALLS"
+ },
+ {
+  "id": "0x8677D4",
+  "clase": "dialogo",
+  "en": "Would you like to forfeit the match\\nand quit now?",
+  "es": "¿Quieres abandonar el encuentro y salir ahora?"
+ },
+ {
+  "id": "0x885A24",
+  "clase": "suelto",
+  "en": "Return to\\n{STR_VAR_1}.",
+  "es": "Volver a\\n{STR_VAR_1}."
+ },
+ {
+  "id": "0x8D8E20",
+  "clase": "suelto",
+  "en": "Hardy",
+  "es": "Fuerte"
+ },
+ {
+  "id": "0x8E038C",
+  "clase": "suelto",
+  "en": "2003 REGIONAL TOURNEY",
+  "es": "TORNEO REGIONAL 2003"
+ },
+ {
+  "id": "0xE9646C",
+  "clase": "suelto",
+  "en": "NUZLOCKE",
+  "es": "NUZLOCKE"
+ },
+ {
+  "id": "0xE964BC",
+  "clase": "suelto",
+  "en": "DIFFICULTY",
+  "es": "DIFICULTAD"
+ },
+ {
+  "id": "0xE96580",
+  "clase": "suelto",
+  "en": "EVO LIMIT",
+  "es": "LÍMITE EVO"
+ },
+ {
+  "id": "0xE96C0C",
+  "clase": "suelto",
+  "en": "Nuzlocke mode is disabled.",
+  "es": "El modo NUZLOCKE está desactivado."
+ },
+ {
+  "id": "0xE96F10",
+  "clase": "dialogo",
+  "en": "Challenge mode! Based on challenge\\nromhacks (B. Black, I. Emerald, etc.).",
+  "es": "¡Modo desafío! Basado en hacks de desafío (B. Black, I. Emerald, etc.)."
+ },
+ {
+  "id": "0xE9795C",
+  "clase": "dialogo",
+  "en": "Only usable with random starter,\\nTrainer, wild or static CAPTURES.",
+  "es": "Solo se puede usar con CAPTURAS iniciales aleatorias, de ENTRENADOR, salvajes o fijas."
+ },
+ {
+  "id": "0xE97A50",
+  "clase": "suelto",
+  "en": "Only usable with Nuzlocke!",
+  "es": "¡Solo válido con NUZLOCKE!"
+ },
+ {
+  "id": "0xE97AA8",
+  "clase": "suelto",
+  "en": "Only usable with Mirror Mode!",
+  "es": "¡Solo válido con MODO ESPEJO!"
+ },
+ {
+  "id": "0xE97AE0",
+  "clase": "suelto",
+  "en": "{KEY_02}BACK",
+  "es": "{KEY_02}ATRÁS"
+ },
+ {
+  "id": "0xE97B9C",
+  "clase": "suelto",
+  "en": "CHALLENGE",
+  "es": "DESAFÍO"
+ },
+ {
+  "id": "0xE97BF0",
+  "clase": "suelto",
+  "en": "FIRST",
+  "es": "PRIMERO"
+ },
+ {
+  "id": "0xE9865C",
+  "clase": "suelto",
+  "en": "Begun",
+  "es": "EN CURSO"
+ },
+ {
+  "id": "0x14146D4",
+  "clase": "dialogo",
+  "en": "Choose the speed of battles. Hold {KEY_02}\\nto reduce speed to normal mid-battle.",
+  "es": "Elige la velocidad de los combates. Mantén {KEY_02} para reducir la velocidad a normal durante un combate."
+ },
+ {
+  "id": "0x141496C",
+  "clase": "suelto",
+  "en": "Only active if xyz.",
+  "es": "Solo activo si xyz."
+ },
+ {
+  "id": "0x14149A8",
+  "clase": "suelto",
+  "en": "Only active if xyz.",
+  "es": "Solo activo si xyz."
+ },
+ {
+  "id": "0x14149D4",
+  "clase": "suelto",
+  "en": "GENERAL",
+  "es": "GENERAL"
+ }
+]

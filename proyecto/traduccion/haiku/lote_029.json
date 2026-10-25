@@ -1,0 +1,1298 @@
+[
+ {
+  "id": "0x88957C",
+  "clase": "suelto",
+  "en": "third"
+ },
+ {
+  "id": "0x8895D1",
+  "clase": "tabla",
+  "en": "KISS POSTER{CLEAR_TO 5E}16BP",
+  "sugerencia": "PÓSTER BESO{CLEAR_TO 5B}16 PB"
+ },
+ {
+  "id": "0x8895E4",
+  "clase": "tabla",
+  "en": "KISS CUSHION{CLEAR_TO 5E}32BP",
+  "sugerencia": "COJÍN BESO{CLEAR_TO 5B}32 PB"
+ },
+ {
+  "id": "0x8895F8",
+  "clase": "tabla",
+  "en": "SMOOCHUM DOLL{CLEAR_TO 5E}32BP",
+  "sugerencia": "MUÑECO SMOOCHUM{CLEAR_TO 5B}32 PB"
+ },
+ {
+  "id": "0x88960D",
+  "clase": "tabla",
+  "en": "TOGEPI DOLL{CLEAR_TO 5E}48BP",
+  "sugerencia": "MUÑECO TOGEPI{CLEAR_TO 5B}48 PB"
+ },
+ {
+  "id": "0x889620",
+  "clase": "tabla",
+  "en": "MEOWTH DOLL{CLEAR_TO 5E}48BP",
+  "sugerencia": "MUÑECO MEOWTH{CLEAR_TO 5B}48 PB"
+ },
+ {
+  "id": "0x889633",
+  "clase": "tabla",
+  "en": "CLEFAIRY DOLL{CLEAR_TO 5E}48BP",
+  "sugerencia": "MUÑECO CLEFAIRY{CLEAR_TO 5B}48 PB"
+ },
+ {
+  "id": "0x889648",
+  "clase": "tabla",
+  "en": "DITTO DOLL{CLEAR_TO 5E}48BP",
+  "sugerencia": "MUÑECO DITTO{CLEAR_TO 5B}48 PB"
+ },
+ {
+  "id": "0x88965A",
+  "clase": "tabla",
+  "en": "CYNDAQUIL DOLL{CLEAR_TO 5E}80BP",
+  "sugerencia": "MUÑ. CYNDAQUIL{CLEAR_TO 5B}80 PB"
+ },
+ {
+  "id": "0x889670",
+  "clase": "tabla",
+  "en": "CHIKORITA DOLL{CLEAR_TO 5E}80BP",
+  "sugerencia": "MUÑ. CHIKORITA{CLEAR_TO 5B}80 PB"
+ },
+ {
+  "id": "0x889686",
+  "clase": "tabla",
+  "en": "TOTODILE DOLL{CLEAR_TO 5E}80BP",
+  "sugerencia": "MUÑ. TOTODILE{CLEAR_TO 5B}80 PB"
+ },
+ {
+  "id": "0x88969B",
+  "clase": "suelto",
+  "en": "LAPRAS DOLL{CLEAR_TO 58}128BP",
+  "sugerencia": "MUÑECO LAPRAS{CLEAR_TO 5D}128 PB"
+ },
+ {
+  "id": "0x8896AF",
+  "clase": "suelto",
+  "en": "SNORLAX DOLL{CLEAR_TO 58}128BP",
+  "sugerencia": "MUÑECO SNORLAX{CLEAR_TO 5D}128 PB"
+ },
+ {
+  "id": "0x8896C4",
+  "clase": "suelto",
+  "en": "VENUSAUR DOLL{CLEAR_TO 58}256BP",
+  "sugerencia": "MUÑECO VENUSAUR{CLEAR_TO 5D}256 PB"
+ },
+ {
+  "id": "0x8896DA",
+  "clase": "suelto",
+  "en": "CHARIZARD DOLL{CLEAR_TO 58}256BP",
+  "sugerencia": "MUÑECO CHARIZAR{CLEAR_TO 5D}256 PB"
+ },
+ {
+  "id": "0x8896F1",
+  "clase": "suelto",
+  "en": "BLASTOISE DOLL{CLEAR_TO 58}256BP",
+  "sugerencia": "MUÑ. BLASTOISE{CLEAR_TO 5D}256 PB"
+ },
+ {
+  "id": "0x889708",
+  "clase": "suelto",
+  "en": "PROTEIN{CLEAR_TO 64}1BP"
+ },
+ {
+  "id": "0x889716",
+  "clase": "suelto",
+  "en": "CALCIUM{CLEAR_TO 64}1BP"
+ },
+ {
+  "id": "0x889724",
+  "clase": "suelto",
+  "en": "IRON{CLEAR_TO 64}1BP"
+ },
+ {
+  "id": "0x88972F",
+  "clase": "suelto",
+  "en": "ZINC{CLEAR_TO 64}1BP"
+ },
+ {
+  "id": "0x88973A",
+  "clase": "suelto",
+  "en": "CARBOS{CLEAR_TO 64}1BP"
+ },
+ {
+  "id": "0x889747",
+  "clase": "suelto",
+  "en": "HP UP{CLEAR_TO 64}1BP"
+ },
+ {
+  "id": "0x889753",
+  "clase": "tabla",
+  "en": "LEFTOVERS{CLEAR_TO 5E}48BP",
+  "sugerencia": "RESTOS{CLEAR_TO 5B}48 PB"
+ },
+ {
+  "id": "0x889764",
+  "clase": "tabla",
+  "en": "WHITE HERB{CLEAR_TO 5E}48BP",
+  "sugerencia": "HIER. BLANCA{CLEAR_TO 5B}48 PB"
+ },
+ {
+  "id": "0x889776",
+  "clase": "tabla",
+  "en": "QUICK CLAW{CLEAR_TO 5E}48BP",
+  "sugerencia": "GARRA RÁPIDA{CLEAR_TO 5B}48 PB"
+ },
+ {
+  "id": "0x889788",
+  "clase": "tabla",
+  "en": "MENTAL HERB{CLEAR_TO 5E}48BP",
+  "sugerencia": "HIER. MENTAL{CLEAR_TO 5B}48 PB"
+ },
+ {
+  "id": "0x88979B",
+  "clase": "tabla",
+  "en": "BRIGHTPOWDER{CLEAR_TO 5E}64BP",
+  "sugerencia": "POLVO BRILLO{CLEAR_TO 5B}64 PB"
+ },
+ {
+  "id": "0x8897AF",
+  "clase": "tabla",
+  "en": "CHOICE BAND{CLEAR_TO 5E}64BP",
+  "sugerencia": "CIN. ELEGIDA{CLEAR_TO 5B}64 PB"
+ },
+ {
+  "id": "0x8897C2",
+  "clase": "tabla",
+  "en": "KING’S ROCK{CLEAR_TO 5E}64BP",
+  "sugerencia": "ROCA DEL REY{CLEAR_TO 5B}64 PB"
+ },
+ {
+  "id": "0x8897D5",
+  "clase": "tabla",
+  "en": "FOCUS BAND{CLEAR_TO 5E}64BP",
+  "sugerencia": "CINTA FOCUS{CLEAR_TO 5B}64 PB"
+ },
+ {
+  "id": "0x8897E7",
+  "clase": "tabla",
+  "en": "SCOPE LENS{CLEAR_TO 5E}64BP",
+  "sugerencia": "PERISCOPIO{CLEAR_TO 5B}64 PB"
+ },
+ {
+  "id": "0x8897F9",
+  "clase": "tabla",
+  "en": "SOFTBOILED{CLEAR_TO 4E}16BP",
+  "sugerencia": "AMORTIGUADOR{CLEAR_TO 4B}16 PB"
+ },
+ {
+  "id": "0x88980B",
+  "clase": "tabla",
+  "en": "SEISMIC TOSS{CLEAR_TO 4E}24BP",
+  "sugerencia": "MOV. SÍSMICO{CLEAR_TO 4B}24 PB"
+ },
+ {
+  "id": "0x88981F",
+  "clase": "tabla",
+  "en": "DREAM EATER{CLEAR_TO 4E}24BP",
+  "sugerencia": "COME SUEÑOS{CLEAR_TO 4B}24 PB"
+ },
+ {
+  "id": "0x889832",
+  "clase": "tabla",
+  "en": "MEGA PUNCH{CLEAR_TO 4E}24BP",
+  "sugerencia": "MEGAPUÑO{CLEAR_TO 4B}24 PB"
+ },
+ {
+  "id": "0x889844",
+  "clase": "tabla",
+  "en": "MEGA KICK{CLEAR_TO 4E}48BP",
+  "sugerencia": "MEGAPATADA{CLEAR_TO 4B}48 PB"
+ },
+ {
+  "id": "0x889855",
+  "clase": "tabla",
+  "en": "BODY SLAM{CLEAR_TO 4E}48BP",
+  "sugerencia": "GOLPE CUERPO{CLEAR_TO 4B}48 PB"
+ },
+ {
+  "id": "0x889866",
+  "clase": "tabla",
+  "en": "ROCK SLIDE{CLEAR_TO 4E}48BP",
+  "sugerencia": "AVALANCHA{CLEAR_TO 4B}48 PB"
+ },
+ {
+  "id": "0x889878",
+  "clase": "tabla",
+  "en": "COUNTER{CLEAR_TO 4E}48BP"
+ },
+ {
+  "id": "0x889887",
+  "clase": "tabla",
+  "en": "THUNDER WAVE{CLEAR_TO 4E}48BP",
+  "sugerencia": "ONDA TRUENO{CLEAR_TO 4B}48 PB"
+ },
+ {
+  "id": "0x88989B",
+  "clase": "tabla",
+  "en": "SWORDS DANCE{CLEAR_TO 4E}48BP",
+  "sugerencia": "DANZA ESPADA{CLEAR_TO 4B}48 PB"
+ },
+ {
+  "id": "0x8898AF",
+  "clase": "tabla",
+  "en": "DEFENSE CURL{CLEAR_TO 4E}16BP",
+  "sugerencia": "RIZO DEFENSA{CLEAR_TO 4B}16 PB"
+ },
+ {
+  "id": "0x8898C3",
+  "clase": "tabla",
+  "en": "SNORE{CLEAR_TO 4E}24BP"
+ },
+ {
+  "id": "0x8898D0",
+  "clase": "tabla",
+  "en": "MUD-SLAP{CLEAR_TO 4E}24BP",
+  "sugerencia": "BOFETÓN LODO{CLEAR_TO 4B}24 PB"
+ },
+ {
+  "id": "0x8898E0",
+  "clase": "tabla",
+  "en": "SWIFT{CLEAR_TO 4E}24BP"
+ },
+ {
+  "id": "0x8898ED",
+  "clase": "tabla",
+  "en": "ICY WIND{CLEAR_TO 4E}24BP",
+  "sugerencia": "VIENTO HIELO{CLEAR_TO 4B}24 PB"
+ },
+ {
+  "id": "0x8898FD",
+  "clase": "tabla",
+  "en": "ENDURE{CLEAR_TO 4E}48BP"
+ },
+ {
+  "id": "0x88990B",
+  "clase": "tabla",
+  "en": "PSYCH UP{CLEAR_TO 4E}48BP",
+  "sugerencia": "MÁS PSIQUE{CLEAR_TO 4B}48 PB"
+ },
+ {
+  "id": "0x88991B",
+  "clase": "tabla",
+  "en": "ICE PUNCH{CLEAR_TO 4E}48BP",
+  "sugerencia": "PUÑO HIELO{CLEAR_TO 4B}48 PB"
+ },
+ {
+  "id": "0x88992C",
+  "clase": "tabla",
+  "en": "THUNDERPUNCH{CLEAR_TO 4E}48BP",
+  "sugerencia": "PUÑO TRUENO{CLEAR_TO 4B}48 PB"
+ },
+ {
+  "id": "0x889940",
+  "clase": "tabla",
+  "en": "FIRE PUNCH{CLEAR_TO 4E}48BP",
+  "sugerencia": "PUÑO FUEGO{CLEAR_TO 4B}48 PB"
+ },
+ {
+  "id": "0x889952",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} survived the poisoning.\\nThe poison faded away!\\p"
+ },
+ {
+  "id": "0x889985",
+  "clase": "suelto",
+  "en": "MARCO"
+ },
+ {
+  "id": "0x88998B",
+  "clase": "suelto",
+  "en": "NAME: "
+ },
+ {
+  "id": "0x889992",
+  "clase": "suelto",
+  "en": "IDNo."
+ },
+ {
+  "id": "0x8899A0",
+  "clase": "suelto",
+  "en": "TATTLEDEX"
+ },
+ {
+  "id": "0x8899C2",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s STATS"
+ },
+ {
+  "id": "0x889A34",
+  "clase": "suelto",
+  "en": "CURRENT SWEET SCENT CHAIN"
+ },
+ {
+  "id": "0x889A9D",
+  "clase": "suelto",
+  "en": "{FONT 07}SHINY CAPTURES CAUGHT"
+ },
+ {
+  "id": "0x889ABF",
+  "clase": "suelto",
+  "en": "{FONT 07}DISCUSSED SUPER MARIO BROS. 3"
+ },
+ {
+  "id": "0x889AE0",
+  "clase": "suelto",
+  "en": "{FONT 07}DISCUSSED SUPER MARIO BROS. 3 {COLOR 00}{COLOR 04}TOO MANY TIMES"
+ },
+ {
+  "id": "0x889B40",
+  "clase": "suelto",
+  "en": "{FONT 07}SINGLES/{COLOR 04}{SHADOW 05}{STR_VAR_1}{COLOR 02}{SHADOW 03}  DOUBLES/{COLOR 04}{SHADOW 05}{STR_VAR_2}"
+ },
+ {
+  "id": "0x889B6C",
+  "clase": "combate",
+  "en": "{FONT 07}SINGLES/{COLOR 04}{SHADOW 05}{STR_VAR_3}{COLOR 02}{SHADOW 03}  DOUBLES/{COLOR 04}{SHADOW 05}{PH_0E}"
+ },
+ {
+  "id": "0x889BCE",
+  "clase": "suelto",
+  "en": "{FONT 07}FACTORY"
+ },
+ {
+  "id": "0x889BF2",
+  "clase": "tabla",
+  "en": "PIT"
+ },
+ {
+  "id": "0x889C27",
+  "clase": "suelto",
+  "en": "Give"
+ },
+ {
+  "id": "0x889C8E",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s {STR_VAR_2} won!",
+  "sugerencia": "¡Ha ganado {STR_VAR_2}, de {STR_VAR_1}!"
+ },
+ {
+  "id": "0x889CD0",
+  "clase": "suelto",
+  "en": "UPPER"
+ },
+ {
+  "id": "0x889CD6",
+  "clase": "suelto",
+  "en": "lower"
+ },
+ {
+  "id": "0x889CE3",
+  "clase": "suelto",
+  "en": "SYMBOLS"
+ },
+ {
+  "id": "0x889CEB",
+  "clase": "suelto",
+  "en": "REGISTER"
+ },
+ {
+  "id": "0x889CF4",
+  "clase": "suelto",
+  "en": "EXIT"
+ },
+ {
+  "id": "0x889D31",
+  "clase": "tabla",
+  "en": "Input text."
+ },
+ {
+  "id": "0x889D7C",
+  "clase": "tabla",
+  "en": "Exiting the chat…"
+ },
+ {
+  "id": "0x889D8E",
+  "clase": "tabla",
+  "en": "The LEADER, {DYN_00}, has\\nleft, ending the chat.",
+  "sugerencia": "¡{DYN_00} se ha desconectado!"
+ },
+ {
+  "id": "0x889EA9",
+  "clase": "suelto",
+  "en": "CAPTURE"
+ },
+ {
+  "id": "0x889EC4",
+  "clase": "suelto",
+  "en": "OK!"
+ },
+ {
+  "id": "0x889EDE",
+  "clase": "suelto",
+  "en": "BYE-BYE!"
+ },
+ {
+  "id": "0x88A29C",
+  "clase": "suelto",
+  "en": "Time:"
+ },
+ {
+  "id": "0x88A2B4",
+  "clase": "suelto",
+  "en": "Silkiness:"
+ },
+ {
+  "id": "0x88A594",
+  "clase": "suelto",
+  "en": "PIT"
+ },
+ {
+  "id": "0x88A74C",
+  "clase": "suelto",
+  "en": "PLAYER"
+ },
+ {
+  "id": "0x88A758",
+  "clase": "suelto",
+  "en": "TATTLEDEX"
+ },
+ {
+  "id": "0x88A762",
+  "clase": "suelto",
+  "en": "STARS"
+ },
+ {
+  "id": "0x88A768",
+  "clase": "suelto",
+  "en": "POWDER"
+ },
+ {
+  "id": "0x88A95D",
+  "clase": "suelto",
+  "en": "Awesome score! You’ve\\nwon {DYN_01} {DYN_00}!",
+  "sugerencia": "¡Vaya puntuación! Ganas estas\\nunidades de {DYN_00}: {DYN_01}."
+ },
+ {
+  "id": "0x88AA2A",
+  "clase": "tabla",
+  "en": "1st"
+ },
+ {
+  "id": "0x88AA2E",
+  "clase": "tabla",
+  "en": "2nd"
+ },
+ {
+  "id": "0x88AA32",
+  "clase": "tabla",
+  "en": "3rd"
+ },
+ {
+  "id": "0x88AA36",
+  "clase": "tabla",
+  "en": "4th"
+ },
+ {
+  "id": "0x88AA3A",
+  "clase": "suelto",
+  "en": "Friend"
+ },
+ {
+  "id": "0x88ABD9",
+  "clase": "tabla",
+  "en": "BLUE"
+ },
+ {
+  "id": "0x88ABE2",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Single Battle Arena Results"
+ },
+ {
+  "id": "0x88AC03",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Double Battle Arena Results"
+ },
+ {
+  "id": "0x88AD64",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Trials Results"
+ },
+ {
+  "id": "0x88AD78",
+  "clase": "suelto",
+  "en": "PIT STATS"
+ },
+ {
+  "id": "0x88AD82",
+  "clase": "suelto",
+  "en": "N/A"
+ },
+ {
+  "id": "0x88AD86",
+  "clase": "suelto",
+  "en": "GLITZ PIT"
+ },
+ {
+  "id": "0x88AD90",
+  "clase": "suelto",
+  "en": "{FONT 07}GLITZ PIT"
+ },
+ {
+  "id": "0x88AD9D",
+  "clase": "suelto",
+  "en": "FACTORY STATS"
+ },
+ {
+  "id": "0x88ADC2",
+  "clase": "suelto",
+  "en": "RECORD"
+ },
+ {
+  "id": "0x88ADC9",
+  "clase": "suelto",
+  "en": "PREV."
+ },
+ {
+  "id": "0x88ADCF",
+  "clase": "suelto",
+  "en": "Rental/Swap"
+ },
+ {
+  "id": "0x88ADDB",
+  "clase": "suelto",
+  "en": "Total"
+ },
+ {
+  "id": "0x88AE16",
+  "clase": "suelto",
+  "en": "Times cleared:{CLEAR 05}{STR_VAR_1}",
+  "sugerencia": "Veces: {STR_VAR_1}"
+ },
+ {
+  "id": "0x88AF39",
+  "clase": "suelto",
+  "en": "YES\\nNO"
+ },
+ {
+  "id": "0x88AF42",
+  "clase": "suelto",
+  "en": "PEEKABOO!"
+ },
+ {
+  "id": "0x88B031",
+  "clase": "suelto",
+  "en": "OPTION"
+ },
+ {
+  "id": "0x88B05D",
+  "clase": "tabla",
+  "en": "TEXT SKIP"
+ },
+ {
+  "id": "0x88B067",
+  "clase": "tabla",
+  "en": "AUTOSAVE"
+ },
+ {
+  "id": "0x88B070",
+  "clase": "tabla",
+  "en": "SOUND"
+ },
+ {
+  "id": "0x88B076",
+  "clase": "tabla",
+  "en": "FRAME"
+ },
+ {
+  "id": "0x88B083",
+  "clase": "tabla",
+  "en": "FONT"
+ },
+ {
+  "id": "0x88B088",
+  "clase": "tabla",
+  "en": "TATTLEDEX EVOS"
+ },
+ {
+  "id": "0x88B097",
+  "clase": "tabla",
+  "en": "SKIP MOVE LEARNING"
+ },
+ {
+  "id": "0x88B0BA",
+  "clase": "tabla",
+  "en": "SAVE"
+ },
+ {
+  "id": "0x88B0CB",
+  "clase": "suelto",
+  "en": "SLOW"
+ },
+ {
+  "id": "0x88B0D0",
+  "clase": "suelto",
+  "en": "MID"
+ },
+ {
+  "id": "0x88B0D9",
+  "clase": "suelto",
+  "en": "ON"
+ },
+ {
+  "id": "0x88B0E0",
+  "clase": "suelto",
+  "en": "SHIFT"
+ },
+ {
+  "id": "0x88B0E6",
+  "clase": "suelto",
+  "en": "SET"
+ },
+ {
+  "id": "0x88B0EA",
+  "clase": "suelto",
+  "en": "METRIC"
+ },
+ {
+  "id": "0x88B0F1",
+  "clase": "suelto",
+  "en": "IMPERIAL"
+ },
+ {
+  "id": "0x88B102",
+  "clase": "suelto",
+  "en": "FRLG"
+ },
+ {
+  "id": "0x88B107",
+  "clase": "suelto",
+  "en": "MONO"
+ },
+ {
+  "id": "0x88B10C",
+  "clase": "suelto",
+  "en": "STEREO"
+ },
+ {
+  "id": "0x88B119",
+  "clase": "suelto",
+  "en": "NORMAL"
+ },
+ {
+  "id": "0x88B120",
+  "clase": "suelto",
+  "en": "LR"
+ },
+ {
+  "id": "0x88B123",
+  "clase": "suelto",
+  "en": "L=A"
+ },
+ {
+  "id": "0x88B130",
+  "clase": "suelto",
+  "en": "BRONZE"
+ },
+ {
+  "id": "0x88B137",
+  "clase": "suelto",
+  "en": "COPPER"
+ },
+ {
+  "id": "0x88B150",
+  "clase": "suelto",
+  "en": "CONFIRM"
+ },
+ {
+  "id": "0x88B183",
+  "clase": "tabla",
+  "en": "TATTLDEX"
+ },
+ {
+  "id": "0x88B18C",
+  "clase": "tabla",
+  "en": "CAPTURES"
+ },
+ {
+  "id": "0x88B195",
+  "clase": "tabla",
+  "en": "POCKETS"
+ },
+ {
+  "id": "0x88B19D",
+  "clase": "tabla",
+  "en": "POKéNAV"
+ },
+ {
+  "id": "0x88B1A5",
+  "clase": "tabla",
+  "en": "MARIO"
+ },
+ {
+  "id": "0x88B1AE",
+  "clase": "suelto",
+  "en": "TOAD"
+ },
+ {
+  "id": "0x88B1B3",
+  "clase": "suelto",
+  "en": "CPT. TO"
+ },
+ {
+  "id": "0x88B1BB",
+  "clase": "tabla",
+  "en": "SAVE"
+ },
+ {
+  "id": "0x88B1C0",
+  "clase": "tabla",
+  "en": "OPTION"
+ },
+ {
+  "id": "0x88B1C7",
+  "clase": "tabla",
+  "en": "EXIT"
+ },
+ {
+  "id": "0x88B1CC",
+  "clase": "tabla",
+  "en": "RETIRE"
+ },
+ {
+  "id": "0x88B1EF",
+  "clase": "suelto",
+  "en": "PIT\\n{STR_VAR_1}"
+ },
+ {
+  "id": "0x88B22E",
+  "clase": "tabla",
+  "en": "Depths"
+ },
+ {
+  "id": "0x88B31F",
+  "clase": "suelto",
+  "en": "MUSHROOM"
+ },
+ {
+  "id": "0x88B328",
+  "clase": "suelto",
+  "en": "NATIONAL"
+ },
+ {
+  "id": "0x88B331",
+  "clase": "suelto",
+  "en": "PLAYER: {CLEAR 10}{COLOR 04}{SHADOW 05}{PLAYER}{COLOR 02}{SHADOW 03}\\n\\nThis document certifies\\nthat you have successfully\\ncompleted the\\nSUPER MARIOMON TATTLEDEX.\\n\\n{CLEAR_TO 32}{COLOR 04}{SHADOW 05}TEAM SUPER MARIOMON"
+ },
+ {
+  "id": "0x88B3EC",
+  "clase": "suelto",
+  "en": "A CAPTURE’s on the hook!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x88B476",
+  "clase": "tabla",
+  "en": "CAPTURE"
+ },
+ {
+  "id": "0x88B486",
+  "clase": "tabla",
+  "en": "STATUS"
+ },
+ {
+  "id": "0x88B494",
+  "clase": "tabla",
+  "en": "GREETINGS"
+ },
+ {
+  "id": "0x88B49E",
+  "clase": "tabla",
+  "en": "PEOPLE"
+ },
+ {
+  "id": "0x88B4A5",
+  "clase": "tabla",
+  "en": "VOICES"
+ },
+ {
+  "id": "0x88B4AC",
+  "clase": "tabla",
+  "en": "SPEECH"
+ },
+ {
+  "id": "0x88B4B3",
+  "clase": "tabla",
+  "en": "ENDINGS"
+ },
+ {
+  "id": "0x88B4BB",
+  "clase": "tabla",
+  "en": "FEELINGS"
+ },
+ {
+  "id": "0x88B4C4",
+  "clase": "tabla",
+  "en": "CONDITIONS"
+ },
+ {
+  "id": "0x88B4CF",
+  "clase": "tabla",
+  "en": "ACTIONS"
+ },
+ {
+  "id": "0x88B4D7",
+  "clase": "tabla",
+  "en": "LIFESTYLE"
+ },
+ {
+  "id": "0x88B4E1",
+  "clase": "tabla",
+  "en": "HOBBIES"
+ },
+ {
+  "id": "0x88B4EE",
+  "clase": "tabla",
+  "en": "MISC."
+ },
+ {
+  "id": "0x88B4F4",
+  "clase": "tabla",
+  "en": "ADJECTIVES"
+ },
+ {
+  "id": "0x88B514",
+  "clase": "tabla",
+  "en": "TRENDY SAYING"
+ },
+ {
+  "id": "0x88B522",
+  "clase": "tabla",
+  "en": "POKéMON2"
+ },
+ {
+  "id": "0x88B561",
+  "clase": "suelto",
+  "en": "From "
+ },
+ {
+  "id": "0x88B614",
+  "clase": "tabla",
+  "en": "HANDSOME"
+ },
+ {
+  "id": "0x88B61D",
+  "clase": "tabla",
+  "en": "VINNY"
+ },
+ {
+  "id": "0x88B623",
+  "clase": "tabla",
+  "en": "MOREME"
+ },
+ {
+  "id": "0x88B62A",
+  "clase": "tabla",
+  "en": "IRONHARD"
+ },
+ {
+  "id": "0x88B633",
+  "clase": "tabla",
+  "en": "MUSCLE"
+ },
+ {
+  "id": "0x88B63A",
+  "clase": "tabla",
+  "en": "coolness"
+ },
+ {
+  "id": "0x88B643",
+  "clase": "tabla",
+  "en": "beauty"
+ },
+ {
+  "id": "0x88B64A",
+  "clase": "tabla",
+  "en": "cuteness"
+ },
+ {
+  "id": "0x88B653",
+  "clase": "tabla",
+  "en": "smartness"
+ },
+ {
+  "id": "0x88B65D",
+  "clase": "tabla",
+  "en": "toughness"
+ },
+ {
+  "id": "0x88B667",
+  "clase": "suelto",
+  "en": "Lady"
+ },
+ {
+  "id": "0x88B66C",
+  "clase": "suelto",
+  "en": "slippery"
+ },
+ {
+  "id": "0x88B675",
+  "clase": "suelto",
+  "en": "roundish"
+ },
+ {
+  "id": "0x88B67E",
+  "clase": "suelto",
+  "en": "wham-ish"
+ },
+ {
+  "id": "0x88B687",
+  "clase": "suelto",
+  "en": "shiny"
+ },
+ {
+  "id": "0x88B68D",
+  "clase": "suelto",
+  "en": "sticky"
+ },
+ {
+  "id": "0x88B694",
+  "clase": "suelto",
+  "en": "pointy"
+ },
+ {
+  "id": "0x88B69B",
+  "clase": "suelto",
+  "en": "RENTAL CAPTURE"
+ },
+ {
+  "id": "0x88B6AA",
+  "clase": "suelto",
+  "en": "Select the first CAPTURE."
+ },
+ {
+  "id": "0x88B6C4",
+  "clase": "suelto",
+  "en": "Select the second CAPTURE."
+ },
+ {
+  "id": "0x88B6DF",
+  "clase": "suelto",
+  "en": "Select the third CAPTURE."
+ },
+ {
+  "id": "0x88B6F9",
+  "clase": "suelto",
+  "en": "RENT"
+ },
+ {
+  "id": "0x88B6FE",
+  "clase": "suelto",
+  "en": "SUMMARY"
+ },
+ {
+  "id": "0x88B706",
+  "clase": "suelto",
+  "en": "OTHERS"
+ },
+ {
+  "id": "0x88B70D",
+  "clase": "suelto",
+  "en": "DESELECT"
+ },
+ {
+  "id": "0x88B716",
+  "clase": "suelto",
+  "en": "Are these three CAPTURES OK?"
+ },
+ {
+  "id": "0x88B737",
+  "clase": "suelto",
+  "en": "NO"
+ },
+ {
+  "id": "0x88B750",
+  "clase": "suelto",
+  "en": "CAPTURE SWAP"
+ },
+ {
+  "id": "0x88B75D",
+  "clase": "suelto",
+  "en": "Select CAPTURE to swap."
+ },
+ {
+  "id": "0x88B775",
+  "clase": "suelto",
+  "en": "Select CAPTURE to accept."
+ },
+ {
+  "id": "0x88B78F",
+  "clase": "suelto",
+  "en": "SWAP"
+ },
+ {
+  "id": "0x88B794",
+  "clase": "suelto",
+  "en": "SUMMARY"
+ },
+ {
+  "id": "0x88B79C",
+  "clase": "suelto",
+  "en": "RECHOOSE"
+ },
+ {
+  "id": "0x88B7B8",
+  "clase": "suelto",
+  "en": "NO"
+ },
+ {
+  "id": "0x88B7DA",
+  "clase": "suelto",
+  "en": "Accept this CAPTURE?"
+ },
+ {
+  "id": "0x88B817",
+  "clase": "suelto",
+  "en": "PLAYER"
+ },
+ {
+  "id": "0x88B81E",
+  "clase": "suelto",
+  "en": "STARS"
+ },
+ {
+  "id": "0x88B824",
+  "clase": "suelto",
+  "en": "TATTLEDEX"
+ },
+ {
+  "id": "0x88B91C",
+  "clase": "suelto",
+  "en": "EXIT"
+ },
+ {
+  "id": "0x88B924",
+  "clase": "tabla",
+  "en": "RECEIVE"
+ },
+ {
+  "id": "0x88B92C",
+  "clase": "tabla",
+  "en": "SEND"
+ },
+ {
+  "id": "0x88B934",
+  "clase": "tabla",
+  "en": "TOSS"
+ },
+ {
+  "id": "0x88BADC",
+  "clase": "suelto",
+  "en": "Communicating…"
+ },
+ {
+  "id": "0x88C1B1",
+  "clase": "suelto",
+  "en": "{CLEAR_TO 53}WIN{CLEAR_TO 80}LOSE{CLEAR_TO B0}DRAW",
+  "sugerencia": "{CLEAR_TO 50}VICT.{CLEAR_TO 80}DERR.{CLEAR_TO B0}EMP."
+ },
+ {
+  "id": "0x88C33A",
+  "clase": "suelto",
+  "en": "The two prefer to play with other\\nCAPTURES than each other."
+ },
+ {
+  "id": "0x88C378",
+  "clase": "suelto",
+  "en": "EXIT"
+ },
+ {
+  "id": "0x88C49B",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} forgot {STR_VAR_3}.\\pAnd…\\p{STR_VAR_1} learned {STR_VAR_2}.",
+  "sugerencia": "{STR_VAR_1} olvidó\\n{STR_VAR_3}.\\pY…\\paprendió {STR_VAR_2}."
+ },
+ {
+  "id": "0x88C547",
+  "clase": "suelto",
+  "en": "PP/"
+ },
+ {
+  "id": "0x88C54B",
+  "clase": "suelto",
+  "en": "POWER/"
+ },
+ {
+  "id": "0x88C552",
+  "clase": "suelto",
+  "en": "ACCURACY/"
+ },
+ {
+  "id": "0x88C563",
+  "clase": "suelto",
+  "en": "JAM"
+ },
+ {
+  "id": "0x88C567",
+  "clase": "suelto",
+  "en": "KIRA"
+ },
+ {
+  "id": "0x88C56C",
+  "clase": "suelto",
+  "en": "AMY"
+ },
+ {
+  "id": "0x88C570",
+  "clase": "suelto",
+  "en": "JOHN"
+ },
+ {
+  "id": "0x88C575",
+  "clase": "suelto",
+  "en": "ROY"
+ },
+ {
+  "id": "0x88C579",
+  "clase": "suelto",
+  "en": "GABBY"
+ },
+ {
+  "id": "0x88C57F",
+  "clase": "tabla",
+  "en": "ANNA"
+ },
+ {
+  "id": "0x88C5D5",
+  "clase": "suelto",
+  "en": "CONFIRM"
+ },
+ {
+  "id": "0x88C606",
+  "clase": "tabla",
+  "en": "STEVEN"
+ },
+ {
+  "id": "0x88C63C",
+  "clase": "suelto",
+  "en": "LUIGI"
+ },
+ {
+  "id": "0x88C642",
+  "clase": "tabla",
+  "en": "LUIGI"
+ },
+ {
+  "id": "0x88C655",
+  "clase": "suelto",
+  "en": "SCOTT"
+ },
+ {
+  "id": "0x88C6B9",
+  "clase": "suelto",
+  "en": "CHAMPION"
+ },
+ {
+  "id": "0x88C7BE",
+  "clase": "tabla",
+  "en": "OK"
+ },
+ {
+  "id": "0x88C7C1",
+  "clase": "tabla",
+  "en": "QUIZ"
+ },
+ {
+  "id": "0x88C7C6",
+  "clase": "tabla",
+  "en": "ANSWER"
+ },
+ {
+  "id": "0x88C7CD",
+  "clase": "suelto",
+  "en": "CAPS"
+ },
+ {
+  "id": "0x88C7D8",
+  "clase": "suelto",
+  "en": "BERRIES"
+ },
+ {
+  "id": "0x88C7EE",
+  "clase": "suelto",
+  "en": "The TM CASE will be\\nput away."
+ },
+ {
+  "id": "0x88C81C",
+  "clase": "suelto",
+  "en": "{KEY_00}TOGGLE   {KEY_0A}MOVES"
+ },
+ {
+  "id": "0x88C842",
+  "clase": "suelto",
+  "en": "HP"
+ },
+ {
+  "id": "0x88C845",
+  "clase": "suelto",
+  "en": "ATK"
+ },
+ {
+  "id": "0x88C849",
+  "clase": "suelto",
+  "en": "DEF"
+ },
+ {
+  "id": "0x88C84D",
+  "clase": "suelto",
+  "en": "SPE"
+ },
+ {
+  "id": "0x88C851",
+  "clase": "suelto",
+  "en": "SP.A"
+ },
+ {
+  "id": "0x88C856",
+  "clase": "suelto",
+  "en": "SP.D"
+ },
+ {
+  "id": "0x88C877",
+  "clase": "suelto",
+  "en": "LVL"
+ },
+ {
+  "id": "0x88C8A7",
+  "clase": "suelto",
+  "en": "CATCH%: "
+ },
+ {
+  "id": "0x88C8B0",
+  "clase": "suelto",
+  "en": "LEGENDARY"
+ },
+ {
+  "id": "0x88C8BA",
+  "clase": "suelto",
+  "en": "VERY HARD"
+ },
+ {
+  "id": "0x88C8C4",
+  "clase": "suelto",
+  "en": "DIFFICULT"
+ },
+ {
+  "id": "0x88C8CE",
+  "clase": "suelto",
+  "en": "MEDIUM"
+ },
+ {
+  "id": "0x88C8D5",
+  "clase": "suelto",
+  "en": "RELAXED"
+ },
+ {
+  "id": "0x88C8E2",
+  "clase": "suelto",
+  "en": "EXP YIELD: "
+ }
+]

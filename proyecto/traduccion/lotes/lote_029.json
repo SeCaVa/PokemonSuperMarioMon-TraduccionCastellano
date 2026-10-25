@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x326C1C",
+  "clase": "dialogo",
+  "en": "Ah, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\lHow are things with you?\\pI tried to catch a wild {STR_VAR_2}\\nearlier, but it managed to flee.\\pI feel defeated…",
+  "es": ""
+ },
+ {
+  "id": "0x326C98",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s me, {STR_VAR_1}.\\lAre you still catching POKéMON?\\pI’ve been trying to catch them\\nmyself, but it’s not so easy.\\pThe way of POKéMON is deep!",
+  "es": ""
+ },
+ {
+  "id": "0x326D2B",
+  "clase": "dialogo",
+  "en": "Ah, hello, {PLAYER}{KUN}!\\nThis is {STR_VAR_1}!\\lHave you been catching POKéMON?\\pI’ve been trying to catch them\\nmyself, but with little success.\\pThe way of POKéMON is deep!",
+  "es": ""
+ },
+ {
+  "id": "0x326DC4",
+  "clase": "dialogo",
+  "en": "Oh, hi, {PLAYER}{KUN}, how do you do?\\nThis is {STR_VAR_1}.\\pJust now, I tried to catch a cute\\n{STR_VAR_2}.\\pIt got away, though!\\nOh, you bet I was disappointed!\\pBye-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x326E51",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}!\\nThis is {STR_VAR_1}!\\pI’ve been thinking about trying\\nto catch me some POKéMON.\\pBut I can’t seem to find any.\\nIt’s a real puzzler for me!\\pI’m at my wit’s end!\\nSee you around!",
+  "es": ""
+ },
+ {
+  "id": "0x326EFF",
+  "clase": "dialogo",
+  "en": "Hi! {PLAYER}{KUN}, hello!\\nThis is {STR_VAR_1}.\\pI tried battling another TRAINER,\\nbut I lost.\\pIt was really disappointing.\\nWell, see you again!",
+  "es": ""
+ },
+ {
+  "id": "0x326F7C",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s {STR_VAR_1}.\\pI challenged someone else after\\nwe battled.\\pI came close, but I ended up\\nlosing. Oh, well!",
+  "es": ""
+ },
+ {
+  "id": "0x326FED",
+  "clase": "dialogo",
+  "en": "Hey there, {PLAYER}!\\nIt’s me, {STR_VAR_1}.\\pI just got cleaned in a battle.\\pI guess I need to raise my team\\nsome more!",
+  "es": ""
+ },
+ {
+  "id": "0x327054",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}.\\n{STR_VAR_1} here.\\pI tried another battle yesterday,\\nbut I couldn’t pull out the win.\\pMy team needs more raising.\\nOkay, catch you later.",
+  "es": ""
+ },
+ {
+  "id": "0x3270DC",
+  "clase": "dialogo",
+  "en": "Hiya, {PLAYER}!\\nIt’s {STR_VAR_1}.\\pHow are things with you?\\pI’ve been battling on,\\nbut I haven’t won very often.\\pI can’t get it together.\\nRight, take care!",
+  "es": ""
+ },
+ {
+  "id": "0x327168",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}.\\n{STR_VAR_1} here.\\pHow’s it going for you?\\pI’ve been battling hard lately,\\nbut to little success.\\pI can’t get into the groove.\\nYou take care.",
+  "es": ""
+ },
+ {
+  "id": "0x3271F5",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} here.\\nHow’s it going lately?\\pI lost a battle yesterday,\\nand it’s filled my thoughts.\\pI have to devise a plan…\\nSee you.",
+  "es": ""
+ },
+ {
+  "id": "0x32726F",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, how do you do?\\nThis is {STR_VAR_1} speaking.\\pHow are your POKéMON doing?\\nI lost a match the other day.\\pI need to try harder!\\nSee you again!",
+  "es": ""
+ },
+ {
+  "id": "0x3272FC",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hi there!\\nThis is {STR_VAR_1}!\\pListen, listen, you have to hear\\nthis!\\pI had a POKéMON battle earlier,\\nbut I lost at the last second.\\pOh, it burns me up!",
+  "es": ""
+ },
+ {
+  "id": "0x327396",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hello…\\nThis is {STR_VAR_1}.\\pA little earlier, I was in a battle.\\nI lost, though.\\pI need to raise my POKéMON more.\\nSee you around.",
+  "es": ""
+ },
+ {
+  "id": "0x327419",
+  "clase": "dialogo",
+  "en": "Ah, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\lHow are your POKéMON?\\pI just lost yet another battle.\\pWell, see you!",
+  "es": ""
+ },
+ {
+  "id": "0x327474",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s me, {STR_VAR_1}.\\lAre you still battling hard?\\pAs for me, I lost recently, so I’ve\\nbeen training my team all over.\\pLet’s meet again.",
+  "es": ""
+ },
+ {
+  "id": "0x327501",
+  "clase": "dialogo",
+  "en": "Ah, hello, {PLAYER}{KUN}!\\nThis is {STR_VAR_1}!\\pI hope you’ve been keeping well.\\pI was in a battle just a little\\nwhile before this.\\p{PLAYER}{KUN}, try to be active like me.\\nSee you again!",
+  "es": ""
+ },
+ {
+  "id": "0x3275A1",
+  "clase": "dialogo",
+  "en": "Oh, hi, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pAre you doing good?\\pYou should go home every so often,\\nthough.\\pBye-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x327603",
+  "clase": "dialogo",
+  "en": "Hi! {PLAYER}{KUN}, hello!\\nThis is {STR_VAR_1}!\\pI battled another TRAINER earlier.\\nI won! I won!\\pMy {STR_VAR_2} really worked hard\\nfor me. This is so great!",
+  "es": ""
+ },
+ {
+  "id": "0x327684",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}!\\nIt’s {STR_VAR_1}!\\pI had a battle yesterday and\\nI won! It’s fantastic!",
+  "es": ""
+ },
+ {
+  "id": "0x3276CE",
+  "clase": "dialogo",
+  "en": "Hey there, {PLAYER}!\\nIt’s me, {STR_VAR_1}!\\lHow’s your battling?\\pMe, I had a battle the other day,\\nand my {STR_VAR_2} came up huge!\\pThe next time I battle you,\\n{PLAYER}, it won’t be me losing!",
+  "es": ""
+ },
+ {
+  "id": "0x327770",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}.\\n{STR_VAR_1} here.\\pI had a match earlier.\\nI managed to win, but it was close.\\pMy {STR_VAR_2} put on one\\ninspired showing.",
+  "es": ""
+ },
+ {
+  "id": "0x3277E0",
+  "clase": "dialogo",
+  "en": "Hiya, {PLAYER}{KUN}!\\nIt’s {STR_VAR_1}.\\pHow are things with you?\\nBattling much?\\pI just won a while back!\\nMy {STR_VAR_2} was brilliant!\\pYou wait. I’m going to beat you\\nnext time! Right, take care!",
+  "es": ""
+ },
+ {
+  "id": "0x327888",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here.\\pHow’s it going for you?\\pI’ve been riding a hot streak.\\nWhy, I just won a battle.\\pWhen we have our next battle,\\nI’m sure not going to lose!",
+  "es": ""
+ },
+ {
+  "id": "0x327927",
+  "clase": "dialogo",
+  "en": "{PLAYER}{KUN}?\\n{STR_VAR_1} here.\\pMy {STR_VAR_2} is a force!\\nIt won me another battle just now!\\pI can’t wait to have a rematch\\nwith you.",
+  "es": ""
+ },
+ {
+  "id": "0x327994",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, how do you do?\\nThis is {STR_VAR_1} speaking.\\pI hope you’ve been well.\\nI wanted to tell you I just won.\\pMy {STR_VAR_2} worked especially\\nhard to get the win.\\pSee you again!",
+  "es": ""
+ },
+ {
+  "id": "0x327A38",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hi there!\\nThis is {STR_VAR_1}!\\pHow are your POKéMON holding up?\\nMine just won a battle!\\pMy {STR_VAR_2} was spectacular,\\nI must say!\\pI wish I could’ve shown you!\\nSee you again!",
+  "es": ""
+ },
+ {
+  "id": "0x327AE0",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hello…\\nThis is {STR_VAR_1}.\\pHow has life been treating you?\\pMy POKéMON appear to be charged\\nwith energy.\\pI just won a battle with them.\\nSee you around.",
+  "es": ""
+ },
+ {
+  "id": "0x327B79",
+  "clase": "dialogo",
+  "en": "Ah, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pBeen in any battles lately?\\nI just won another one today!\\pI’m on a roll! Gahahaha!\\nWell, see you!",
+  "es": ""
+ },
+ {
+  "id": "0x327BF1",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s me, {STR_VAR_1}.\\pI trust you’ve been well?\\nI’m still bursting with life!\\pWhy, just now, I won another match.\\nI’m not stepping aside to you\\lyoungsters yet!",
+  "es": ""
+ },
+ {
+  "id": "0x327C95",
+  "clase": "dialogo",
+  "en": "Ah, hello, {PLAYER}{KUN}!\\nThis is {STR_VAR_1}!\\pI hope you’ve been keeping well.\\nI still have a bounce in my step!\\pWhy, I just won a battle yet again.\\nOh, I won’t lose to young people\\lquite yet!\\pSee you again!",
+  "es": ""
+ },
+ {
+  "id": "0x327D54",
+  "clase": "dialogo",
+  "en": "Oh, hi, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pI was in a battle recently, and my\\n{STR_VAR_2} was exceptional!\\pI wish you could have seen it,\\n{PLAYER}{KUN}. Bye-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x327DD3",
+  "clase": "dialogo",
+  "en": "Hi! {PLAYER}, hello!\\nThis is {STR_VAR_1}.\\pHuh? Wait, you’re near\\n{STR_VAR_2}?\\pOh, wow, we have to battle, then!\\nI’ll be waiting! See you!",
+  "es": ""
+ },
+ {
+  "id": "0x327E45",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}!\\nIt’s {STR_VAR_1}.\\pOh? You happen to be around\\n{STR_VAR_2} right now?\\pWould you like to battle now?\\nI’ll wait for you! See you!",
+  "es": ""
+ },
+ {
+  "id": "0x327EBD",
+  "clase": "dialogo",
+  "en": "Hey there, {PLAYER}!\\nIt’s me, {STR_VAR_1}.\\pOh, hey, are you near\\n{STR_VAR_2} right now?\\pHow would you like to battle with\\nme right now?\\pI’m not losing again!\\nI’ll be waiting! Catch you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x327F64",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here.\\pWhereabouts are you now?\\nHuh? {STR_VAR_2}?\\pWant to battle now?\\nI’ll wait for you. See you!",
+  "es": ""
+ },
+ {
+  "id": "0x327FCA",
+  "clase": "dialogo",
+  "en": "Hiya, {PLAYER}{KUN}!\\nIt’s {STR_VAR_1}.\\lHow are things with you?\\pYou’re where now?\\n{STR_VAR_2}?\\pWell, how about we have a quick\\nrematch right away?\\pI’ll keep an eye out for you.\\nSee you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32806E",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here.\\lHow are your POKéMON keeping?\\pOh, is that right? You’re around\\n{STR_VAR_2}?\\pWell, then, we’d better have\\na rematch.\\pI can wait, sure.\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x328108",
+  "clase": "dialogo",
+  "en": "…Er, {PLAYER}{KUN}?\\n{STR_VAR_1} here…\\pOh, you happen to be around\\n{STR_VAR_2}?\\pThen, let’s battle.\\nRight away, I mean.\\pI’ll show you my POKéMON.\\nI’ll wait for you.",
+  "es": ""
+ },
+ {
+  "id": "0x328191",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, how do you do?\\nThis is {STR_VAR_1} speaking.\\pI hope you’re doing well.\\nOh, you’re near {STR_VAR_2}.\\pWould you like to have a battle\\nwith me, then?\\pI’ll wait for you.\\nSee you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32823D",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hi there!\\nThis is {STR_VAR_1}!\\pAre you keeping up?\\nOh, you’re near {STR_VAR_2}?\\pOh, well, then don’t you think we\\nshould battle?\\pDon’t keep me waiting too long!",
+  "es": ""
+ },
+ {
+  "id": "0x3282D6",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hello…\\nThis is {STR_VAR_1}.\\pHow are things with you?\\nOh, you’re near {STR_VAR_2}.\\pWe should have a battle now, then.\\pI’m ready and waiting.\\nBe quick!",
+  "es": ""
+ },
+ {
+  "id": "0x328364",
+  "clase": "dialogo",
+  "en": "Ah, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pAh, so where you are now is\\n{STR_VAR_2}?\\pWell, then, we just have to have\\na battle, don’t you think?\\pI’ll wait around for you!\\nSee you real quick!",
+  "es": ""
+ },
+ {
+  "id": "0x328404",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s me, {STR_VAR_1}.\\lWhere might you be now?\\p{STR_VAR_2}?\\nThat’s quite close by!\\pWhat do you say we have a battle\\nnow?\\pI can wait.\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32848C",
+  "clase": "dialogo",
+  "en": "Ah, hello, {PLAYER}{KUN}!\\nThis is {STR_VAR_1}!\\pI hope you’ve been keeping well.\\nOh, you’re near {STR_VAR_2}?\\pSince that’s not very far away,\\ncome see me for a battle.\\pI’ll wait for you.\\nBye for now.",
+  "es": ""
+ },
+ {
+  "id": "0x328538",
+  "clase": "dialogo",
+  "en": "Oh, hi, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pYou’re what? …{STR_VAR_2}?\\nThat’s very close.\\pDon’t you think we ought to have\\na battle?\\pI’ll be looking for you!\\nBye-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x3285C4",
+  "clase": "dialogo",
+  "en": "Hi! {PLAYER}, hello!\\nThis is {STR_VAR_1}.\\pWant to have a battle with me?\\pI’ll be waiting for you around\\n{STR_VAR_2}!",
+  "es": ""
+ },
+ {
+  "id": "0x328621",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}!\\nIt’s {STR_VAR_1}.\\pWould you like to have a battle\\nwith me again?\\pYou can find me around\\n{STR_VAR_2}. I’ll be waiting!",
+  "es": ""
+ },
+ {
+  "id": "0x328690",
+  "clase": "dialogo",
+  "en": "Hey there, {PLAYER}!\\nIt’s me, {STR_VAR_1}.\\pMy POKéMON have grown a lot\\ntougher since last time.\\pI want to see how strong they’ve\\nbecome with your POKéMON, {PLAYER}.\\pSo, let’s have a battle!\\pI’ll be waiting for you around\\n{STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x32875C",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here.\\lHow are things with you?\\pMy POKéMON have grown pretty\\ntough lately.\\pHey, how would you like to have\\nanother battle with me?\\pLet’s meet up around\\n{STR_VAR_2}, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x32880B",
+  "clase": "dialogo",
+  "en": "Hiya, {PLAYER}{KUN}!\\nIt’s {STR_VAR_1}.\\pMy POKéMON are growing up in\\ndecent ways.\\pI’d really like to have another\\nbattle with you.\\pI’ll keep an eye out for you around\\n{STR_VAR_2}. See you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x3288B1",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here.\\lI hope you’re on top of things.\\pI was thinking I’d like another\\nbattle with you. What do you say?\\pIf you feel like a battle,\\ncome to {STR_VAR_2}.\\pSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x328957",
+  "clase": "dialogo",
+  "en": "…Er, {PLAYER}{KUN}?\\n{STR_VAR_1} here…\\lSo? Are your POKéMON growing?\\pMine sure got stronger.\\nI’d like to show you.\\pI’ll be around {STR_VAR_2}.\\nCome see me for a match.\\pSee you around.",
+  "es": ""
+ },
+ {
+  "id": "0x3289F3",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, how do you do?\\nThis is {STR_VAR_1} speaking.\\pI hope you’re doing well.\\nMy POKéMON are very frisky.\\pIf you’re ever in the area, please\\ngive me a rematch.\\pI’ll be around {STR_VAR_2}.\\nUntil then, good-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x328AB6",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hi there!\\nThis is {STR_VAR_1}!\\lHow are your POKéMON doing?\\pMy POKéMON keep getting better.\\nI’d like to show you, {PLAYER}{KUN}.\\pI’m around {STR_VAR_2} now,\\nso let’s battle if you’re close by.\\pHope I see you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x328B7A",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hello…\\nThis is {STR_VAR_1}.\\lSo, how are things with you?\\pMy POKéMON have grown much\\nstronger than before.\\pI’d love another battle with you,\\n{PLAYER}{KUN}.\\pI’ll be around {STR_VAR_2}.\\nCome see me if you’re close.",
+  "es": ""
+ },
+ {
+  "id": "0x328C3D",
+  "clase": "dialogo",
+  "en": "Ah, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\lWhere might you be now?\\pMy POKéMON are full of life.\\nThey appear to be looking forward\\lto seeing your POKéMON, {PLAYER}{KUN}.\\pI’m around {STR_VAR_2} now.\\nI hope you’ll seek us out.",
+  "es": ""
+ },
+ {
+  "id": "0x328CF6",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s me, {STR_VAR_1}.\\pI should tell you, my POKéMON have\\ngrown to be quite robust lately.\\pI would like to see them in a battle\\nwith you, {PLAYER}{KUN}.\\pWe’ll be around {STR_VAR_2}.\\nCome see us anytime!",
+  "es": ""
+ },
+ {
+  "id": "0x328DB2",
+  "clase": "dialogo",
+  "en": "Ah, hello, {PLAYER}{KUN}!\\nThis is {STR_VAR_1}!\\lAre your POKéMON keeping well?\\pMy POKéMON have been so healthy,\\nthey don’t look capable of losing!\\pI would surely love to have another\\nbattle with you.\\pIf you’re near {STR_VAR_2},\\ndo come see us.",
+  "es": ""
+ },
+ {
+  "id": "0x328E8A",
+  "clase": "dialogo",
+  "en": "Oh, hi, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\lKeeping well, I hope.\\pOh, yes! My POKéMON are\\nmuch stronger than before.\\pDon’t you think we ought to have\\na battle, {PLAYER}{KUN}?\\pWe’ll be waiting for you around\\n{STR_VAR_2}.\\pCome see us anytime, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x328F5D",
+  "clase": "dialogo",
+  "en": "It’s me, the mountain-loving\\n{STR_VAR_1}!\\pWell, since we met, have you grown\\nto appreciate the mountains more?\\pI rarely see you in the mountains…\\pNext time, we’ll meet somewhere\\naround {STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x329011",
+  "clase": "dialogo",
+  "en": "This is {STR_VAR_1}.\\nHello.\\pI was just telling a new TRAINER\\nabout you.\\pI told her about a strong TRAINER\\nwho raises POKéMON with care.\\pI hope you’ll become a TRAINER\\nthat everyone will admire.\\pI hope we meet again!",
+  "es": ""
+ },
+ {
+  "id": "0x3290E0",
+  "clase": "dialogo",
+  "en": "Hello! It’s {STR_VAR_1}.\\pI love where I am now.\\nIt’s pleasant with sweet aromas!\\pI think someone planted BERRIES,\\nand they burst into bloom.\\pSee you again sometime!",
+  "es": ""
+ },
+ {
+  "id": "0x32917C",
+  "clase": "dialogo",
+  "en": "Hello! Thirty years of exploration,\\n{STR_VAR_1} at your service!\\pIt seems that you’re energetically\\ntraveling here and there.\\pHave you discovered any new ruins?\\nPlease tell if you have!\\pNow, if you’ll excuse me,\\nI have ruins to explore.",
+  "es": ""
+ },
+ {
+  "id": "0x329260",
+  "clase": "dialogo",
+  "en": "It’s {STR_VAR_1}!\\pKnow what I’m doing today?\\nLooking at waves from the beach!\\pSigh… The waves are all sparkly.\\nThe sea is the prettiest from here.\\lI’m getting hungry, so bye-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x32930A",
+  "clase": "dialogo",
+  "en": "Munch-chew…\\nOh, hi, it’s {STR_VAR_1}.\\lI love eating on the beach.\\pMy POKéMON and I have been doing\\ngreat. We’re fully fueled!\\lI’m going for a swim. Bye!",
+  "es": ""
+ },
+ {
+  "id": "0x32939A",
+  "clase": "dialogo",
+  "en": "Hello, this is {STR_VAR_1}…\\pI’ve grown a little jaded with this\\nwhole COOLTRAINER thing…\\pEveryone thinks I’m a perfect\\nTRAINER, and that makes me try to\\llive up to that expectation.\\pBut I guess that goes with being\\na COOLTRAINER.\\pI’ll just have to buckle down…\\nand grin and bear it.\\pYou’re the only person that I could\\nconfide in like this.\\pBut when I see you next,\\ndon’t worry, I won’t whine!",
+  "es": ""
+ },
+ {
+  "id": "0x32951B",
+  "clase": "dialogo",
+  "en": "Yahoo, it’s {STR_VAR_1}!\\nHow do you do?\\pI’ve been raising my POKéMON with\\nyou as the target.\\pI don’t intend to lose when we\\nbattle again.\\pIsn’t it great to have TRAINER\\nfriends? Let’s meet again!",
+  "es": ""
+ },
+ {
+  "id": "0x3295D6",
+  "clase": "dialogo",
+  "en": "It’s {STR_VAR_1}…\\nRight now, behind you…\\lWasn’t there something…?\\pThe power of the POKéMON that\\nsleep here at MT. PYRE…\\pIt’s telling me about you…\\pYou should walk away quickly and\\nnever once look back…\\pGiggle…\\nFarewell…",
+  "es": ""
+ },
+ {
+  "id": "0x3296A9",
+  "clase": "dialogo",
+  "en": "This is {STR_VAR_1}.\\nHow do you do?\\pIsn’t it convenient that we can\\nchat like this at a distance?\\pBefore, if I wanted to speak with\\nanyone, I had to have my father\\ldrive me…\\pI should be going now.\\nI’m glad we had this chat.",
+  "es": ""
+ },
+ {
+  "id": "0x329780",
+  "clase": "dialogo",
+  "en": "It’s {STR_VAR_1}!\\nWill you listen to this?\\pI like the SAFARI ZONE a lot,\\nbut whenever I go, I get lost!\\pAll that tall grass!\\nAnd it’s much too spread out!\\pI feel better getting that off\\nmy chest!\\pI’m off to the SAFARI ZONE again!\\nCatch you!",
+  "es": ""
+ },
+ {
+  "id": "0x329868",
+  "clase": "dialogo",
+  "en": "Hello, {STR_VAR_1} here.\\nYes, correct, I am rich, yes.\\pI should tell you, my wealth has\\ngrown since we last met.\\pWhat’s more, my POKéMON have also\\ngrown stronger.\\pI can’t shake the feeling that\\nthis world exists for me!\\pOh, no need to say a word!\\nEveryone knows it’s true!\\pOh, you must excuse me, I have this\\nformal dinner to attend.",
+  "es": ""
+ },
+ {
+  "id": "0x3299AD",
+  "clase": "dialogo",
+  "en": "Ufufufufu…\\nIt’s me, {STR_VAR_1}…\\pCan you guess what I’m seeing?\\nA pair of {STR_VAR_2} in a battle.\\pMaybe I’ll try catching the winner…\\nUfufufufufu…\\pI… I’m kind of busy now.\\nI have to go.",
+  "es": ""
+ },
+ {
+  "id": "0x329A56",
+  "clase": "dialogo",
+  "en": "Oh, it’s {STR_VAR_1}!\\pI was just thinking I’m getting\\nbored of the ABANDONED SHIP.\\pBut since I’m already here,\\nand I want to beat you once,\\lI’ll be sticking around a bit more.\\pIf you feel compelled, why don’t\\nyou come see me?\\pI think today will be the day that\\nI finally challenge the man next\\ldoor to a match.\\pBe seeing you!",
+  "es": ""
+ },
+ {
+  "id": "0x329B93",
+  "clase": "dialogo",
+  "en": "I’m {STR_VAR_1}!\\nThe man of the sea!\\pYou know what I think?\\pThe TRAINERS out at sea are\\nthe toughest of the tough!\\pYou should learn from me and train\\nin the sea…\\pWhoops, giant surf rising!\\pIt’s a great training opportunity!\\nSorry, but I have to go!",
+  "es": ""
+ },
+ {
+  "id": "0x329C83",
+  "clase": "dialogo",
+  "en": "It’s {STR_VAR_1}! Listen, I’ve been\\nteaching karate to my POKéMON.\\pBut now they’re better than me!\\nI’ve done nothing but lose to them!\\pBut even though I may lose to\\nPOKéMON, I won’t lose to another\\lTRAINER, no sir!\\pWe have to battle again!\\nUgwaah!",
+  "es": ""
+ },
+ {
+  "id": "0x329D72",
+  "clase": "dialogo",
+  "en": "It’s me, {STR_VAR_1}.\\nHow’re your travels unwinding?\\p…Whoa, is that right?\\nSounds awfully stimulating!\\pI think I could write a song about\\none of your episodes.\\p…Oh, hey, I’m feeling it.\\nI hear the riffs in my head.\\pI’d better get this tune properly\\nwritten, so I’ve got to fly! Later!",
+  "es": ""
+ },
+ {
+  "id": "0x329E86",
+  "clase": "dialogo",
+  "en": "This is {STR_VAR_1}…\\nHear my new song.\\pLalala, {STR_VAR_2}, {STR_VAR_2}!\\nWhy are you that {STR_VAR_2}?\\lWhy can’t I be you, {STR_VAR_2}?\\lLala, {STR_VAR_2} and {STR_VAR_1},\\l{STR_VAR_1} and {STR_VAR_2}…\\pRepeat chorus, fade…",
+  "es": ""
+ },
+ {
+  "id": "0x329F12",
+  "clase": "dialogo",
+  "en": "I’m {STR_VAR_1}, you know,\\nthe camping expert!\\pWhen we battled, I couldn’t help\\nbut lose to you.\\pAfter all, my expertise is in\\ncamping.\\pBut win or lose, I like to battle\\nwhen I’m camping.\\pBattle with us again, okay?\\nOh, and let’s go camping, too!",
+  "es": ""
+ },
+ {
+  "id": "0x32A000",
+  "clase": "dialogo",
+  "en": "It’s me, me, {STR_VAR_1}!\\pI’d like to climb other mountains\\nthan this one, to be honest.\\pBut I’m not sure if there’d be any\\nladies like on MT. CHIMNEY.\\pIf you know any other mountain\\nwith ladies around, let me know!\\pEhehehe, see you around!",
+  "es": ""
+ },
+ {
+  "id": "0x32A133",
+  "clase": "dialogo",
+  "en": "This is {STR_VAR_1}. Today, I had\\nthis feeling I would chat with you.\\pMy desire to defeat you builds\\nby day and by night.\\pYou have a rival like that, yes?\\nI wish it were me…\\pI’m glad you heard me out.\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32A1FC",
+  "clase": "dialogo",
+  "en": "It’s {STR_VAR_1}.\\pWhen there’s a strong TRAINER\\nnearby, I can sometimes sense that\\lsomehow.\\pDid you pass close by, {PLAYER}{KUN}?\\nMaybe it was you.\\pI’ll be waiting for your visit.\\nBye!",
+  "es": ""
+ },
+ {
+  "id": "0x32A2A3",
+  "clase": "dialogo",
+  "en": "Hello, this is {STR_VAR_1}.\\nYou sound well, {PLAYER}{KUN}.\\pI’ve traveled around the world,\\nbut I must say I’ve taken a great\\lshine to this region.\\pI plan to stay here a while.\\nPerhaps we can meet again?\\pI’ve not forgotten your dazzling\\ntechniques.\\pI do hope for a rematch.",
+  "es": ""
+ },
+ {
+  "id": "0x32A3A2",
+  "clase": "dialogo",
+  "en": "Snivel… It’s… {STR_VAR_1}…\\n…Sob…\\pROXANNE chewed me out in class\\ntoday.\\pBut I don’t dislike her or anything.\\pROXANNE tells me exactly what\\nI did wrong so I can learn from it.\\pYou bet I’ll be going to\\nthe TRAINER’S SCHOOL tomorrow!\\pSee you later!",
+  "es": ""
+ },
+ {
+  "id": "0x32A48E",
+  "clase": "dialogo",
+  "en": "It’s {STR_VAR_1}!\\pROXANNE let me battle with her\\nyesterday.\\pThe results…\\nTerrible, like you needed to ask.\\pBut I was delighted that ROXANNE\\nwould even let me challenge her!\\pYou wouldn’t believe how much\\nmore I admire her!\\pI’m going to really focus and work!\\nI’d better go!",
+  "es": ""
+ },
+ {
+  "id": "0x32A596",
+  "clase": "dialogo",
+  "en": "Hi, it’s ANNA! I’m with my junior\\npartner MEG again today.\\pI really love caring for MEG and\\nPOKéMON. They’re so cute!\\pI wish I could look after them\\nas if they were my siblings!\\pOh, hi, MEG!\\nDid you get the buns?\\pHuh? No, no, I’m not treating you\\nlike my personal slave!\\pYou lost the match, so you have\\nto go buy the bread as punishment!\\pI wouldn’t treat you like a slave,\\nMEG! You’re too special to me!\\pI have to go now.\\nIt’s time for our snack!",
+  "es": ""
+ },
+ {
+  "id": "0x32A755",
+  "clase": "dialogo",
+  "en": "I love POKéMON!\\nIt’s {STR_VAR_1} from the FAN CLUB!\\pYou have to hear this!\\nMy sweet POKéMON…\\pSnort! Wahaha!\\nI can’t say any more! It’s a secret!\\lIt’s just too cute for words!\\pOh, my sweet {STR_VAR_2} is begging\\nfor a {PO}{KE}{BL}{OC}{K}!\\pIt’s the picture of cuteness!\\pSorry, but I can’t talk now!\\nYou’ll have to hear this next time!",
+  "es": ""
+ },
+ {
+  "id": "0x32A882",
+  "clase": "dialogo",
+  "en": "Ohoho!\\pThis is {STR_VAR_1}! I can’t wait to\\ntell you about my darling POKéMON!\\pPlease, you must listen to this.\\nIt’s about my darling {STR_VAR_2}.\\pWhenever anyone picks it up,\\nit leaps straight into my arms!\\pOh… Oh… Could there be anything\\nmore blissful?\\pOh, it feels so heavenly!\\pI’m so glad I could share some of\\nmy happiness with you.\\pWell, I must be going.\\nBye, now!",
+  "es": ""
+ },
+ {
+  "id": "0x32A9E3",
+  "clase": "dialogo",
+  "en": "I am… {STR_VAR_1}.\\nPeople call me an EXPERT.\\pBut there is one thing I know.\\nI could not be an EXPERT on my own\\lpower.\\pOnly with the help of POKéMON can\\na TRAINER become an EXPERT.\\pHumph! I believe I may have said\\nsomething deep and profound!\\pI shall leave you in good spirits!",
+  "es": ""
+ },
+ {
+  "id": "0x32AAEF",
+  "clase": "dialogo",
+  "en": "It’s {STR_VAR_1}.\\nI’m glad to chat with you!\\pI am feeling alive and refreshed\\nsoaking in this hot-spring tub.\\pI’ve been battling young TRAINERS\\nsince we met, but you’re still\\lthe best of the lot.\\pI imagine you’ll become an EXPERT\\nin your old age! Ohohoho…",
+  "es": ""
+ },
+ {
+  "id": "0x32ABE6",
+  "clase": "dialogo",
+  "en": "Yay! This is {STR_VAR_1}!\\nWhat’s up?\\pI might be imagining this, but when\\nI win battles, my shorts seem to\\lfeel, like, better. Materially.\\pWhat do I mean by that?\\nIt’s kind of hard to explain, but…\\lHow would I say this now…\\lMy shorts feel silkier!\\pAnd when I battled you, {PLAYER}{KUN},\\nmy shorts felt icky and coarse.\\p… … … … … …\\nYou didn’t really believe that?\\lEhehehe, that’s all! Bye now!",
+  "es": ""
+ },
+ {
+  "id": "0x32AD5C",
+  "clase": "dialogo",
+  "en": "Ahoy!\\n{STR_VAR_1} here!\\pAs always, I’m fishing with wild\\nabandon!\\pAre there other places I can fish\\nthan the sea and rivers?\\pI get these powerful urges to\\nfish just about anywhere!\\pOh, gosh, darn it!\\nMy line’s tangled up!\\pGotta go!\\nFind me some new fishing spots!",
+  "es": ""
+ },
+ {
+  "id": "0x32AE5B",
+  "clase": "dialogo",
+  "en": "Hey, there! It’s {STR_VAR_1}.\\nAre you taking it casually?\\pEver since I was a kid, you know,\\nI’ve always been placid, huh?\\pI never was much for getting all\\nstressed or rushing things.\\pBut wouldn’t you know it,\\nI’m now a TRIATHLETE.\\pYou just can’t tell where life will\\ntake you, if you get my drift.\\pYou’re a TRAINER now, but who\\nknows what the future holds, huh?\\pImagine yourself as a teacher,\\nor maybe an artist. Cool, huh?\\pBut, hey, be cool. Take it casual.\\nSee you around.",
+  "es": ""
+ },
+ {
+  "id": "0x32B02D",
+  "clase": "dialogo",
+  "en": "This is {STR_VAR_1}!\\nI’m cycling right now.\\pI love swimming and running,\\nbut cycling is my first love!\\pIt makes my whole body feel as if\\nI’m one with the wind.\\pIt exhilarates me as if I were\\nflying!\\pOkay! Today, I’m going to set a new\\nCYCLING ROAD record!\\pYou should make the challenge, too!\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32B151",
+  "clase": "dialogo",
+  "en": "Yo, this is {STR_VAR_1}! I’m smack\\nin the middle of a triathlon!\\pBut, hey, I’ve always got time to\\nshoot the breeze!\\pWorking out with POKéMON feels\\nmighty good!\\pWithout exchanging words, we synch\\nas if we shared a heart.\\pIt’s inspiring!\\pGasp… Chatting while running…\\nI’m getting run down…\\lGasp… Have…to…go…",
+  "es": ""
+ },
+ {
+  "id": "0x32B27B",
+  "clase": "dialogo",
+  "en": "Hi, it’s {STR_VAR_1}.\\nIf you want to improve endurance,\\lhigh-altitude training is it!\\pTry running on a mountaintop.\\nYou’ll be gasping in no time!\\pI’m getting oxygen starved, too!\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32B32E",
+  "clase": "dialogo",
+  "en": "Oh, it’s {STR_VAR_1}, hello.\\pI’ve been swimming a lot but I still\\ncan’t seem to reach EVERGRANDE.\\pMaybe I’m just going in circles.\\pNo, no, that can’t be possible.\\nWahahaha.\\lTake care!",
+  "es": ""
+ },
+ {
+  "id": "0x32B3DD",
+  "clase": "dialogo",
+  "en": "Hey, it’s {STR_VAR_1}…\\nWhoops!\\pSplash!\\pBlug-blug-blug-blug…\\pSploosh!\\pWhiff-whiff! Whiff-whiff!\\pHey! Sorry about that!\\nI just put on some suntan oil.\\pSo my POKéNAV went whoopsy\\nout of my hand into the water!\\pBut, boy, DEVON’s POKéNAV is built\\ntough. It survived that dunking!\\pAnyways, I’m busy sunbathing,\\nso let’s chat another time.",
+  "es": ""
+ },
+ {
+  "id": "0x32B521",
+  "clase": "dialogo",
+  "en": "Hello, this is {STR_VAR_1}.\\pOut of the three triathlon events,\\nI like swimming best.\\pBut if I stay in the sea too long,\\nwon’t I get all prune-like?\\pOoh, triathlon is such a grueling\\ntest of human endurance! Bye!",
+  "es": ""
+ },
+ {
+  "id": "0x32B5EC",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\n{STR_VAR_1} here.\\pHow are your POKéMON doing?\\pMy DRAGON POKéMON appear to be\\nin peak form. Bye for now.",
+  "es": ""
+ },
+ {
+  "id": "0x32B658",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} here.\\pMy {STR_VAR_2} has grown even more\\ntough than that last time.\\pI’m not going to lose again to you.\\nYou wait till next time!\\pSee you around!",
+  "es": ""
+ },
+ {
+  "id": "0x32B6E3",
+  "clase": "dialogo",
+  "en": "It is {STR_VAR_1} here.\\pI have continued with my studies\\nin the art of concealment.\\pBut I have been too successful.\\nNo one has been able to find me.\\lMy success makes me lonely…\\pLike smoke I disappear!\\nFarewell!",
+  "es": ""
+ },
+ {
+  "id": "0x32B7AD",
+  "clase": "dialogo",
+  "en": "This is {STR_VAR_1}.\\nI kept up my training since we met.\\pMy {STR_VAR_2} is getting pretty\\ntough.\\pTraining on a beach is effective,\\njust as I thought. Bye now!",
+  "es": ""
+ },
+ {
+  "id": "0x32B83A",
+  "clase": "dialogo",
+  "en": "How do you do?\\nThis is {STR_VAR_1}.\\pI wonder when this yucky volcanic\\nash will stop falling?\\pIf it gets too deep, it will cover\\nup the pattern on my parasol…\\pLet’s promise to meet again!",
+  "es": ""
+ },
+ {
+  "id": "0x32B8EC",
+  "clase": "dialogo",
+  "en": "Hi, {STR_VAR_1} here.\\pDid you know that it’s easier to\\nfloat in the sea than a pool?\\pJust by lying still, your body will\\nfloat on its own.\\pBut if you float for too long,\\nwatch that you don’t get carried\\loff too far out.\\p…Where am I, anyway?\\nI’d better go!",
+  "es": ""
+ },
+ {
+  "id": "0x32B9E3",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hello!\\nThis is {STR_VAR_1}.\\lI’m up in the mountains now.\\pBut the ground is too bumpy.\\nI can’t pitch my tent here…\\pOh, I had a brilliant idea!\\pMaybe I can get my POKéMON to tamp\\nthe ground flat here!\\pI’m going to try that!\\nBye-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x32BACB",
+  "clase": "dialogo",
+  "en": "Oh, hi, hi, this is {STR_VAR_1}!\\pI’m raising POKéMON with LIV!\\nWe’re trying very hard!\\pIf we try harder, can we become\\nnumber one? Bye-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x32BB4E",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} here!\\pI’m a SAILOR, but I’m not on a boat\\nnow.\\pIt makes me wonder--what should\\na SAILOR on land be called?\\pThat’s what I’ve been thinking\\nwhile staring out across the waves.\\pAll right, next time!",
+  "es": ""
+ },
+ {
+  "id": "0x32BC15",
+  "clase": "dialogo",
+  "en": "It’s {STR_VAR_1}.\\nSo? Get any more POKéMON?\\pIf you catch a new POKéMON,\\nyou have to come show me.\\pI won’t whine for it, honest.\\nI’ll be waiting. See you.",
+  "es": ""
+ },
+ {
+  "id": "0x32BCA6",
+  "clase": "dialogo",
+  "en": "This is {STR_VAR_1}.\\pAre you raising your POKéMON\\nin the optimal way?\\pThe air is clean where I am.\\nIt’s the perfect environment for\\lraising POKéMON.\\pIf you’re going to focus on raising\\nPOKéMON, you should come out to\\l{STR_VAR_2}. Take care now.",
+  "es": ""
+ },
+ {
+  "id": "0x32BD89",
+  "clase": "dialogo",
+  "en": "Hi, this is {STR_VAR_1}.\\pI gave a {PO}{KE}{BL}{OC}{K} to my {STR_VAR_2}.\\nIt seemed to enjoy it very much.\\pIt looks like POKéMON have their\\nlikes and dislikes with {PO}{KE}{BL}{OC}{K}S.\\pI find that quite fascinating.\\nPlease do take care.",
+  "es": ""
+ },
+ {
+  "id": "0x32BE48",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} here.\\pIf you cooperate with POKéMON,\\none can be comfortable in the wild.\\pEveryone should realize that and\\ncooperate with POKéMON more.\\pThat would be ideal.\\nI really think so.\\pI think you’re on the right track!\\nCatch you later!",
+  "es": ""
+ },
+ {
+  "id": "0x32BF2E",
+  "clase": "dialogo",
+  "en": "Hi, it’s {STR_VAR_1}. You know,\\nthe TRAINER who’s always prepared!\\p{PLAYER}{KUN}, do you have enough items?\\nAre your POKéMON fit for action?\\pKeeping everything perfect around\\nyou all the time is the secret to\\lkeeping your journey going.\\pI’d better go check my own\\nsupplies! Be vigilant!",
+  "es": ""
+ },
+ {
+  "id": "0x32C03B",
+  "clase": "dialogo",
+  "en": "It’s {STR_VAR_1}!\\nIt’s {STR_VAR_1}!\\p{STR_VAR_2} is a very busy\\nthoroughfare, so I get challenged\\lby all kinds of TRAINERS every day.\\pToday, I won five battles and lost\\nonly three!\\pHow did you do today?\\nTell me about it next time, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x32C10C",
+  "clase": "dialogo",
+  "en": "It’s me, {STR_VAR_1}.\\pI’m popular because I have lots\\nof BUG POKéMON, right?\\pWell, I took a bunch of my fave\\nbugs to school today.\\pThis girl I like started crying!\\nGo ahead and laugh if you want.\\pI have to try teaching her what\\nmakes BUG POKéMON so appealing.\\pSnivel…\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32C218",
+  "clase": "dialogo",
+  "en": "Hah! Hah! Hah! Hah!\\pHi! It’s {STR_VAR_1}! Hah! Hah!\\pTrying to chat…\\nWhile climbing…\\lIs harsh exercise… Hah! Hah!\\pUrgh! Oof…\\nIt’s steeper now…\\lWe’ll chat…another time…\\lHah! Hah! Hah!",
+  "es": ""
+ },
+ {
+  "id": "0x32C2C5",
+  "clase": "dialogo",
+  "en": "Oh, hi!\\pI’m still searching for treasures\\nwith KIRA!\\pMaybe there isn’t any treasure\\nhere at all…\\pBut the important thing is for me\\nto search alongside KIRA.\\pOh, hey, KIRA!\\nWh-why are you angry?\\pI’m not ignoring you, honey!\\nYou’re my one and only!\\p…{PLAYER}, I have to go, bye!",
+  "es": ""
+ },
+ {
+  "id": "0x32C3D4",
+  "clase": "dialogo",
+  "en": "This is {STR_VAR_1}!\\pI went to DEWFORD’s GYM again\\nfor training.\\pBRAWLY, the GYM LEADER, seems\\nto be tougher now.\\pSomething about being toughened\\nby the wild waves…\\pBut he’s still as cool as ever.\\nThe ladies adore him!\\lIt makes me envious, frankly.\\pI wonder… Is his friend BRUNO\\nthe same way as BRAWLY?\\pYou know, all sweaty or smelly,\\nand prone to calling people\\l“big wave,” that sort of thing.\\pBut, hey, this jealousy thing isn’t\\nvery seemly, is it?\\pForget this chat ever happened,\\nhow about it? So long!",
+  "es": ""
+ },
+ {
+  "id": "0x32C5C5",
+  "clase": "dialogo",
+  "en": "It’s a pleasure to chat with\\na young TRAINER like you.\\pI imagine that you will continue to\\nenjoy POKéMON whatever your age.\\pWouldn’t it be good if you had\\na partnership like ours?\\pOf course, {PLAYER}{KUN}, you already\\nenjoy the trust and companionship\\lof your POKéMON now.\\pYou have the makings of long and\\nenduring relationships already!\\pHahaha!\\nNever be discouraged!",
+  "es": ""
+ },
+ {
+  "id": "0x32C72C",
+  "clase": "dialogo",
+  "en": "Hi, this is {STR_VAR_1}!\\nWe just won a battle!\\pWe don’t win often, but it was this\\ncool SWIMMER guy.\\pMy sister was steamed!\\pShe wanted to pretend that she\\nwas weak to make an impression!\\pShe always chews me out whether\\nwe win or lose!\\p{PLAYER}{KUN}, can you say something\\nto her next time?\\pOkay, see you!",
+  "es": ""
+ },
+ {
+  "id": "0x32C84B",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} here, yes.\\nI headed out to sea yesterday.\\pI had been hoping to find a new\\nruin to explore.\\pBut the tides somehow seemed to\\ncarry me back where I started.\\pI’m still weak at battling, too…\\nFeel free to mock me…\\lBut I won’t give up.\\pMy day will come when I discover\\na new ruin!\\pThat’s all I have to say!\\nFarewell for now!",
+  "es": ""
+ },
+ {
+  "id": "0x32C98D",
+  "clase": "dialogo",
+  "en": "Ahoy there!\\nIt’s me, {STR_VAR_1}!\\lI’m out on ROUTE 108 now!\\lIn other words, where I always am!\\pToday, a gorgeous SWIMMER \\nswam by me!\\pSo I startled her with a shout!\\pAnd she gave me a nasty glare!\\pThat’s all from ROUTE 108!\\nBrought to you by {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x32CA7A",
+  "clase": "dialogo",
+  "en": "It’s {STR_VAR_1}!\\pI’m kind of busy, but I figured\\nI should let you know that I’ve\\lbeaten five TRAINERS again today.\\pIf I keep this pace up, I can\\nprobably beat you next time.\\pI think we’ll be good rivals,\\nyou and I. Good-bye for now!",
+  "es": ""
+ },
+ {
+  "id": "0x32CB5B",
+  "clase": "dialogo",
+  "en": "Hi! This is {STR_VAR_1}.\\nI heard the news!\\pThey say you did excellent at\\nthe {STR_VAR_2}.\\pIt’s awesome, {STR_VAR_3} straight wins?\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32CBCC",
+  "clase": "dialogo",
+  "en": "Hello, it’s {STR_VAR_1}!\\nI heard about you!\\pThey said you won {STR_VAR_3} straight\\nbattles at the {STR_VAR_2}.\\pThat’s special! I should try\\nharder, too! See you!",
+  "es": ""
+ },
+ {
+  "id": "0x32CC53",
+  "clase": "dialogo",
+  "en": "Hey there, {PLAYER}!\\nIt’s me, {STR_VAR_1}.\\pI heard you went on a tear at\\nthe {STR_VAR_2}!\\pA big {STR_VAR_3}-win streak…\\nThat is a big record, isn’t it?\\pI’d better get it together, too!\\nCatch you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32CCFB",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here. What’s up?\\pThere’s a rumor going around that\\nyou strung together {STR_VAR_3} straight\\lwins at the {STR_VAR_2}.\\pI’d better step it up, too.\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32CD91",
+  "clase": "dialogo",
+  "en": "Hiya, {PLAYER}{KUN}!\\nIt’s {STR_VAR_1}.\\pYou were at the {STR_VAR_2}\\nand won {STR_VAR_3} battles in a row?\\lIsn’t that something!\\pI’d better work on my POKéMON more.\\nSee you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32CE1E",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here. How are you?\\pBy the way, I heard you pulled off\\nthe feat of {STR_VAR_3} straight wins at\\lthe {STR_VAR_2}.\\pThat inspires me to focus on\\nraising my team.",
+  "es": ""
+ },
+ {
+  "id": "0x32CEB8",
+  "clase": "dialogo",
+  "en": "…Er, {PLAYER}{KUN}?\\n{STR_VAR_1} here…\\pOh, yeah, you were over at\\nthe {STR_VAR_2}, right?\\pAnd you won {STR_VAR_3} battles in a row.\\pOh, there goes a rare POKéMON!\\nI have to go!",
+  "es": ""
+ },
+ {
+  "id": "0x32CF44",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, how do you do?\\nThis is {STR_VAR_1} speaking.\\lI hope you’re doing well.\\pOh, but, you are. I’ve heard that\\nyou won {STR_VAR_3} matches in a row at\\lthe {STR_VAR_2}.\\pThat’s very impressive!\\nI hope you stay successful.",
+  "es": ""
+ },
+ {
+  "id": "0x32D009",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hi there!\\nThis is {STR_VAR_1}!\\pI heard! Your {STR_VAR_3}-win streak at\\nthe {STR_VAR_2}!\\pThat is so cool!\\nI’d better try harder, too!",
+  "es": ""
+ },
+ {
+  "id": "0x32D07D",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hello…\\nThis is {STR_VAR_1}.\\pYou won {STR_VAR_3} straight battles at\\nthe {STR_VAR_2}?\\pThat’s quite the accomplishment.\\nI need to work harder.",
+  "es": ""
+ },
+ {
+  "id": "0x32D0F9",
+  "clase": "dialogo",
+  "en": "Ah, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pI hear you’re the terror of\\nthe {STR_VAR_2}?\\pYou won, what, {STR_VAR_3} matches in\\na row?\\pYou’re good, you.\\nI wonder how many I can win?",
+  "es": ""
+ },
+ {
+  "id": "0x32D186",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s me, {STR_VAR_1}.\\lAre you keeping well?\\pSomeone passed on word about you.\\nHow you won {STR_VAR_3} straight battles\\lat a place named {STR_VAR_2}?\\pThat’s quite the tale.\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32D22D",
+  "clase": "dialogo",
+  "en": "Ah, hello, {PLAYER}{KUN}!\\nThis is {STR_VAR_1}!\\lI hope you’ve been keeping well.\\pThey say you won {STR_VAR_3} straight\\nbattles at the {STR_VAR_2}.\\pI admire your energy!\\nBye now.",
+  "es": ""
+ },
+ {
+  "id": "0x32D2BA",
+  "clase": "dialogo",
+  "en": "Oh, hi, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pI heard about you!\\nDidn’t you just win {STR_VAR_3} battles in\\la row at the {STR_VAR_2}?\\pYou’re an inspiration!\\nBye-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x32D33A",
+  "clase": "dialogo",
+  "en": "Hi! This is {STR_VAR_1}.\\nI heard the news!\\pThey say you did excellent at\\nthe {STR_VAR_2}.\\pIt’s awesome--{STR_VAR_3} straight wins?\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32D3AB",
+  "clase": "dialogo",
+  "en": "Hello, it’s {STR_VAR_1}!\\nI heard about you!\\pThey said you won {STR_VAR_3} straight\\nbattles at the {STR_VAR_2}.\\pThat’s special! I should try\\nharder, too! See you!",
+  "es": ""
+ },
+ {
+  "id": "0x32D432",
+  "clase": "dialogo",
+  "en": "Hey there, {PLAYER}!\\nIt’s me, {STR_VAR_1}.\\pI heard you went on a tear at\\nthe {STR_VAR_2}!\\pA big {STR_VAR_3}-win streak…\\nThat is a big record, isn’t it?\\pI’d better get it together, too!\\nCatch you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32D4DA",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here. What’s up?\\pThere’s a rumor going around that\\nyou strung together {STR_VAR_3} straight\\lwins at the {STR_VAR_2}.\\pI’d better step it up, too.\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32D570",
+  "clase": "dialogo",
+  "en": "Hiya, {PLAYER}{KUN}!\\nIt’s {STR_VAR_1}.\\pYou were at the {STR_VAR_2}\\nand won {STR_VAR_3} battles in a row?\\lIsn’t that something!\\pMe? I’d say I’m coming along.\\nSee you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32D5F7",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here. How are you?\\pBy the way, I heard you pulled off\\nthe feat of {STR_VAR_3} straight wins at\\lthe {STR_VAR_2}.\\pI’d better try harder myself!\\nSee you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32D68F",
+  "clase": "dialogo",
+  "en": "…Er, {PLAYER}{KUN}?\\n{STR_VAR_1} here…\\pOh, yeah, you were over at\\nthe {STR_VAR_2}, right?\\pAnd you won {STR_VAR_3} battles in a row.\\pOh, there goes a rare POKéMON!\\nI have to go!",
+  "es": ""
+ },
+ {
+  "id": "0x32D71B",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, how do you do?\\nThis is {STR_VAR_1} speaking.\\lI hope you’re doing well.\\pOh, but, you are. I’ve heard that\\nyou won {STR_VAR_3} matches in a row at\\lthe {STR_VAR_2}.\\pThat’s very impressive!\\nI’d better work on my POKéMON, too!",
+  "es": ""
+ },
+ {
+  "id": "0x32D7E8",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hi there!\\nThis is {STR_VAR_1}!\\pI heard! Your {STR_VAR_3}-win streak at\\nthe {STR_VAR_2}!\\pThat is so cool!\\nI’d better try harder, too!",
+  "es": ""
+ },
+ {
+  "id": "0x32D85C",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hello…\\nThis is {STR_VAR_1}.\\pYou won {STR_VAR_3} straight battles at\\nthe {STR_VAR_2}?\\pThat’s quite the accomplishment.\\nI need to work harder.",
+  "es": ""
+ },
+ {
+  "id": "0x32D8D8",
+  "clase": "dialogo",
+  "en": "Ah, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pI hear you’re the terror of\\nthe {STR_VAR_2}?\\pYou won, what, {STR_VAR_3} matches in\\na row?\\pYou’re good, you.\\nI wonder how many I can win?",
+  "es": ""
+ },
+ {
+  "id": "0x32D965",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s me, {STR_VAR_1}.\\lAre you keeping well?\\pSomeone passed on word about you.\\nHow you won {STR_VAR_3} straight battles\\lat a place named {STR_VAR_2}?\\pThat’s quite the tale.\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32DA0C",
+  "clase": "dialogo",
+  "en": "Ah, hello, {PLAYER}{KUN}!\\nThis is {STR_VAR_1}!\\lI hope you’ve been keeping well.\\pThey say you won {STR_VAR_3} straight\\nbattles at the {STR_VAR_2}.\\pI admire your energy!\\nBye now.",
+  "es": ""
+ },
+ {
+  "id": "0x32DA99",
+  "clase": "dialogo",
+  "en": "Oh, hi, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\lI heard about you!\\pDidn’t you just win {STR_VAR_3} battles in\\na row at the {STR_VAR_2}?\\pYou’re an inspiration!\\nBye-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x32DB19",
+  "clase": "dialogo",
+  "en": "Hi! {PLAYER}?\\nHello, this is {STR_VAR_1}!\\lI heard the news!\\pYou became the champion at\\nthe {STR_VAR_2} {STR_VAR_3} times?\\pIt’s awesome! I have to do better!\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32DB9E",
+  "clase": "dialogo",
+  "en": "Hello, it’s {STR_VAR_1}!\\nI heard about you!\\pThey said you won {STR_VAR_3} titles\\nat the {STR_VAR_2}.\\pThat’s super! I wonder if I can\\nbecome a champion?",
+  "es": ""
+ },
+ {
+  "id": "0x32DC1B",
+  "clase": "dialogo",
+  "en": "Hey there, {PLAYER}!\\nIt’s me, {STR_VAR_1}.\\lHow’s it going?\\pI heard you won events {STR_VAR_3} times\\nat the {STR_VAR_2}!\\pMake it one more next time!\\nCatch you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32DC9E",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here.\\pI heard you became the champion\\nat the {STR_VAR_2} {STR_VAR_3} times.\\pSounds like you’re working hard.\\nI’ll try to keep up!",
+  "es": ""
+ },
+ {
+  "id": "0x32DD1C",
+  "clase": "dialogo",
+  "en": "Hiya, {PLAYER}{KUN}!\\nIt’s {STR_VAR_1}.\\pI heard you won {STR_VAR_3} times\\noutright at the {STR_VAR_2}.\\pI’d better get with it, too!\\nSee you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32DD89",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}?\\n{STR_VAR_1} here. How are you?\\pBy the way, I heard you became\\nthe champion {STR_VAR_3} times at\\lthe {STR_VAR_2}.\\pI’d better raise my POKéMON before\\nyou pull farther ahead.",
+  "es": ""
+ },
+ {
+  "id": "0x32DE25",
+  "clase": "dialogo",
+  "en": "{PLAYER}{KUN}?\\n{STR_VAR_1} here.\\pYou were at the {STR_VAR_2}\\nand became the champ {STR_VAR_3} times?\\pThat’s neat. By the way, have you\\ncaught any rare POKéMON lately?\\pOh, is that right.\\nOkay, bye.",
+  "es": ""
+ },
+ {
+  "id": "0x32DEC6",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, how do you do?\\nThis is {STR_VAR_1} speaking.\\lI hope you’re doing well.\\lOh, but, you are.\\pI’ve heard that you won {STR_VAR_3} titles\\nat the {STR_VAR_2}.\\pI must raise my POKéMON like you.\\nSee you again.",
+  "es": ""
+ },
+ {
+  "id": "0x32DF7E",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hi there!\\nThis is {STR_VAR_1}!\\pI heard! You took the title\\n{STR_VAR_3} times at the {STR_VAR_2}!\\pThat is so cool!\\nI’d better try harder, too!",
+  "es": ""
+ },
+ {
+  "id": "0x32DFFB",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hello.\\nThis is {STR_VAR_1}.\\pYou won {STR_VAR_3} straight times at\\nthe {STR_VAR_2}?\\pThat’s quite the accomplishment.\\nI need to work harder.",
+  "es": ""
+ },
+ {
+  "id": "0x32E075",
+  "clase": "dialogo",
+  "en": "Ah, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pI hear you’re the terror of\\nthe {STR_VAR_2}?\\pYou won, what, {STR_VAR_3} straight times\\nnow?\\pI wonder if I can ever become\\na champion?\\p…Pretty well impossible?\\nWell, see you!",
+  "es": ""
+ },
+ {
+  "id": "0x32E127",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s me, {STR_VAR_1}.\\lAre you keeping well?\\pYou’ve won {STR_VAR_3} events at a place\\nnamed {STR_VAR_2}?\\pThat’s quite the tale.\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32E1A1",
+  "clase": "dialogo",
+  "en": "Ah, hello, {PLAYER}{KUN}!\\nThis is {STR_VAR_1}!\\lI hope you’ve been keeping well.\\pThey say you won {STR_VAR_3} events\\nat the {STR_VAR_2}?\\pI admire your energy!\\nBye now.",
+  "es": ""
+ },
+ {
+  "id": "0x32E224",
+  "clase": "dialogo",
+  "en": "Oh, hi, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\lI heard about you!\\pDidn’t you win {STR_VAR_3} titles\\nat the {STR_VAR_2}?\\pYou’re an inspiration!\\nSee you again!",
+  "es": ""
+ },
+ {
+  "id": "0x32E29B",
+  "clase": "dialogo",
+  "en": "Hi! {PLAYER}?\\nHello, this is {STR_VAR_1}!\\lI heard the news!\\pYou got through {STR_VAR_3} rooms\\nat the {STR_VAR_2}!\\pThat’s awesome!\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32E305",
+  "clase": "dialogo",
+  "en": "Hello, it’s {STR_VAR_1}!\\nI heard about you!\\pThey said you won your way through\\n{STR_VAR_3} rooms at the {STR_VAR_2}.\\pI have to try much harder!\\nBye!",
+  "es": ""
+ },
+ {
+  "id": "0x32E37F",
+  "clase": "dialogo",
+  "en": "Hey there, {PLAYER}!\\nIt’s me, {STR_VAR_1}.\\lHow’s it going?\\pI heard you won through {STR_VAR_3} rooms\\nat the {STR_VAR_2}!\\pTry to do even better next time!\\nCatch you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32E408",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here.\\pI heard you blew through {STR_VAR_3} rooms\\nat the {STR_VAR_2}.\\pI’d better train my POKéMON and\\ntry to keep up!",
+  "es": ""
+ },
+ {
+  "id": "0x32E479",
+  "clase": "dialogo",
+  "en": "Hiya, {PLAYER}{KUN}!\\nIt’s {STR_VAR_1}.\\pI heard you got past {STR_VAR_3} rooms\\nat the {STR_VAR_2}.\\pI’d better get with it, too!\\nSee you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32E4E2",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}?\\n{STR_VAR_1} here. How are you?\\pBy the way, I heard you got through\\n{STR_VAR_3} rooms at the {STR_VAR_2}.\\pI’d better raise my POKéMON before\\nyou pull further ahead.",
+  "es": ""
+ },
+ {
+  "id": "0x32E576",
+  "clase": "dialogo",
+  "en": "{PLAYER}{KUN}?\\n{STR_VAR_1} here.\\pYou were at the {STR_VAR_2}\\nand won your way past {STR_VAR_3} rooms?\\pThat’s wicked.\\pOh, there goes a rare POKéMON!\\nOkay, bye.",
+  "es": ""
+ },
+ {
+  "id": "0x32E5F1",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, how do you do?\\nThis is {STR_VAR_1} speaking.\\lI hope you’re doing well.\\lOh, but, you are.\\pI’ve heard that you got through\\n{STR_VAR_3} rooms at the {STR_VAR_2}.\\pThat’s quite impressive!\\nI must raise my POKéMON like you.\\lSee you again.",
+  "es": ""
+ },
+ {
+  "id": "0x32E6C9",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hi there!\\nThis is {STR_VAR_1}!\\pI heard! You won your way through\\n{STR_VAR_3} rooms at the {STR_VAR_2}!\\pThat is so cool!\\nI’d better try harder, too!",
+  "es": ""
+ },
+ {
+  "id": "0x32E74C",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hello.\\nThis is {STR_VAR_1}.\\pYou won your way past {STR_VAR_3} rooms\\nat the {STR_VAR_2}?\\pThat’s quite the accomplishment.\\nI need to work harder.",
+  "es": ""
+ },
+ {
+  "id": "0x32E7CB",
+  "clase": "dialogo",
+  "en": "Ah, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pI hear you’re the terror of\\nthe {STR_VAR_2}?\\pYou got through, what, {STR_VAR_3} rooms?\\nThat’s gotta count for something.\\pI wonder if I can ever become\\na champion?\\p…Pretty well impossible?\\nWell, see you!",
+  "es": ""
+ },
+ {
+  "id": "0x32E89A",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s me, {STR_VAR_1}.\\lAre you keeping well?\\pYou’ve won through {STR_VAR_3} rooms at\\na place named {STR_VAR_2}?\\pThat’s quite the tale.\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32E91B",
+  "clase": "dialogo",
+  "en": "Ah, hello, {PLAYER}{KUN}!\\nThis is {STR_VAR_1}!\\lI hope you’ve been keeping well.\\pThey say you won in {STR_VAR_3} rooms\\nat the {STR_VAR_2}?\\pI admire your energy!\\nBye now.",
+  "es": ""
+ },
+ {
+  "id": "0x32E9A0",
+  "clase": "dialogo",
+  "en": "Oh, hi, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\lI heard about you!\\pDidn’t you get through {STR_VAR_3} rooms\\nat the {STR_VAR_2}?\\pYou’re an inspiration!\\nSee you again!",
+  "es": ""
+ },
+ {
+  "id": "0x32EA1E",
+  "clase": "dialogo",
+  "en": "Hi! {PLAYER}?\\nHello, this is {STR_VAR_1}!\\lI heard the news!\\pYou climbed {STR_VAR_3} floors inside\\nthe {STR_VAR_2}, right?\\pThat’s awesome!\\nI should try that challenge.",
+  "es": ""
+ },
+ {
+  "id": "0x32EAA4",
+  "clase": "dialogo",
+  "en": "Hello, it’s {STR_VAR_1}!\\nI heard about you!\\pThey said you won your way through\\n{STR_VAR_3} floors in the {STR_VAR_2}.\\pWow, that’s fantastic!\\nI’d better raise my POKéMON, too!",
+  "es": ""
+ },
+ {
+  "id": "0x32EB38",
+  "clase": "dialogo",
+  "en": "Hey there, {PLAYER}!\\nIt’s me, {STR_VAR_1}.\\lHow’s it going?\\pI heard you climbed {STR_VAR_3} floors\\nin the {STR_VAR_2}!\\pTry to do even better next time!\\nCatch you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32EBBE",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here.\\pI heard you scaled {STR_VAR_3} floors\\nin the {STR_VAR_2}.\\pI’d better work hard and try\\nto keep up!",
+  "es": ""
+ },
+ {
+  "id": "0x32EC23",
+  "clase": "dialogo",
+  "en": "Hiya, {PLAYER}{KUN}!\\nIt’s {STR_VAR_1}.\\pI heard you climbed {STR_VAR_3} floors\\nin the {STR_VAR_2}.\\pI’d better get with it, too!\\nSee you soon!",
+  "es": ""
+ },
+ {
+  "id": "0x32EC8C",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}?\\n{STR_VAR_1} here. How are you?\\pBy the way, I heard you got through\\n{STR_VAR_3} floors in the {STR_VAR_2}.\\pI’d better raise my POKéMON before\\nyou pull further ahead.",
+  "es": ""
+ },
+ {
+  "id": "0x32ED21",
+  "clase": "dialogo",
+  "en": "{PLAYER}{KUN}?\\n{STR_VAR_1} here.\\pYou were at the {STR_VAR_2}\\nand won your way up {STR_VAR_3} floors?\\pNeat. Were there any rare POKéMON\\nthere?\\pNo, huh?\\nOkay, bye.",
+  "es": ""
+ },
+ {
+  "id": "0x32ED9F",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, how do you do?\\nThis is {STR_VAR_1} speaking.\\lI hope you’re doing well.\\lOh, but, you are.\\pI’ve heard that you got through\\n{STR_VAR_3} floors in the {STR_VAR_2}.\\pThat’s quite impressive!\\nI must raise my POKéMON like you.\\lSee you again.",
+  "es": ""
+ },
+ {
+  "id": "0x32EE78",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hi there!\\nThis is {STR_VAR_1}!\\pI heard! You won your way through\\n{STR_VAR_3} floors in the {STR_VAR_2}!\\pThat is so cool!\\nI’d better try harder, too!",
+  "es": ""
+ },
+ {
+  "id": "0x32EEFC",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hello.\\nThis is {STR_VAR_1}.\\pYou climbed {STR_VAR_3} floors inside\\nthe {STR_VAR_2}?\\pThat’s quite the accomplishment.\\nI need to work harder.",
+  "es": ""
+ },
+ {
+  "id": "0x32EF76",
+  "clase": "dialogo",
+  "en": "Ah, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pI hear you’re the terror of\\nthe {STR_VAR_2}?\\pYou rose through, what, {STR_VAR_3} floors?\\nThat’s gotta count for something.\\pI wonder if I can ever become\\na champion?\\p…Pretty well impossible?\\nWell, see you!",
+  "es": ""
+ },
+ {
+  "id": "0x32F047",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s me, {STR_VAR_1}.\\lAre you keeping well?\\pYou’ve won through {STR_VAR_3} floors in\\na place named {STR_VAR_2}?\\pThat’s quite the tale.\\nSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x32F0C9",
+  "clase": "dialogo",
+  "en": "Ah, hello, {PLAYER}{KUN}!\\nThis is {STR_VAR_1}!\\lI hope you’ve been keeping well.\\pThey say you climbed {STR_VAR_3} floors\\nin the {STR_VAR_2}?\\pI admire your energy!\\nBye now.",
+  "es": ""
+ },
+ {
+  "id": "0x32F150",
+  "clase": "dialogo",
+  "en": "Oh, hi, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\lI heard about you!\\pDidn’t you get through {STR_VAR_3} floors\\nin the {STR_VAR_2}?\\pYou’re an inspiration!\\nSee you again!",
+  "es": ""
+ },
+ {
+  "id": "0x32F1CF",
+  "clase": "dialogo",
+  "en": "MOM: Your father and you…\\nEveryone is captivated by POKéMON.\\pWhat is the charm of POKéMON?\\pMe?\\nI adore POKéMON that help me with\\lmy everyday chores.",
+  "es": ""
+ },
+ {
+  "id": "0x32F264",
+  "clase": "dialogo",
+  "en": "MOM: Hi, {PLAYER}!\\nYour father keeps himself locked\\laway in the PETALBURG GYM.\\pHe comes home every so often.\\nBut he goes back to the GYM when\\lhe’s eaten everything he can.\\pI’m guessing that losing to you\\nwas a big blow to his pride!",
+  "es": ""
+ },
+ {
+  "id": "0x32F347",
+  "clase": "dialogo",
+  "en": "MOM: {PLAYER}…\\nDon’t worry about me or the house.\\pWear those RUNNING SHOES until\\nthey fall apart, honey!",
+  "es": ""
+ },
+ {
+  "id": "0x32F3AA",
+  "clase": "dialogo",
+  "en": "ROXANNE: Oh, hello, {PLAYER}!\\pI’ve been hard at work retraining\\nsince we met.\\pI will still need some more time\\nbefore I can reopen the GYM.\\pBut when I do, please visit my GYM\\nfor a rematch!",
+  "es": ""
+ },
+ {
+  "id": "0x32F462",
+  "clase": "dialogo",
+  "en": "ROXANNE: Is this {PLAYER}?\\nCongratulations!\\lI’ve been hearing about you!\\pAs for me, I need some more time\\nbefore I can reopen the GYM.\\pBut when I do, please visit my GYM\\nfor a rematch!",
+  "es": ""
+ },
+ {
+  "id": "0x32F515",
+  "clase": "dialogo",
+  "en": "ROXANNE: {PLAYER}!\\nMy GYM is ready!\\pPlease visit RUSTBORO whenever\\nyou can!",
+  "es": ""
+ },
+ {
+  "id": "0x32F55B",
+  "clase": "dialogo",
+  "en": "ROXANNE: At the RUSTBORO GYM,\\nthe fact that we battled, {PLAYER},\\lis a matter of pride.",
+  "es": ""
+ },
+ {
+  "id": "0x32F5AD",
+  "clase": "dialogo",
+  "en": "BRAWLY: Hey, there, {PLAYER}{KUN}!\\pI learned a lot from the battle we\\nhad together.\\pI intend to do my training over,\\nthen reopen the GYM.\\pIt’s going to take some time before\\nI’m ready to run the GYM again.\\pBut if I can reopen the GYM,\\nI want you to challenge us again.",
+  "es": ""
+ },
+ {
+  "id": "0x32F6B1",
+  "clase": "dialogo",
+  "en": "BRAWLY: Hey, {PLAYER}{KUN}!\\nCongratulations!\\pWord about your exploits arrived\\non tidal winds!\\pIt appears as if I need to work on\\nmy training some more.\\pIt’s going to take some time before\\nI’m ready to run the GYM again.\\pBut if I can reopen the GYM,\\nI want you to challenge us again.",
+  "es": ""
+ },
+ {
+  "id": "0x32F7C3",
+  "clase": "dialogo",
+  "en": "BRAWLY: Hey, {PLAYER}{KUN}!\\nMy GYM’s ready for action!\\pCome back to DEWFORD anytime\\nfor another challenge!",
+  "es": ""
+ },
+ {
+  "id": "0x32F825",
+  "clase": "suelto",
+  "en": "BRAWLY: {PLAYER}{KUN}, I don’t think\\nI’ll ever get bored of battling you!",
+  "es": ""
+ },
+ {
+  "id": "0x32F866",
+  "clase": "dialogo",
+  "en": "WATTSON: Oh, it’s you!\\pAfter you left, I’ve been redoing\\nmy training from scratch.\\pI’d say I could use a wee bit more\\ntime to reopen my GYM.\\pYou’ll have to wait till then!\\nWahahahaha!",
+  "es": ""
+ },
+ {
+  "id": "0x32F91E",
+  "clase": "dialogo",
+  "en": "WATTSON: Wahahahaha!\\pYou’ve really done it, haven’t you?\\nI’ve been getting word about you!\\pIt seems I need to retrain some\\nmore still.\\pI’d say I could use a wee bit more\\ntime to reopen my GYM.\\pYou’ll have to wait till then!\\nWahahahaha!",
+  "es": ""
+ },
+ {
+  "id": "0x32FA0A",
+  "clase": "dialogo",
+  "en": "WATTSON: Oh, it’s you!\\nMy GYM’s ready!\\pVisit MAUVILLE anytime!\\nWahahahaha!",
+  "es": ""
+ },
+ {
+  "id": "0x32FA55",
+  "clase": "dialogo",
+  "en": "WATTSON: Wahahaha!\\pA battle with you is always charged\\nwith shocking power!",
+  "es": ""
+ },
+ {
+  "id": "0x32FAA1",
+  "clase": "dialogo",
+  "en": "FLANNERY: {PLAYER}…\\pWhen we battled, I learned exactly\\nhow immature I was.\\pBut I’m not done yet!\\pI’m going to redo my training and\\nreopen the GYM.\\pWhen the time comes, {PLAYER},\\nplease challenge us again.",
+  "es": ""
+ },
+ {
+  "id": "0x32FB62",
+  "clase": "dialogo",
+  "en": "FLANNERY: Hello, {PLAYER}?\\nCongratulations!\\pWord of your success has reached\\nus like the heat of a volcano!\\pOur training is coming along very\\nwell here.\\pWhen the GYM’s ready, a mark will\\nappear beside my name in the\\lMATCH CALL list.",
+  "es": ""
+ },
+ {
+  "id": "0x32FC45",
+  "clase": "dialogo",
+  "en": "FLANNERY: Oh, {PLAYER}?\\nOur GYM’s ready!\\pCome to LAVARIDGE for a soak\\nin the hot spring and a challenge!",
+  "es": ""
+ },
+ {
+  "id": "0x32FCA8",
+  "clase": "dialogo",
+  "en": "FLANNERY: {PLAYER}…\\nI’m positive that you keep getting\\lbetter at training every time.",
+  "es": ""
+ },
+ {
+  "id": "0x32FCF8",
+  "clase": "dialogo",
+  "en": "WINONA: Hello, {PLAYER}!\\pThanks to our battle, I’ve come\\nto understand my weak points!\\pWhen I reopen the GYM, I won’t go\\ndown in defeat again!",
+  "es": ""
+ },
+ {
+  "id": "0x32FD81",
+  "clase": "dialogo",
+  "en": "WINONA: You’ve done it, {PLAYER}!\\pNews about the new CHAMPION\\nhas reached us in FORTREE!\\pBut… The next time we battle,\\nit’s not going to end the same way.",
+  "es": ""
+ },
+ {
+  "id": "0x32FE16",
+  "clase": "dialogo",
+  "en": "WINONA: Is this {PLAYER}?\\nOur GYM is back in operation!\\pWe’re waiting for you in FORTREE!",
+  "es": ""
+ },
+ {
+  "id": "0x32FE6A",
+  "clase": "dialogo",
+  "en": "WINONA: {PLAYER}…\\nThough I have lost, my wings will\\lnever break.\\pYes, in exactly the same way that\\nyou never lost sight of your dream.",
+  "es": ""
+ },
+ {
+  "id": "0x32FEEB",
+  "clase": "dialogo",
+  "en": "TATE: Oh! You’re…\\nLIZA: {PLAYER}!\\pTATE: We’re in training again…\\nLIZA: So we can reopen our GYM!\\pTATE: When our GYM is ready…\\nLIZA: When our GYM is ready…\\pTATE: A mark’ll appear by our name…\\nLIZA: On the MATCH CALL list.",
+  "es": ""
+ },
+ {
+  "id": "0x32FFC2",
+  "clase": "dialogo",
+  "en": "TATE: {PLAYER}, congratulations!\\nLIZA: {PLAYER}, congratulations!\\pTATE: The two of us are…\\nLIZA: Still in training!\\pTATE: We need some more time, but…\\nLIZA: When our GYM is ready…\\pTATE: A mark’ll appear by our name…\\nLIZA: On the MATCH CALL list.",
+  "es": ""
+ },
+ {
+  "id": "0x3300AC",
+  "clase": "dialogo",
+  "en": "TATE: {PLAYER}!\\nLIZA: {PLAYER}!\\pTATE: Our GYM is ready!\\nLIZA: Our GYM is ready!\\pTATE: Please come visit…\\nLIZA: MOSSDEEP anytime!",
+  "es": ""
+ },
+ {
+  "id": "0x330121",
+  "clase": "dialogo",
+  "en": "TATE: {PLAYER}, the battle we had…\\nLIZA: Is an invaluable experience.\\pTATE: It would be nice if…\\nLIZA: We could all battle again!",
+  "es": ""
+ },
+ {
+  "id": "0x33019D",
+  "clase": "dialogo",
+  "en": "JUAN: Hmm…\\n{PLAYER}{KUN}… Was it?\\pOur battle together--it brought\\nto me memories of when I first\\lencountered WALLACE.\\pPerhaps you are a genius who may\\nyet surpass WALLACE!",
+  "es": ""
+ },
+ {
+  "id": "0x330240",
+  "clase": "dialogo",
+  "en": "JUAN: Fufu… {PLAYER}{KUN}…\\nYou’ve finally achieved your goal.\\pMy eye for appraising talent wasn’t\\nmistaken…\\pI wish for another chance to meet\\nyou, for you have scaled the peak\\lof power and prestige.",
+  "es": ""
+ },
+ {
+  "id": "0x3302FE",
+  "clase": "dialogo",
+  "en": "JUAN: Hoho… {PLAYER}{KUN}…\\pOur SOOTOPOLIS GYM has finally\\nreopened.\\pIf you wish to see me, you are\\nwelcome to visit anytime.",
+  "es": ""
+ },
+ {
+  "id": "0x330372",
+  "clase": "dialogo",
+  "en": "JUAN: {PLAYER}{KUN}…\\pLike the finest music, the battles\\nwe wage together strike chords\\lof inspiration in my heart…\\pWhen I close my eyes, I see visions\\nof you soaring with the melody…",
+  "es": ""
+ },
+ {
+  "id": "0x330420",
+  "clase": "dialogo",
+  "en": "SIDNEY: Yo, {PLAYER}!\\pIf you want to battle with me\\nagain, you come on back whenever\\lyou like to the POKéMON LEAGUE.\\pI’ll always be here!\\nI’ll be waiting!",
+  "es": ""
+ },
+ {
+  "id": "0x3304B5",
+  "clase": "dialogo",
+  "en": "PHOEBE: Hi, {PLAYER}!\\pHow about coming back here again\\nsometime?\\pI’d like to see how much tighter\\nyour bond has grown with your\\lPOKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x330538",
+  "clase": "dialogo",
+  "en": "GLACIA: Hello, {PLAYER}.\\pI trust you haven’t become\\ncomplacent with your power?\\pIf you feel the need to cool your\\nhot emotions just a little, do come\\lto the POKéMON LEAGUE…",
+  "es": ""
+ },
+ {
+  "id": "0x3305DF",
+  "clase": "dialogo",
+  "en": "DRAKE: That voice… {PLAYER}, is it?\\nYou sound well…\\pI understand that there is now\\na facility called the BATTLE\\lFRONTIER that tests the skills of\\lTRAINERS.\\pHowever, if you wish to have real\\nbattles, there is no substitute for\\lthe POKéMON LEAGUE!\\pDon’t you agree, {PLAYER}?",
+  "es": ""
+ },
+ {
+  "id": "0x3306E4",
+  "clase": "dialogo",
+  "en": "WALLACE: Hello, {PLAYER}{KUN}.\\nHave you met STEVEN?\\pHe is…\\nActually incredibly skilled.\\pHowever, he’s an odd soul who\\nrarely battles.\\pInstead, he would rather look for\\nrare stones.\\pI’m sure he’s digging in a cave or\\na craggy mountain somewhere.\\pBut what is a rare stone exactly?\\nAll I can think of is a METEORITE…",
+  "es": ""
+ },
+ {
+  "id": "0x330A07",
+  "clase": "dialogo",
+  "en": "MAY: Hi, {PLAYER}{KUN}!\\pMR. BRINEY retired as a SAILOR,\\nbut I still see him out on the sea\\lwith his pet PEEKO sometimes.\\pHe must love the sea still.",
+  "es": ""
+ },
+ {
+  "id": "0x330A93",
+  "clase": "dialogo",
+  "en": "MAY: Hi, {PLAYER}{KUN}!\\pYou know how little towns like\\nPETALBURG and DEWFORD have GYMS?\\pFor some reason, the big port of\\nSLATEPORT doesn’t have a GYM.\\pWhen they finally build a GYM there,\\nI should apply to be the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x330B67",
+  "clase": "dialogo",
+  "en": "MAY: Hi, {PLAYER}{KUN}!\\pDo you remember a man named\\nthe CUTTER in RUSTBORO?\\lHe had a house there, remember?\\pWell, I found out his younger\\nbrother lives in MAUVILLE.\\pCan you guess his name?\\p… … … … … …\\n… … … … … …\\pThe ROCK SMASH GUY!",
+  "es": ""
+ },
+ {
+  "id": "0x330C33",
+  "clase": "suelto",
+  "en": "The ROCK SMASH GUY!",
+  "es": ""
+ },
+ {
+  "id": "0x330C47",
+  "clase": "dialogo",
+  "en": "MAY: {PLAYER}{KUN}?\\pRUSTURF TUNNEL…\\nThey named it that because it\\ljoins RUSTBORO and VERDANTURF.",
+  "es": ""
+ },
+ {
+  "id": "0x330C9F",
+  "clase": "dialogo",
+  "en": "MAY: {PLAYER}{KUN}, how are you?\\pI’m out on ROUTE 111 now.\\pI’m going to get a rest at an old\\nlady’s house.\\pShe lives just north of\\nthe desert.",
+  "es": ""
+ },
+ {
+  "id": "0x330D25",
+  "clase": "dialogo",
+  "en": "MAY: Hi, {PLAYER}{KUN}!\\pDid you know about the MIRAGE\\nTOWER in the desert?\\pThey say, like a mirage, it seems\\nto mysteriously come and go.\\pI wish I could see it.",
+  "es": ""
+ },
+ {
+  "id": "0x330DBD",
+  "clase": "dialogo",
+  "en": "MAY: {PLAYER}{KUN}, yahoo!\\nI’m on ROUTE 119 now.\\pThere’s a big river here, and\\nit often rains.\\pI got soaked!",
+  "es": ""
+ },
+ {
+  "id": "0x330E21",
+  "clase": "dialogo",
+  "en": "MAY: {PLAYER}{KUN}, hi.\\pMT. PYRE is a memorial to POKéMON\\nwhose lives have ended.\\pMaybe as a result, it’s infested\\nwith many GHOST-type POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x330EA9",
+  "clase": "dialogo",
+  "en": "MAY: Hi, {PLAYER}{KUN}!\\pI was thinking of going to the hot\\nspring in LAVARIDGE.\\pBut on the way, around JAGGED\\nPASS, I ran into some bad-looking\\lcharacters. The mood was ugly!",
+  "es": ""
+ },
+ {
+  "id": "0x330F4F",
+  "clase": "dialogo",
+  "en": "MAY: Hi, {PLAYER}{KUN}!\\nDid you see the news?\\pThey say CAPT. STERN discovered\\nthe SEAFLOOR CAVERN while on his\\lsubmarine expedition.",
+  "es": ""
+ },
+ {
+  "id": "0x330FCB",
+  "clase": "dialogo",
+  "en": "MAY: Hi, {PLAYER}{KUN}!\\nDon’t you think it’s neat?\\pEven if you don’t have a boat,\\nyou can cross the sea using\\la POKéMON’s move.\\pDid you know there’s more?\\pThere’s a POKéMON move that lets\\nyou go to the bottom of the sea.",
+  "es": ""
+ },
+ {
+  "id": "0x33109F",
+  "clase": "dialogo",
+  "en": "MAY: Hi, {PLAYER}{KUN}!\\nHope things are okay!\\pHave you been on the sea and\\nfound your way to the other side\\lblocked?\\pTry diving deep underwater and\\nfollowing trenches.\\pWhen you get to the other side,\\ncome up to the surface. Easy!",
+  "es": ""
+ },
+ {
+  "id": "0x33117C",
+  "clase": "dialogo",
+  "en": "MAY: Hi, {PLAYER}{KUN}!\\pHow’s it going?\\nAre you filling your POKéDEX?\\pI heard a rumor that there are\\nsuper-ancient POKéMON out there.\\lAnd there are three of them!\\pI would love to see even one…",
+  "es": ""
+ },
+ {
+  "id": "0x331234",
+  "clase": "dialogo",
+  "en": "MAY: {PLAYER}{KUN}!\\nI heard the rumors!\\pYou beat the SOOTOPOLIS GYM\\nLEADER?\\pThat means you don’t have far\\nto go, do you?",
+  "es": ""
+ },
+ {
+  "id": "0x3312A4",
+  "clase": "dialogo",
+  "en": "MAY: There isn’t a single TRAINER\\nleft in HOENN who doesn’t know who\\lyou are, {PLAYER}{KUN}!\\pWhen I tell people that I’m friends\\nwith you, {PLAYER}{KUN}, they’re all\\lsurprised!",
+  "es": ""
+ },
+ {
+  "id": "0x331343",
+  "clase": "dialogo",
+  "en": "BRENDAN: Hey, {PLAYER}!\\pMR. BRINEY retired as a SAILOR,\\nbut I still see him out on the sea\\lwith his pet PEEKO sometimes.\\pI guess he must love\\nthe sea still.",
+  "es": ""
+ },
+ {
+  "id": "0x331355",
+  "clase": "dialogo",
+  "en": "MR. BRINEY retired as a SAILOR,\\nbut I still see him out on the sea\\lwith his pet PEEKO sometimes.\\pI guess he must love\\nthe sea still.",
+  "es": ""
+ },
+ {
+  "id": "0x3313DA",
+  "clase": "dialogo",
+  "en": "BRENDAN: Hey, {PLAYER}!\\pI don’t get how little towns like\\nPETALBURG and DEWFORD have GYMS.\\pI mean, not when the big port of\\nSLATEPORT doesn’t have a GYM.\\pWhen they finally build a GYM there,\\nI should apply to be the LEADER.",
+  "es": ""
+ },
+ {
+  "id": "0x3314B4",
+  "clase": "dialogo",
+  "en": "BRENDAN: Yo, {PLAYER}!\\pDo you remember a guy named\\nthe CUTTER in RUSTBORO?\\lHe had a house there, right?\\pWell, it turns out his little\\nbrother lives in MAUVILLE.\\pCan you guess his name?\\p… … … … … …\\n… … … … … …\\pThe ROCK SMASH GUY!",
+  "es": ""
+ },
+ {
+  "id": "0x331593",
+  "clase": "dialogo",
+  "en": "BRENDAN: This voice… {PLAYER}?\\pThey gave RUSTURF TUNNEL its name\\nbecause it joins RUSTBORO and\\lVERDANTURF.\\pDid you know that?",
+  "es": ""
+ },
+ {
+  "id": "0x33160B",
+  "clase": "dialogo",
+  "en": "BRENDAN: {PLAYER}, what’s up?\\pHey, I’m out on ROUTE 111 now.\\pI’m going to rest up at an old\\nlady’s house north of the desert.\\pIf you’re in the area, you should\\nvisit her, too.",
+  "es": ""
+ },
+ {
+  "id": "0x3316B5",
+  "clase": "dialogo",
+  "en": "BRENDAN: Hey, {PLAYER}!\\pDid you know about the MIRAGE\\nTOWER in the desert?\\pThey say, like a mirage, it can be\\nseen only sometimes.\\pI’d like to see that!",
+  "es": ""
+ },
+ {
+  "id": "0x331748",
+  "clase": "dialogo",
+  "en": "BRENDAN: Who’s this? Oh, {PLAYER}?\\nGuess what? I’m on ROUTE 119 now.\\pThere’s a big river here, and\\nit rains all the time.\\pI got soaked to the bone!",
+  "es": ""
+ },
+ {
+  "id": "0x3317D6",
+  "clase": "dialogo",
+  "en": "BRENDAN: {PLAYER}!\\pMT. PYRE is a memorial to POKéMON\\nwhose lives have ended.\\pThat’s probably why it’s infested\\nwith many GHOST-type POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x33185D",
+  "clase": "dialogo",
+  "en": "BRENDAN: Hey there, {PLAYER}.\\pI was on my way back to the hot\\nspring in LAVARIDGE.\\pBut around JAGGED PASS, I ran into\\nsome nasty-looking characters.\\pThose creeps…\\nI think they were TEAM MAGMA.",
+  "es": ""
+ },
+ {
+  "id": "0x331918",
+  "clase": "dialogo",
+  "en": "BRENDAN: Hi, {PLAYER}!\\nDid you catch the news?\\pThey say CAPT. STERN discovered\\nthe SEAFLOOR CAVERN while on his\\lsubmarine expedition.",
+  "es": ""
+ },
+ {
+  "id": "0x331998",
+  "clase": "dialogo",
+  "en": "BRENDAN: Hey there, {PLAYER}!\\nDon’t you think it’s awesome?\\pEven if you don’t have a boat,\\nyou can cross the sea using\\la POKéMON’s move.\\pAnd, there’s a move that lets you\\ntravel to the bottom of the sea.\\pMan, POKéMON can do anything!",
+  "es": ""
+ },
+ {
+  "id": "0x331A7C",
+  "clase": "dialogo",
+  "en": "BRENDAN: Howdy, {PLAYER}!\\nHow are you holding up?\\pEver found your way to the other\\nside blocked while on the sea?\\pTry diving deep underwater and\\nfollowing trenches at the bottom.\\pWhen you get to the other side,\\ncome up to the surface. Simple!",
+  "es": ""
+ },
+ {
+  "id": "0x331B69",
+  "clase": "dialogo",
+  "en": "BRENDAN: Hey there, {PLAYER}!\\pHow’s it going? Filling up your\\nPOKéDEX successfully?\\pI heard a rumor that there are\\nsuper-ancient POKéMON out there.\\lAnd not just one--three!\\pI’d love to catch even one…",
+  "es": ""
+ },
+ {
+  "id": "0x331C2C",
+  "clase": "dialogo",
+  "en": "BRENDAN: {PLAYER}!\\nI heard the rumors!\\pYou beat the SOOTOPOLIS GYM\\nLEADER? Awesome!\\pYou’re getting awful close now!",
+  "es": ""
+ },
+ {
+  "id": "0x331C9A",
+  "clase": "dialogo",
+  "en": "BRENDAN: There isn’t a TRAINER in\\nall of HOENN who doesn’t know who\\lyou are, {PLAYER}!\\pWhen I tell people that I’m friends\\nwith you, {PLAYER}, they get pretty\\lenvious!",
+  "es": ""
+ },
+ {
+  "id": "0x331D36",
+  "clase": "dialogo",
+  "en": "WALLY: Oh, {PLAYER}!\\pI’ve been getting healthier and\\nmore physically fit.\\pI hope I can become a TRAINER like\\nyou soon, {PLAYER}!",
+  "es": ""
+ },
+ {
+  "id": "0x331DAB",
+  "clase": "dialogo",
+  "en": "WALLY: {PLAYER}, hello!\\pAfter RUSTURF TUNNEL went\\nthrough, WANDA’s been very happy!",
+  "es": ""
+ },
+ {
+  "id": "0x331DF9",
+  "clase": "dialogo",
+  "en": "WALLY: Oh, {PLAYER}!\\pI… I left my uncle’s place in\\nVERDANTURF without telling anyone.\\pI wonder if he’s furious with me…\\p{PLAYER}, you understand how\\nI feel, don’t you?",
+  "es": ""
+ },
+ {
+  "id": "0x331E08",
+  "clase": "dialogo",
+  "en": "I… I left my uncle’s place in\\nVERDANTURF without telling anyone.\\pI wonder if he’s furious with me…\\p{PLAYER}, you understand how\\nI feel, don’t you?",
+  "es": ""
+ },
+ {
+  "id": "0x331E95",
+  "clase": "dialogo",
+  "en": "WALLY: {PLAYER}?\\nIt’s me, WALLY!\\pThe world of TRAINERS is amazing!\\pWhen I have my POKéMON with me,\\nall sorts of people say hi!\\pIt’s as if everyone’s getting\\nconnected through POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x331F47",
+  "clase": "dialogo",
+  "en": "WALLY: {PLAYER}? It’s awesome!\\nThat RALTS we caught together?\\lIt evolved, {PLAYER}!\\pMaybe I’m talented…\\pOh, but I shouldn’t get a big head\\nlike that!\\pAfter all, it’s the POKéMON that\\nshould be praised!",
+  "es": ""
+ },
+ {
+  "id": "0x332005",
+  "clase": "dialogo",
+  "en": "… … … … … …\\n… … … … … …\\pWALLY appears to be out of\\nthe POKéNAV’s service area…",
+  "es": ""
+ },
+ {
+  "id": "0x332054",
+  "clase": "dialogo",
+  "en": "WALLY: Oh, {PLAYER}!\\pBefore I met you, I hardly ever\\nleft my house…\\pBut now, I’m on an adventure with\\nmy very own POKéMON…\\p{PLAYER}…\\nThank you…",
+  "es": ""
+ },
+ {
+  "id": "0x3320D8",
+  "clase": "dialogo",
+  "en": "SCOTT: Howdy, {PLAYER}{KUN}!\\pYou know how POKéMON can be found\\neverywhere?\\pLike in the mountains, in the sea,\\nin tall grass anywhere?\\pJust like POKéMON, you can find\\nTRAINERS everywhere, too.\\pAs a result, I have to hurry\\neverywhere, too. Busy, busy!",
+  "es": ""
+ },
+ {
+  "id": "0x3321C9",
+  "clase": "dialogo",
+  "en": "SCOTT: I’m on ROUTE 119 right now.\\nIt’s teeming with TRAINERS!\\pIt’s also overgrown with tall grass\\neverywhere, it seems.\\pWalking around in shorts here\\nmakes me all ticklish!",
+  "es": ""
+ },
+ {
+  "id": "0x332277",
+  "clase": "dialogo",
+  "en": "SCOTT: Hi, hi, {PLAYER}{KUN}!\\pHave you had the chance to climb\\nMT. PYRE?\\pThe place is a memorial to POKéMON\\nthat have passed away.\\pIt’s somewhere every TRAINER\\nshould climb to the top of once.",
+  "es": ""
+ },
+ {
+  "id": "0x33232F",
+  "clase": "dialogo",
+  "en": "SCOTT: Hi, {PLAYER}{KUN}!\\pI’ve been hearing about these odd\\ngangs being a nuisance.\\pTEAM MAGMA and TEAM AQUA,\\nI think they were.\\pI would think there’d be some\\nskilled TRAINERS among them.\\p…But if they’re thugs…",
+  "es": ""
+ },
+ {
+  "id": "0x3323F9",
+  "clase": "dialogo",
+  "en": "SCOTT: Oh, hi, {PLAYER}{KUN}.\\pMight there be tough TRAINERS\\nat the bottom of the sea?\\pI can’t go check for myself.\\nI can’t swim, for one.\\lAnd I don’t raise POKéMON…",
+  "es": ""
+ },
+ {
+  "id": "0x332495",
+  "clase": "dialogo",
+  "en": "SCOTT: Hi, hi, {PLAYER}{KUN}!\\pYou know that you can challenge\\nthe POKéMON LEAGUE when you’ve\\lcollected all the GYM BADGES?\\pWith your talent, becoming the\\nCHAMPION isn’t a pipe dream.\\pBut did you know?\\nThere’s somewhere even better.\\pBut, that’s all I’m willing to say\\nfor the time being.\\pIt’s something you can look\\nforward to.\\pWhen you’ve won your way through\\nthe POKéMON LEAGUE into the HALL\\lOF FAME!",
+  "es": ""
+ },
+ {
+  "id": "0x33261E",
+  "clase": "dialogo",
+  "en": "… … … … … …\\n… … … … … …\\pSCOTT appears to be out of\\nthe POKéNAV’s service area…",
+  "es": ""
+ },
+ {
+  "id": "0x33266D",
+  "clase": "dialogo",
+  "en": "DAD: In RUSTBORO, there’s a man\\nthat goes by the odd name of\\lthe CUTTER.\\pIf you’re in the area, you should\\npay him a visit.",
+  "es": ""
+ },
+ {
+  "id": "0x3326E9",
+  "clase": "dialogo",
+  "en": "DAD: Hm… Little by little, but also\\nvery surely, you’re getting\\ltougher, {PLAYER}.\\pThe stronger you get, the farther\\nand higher you soar from Mother\\land me…\\pThis feeling is hard to explain.",
+  "es": ""
+ },
+ {
+  "id": "0x3327A1",
+  "clase": "dialogo",
+  "en": "DAD: I see…\\nYou’ve collected four GYM BADGES…\\pThere’s no avoiding it now.\\nWe will battle like I promised.\\pCome anytime.\\nWe’ll all be waiting for you!",
+  "es": ""
+ },
+ {
+  "id": "0x332837",
+  "clase": "dialogo",
+  "en": "DAD: {PLAYER}! You’d better go visit\\nMother every so often.\\pI’m going to remain here and\\nredouble my training.\\pThe way of battling is deep\\nand unforgiving!",
+  "es": ""
+ },
+ {
+  "id": "0x3328CD",
+  "clase": "dialogo",
+  "en": "DAD: Oh, hi, {PLAYER}!\\pWhat’s that? MAGMA EMBLEM?\\nI don’t know what that’s about.\\pBut with a name like that, it may\\nbe somehow linked to a volcano!",
+  "es": ""
+ },
+ {
+  "id": "0x33295B",
+  "clase": "dialogo",
+  "en": "DAD: Hiyah! Haah! Dwah!\\p…Oh? {PLAYER}!\\pYou caught me right in the middle\\nof a POKéMON training session!",
+  "es": ""
+ },
+ {
+  "id": "0x3329BD",
+  "clase": "dialogo",
+  "en": "DAD: {PLAYER}!\\pWho would’ve thought you’d become\\nthe POKéMON LEAGUE CHAMPION…\\pOkay!\\nI won’t be left behind!",
+  "es": ""
+ },
+ {
+  "id": "0x332A23",
+  "clase": "dialogo",
+  "en": "DAD: Hm? {PLAYER}?\\nWhat good timing!\\pThis time, I’m going to challenge\\nyou to battle.\\pI’m waiting in the PETALBURG GYM.\\nAccept my challenge anytime!",
+  "es": ""
+ },
+ {
+  "id": "0x332AB2",
+  "clase": "tabla",
+  "en": "DAD: …You amaze me, {PLAYER}.\\nHow much higher will you soar?",
+  "es": ""
+ },
+ {
+  "id": "0x332AE9",
+  "clase": "dialogo",
+  "en": "STEVEN: Hi, {PLAYER}{KUN}!\\pHave you been to MAUVILLE\\nalready?\\pYou should visit the BIKE SHOP\\nand get a MACH BIKE.\\pThen, try exploring the GRANITE\\nCAVE thoroughly.\\pYou may make a new discovery\\nthere.",
+  "es": ""
+ },
+ {
+  "id": "0x332BA7",
+  "clase": "dialogo",
+  "en": "STEVEN: Hi, {PLAYER}{KUN}!\\pI’ve met a lot of different\\nTRAINERS so far.\\pBut you’re one of a kind.\\nYou’re not like anyone else.",
+  "es": ""
+ },
+ {
+  "id": "0x332C1D",
+  "clase": "dialogo",
+  "en": "STEVEN: Hi, {PLAYER}{KUN}!\\pWhen you’re on an adventure with\\nyour POKéMON, what do you think?\\pDo you consider them to be strong\\npartners?\\pDo you think of them as fun\\ncompanions?\\pDepending on how you think, your\\nadventure’s significance changes.",
+  "es": ""
+ },
+ {
+  "id": "0x332D08",
+  "clase": "dialogo",
+  "en": "STEVEN: Hello?\\n{PLAYER}{KUN}?\\pI’m involved in a spot of trouble\\nat the SPACE CENTER.\\pI’m sorry, but I can’t talk now.\\nBye!",
+  "es": ""
+ },
+ {
+  "id": "0x332D7A",
+  "clase": "dialogo",
+  "en": "STEVEN: Oh!\\n{PLAYER}{KUN}!\\pThere’s no need to talk.\\nIt’s past time for talking.\\pYou have to believe in yourself\\nand do what’s right.",
+  "es": ""
+ },
+ {
+  "id": "0x332DF6",
+  "clase": "dialogo",
+  "en": "… … … … … …\\pSTEVEN appears not to be getting\\nthe call…",
+  "es": ""
+ },
+ {
+  "id": "0x332E2D",
+  "clase": "dialogo",
+  "en": "STEVEN: {PLAYER}{KUN}… Congratulations\\nfor entering the HALL OF FAME.\\p… … … … … …\\n… … … … … …\\pI hope we can meet again\\nsomewhere!",
+  "es": ""
+ },
+ {
+  "id": "0x332EA6",
+  "clase": "dialogo",
+  "en": "PROF. BIRCH: Oh, {PLAYER}{KUN}!\\nI’ve already heard about you!\\pIt seems your POKéNAV’s been\\nupgraded with MATCH CALL.\\pWell, I should register, too!\\pThat way, I’d be able to examine\\nyour POKéDEX even while you’re\\lout in the field.\\p… … … … … …",
+  "es": ""
+ },
+ {
+  "id": "0x332F8E",
+  "clase": "dialogo",
+  "en": "Registered PROF. BIRCH\\nin the POKéNAV.",
+  "es": ""
+ },
+ {
+  "id": "0x333014",
+  "clase": "dialogo",
+  "en": "MR. STONE: Oh? {PLAYER}{KUN}!\\pSince you called me, the POKéNAV\\nmust be working properly!\\pOther people will be registered,\\nso try calling them up, too!\\pGood! Good!\\nYou seem to be quite happy!\\pHm…\\nHow could I know that?\\pIt’s because I’m looking down at\\nyou from my office window!\\pWahahaha!\\nSee you again!",
+  "es": ""
+ },
+ {
+  "id": "0x33313A",
+  "clase": "dialogo",
+  "en": "MR. STONE: Oh? {PLAYER}{KUN}!\\pWhat’s wrong? Have you forgotten\\nabout that little errand of mine?\\pI need you to deliver my letter\\nto STEVEN in DEWFORD.\\pAfter that, deliver our parcel to\\nCAPT. STERN in SLATEPORT.\\pYou remember, don’t you?\\pNow, since I am a busy PRESIDENT,\\nI have to go! Bye-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x333256",
+  "clase": "dialogo",
+  "en": "MR. STONE: Oh! {PLAYER}{KUN}!\\pAh, so you’ve met STEVEN!\\nI’d better reward you, then!\\pWhen you visit RUSTBORO again,\\ncome see me at my office.\\pI’ll be waiting for you!",
+  "es": ""
+ },
+ {
+  "id": "0x3332F4",
+  "clase": "dialogo",
+  "en": "MR. STONE: Oh! {PLAYER}{KUN}!\\pDid you know that DEVON was\\ndigging the RUSTURF TUNNEL?\\pBut we shut down the operation to\\nprotect the POKéMON in the area.\\pIt’s a no-brainer, really.\\pIt’s more important to let POKéMON\\nlive in peace than worry about our\\lown convenience.",
+  "es": ""
+ },
+ {
+  "id": "0x3333F6",
+  "clase": "dialogo",
+  "en": "MR. STONE: Hello, hello, {PLAYER}{KUN}!\\pI heard from someone in PETALBURG\\nthat you’re NORMAN’s child!\\pNo wonder you’re such a capable\\nbeing!",
+  "es": ""
+ }
+]

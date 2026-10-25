@@ -1,0 +1,500 @@
+[
+{
+"id": "0x29372D",
+"en": "Ì{MN}\\nPeople and POKéMON, they are but\\nthe same…\\pTheir individual nature makes them\\ngood at certain things, and not good\\lat others.",
+"sitios": [
+"0x2936C0"
+]
+},
+{
+"id": "0x2B5BC1",
+"en": "Feature unavailable!\\nPlease define a usable flag in:\\l’include/config/battle.h’!",
+"sitios": [
+"0x2B5BB8"
+]
+},
+{
+"id": "0x2C421A",
+"en": "Your team looks rather tired… Would you\\nlike to rest here for a bit?",
+"sitios": [
+"0x2C41F8"
+]
+},
+{
+"id": "0x355A58",
+"en": "CAPTAIN TOAD",
+"sitios": [
+"0x3555E8"
+]
+},
+{
+"id": "0x35B698",
+"en": "I love SUPER MARIO BROS. 3!",
+"sitios": [
+"0x35B65C"
+]
+},
+{
+"id": "0x35BD87",
+"en": " \\nFOTTO",
+"sitios": [
+"0x35BD58"
+]
+},
+{
+"id": "0x360E0B",
+"en": "Ô éÙ;ËÌÇÈUÎ;ËÂWhat’s that? How am I here safely?\\pWell, you don’t get to be guardian of\\nthe GOLDEN BANANA without earning such\\la position!\\pAfter I got launched by that\\nMAGIKOOPA, I snuck back in and hid out\\luntil everything blew over.\\pAlso got to dodge CRANKY KONG while I\\nwas at it, kekeke.",
+"sitios": [
+"0x360CD8"
+]
+},
+{
+"id": "0x36A7E5",
+"en": "There’s no need to turn this switch\\nback ON.",
+"sitios": [
+"0x36A6DC"
+]
+},
+{
+"id": "0x3732C2",
+"en": "ROSALINA",
+"sitios": [
+"0x373204",
+"0x373234",
+"0x37324C"
+]
+},
+{
+"id": "0x37C3B1",
+"en": "{KE}\\nWoah there, friend! Be careful if you’re\\nplanning on heading past this hallway.\\pThe employees of this building are way\\ninto the C.A.P. CHALLENGE and all its\\lwacky gimmicks, so be prepared for some\\lunconventional battles!",
+"sitios": [
+"0x37C32C"
+]
+},
+{
+"id": "0x37F229",
+"en": "Wait, is there a PHYSICAL/SPECIAL\\nsplit, or is it TYPE-based in this game?",
+"sitios": [
+"0x37F1E0"
+]
+},
+{
+"id": "0x38101E",
+"en": "úÁ{ZWS}ÓÎ ",
+"sitios": [
+"0x381050"
+]
+},
+{
+"id": "0x3D6E44",
+"en": "1 player\\nneeded.",
+"sitios": [
+"0x3D6EC4",
+"0x3D6EE0",
+"0x3D6EEC",
+"0x3D6F04",
+"0x3D6F14"
+]
+},
+{
+"id": "0x3D70BC",
+"en": "The {STR_VAR_1} MODE with\\nthese members will be canceled.{PAUSE 3C}",
+"sitios": [
+"0x1325C"
+]
+},
+{
+"id": "0x3D7130",
+"en": "The other TRAINER appears\\nunavailable…\\p",
+"sitios": [
+"0x3D7208"
+]
+},
+{
+"id": "0x3D7228",
+"en": "The WIRELESS COMMUNICATION\\nSYSTEM link has been established.",
+"sitios": [
+"0x15934"
+]
+},
+{
+"id": "0x3D74EC",
+"en": "Hiya! Is there something that you\\nwanted to do?",
+"sitios": [
+"0x3D75B0"
+]
+},
+{
+"id": "0x3D75C0",
+"en": "Want to do something?",
+"sitios": [
+"0x3D763C"
+]
+},
+{
+"id": "0x3D764C",
+"en": "Somebody has contacted you.{PAUSE 3C}",
+"sitios": [
+"0x3D7688"
+]
+},
+{
+"id": "0x3D7690",
+"en": "Awaiting a response from\\nthe other TRAINER…",
+"sitios": [
+"0x3D76DC"
+]
+},
+{
+"id": "0x3D76E4",
+"en": "The other TRAINER showed\\nyou their TRAINER CARD.\\pWould you like to show your\\nTRAINER CARD?",
+"sitios": [
+"0x18380",
+"0x3D7914"
+]
+},
+{
+"id": "0x3D7924",
+"en": "Oh, hey! We’re in a chat right now.\\nWant to join us?",
+"sitios": [
+"0x3D7A1C"
+]
+},
+{
+"id": "0x3D7A2C",
+"en": "……\\nThe TRAINER appears to be busy…\\p",
+"sitios": [
+"0x15F9C",
+"0x15FD0",
+"0x17F1C"
+]
+},
+{
+"id": "0x3D7D18",
+"en": "Sorry! My POKéMON don’t seem to\\nbe feeling too well right now.\\lLet me battle you another time.\\p",
+"sitios": [
+"0x3D7DCC"
+]
+},
+{
+"id": "0x3D7DD4",
+"en": "Huh? My TRAINER CARD…\\nWhere’d it go now?\\lSorry! I’ll show you another time!\\p",
+"sitios": [
+"0x3D7E6C"
+]
+},
+{
+"id": "0x3D7E74",
+"en": "If you want to do something with\\nme, just give me a shout!\\p",
+"sitios": [
+"0x3D7EE4"
+]
+},
+{
+"id": "0x3D7EEC",
+"en": "Whoops! Sorry, but I have to do\\nsomething else.\\lAnother time, okay?\\p",
+"sitios": [
+"0x16138",
+"0x161E0"
+]
+},
+{
+"id": "0x3D8008",
+"en": "Oh, sorry!\\nI just can’t right this instant.\\lLet’s chat another time.\\p",
+"sitios": [
+"0x3D80A0"
+]
+},
+{
+"id": "0x3D80A8",
+"en": "Whoa!\\nI can tell you’re pretty tough!\\p",
+"sitios": [
+"0x3D8210"
+]
+},
+{
+"id": "0x3D8230",
+"en": "Oh, I see!\\nThis is educational!\\p",
+"sitios": [
+"0x3D8374"
+]
+},
+{
+"id": "0x3D8394",
+"en": "I’m just showing my TRAINER CARD\\nas my way of greeting.\\p",
+"sitios": [
+"0x3D8464"
+]
+},
+{
+"id": "0x3D8474",
+"en": "Yeahah!\\nI really wanted this POKéMON!\\p",
+"sitios": [
+"0x3D8530"
+]
+},
+{
+"id": "0x3D8B14",
+"en": "Your trade offer was rejected.\\p",
+"sitios": [
+"0x181B0"
+]
+},
+{
+"id": "0x3D8F2C",
+"en": "Searching for a WIRELESS\\nCOMMUNICATION SYSTEM. Wait...",
+"sitios": [
+"0x15768"
+]
+},
+{
+"id": "0x3D90C4",
+"en": "BATTLE",
+"sitios": [
+"0x3D9590"
+]
+},
+{
+"id": "0x3DBED8",
+"en": "Canceled reading\\nthe Card.",
+"sitios": [
+"0x3DC104"
+]
+},
+{
+"id": "0x430AC4",
+"en": "Hold Effect",
+"sitios": [
+"0x431264"
+]
+},
+{
+"id": "0x47AFB8",
+"en": "TX RANDOM WILD PKMN",
+"sitios": [
+"0x90D70",
+"0x90DD0"
+]
+},
+{
+"id": "0x49C8EC",
+"en": "DOTS",
+"sitios": [
+"0x9FAAC",
+"0xA2684",
+"0xA26DC",
+"0xA284C"
+]
+},
+{
+"id": "0x7F8500",
+"en": "          Vy  y\\n Vz\\n yz\\nVzz\\nyzz\\nyzz\\nlzz\\n zz\\n lz\\n  z\\n  :",
+"sitios": [
+"0x7FBF08"
+]
+},
+{
+"id": "0x81B0C0",
+"en": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!",
+"sitios": [
+"0x10F7C8"
+]
+},
+{
+"id": "0x862504",
+"en": "was too spicy!",
+"sitios": [
+"0x862550"
+]
+},
+{
+"id": "0x862564",
+"en": "You used\\n{PH_16}!",
+"sitios": [
+"0x866524"
+]
+},
+{
+"id": "0x8670FC",
+"en": "{HIGHLIGHT 02}SAFARI BALLS",
+"sitios": [
+"0x9764C"
+]
+},
+{
+"id": "0x8677D4",
+"en": "Would you like to forfeit the match\\nand quit now?",
+"sitios": [
+"0x8666F4"
+]
+},
+{
+"id": "0x883804",
+"en": "Alpharad",
+"sitios": [
+"0x8838A0"
+]
+},
+{
+"id": "0x885A24",
+"en": "Return to\\n{STR_VAR_1}.",
+"sitios": [
+"0x1E2DDC",
+"0x1FD0EC"
+]
+},
+{
+"id": "0x88B8E0",
+"en": "WONDER CARDS",
+"sitios": [
+"0x3D9BB4"
+]
+},
+{
+"id": "0x8D8E20",
+"en": "Hardy",
+"sitios": [
+"0x8D8EC4"
+]
+},
+{
+"id": "0x8E038C",
+"en": "2003 REGIONAL TOURNEY",
+"sitios": [
+"0x8E0710",
+"0x8E0728",
+"0x8E0740"
+]
+},
+{
+"id": "0x8E8234",
+"en": "{CLEAR 0B}A{CLEAR 06}B{CLEAR 06}C{CLEAR 1A}D{CLEAR 06}E{CLEAR 06}F{CLEAR 1A}others",
+"sitios": [
+"0x82DA84"
+]
+},
+{
+"id": "0xE9646C",
+"en": "NUZLOCKE",
+"sitios": [
+"0xE964A4"
+]
+},
+{
+"id": "0xE964BC",
+"en": "DIFFICULTY",
+"sitios": [
+"0xE96560"
+]
+},
+{
+"id": "0xE96580",
+"en": "EVO LIMIT",
+"sitios": [
+"0xE965C8"
+]
+},
+{
+"id": "0xE96C0C",
+"en": "Nuzlocke mode is disabled.",
+"sitios": [
+"0xE96EB0"
+]
+},
+{
+"id": "0xE96F10",
+"en": "Challenge mode! Based on challenge\\nromhacks (B. Black, I. Emerald, etc.).",
+"sitios": [
+"0xE975E8"
+]
+},
+{
+"id": "0xE9795C",
+"en": "Only usable with random starter,\\nTrainer, wild or static CAPTURES.",
+"sitios": [
+"0xE97A44"
+]
+},
+{
+"id": "0xE97A50",
+"en": "Only usable with Nuzlocke!",
+"sitios": [
+"0xE97A70",
+"0xE97A74",
+"0xE97A78",
+"0xE97A7C"
+]
+},
+{
+"id": "0xE97AA8",
+"en": "Only usable with Mirror Mode!",
+"sitios": [
+"0xE97AD8"
+]
+},
+{
+"id": "0xE97AE0",
+"en": "{KEY_02}BACK",
+"sitios": [
+"0x21825C",
+"0x2182B4",
+"0x218380"
+]
+},
+{
+"id": "0xE97B9C",
+"en": "CHALLENGE",
+"sitios": [
+"0x219FE0"
+]
+},
+{
+"id": "0xE97BF0",
+"en": "FIRST",
+"sitios": [
+"0x21A380"
+]
+},
+{
+"id": "0xE9865C",
+"en": "Begun",
+"sitios": [
+"0xE98688"
+]
+},
+{
+"id": "0x1411AAC",
+"en": "SE-USE-ITEM",
+"sitios": [
+"0x1412984"
+]
+},
+{
+"id": "0x14146D4",
+"en": "Choose the speed of battles. Hold {KEY_02}\\nto reduce speed to normal mid-battle.",
+"sitios": [
+"0x141493C"
+]
+},
+{
+"id": "0x141496C",
+"en": "Only active if xyz.",
+"sitios": [
+"0x1414980"
+]
+},
+{
+"id": "0x14149A8",
+"en": "Only active if xyz.",
+"sitios": [
+"0x14149BC"
+]
+},
+{
+"id": "0x14149D4",
+"en": "GENERAL",
+"sitios": [
+"0x140C2F4"
+]
+}
+]

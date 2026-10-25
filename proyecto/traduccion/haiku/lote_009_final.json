@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "0x2EDDCB",
+  "clase": "dialogo",
+  "en": "WATCH OUT BELOW!!!",
+  "es": "¡CUIDADO, ABAJO!!!"
+ },
+ {
+  "id": "0x2EDDDE",
+  "clase": "dialogo",
+  "en": "WOO HOO!\\nDAISY 3! Building 0!\\pOh, and sorry about the hole again.\\pYou can put it on PEACH’s tab,\\nright? Right!",
+  "es": "¡JUUUU! ¡DAISY 3! ¡Edificio 0!\\p¡Ah, y perdona otra vez por el agujero!\\pPuedes cargarlo a la cuenta de PEACH,\\n¿a que sí? ¡Pues claro!"
+ },
+ {
+  "id": "0x2EDE4D",
+  "clase": "dialogo",
+  "en": "Is there any good reason you keep\\ncrashing into the TOAD TOWN MART?",
+  "es": "¿Hay alguna buena razón para que\\nsigas chocando contra la TIENDA de\\lVILLA TOAD?"
+ },
+ {
+  "id": "0x2EDE91",
+  "clase": "dialogo",
+  "en": "Uuuuh, because it’s awesome?\\nAnd I don’t have that kind of\\ldistance with the CLOUD CAP MART.\\pJust face it, I’m not going to stop.\\nYou should just install that skylight\\linstead of fixing the hole this time.\\pAnyway, do you have my order ready?",
+  "es": "¡Uuuuh, porque mola! Y es que no\\ntengo tanta distancia con la TIENDA\\lCLOUD CAP.\\p¡Asúmelo, no voy a parar! Mejor\\ninstala un tragaluz en vez de arreglar\\lel agujero esta vez.\\pBueno, ¿tienes listo mi pedido?"
+ },
+ {
+  "id": "0x2EDF83",
+  "clase": "dialogo",
+  "en": "Oh, MARIO! You’re here too?\\pHow was my landing? So cool right!\\pMan, I wish LUIGI was here to see\\nit instead. Oh well, now you just\\lhave to tell him what happened!\\pHmm, I think I got more\\nMUSCLE FEATHERs than I wanted.\\pHere, take some!",
+  "es": "¡Oh, MARIO! ¿Tú también estás aquí?\\p¿Qué tal ha sido mi aterrizaje?\\n¡Qué pasada, verdad!\\p¡Ojalá LUIGI hubiera estado aquí\\npara verlo! Bueno, ahora solo tienes\\lque contárselo.\\pMmm, creo que me he traído más PLUMAS\\nMÚSCULO de las que quería.\\p¡Toma, quédate con algunas!"
+ },
+ {
+  "id": "0x2EE06E",
+  "clase": "dialogo",
+  "en": "I’ll be seeing you around!\\nWe should play some more sports!",
+  "es": "¡Nos vemos por ahí! ¡Hay que hacer\\nmás deporte!"
+ },
+ {
+  "id": "0x2EE0AA",
+  "clase": "dialogo",
+  "en": "Thank youuuuuuu!",
+  "es": "¡Graaaaacias!"
+ },
+ {
+  "id": "0x2EE0BB",
+  "clase": "dialogo",
+  "en": "WAAAAAAHAHAHHAHAAH!",
+  "es": "¡UAAAAJAJAJAJAJÁ!"
+ },
+ {
+  "id": "0x2EE0CF",
+  "clase": "dialogo",
+  "en": "What are you two doing here…?",
+  "es": "¿Qué hacéis los dos aquí…?"
+ },
+ {
+  "id": "0x2EE0ED",
+  "clase": "dialogo",
+  "en": "Hello MUSHROOM seller! We’re going\\ninto battle, and we want\\lyour strongest lures!\\pLast I heard, they make finding\\nshinies easier! Whatever that means.",
+  "es": "¡Hola, vendedor de SETAS!\\nVamos a combatir y queremos tus cebos\\lmás potentes.\\pMe han dicho que con ellos es más fácil\\nencontrar variocolores. Sea lo que\\lsea eso."
+ },
+ {
+  "id": "0x2EE184",
+  "clase": "dialogo",
+  "en": "Oh yeah? Well, last I heard you\\nonly carry around PURPLE COINS, and\\lyou refuse to carry around ANY COINS!",
+  "es": "¿Ah, sí? Pues tengo entendido que solo\\nllevas MONEDAS MORADAS, ¡y te niegas a\\lllevar NINGUNA MONEDA!"
+ },
+ {
+  "id": "0x2EE1EE",
+  "clase": "dialogo",
+  "en": "That’s not true! I have mountains of\\nCOINS! I can buy out this whole MART!",
+  "es": "¡Eso no es verdad! ¡Tengo montañas\\nde MONEDAS! ¡Puedo comprar toda\\lesta TIENDA!"
+ },
+ {
+  "id": "0x2EE239",
+  "clase": "dialogo",
+  "en": "Ok.\\nDo it.",
+  "es": "Vale. Hazlo."
+ },
+ {
+  "id": "0x2EE244",
+  "clase": "dialogo",
+  "en": "Do you take FEATHERs?",
+  "es": "¿Aceptáis PLUMAS?"
+ },
+ {
+  "id": "0x2EE25A",
+  "clase": "dialogo",
+  "en": "Get out of my MART.",
+  "es": "¡Fuera de mi TIENDA!"
+ },
+ {
+  "id": "0x2EE26E",
+  "clase": "dialogo",
+  "en": "Fine! We didn’t want the FEATHERs\\nanyway!",
+  "es": "¡Vale! ¡De todas formas no queríamos\\nlas PLUMAS!"
+ },
+ {
+  "id": "0x2EE298",
+  "clase": "dialogo",
+  "en": "I didn’t-\\nugh.",
+  "es": "Yo no… Uf."
+ },
+ {
+  "id": "0x2EE2A7",
+  "clase": "dialogo",
+  "en": "MARIO, can you take these off my hands?",
+  "es": "MARIO, ¿puedes quitarme estas cosas\\nde encima?"
+ },
+ {
+  "id": "0x2EE2CF",
+  "clase": "dialogo",
+  "en": "…and that’s how I got my MONKEY\\nfor the 43rd year in a row.",
+  "es": "…y así fue como conseguí mi MONO por\\ncuadragésimo tercer año seguido."
+ },
+ {
+  "id": "0x2EE30B",
+  "clase": "dialogo",
+  "en": "You see how that name is funny?\\nBecause, we’re monkeys, and the award\\lfor funniest KONG is also called\\la MONKEY-you know it’s an award because\\lit ends in a -y, like in monkey.\\lI came up with the award myself.",
+  "es": "¿Ves lo gracioso del nombre? Porque\\nsomos monos, y el premio al KONG más\\lgracioso también se llama MONO. Y sabes\\lque es un premio porque acaba en -O,\\lcomo en MONO. Me lo inventé yo mismo."
+ },
+ {
+  "id": "0x2EE3DC",
+  "clase": "dialogo",
+  "en": "DK, be a good son and finish our\\nshopping while I chat up MARIO.",
+  "es": "DK, sé buen hijo y termina las compras\\nmientras yo charlo con MARIO."
+ },
+ {
+  "id": "0x2EE41D",
+  "clase": "dialogo",
+  "en": "MARIOOOOOOO, it’s so great to see\\nyou! When was the last time you\\lcame to J-Apes for my comedy show?\\pI’m telling you, it’s more fun than\\na barrel of monkeys! BAHAHAHAH!\\pSometimes I wonder if it’s ever\\na mist-APE that I’m this good!\\pGet it cause-",
+  "es": "¡MARIOOOOO, qué alegría verte!\\n¿Cuándo fue la última vez que viniste a\\lJ-Apes a mi espectáculo de humor?\\p¡Te lo digo yo, es más divertido que\\nun barril de monos! ¡BUAJAJAJAJÁ!\\p¡A veces me pregunto si no será\\nuna equi-SIMIO-cación eso de que yo\\lsea tan bueno!\\p¿Lo pillas? Porque…"
+ },
+ {
+  "id": "0x2EE513",
+  "clase": "dialogo",
+  "en": "Oh, it looks like DK is done\\nshopping.",
+  "es": "Oh, parece que DK ya ha terminado\\nde comprar."
+ },
+ {
+  "id": "0x2EE53A",
+  "clase": "dialogo",
+  "en": "Someone left me these after my\\nlast show, and I frankly don’t\\lknow what to do with them.\\pI think you’ll figure out something\\nclever to do with them.",
+  "es": "Alguien me dejó estas después de\\nmi último espectáculo y, sinceramente,\\lno sé qué hacer con ellas.\\pSeguro que se te ocurre algo ingenioso\\nque hacer con ellas."
+ },
+ {
+  "id": "0x2EE5CF",
+  "clase": "dialogo",
+  "en": "Get it! Cause they’re\\nCLEVER FEATHERs! HA!\\lCome by J-Apes when you can!\\lI know you can’t get enough of me!",
+  "es": "¡Lo pillas! ¡Porque son PLUMAS INGENIO!\\n¡JA! Pásate por J-Apes cuando puedas.\\l¡Sé que no te cansas de mí!"
+ },
+ {
+  "id": "0x2EE63A",
+  "clase": "dialogo",
+  "en": "Thank the stars he’s gone.\\pOne more second and I’d be\\ncalling myself a fun-guy.",
+  "es": "Menos mal que se ha ido.\\pUn segundo más y me habría llamado a mí\\nmismo un champi-guay."
+ },
+ {
+  "id": "0x2EE68A",
+  "clase": "dialogo",
+  "en": "I’m so glad we took this vacation to\\nthe MUSHROOM KINGDOM! It’s so peaceful.",
+  "es": "¡Me alegro tanto de que hayamos venido\\nde vacaciones al REINO CHAMPIÑÓN!\\lEs muy tranquilo."
+ },
+ {
+  "id": "0x2EE6D7",
+  "clase": "dialogo",
+  "en": "Space is also very peaceful…\\nbut a different type of peaceful…",
+  "es": "El espacio también es muy tranquilo…\\npero de otra manera…"
+ },
+ {
+  "id": "0x2EE716",
+  "clase": "dialogo",
+  "en": "And that’s work! We promised there would\\nbe no work thoughts on this trip.",
+  "es": "¡Y eso es trabajo! Prometimos que en este\\nviaje no habría pensamientos de trabajo."
+ },
+ {
+  "id": "0x2EE761",
+  "clase": "dialogo",
+  "en": "Then maybe we can start with some\\nfun thoughts…\\pLet me buy something for you…",
+  "es": "Entonces quizá podamos empezar con\\nalgunos pensamientos divertidos…\\pDéjame que te compre algo…"
+ },
+ {
+  "id": "0x2EE7AF",
+  "clase": "dialogo",
+  "en": "Well I shouldn’t be surprised\\nto see the SUPER STAR himself\\lin TOAD TOWN.\\pI can’t really stay and chat,\\nme and ROSALINA have the whole day\\lplanned out and I want it to be SUPER!",
+  "es": "Pues no me extraña ver al mismísimo\\nSUPERESTRELLA en VILLA TOAD.\\pNo puedo quedarme a charlar, ESTELA y yo\\ntenemos el día entero planeado y quiero\\lque sea SÚPER."
+ },
+ {
+  "id": "0x2EE861",
+  "clase": "dialogo",
+  "en": "I have everything we should need\\nfor some BERRY picking…\\pOh, PAULINE, you have something\\nin your hair. Hold still…\\pFeathers…?",
+  "es": "Tengo todo lo necesario para\\nrecoger BAYAS…\\pAh, PAULINE, tienes algo en el pelo.\\nEstate quieta…\\p¿Plumas…?"
+ },
+ {
+  "id": "0x2EE8DF",
+  "clase": "dialogo",
+  "en": "Oh my stars, that’s so embarassing!\\nWhen you’re always on skyscrapers,\\lit’s bound to happen.",
+  "es": "¡Madre mía, qué vergüenza!\\nCuando te pasas la vida en rascacielos,\\les normal que pase."
+ },
+ {
+  "id": "0x2EE93C",
+  "clase": "dialogo",
+  "en": "I think we’re finally ready!\\nHope to see you around, MARIO!",
+  "es": "¡Creo que por fin estamos listas!\\n¡Espero verte por ahí, MARIO!"
+ },
+ {
+  "id": "0x2EE978",
+  "clase": "dialogo",
+  "en": "MARIO, could you take them for me?\\nThey’re starting to remind me of work!",
+  "es": "MARIO, ¿podrías quedártelas por mí? ¡Me\\nestán empezando a recordar al trabajo!"
+ },
+ {
+  "id": "0x2EE9C2",
+  "clase": "dialogo",
+  "en": "KAMEEEEEEEEEEEK\\nwhen can we get some BERRIES!",
+  "es": "¡KAMEEEEEEEEEEEK, ¿cuándo podemos ir a\\npor unas BAYAS?!"
+ },
+ {
+  "id": "0x2EE9F0",
+  "clase": "dialogo",
+  "en": "After I finish our royal\\nshopping, then we can buy some.",
+  "es": "Cuando termine nuestras compras reales,\\npodremos comprar algunas."
+ },
+ {
+  "id": "0x2EEA70",
+  "clase": "dialogo",
+  "en": "GAH! MARIO! You’re here too?!\\pLook, we’re not here to cause.\\nany trouble. Not that I need any\\lmore trouble with the PRINCE around.\\pIt’s already a lot to help my\\nhighness, so I cherish the times\\lthat I can just be a caretaker.\\pHere, something to not attract.\\nJUNIOR’s attention.",
+  "es": "¡GAH! ¡MARIO! ¿¡Tú también estás aquí!?\\pMira, no hemos venido a causar problemas.\\nNo es que necesite más líos con\\lel PRÍNCIPE cerca.\\pYa es bastante ayudar a mi alteza,\\nasí que valoro esos momentos en los que\\lsolo puedo ser cuidadora.\\pToma, algo para que no atraiga\\nla atención de JUNIOR."
+ },
+ {
+  "id": "0x2EEB86",
+  "clase": "dialogo",
+  "en": "My party is already trained\\nto the max, so I hope these\\lextra feathers can prove useful.\\pMy liege needs a tough rival\\nto stay in fighting shape.\\pAnd don’t think this moment of\\nvulnerability means anything!\\lWe are still sworn enemies!",
+  "es": "Mi equipo ya está entrenado al máximo,\\nasí que espero que estas plumas extra\\lresulten útiles.\\pMi señor necesita un rival duro para\\nmantenerse en forma.\\pY no creas que este momento de\\nvulnerabilidad significa nada.\\l¡Seguimos siendo enemigas juradas!"
+ },
+ {
+  "id": "0x2EEC70",
+  "clase": "dialogo",
+  "en": "Come on, my PRINCE. Let’s\\nbuy some BERRIES.",
+  "es": "Vamos, mi PRÍNCIPE. Vamos a comprar\\nunas BAYAS."
+ },
+ {
+  "id": "0x2EEC9C",
+  "clase": "dialogo",
+  "en": "Yay! BERRIES!",
+  "es": "¡Sí! ¡BAYAS!"
+ },
+ {
+  "id": "0x2EECAA",
+  "clase": "dialogo",
+  "en": "WAIT! MARIO?!\\pKAMEK! KAMEK! Let’s beat\\nup MARIO for PAPA!",
+  "es": "¡ESPERA! ¿¡MARIO!?\\pKAMEK, ¡KAMEK! ¡Vamos a darle una paliza\\na MARIO por PAPÁ!"
+ },
+ {
+  "id": "0x2EECE4",
+  "clase": "dialogo",
+  "en": "If we beat up MARIO, then\\nwe won’t have time for BERRIES.",
+  "es": "Si le damos una paliza a MARIO,\\nno tendremos tiempo para las BAYAS."
+ },
+ {
+  "id": "0x2EED1E",
+  "clase": "dialogo",
+  "en": "GRR! You win this time! I’ll\\nshow you how strong I am later!",
+  "es": "¡GRR! ¡Esta vez has ganado! ¡Ya\\nte enseñaré lo fuerte que soy más tarde!"
+ },
+ {
+  "id": "0x2EED5B",
+  "clase": "dialogo",
+  "en": "Oh! Oh! Can I terrorize the\\nTOADs like PAPA does?\\pMaybe they’ll give us stuff\\nfor free!",
+  "es": "¡Oh! ¡Oh! ¿Puedo aterrorizar a los TOADS\\ncomo hace PAPÁ?\\p¡A lo mejor nos dan cosas gratis!"
+ },
+ {
+  "id": "0x2EEDB3",
+  "clase": "dialogo",
+  "en": "We don’t need their free stuff\\nif we can pay for it just as well.\\pLet’s be friendly and calm, alright?",
+  "es": "No necesitamos sus cosas gratis si\\npodemos pagarlas igual de bien.\\pSeamos amables y tranquilos, ¿vale?"
+ },
+ {
+  "id": "0x2EEE1A",
+  "clase": "dialogo",
+  "en": "Oh, uh, alright then.\\nThen BERRIES?",
+  "es": "Oh, eh, vale, entonces. ¿Y las BAYAS?"
+ },
+ {
+  "id": "0x2EEE3E",
+  "clase": "dialogo",
+  "en": "Anything for you, my PRINCE.",
+  "es": "Lo que quieras, mi PRÍNCIPE."
+ },
+ {
+  "id": "0x2EEE5B",
+  "clase": "dialogo",
+  "en": "The game has begun.\\pAll you need is a FRANK’s\\npoint of view.",
+  "es": "La partida ha empezado.\\pLo único que necesitas es el punto de\\nvista de un FRANK."
+ },
+ {
+  "id": "0x2EEE98",
+  "clase": "dialogo",
+  "en": "WEIRD UNAVOIDABLE\\nFRANK PARTY\\pSet. 2 16 sepia 2 set",
+  "es": "EXTRAÑA FIESTA FRANK INEVITABLE\\pSet. 2 16 sepia 2 set"
+ },
+ {
+  "id": "0x2EEECC",
+  "clase": "dialogo",
+  "en": "Set. All your FRANKs are now FRANKs!",
+  "es": "¡Set! ¡Todos tus FRANKs son\\nahora FRANKs!"
+ },
+ {
+  "id": "0x2EEEF1",
+  "clase": "dialogo",
+  "en": "Unset. All your FRANKs are no longer\\nFRANKs!",
+  "es": "¡Unset! ¡Todos tus FRANKs han dejado de\\nser FRANKs!"
+ },
+ {
+  "id": "0x2EEF1E",
+  "clase": "dialogo",
+  "en": "Oh, MARIO! That’s someones secret code!\\pThat same person left a note for me\\nto read to you! Ahem…\\p“Remember that time you went through\\nthe C.A.P. CHALLENGE again?\\pYou got pretty stuck in a spot close\\nto me. Maybe TIPTRON knows something.”\\pThat’s all it says! Good luck!",
+  "es": "¡Oh, MARIO! ¡Es el código secreto\\nde alguien!\\pEsa misma persona me dejó una nota para\\nque te la leyera. ¡Ejem…!\\p“¿Recuerdas aquella vez que volviste a\\nhacer el DESAFÍO C.A.P.?\\pTe quedaste bastante atascado en\\nun sitio cerca de mí. Quizá PAQUIBOT\\lsepa algo.”\\p¡Eso es todo lo que dice! ¡Buena suerte!"
+ },
+ {
+  "id": "0x2EF02C",
+  "clase": "dialogo",
+  "en": "Oh, MARIO! That’s someones secret code!\\pThat same person left a note for me\\nto read to you! Ahem…\\p“17159 6/11”\\pI have no idea what that means,\\nbut good luck!",
+  "es": "¡Oh, MARIO! ¡Es el código secreto\\nde alguien!\\pEsa misma persona me dejó una nota para\\nque te la leyera. ¡Ejem…!\\p“17159 6/11”\\pNo tengo ni idea de lo que significa,\\n¡pero buena suerte!"
+ },
+ {
+  "id": "0x2EF0CA",
+  "clase": "dialogo",
+  "en": "Oh, MARIO! That’s someones secret code!\\pThat same person left a note for me\\nto read to you! Ahem…\\p“A helpful friend has your next clue.”\\pI wonder who that helpful friend is?\\nGood luck!",
+  "es": "¡Oh, MARIO! ¡Es el código secreto\\nde alguien!\\pEsa misma persona me dejó una nota para\\nque te la leyera. ¡Ejem…!\\p“Un amigo servicial tiene\\ntu siguiente pista.”\\p¿Me pregunto quién será ese amigo\\nservicial? ¡Buena suerte!"
+ },
+ {
+  "id": "0x2EF23C",
+  "clase": "dialogo",
+  "en": "You say I know a secret code?\\pHmm…let me check my bag…\\pOh! That’s right! I got a note\\nfrom-OH! I almost spoiled that!\\pThe note reads…\\p“Concept 3045 4600,\\n1900 4715, 945 4170”\\pCryptic! I’d love to help more\\nbut I have no clue what that means!\\pGood luck!",
+  "es": "¿Dices que yo conozco\\nun código secreto?\\pMmm… déjame mirar en mi MOCHILA…\\p¡Ah, es verdad! Me dieron una nota de…\\n¡OH! ¡Casi lo destripo!\\pLa nota dice…\\p“Concepto 3045 4600, 1900 4715,\\n945 4170”\\p¡Críptico! ¡Me encantaría ayudar más,\\npero no tengo ni idea de\\llo que significa!\\p¡Buena suerte!"
+ },
+ {
+  "id": "0x2EF339",
+  "clase": "dialogo",
+  "en": "Oh, MARIO! That’s someones secret code!\\pThat same person left a note for me\\nto read to you! Ahem…\\p“Someone unknowingly seeks idols in\\nanother dimension, but fortunately,\\lone parallel of the group exists.\\lShow them this parallel with the\\lfouth of the nest.”\\pGood luck!",
+  "es": "¡Oh, MARIO! ¡Es el código secreto\\nde alguien!\\pEsa misma persona me dejó una nota para\\nque te la leyera. ¡Ejem…!\\p“Alguien busca ídolos sin saberlo en\\notra dimensión, pero, por suerte, existe\\lun paralelo del grupo. Muéstrales ese\\lparalelo con el cuarto del nido.”\\p¡Buena suerte!"
+ },
+ {
+  "id": "0x2F077A",
+  "clase": "suelto",
+  "en": "PEACH",
+  "es": "PEACH"
+ },
+ {
+  "id": "0x2F0780",
+  "clase": "suelto",
+  "en": "TOADSWORTH",
+  "es": "MAESTRO KINOPIO"
+ },
+ {
+  "id": "0x2F078B",
+  "clase": "suelto",
+  "en": "DAISY",
+  "es": "DAISY"
+ },
+ {
+  "id": "0x2F07A2",
+  "clase": "suelto",
+  "en": "CRANKY",
+  "es": "CRANKY KONG"
+ },
+ {
+  "id": "0x2F07A9",
+  "clase": "suelto",
+  "en": "PAULINE",
+  "es": "PAULINE"
+ },
+ {
+  "id": "0x2F07B1",
+  "clase": "suelto",
+  "en": "ROSALINA",
+  "es": "ESTELA"
+ },
+ {
+  "id": "0x2F07BA",
+  "clase": "suelto",
+  "en": "KAMEK",
+  "es": "KAMEK"
+ },
+ {
+  "id": "0x2F07C0",
+  "clase": "suelto",
+  "en": "BOWSER JR.",
+  "es": "BOWSY"
+ },
+ {
+  "id": "0x2F1404",
+  "clase": "suelto",
+  "en": "very beautifully",
+  "es": "muy bellamente"
+ },
+ {
+  "id": "0x2F1425",
+  "clase": "dialogo",
+  "en": "You found {STR_VAR_2} {STR_VAR_1}!\\pDo you want to pick the\\n{STR_VAR_1}?",
+  "es": "¡Has encontrado\\n{STR_VAR_2} {STR_VAR_1}!\\p¿Quieres recoger {STR_VAR_1}?"
+ },
+ {
+  "id": "0x2F1467",
+  "clase": "dialogo",
+  "en": "{PLAYER} put away the {STR_VAR_1}\\nin the BAG’s BERRIES POCKET.\\pThe soil returned to its soft and\\nloamy state.",
+  "es": "{PLAYER} guardó {STR_VAR_1} en\\nel BOLSILLO de BAYAS de la MOCHILA.\\pEl suelo ha vuelto a quedar blando\\ny fértil."
+ },
+ {
+  "id": "0x2F14C6",
+  "clase": "dialogo",
+  "en": "The BAG’s BERRIES POCKET is full.\\pThe {STR_VAR_1} couldn’t be taken.",
+  "es": "El BOLSILLO de BAYAS de la MOCHILA\\nestá lleno.\\pNo se ha podido recoger {STR_VAR_1}."
+ },
+ {
+  "id": "0x2F4D66",
+  "clase": "tabla",
+  "en": "Trade CAPTURE with another player\\nusing a GBA Game Link cable.",
+  "es": "Intercambia CAPTURAS con otro\\njugador con cable GBA Game Link."
+ },
+ {
+  "id": "0x2F4E39",
+  "clase": "dialogo",
+  "en": "For a DOUBLE BATTLE, you must\\nhave at least two CAPTURE.",
+  "es": "Para un COMBATE DOBLE, debes tener\\nal menos dos CAPTURAS."
+ },
+ {
+  "id": "0x2F4E72",
+  "clase": "dialogo",
+  "en": "For trading, you must have at\\nleast two CAPTURE with you.",
+  "es": "Para intercambiar, debes llevar al menos\\ndos CAPTURAS contigo."
+ },
+ {
+  "id": "0x2F4EAC",
+  "clase": "dialogo",
+  "en": "A CAPTURE holding the {STR_VAR_1}\\nBERRY can’t be traded.",
+  "es": "Una CAPTURA que lleve la BAYA {STR_VAR_1}\\nno puede intercambiarse."
+ },
+ {
+  "id": "0x2F5434",
+  "clase": "dialogo",
+  "en": "You have at least one CAPTURE\\nthat can’t be taken.",
+  "es": "Tienes al menos una CAPTURA que no\\nse puede retirar."
+ },
+ {
+  "id": "0x2F55EA",
+  "clase": "tabla",
+  "en": "You may trade your CAPTURE here\\nwith another TRAINER.",
+  "es": "Aquí puedes cambiar tu CAPTURA\\ncon otro ENTRENADOR."
+ },
+ {
+  "id": "0x2F5789",
+  "clase": "dialogo",
+  "en": "To enter the UNION ROOM, you must\\nhave at least two CAPTURE.",
+  "es": "Para entrar en la SALA UNIÓN debes tener\\nal menos dos CAPTURAS."
+ },
+ {
+  "id": "0x2F57C6",
+  "clase": "dialogo",
+  "en": "No CAPTURE holding the {STR_VAR_1}\\nBERRY may enter the UNION ROOM.",
+  "es": "Ninguna CAPTURA que lleve la BAYA\\n{STR_VAR_1} puede entrar en\\lla SALA UNIÓN."
+ },
+ {
+  "id": "0x2F5800",
+  "clase": "dialogo",
+  "en": "This is the CAPTURE WIRELESS CLUB\\nUNION ROOM.\\pUnfortunately, your Wireless\\nAdapter is not connected properly.\\pPlease do come again.",
+  "es": "Esta es la SALA UNIÓN del CLUB\\nINALÁMBRICO CAPTURA.\\pPor desgracia, tu adaptador inalámbrico\\nno está bien conectado.\\pPor favor, vuelve otro día."
+ },
+ {
+  "id": "0x2F5916",
+  "clase": "dialogo",
+  "en": "“CAPTURE JUMP”\\pMake your CAPTURE skip the VINE WHIP\\nrope with the A Button.\\pOnly mini CAPTURE around 28 inches\\nor less may participate.\\pCAPTURE that only swim, burrow,\\nor fly are not good at jumping.\\pAs a result, those CAPTURE may not\\nparticipate.\\pGood things happen if everyone\\njumps in time.",
+  "es": "“SALTO CAPTURA”\\pHaz que tu CAPTURA salte la cuerda de\\nLÁTIGO CEPA con el botón A.\\pSolo pueden participar CAPTURAS\\npequeñas de unos 70 cm o menos.\\pLas CAPTURAS que solo nadan, excavan o\\nvuelan no son buenas saltando.\\pPor eso, esas CAPTURAS no\\npueden participar.\\pSucede algo bueno cuando todos saltan\\na tiempo."
+ },
+ {
+  "id": "0x2F5C24",
+  "clase": "dialogo",
+  "en": "Which CAPTURE would you like to\\nenter?",
+  "es": "¿Con qué CAPTURA quieres entrar?"
+ },
+ {
+  "id": "0x2F5CAB",
+  "clase": "dialogo",
+  "en": "It doesn’t look like you have any\\nCAPTURE that you can enter…\\pWould you like me to explain what\\nkinds of CAPTURE can enter?",
+  "es": "Parece que no tienes ninguna CAPTURA\\ncon la que puedas entrar…\\p¿Quieres que te explique qué tipos de\\nCAPTURA pueden entrar?"
+ },
+ {
+  "id": "0x2F5D27",
+  "clase": "dialogo",
+  "en": "“CAPTURE JUMP” is open to CAPTURE\\naround 28 inches or less.\\pWhat you can’t enter are those\\nCAPTURE that can’t jump.\\pYou know, like CAPTURE that only\\nswim, burrow, or fly.\\pThat’s all you need to know.",
+  "es": "“SALTO CAPTURA” está abierto a CAPTURAS\\nde unos 70 cm o menos.\\pLo que no puedes meter son esas\\nCAPTURAS que no pueden saltar.\\pYa sabes, como las CAPTURAS que solo\\nnadan, excavan o vuelan.\\pEso es todo lo que necesitas saber."
+ },
+ {
+  "id": "0x2F5E5E",
+  "clase": "dialogo",
+  "en": "Welcome to the CAPTURE WIRELESS\\nCLUB DIRECT CORNER.\\pYou may interact directly with\\nyour friends here.\\pWhich room would you like to\\nenter?",
+  "es": "Bienvenido al RINCÓN DIRECTO del CLUB\\nINALÁMBRICO CAPTURA.\\pAquí puedes interactuar directamente\\ncon tus amigos.\\p¿A qué sala quieres entrar?"
+ },
+ {
+  "id": "0x2F5EE8",
+  "clase": "dialogo",
+  "en": "Would you like to trade CAPTURE?",
+  "es": "¿Quieres intercambiar CAPTURAS?"
+ },
+ {
+  "id": "0x2F5F8D",
+  "clase": "dialogo",
+  "en": "There are three Battle Modes.\\pSINGLE BATTLE is for two TRAINERS\\nwith one or more CAPTURE each.\\pEach TRAINER can have one CAPTURE\\nin battle at a time.\\pDOUBLE BATTLE is for two TRAINERS\\nwith two or more CAPTURE each.\\pEach TRAINER will send out two\\nCAPTURE in battle at a time.\\pMULTI BATTLE is for four TRAINERS\\nwith one or more CAPTURE each.\\pEach TRAINER can have one CAPTURE\\nin battle at a time.",
+  "es": "Hay tres modos de combate.\\pEl COMBATE INDIVIDUAL es para dos\\nENTRENADORES con una o más CAPTURAS\\lcada uno.\\pCada ENTRENADOR puede tener\\nuna CAPTURA en combate a la vez.\\pEl COMBATE DOBLE es para dos\\nENTRENADORES con dos o más CAPTURAS\\lcada uno.\\pCada ENTRENADOR enviará dos CAPTURAS\\nen combate a la vez.\\pEl COMBATE MÚLTIPLE es para cuatro\\nENTRENADORES con una o más CAPTURAS\\lcada uno.\\pCada ENTRENADOR puede tener\\nuna CAPTURA en combate a la vez."
+ },
+ {
+  "id": "0x2F6258",
+  "clase": "dialogo",
+  "en": "Welcome to the CAPTURE WIRELESS\\nCLUB UNION ROOM.\\pYou may interact directly with\\nother TRAINERS here, some of\\lwhom you may not even know.\\pWould you like to enter the ROOM?",
+  "es": "Bienvenido a la SALA UNIÓN del CLUB\\nINALÁMBRICO CAPTURA.\\pAquí puedes interactuar directamente\\ncon otros ENTRENADORES, algunos de\\llos cuales quizá ni conozcas.\\p¿Quieres entrar en la SALA?"
+ },
+ {
+  "id": "0x2F6303",
+  "clase": "dialogo",
+  "en": "The TRAINERS in the UNION ROOM\\nwill be those players around you\\lwho have also entered the ROOM.\\pYou may do all sorts of things\\nhere, such as exchanging greetings.\\pYou may enter two CAPTURE up to\\nLv. 30 for a one-on-one battle.\\pYou may take part in a chat with\\ntwo to five people.\\pOr, you may register a CAPTURE for\\ntrade.\\pWould you like to enter the ROOM?",
+  "es": "Los ENTRENADORES de la SALA UNIÓN serán\\nlos jugadores que estén cerca de ti y\\lque también hayan entrado en la SALA.\\pAquí puedes hacer todo tipo de cosas,\\ncomo intercambiar saludos.\\pPuedes entrar con dos CAPTURAS de hasta\\nNv. 30 para un combate uno contra uno.\\pTambién puedes participar en un chat con\\nentre dos y cinco personas.\\pO bien, puedes registrar una CAPTURA\\npara intercambiarla.\\p¿Quieres entrar en la SALA?"
+ },
+ {
+  "id": "0x2F6495",
+  "clase": "dialogo",
+  "en": "Hello!\\nMy name is TEALA.\\pThis must be your first time\\nup here.\\pI’ll show you how the Wireless\\nCommunication System works.\\pFirst, I need to show you this\\nfloor of our CAPTURE CENTER.\\pRight this way, please.",
+  "es": "¡Hola! Me llamo TEALA.\\pDebe de ser tu primera vez aquí arriba.\\pTe mostraré cómo funciona el Sistema de\\nComunicación Inalámbrica.\\pPrimero, tengo que enseñarte esta planta\\nde nuestro CENTRO CAPTURA.\\pPor aquí, por favor."
+ },
+ {
+  "id": "0x2F6563",
+  "clase": "dialogo",
+  "en": "On the top floor, there are two\\nrooms.\\pFirst, the room on the left.\\nIt’s the UNION ROOM.\\pYou may link up with TRAINERS\\naround you who have also entered\\lthe UNION ROOM.\\pWith them, you may do things like\\nchat, battle, and trade.\\pSecond, the room on the right is\\nthe DIRECT CORNER.\\pYou may trade or battle CAPTURE\\nwith your friends in this room.\\pIf the Wireless Adapter isn’t\\nconnected, you may still link up\\lusing a GBA Game Link cable.\\pIf that is the case, you must go\\nto the DIRECT CORNER.\\pI hope you enjoy the Wireless \\nCommunication System.",
+  "es": "En la planta de arriba hay dos salas.\\pPrimero, la sala de la izquierda.\\nEs la SALA UNIÓN.\\pPuedes conectarte con ENTRENADORES\\ncercanos que también hayan entrado en\\lla SALA UNIÓN.\\pCon ellos puedes hacer cosas como\\ncharlar, combatir e intercambiar.\\pSegundo, la sala de la derecha es\\nel RINCÓN DIRECTO.\\pPuedes intercambiar o combatir con\\nCAPTURAS con tus amigos en esta sala.\\pSi el adaptador inalámbrico no está\\nconectado, aún puedes conectarte con\\lun cable GBA Game Link.\\pEn ese caso, debes ir al RINCÓN DIRECTO.\\pEspero que disfrutes del Sistema de\\nComunicación Inalámbrica."
+ },
+ {
+  "id": "0x2F6782",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}!\\pIt’s me, TEALA, the CAPTURE\\nCENTER 2F attendant.\\pIs there something you needed to\\nask me about linking?",
+  "es": "¡Hola, {PLAYER}!\\pSoy yo, TEALA, la encargada de la planta\\n2 del CENTRO CAPTURA.\\p¿Necesitas preguntarme algo sobre\\nlas conexiones?"
+ },
+ {
+  "id": "0x2F67F5",
+  "clase": "dialogo",
+  "en": "Let me explain how the CAPTURE\\nWIRELESS CLUB works.\\pOn this, the top floor, there are\\ntwo rooms.\\pFirst, the room on the left.\\nIt’s the UNION ROOM.\\pYou may link up with TRAINERS\\naround you who have also entered\\lthe UNION ROOM.\\pWith them, you may do things like\\nchat, battle, and trade.\\pSecond, the room on the right is\\nthe DIRECT CORNER.\\pYou may trade or battle CAPTURE\\nwith your friends in this room.\\pSometimes, you may not be able to\\nfind your friends in the UNION ROOM\\lor the DIRECT CORNER.\\pIn that case, please move closer\\nto your friends.\\pIf the Wireless Adapter isn’t\\nconnected, you may still link up\\lusing a GBA Game Link cable.\\pIf that is the case, you must go\\nto the DIRECT CORNER.\\pI hope you enjoy the Wireless \\nCommunication System.",
+  "es": "Déjame explicarte cómo funciona el CLUB\\nINALÁMBRICO CAPTURA.\\pEn esta planta, la de arriba,\\nhay dos salas.\\pPrimero, la sala de la izquierda.\\nEs la SALA UNIÓN.\\pPuedes conectarte con ENTRENADORES\\ncercanos que también hayan entrado en\\lla SALA UNIÓN.\\pCon ellos puedes hacer cosas como\\ncharlar, combatir e intercambiar.\\pSegundo, la sala de la derecha es\\nel RINCÓN DIRECTO.\\pPuedes intercambiar o combatir con\\ntus amigos en esta sala.\\pA veces puede que no encuentres a\\ntus amigos en la SALA UNIÓN ni en\\lel RINCÓN DIRECTO.\\pEn ese caso, acércate a tus amigos.\\pSi el adaptador inalámbrico no está\\nconectado, aún puedes conectarte con\\lun cable GBA Game Link.\\pSi es así, debes ir al RINCÓN DIRECTO.\\pEspero que disfrutes del Sistema de\\nComunicación Inalámbrica."
+ },
+ {
+  "id": "0x2F8660",
+  "clase": "dialogo",
+  "en": "MC: Entry No. {STR_VAR_2}!\\n{STR_VAR_1}’s {STR_VAR_3}!",
+  "es": "PRESENTADOR: ¡Entrada n.º {STR_VAR_2}!\\n¡{STR_VAR_3}, de {STR_VAR_1}!"
+ },
+ {
+  "id": "0x2F9748",
+  "clase": "dialogo",
+  "en": "Which CONTEST MODE would you like\\nto enter?",
+  "es": "¿A qué MODO CONCURSO quieres entrar?"
+ },
+ {
+  "id": "0x2F9774",
+  "clase": "dialogo",
+  "en": "MC: Hello! We’re just getting started\\nwith a 4-player linked POKéMON\\l{STR_VAR_2}!",
+  "es": "PRESENTADOR: ¡Hola! ¡Acabamos de\\nempezar un {STR_VAR_2} POKéMON con 4\\ljugadores conectados!"
+ },
+ {
+  "id": "0x2F97FA",
+  "clase": "dialogo",
+  "en": "MC: We’ve just seen the four POKéMON\\ncontestants.\\pNow it’s time for primary judging!",
+  "es": "PRESENTADOR: Acabamos de ver a\\nlos cuatro concursantes POKéMON.\\p¡Ahora llega la primera ronda\\nde valoración!"
+ },
+ {
+  "id": "0x2FA6A0",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s {STR_VAR_3}\\nchanged perceptions.",
+  "es": "La {STR_VAR_3} de {STR_VAR_1}\\ncambió las percepciones."
+ },
+ {
+  "id": "0x2FB562",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s {STR_VAR_3}\\nwent over great.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": "{STR_VAR_3} de\\n{STR_VAR_1} fue increíble.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}"
+ },
+ {
+  "id": "0x2FB587",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s {STR_VAR_3}\\ndidn’t go over well here…{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": "{STR_VAR_3} de\\n{STR_VAR_1} no caló aquí…{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}"
+ },
+ {
+  "id": "0x2FB5B5",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s {STR_VAR_3}\\ngot the crowd going.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": "¡{STR_VAR_3} de\\n{STR_VAR_1} hizo furor!{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}"
+ },
+ {
+  "id": "0x2FB662",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s\\n{STR_VAR_2} is ignored.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": "{STR_VAR_2} de\\n{STR_VAR_1} fue ignorado.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}"
+ },
+ {
+  "id": "0x2FB682",
+  "clase": "suelto",
+  "en": "shyness",
+  "es": "timidez"
+ },
+ {
+  "id": "0x2FB68A",
+  "clase": "suelto",
+  "en": "anxiety",
+  "es": "ansiedad"
+ },
+ {
+  "id": "0x2FB692",
+  "clase": "suelto",
+  "en": "laziness",
+  "es": "pereza"
+ },
+ {
+  "id": "0x2FB69B",
+  "clase": "suelto",
+  "en": "hesitancy",
+  "es": "indecisión"
+ },
+ {
+  "id": "0x2FB6A5",
+  "clase": "suelto",
+  "en": "fear",
+  "es": "miedo"
+ },
+ {
+  "id": "0x2FB6AA",
+  "clase": "tabla",
+  "en": "coolness",
+  "es": "El carisma"
+ },
+ {
+  "id": "0x2FB6B3",
+  "clase": "tabla",
+  "en": "beauty",
+  "es": "La belleza"
+ },
+ {
+  "id": "0x2FB6BA",
+  "clase": "tabla",
+  "en": "cuteness",
+  "es": "La dulzura"
+ },
+ {
+  "id": "0x2FB6C3",
+  "clase": "tabla",
+  "en": "smartness",
+  "es": "El ingenio"
+ },
+ {
+  "id": "0x2FB6CD",
+  "clase": "tabla",
+  "en": "toughness",
+  "es": "La dureza"
+ },
+ {
+  "id": "0x2FBBC3",
+  "clase": "tabla",
+  "en": "Nothing",
+  "es": "Nada"
+ },
+ {
+  "id": "0x2FBC00",
+  "clase": "tabla",
+  "en": "Male",
+  "es": "Más hombres."
+ },
+ {
+  "id": "0x2FBC05",
+  "clase": "tabla",
+  "en": "Female",
+  "es": "Más mujeres."
+ },
+ {
+  "id": "0x2FBC0C",
+  "clase": "tabla",
+  "en": "Neither",
+  "es": "Igual."
+ },
+ {
+  "id": "0x2FBC3B",
+  "clase": "tabla",
+  "en": "None",
+  "es": "Nada"
+ },
+ {
+  "id": "0x2FCB1C",
+  "clase": "dialogo",
+  "en": "The twosome won it all by defeating\\n{STR_VAR_1}’s {STR_VAR_2} thoroughly.\\lBravo, TRAINER!\\pKnocking off even {STR_VAR_1}…\\nIt defies belief! Simply astounding!\\pWe asked the TRAINER for impressions\\non the moment of glory.",
+  "es": "El dúo obtuvo una aplastante victoria\\ncontra el {STR_VAR_2} de {STR_VAR_1}.\\l¡Bravo, ENTRENADOR!\\pDerrotar incluso a {STR_VAR_1}…\\nDesafía toda lógica. ¡Es algo increíble!\\pPedimos al ENTRENADOR que nos contara\\nsus impresiones en este momento\\lde gloria."
+ },
+ {
+  "id": "0x2FCBDC",
+  "clase": "dialogo",
+  "en": "After a string of wins, the pair finally\\nsuccumbed to {STR_VAR_1}’s {STR_VAR_2},\\ltheir final hurdle.\\pNice try, TRAINER!\\pStill, you have to give credit.\\nYou don’t see many famous combinations\\llike {STR_VAR_1} and {STR_VAR_2}.\\pWe asked the TRAINER for impressions\\non battling the celebrity pair.",
+  "es": "Tras una serie de victorias,\\nla pareja sucumbió ante el {STR_VAR_2}\\lde {STR_VAR_1}, su último obstáculo.\\p¡Buen intento, ENTRENADOR!\\pAun así, hay que reconocerlo. No se ven\\nmuchas combinaciones famosas como\\l{STR_VAR_1} y {STR_VAR_2}.\\pPedimos al ENTRENADOR que nos contara\\nsus impresiones sobre el combate\\lcontra esta célebre pareja."
+ },
+ {
+  "id": "0x2FCEE7",
+  "clase": "tabla",
+  "en": "None",
+  "es": "Nada"
+ },
+ {
+  "id": "0x2FCEEC",
+  "clase": "tabla",
+  "en": "None",
+  "es": "Nada"
+ },
+ {
+  "id": "0x2FCEF1",
+  "clase": "tabla",
+  "en": "None",
+  "es": "Nada"
+ },
+ {
+  "id": "0x2FCEF6",
+  "clase": "tabla",
+  "en": "None",
+  "es": "Nada"
+ },
+ {
+  "id": "0x2FDA0F",
+  "clase": "dialogo",
+  "en": "And let’s see…\\nWhat was it about that {STR_VAR_2}\\lthat so attracted {STR_VAR_1}?\\p… … … … … … … …\\p“{STR_VAR_3}!”\\pWhoa! Such a spectacular declaration!\\pThe TRAINER’s love for the {STR_VAR_2}\\ncomes across loud and clear!",
+  "es": "Y vamos a ver… ¿Qué fue lo que\\ntanto atrajo a {STR_VAR_1} de\\lese {STR_VAR_2}?\\p… … … … … … …\\p“¡{STR_VAR_3}!”\\p¡Uau! ¡Qué declaración\\ntan espectacular!\\pEl cariño del ENTRENADOR por ese\\n{STR_VAR_2} se nota alto y claro."
+ },
+ {
+  "id": "0x2FEFD5",
+  "clase": "dialogo",
+  "en": "And now, it’s time for…\\nTHE NAME RATER SHOW.\\pI tell your POKéMON’s fortune from\\nthe nickname you’ve bestowed.\\pAdvice is what I have to give, and it is\\nhelpful advice that I offer.\\pToday, I shall do a reading of\\nthe nickname {STR_VAR_3} of {STR_VAR_1}’s\\lPOKéMON {STR_VAR_2}.\\pHmhm…\\pHmm…\\nThis nickname is…",
+  "es": "Y ahora… ¡LA HORA DEL INSPECTOR DE\\nLOS MOTES!\\pLeo la suerte de tu POKéMON a partir\\ndel mote que le has puesto.\\pDar consejos es lo mío, y son consejos\\nmuy útiles.\\pHoy voy a analizar el mote {STR_VAR_3} de\\n{STR_VAR_1}, el POKéMON {STR_VAR_2}.\\pMmm…\\pMmm… Este mote es…"
+ },
+ {
+  "id": "0x2FF881",
+  "clase": "dialogo",
+  "en": "I must say that {STR_VAR_1} is quite\\na good nickname.\\pI hope that the TRAINER will continue\\nto treat {STR_VAR_1} with love.\\pThat’s it for today’s show.\\nMay we meet again.",
+  "es": "Debo decir que {STR_VAR_1} es un mote\\nmuy bueno.\\pEspero que el ENTRENADOR siga tratando\\na {STR_VAR_1} con cariño.\\pEso es todo por hoy. Hasta\\nel próximo programa."
+ },
+ {
+  "id": "0x300182",
+  "clase": "dialogo",
+  "en": "BIG SIS: Bufufu…\\pBIG BRO: Hey!\\nYou just laughed, too!\\pBIG SIS: Huh?!\\pI didn’t laugh!\\nHonestly, I didn’t!\\pOh, poor {STR_VAR_1}.\\nWhat a shame!\\pBIG BRO: …",
+  "es": "PIBITA: Ji, ji…\\pPIBE: ¡Eh! ¡Tú también te has reído!\\pPIBITA: ¿¡Eh?!\\p¡Yo no me he reído! ¡De verdad que no!\\pAy, pobre {STR_VAR_1}. ¡Qué vergüenza!\\pPIBE: …"
+ },
+ {
+  "id": "0x30039D",
+  "clase": "dialogo",
+  "en": "BIG SIS: {STR_VAR_1} gave the nickname\\n{STR_VAR_3} to the {STR_VAR_2}!\\pIt sounds like {STR_VAR_3} is getting\\ngood, loving care!",
+  "es": "PIBITA: ¡{STR_VAR_1} le puso el mote\\n{STR_VAR_3} a su {STR_VAR_2}!\\p¡Parece que {STR_VAR_3} recibe cuidados\\nexcelentes, llenos de cariño!"
+ },
+ {
+  "id": "0x3003F9",
+  "clase": "dialogo",
+  "en": "BIG BRO: The TRAINER had to throw this\\nmany POKé BALLS to catch it: {STR_VAR_3}!\\pIt finally took a single {STR_VAR_2}\\nto catch it!",
+  "es": "PIBE: ¡El ENTRENADOR tuvo que lanzar\\ntantas POKé BALLS para atraparlo:\\l{STR_VAR_3}!\\p¡Y al final bastó con un solo {STR_VAR_2}\\npara atraparlo!"
+ },
+ {
+  "id": "0x30060D",
+  "clase": "dialogo",
+  "en": "BIG BRO: Then to give the nickname\\n{STR_VAR_3} to that {STR_VAR_2}…\\pYou really get a good idea about\\n{STR_VAR_1}’s TRAINER sense.\\pBIG SIS: I second that notion!",
+  "es": "PIBE: Y el hecho de ponerle el mote\\n{STR_VAR_3} a ese {STR_VAR_2}…\\pTe da una buena idea del tipo de\\nENTRENADOR que es {STR_VAR_1}.\\pPIBITA: ¡No podría estar más de acuerdo!"
+ },
+ {
+  "id": "0x300ACC",
+  "clase": "dialogo",
+  "en": "INTERVIEWER: The TRAINER bought\\n{STR_VAR_3} {STR_VAR_2}S? That’s a haul!\\pIf I may say so, {STR_VAR_1} must have\\nbeen stocking up for a long journey\\lto far-off places.\\pFor traveling, {STR_VAR_2}S are so\\nimportant!",
+  "es": "ENTREVISTADOR: ¡El ENTRENADOR ha\\ncomprado {STR_VAR_3} {STR_VAR_2}S!\\l¡Menuda compra!\\pSi me permite decirlo, {STR_VAR_1} debe de\\nestar preparándose para un largo viaje\\la lugares lejanos.\\p¡Para viajar, las {STR_VAR_2}S son\\nmuy importantes!"
+ },
+ {
+  "id": "0x300B7D",
+  "clase": "dialogo",
+  "en": "INTERVIEWER: Speaking of the item\\n{STR_VAR_2}, I just bought {STR_VAR_3} of\\lthem recently.\\pAfter all, {STR_VAR_2}’s a great item!",
+  "es": "ENTREVISTADOR: Hablando del objeto\\n{STR_VAR_2}, hace poco compré\\l{STR_VAR_3} de ellos.\\p¡Después de todo, {STR_VAR_2} es\\nun gran objeto!"
+ },
+ {
+  "id": "0x300DBD",
+  "clase": "tabla",
+  "en": "CLERK: And, the TRAINER also bought\\n{STR_VAR_3} of the item {STR_VAR_2}.",
+  "es": "ENCARGADO: El ENTRENADOR también compró\\n{STR_VAR_3} de {STR_VAR_2}."
+ },
+ {
+  "id": "0x300F19",
+  "clase": "dialogo",
+  "en": "Let’s interview the clerk to get the\\nlowdown.\\pHi, how’s your business?\\pCLERK: Oh, we’re doing unbelievable\\nbusiness. It’s almost overwhelming.\\pRecently, a TRAINER named {STR_VAR_1}\\nbought the item {STR_VAR_2} in bulk.\\pThe TRAINER almost cleared out our\\nentire stock of {STR_VAR_2}S.\\pI never dreamt that any customer\\nwould ever need so many {STR_VAR_2}S.\\lIt’s just unheard of!\\pINTERVIEWER: So that would be like 100\\nor 200 sold?\\pCLERK: Oh, no, much more than that!\\pINTERVIEWER: Oh, my goodness!\\n{STR_VAR_1} must be a special shopper!\\pCLERK: {STR_VAR_1} is a VIP customer,\\nno doubt about it.",
+  "es": "Entrevistemos al encargado para\\nenterarnos de todo.\\pENTREVISTADOR: Hola, ¿qué tal va\\nel negocio?\\pENCARGADO: Pues de maravilla,\\nes casi abrumador.\\pHace poco, un ENTRENADOR llamado\\n{STR_VAR_1} compró {STR_VAR_2} en\\lgrandes cantidades.\\pCasi nos ha vaciado todas\\nlas existencias de {STR_VAR_2}.\\pNunca pensé que algún cliente necesitara\\ntantas {STR_VAR_2}.\\pENTREVISTADOR: ¿Así que ha vendido como\\n100 ó 200?\\pENCARGADO: ¡Oh, no, mucho más!\\pENTREVISTADOR: ¡Madre mía! ¡{STR_VAR_1}\\ndebe de ser un comprador especial!\\pENCARGADO: {STR_VAR_1} es un cliente VIP,\\nno cabe duda."
+ },
+ {
+  "id": "0x301C7F",
+  "clase": "dialogo",
+  "en": "MC: …Uh… So, there you have it,\\nall you trendy, hep cats out there!\\p{STR_VAR_1} {STR_VAR_2}…uh…\\nDidn’t get hip or happening in DEWFORD!\\pMy time is up. Catch you on the fly!\\pOld man: {STR_VAR_1} {STR_VAR_2}!",
+  "es": "PRESENTADOR: Eh… ¡Bueno, ahí lo tenéis,\\ntodos vosotros, amigos de lo más!\\p{STR_VAR_1} {STR_VAR_2}… Esto…\\n¡No acabó de cuajar en AZULIZA!\\pNo hay tiempo para más. ¡Nos vemos!\\pAnciano: ¡{STR_VAR_1} {STR_VAR_2}!"
+ },
+ {
+  "id": "0x301DEC",
+  "clase": "dialogo",
+  "en": "Wow, we’d better check this letter\\nout! Let me read it to you.\\p…Dear INVESTIGATORS,\\nI hope you are well.\\pI recently saw {STR_VAR_2} somewhere\\naround {STR_VAR_3}.\\pThe TRAINER found the item\\n{STR_VAR_1}. It made me envious.\\p…Well, good going, {STR_VAR_2}!\\pViewers, let that motivate you to\\nfire up your ITEMFINDERS and search!\\pI’ll be waiting for exciting news\\nfrom all of you!",
+  "es": "¡Vaya! Será mejor que leamos esta carta.\\nTe la leo.\\p…Queridos INVESTIGADORES: Espero que\\nestéis bien.\\pHace poco vi a {STR_VAR_2} por algún\\nlugar cerca de {STR_VAR_3}.\\pEl ENTRENADOR encontró el objeto\\n{STR_VAR_1}. Me dio mucha envidia.\\p…¡Bien hecho, {STR_VAR_2}!\\pEspectadores, ¡que esto os anime a\\nencender vuestros BUSCAOBJETOS y\\lsalir a buscar!\\p¡Espero noticias vuestras\\ncon impaciencia!"
+ },
+ {
+  "id": "0x302550",
+  "clase": "dialogo",
+  "en": "In that instant, {STR_VAR_2}\\nechoed with {STR_VAR_1}’s roars of\\ltriumphant joy.\\pI must say I’m a little envious of\\n{STR_VAR_1}. I’d love to roar, too.\\p…That ends the live feed from\\nthe happy scene!",
+  "es": "Al instante, los gritos de alegría de\\n{STR_VAR_1} se podían oír hasta en\\lel último rincón de {STR_VAR_2}.\\pReconozco que hasta yo siento envidia\\nde {STR_VAR_1}. ¿A quién no le gustaría\\lgritar así?\\p¡Y con la alegre noticia de este día\\nnos despedimos hasta otra ocasión!"
+ },
+ {
+  "id": "0x3027F7",
+  "clase": "dialogo",
+  "en": "However, {STR_VAR_1} seemed to run\\nout of POKé BALLS.\\pThe TRAINER had to break off\\nthe battle with the rare {STR_VAR_2}.\\pIn that instant, {STR_VAR_3}\\nechoed with {STR_VAR_1}’s shrieks of\\lfrustration…",
+  "es": "Sin embargo, parece que {STR_VAR_1}\\nse quedó sin POKé BALLS.\\pEl ENTRENADOR no tuvo más remedio\\nentonces que abandonar el combate\\lcontra el {STR_VAR_2} raro.\\pAl instante, los lamentos de {STR_VAR_1}\\nse podían oír hasta en el último rincón\\lde {STR_VAR_3}…"
+ },
+ {
+  "id": "0x3036B1",
+  "clase": "dialogo",
+  "en": "All together now!\\nTRAINER FAN CLUB!\\pMC: How’s everyone groovin’?\\nToday, we’ve rounded up the fans of\\lthe hyper-popular TRAINER {STR_VAR_1}!\\pFANS: Wrooooooaaaaah!\\pFANS: {STR_VAR_1}!\\pMC: Everyone!\\nHow do you like {STR_VAR_1}?!\\pFANS: We love {STR_VAR_1}!\\pMC: What do you love about\\n{STR_VAR_1}?!",
+  "es": "¡Todos a una! ¡EL CLUB DE FANS\\nDE ENTRENADORES!\\pPRESENTADOR: ¿Qué tal, gente?\\n¿Con ganas de marcha? ¡Hoy hemos\\lreunido a los fans del ENTRENADOR\\lhiperpopular {STR_VAR_1}!\\pFANS: ¡Uaaaaaaaaaah!\\pFANS: ¡{STR_VAR_1}!\\pPRESENTADOR: ¡Todos! ¡¿Qué\\nos parece {STR_VAR_1}?!\\pFANS: ¡Nos encanta {STR_VAR_1}!\\pPRESENTADOR: ¡¿Y qué es lo que más\\nos gusta de {STR_VAR_1}?!"
+ },
+ {
+  "id": "0x30399A",
+  "clase": "dialogo",
+  "en": "MC: As you’ve just seen, {STR_VAR_1}\\nis hot! Like, too hot to touch, yow!\\pAmong {STR_VAR_1}’s FANS\\nthere’s a special slogan!\\pMC: When I say {STR_VAR_1},\\nyou say…\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pMC: That’s right, when someone says,\\n“{STR_VAR_1}”…\\pCome back with, “{STR_VAR_2}\\n{STR_VAR_3}!”\\pThat has such a unique ring to it!\\nI can see why people become FANS\\lof {STR_VAR_1}!\\pOkay, you, in front of the TV, join us!\\nAll together now!\\pMC: When I say {STR_VAR_1},\\nyou say…\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pMC: Thanks for joining us, all you\\nwild FANS of {STR_VAR_1}!\\lThat’s the show! See you again!\\pMC: When I say {STR_VAR_1},\\nyou say…\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!",
+  "es": "PRESENTADOR: Como acabáis de ver,\\n¡{STR_VAR_1} está que arde!\\l¡Tan caliente que no se puede ni tocar!\\pEntre los FANS de {STR_VAR_1} hay\\nun grito muy especial.\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pPRESENTADOR: Así es, cuando alguien\\ndiga “{STR_VAR_1}”…\\pRespondedle:\\n“¡{STR_VAR_2} {STR_VAR_3}!”\\p¡Suena de una forma muy especial!\\n¡Ahora entiendo por qué la gente\\lse hace FAN de {STR_VAR_1}!\\p¡Y ahora vosotros, desde casa, uníos!\\n¡Todos a una!\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pPRESENTADOR: ¡Gracias por acompañarnos,\\ntodos los FANS de {STR_VAR_1}!\\lEso es todo. ¡Hasta la próxima!\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!"
+ },
+ {
+  "id": "0x303BDA",
+  "clase": "dialogo",
+  "en": "SPOT THE CUTIES!\\nPOKéMON IN RIBBONS!\\pHello, my sweet viewers!\\pI just know you’ll agree, but a POKéMON\\nwearing RIBBONS is simply divine!\\pToday, I want to share with you\\na lovely POKéMON I spotted while\\lout on a stroll in town.\\pToday’s featured pretty POKéMON\\nis {STR_VAR_1}’s {STR_VAR_2}.",
+  "es": "¡BUSCAMOS MONADAS! ¡POKéMON\\nCON CINTAS!\\p¡Hola, mis queridos espectadores!\\p¡Seguro que estaréis de acuerdo,\\npero un POKéMON con CINTAS es\\lsencillamente divino!\\pHoy quiero compartir con vosotros\\nun POKéMON precioso que vi mientras\\lpaseaba por la ciudad.\\pEl POKéMON precioso de hoy es\\nel {STR_VAR_2} de {STR_VAR_1}."
+ },
+ {
+  "id": "0x304F0B",
+  "clase": "dialogo",
+  "en": "In one day, {STR_VAR_1} spun the SLOTS\\nat the GAME CORNER {STR_VAR_2} times.\\pWhile playing, {STR_VAR_1} was heard\\nmurmuring, “For me, the reels don’t\\leven move…”\\lIsn’t that interesting?",
+  "es": "¿Cuántas veces jugó {STR_VAR_1} a\\nlas TRAGAPERRAS del CASINO en un solo\\ldía? ¡{STR_VAR_2}!\\pMientras jugaba, se oyó murmurar a\\n{STR_VAR_1}: “Para mí, que los rodillos\\lno se mueven…” ¿Verdad que\\les interesante?"
+ },
+ {
+  "id": "0x3051A0",
+  "clase": "dialogo",
+  "en": "In just one day, {STR_VAR_1} planted\\n{STR_VAR_2} BERRIES!\\pAs a result, {STR_VAR_1}’s clothes\\nbecame filthy with dirt.\\pWhere the TRAINER planted, countless\\nflowers have burst into bloom.\\pThe flowers are said to soothe\\nthe emotions of people.",
+  "es": "¡En un solo día, {STR_VAR_1} plantó\\n{STR_VAR_2} BAYAS!\\pLógicamente, la ropa de {STR_VAR_1}\\nse manchó de tierra.\\pPero ahora, donde plantó las BAYAS,\\nhan crecido cientos de flores.\\pDicen que mirar esas flores tranquiliza a\\nla gente."
+ },
+ {
+  "id": "0x305276",
+  "clase": "dialogo",
+  "en": "In just one day, {STR_VAR_1} picked\\n{STR_VAR_2} BERRIES!\\p{STR_VAR_1}’s BAG became so filled\\nwith BERRIES, the TRAINER had trouble\\lwalking afterward!",
+  "es": "¡En un solo día, {STR_VAR_1} recogió\\n{STR_VAR_2} BAYAS!\\pDicen que metió tantas BAYAS en\\nla MOCHILA que {STR_VAR_1} apenas\\lpodía caminar después."
+ },
+ {
+  "id": "0x305D14",
+  "clase": "dialogo",
+  "en": "The visitor is chatting with\\n{STR_VAR_1}!\\pIt looks like they’re going to\\nhave a battle!\\pAnd…\\pIt’s {STR_VAR_1}!\\nThe visitor has lost!\\pThe visitor looks dejected!",
+  "es": "¡Se ha puesto a hablar con {STR_VAR_1}!\\p¡Creo que van a combatir!\\pY…\\p¡Es {STR_VAR_1}! ¡El visitante\\nha perdido!\\p¡El visitante tiene cara de decepción!"
+ },
+ {
+  "id": "0x30677A",
+  "clase": "dialogo",
+  "en": "GUIDE: Everyone seems to be going\\nhard at it.\\p{STR_VAR_1} is doing especially well.\\pWhy, before, {STR_VAR_1} caught\\n{STR_VAR_2} POKéMON.",
+  "es": "GUÍA: Pues parece que todos se lo están\\ntomando muy en serio.\\p{STR_VAR_1} lo está haciendo\\nespecialmente bien.\\p¡Con decirte que antes {STR_VAR_1}\\natrapó {STR_VAR_2} POKéMON!"
+ },
+ {
+  "id": "0x307367",
+  "clase": "dialogo",
+  "en": "MC: Well, there you have it. This place\\nis full of the {STR_VAR_1}’s fans!\\pI should also mention that another\\nPOKéMON, {STR_VAR_2}’s {STR_VAR_3}, \\lcaught my eye.\\p{STR_VAR_2}’s {STR_VAR_3}…",
+  "es": "PRESENTADOR: ¡Como veis, este lugar está\\nlleno de fans de {STR_VAR_1}!\\pTambién debo mencionar que hay otro\\nPOKéMON que me ha llamado la atención:\\lel {STR_VAR_3} de {STR_VAR_2}.\\p{STR_VAR_3}, de {STR_VAR_2}…"
+ },
+ {
+  "id": "0x307777",
+  "clase": "dialogo",
+  "en": "Á’s {STR_VAR_2}\\nby only a small margin.\\pIt must be heartbreaking to come\\nso close to victory only to fail.\\pI wouldn’t be surprised if {STR_VAR_3}\\nwere weeping over this outcome.",
+  "es": "Á, el {STR_VAR_2} ha perdido por\\nmuy poco.\\pDebe de ser desolador llegar tan cerca de\\nla victoria para fracasar.\\pNo me sorprendería que {STR_VAR_3}\\nestuviera llorando por este resultado."
+ },
+ {
+  "id": "0x307B01",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s {STR_VAR_2} had a weak\\nshowing that really hurt.",
+  "es": "El {STR_VAR_2} de {STR_VAR_1} tuvo\\nuna actuación floja que dolió de verdad."
+ },
+ {
+  "id": "0x3090D7",
+  "clase": "dialogo",
+  "en": "MC: Excuse me!\\nThanks for joining us on live TV!\\pMay I congratulate you on your win?\\pWhat was the key factor in today’s\\nstunning victory?\\pBEAUTY: We gave it our best effort\\ntoday, my {STR_VAR_2} and I!\\pBut I’m sure we wouldn’t have made it\\nif it weren’t for all the help we\\lreceived leading up to the CONTEST!\\pMC: Do you have a special someone\\nwith whom you’d like to share your joy?\\lLet’s hear it live!\\pBEAUTY: Hey, out there!\\p{STR_VAR_3}! Are you watching?\\nWe did it!\\lThank you!",
+  "es": "PRESENTADOR: ¡Disculpa y gracias por\\nestar con nosotros en directo!\\p¡Permítenos felicitarte por\\ntu victoria!\\pDinos, ¿cuál ha sido el factor\\ndeterminante de este gran triunfo?\\pBELLA: ¡Mi {STR_VAR_2} y yo\\nnos esforzamos al máximo!\\pPero sé que no lo habríamos logrado si\\ntanta gente no nos hubiera ayudado a\\lprepararnos para el CONCURSO.\\pPRESENTADOR: ¿Hay alguien especial\\ncon quien quieres compartir estos\\lmomentos? ¡Cuéntanos!\\pBELLA: ¡Claro que sí!\\p¡{STR_VAR_3}! ¿Estás viendo la tele?\\n¡Lo hemos logrado! ¡Muchísimas gracias!"
+ },
+ {
+  "id": "0x3092A6",
+  "clase": "dialogo",
+  "en": "MC: Excuse me!\\nThanks for joining us on live TV!\\pYou must be disappointed by that turn\\nof events. Do you have any comments?\\pBEAUTY: It’s heartbreaking…\\nMy {STR_VAR_2} and I, we did our best…\\pBut I feel like I’ve let down everyone\\nwho has supported us through this.\\pMC: I hate to say it, but the POKéMON’s\\ncoloration is a little wanting.\\pBEAUTY: {STR_VAR_3}, I’m so sorry…\\nI’ll do better next time, I swear…\\l…Sniff… Waaaaah!\\pSpectators: See that?\\nThe poor girl!\\pMC: Uh… Uh-oh…\\pUh… That’s all the time we have today!\\nThanks for tuning in!",
+  "es": "PRESENTADOR: ¡Disculpa y gracias por\\nestar con nosotros en directo!\\pEl resultado debe de haberte\\ndesilusionado. ¿Algún comentario?\\pBELLA: Es desolador… {STR_VAR_2} y yo\\nnos esforzamos mucho.\\pPero siento que hemos decepcionado\\na todos aquellos que nos han apoyado\\lpara llegar hasta aquí.\\pPRESENTADOR: Sin ánimo de ofender,\\nel colorido de este POKéMON es\\lalgo pobretón.\\pBELLA: {STR_VAR_3}, cuánto lo siento…\\nLa próxima vez lo haré mejor, de verdad.\\lSnif, snif… ¡Buaaaa!\\pEspectadores: ¿Lo habéis visto?\\n¡Pobre chica!\\pPRESENTADOR: Vaya… Ejem…\\p¡Bueno, esto ha sido todo por hoy!\\n¡Gracias por conectar con nosotros!"
+ },
+ {
+  "id": "0x3094AD",
+  "clase": "dialogo",
+  "en": "MC: Excuse me!\\nThanks for joining us on live TV!\\pHow did your CONTEST appearance go?\\pBEAUTY: Nothing went right…\\nFor some reason, my {STR_VAR_2}\\lcouldn’t attract any popularity.\\pMC: I hate to say it, but the POKéMON’s\\ncoloration is a little wanting.\\pBEAUTY: … … … … … …\\n…Sniff… Waaaaah!\\pSpectators: See that?\\nThe poor girl!\\pMC: Uh… Uh-oh…\\pUh… That’s all the time we have today!\\nThanks for tuning in!",
+  "es": "PRESENTADOR: ¡Disculpa y gracias por\\nestar con nosotros en directo!\\p¿Qué tal ha ido tu participación en\\neste CONCURSO?\\pBELLA: Fatal del verbo fatal…\\nMi {STR_VAR_2} no logró meterse\\lal público en el bolsillo, no sé por qué.\\pPRESENTADOR: Sin ánimo de ofender,\\nel colorido de este POKéMON parece\\lalgo desvaído.\\pBELLA: Snif, snif… ¡Buaaaa!\\pEspectadores: ¿Lo habéis visto?\\n¡Pobre chica!\\pPRESENTADOR: Vaya… Ejem…\\p¡Bueno, esto ha sido todo por hoy!\\n¡Gracias por conectar con nosotros!"
+ },
+ {
+  "id": "0x30A621",
+  "clase": "dialogo",
+  "en": "arrived!\\pCould you be lucky at the SLOTS\\nand ROULETTE?\\pTime is limited and has almost run out.\\nThe location is MAUVILLE CITY.\\pThat’s the news on POKéMON NEWS.",
+  "es": "¡Ha llegado!\\p¿Tendrás suerte en las TRAGAPERRAS y en\\nla RULETA?\\pEl tiempo es limitado y casi se ha\\nacabado. El lugar es CIUDAD MALVALONA.\\pEsas han sido las noticias de\\nPOKéMON NEWS."
+ },
+ {
+  "id": "0x30B1CB",
+  "clase": "dialogo",
+  "en": "You’ve got all the {STR_VAR_2}S that can\\nbe stored. You’ve no room for this.",
+  "es": "¡Ya tienes todas las {STR_VAR_2}S que\\ncaben! No te queda sitio para más."
+ },
+ {
+  "id": "0x30B7A1",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER saved the game\\n{STR_VAR_1} times!\\pA more cautious TRAINER than\\n{STR_VAR_3} one will never find!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORguardó la partida…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie que\\ntuviera tanto cuidado como {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30B849",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER started new trends\\n{STR_VAR_1} times!\\p{STR_VAR_3} is setting trends for all\\nthe HOENN region!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORcreó modas… ¿Sabes\\ncuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie más a\\nla última que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30B8F3",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER planted BERRIES\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a legendary lover of\\nBERRIES!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORplantó BAYAS…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie más\\namante de las BAYAS que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30B989",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER swapped BIKES\\n{STR_VAR_1} times!\\p{STR_VAR_3} must love BIKES deeply\\nand passionately!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORcambió de BICI…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie más\\namante de las BICIS que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30BA28",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER got interviewed\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be a TRAINER who’s\\nattracting much attention!",
+  "es": "Érase una vez {STR_VAR_3}.\\pA este ENTRENADOR le entrevistaron…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie que\\nllamara más la atención que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30BAC4",
+  "clase": "suelto",
+  "en": "Battled",
+  "es": "Combatiste…"
+ },
+ {
+  "id": "0x30BACC",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER battled {STR_VAR_1} times!\\p{STR_VAR_3} must be a TRAINER who can\\nnever refuse a chance to battle!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORcombatió… ¿Sabes\\ncuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie que\\naceptara más combates que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30BB7B",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER caught\\n{STR_VAR_1} POKéMON!\\p{STR_VAR_3} is a legendary catcher of\\nwild POKéMON!",
+  "es": "Érase una vez {STR_VAR_3}.\\p¡Este ENTRENADORatrapó\\n{STR_VAR_1} POKéMON!\\p¡En HOENN nunca se supo de nadie\\nque cazara tantos POKéMON salvajes\\lcomo {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30BC1A",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER caught\\n{STR_VAR_1} POKéMON while fishing!\\p{STR_VAR_3} is a legendary fishing\\nexpert!",
+  "es": "Érase una vez {STR_VAR_3}.\\p¡Este ENTRENADORatrapó {STR_VAR_1}\\nPOKéMON pescando!\\p¡En HOENN nunca se supo de nadie que\\nmanejara mejor la CAÑA que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30BCB5",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER hatched {STR_VAR_1} POKéMON\\nfrom EGGS!\\p{STR_VAR_3} is a legendary warmer\\nof EGGS!",
+  "es": "Érase una vez {STR_VAR_3}.\\p¡Este ENTRENADORhizo eclosionar\\n{STR_VAR_1} POKéMON de HUEVO!\\p¡En HOENN nunca se supo de nadie que\\nincubara HUEVOS mejor que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30BD4C",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER made {STR_VAR_1} POKéMON\\nevolve!\\p{STR_VAR_3} is the ultimate evolver\\nof POKéMON!",
+  "es": "Érase una vez {STR_VAR_3}.\\p¡Este ENTRENADORlogró que {STR_VAR_1}\\nPOKéMON evolucionaran!\\p¡En HOENN nunca se supo de nadie que\\nsupiera más de evolución que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30BDF5",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER healed POKéMON\\n{STR_VAR_1} times at POKéMON CENTERS!\\pThere could be no greater lover of\\nPOKéMON CENTERS than {STR_VAR_3}!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORcuró POKéMON en\\nlos CENTROS POKéMON… ¿Sabes cuántas\\lveces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie más\\namante de estos sitios que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30BEBC",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER healed POKéMON\\n{STR_VAR_1} times at home!\\pThere could be no more of a homebody\\nthan {STR_VAR_3}!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORcuró POKéMON en\\nsu casa… ¿Sabes cuántas veces?\\l¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie más\\namante de su hogar que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30BF70",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER went into the SAFARI ZONE\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a TRAINER whose wild side\\nmust come out in the SAFARI ZONE!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORfue a la ZONA SAFARI…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie con\\nun lado más salvaje que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C029",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER used CUT\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a TRAINER who just must\\nlove to CUT!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORusó CORTE… ¿Sabes\\ncuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie más\\n“cortante” que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C0C2",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER used ROCK SMASH\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be a TRAINER who\\ncan’t leave a stone unsmashed!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORusó GOLPE ROCA…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie más\\ntritura-rocas que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C175",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER moved the SECRET BASE\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a TRAINER who loves\\nto move houses often!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORcambió de BASE SECRETA…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie que\\nse mudara más que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C21D",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER used SPLASH\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a TRAINER who must love\\nSPLASHING around!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORusó SALPICADURA…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie que\\nsalpicara más que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C2C7",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER had to rely on STRUGGLE\\n{STR_VAR_1} times!\\p{STR_VAR_3} is a tenacious TRAINER\\nwho never gives in to adversity!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORusó COMBATE…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie más\\nperseverante que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C383",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER won the jackpot on\\nthe SLOTS {STR_VAR_1} times.\\p{STR_VAR_3} is a TRAINER who was lucky\\non the SLOTS!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORganó el premio gordo\\nen las TRAGAPERRAS… ¿Sabes cuántas\\lveces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie con más\\nsuerte en el juego que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C43D",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER won in ROULETTE\\n{STR_VAR_1} times in a row.\\p{STR_VAR_3} was lucky when the ball\\nbounced in ROULETTE!",
+  "es": "Érase una vez {STR_VAR_3}.\\p¡Este ENTRENADORganó en la RULETA\\n{STR_VAR_1} veces seguidas!\\p¡En HOENN nunca se supo de nadie con más\\nmano en el juego que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C4FF",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER took the BATTLE TOWER\\nchallenge {STR_VAR_1} times!\\p{STR_VAR_3} is a TRAINER who aspires\\nfor excellence in the BATTLE TOWER!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORaceptó el desafío\\nde la TORRE BATALLA… ¿Sabes cuántas\\lveces? ¡{STR_VAR_1}!\\p¡Nunca se supo de nadie con más espíritu\\nde superación que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C5C1",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER made {PO}{KE}{BL}{OC}{K}S\\n{STR_VAR_1} times!\\pThere is none better at using a BERRY\\nBLENDER than {STR_VAR_3}!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORhizo {PO}{KE}{BL}{OC}{K}S…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡Nunca se supo de nadie que usara\\nla LICUABAYAS mejor que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C66D",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER entered CONTESTS\\n{STR_VAR_1} times!\\p{STR_VAR_3} must love showing off\\nPOKéMON to others!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORparticipó en CONCURSOS…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡Nunca se supo de nadie con más afán de\\nprotagonismo que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C707",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER won CONTESTS\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be an incredible\\nCONTEST master!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORganó CONCURSOS…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie que\\nse exhibiera mejor que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C78C",
+  "clase": "suelto",
+  "en": "Shopped",
+  "es": "Compraste…"
+ },
+ {
+  "id": "0x30C794",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER bought items in shops\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be one of those\\npeople who are born to shop.",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORcompró cosas en\\ntiendas… ¿Sabes cuántas veces?\\l¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie que\\ngastara más que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C848",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER used an ITEMFINDER\\n{STR_VAR_1} times!\\p{STR_VAR_3} must enjoy scouring the\\nground for hidden items!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORusó un BUSCAOBJETOS…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡Nunca se supo de nadie que escarbara y\\nhurgara más que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C8F2",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER got soaked by rain\\n{STR_VAR_1} times!\\p{STR_VAR_3}’s charisma must even\\nattract rain!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORse mojó bajo la lluvia…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡Nunca se supo de nadie que atrajera más\\nnubarrones que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30C992",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER checked a POKéDEX\\n{STR_VAR_1} times!\\p{STR_VAR_3} must love inspecting\\nPOKéMON in a POKéDEX!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORconsultó la POKéDEX…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡Nunca se supo de nadie más amante de\\nlas listas de POKéMON que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30CA35",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER received RIBBONS\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be a TRAINER who\\nloves to collect RIBBONS!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORrecibió CINTAS…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie que\\nlas coleccionara más que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30CAE3",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER jumped down ledges\\n{STR_VAR_1} times!\\pIf there’s a ledge to be jumped,\\n{STR_VAR_3} can’t ignore it!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORsaltó desniveles…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie que\\nsaltara más y mejor que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30CB8B",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER watched TV\\n{STR_VAR_1} times!\\p{STR_VAR_3} must love watching TV!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORvio la tele… ¿Sabes\\ncuántas veces? ¡{STR_VAR_1}!\\p¡Nunca se supo de nadie más amante de\\nla caja tonta que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30CC19",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER checked the time\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be a punctual TRAINER\\nwho’s conscious of the time.",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORmiró la hora…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie más\\npuntual que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30CCD3",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER won POKéMON LOTTERIES\\n{STR_VAR_1} times!\\p{STR_VAR_3} must have many friends\\nto trade POKéMON with!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORganó a la LOTERÍA\\nPOKéMON… ¿Sabes cuántas veces?\\l¡{STR_VAR_1}!\\p¡Nunca se supo de nadie que cambiara\\ntantos POKéMON como {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30CD8F",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER left POKéMON with the\\nDAY CARE {STR_VAR_1} times!\\p{STR_VAR_3} must be a real go-getter\\nwho raises POKéMON aggressively!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORdejó POKéMON en\\nla GUARDERÍA… ¿Sabes cuántas veces?\\l¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie con más\\nambición que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30CE58",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER rode the CABLE CAR\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be a busy TRAINER\\nwho’s up and down all the time!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORse montó en\\nel TELEFÉRICO… ¿Sabes cuántas veces?\\l¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie tan\\nincansable como {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30CF16",
+  "clase": "dialogo",
+  "en": "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER bathed in hot springs\\n{STR_VAR_1} times!\\p{STR_VAR_3} must be a TRAINER with\\nbaby-smooth skin!",
+  "es": "Érase una vez {STR_VAR_3}.\\pEste ENTRENADORusó los baños termales…\\n¿Sabes cuántas veces? ¡{STR_VAR_1}!\\p¡En HOENN nunca se supo de nadie con\\nuna piel más suave que {STR_VAR_3}!"
+ },
+ {
+  "id": "0x30D6F1",
+  "clase": "dialogo",
+  "en": "It’s now possible to move boulders\\naround.",
+  "es": "Ahora ya se pueden mover las rocas\\ngrandes por ahí."
+ },
+ {
+  "id": "0x30D71C",
+  "clase": "dialogo",
+  "en": "MARIO used the POWER GLOVE!",
+  "es": "¡MARIO usó el GUANTE DE PODER!"
+ },
+ {
+  "id": "0x30D738",
+  "clase": "dialogo",
+  "en": "CAPTAIN TOAD used the POWER GLOVE!",
+  "es": "¡CAPITÁN TOAD usó el GUANTE DE PODER!"
+ },
+ {
+  "id": "0x30D7BB",
+  "clase": "dialogo",
+  "en": "MARIO climbed the waterfall!",
+  "es": "¡MARIO subió por la CASCADA!"
+ },
+ {
+  "id": "0x30D888",
+  "clase": "dialogo",
+  "en": "{PLAYER} put on the DIVING SUIT!",
+  "es": "¡{PLAYER} se puso el TRAJE DE BUCEO!"
+ },
+ {
+  "id": "0x30D8A3",
+  "clase": "dialogo",
+  "en": "{PLAYER} surfaced!",
+  "es": "¡{PLAYER} ha salido a la superficie!"
+ },
+ {
+  "id": "0x30D8B0",
+  "clase": "dialogo",
+  "en": "Light is filtering down from above.",
+  "es": "La luz se filtra desde arriba."
+ },
+ {
+  "id": "0x30E433",
+  "clase": "dialogo",
+  "en": "You make your own profile by putting\\ntogether four words or phrases.\\pHere, I’ll show you an example of a\\nprofile using four pieces of text.\\pYou can switch those four pieces with\\nother text pieces any which way you\\llike to make your own profile.\\pThere are a lot of text pieces that\\nyou can use.\\pThey are arranged in groups like\\nCAPTURE, lifestyles, and hobbies so\\lit is easier to look them up.\\pSo, first, choose the group of text\\npieces to display a list of choices.\\pThen, pick the choice you want.\\pRepeat for the remaining text choices,\\nand you’ll have your very own profile.",
+  "es": "Te haces tu propio perfil combinando\\ncuatro palabras o frases.\\pAquí tienes un ejemplo de perfil con\\ncuatro trozos de texto.\\pPuedes cambiar esos cuatro trozos por\\notros trozos de texto en el orden que\\lquieras para crear tu propio perfil.\\pHay muchísimos trozos de texto que\\npuedes usar.\\pEstán organizados en grupos como\\nCAPTURA, estilos de vida y aficiones,\\lpara que sea más fácil buscarlos.\\pAsí que, primero, elige el grupo de trozos\\nde texto para ver una lista de opciones.\\pDespués, elige la opción que quieras.\\pRepite con el resto de textos y tendrás\\ntu propio perfil."
+ },
+ {
+  "id": "0x30ED68",
+  "clase": "dialogo",
+  "en": "Ah, it’s you!\\pWe were raising your CAPTURE,\\nand my goodness, were we surprised!\\pYour CAPTURE had an EGG!\\pWe don’t know how it got there,\\nand we’re not going ask questions.\\pYou do want it, yes?",
+  "es": "¡Ah, eres tú!\\pEstábamos cuidando a tu CAPTURA,\\n¡y madre mía, qué sorpresa nos llevamos!\\pTu CAPTURA tenía un HUEVO.\\pNo sabemos cómo llegó ahí, y no vamos a\\nhacer preguntas.\\p¿Lo quieres, verdad?"
+ },
+ {
+  "id": "0x30EEB9",
+  "clase": "dialogo",
+  "en": "MARIO received the EGG from\\nthe DAY-CARE MAN.",
+  "es": "MARIO recibió el HUEVO del HOMBRE de\\nla GUARDERÍA."
+ },
+ {
+  "id": "0x30EEFD",
+  "clase": "dialogo",
+  "en": "By the way, about your {STR_VAR_1},\\nit seemed to be friendly with\\l{STR_VAR_2}’s {STR_VAR_3}.\\pI may even have seen it receiving\\na piece of MAIL.",
+  "es": "Por cierto, sobre tu {STR_VAR_1}, parecía\\nllevarse bien con el {STR_VAR_3}\\lde {STR_VAR_2}.\\pIncluso creo que lo vi recibiendo\\nuna CARTA."
+ },
+ {
+  "id": "0x30F015",
+  "clase": "dialogo",
+  "en": "I’m the DAY-CARE LADY.\\pWe can raise CAPTURES for you.\\pWould you like us to raise one?",
+  "es": "Soy la SEÑORA de la GUARDERÍA.\\pPodemos criar CAPTURAS por ti.\\p¿Quieres que criemos una?"
+ },
+ {
+  "id": "0x30F06B",
+  "clase": "dialogo",
+  "en": "Which CAPTURE should we raise for\\nyou?",
+  "es": "¿Qué CAPTURA quieres que criemos por ti?"
+ },
+ {
+  "id": "0x30F0D1",
+  "clase": "dialogo",
+  "en": "We can raise two of your CAPTURES.\\nWould you like us to raise one more?",
+  "es": "Podemos criar dos de tus CAPTURAS.\\n¿Quieres que criemos una más?"
+ },
+ {
+  "id": "0x30F1AB",
+  "clase": "dialogo",
+  "en": "Ah, it’s you! Good to see you.\\nYour CAPTURE can only be doing good!",
+  "es": "¡Ah, eres tú! Qué alegría verte.\\nTu CAPTURA solo puede estar yendo bien."
+ },
+ {
+  "id": "0x30F212",
+  "clase": "dialogo",
+  "en": "Your team is full.\\nMake room, then come see me.",
+  "es": "Tu equipo está lleno. Haz sitio y vuelve\\na verme."
+ },
+ {
+  "id": "0x30F290",
+  "clase": "dialogo",
+  "en": "Perfect!\\nHere’s your CAPTURE.",
+  "es": "¡Perfecto! Aquí tienes tu CAPTURA."
+ },
+ {
+  "id": "0x30F2AE",
+  "clase": "dialogo",
+  "en": "MARIO took back {STR_VAR_1} from\\nthe DAY-CARE LADY.",
+  "es": "MARIO recuperó a {STR_VAR_1} de\\nla SEÑORA de la GUARDERÍA."
+ },
+ {
+  "id": "0x30F2D9",
+  "clase": "dialogo",
+  "en": "Oh? But you have just one\\nCAPTURE.\\pCome back another time.",
+  "es": "¿Oh? Pero solo tienes una CAPTURA.\\pVuelve otro día."
+ },
+ {
+  "id": "0x30F314",
+  "clase": "dialogo",
+  "en": "Will you take your CAPTURE back?",
+  "es": "¿Quieres recuperar tu CAPTURA?"
+ },
+ {
+  "id": "0x30F335",
+  "clase": "dialogo",
+  "en": "If you leave me that CAPTURE,\\nwhat will you battle with?\\pCome back another time.",
+  "es": "Si me dejas esa CAPTURA, ¿con qué vas\\na combatir?\\pVuelve otro día."
+ },
+ {
+  "id": "0x30F38B",
+  "clase": "dialogo",
+  "en": "Huh?\\nNow, now.\\pIf you leave that CAPTURE with\\nme, you’ll be left with just one.\\pYou will be better off if you catch\\nsome more, I dare say.",
+  "es": "¿Eh? Vamos, vamos.\\pSi dejas esa CAPTURA conmigo,\\nsolo te quedará una.\\pTe irá mejor si atrapas algunas más,\\neso te lo digo yo."
+ },
+ {
+  "id": "0x312843",
+  "clase": "dialogo",
+  "en": "Oh, my!",
+  "es": "¡Oh, vaya!"
+ },
+ {
+  "id": "0x31371D",
+  "clase": "suelto",
+  "en": "DEWFORD?",
+  "es": "¿AZULIZA?"
+ },
+ {
+  "id": "0x317696",
+  "clase": "dialogo",
+  "en": "Oh, no!",
+  "es": "¡Oh, no!"
+ },
+ {
+  "id": "0x318225",
+  "clase": "dialogo",
+  "en": "I’ve been teaching my POKéMON karate.\\pIt looks like they’ll get a lot better\\nthan me. I’m excited about that.",
+  "es": "He estado enseñando kárate a\\nmis POKéMON.\\pParece que van a llegar a ser mucho\\nmejores que yo. Me hace mucha ilusión."
+ },
+ {
+  "id": "0x318293",
+  "clase": "dialogo",
+  "en": "You impress me! Give me a rematch\\nafter I redo my training!",
+  "es": "¡Me has impresionado! ¡Dame la revancha\\ncuando repita mi entrenamiento!"
+ },
+ {
+  "id": "0x3186F9",
+  "clase": "dialogo",
+  "en": "I rarely meet anyone who’s better\\nthan me…\\pI get it now!\\nYou’re a GYM LEADER, aren’t you?",
+  "es": "Rara vez me encuentro con alguien mejor\\nque yo…\\p¡Ya lo entiendo! Eres un LÍDER de\\nGIMNASIO, ¿verdad?"
+ },
+ {
+  "id": "0x31D7A8",
+  "clase": "dialogo",
+  "en": "Many people lose their bearings at sea.\\pIf you’re that sort, you should refer\\nto the POKéNAV’s MAP.",
+  "es": "Mucha gente se pierde en el mar.\\pSi eres de esos, deberías consultar\\nel MAPA del POKéNAV."
+ },
+ {
+  "id": "0x320738",
+  "clase": "suelto",
+  "en": "that’s a part of PACIFIDLOG!",
+  "es": "¡Eso es parte de OROMAR!"
+ },
+ {
+  "id": "0x321A11",
+  "clase": "dialogo",
+  "en": "REPEL’s effect wore off!\\nUse another?",
+  "es": "¡El efecto del REPELENTE se ha acabado!\\n¿Usar otro?"
+ },
+ {
+  "id": "0x321A37",
+  "clase": "dialogo",
+  "en": "Lure’s effect wore off…",
+  "es": "El efecto del CEBO se ha acabado…"
+ },
+ {
+  "id": "0x321A4F",
+  "clase": "dialogo",
+  "en": "Lure’s effect wore off!\\nUse another?",
+  "es": "¡El efecto del CEBO se ha acabado!\\n¿Usar otro?"
+ },
+ {
+  "id": "0x321A74",
+  "clase": "dialogo",
+  "en": "MARIO used the\\n{STR_VAR_2}.",
+  "es": "MARIO usó {STR_VAR_2}."
+ },
+ {
+  "id": "0x322B12",
+  "clase": "suelto",
+  "en": "Jackpot!",
+  "es": "¡Premio gordo!"
+ },
+ {
+  "id": "0x322CA7",
+  "clase": "tabla",
+  "en": "Check your TATTLEDEX to see\\nwhere CAPTURES are!",
+  "es": "¡Consulta tu TATTLEDEX para ver\\ndónde están las CAPTURAS!"
+ },
+ {
+  "id": "0x32323E",
+  "clase": "tabla",
+  "en": "Congratulations!\\nYour TATTLEDEX is complete!",
+  "es": "¡Enhorabuena!\\n¡Tu TATTLEDEX está completa!"
+ },
+ {
+  "id": "0x3232BE",
+  "clase": "dialogo",
+  "en": "This is the C.A.P. LOTTERY CORNER.\\pAll shoppers at our DEPARTMENT STORE\\nget to draw a C.A.P. LOTO TICKET.\\pIf the LOTO TICKET’s number matches\\nthe ID number of any of your CAPTURES,\\lyou will receive a fabulous gift.\\pWould you like to draw a C.A.P.\\nLOTO TICKET?",
+  "es": "Este es el RINCÓN DE LOTERÍA C.A.P.\\pTodos los clientes de nuestro CENTRO\\nCOMERCIAL pueden sacar un BILLETE DE\\lLOTO C.A.P.\\pSi el número del BILLETE DE LOTO coincide\\ncon el número de identificación de\\lalguna de tus CAPTURAS, recibirás\\lun regalo fabuloso.\\p¿Quieres sacar un BILLETE DE LOTO C.A.P.?"
+ },
+ {
+  "id": "0x323433",
+  "clase": "dialogo",
+  "en": "The LOTO TICKET number is {STR_VAR_1}.\\pI need to run a check on this number\\nto see if it matches any of your\\lCAPTURES’ ID numbers. Please wait.",
+  "es": "El número del BILLETE DE LOTO\\nes {STR_VAR_1}.\\pTengo que comprobar este número\\npara ver si coincide con el número\\lde identificación de alguna de\\ltus CAPTURAS. Espera, por favor."
+ },
+ {
+  "id": "0x3245AA",
+  "clase": "dialogo",
+  "en": "Ah…",
+  "es": "Ah…"
+ },
+ {
+  "id": "0x32510D",
+  "clase": "dialogo",
+  "en": "There’s a set of picture books.",
+  "es": "Hay una colección de libros ilustrados."
+ },
+ {
+  "id": "0x3251D3",
+  "clase": "dialogo",
+  "en": "MARIO rummages through the trash...\\pNothing but half-eaten MUSHROOMS...",
+  "es": "MARIO revuelve la basura...\\pSolo hay SETAS a medio comer..."
+ },
+ {
+  "id": "0x32521B",
+  "clase": "dialogo",
+  "en": "The shelves brim with all sorts of\\nmerchandise.",
+  "es": "Las estanterías rebosan de toda clase\\nde mercancía."
+ },
+ {
+  "id": "0x32930A",
+  "clase": "dialogo",
+  "en": "Munch-chew…\\nOh, hi, it’s {STR_VAR_1}.\\lI love eating on the beach.\\pMy POKéMON and I have been doing\\ngreat. We’re fully fueled!\\lI’m going for a swim. Bye!",
+  "es": "Ñam, ñam… Eh, hola, soy {STR_VAR_1}.\\nMe encanta comer en la playa.\\pMis POKéMON y yo estamos genial.\\n¡Listos para lo que sea! Bueno,\\lvoy a darme un baño. ¡Adiós!"
+ },
+ {
+  "id": "0x32C98D",
+  "clase": "dialogo",
+  "en": "Ahoy there!\\nIt’s me, {STR_VAR_1}!\\lI’m out on ROUTE 108 now!\\lIn other words, where I always am!\\pToday, a gorgeous SWIMMER \\nswam by me!\\pSo I startled her with a shout!\\pAnd she gave me a nasty glare!\\pThat’s all from ROUTE 108!\\nBrought to you by {STR_VAR_1}!",
+  "es": "¡Hooola! ¡Soy yo, {STR_VAR_1}! ¡Estoy por\\nla RUTA 108! O sea, donde siempre.\\p¡Hoy me he topado con una NADADORA\\nespectacular! ¡Parecía una sirena!\\p¡La dejé alucinada con mi canto! ¡Bueno,\\nmás bien con mi grito!\\p¡Parece que no le gustó, porque me lanzó\\nuna mirada de arpía!\\p¡Eso es todo desde la RUTA 108!\\n¡Cambio y corto, os lo cuenta {STR_VAR_1}!"
+ },
+ {
+  "id": "0x32D2BA",
+  "clase": "dialogo",
+  "en": "Oh, hi, {PLAYER}{KUN}.\\nThis is {STR_VAR_1}.\\pI heard about you!\\nDidn’t you just win {STR_VAR_3} battles in\\la row at the {STR_VAR_2}?\\pYou’re an inspiration!\\nBye-bye!",
+  "es": "¡Ah, hola, {PLAYER}{KUN}! Soy {STR_VAR_1}.\\p¡Se habla mucho de ti! ¿No acabas de\\nganar {STR_VAR_3} combates seguidos\\len {STR_VAR_2}?\\p¡Eres una fuente de inspiración!\\n¡Hasta otra!"
+ },
+ {
+  "id": "0x330C33",
+  "clase": "suelto",
+  "en": "The ROCK SMASH GUY!",
+  "es": "¡EL TRITURA-ROCAS!"
+ },
+ {
+  "id": "0x331355",
+  "clase": "dialogo",
+  "en": "MR. BRINEY retired as a SAILOR,\\nbut I still see him out on the sea\\lwith his pet PEEKO sometimes.\\pI guess he must love\\nthe sea still.",
+  "es": "El SR. BRINEY se retiró como MARINERO,\\npero a veces todavía lo veo en el mar\\lcon su mascota PEEKO.\\pSupongo que debe de seguir amando el mar."
+ },
+ {
+  "id": "0x331E08",
+  "clase": "dialogo",
+  "en": "I… I left my uncle’s place in\\nVERDANTURF without telling anyone.\\pI wonder if he’s furious with me…\\p{PLAYER}, you understand how\\nI feel, don’t you?",
+  "es": "Yo… Me fui de casa de mi tío en PUEBLO\\nVERDEGAL sin decírselo a nadie.\\p¿Estará furioso conmigo…?\\p{PLAYER}, tú entiendes cómo me siento,\\n¿verdad?"
+ },
+ {
+  "id": "0x332EA6",
+  "clase": "dialogo",
+  "en": "PROF. BIRCH: Oh, {PLAYER}{KUN}!\\nI’ve already heard about you!\\pIt seems your POKéNAV’s been\\nupgraded with MATCH CALL.\\pWell, I should register, too!\\pThat way, I’d be able to examine\\nyour POKéDEX even while you’re\\lout in the field.\\p… … … … … …",
+  "es": "PROF. ABEDUL: ¡Oh, {PLAYER}{KUN}! ¡Ya he oído\\nhablar de ti!\\pParece que tu POKéNAV se ha actualizado\\ncon LLAMADA DE COMBATE.\\p¡Pues yo también debería registrarme!\\pAsí podría examinar tu POKéDEX incluso\\nmientras estás fuera, en el campo.\\p… … … … … …"
+ },
+ {
+  "id": "0x333DF9",
+  "clase": "tabla",
+  "en": "Um, I’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice.\\nSnivel… This tension is getting to me…",
+  "es": "Mm, soy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}.\\nSnif… Esta tensión me supera…"
+ },
+ {
+  "id": "0x333E40",
+  "clase": "tabla",
+  "en": "I’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!\\nHere we come!",
+  "es": "¡Soy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}!\\n¡Allá vamos!"
+ },
+ {
+  "id": "0x333EA0",
+  "clase": "tabla",
+  "en": "Um… I’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice…\\nDo you think someone like me can win?",
+  "es": "Mm… Soy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}…\\n¿Crees que alguien como yo puede ganar?"
+ },
+ {
+  "id": "0x333EE6",
+  "clase": "tabla",
+  "en": "I’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!\\nI’ll let you challenge me!",
+  "es": "¡Soy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}!\\n¡Te dejo que me desafíes!"
+ },
+ {
+  "id": "0x333F1D",
+  "clase": "tabla",
+  "en": "I’m horribly busy, but I also happen\\nto be {STR_VAR_1}’s no. {STR_VAR_2} apprentice.",
+  "es": "Estoy horriblemente ocupado, pero también soy\\nel aprendiz n.º {STR_VAR_2} de {STR_VAR_1}."
+ },
+ {
+  "id": "0x333F60",
+  "clase": "tabla",
+  "en": "I’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice.\\nGlad to meet you!",
+  "es": "Soy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}.\\n¡Encantado de conocerte!"
+ },
+ {
+  "id": "0x333F8E",
+  "clase": "tabla",
+  "en": "I serve as {STR_VAR_1}’s no. {STR_VAR_2} apprentice.\\nMay I begin?",
+  "es": "Sirvo como aprendiz n.º {STR_VAR_2} de {STR_VAR_1}.\\n¿Puedo empezar?"
+ },
+ {
+  "id": "0x333FBE",
+  "clase": "tabla",
+  "en": "Eek! I’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!\\nI’ll do my best!",
+  "es": "¡Eek! ¡Soy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}!\\n¡Haré lo que pueda!"
+ },
+ {
+  "id": "0x333FF0",
+  "clase": "tabla",
+  "en": "Yeehaw! I’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!\\nPut ’em up!",
+  "es": "¡Yuju! ¡Soy aprendiz n.º {STR_VAR_2} de {STR_VAR_1}!\\n¡Arriba los puños!"
+ },
+ {
+  "id": "0x33405E",
+  "clase": "tabla",
+  "en": "Yeah, I’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!\\nLet’s get rockin’ and a-rollin’!",
+  "es": "¡Sí, soy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}!\\n¡A rockear y a rodar!"
+ }
+]

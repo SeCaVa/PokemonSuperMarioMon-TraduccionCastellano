@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "0x35441C",
+  "clase": "suelto",
+  "en": "BOWSER",
+  "es": "BOWSER"
+ },
+ {
+  "id": "0x354423",
+  "clase": "dialogo",
+  "en": "Yeah, yeah…",
+  "es": "Sí, sí…"
+ },
+ {
+  "id": "0x35442F",
+  "clase": "dialogo",
+  "en": "Hey, LUIGI. Can you please explain in\\nexcruciating detail what every item\\ldoes?",
+  "es": "Oye, LUIGI. ¿Puedes explicarme con pelos\\ny señales para qué sirve cada objeto?"
+ },
+ {
+  "id": "0x35447F",
+  "clase": "dialogo",
+  "en": "Certainly!",
+  "es": "¡Por supuesto!"
+ },
+ {
+  "id": "0x35448A",
+  "clase": "dialogo",
+  "en": "MUSHROOMS are healing items that you\\ncan use in the middle of battle. There\\lare different varieties that restore\\ldifferent amounts of health…",
+  "es": "Las CHAMPIÑÓN son objetos curativos\\nque puedes usar en mitad de un combate.\\lHay distintas variedades que restauran\\ldistintas cantidades de salud…"
+ },
+ {
+  "id": "0x354518",
+  "clase": "dialogo",
+  "en": "{FONT 00}Have you located the GOLDEN BANANA?",
+  "es": "{FONT 00}¿Has localizado el PLÁTANO DE ORO?"
+ },
+ {
+  "id": "0x35453F",
+  "clase": "suelto",
+  "en": "KAMEK",
+  "es": "KAMEK"
+ },
+ {
+  "id": "0x354545",
+  "clase": "dialogo",
+  "en": "{FONT 00}Yes, my scheemyness. It rests deep in\\nthe SAFARI ZONE.",
+  "es": "{FONT 00}Sí, mi maquiavelencia. Descansa en lo más\\nhondo de la ZONA SAFARI."
+ },
+ {
+  "id": "0x35457F",
+  "clase": "dialogo",
+  "en": "{FONT 00}Perfect. Start mobilizing our troops.",
+  "es": "{FONT 00}Perfecto. Empieza a movilizar a\\nnuestras tropas."
+ },
+ {
+  "id": "0x3545A8",
+  "clase": "dialogo",
+  "en": "{FONT 00}With haste.",
+  "es": "{FONT 00}Sin demora."
+ },
+ {
+  "id": "0x3545B7",
+  "clase": "dialogo",
+  "en": "GAH!",
+  "es": "¡GAH!"
+ },
+ {
+  "id": "0x3545BC",
+  "clase": "dialogo",
+  "en": "MARIO! HOW LONG HAVE YOU BEEN HERE?",
+  "es": "¡MARIO! ¿CUÁNTO TIEMPO LLEVAS AQUÍ?"
+ },
+ {
+  "id": "0x3545E0",
+  "clase": "dialogo",
+  "en": "MARIO! Great to see you again!\\pYou’ve met LUIGI, right?",
+  "es": "¡MARIO! ¡Qué alegría verte otra vez!\\p¿Ya conoces a LUIGI, verdad?"
+ },
+ {
+  "id": "0x354618",
+  "clase": "dialogo",
+  "en": "{FONT 00}Ow…",
+  "es": "{FONT 00}Ay…"
+ },
+ {
+  "id": "0x35461F",
+  "clase": "dialogo",
+  "en": "Hey bro! I’m going to be with BOWSER for\\na bit.\\pI’m teaching him how fun this game is!",
+  "es": "¡Eh, colega! Voy a estar con BOWSER\\nun ratito.\\p¡Le estoy enseñando lo divertido que es\\neste juego!"
+ },
+ {
+  "id": "0x354676",
+  "clase": "dialogo",
+  "en": "That’s right! LUIGI is going to be\\nhelping me out from now on!\\pSo you better watch your back, because\\nour next fight will be a total and utter\\lvictory!",
+  "es": "¡Así es! ¡LUIGI me va a echar una mano de\\nahora en adelante!\\p¡Así que más te vale ir con cuidado,\\nporque nuestra próxima pelea va a ser\\luna victoria total y absoluta!"
+ },
+ {
+  "id": "0x35470E",
+  "clase": "dialogo",
+  "en": "MINIONS! We’re getting the GOLDEN\\nBANANA-I MEAN-THE NEXT POWER STAR!",
+  "es": "¡SECUACES! ¡Vamos a por el PLÁTANO\\nDE ORO… quiero decir, a por la próxima\\lESTRELLA DE PODER!"
+ },
+ {
+  "id": "0x354753",
+  "clase": "dialogo",
+  "en": "Bro! Isn’t this great?",
+  "es": "¡Colega! ¿A que es genial?"
+ },
+ {
+  "id": "0x35476A",
+  "clase": "dialogo",
+  "en": "LUIGI, are you sure this is a good\\ndecision?",
+  "es": "LUIGI, ¿estás seguro de que es\\nuna buena decisión?"
+ },
+ {
+  "id": "0x354797",
+  "clase": "dialogo",
+  "en": "Of course! Everyone deserves to have\\nfun! It’s a game, of course.\\pAnyway, I’m going with BOWSER to the\\nKONG KAPITAL. I hope to meet you two\\lthere!",
+  "es": "¡Claro! ¡Todo el mundo merece divertirse!\\nEs solo un juego, faltaría.\\pEn fin, me voy con BOWSER a la KONG\\nKAPITAL. ¡Espero que nos veamos allí,\\lvosotros dos!"
+ },
+ {
+  "id": "0x35482A",
+  "clase": "dialogo",
+  "en": "I have a bad feeling about all this, but\\nthere’s nothing else we can do but play\\lalong.\\pLet’s head to WORLD 5-2 whenever we’re\\nready!",
+  "es": "Tengo un mal presentimiento sobre\\ntodo esto, pero no nos queda otra que\\lseguirles el juego.\\pVamos al MUNDO 5-2 cuando\\nestemos listos."
+ },
+ {
+  "id": "0x3548B0",
+  "clase": "dialogo",
+  "en": "WAIT FOR MEEEEEEEE!",
+  "es": "¡ESPERAAAAAAAME!"
+ },
+ {
+  "id": "0x354951",
+  "clase": "dialogo",
+  "en": "I’m sorry, we don’t offer refunds.\\pBut I suppose I could fix things for\\nyou, in case you’re not a fan of legally\\ldistinct turtles.\\pHave a nice day.",
+  "es": "Lo siento, pero no hacemos reembolsos.\\pAunque supongo que podría arreglarte\\nlas cosas, por si no eres muy fan de\\llas tortugas legalmente distintas.\\pQue tengas un buen día."
+ },
+ {
+  "id": "0x3549EB",
+  "clase": "dialogo",
+  "en": "Hello. I’m Larry. I run a law office here\\nin Diamond City.\\pWould you like assistance with avoiding\\npotential copyright violations?",
+  "es": "Hola. Soy Larry. Llevo un despacho de\\nabogados aquí, en CIUDAD DIAMANTE.\\p¿Quieres ayuda para evitar posibles\\ninfracciones de derechos de autor?"
+ },
+ {
+  "id": "0x354A6E",
+  "clase": "dialogo",
+  "en": "Very well. Please sign this waiver of\\nliability.\\pI take no responsibility for the\\nactions of any video game corporations.",
+  "es": "Muy bien. Firma aquí esta exención\\nde responsabilidad.\\pNo me hago responsable de los actos de\\nninguna empresa de videojuegos."
+ },
+ {
+  "id": "0x354AE8",
+  "clase": "dialogo",
+  "en": "It’s done.\\nHave a nice day.",
+  "es": "Listo. Que tengas un buen día."
+ },
+ {
+  "id": "0x354B04",
+  "clase": "dialogo",
+  "en": "Have a nice day, then.",
+  "es": "Pues que tengas un buen día."
+ },
+ {
+  "id": "0x354B1B",
+  "clase": "dialogo",
+  "en": "Hello. I’m Larry. I run a law office here\\nin Diamond City.\\pI concentrate in Business Law for the\\npeople of the Mushroom Kingdom.",
+  "es": "Hola. Soy Larry. Llevo un despacho de\\nabogados aquí, en CIUDAD DIAMANTE.\\pMe especializo en derecho mercantil para\\nla gente del REINO CHAMPIÑÓN."
+ },
+ {
+  "id": "0x355A65",
+  "clase": "dialogo",
+  "en": "I got beat up pretty badly, better get\\nto safety…",
+  "es": "Me han dado una buena paliza,\\nmejor me pongo a salvo…"
+ },
+ {
+  "id": "0x355A97",
+  "clase": "dialogo",
+  "en": "Loaded the boulder into the blaster…",
+  "es": "He cargado la roca en el cañón…"
+ },
+ {
+  "id": "0x355ABC",
+  "clase": "dialogo",
+  "en": "You’ve already pushed the boulder to\\nthe correct position, better not reset\\lit.",
+  "es": "Ya has empujado la roca a la posición\\ncorrecta, mejor no la reinicies."
+ },
+ {
+  "id": "0x355B0C",
+  "clase": "dialogo",
+  "en": "The boulder is already in its original\\nposition.",
+  "es": "La roca ya está en su posición original."
+ },
+ {
+  "id": "0x355B3D",
+  "clase": "dialogo",
+  "en": "It seems something is blocking the\\nboulder’s original position.",
+  "es": "Parece que algo bloquea la posición\\noriginal de la roca."
+ },
+ {
+  "id": "0x355B7D",
+  "clase": "dialogo",
+  "en": "Hey! Don’t leave without me!",
+  "es": "¡Eh! ¡No te vayas sin mí!"
+ },
+ {
+  "id": "0x355B9A",
+  "clase": "dialogo",
+  "en": "I better not leave without MARIO.",
+  "es": "Más me vale no irme sin MARIO."
+ },
+ {
+  "id": "0x355BBC",
+  "clase": "dialogo",
+  "en": "This is madness! The SAFARI ZONE is\\nsupposed to be a place where we can\\lexplore nature, not fear for our lives!",
+  "es": "¡Esto es una locura! Se supone que\\nla ZONA SAFARI es un lugar para\\lexplorar la naturaleza, ¡no para temer\\lpor nuestras vidas!"
+ },
+ {
+  "id": "0x355C2C",
+  "clase": "dialogo",
+  "en": "Careful out here in the SAFARI ZONE,\\nit’s dangerous.\\pHere, let me give you a quick boost to\\nhelp you out.",
+  "es": "Ten cuidado por aquí, en la ZONA SAFARI,\\nes peligroso.\\pToma, déjame darte un pequeño impulso\\npara que te eche una mano."
+ },
+ {
+  "id": "0x355C96",
+  "clase": "dialogo",
+  "en": "Ack! MARIO, you’re already here?",
+  "es": "¡Ay! MARIO, ¿ya estás aquí?"
+ },
+ {
+  "id": "0x355CB7",
+  "clase": "dialogo",
+  "en": "A resounding defeat, as always…",
+  "es": "Una derrota rotunda, como siempre…"
+ },
+ {
+  "id": "0x355CD7",
+  "clase": "dialogo",
+  "en": "A TOAD? Are you kidding me?",
+  "es": "¿Un TOAD? ¿Me estás tomando el pelo?"
+ },
+ {
+  "id": "0x355CF3",
+  "clase": "dialogo",
+  "en": "That’ll teach me to underestimate\\nTOADs…",
+  "es": "Esto me enseñará a no subestimar a\\nlos TOADs…"
+ },
+ {
+  "id": "0x355D22",
+  "clase": "dialogo",
+  "en": "MARIO! Stop right there-why do you\\nhave backup?",
+  "es": "¡MARIO! ¡Alto ahí! ¿Por qué\\ntraes refuerzos?"
+ },
+ {
+  "id": "0x355D6D",
+  "clase": "dialogo",
+  "en": "MARIO and CAPTAIN TOAD whited out!",
+  "es": "¡MARIO y CAPITÁN TOAD se han quedado\\nfuera de combate!"
+ },
+ {
+  "id": "0x355D90",
+  "clase": "dialogo",
+  "en": "Bleh.",
+  "es": "Bah."
+ },
+ {
+  "id": "0x355D96",
+  "clase": "dialogo",
+  "en": "Oooo aaa! Eeee!",
+  "es": "¡Oooo aaa! ¡Eeee!"
+ },
+ {
+  "id": "0x355DA6",
+  "clase": "dialogo",
+  "en": "Eee? Ah ah!",
+  "es": "¿Eee? ¡Ah ah!"
+ },
+ {
+  "id": "0x355DB2",
+  "clase": "dialogo",
+  "en": "Panic! I’m panicking!",
+  "es": "¡Pánico! ¡Estoy entrando en pánico!"
+ },
+ {
+  "id": "0x355DC8",
+  "clase": "dialogo",
+  "en": "What’s that? You’re NOT with the\\nKOOPATROL?",
+  "es": "¿Qué? ¿NO estás con los KOOPATRULLERO?"
+ },
+ {
+  "id": "0x355DFB",
+  "clase": "dialogo",
+  "en": "Oooo aaa! Eeee!\\p(Panic! I’m panicking!)",
+  "es": "¡Oooo aaa! ¡Eeee!\\p(¡Pánico! ¡Estoy entrando en pánico!)"
+ },
+ {
+  "id": "0x355E5D",
+  "clase": "dialogo",
+  "en": "Oo aa ee…",
+  "es": "Oo aa ee…"
+ },
+ {
+  "id": "0x355E67",
+  "clase": "dialogo",
+  "en": "Sorry about that…",
+  "es": "Perdona por eso…"
+ },
+ {
+  "id": "0x355E79",
+  "clase": "dialogo",
+  "en": "Oo aa ee…\\p(Sorry about that…)",
+  "es": "Oo aa ee…\\p(Perdona por eso…)"
+ },
+ {
+  "id": "0x355E97",
+  "clase": "dialogo",
+  "en": "Did you shoot those boulders into this\\nriver? If so, thank you!\\pNow I can finally get across.",
+  "es": "¿Has lanzado esas rocas a este río?\\nSi lo has hecho, ¡gracias!\\pAhora por fin puedo cruzar."
+ },
+ {
+  "id": "0x355EF5",
+  "clase": "dialogo",
+  "en": "The waters rage ever on. If only we\\ncould stop this raging torrent.",
+  "es": "Las aguas no dejan de bramar.\\nSi pudiéramos detener este\\ltorrente desbocado…"
+ },
+ {
+  "id": "0x355F39",
+  "clase": "dialogo",
+  "en": "Kekekeke, you don’t stand a chance\\nagainst my master strategy, MARIO!",
+  "es": "¡Kekekeke, no tienes ninguna oportunidad\\ncontra mi estrategia magistral, MARIO!"
+ },
+ {
+  "id": "0x355F7F",
+  "clase": "dialogo",
+  "en": "B-but how…",
+  "es": "P-pero ¿cómo…?"
+ },
+ {
+  "id": "0x355F8A",
+  "clase": "dialogo",
+  "en": "Kekeke? A lone little TOAD has come to\\nface me?",
+  "es": "¿Kekeke? ¿Un pequeño TOAD solitario ha\\nvenido a enfrentarse a mí?"
+ },
+ {
+  "id": "0x355FBA",
+  "clase": "dialogo",
+  "en": "Kekeke?! Defeated by a TOAD?",
+  "es": "¡¿Kekeke?! ¿Derrotado por un TOAD?"
+ },
+ {
+  "id": "0x355FDE",
+  "clase": "dialogo",
+  "en": "Team up all you like, it won’t be enough\\nto defeat me!",
+  "es": "Uníos todo lo que queráis, ¡no será\\nsuficiente para derrotarme!"
+ },
+ {
+  "id": "0x356049",
+  "clase": "dialogo",
+  "en": "You check the spot and find a switch.",
+  "es": "Revisas el lugar y encuentras\\nun interruptor."
+ },
+ {
+  "id": "0x35606F",
+  "clase": "dialogo",
+  "en": "The switch has been reset.",
+  "es": "El interruptor se ha restablecido."
+ },
+ {
+  "id": "0x356134",
+  "clase": "dialogo",
+  "en": "There are 150 different CAPTURES to\\nrecord in your TATTLEDEX, but I’ve also\\lheard rumors of a crazy-powerful\\lCAPTURE that’s number 151!",
+  "es": "Hay 150 CAPTURAS distintas que registrar\\nen tu TATTLEDEX, pero también he oído\\lrumores de una CAPTURA superpoderosa\\lque es la número 151."
+ },
+ {
+  "id": "0x3561BC",
+  "clase": "dialogo",
+  "en": "Woah woah woah! I’m friendly!\\pNot all KOOPAs and GOOMBAs are playing\\nin the game, so don’t hesitate to talk\\lto us!",
+  "es": "¡Eh, eh, eh! ¡Soy amigable!\\pNo todos los KOOPA y los GOOMBA están\\nen el juego, así que no dudes en hablar\\lcon nosotros."
+ },
+ {
+  "id": "0x35622F",
+  "clase": "dialogo",
+  "en": "Well I’ll be! Looks like the second floor\\nfinally opened up!",
+  "es": "¡Pues mira! Parece que por fin ha abierto\\nla segunda planta."
+ },
+ {
+  "id": "0x35626C",
+  "clase": "dialogo",
+  "en": "Every mart comes stocked with supplies\\nyou’ll need on your journey to get the 8\\lPOWER STARS.\\pAs you get to harder WORLDs, the items\\noffered get better and better!",
+  "es": "Cada tienda tiene suministros que\\nnecesitarás en tu viaje para conseguir\\llas 8 ESTRELLAS DE PODER.\\pCuanto más difíciles sean los MUNDOS,\\n¡mejores serán los objetos que ofrecen!"
+ },
+ {
+  "id": "0x35630F",
+  "clase": "dialogo",
+  "en": "I heard that buying 10 PLUMBER CAPs at\\nonce gets you a free CAP!\\pI’m going to try and CAPTURE with only\\nthose CAPs!",
+  "es": "He oído que si compras 10 GORRAS\\nde PLUMBER de una vez, ¡te regalan\\luna GORRA!\\pVoy a intentar CAPTURAR solo con\\nesas GORRAS."
+ },
+ {
+  "id": "0x356383",
+  "clase": "dialogo",
+  "en": "No SYRUPs here either? I guess I can\\nonly find them by picking them up off\\lthe ground.",
+  "es": "¿Tampoco hay SYRUPs aquí? Supongo que\\nsolo podré encontrarlos recogiéndolos\\ldel suelo."
+ },
+ {
+  "id": "0x3563DA",
+  "clase": "dialogo",
+  "en": "{FONT 00}Psst, MARIO, listen closely.\\pThere’s a questionnaire on the counter\\nover there that the clerks check often.\\pITEM FOR\\nSECRET SEARCH\\pYou didn’t hear it from me.",
+  "es": "{FONT 00}Psst, MARIO, escucha con atención.\\pHay un cuestionario en el mostrador\\nde allí que el personal\\lrevisa a menudo.\\pOBJETO PARA\\nBÚSQUEDA SECRETA\\pNo lo has oído de mí."
+ },
+ {
+  "id": "0x356674",
+  "clase": "dialogo",
+  "en": "Ooo? Aaa eee! Ooooo!",
+  "es": "¿Ooo? ¡Aaa eee! ¡Ooooo!"
+ },
+ {
+  "id": "0x356689",
+  "clase": "dialogo",
+  "en": "Report this bug asap.",
+  "es": "Informa de este error cuanto antes."
+ },
+ {
+  "id": "0x35669F",
+  "clase": "dialogo",
+  "en": "Your TOAD friend not with you anymore?\\pShame, there was a good deal going on\\nfor CAPTAIN’S BAGs at that right\\lcounter.",
+  "es": "¿Tu amigo TOAD ya no está contigo?\\pQué pena, había una buena oferta en\\nlas MOCHILAS de CAPTAIN del mostrador\\lde la derecha."
+ },
+ {
+  "id": "0x356716",
+  "clase": "dialogo",
+  "en": "Ooo? Aaa eee! Ooooo!\\p(Hey, shorty! Is that a CAPTAIN’S BAG?\\nTalk to the guy at the right counter\\land he can help you fill that thing up!)",
+  "es": "¿Ooo? ¡Aaa eee! ¡Ooooo!\\p(¡Eh, bajito! ¿Eso es una MOCHILA\\nde CAPTAIN? Habla con el tipo\\ldel mostrador de la derecha,\\l¡que te ayudará a llenar ese trasto!)"
+ },
+ {
+  "id": "0x3567A0",
+  "clase": "dialogo",
+  "en": "Aaa! Eee ooo?",
+  "es": "¡Aaa! ¿Eee ooo?"
+ },
+ {
+  "id": "0x3567AE",
+  "clase": "dialogo",
+  "en": "Ooo! Ao eee!",
+  "es": "¡Ooo! ¡Ao eee!"
+ },
+ {
+  "id": "0x3567BB",
+  "clase": "dialogo",
+  "en": "Nice bag you got there, shorty! We can\\nhelp you at the other counter, if you’d\\llike.",
+  "es": "¡Bonita mochila, bajito! Podemos\\natenderte en el otro mostrador,\\lsi quieres."
+ },
+ {
+  "id": "0x356810",
+  "clase": "dialogo",
+  "en": "Welcome, MARIO! What can I get for you?",
+  "es": "¡Bienvenido, MARIO! ¿Qué te pongo?"
+ },
+ {
+  "id": "0x356838",
+  "clase": "dialogo",
+  "en": "Ooo! Aaaa eeeeeee!",
+  "es": "¡Ooo! ¡Aaaa eeeeeee!"
+ },
+ {
+  "id": "0x35684B",
+  "clase": "dialogo",
+  "en": "This shouldn’t be possible. How did you\\nget here on your own. Report this bug\\lasap.",
+  "es": "Esto no debería ser posible.\\n¿Cómo has llegado aquí tú solo?\\lInforma de este error cuanto antes."
+ },
+ {
+  "id": "0x35689F",
+  "clase": "dialogo",
+  "en": "Aaa! Eee ooo?\\pOh! Would you like to buy anything for\\nyour TOAD friend there?",
+  "es": "¡Aaa! ¿Eee ooo?\\p¡Oh! ¿Quieres comprar algo para tu amigo\\nTOAD de ahí?"
+ },
+ {
+  "id": "0x3568EC",
+  "clase": "dialogo",
+  "en": "Oh! Your TOAD friend isn’t with you\\nanymore?\\pSorry, but this counter is only for\\nstocking up a CAPTAIN’S BAG.",
+  "es": "¡Oh! ¿Tu amigo TOAD ya no está contigo?\\pLo siento, pero este mostrador es solo\\npara llenar una MOCHILA de CAPTAIN."
+ },
+ {
+  "id": "0x35695A",
+  "clase": "dialogo",
+  "en": "Hey! Wanna buy some tasty goodies?",
+  "es": "¡Eh! ¿Quieres comprar algunas golosinas\\nde lo más ricas?"
+ },
+ {
+  "id": "0x356A5C",
+  "clase": "dialogo",
+  "en": "Thank goodness SOMEONE here speaks\\nsomething other than Monkeese. I feel\\llike I’ve been going insane trying to\\lunderstand the Kongs and their WILD\\lBATTLES…",
+  "es": "¡Menos mal que ALGUIEN por aquí\\nhabla algo que no sea MONKEESE!\\lSiento que me estoy volviendo loco\\lintentando entender a los KONGS y\\lsus COMBATES SALVAJES…"
+ },
+ {
+  "id": "0x356CC9",
+  "clase": "dialogo",
+  "en": "Ooooh? Aaa ee ao!",
+  "es": "¿Ooooh? ¡Aaa ee ao!"
+ },
+ {
+  "id": "0x356CDB",
+  "clase": "dialogo",
+  "en": "Oh? Outsiders! You simply HAVE to stay\\nand learn this special move I recently\\llearned!",
+  "es": "¿Oh? ¡Forasteros! ¡TENÉIS que quedaros y\\naprender este movimiento especial que\\laprendí hace poco!"
+ },
+ {
+  "id": "0x356D32",
+  "clase": "dialogo",
+  "en": "Ooooh? Aaa ee ao!\\p(Oh? Outsiders! You simply HAVE to stay\\nand learn this special move I recently\\llearned!)",
+  "es": "¿Ooooh? ¡Aaa ee ao!\\p(¿Oh? ¡Forasteros! ¡TENÉIS que quedaros\\ny aprender este movimiento especial\\lque aprendí hace poco!)"
+ },
+ {
+  "id": "0x356D9D",
+  "clase": "dialogo",
+  "en": "Aaa eeeee! Oooo eee aaa!",
+  "es": "Aaa eeeee! Oooo eee aaa!"
+ },
+ {
+  "id": "0x356DB6",
+  "clase": "dialogo",
+  "en": "Aaa eeeee! Oooo eee aaa!\\p(Wonderful! It’s called GRASSY GLIDE,\\nand I’m sure you’ll love it!)",
+  "es": "¡Aaa eeeee! ¡Oooo eee aaa!\\p(¡Maravilloso! Se llama FITOIMPULSO,\\n¡seguro que os encantará!)"
+ },
+ {
+  "id": "0x356E13",
+  "clase": "dialogo",
+  "en": "Wonderful! It’s called GRASSY GLIDE,\\nand I’m sure you’ll love it!",
+  "es": "¡Maravilloso! Se llama FITOIMPULSO,\\n¡seguro que os encantará!"
+ },
+ {
+  "id": "0x356E55",
+  "clase": "dialogo",
+  "en": "Eeeee ooo aaa!",
+  "es": "¡Eeeee ooo aaa!"
+ },
+ {
+  "id": "0x356E64",
+  "clase": "dialogo",
+  "en": "Eeeee ooo aaa!\\p(I hope it helps you in your quest!)",
+  "es": "¡Eeeee ooo aaa!\\p(¡Espero que os ayude en\\nvuestra aventura!)"
+ },
+ {
+  "id": "0x356E98",
+  "clase": "dialogo",
+  "en": "I hope it helps you in your quest!)",
+  "es": "¡Espero que os ayude en\\nvuestra aventura!"
+ },
+ {
+  "id": "0x356EBC",
+  "clase": "dialogo",
+  "en": "Oooo…",
+  "es": "Oooo…"
+ },
+ {
+  "id": "0x356EC2",
+  "clase": "dialogo",
+  "en": "Ooo…\\p(Oh, sorry to bother you then…)",
+  "es": "Ooo…\\p(Oh, perdón por molestar entonces…)"
+ },
+ {
+  "id": "0x356EE7",
+  "clase": "dialogo",
+  "en": "Oh, sorry to bother you then…",
+  "es": "Oh, perdón por molestar entonces…"
+ },
+ {
+  "id": "0x357664",
+  "clase": "dialogo",
+  "en": "MARIO! MARIO! Hold up for just a\\nmoment!",
+  "es": "¡MARIO! ¡MARIO! ¡Espera un momento!"
+ },
+ {
+  "id": "0x35768D",
+  "clase": "dialogo",
+  "en": "I’m glad I caught up to you before you\\nchallenge DONKEY KONG.\\pI have a little gizmo that could help\\nyou with understanding the KONGS!",
+  "es": "Menos mal que te he alcanzado antes de\\nque retes a DONKEY KONG.\\pTengo un pequeño artilugio que podría\\nayudarte a entender a los KONGS."
+ },
+ {
+  "id": "0x357713",
+  "clase": "dialogo",
+  "en": "I’m mighty surprised you were able to\\nmake your way through the kingdom with\\lonly context clues.",
+  "es": "Me sorprende mucho que hayas conseguido\\natravesar el reino solo con pistas\\ldel contexto."
+ },
+ {
+  "id": "0x357774",
+  "clase": "dialogo",
+  "en": "What’s that now? CAPTAIN TOAD helped\\nto interpret them for you?\\pIsn’t that CAPTAIN TOAD amazing! Well,\\nthe translator is still yours so you can\\ltalk to them without needing the\\lCAPTAIN’s help.\\pSay, I have another one for LUIGI.\\pYou wouldn’t happen to know where he is\\nso I can hand it off?",
+  "es": "¿Cómo dices? ¿CAPITÁN TOAD te ayudó\\na interpretarlos?\\p¡Qué increíble es CAPITÁN TOAD!\\nBueno, el traductor sigue siendo tuyo,\\lasí que puedes hablar con ellos sin\\lnecesitar la ayuda de CAPTAIN.\\pOye, tengo otro para LUIGI.\\p¿No sabrás por casualidad dónde está\\npara dárselo?"
+ },
+ {
+  "id": "0x357896",
+  "clase": "dialogo",
+  "en": "LUIGI is with BOWSER?!\\pThat’s troubling to hear… I hope he’s\\nkeeping himself safe.\\pI can’t help but get a bad feeling about\\nthis whole BOWSER and LUIGI situation…\\pI think it’s best you focus on\\ncompleting the C.A.P. CHALLENGE and\\lgetting the POWER STARS before LUIGI\\ldoes.\\pThe PRINCESS and I have been planning\\nsomething for the first person to get\\lall 8, and I’d rather not have LUIGI give\\lBOWSER his POWER STARS.\\pI’ll hold onto his translator for now. Go\\nget your 5th POWER STAR!",
+  "es": "¡¿LUIGI está con BOWSER?!\\pEs preocupante… Espero que se mantenga\\na salvo.\\pNo puedo evitar tener un mal\\npresentimiento con toda esta situación\\lde BOWSER y LUIGI…\\pCreo que lo mejor es que te concentres\\nen completar el DESAFÍO C.A.P.\\ly en conseguir las ESTRELLAS DE PODER\\lantes de que lo haga LUIGI.\\pLa PRINCESA y yo hemos estado planeando\\nalgo para el primero que consiga las 8,\\ly prefiero que LUIGI no le entregue a\\lBOWSER sus ESTRELLAS DE PODER.\\pDe momento me quedaré con su traductor.\\n¡Ve a por tu quinta ESTRELLA DE PODER!"
+ },
+ {
+  "id": "0x357A78",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD"
+ },
+ {
+  "id": "0x357A85",
+  "clase": "dialogo",
+  "en": "Hey! Don’t leave without me!",
+  "es": "¡Eh! ¡No te vayas sin mí!"
+ },
+ {
+  "id": "0x357AA2",
+  "clase": "dialogo",
+  "en": "I better not leave without MARIO.",
+  "es": "Más me vale no irme sin MARIO."
+ },
+ {
+  "id": "0x357AC4",
+  "clase": "suelto",
+  "en": "BOWSER",
+  "es": "BOWSER"
+ },
+ {
+  "id": "0x357ACB",
+  "clase": "dialogo",
+  "en": "ARMY!",
+  "es": "¡EJÉRCITO!"
+ },
+ {
+  "id": "0x357AD1",
+  "clase": "dialogo",
+  "en": "Today, we stand at the precipice of\\ngreatness, on the verge of seizing the\\lultimate prize:\\pTHE GOLDEN BANANA!",
+  "es": "¡Hoy estamos al borde de la grandeza,\\na punto de hacernos con\\lel premio definitivo:\\p¡LA PLÁTANO DE ORO!"
+ },
+ {
+  "id": "0x357B3F",
+  "clase": "dialogo",
+  "en": "Once obtained, those stinky apes will\\nHAVE to turn their sights to me!\\pMy presence will be demanded!",
+  "es": "Una vez conseguida, ¡esos apestosos\\nmonos TENDRÁN que fijarse en mí!\\p¡Exigirán mi presencia!"
+ },
+ {
+  "id": "0x357BA4",
+  "clase": "dialogo",
+  "en": "So rally, my KOOPA TROOPAs!\\pRally, my GOOMBAs!!\\pRally to the call of BOWSER!!!",
+  "es": "¡Así que reuníos, mis KOOPA TROOPAS!\\p¡Reuníos, mis GOOMBAS!!\\p¡Acudid a la llamada de BOWSER!!!"
+ },
+ {
+  "id": "0x357BF3",
+  "clase": "dialogo",
+  "en": "CHARGE!!!",
+  "es": "¡¡¡A LA CARGA!!!"
+ },
+ {
+  "id": "0x357BFD",
+  "clase": "dialogo",
+  "en": "Mamma mia…",
+  "es": "Mamma mia…"
+ },
+ {
+  "id": "0x357C08",
+  "clase": "dialogo",
+  "en": "Ooooo? Aaa ee oo!",
+  "es": "¿Ooooo? ¡Aaa ee oo!"
+ },
+ {
+  "id": "0x357C1A",
+  "clase": "dialogo",
+  "en": "Visitors? Nice to meet ya!",
+  "es": "¿Visitas? ¡Encantado de conocerte!"
+ },
+ {
+  "id": "0x357C35",
+  "clase": "dialogo",
+  "en": "Ooooo? Aaa ee oo!\\p(Visitors? Nice to meet ya!)",
+  "es": "¿Ooooo? ¡Aaa ee oo!\\p(¿Visitas? ¡Encantado de conocerte!)"
+ },
+ {
+  "id": "0x357C64",
+  "clase": "dialogo",
+  "en": "Oooo ooo ooooo!",
+  "es": "Oooo ooo ooooo!"
+ },
+ {
+  "id": "0x357C74",
+  "clase": "dialogo",
+  "en": "Hoo hah hoo! Gotta stay fit!",
+  "es": "¡Hu, ja, hu! ¡Hay que mantenerse en forma!"
+ },
+ {
+  "id": "0x357C91",
+  "clase": "dialogo",
+  "en": "Oooo ooo ooooo!\\p(Hoo hah hoo! Gotta stay fit!)",
+  "es": "¡Oooo ooo ooooo!\\p(¡Hu, ja, hu! ¡Hay que mantenerse\\nen forma!)"
+ },
+ {
+  "id": "0x357CC0",
+  "clase": "dialogo",
+  "en": "Aaa? Eee oo aa!",
+  "es": "Aaa? Eee oo aa!"
+ },
+ {
+  "id": "0x357CD0",
+  "clase": "dialogo",
+  "en": "New to the KONG KAPITAL? Well, there’s\\nplenty to do here! Not that I would\\lknow, this is actually my first time\\loutside in a while.",
+  "es": "¿Nuevo en la KONG KAPITAL?\\n¡Pues aquí hay mucho que hacer!\\lNo es que yo lo sepa, la verdad: esta es\\lmi primera vez fuera en bastante tiempo."
+ },
+ {
+  "id": "0x357D54",
+  "clase": "dialogo",
+  "en": "Aaa? Eee oo aa!\\p(New to the KONG KAPITAL? Well, there’s\\nplenty to do here! Not that I would\\lknow, this is actually my first time\\loutside in a while.)",
+  "es": "¿Aaa? ¡Eee oo aa!\\p(¿Nuevo en la KONG KAPITAL?\\n¡Pues aquí hay mucho que hacer!\\lNo es que yo lo sepa, la verdad: esta es\\lmi primera vez fuera en bastante tiempo.)"
+ },
+ {
+  "id": "0x357DEA",
+  "clase": "dialogo",
+  "en": "Eee oo?",
+  "es": "Eee oo?"
+ },
+ {
+  "id": "0x357DF2",
+  "clase": "dialogo",
+  "en": "Oo aa oo, aa ee!",
+  "es": "Oo aa oo, aa ee!"
+ },
+ {
+  "id": "0x357E03",
+  "clase": "dialogo",
+  "en": "Want to see the castle?",
+  "es": "¿Quieres ver el castillo?"
+ },
+ {
+  "id": "0x357E1B",
+  "clase": "dialogo",
+  "en": "I want to challenge it, but I can’t swim\\nup waterfalls!",
+  "es": "¡Quiero retarlo, pero no puedo subir\\nnadando por las cascadas!"
+ },
+ {
+  "id": "0x357E53",
+  "clase": "dialogo",
+  "en": "Eee oo?\\n(Want to see the castle?)",
+  "es": "Eee oo? (¿Quieres ver el castillo?)"
+ },
+ {
+  "id": "0x357E75",
+  "clase": "dialogo",
+  "en": "Oo aa oo, aa ee!\\p(I want to challenge it, but I can’t swim\\nup waterfalls!)",
+  "es": "¡Oo aa oo, aa ee!\\p(¡Quiero retarlo, pero no puedo subir\\nnadando por las cascadas!)"
+ },
+ {
+  "id": "0x357EC0",
+  "clase": "dialogo",
+  "en": "Finally, I can understand what everyone\\nis saying thanks to this translator!\\pPROFESSOR E. GADD makes some really\\nhandy inventions, doesn’t he?",
+  "es": "¡Por fin puedo entender lo que dice todo\\nel mundo gracias a este traductor!\\pEl PROFESOR FESOR hace inventos\\nrealmente útiles, ¿verdad?"
+ },
+ {
+  "id": "0x357F4F",
+  "clase": "dialogo",
+  "en": "Do you want to go back up the\\nWATERFALL and challenge DONKEY KONG\\lagain?",
+  "es": "¿Quieres volver a subir por la CASCADA y\\nretar de nuevo a DONKEY KONG?"
+ },
+ {
+  "id": "0x357F98",
+  "clase": "dialogo",
+  "en": "MARIO went up the WATERFALL!",
+  "es": "¡MARIO ha subido por la CASCADA!"
+ },
+ {
+  "id": "0x357FB5",
+  "clase": "dialogo",
+  "en": "You’ve already gotten the JUNGLE\\nKINGDOM POWER STAR.",
+  "es": "Ya has conseguido la ESTRELLA DE PODER\\ndel REINO DE LA JUNGLA."
+ },
+ {
+  "id": "0x357FEA",
+  "clase": "dialogo",
+  "en": "Looks like you might be able to go up\\nthis WATERFALL…",
+  "es": "Parece que quizá puedas subir por\\nesta CASCADA…"
+ },
+ {
+  "id": "0x358020",
+  "clase": "dialogo",
+  "en": "DONKEY KONG’s palace is up ahead! I\\nhear he’s been doing WILD BATTLEs as\\lhis way of testing C.A.P. CHALLENGERs\\pAre you ready to face his GRASS-type\\nand FIGHTING-type CAPTURES?",
+  "es": "¡El palacio de DONKEY KONG está\\nahí delante! Me han dicho que hace\\lCOMBATES SALVAJES para poner a prueba\\la los aspirantes al DESAFÍO C.A.P.\\p¿Estás listo para enfrentarte a\\nsus CAPTURAS de tipo PLANTA y LUCHA?"
+ },
+ {
+  "id": "0x3580D0",
+  "clase": "dialogo",
+  "en": "IT’S ON\\nLIKE DONKEY KONG",
+  "es": "¡SE ARMÓ LA DE DONKEY KONG!"
+ },
+ {
+  "id": "0x358E88",
+  "clase": "dialogo",
+  "en": "Do not save. Reset when you are done\\nexploring.",
+  "es": "No guardes la partida. Reinicia cuando\\ntermines de explorar."
+ },
+ {
+  "id": "0x358EBE",
+  "clase": "dialogo",
+  "en": "seeker 9999\\nstay set",
+  "es": "seeker 9999 stay set"
+ },
+ {
+  "id": "0x358EE7",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD"
+ },
+ {
+  "id": "0x358EF4",
+  "clase": "dialogo",
+  "en": "I AM LITERALLY RIGHT HERE!",
+  "es": "¡ESTOY LITERALMENTE AQUÍ!"
+ },
+ {
+  "id": "0x358F0F",
+  "clase": "suelto",
+  "en": "BOWSER",
+  "es": "BOWSER"
+ },
+ {
+  "id": "0x358F16",
+  "clase": "dialogo",
+  "en": "ENOUGH OF THIS DRIVEL!\\nKAMEK!",
+  "es": "¡BASTA YA DE TANTA PARRAFADA! ¡KAMEK!"
+ },
+ {
+  "id": "0x358F34",
+  "clase": "suelto",
+  "en": "KAMEK",
+  "es": "KAMEK"
+ },
+ {
+  "id": "0x358F3A",
+  "clase": "dialogo",
+  "en": "Yes, your potassiumness?",
+  "es": "¿Sí, su potasiedad?"
+ },
+ {
+  "id": "0x358F53",
+  "clase": "dialogo",
+  "en": "It’s time for our WILD BATTLE strategy\\nto DESTROY MARIO!",
+  "es": "¡Ha llegado la hora de nuestra estrategia\\nde COMBATE SALVAJE para DESTRUIR\\la MARIO!"
+ },
+ {
+  "id": "0x358F8C",
+  "clase": "dialogo",
+  "en": "MARIO, I have an idea. Play along.",
+  "es": "MARIO, tengo una idea. Sígueme el juego."
+ },
+ {
+  "id": "0x358FAF",
+  "clase": "dialogo",
+  "en": "You’re in for it now! KAMEK taught me\\nabout SPREAD MOVES!",
+  "es": "¡Ahora te vas a enterar! ¡KAMEK me ha\\nenseñado sobre los SPREAD MOVES!"
+ },
+ {
+  "id": "0x359043",
+  "clase": "dialogo",
+  "en": "MARIO and CAPTAIN TOAD whited out!",
+  "es": "¡MARIO y CAPITÁN TOAD se han quedado\\nfuera de combate!"
+ },
+ {
+  "id": "0x359066",
+  "clase": "dialogo",
+  "en": "KAMEK! WHAT KIND OF BATTLING WAS\\nTHAT?!\\pYour CAPTURES couldn’t last more than 2\\nturns against MARIO!",
+  "es": "¡KAMEK! ¡¿QUÉ CLASE DE COMBATE HA\\nSIDO ESE?!\\p¡Tus CAPTURAS no han aguantado más de\\ndos turnos contra MARIO!"
+ },
+ {
+  "id": "0x3590CB",
+  "clase": "dialogo",
+  "en": "But sire…",
+  "es": "Pero, majestad…"
+ },
+ {
+  "id": "0x3590D5",
+  "clase": "dialogo",
+  "en": "I don’t want to hear it!\\pI want a full battle report on how you\\ncould have performed better!",
+  "es": "¡No quiero oír excusas!\\pQuiero un informe completo del combate\\nsobre cómo podrías haberlo hecho mejor."
+ },
+ {
+  "id": "0x359132",
+  "clase": "dialogo",
+  "en": "BAH! No matter! With this GOLDEN BANANA\\nour teams can come back to full\\lstrength!",
+  "es": "¡BAH! ¡Da igual! ¡Con este PLÁTANO DE\\nORO nuestros equipos recuperarán toda\\lsu fuerza!"
+ },
+ {
+  "id": "0x359184",
+  "clase": "dialogo",
+  "en": "WHAT?! WHERE IS MY GOLDEN BANANA?!",
+  "es": "¡¿QUÉ?! ¡¿DÓNDE ESTÁ MI PLÁTANO DE ORO?!"
+ },
+ {
+  "id": "0x3591A7",
+  "clase": "dialogo",
+  "en": "WHY YOU LITTLE-",
+  "es": "¡¿PERO TÚ, PEQUEÑO-?!"
+ },
+ {
+  "id": "0x3591B7",
+  "clase": "dialogo",
+  "en": "You’ve lost all your leverage, BOWSER.\\nGive up!",
+  "es": "Has perdido toda tu ventaja, BOWSER.\\n¡Ríndete!"
+ },
+ {
+  "id": "0x3591EB",
+  "clase": "dialogo",
+  "en": "I would listen to the mushroom if I were\\nyou.",
+  "es": "Yo que tú, haría caso al mushroom."
+ },
+ {
+  "id": "0x359219",
+  "clase": "dialogo",
+  "en": "The KONG ARMY!",
+  "es": "¡El EJÉRCITO KONG!"
+ },
+ {
+  "id": "0x359228",
+  "clase": "suelto",
+  "en": "CRANKY KONG",
+  "es": "CRANKY KONG"
+ },
+ {
+  "id": "0x359234",
+  "clase": "dialogo",
+  "en": "We would have come sooner but we\\nwanted to watch DK beat the 1-UP out\\lof LUIGI some more.",
+  "es": "Habríamos venido antes, pero queríamos\\nver cómo DK le arrancaba más 1-UP\\la LUIGI."
+ },
+ {
+  "id": "0x35928E",
+  "clase": "dialogo",
+  "en": "{FONT 00}So that’s where he’s been.",
+  "es": "{FONT 00}Así que ahí es donde ha estado."
+ },
+ {
+  "id": "0x3592AC",
+  "clase": "dialogo",
+  "en": "Look, I think it’s best you two make like\\na couple of bananas and split-HAH!",
+  "es": "Mirad, creo que lo mejor es que\\nos separéis como dos plátanos…\\l¡en un banana split! ¡JAH!"
+ },
+ {
+  "id": "0x3592F9",
+  "clase": "dialogo",
+  "en": "{FONT 00}That’s funny-I should write that down.",
+  "es": "{FONT 00}Qué gracioso. Debería apuntarlo."
+ },
+ {
+  "id": "0x359323",
+  "clase": "dialogo",
+  "en": "KONGS!",
+  "es": "¡KONGS!"
+ },
+ {
+  "id": "0x35932A",
+  "clase": "dialogo",
+  "en": "OOO!",
+  "es": "¡OOO!"
+ },
+ {
+  "id": "0x35932F",
+  "clase": "dialogo",
+  "en": "YEAH YEAH we get it!",
+  "es": "¡SÍ, SÍ, LO PILLAMOS!"
+ },
+ {
+  "id": "0x359344",
+  "clase": "dialogo",
+  "en": "We’ll be seeing you again soon, MARIO.",
+  "es": "Nos veremos pronto, MARIO."
+ },
+ {
+  "id": "0x35936B",
+  "clase": "dialogo",
+  "en": "BAHAHAHA!",
+  "es": "¡BUAJAJAJÁ!"
+ },
+ {
+  "id": "0x359375",
+  "clase": "dialogo",
+  "en": "MARIO and CAPTAIN TOAD. Thank you so\\nmuch for driving BOWSER out of here and\\lkeeping the GOLDEN BANANA out of his\\lgrasp.\\pI’ll be taking that back now.",
+  "es": "MARIO y CAPITÁN TOAD. Muchísimas\\ngracias por echar a BOWSER de aquí y\\lpor evitar que el PLÁTANO DE ORO cayera\\len sus garras.\\pAhora me la llevo."
+ },
+ {
+  "id": "0x35940C",
+  "clase": "dialogo",
+  "en": "Now enough monkeying\\naround-HAAAAAAAH!",
+  "es": "Ahora, basta de hacer el mono…\\n¡¡JAAAAAAAH!!"
+ },
+ {
+  "id": "0x359433",
+  "clase": "dialogo",
+  "en": "{FONT 00}You see what I did there.\\pWe’re-we’re monkeys, so monkeying\\naround-but we’re actually not-kongs\\lare apes, not monkeys-I crack myself\\lup-here’s a flier-I have a weekly\\lcomedy night.",
+  "es": "{FONT 00}¿Veis lo que he hecho ahí?\\p¡So-somos monos, hacer el mono…!\\nBueno, no: los KONGS son simios,\\lno monos… ¡me parto yo solo!\\nToma, un folleto: tengo\\lun show de humor semanal."
+ },
+ {
+  "id": "0x3594EB",
+  "clase": "dialogo",
+  "en": "The palace will now be open for you to\\nchallenge DONKEY KONG for the POWER\\lSTAR.\\pBe ready. BAHAHAHA!",
+  "es": "El palacio ya está abierto para que retes\\na DONKEY KONG por la ESTRELLA DE PODER.\\p¡Prepárate! ¡BUAJAJAJÁ!"
+ },
+ {
+  "id": "0x359550",
+  "clase": "dialogo",
+  "en": "I feel like I’m forgetting something.",
+  "es": "Tengo la sensación de que\\nse me olvida algo."
+ },
+ {
+  "id": "0x359579",
+  "clase": "dialogo",
+  "en": "A-Ae-Ooe.",
+  "es": "A-Ae-Ooe."
+ },
+ {
+  "id": "0x359583",
+  "clase": "dialogo",
+  "en": "That’s right!",
+  "es": "¡Así es!"
+ },
+ {
+  "id": "0x359591",
+  "clase": "dialogo",
+  "en": "You’ll need this to climb the waterfall.",
+  "es": "Necesitarás esto para subir la cascada."
+ },
+ {
+  "id": "0x3595BA",
+  "clase": "dialogo",
+  "en": "CRANKY KONG installed the JET\\nATTACHMENT to your KOOPA SHELL!",
+  "es": "¡CRANKY KONG ha instalado el ACCESORIO\\nJET en tu CAPARAZÓN KOOPA!"
+ },
+ {
+  "id": "0x3595F8",
+  "clase": "dialogo",
+  "en": "There’s a river path behind ya that can\\ntake you to back to the KAPITAL.\\pIf you ask me, it’s a really great way\\nto…esc-APE! BAHAHAHA!",
+  "es": "Hay un sendero junto al río, detrás de ti,\\nque puede llevarte de vuelta a\\lla KAPITAL.\\pSi me preguntas, es una forma genial de…\\n¡esc-SIMIO! ¡BUAJAJAJÁ!"
+ },
+ {
+  "id": "0x35967E",
+  "clase": "dialogo",
+  "en": "{FONT 00}See, now I said ape-because we’re\\nactually apes-and escape has the word\\lape in it-oh everyone is going to love\\lthat one-I am on fire\\ltoday-I’m…u-cheeky! I think that’s my\\lbest one so far…",
+  "es": "{FONT 00}¿Lo veis? Lo he dicho por “simio”,\\nporque somos simios de verdad, y\\l“escapar” lleva un simio dentro…\\n¡Ay, todo el mundo lo va a adorar!\\lHoy estoy que ardo… ¡soy tu-caradura!\\lMi mejor chiste hasta ahora…"
+ },
+ {
+  "id": "0x35973D",
+  "clase": "dialogo",
+  "en": "Well MARIO, I think it’s time for me to\\nhead back home to TOAD TOWN.\\pDon’t look so sad, we’ll see each other\\nagain for another adventure! Oh, and\\lhere’s a little gift from me to you.",
+  "es": "Bueno, MARIO, creo que ya es hora de\\nvolver a casa, a VILLA TOAD.\\pNo pongas esa cara tan triste,\\n¡nos volveremos a ver en otra aventura!\\lAh, y aquí tienes un pequeño regalo de\\lmi parte."
+ },
+ {
+  "id": "0x3597F4",
+  "clase": "dialogo",
+  "en": "CAPTAIN TOAD gives you all his CAPTURES\\nand important items!",
+  "es": "¡CAPITÁN TOAD te da todas sus CAPTURAS\\ny objetos importantes!"
+ },
+ {
+  "id": "0x359831",
+  "clase": "dialogo",
+  "en": "I think the majority of my party and\\nbag will be better use if you had them.\\pThey’ll be sent to the last box of your\\nPC, though I’m keeping my HAMMER BRO!\\pNow, get those POWER STARS before\\nBOWSER and LUIGI do!\\pGood luck MARIO!",
+  "es": "Creo que la mayoría de mi equipo y de\\nmi mochila te serán de más utilidad a ti.\\pIrán a la última caja de tu PC, ¡aunque\\nme quedo con mi HERMANO MARTILLO!\\pAhora, ¡ve a por esas ESTRELLAS DE PODER\\nantes de que BOWSER y LUIGI lo hagan!\\p¡Buena suerte, MARIO!"
+ },
+ {
+  "id": "0x359914",
+  "clase": "dialogo",
+  "en": "CAPTAIN TOAD has left the party.",
+  "es": "CAPITÁN TOAD ha abandonado el equipo."
+ },
+ {
+  "id": "0x359935",
+  "clase": "dialogo",
+  "en": "Because this is a Nuzlocke, CAPTAIN\\nTOAD’s party will not be given to you.",
+  "es": "Como esto es un Nuzlocke, no se te dará\\nel equipo de CAPITÁN TOAD."
+ },
+ {
+  "id": "0x359980",
+  "clase": "dialogo",
+  "en": "OOOO?!? AAAA EEEE!!!",
+  "es": "OOOO?!? AAAA EEEE!!!"
+ },
+ {
+  "id": "0x359995",
+  "clase": "dialogo",
+  "en": "Excellent work as always, your\\nexplosiveness.",
+  "es": "Excelente trabajo, como siempre,\\nsu explosividad."
+ },
+ {
+  "id": "0x3599C3",
+  "clase": "dialogo",
+  "en": "GAHAHAHAHA! Now nothing stands\\nbetween us and the GOLDEN BANANA!\\pKAMEK! We’re going in!",
+  "es": "¡GUAJAJAJAJÁ! ¡Ahora nada se interpone\\nentre nosotros y el PLÁTANO DE ORO!\\p¡KAMEK! ¡Vamos a entrar!"
+ },
+ {
+  "id": "0x359A1B",
+  "clase": "dialogo",
+  "en": "Looks like this is it, MARIO. We better\\nmake sure we’re prepared before we take\\lon BOWSER!",
+  "es": "Parece que ha llegado el momento, MARIO.\\nMás vale que nos aseguremos de estar\\lpreparados antes de enfrentarnos\\la BOWSER."
+ },
+ {
+  "id": "0x359A76",
+  "clase": "dialogo",
+  "en": "What do you MEAN you lost it!?",
+  "es": "¡¿Cómo que lo has PERDIDO?!"
+ },
+ {
+  "id": "0x359A95",
+  "clase": "suelto",
+  "en": "GUARDIAN",
+  "es": "GUARDIÁN"
+ },
+ {
+  "id": "0x359A9E",
+  "clase": "dialogo",
+  "en": "I mean I LOST it! L-O-S-T!\\pCan’t give you what I don’t have!",
+  "es": "¡Quiero decir que lo PERDÍ!\\n¡P-E-R-D-I-D-O!\\p¡No puedo darte lo que no tengo!"
+ },
+ {
+  "id": "0x359ADB",
+  "clase": "dialogo",
+  "en": "NO!",
+  "es": "¡NO!"
+ },
+ {
+  "id": "0x359AE4",
+  "clase": "dialogo",
+  "en": "NOOOOOOOOOOOOOOOOO!!",
+  "es": "¡NOOOOOOOOOOOOOOOOOO!!"
+ },
+ {
+  "id": "0x359AF9",
+  "clase": "dialogo",
+  "en": "How do you lose an all-powerful\\nartifact!\\pIsn’t your JOB to protect and watch\\nover the GOLDEN BANANA?!",
+  "es": "¡¿Cómo se puede perder\\nun artefacto todopoderoso?!\\p¡¿No es tu TRABAJO proteger y vigilar\\nel PLÁTANO DE ORO?!"
+ },
+ {
+  "id": "0x359B60",
+  "clase": "dialogo",
+  "en": "Eh, it always felt so useless, just\\nsitting on that pedestal.",
+  "es": "Bah, siempre me pareció inútil,\\nsolo estar ahí encima de ese pedestal."
+ },
+ {
+  "id": "0x359B9E",
+  "clase": "dialogo",
+  "en": "So I decided to use it to clean my\\ntoilet.\\pHaven’t seen it since.",
+  "es": "Así que decidí usarla para limpiar\\nel váter.\\pNo la he vuelto a ver desde entonces."
+ },
+ {
+  "id": "0x359BE0",
+  "clase": "dialogo",
+  "en": "KAMEK.",
+  "es": "KAMEK."
+ },
+ {
+  "id": "0x359BE7",
+  "clase": "dialogo",
+  "en": "Of course, your ruefulness.",
+  "es": "Por supuesto, su lamentabilidad."
+ },
+ {
+  "id": "0x359C03",
+  "clase": "dialogo",
+  "en": "What the-put me down! What are you\\ndoing to me?",
+  "es": "¡¿Qué…?! ¡Bájame! ¿Qué\\nme estás haciendo?"
+ },
+ {
+  "id": "0x359C33",
+  "clase": "dialogo",
+  "en": "AAAAAAAAAAAAAAAAAAAAAHHHHHH…",
+  "es": "AAAAAAAAAAAAAAAAAAAAAHHHHHH…"
+ },
+ {
+  "id": "0x359C50",
+  "clase": "dialogo",
+  "en": "Go…search for the GOLDEN BANANA,\\nKAMEK.",
+  "es": "Ve… busca el PLÁTANO DE ORO, KAMEK."
+ },
+ {
+  "id": "0x359C78",
+  "clase": "dialogo",
+  "en": "{FONT 00}sigh…{FONT 01}\\pOf course, sire.",
+  "es": "{FONT 00}Uf…{FONT 01}\\pPor supuesto, majestad."
+ },
+ {
+  "id": "0x359C95",
+  "clase": "dialogo",
+  "en": "About time you showed up, MARIO!\\pYou’re just in time to witness the\\nretrieval of the great GOLDEN BANANA!",
+  "es": "¡Ya era hora de que aparecieras, MARIO!\\p¡Llegas justo a tiempo de ver cómo\\nrecuperan la gran PLÁTANO DE ORO!"
+ },
+ {
+  "id": "0x359CFF",
+  "clase": "dialogo",
+  "en": "KAMEK!",
+  "es": "¡KAMEK!"
+ },
+ {
+  "id": "0x359D06",
+  "clase": "dialogo",
+  "en": "I found the GOLDEN BANANA, your\\nrancidness.\\pHere, please, take it off my claws\\nalready…",
+  "es": "Encontré el PLÁTANO DE ORO,\\nsu rancidez.\\pTenga, por favor, quítemela ya de\\nlas garras…"
+ },
+ {
+  "id": "0x359D5E",
+  "clase": "dialogo",
+  "en": "BAHAHA! Just like taking a banana from\\na monkey!\\p{FONT 00}Why is it wet?{FONT 01}",
+  "es": "¡BUAJA! ¡Como quitarle un plátano\\na un mono!\\p{FONT 00}¿Por qué está mojada?{FONT 01}"
+ },
+ {
+  "id": "0x359DA4",
+  "clase": "dialogo",
+  "en": "Now then, MARIO, as I was saying…\\pIt’s about time you showed up!",
+  "es": "Bueno, MARIO, como decía…\\p¡Ya era hora de que aparecieras!"
+ },
+ {
+  "id": "0x359DE5",
+  "clase": "dialogo",
+  "en": "And he’s joined by me, CAPTAIN TOAD!",
+  "es": "¡Y viene acompañado de mí, CAPITÁN TOAD!"
+ },
+ {
+  "id": "0x359E17",
+  "clase": "dialogo",
+  "en": "Riiiiiiiiiight.",
+  "es": "Claaaaro."
+ },
+ {
+  "id": "0x359E27",
+  "clase": "dialogo",
+  "en": "I’ve been here the whole time!",
+  "es": "¡He estado aquí todo el tiempo!"
+ },
+ {
+  "id": "0x359E46",
+  "clase": "dialogo",
+  "en": "You have?",
+  "es": "¿Ah, sí?"
+ },
+ {
+  "id": "0x359E50",
+  "clase": "dialogo",
+  "en": "What do you mean?!\\pMARIO and I have been working together\\nthis entire WORLD!",
+  "es": "¡¿Cómo que “ah, sí”?!\\p¡MARIO y yo llevamos todo este MUNDO\\ntrabajando juntos!"
+ },
+ {
+  "id": "0x359E9D",
+  "clase": "dialogo",
+  "en": "Let me think…",
+  "es": "A ver, déjame pensar…"
+ },
+ {
+  "id": "0x359EAB",
+  "clase": "dialogo",
+  "en": "Aaaa! Ooo eee!!!",
+  "es": "Aaaa! Ooo eee!!!"
+ },
+ {
+  "id": "0x359EBC",
+  "clase": "dialogo",
+  "en": "Please! Stomp that KOOPA!!!",
+  "es": "¡Por favor! ¡Pisa a ese KOOPA!!!"
+ },
+ {
+  "id": "0x359ED8",
+  "clase": "dialogo",
+  "en": "Aaaa! Ooo eee!!!\\p(Please! Stomp that KOOPA!!!)",
+  "es": "¡¡Aaaa!! ¡¡Ooo eee!!!\\p(¡Por favor! ¡Pisa a ese KOOPA!!!)"
+ },
+ {
+  "id": "0x359F07",
+  "clase": "dialogo",
+  "en": "Eeee, oooo…BANANA…",
+  "es": "Eeee, oooo…BANANA…"
+ },
+ {
+  "id": "0x359F1A",
+  "clase": "dialogo",
+  "en": "No, not the golden…BANANA…",
+  "es": "No, no la dorada…BANANA…"
+ },
+ {
+  "id": "0x359F35",
+  "clase": "dialogo",
+  "en": "Eeee, oooo…BANANA…\\p(No, not the golden…BANANA…)",
+  "es": "Eeee, oooo…BANANA…\\p(No, no la dorada…BANANA…)"
+ },
+ {
+  "id": "0x359F65",
+  "clase": "dialogo",
+  "en": "Hey! Don’t leave without me!",
+  "es": "¡Eh! ¡No te vayas sin mí!"
+ },
+ {
+  "id": "0x359F82",
+  "clase": "dialogo",
+  "en": "I better not leave without MARIO.",
+  "es": "Más me vale no irme sin MARIO."
+ },
+ {
+  "id": "0x35A025",
+  "clase": "dialogo",
+  "en": "My family loves going on vacation to\\nthe jungle. One of the fun things we do\\lis make new grass skirts out of the long\\lgrass.",
+  "es": "A mi familia le encanta ir de vacaciones\\na la jungla. Una de las cosas más\\ldivertidas que hacemos es hacer faldas\\lde hierba nuevas con la hierba alta."
+ },
+ {
+  "id": "0x35A0A2",
+  "clase": "dialogo",
+  "en": "Hi MARIO! How’s your TATTLEDEX going\\nalong? I heard you can get a really\\lspecial prize if you can record all of\\lthem.",
+  "es": "¡Hola, MARIO! ¿Qué tal va tu TATTLEDEX?\\nHe oído que si las registras todas\\lpuedes conseguir un premio muy especial."
+ },
+ {
+  "id": "0x35A920",
+  "clase": "dialogo",
+  "en": "A! Aaa aa a!",
+  "es": "A! Aaa aa a!"
+ },
+ {
+  "id": "0x35A92D",
+  "clase": "dialogo",
+  "en": "This is where CRANKY KONG did his\\nfamous banana act!\\pNo one could stay in their seats!",
+  "es": "¡Aquí es donde CRANKY KONG hizo\\nsu famoso número del plátano!\\p¡Nadie podía quedarse sentado!"
+ },
+ {
+  "id": "0x35A984",
+  "clase": "dialogo",
+  "en": "A! Aaa aa a!\\p(This is where CRANKY KONG did his\\nfamous banana act!\\pNo one could stay in their seats!)",
+  "es": "¡A! ¡Aaa aa a!\\p(¡Aquí es donde CRANKY KONG hizo\\nsu famoso número del plátano!\\p¡Nadie podía quedarse sentado!)"
+ },
+ {
+  "id": "0x35A9EA",
+  "clase": "dialogo",
+  "en": "CRANKY KONG’s comedy show is about to\\nstart. Would you like to take a seat?",
+  "es": "El espectáculo de humor de CRANKY\\nKONG está a punto de empezar.\\l¿Quieres sentarte?"
+ },
+ {
+  "id": "0x35AA36",
+  "clase": "dialogo",
+  "en": "Ooooeee. Aa ee.",
+  "es": "Ooooeee. Aa ee."
+ },
+ {
+  "id": "0x35AA46",
+  "clase": "dialogo",
+  "en": "It takes a lot of courage to come up on\\nstage and perform.\\pJust being here makes me so nervous…",
+  "es": "Hace falta mucho valor para subir\\nal escenario y actuar.\\pSolo estar aquí ya me pone de\\nlos nervios…"
+ },
+ {
+  "id": "0x35AAA6",
+  "clase": "dialogo",
+  "en": "Ooooeee. Aa ee.\\p(It takes a lot of courage to come up on\\nstage and perform.\\pJust being here makes me so nervous…)",
+  "es": "Ooooeee. Aa ee.\\p(Hace falta mucho valor para subir\\nal escenario y actuar.\\pSolo estar aquí ya me pone de\\nlos nervios…)"
+ },
+ {
+  "id": "0x35AB1F",
+  "clase": "dialogo",
+  "en": "And now, the moment you’ve all been\\nwaiting for. Put your hands together\\lfor ME! CRANKY KOOOOOOOOOOOOOOOOONG!",
+  "es": "¡Y ahora, el momento que todos\\nesperabais! ¡Un fuerte aplauso para MÍ!\\l¡CRANKY KOOOOOOOOOOOOOOOOONG!"
+ },
+ {
+  "id": "0x35AB8D",
+  "clase": "dialogo",
+  "en": "GOOD EVENING KONG\\nKAPITAAAAAAAAAAAAAL!\\pI CAME OUT OF A TREE!",
+  "es": "¡BUENAS NOCHES,\\nKONG KAPITAAAAAAAAAAAAL!\\p¡SALÍ DE UN ÁRBOL!"
+ },
+ {
+  "id": "0x35ABCA",
+  "clase": "dialogo",
+  "en": "I love coming back to J-APES every\\nweek. You guys-\\pmy crowd-\\pmy citizens-\\pmy KONG-munity-\\pmake me happy to be KING…",
+  "es": "¡Me encanta volver a J-APES cada semana!\\nVosotros-\\pmi público-\\pmis ciudadanos-\\pmi KONG-munidad-\\pme hace feliz ser REY…"
+ },
+ {
+  "id": "0x35AC3E",
+  "clase": "dialogo",
+  "en": "You know, growing up, I was told that I\\nwas going to be a poor KING.",
+  "es": "Ya sabéis, de pequeño me decían que iba\\na ser un REY pobre."
+ },
+ {
+  "id": "0x35AC83",
+  "clase": "dialogo",
+  "en": "My father, the KING before me, amazing\\nKONG, said I wasn’t fit to be one. He\\lalways told me to…",
+  "es": "Mi padre, el asombroso KONG, que era\\nREY antes que yo, decía que no estaba\\lhecho para serlo. Siempre me decía que…"
+ },
+ {
+  "id": "0x35ACE9",
+  "clase": "dialogo",
+  "en": "STOP MONKEYING AROUND!",
+  "es": "¡DEJA DE HACER EL MONO!"
+ },
+ {
+  "id": "0x35AD00",
+  "clase": "dialogo",
+  "en": "I was a piece of work.\\pI was such a piece of work he would call\\nme…",
+  "es": "Era todo un personaje.\\pTanto que me llamaba…"
+ },
+ {
+  "id": "0x35AD44",
+  "clase": "dialogo",
+  "en": "MONKEY BUSINESS!",
+  "es": "¡TONTERÍAS DE MONO!"
+ },
+ {
+  "id": "0x35AD55",
+  "clase": "dialogo",
+  "en": "I couldn’t stop! Honestly, I thought I\\nwas better fit as the court jester!",
+  "es": "¡No podía parar! La verdad es que\\npensaba que servía más para bufón de\\lla corte."
+ },
+ {
+  "id": "0x35ADA0",
+  "clase": "dialogo",
+  "en": "And today I can’t help but laugh\\nthinking back.",
+  "es": "Y hoy no puedo evitar reírme\\nal recordarlo."
+ },
+ {
+  "id": "0x35ADD0",
+  "clase": "dialogo",
+  "en": "This job was destined to be mine since\\nbirth.\\pMy destiny was already predetermined.",
+  "es": "Este trabajo estaba destinado a ser mío\\ndesde que nací.\\pMi destino ya estaba predeterminado."
+ },
+ {
+  "id": "0x35AE24",
+  "clase": "dialogo",
+  "en": "I was so shortsighted to think…",
+  "es": "Qué corto de miras fui al pensar…"
+ },
+ {
+  "id": "0x35AE44",
+  "clase": "dialogo",
+  "en": "I wasn’t going to be your court jester\\nevery week of my LIIIIIIIIIIIIFE!",
+  "es": "¡No iba a ser vuestro bufón de la corte\\ncada semana de mi VIIIIIIIIDA!"
+ },
+ {
+  "id": "0x35AE8D",
+  "clase": "dialogo",
+  "en": "CRANKY! CRANKY!\\nCRANKY! CRANKY!",
+  "es": "¡CRANKY! ¡CRANKY! ¡CRANKY! ¡CRANKY!"
+ },
+ {
+  "id": "0x35AEAD",
+  "clase": "dialogo",
+  "en": "It’s going to sound shocking, but I\\ndidn’t want to be king growing up.",
+  "es": "Suena sorprendente, pero de pequeño no\\nquería ser rey."
+ },
+ {
+  "id": "0x35AEF4",
+  "clase": "dialogo",
+  "en": "I had 3 things on my mind when I was\\nyounger: upgrading my kart, which\\lbanana I was going to have for dinner,\\land taking out the girl of my dreams…",
+  "es": "Cuando era más joven tenía tres\\ncosas en la cabeza: mejorar mi kart,\\lqué plátano iba a cenar y salir con\\lla chica de mis sueños…"
+ },
+ {
+  "id": "0x35AF88",
+  "clase": "dialogo",
+  "en": "Taking her out of her plumber\\nboyfriend’s life!",
+  "es": "¡Sacarla de la vida de su novio PLUMBER!"
+ },
+ {
+  "id": "0x35AFB8",
+  "clase": "dialogo",
+  "en": "Hey, and wouldn’t you know it, MARIO is\\nhere at my show!\\pTruth be told,\\nI also wanted to take MARIO out.\\pOut of my life with BARRELS!",
+  "es": "¡Eh, y quién lo iba a decir: MARIO está\\naquí, en mi espectáculo!\\pA decir verdad, yo también quería\\nquitarme de en medio a MARIO.\\p¡Fuera de mi vida, con los BARRELS!"
+ },
+ {
+  "id": "0x35B03E",
+  "clase": "dialogo",
+  "en": "Let’s give MARIO a round of applause for\\nbeing a great sport!",
+  "es": "¡Un aplauso para MARIO por ser\\nun gran deportista!"
+ },
+ {
+  "id": "0x35B07C",
+  "clase": "dialogo",
+  "en": "On occasion he’ll help us out, but only\\nwhen it’s for his very special PRINCESS!\\pHe’s got it all figured out.",
+  "es": "De vez en cuando nos echa una mano,\\npero solo cuando es por su PRINCESA\\ltan especial.\\pLo tiene todo muy bien planeado."
+ },
+ {
+  "id": "0x35B0EA",
+  "clase": "dialogo",
+  "en": "Oh to think my life was all figured out.",
+  "es": "Ay, cómo me gustaría pensar que mi vida\\nestaba toda planeada."
+ },
+ {
+  "id": "0x35B113",
+  "clase": "dialogo",
+  "en": "Just by looking at the crowd I can see\\nmost of you are in the process of\\lfiguring it out.",
+  "es": "Solo con mirar al público veo que\\nla mayoría de vosotros estáis en pleno\\lproceso de averiguarlo."
+ },
+ {
+  "id": "0x35B16D",
+  "clase": "dialogo",
+  "en": "I see you in the front have a banana\\nmartini in one hand, your sweetie in the\\lother, and I can only assume you’re\\lJUNGLING to pay off your kart\\lpayments!\\pLet me guess…loan from the CASINO\\nKINGDOM?",
+  "es": "Veo que los de la primera fila tenéis\\nun martini de plátano en una mano,\\la vuestra pareja en la otra, y solo\\lpuedo suponer que estáis JUNGLEANDO\\lpara pagar las cuotas de vuestro kart.\\pA ver… ¿un préstamo del CASINO KINGDOM?"
+ },
+ {
+  "id": "0x35B232",
+  "clase": "dialogo",
+  "en": "I see that guilty face! You’re probably\\nalso the type to do some gambling here\\land there.\\pBut that’s nothing to be ashamed of,\\nwe’ve all played a table of cards before.\\pIf it was up to me, we’d be called\\nCHIP-panzees!",
+  "es": "¡Veo esa cara de culpabilidad! Seguro que\\ntambién sois de los que apuestan de vez\\len cuando.\\pPero no hay de qué avergonzarse, todos\\nhemos jugado alguna vez a las cartas.\\pSi dependiera de mí, ¡nos\\nllamaríamos FICHIMPANCÉS!"
+ },
+ {
+  "id": "0x35B30C",
+  "clase": "dialogo",
+  "en": "Well then, it looks like I’ve warmed you\\nall for the next 2 HOURS OF MY\\lSHOOOOOOOOOOOW!",
+  "es": "¡Bueno, parece que ya os he calentado\\npara las próximas 2 HORAS DE\\lMI ESPEEECTÁCULO!"
+ },
+ {
+  "id": "0x35B364",
+  "clase": "dialogo",
+  "en": "{FONT 00}3 hours of ’fantastic’ monkey jokes\\nlater…",
+  "es": "{FONT 00}Tras 3 horas de “fantásticos”\\nchistes de monos…"
+ }
+]

@@ -1,0 +1,1092 @@
+[
+ {
+  "lote": "028",
+  "id": "0x887E8C",
+  "en": "CAPTURE NATURE",
+  "es": "NATURALEZA CAPTURA",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "NATURALEZA"
+ },
+ {
+  "lote": "028",
+  "id": "0x887E9B",
+  "en": "CAPTURE MOVES",
+  "es": "MOVIMIENTOS CAPTURA",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "ATAQUES CAPTURA"
+ },
+ {
+  "lote": "028",
+  "id": "0x887EEB",
+  "en": "EXPLORERS PACK",
+  "es": "PACK EXPLORADORES",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "PACK EXPLORADOR"
+ },
+ {
+  "lote": "028",
+  "id": "0x887F23",
+  "en": "BATTLE CAPTURE",
+  "es": "CAPTURA EN COMBATE",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "CAPTURA EN LUCHA"
+ },
+ {
+  "lote": "024",
+  "id": "0x81A521",
+  "en": "TM61 POWER SWAP",
+  "es": "MT61 CAMBIAFUERZA",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "MT61 CAMBIAATQ."
+ },
+ {
+  "lote": "024",
+  "id": "0x81A531",
+  "en": "TM62 GUARD SWAP",
+  "es": "MT62 CAMBIADEFENSA",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "ERROR",
+  "es_nuevo": "MT62 CAMBIADEF."
+ },
+ {
+  "lote": "024",
+  "id": "0x81A541",
+  "en": "TM63 SPEED SWAP",
+  "es": "MT63 CAMBIAVELOCIDAD",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "ERROR",
+  "es_nuevo": "MT63 CAMBIAVEL."
+ },
+ {
+  "lote": "024",
+  "id": "0x81A551",
+  "en": "TM97 SMART STRIKE",
+  "es": "MT97 CUERNO CERTERO",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "ERROR",
+  "es_nuevo": "MT97 CERTERO"
+ },
+ {
+  "lote": "024",
+  "id": "0x81A696",
+  "en": "Fully Heal Party",
+  "es": "Curar equipo entero",
+  "max_px": 83,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Curar al equipo"
+ },
+ {
+  "lote": "024",
+  "id": "0x81A689",
+  "en": "Send CAP 10x",
+  "es": "Enviar GORRA 10x",
+  "max_px": 83,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Env. GORRA 10x"
+ },
+ {
+  "lote": "009",
+  "id": "0x300DBD",
+  "en": "CLERK: And, the TRAINER also bought\\n{STR_VAR_3} of the item {STR_VAR_2}.",
+  "es": "ENCARGADO: Además, el ENTRENADOR también compró\\n{STR_VAR_3} de {STR_VAR_2}.",
+  "max_px": 233,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "ENCARGADO: El ENTRENADOR también compró\\n{STR_VAR_3} de {STR_VAR_2}."
+ },
+ {
+  "lote": "024",
+  "id": "0x81DE24",
+  "en": "centimeters",
+  "es": "centímetros",
+  "max_px": 63,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "cm"
+ },
+ {
+  "lote": "025",
+  "id": "0x8367FD",
+  "en": "COMET OBSERVATORY",
+  "es": "PLANETARIUM DEL COMETA",
+  "max_px": 99,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "PLANETARIO COMETA"
+ },
+ {
+  "lote": "030",
+  "id": "0x88E664",
+  "en": "COMET OBSERVATORY",
+  "es": "PLANETARIUM DEL COMETA",
+  "max_px": 99,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "PLANETARIO COMETA"
+ },
+ {
+  "lote": "031",
+  "id": "0x88F511",
+  "en": "COMET OBSERVATORY",
+  "es": "PLANETARIUM DEL COMETA",
+  "max_px": 99,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "PLANETARIO COMETA"
+ },
+ {
+  "lote": "024",
+  "id": "0x81ADEA",
+  "en": "MUSHROOM HILL",
+  "es": "COLINA DEL CHAMPIÑÓN",
+  "max_px": 99,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "COLINA CHAMPIÑÓN"
+ },
+ {
+  "lote": "025",
+  "id": "0x83681F",
+  "en": "MUSHROOM HILL",
+  "es": "COLINA DEL CHAMPIÑÓN",
+  "max_px": 99,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "COLINA CHAMPIÑÓN"
+ },
+ {
+  "lote": "030",
+  "id": "0x88E6A9",
+  "en": "MUSHROOM HILL",
+  "es": "COLINA DEL CHAMPIÑÓN",
+  "max_px": 99,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "COLINA CHAMPIÑÓN"
+ },
+ {
+  "lote": "025",
+  "id": "0x836841",
+  "en": "CASTLE GARDENS",
+  "es": "JARDINES del CASTILLO",
+  "max_px": 99,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "JARDINES CASTILLO"
+ },
+ {
+  "lote": "025",
+  "id": "0x83689C",
+  "en": "CASTLE REST AREA",
+  "es": "DESCANSO del CASTILLO",
+  "max_px": 99,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "DESCANSO CASTILLO"
+ },
+ {
+  "lote": "025",
+  "id": "0x836A44",
+  "en": "TOAD TOWN SEWER",
+  "es": "ALCANTARILLA de VILLA TOAD",
+  "max_px": 99,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "CLOACA VILLA TOAD"
+ },
+ {
+  "lote": "025",
+  "id": "0x836B0C",
+  "en": "RAINBOW ROAD PEAK",
+  "es": "CIMA de SENDA ARCO IRIS",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "ERROR",
+  "es_nuevo": "CIMA ARCO IRIS"
+ },
+ {
+  "lote": "025",
+  "id": "0x836C95",
+  "en": "NEW DONK SEWERS",
+  "es": "ALCANTARILLAS de NUEVA DONK",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "ERROR",
+  "es_nuevo": "CLOACA NUEVA DONK"
+ },
+ {
+  "lote": "031",
+  "id": "0x88F706",
+  "en": "NEW DONK SEWERS",
+  "es": "ALCANTARILLAS de NUEVA DONK",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "ERROR",
+  "es_nuevo": "CLOACA NUEVA DONK"
+ },
+ {
+  "lote": "031",
+  "id": "0x88F777",
+  "en": "NEW DONK SEWERS",
+  "es": "ALCANTARILLAS de NUEVA DONK",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "ERROR",
+  "es_nuevo": "CLOACA NUEVA DONK"
+ },
+ {
+  "lote": "031",
+  "id": "0x88F7E7",
+  "en": "NEW DONK SEWERS",
+  "es": "ALCANTARILLAS de NUEVA DONK",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "ERROR",
+  "es_nuevo": "CLOACA NUEVA DONK"
+ },
+ {
+  "lote": "025",
+  "id": "0x837033",
+  "en": "TOSTARENA TOWER",
+  "es": "TORRE de SOLTITLÁN",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "ERROR",
+  "es_nuevo": "TORRE SOLTITLÁN"
+ },
+ {
+  "lote": "030",
+  "id": "0x88E58D",
+  "en": "TOSTARENA TOWER",
+  "es": "TORRE de SOLTITLÁN",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "ERROR",
+  "es_nuevo": "TORRE SOLTITLÁN"
+ },
+ {
+  "lote": "030",
+  "id": "0x88EE9C",
+  "en": "TOSTARENA TOWER",
+  "es": "TORRE de SOLTITLÁN",
+  "max_px": 96,
+  "max_lineas": 1,
+  "nivel": "ERROR",
+  "es_nuevo": "TORRE SOLTITLÁN"
+ },
+ {
+  "lote": "029",
+  "id": "0x8895D1",
+  "en": "KISS POSTER{CLEAR_TO 5E}16BP",
+  "es": "PÓSTER BESO{CLEAR_TO 5E}16 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "PÓSTER BESO{CLEAR_TO 5E}16PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x8895E4",
+  "en": "KISS CUSHION{CLEAR_TO 5E}32BP",
+  "es": "COJÍN BESO{CLEAR_TO 5E}32 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "COJÍN BESO{CLEAR_TO 5E}32PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x8895F8",
+  "en": "SMOOCHUM DOLL{CLEAR_TO 5E}32BP",
+  "es": "MUÑECO SMOOCHUM{CLEAR_TO 5E}32 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "MUÑECO SMOOCHUM{CLEAR_TO 5E}32PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x88960D",
+  "en": "TOGEPI DOLL{CLEAR_TO 5E}48BP",
+  "es": "MUÑECO TOGEPI{CLEAR_TO 5E}48 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "MUÑECO TOGEPI{CLEAR_TO 5E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889620",
+  "en": "MEOWTH DOLL{CLEAR_TO 5E}48BP",
+  "es": "MUÑECO MEOWTH{CLEAR_TO 5E}48 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "MUÑECO MEOWTH{CLEAR_TO 5E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889633",
+  "en": "CLEFAIRY DOLL{CLEAR_TO 5E}48BP",
+  "es": "MUÑECO CLEFAIRY{CLEAR_TO 5E}48 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "MUÑECO CLEFAIRY{CLEAR_TO 5E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889648",
+  "en": "DITTO DOLL{CLEAR_TO 5E}48BP",
+  "es": "MUÑECO DITTO{CLEAR_TO 5E}48 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "MUÑECO DITTO{CLEAR_TO 5E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x88965A",
+  "en": "CYNDAQUIL DOLL{CLEAR_TO 5E}80BP",
+  "es": "MUÑ. CYNDAQUIL{CLEAR_TO 5E}80 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "MUÑECO CYNDAQUIL{CLEAR_TO 5E}80PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889670",
+  "en": "CHIKORITA DOLL{CLEAR_TO 5E}80BP",
+  "es": "MUÑ. CHIKORITA{CLEAR_TO 5E}80 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "MUÑECO CHIKORITA{CLEAR_TO 5E}80PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889686",
+  "en": "TOTODILE DOLL{CLEAR_TO 5E}80BP",
+  "es": "MUÑ. TOTODILE{CLEAR_TO 5E}80 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "MUÑECO TOTODILE{CLEAR_TO 5E}80PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889753",
+  "en": "LEFTOVERS{CLEAR_TO 5E}48BP",
+  "es": "RESTOS{CLEAR_TO 5E}48 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "RESTOS{CLEAR_TO 5E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889776",
+  "en": "QUICK CLAW{CLEAR_TO 5E}48BP",
+  "es": "GARRA RÁPIDA{CLEAR_TO 5E}48 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "GARRA RÁPIDA{CLEAR_TO 5E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x88979B",
+  "en": "BRIGHTPOWDER{CLEAR_TO 5E}64BP",
+  "es": "POLVO BRILLO{CLEAR_TO 5E}64 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "POLVO BRILLO{CLEAR_TO 5E}64PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x8897C2",
+  "en": "KING’S ROCK{CLEAR_TO 5E}64BP",
+  "es": "ROCA DEL REY{CLEAR_TO 5E}64 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "ROCA DEL REY{CLEAR_TO 5E}64PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x8897E7",
+  "en": "SCOPE LENS{CLEAR_TO 5E}64BP",
+  "es": "PERISCOPIO{CLEAR_TO 5E}64 PB",
+  "max_px": 118,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "PERISCOPIO{CLEAR_TO 5E}64PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x8897F9",
+  "en": "SOFTBOILED{CLEAR_TO 4E}16BP",
+  "es": "AMORTIGUADOR{CLEAR_TO 4E}16 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "AMORTIGUADOR{CLEAR_TO 4E}16PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889832",
+  "en": "MEGA PUNCH{CLEAR_TO 4E}24BP",
+  "es": "MEGAPUÑO{CLEAR_TO 4E}24 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "MEGAPUÑO{CLEAR_TO 4E}24PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889844",
+  "en": "MEGA KICK{CLEAR_TO 4E}48BP",
+  "es": "MEGAPATADA{CLEAR_TO 4E}48 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "MEGAPATADA{CLEAR_TO 4E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889855",
+  "en": "BODY SLAM{CLEAR_TO 4E}48BP",
+  "es": "GOLPE CUERPO{CLEAR_TO 4E}48 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "GOLPE CUERPO{CLEAR_TO 4E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889866",
+  "en": "ROCK SLIDE{CLEAR_TO 4E}48BP",
+  "es": "AVALANCHA{CLEAR_TO 4E}48 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "AVALANCHA{CLEAR_TO 4E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889878",
+  "en": "COUNTER{CLEAR_TO 4E}48BP",
+  "es": "CONTADOR{CLEAR_TO 4E}48 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "CONTADOR{CLEAR_TO 4E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889887",
+  "en": "THUNDER WAVE{CLEAR_TO 4E}48BP",
+  "es": "ONDA TRUENO{CLEAR_TO 4E}48 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "ONDA TRUENO{CLEAR_TO 4E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x88989B",
+  "en": "SWORDS DANCE{CLEAR_TO 4E}48BP",
+  "es": "DANZA ESPADA{CLEAR_TO 4E}48 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "DANZA ESPADA{CLEAR_TO 4E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x8898AF",
+  "en": "DEFENSE CURL{CLEAR_TO 4E}16BP",
+  "es": "RIZO DEFENSA{CLEAR_TO 4E}16 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "RIZO DEFENSA{CLEAR_TO 4E}16PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x8898C3",
+  "en": "SNORE{CLEAR_TO 4E}24BP",
+  "es": "RONQUIDO{CLEAR_TO 4E}24 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "RONQUIDO{CLEAR_TO 4E}24PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x8898D0",
+  "en": "MUD-SLAP{CLEAR_TO 4E}24BP",
+  "es": "BOFETÓN LODO{CLEAR_TO 4E}24 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "BOFETÓN LODO{CLEAR_TO 4E}24PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x8898E0",
+  "en": "SWIFT{CLEAR_TO 4E}24BP",
+  "es": "RAPIDEZ{CLEAR_TO 4E}24 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "RAPIDEZ{CLEAR_TO 4E}24PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x8898ED",
+  "en": "ICY WIND{CLEAR_TO 4E}24BP",
+  "es": "VIENTO HIELO{CLEAR_TO 4E}24 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "VIENTO HIELO{CLEAR_TO 4E}24PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x8898FD",
+  "en": "ENDURE{CLEAR_TO 4E}48BP",
+  "es": "AGUANTE{CLEAR_TO 4E}48 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "AGUANTE{CLEAR_TO 4E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x88991B",
+  "en": "ICE PUNCH{CLEAR_TO 4E}48BP",
+  "es": "PUÑO HIELO{CLEAR_TO 4E}48 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "PUÑO HIELO{CLEAR_TO 4E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x88992C",
+  "en": "THUNDERPUNCH{CLEAR_TO 4E}48BP",
+  "es": "PUÑO TRUENO{CLEAR_TO 4E}48 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "PUÑO TRUENO{CLEAR_TO 4E}48PB"
+ },
+ {
+  "lote": "029",
+  "id": "0x889940",
+  "en": "FIRE PUNCH{CLEAR_TO 4E}48BP",
+  "es": "PUÑO FUEGO{CLEAR_TO 4E}48 PB",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "PUÑO FUEGO{CLEAR_TO 4E}48PB"
+ },
+ {
+  "lote": "025",
+  "id": "0x861FC0",
+  "en": "All affected CAPTURES will\\nfaint in three turns!",
+  "es": "¡Todas las CAPTURAS afectadas se debilitarán en tres turnos!",
+  "max_px": 191,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡Todas las CAPTURAS afectadas\\nse debilitarán en tres turnos!"
+ },
+ {
+  "lote": "025",
+  "id": "0x86258F",
+  "en": "The TRAINER blocked the CAP!",
+  "es": "¡El ENTRENADOR ha bloqueado la GORRA!",
+  "max_px": 178,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "¡El ENTRENADOR bloqueó la GORRA!"
+ },
+ {
+  "lote": "025",
+  "id": "0x8625BE",
+  "en": "It dodged the thrown CAP!\\nThis CAPTURE can’t be caught!",
+  "es": "¡Ha esquivado la GORRA lanzada!\\n¡Esta CAPTURA no se puede atrapar!",
+  "max_px": 178,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡Ha esquivado la GORRA lanzada!\\n¡Imposible atrapar esta CAPTURA!"
+ },
+ {
+  "lote": "025",
+  "id": "0x862C5E",
+  "en": "Poison Spikes were scattered all\\naround the opposing team’s feet!",
+  "es": "¡Se han esparcido PÚAS TÓXICAS alrededor de los pies del equipo rival!",
+  "max_px": 211,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡Se han esparcido PÚAS TÓXICAS\\na los pies del equipo rival!"
+ },
+ {
+  "lote": "025",
+  "id": "0x862D62",
+  "en": "It became cloaked in mystical\\nmoonlight!",
+  "es": "¡Se ha envuelto en la mística luz de la luna!",
+  "max_px": 211,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡Se ha envuelto en la mística\\nluz de la luna!"
+ },
+ {
+  "lote": "025",
+  "id": "0x862E27",
+  "en": "It created a bizarre area in which the\\nDefense and Sp. Def stats are swapped!",
+  "es": "¡Se ha creado una zona extraña donde se intercambian\\nla DEFENSA y la DEF. ESP.!",
+  "max_px": 211,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡Se ha creado una zona extraña donde\\nse intercambian DEFENSA y DEF. ESP.!"
+ },
+ {
+  "lote": "025",
+  "id": "0x862EA3",
+  "en": "It created a bizarre area in which\\nPokémon’s held items lose their effects!",
+  "es": "¡Se ha creado una zona extraña donde los objetos equipados\\nde las CAPTURAS pierden su efecto!",
+  "max_px": 211,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡Se ha creado una zona extraña donde\\nlos objetos equipados pierden efecto!"
+ },
+ {
+  "lote": "025",
+  "id": "0x8630F4",
+  "en": "The twisted dimensions returned to\\nnormal!",
+  "es": "¡Las dimensiones retorcidas han vuelto a la normalidad!",
+  "max_px": 244,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡Las dimensiones retorcidas han\\nvuelto a la normalidad!"
+ },
+ {
+  "lote": "025",
+  "id": "0x86311F",
+  "en": "Wonder Room wore off, and Defense\\nand Sp. Def stats returned to normal!",
+  "es": "¡La ZONA EXTRAÑA se ha agotado, y las estadísticas de DEFENSA\\ny DEF. ESP. han vuelto a la normalidad!",
+  "max_px": 244,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡La ZONA EXTRAÑA se ha agotado y\\nDEFENSA y DEF. ESP. han vuelto a la normalidad!"
+ },
+ {
+  "lote": "025",
+  "id": "0x863167",
+  "en": "Magic Room wore off, and held items’\\neffects returned to normal!",
+  "es": "¡La ZONA MÁGICA se ha agotado, y los efectos de los objetos equipados\\nhan vuelto a la normalidad!",
+  "max_px": 244,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡La ZONA MÁGICA se ha agotado y los\\nobjetos equipados recuperan su efecto!"
+ },
+ {
+  "lote": "026",
+  "id": "0x8631A8",
+  "en": "The effects of Mud Sport have faded.",
+  "es": "Los efectos de CHAPOTEO LODO se han desvanecido.",
+  "max_px": 244,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Los efectos de CHAPOTEO LODO se han disipado."
+ },
+ {
+  "lote": "026",
+  "id": "0x8631CD",
+  "en": "The effects of Water Sport have faded.",
+  "es": "Los efectos de HIDROCHORRO se han desvanecido.",
+  "max_px": 244,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Los efectos de HIDROCHORRO se han disipado."
+ },
+ {
+  "lote": "030",
+  "id": "0x88CE06",
+  "en": "One Type Challenge active, capture blocked!{PAUSE_UNTIL_PRESS}",
+  "es": "¡Desafío de un solo tipo activo, captura bloqueada!{PAUSE_UNTIL_PRESS}",
+  "max_px": 244,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "¡Reto de tipo único activo, captura bloqueada!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "lote": "027",
+  "id": "0x88597B",
+  "en": "the CAPTURE LIST",
+  "es": "la LISTA de CAPTURAS",
+  "max_px": 90,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "LISTA CAPTURAS"
+ },
+ {
+  "lote": "009",
+  "id": "0x333FF0",
+  "en": "Yeehaw! I’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!\\nPut ’em up!",
+  "es": "¡Yuju! ¡Soy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}!\\n¡Arriba los puños!",
+  "max_px": 275,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡Yuju! ¡Soy aprendiz n.º {STR_VAR_2} de {STR_VAR_1}!\\n¡Arriba los puños!"
+ },
+ {
+  "lote": "027",
+  "id": "0x885445",
+  "en": "DESELECT",
+  "es": "DESMARCAR",
+  "max_px": 51,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "QUITAR"
+ },
+ {
+  "lote": "029",
+  "id": "0x88B70D",
+  "en": "DESELECT",
+  "es": "DESMARCAR",
+  "max_px": 51,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "QUITAR"
+ },
+ {
+  "lote": "027",
+  "id": "0x8853FD",
+  "en": "CONFIRM",
+  "es": "CONFIRMAR",
+  "max_px": 51,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "ACEPTAR"
+ },
+ {
+  "lote": "029",
+  "id": "0x88B150",
+  "en": "CONFIRM",
+  "es": "CONFIRMAR",
+  "max_px": 51,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "ACEPTAR"
+ },
+ {
+  "lote": "029",
+  "id": "0x88C5D5",
+  "en": "CONFIRM",
+  "es": "CONFIRMAR",
+  "max_px": 51,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "ACEPTAR"
+ },
+ {
+  "lote": "028",
+  "id": "0x8868B7",
+  "en": "{STR_VAR_1} CAPTURE are needed.",
+  "es": "Se necesitan {STR_VAR_1} CAPTURAS.",
+  "max_px": 167,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Precisas {STR_VAR_1} CAPTURAS."
+ },
+ {
+  "lote": "028",
+  "id": "0x8868CE",
+  "en": "CAPTURE can’t be the same.",
+  "es": "Las CAPTURAS no pueden ser iguales.",
+  "max_px": 167,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "No se pueden repetir CAPTURAS."
+ },
+ {
+  "lote": "028",
+  "id": "0x886B74",
+  "en": "That CAPTURE can’t be traded.",
+  "es": "Esa CAPTURA no se puede intercambiar.",
+  "max_px": 164,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Esa CAPTURA no se intercambia."
+ },
+ {
+  "lote": "028",
+  "id": "0x886BE4",
+  "en": "The other TRAINER can’t accept\\nthat CAPTURE now.",
+  "es": "El otro ENTRENADOR no puede aceptar\\nesa CAPTURA ahora.",
+  "max_px": 164,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "El otro ENTRENADOR no acepta\\nesa CAPTURA ahora."
+ },
+ {
+  "lote": "031",
+  "id": "0x8CF782",
+  "en": "Curls up to conceal weak\\nspots and raise Defense.",
+  "es": "Se enrosca para ocultar sus\\npuntos débiles. Sube la Defensa.",
+  "max_px": 164,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "Se enrosca para ocultar sus\\npuntos débiles. Sube la Def."
+ },
+ {
+  "lote": "031",
+  "id": "0x8CFE01",
+  "en": "An attack using bubbles.\\nMay lower the foe’s Speed.",
+  "es": "Ataque con burbujas.\\nPuede bajar la Velocidad del rival.",
+  "max_px": 164,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "Ataque con burbujas.\\nPuede bajar la Vel. del rival."
+ },
+ {
+  "lote": "031",
+  "id": "0x8D05AB",
+  "en": "Frightens with a scary face\\nto sharply reduce Speed.",
+  "es": "Asusta con cara terrorífica\\npara reducir mucho la Velocidad.",
+  "max_px": 164,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "Asusta con cara terrorífica\\npara reducir mucho la Vel."
+ },
+ {
+  "lote": "031",
+  "id": "0x8D14B7",
+  "en": "Boosts Attack when burned,\\nparalyzed, or poisoned.",
+  "es": "Sube el Ataque si está\\nquemado, paralizado o envenenado.",
+  "max_px": 164,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "Sube el Ataque si sufre\\nquemadura, parálisis o veneno."
+ },
+ {
+  "lote": "031",
+  "id": "0x8D1D10",
+  "en": "Tears at the foe with sharp\\nclaws. May lower Defense.",
+  "es": "Desgarra al rival con garras\\nafiladas. Puede bajar la Defensa.",
+  "max_px": 164,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "Desgarra al rival con garras\\nafiladas. Puede bajar la Def."
+ },
+ {
+  "lote": "031",
+  "id": "0x8D2704",
+  "en": "Powerful against sleeping\\nfoes, but also heals them.",
+  "es": "Potente contra rivales dormidos,\\npero también los cura.",
+  "max_px": 164,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "Potente contra rivales\\ndormidos. También los cura."
+ },
+ {
+  "lote": "031",
+  "id": "0x8D2BA7",
+  "en": "Swaps changes to Attack\\nand Sp. Atk with the foe.",
+  "es": "Intercambia los cambios de\\nAtaque y Ataque Esp. con el rival.",
+  "max_px": 164,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "Intercambia los cambios de\\nAtaque y Atq. Esp. con el rival."
+ },
+ {
+  "lote": "031",
+  "id": "0x8D2BD9",
+  "en": "Swaps changes to Defense\\nand Sp. Def with the foe.",
+  "es": "Intercambia cambios de Defensa\\ny Defensa Esp. con el rival.",
+  "max_px": 164,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "Intercambia los cambios de\\nDefensa y Def. Esp. con el rival."
+ },
+ {
+  "lote": "031",
+  "id": "0x8D2C38",
+  "en": "Can only be used if every\\nother move has been used.",
+  "es": "Solo se puede usar si se han\\nusado todos los demás movimientos.",
+  "max_px": 164,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "Solo se puede usar si se han\\nusado todos los demás ataques."
+ },
+ {
+  "lote": "033",
+  "id": "0x8D7EE6",
+  "en": "Tosses fire balls up to 3\\ntimes. Can burn opponents.",
+  "es": "Lanza bolas de fuego hasta\\n3 veces. Puede quemar rivales.",
+  "max_px": 153,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "Lanza bolas de fuego hasta 3\\nveces. Puede quemar rivales."
+ },
+ {
+  "lote": "033",
+  "id": "0x8D8096",
+  "en": "Makes the target flinch if\\nreadying a priority move.",
+  "es": "Hace retroceder si el objetivo\\nprepara ataque prioritario.",
+  "max_px": 153,
+  "max_lineas": 2,
+  "nivel": "ERROR",
+  "es_nuevo": "Hace retroceder si el rival\\nprepara ataque prioritario."
+ },
+ {
+  "lote": "028",
+  "id": "0x888784",
+  "en": "Check party CAPTURE in detail.",
+  "es": "Revisa la CAPTURA del equipo en detalle.",
+  "max_px": 180,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Mira a fondo la CAPTURA del equipo."
+ },
+ {
+  "lote": "028",
+  "id": "0x8887A3",
+  "en": "Check all CAPTURES in detail.",
+  "es": "Revisa todas las CAPTURAS en detalle.",
+  "max_px": 180,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Mira a fondo todas las CAPTURAS."
+ },
+ {
+  "lote": "034",
+  "id": "0xE9673E",
+  "en": "Randomize static encounter CAPTURES.",
+  "es": "Aleatoriza los encuentros fijos de CAPTURAS.",
+  "max_px": 201,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Aleatoriza CAPTURAS fijas."
+ },
+ {
+  "lote": "034",
+  "id": "0xE96763",
+  "en": "Distribution of CAPTURES {COLOR 07}{COLOR 08}not balanced{COLOR 01}{COLOR 02}\\naround their strength!",
+  "es": "¡Distribución de CAPTURAS {COLOR 07}{COLOR 08}no equilibrada{COLOR 01}{COLOR 02}\\nen torno a su fuerza!",
+  "max_px": 201,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡Reparto de CAPTURAS {COLOR 07}{COLOR 08}no equilibrado{COLOR 01}{COLOR 02}\\nen torno a su fuerza!"
+ },
+ {
+  "lote": "034",
+  "id": "0xE9682E",
+  "en": "Rarely include legendary CAPTURES in\\nrandomization! Ignores balance!",
+  "es": "¡Rara vez incluye CAPTURAS legendarias\\nen la aleatorización! ¡Ignora el equilibrio!",
+  "max_px": 201,
+  "max_lineas": 2,
+  "nivel": "AVISO",
+  "es_nuevo": "¡Rara vez elige CAPTURAS legendarias\\nal aleatorizar! ¡Ignora el equilibrio!"
+ },
+ {
+  "lote": "030",
+  "id": "0x88CAE3",
+  "en": "LvlUp to {STR_VAR_2}, Atk > Def",
+  "es": "Subida de nivel a {STR_VAR_2}, Ataque > Defensa",
+  "max_px": 214,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Nivel {STR_VAR_2}, Ataque > Defensa"
+ },
+ {
+  "lote": "030",
+  "id": "0x88CAFA",
+  "en": "LvlUp to {STR_VAR_2}, Atk = Def",
+  "es": "Subida de nivel a {STR_VAR_2}, Ataque = Defensa",
+  "max_px": 214,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Nivel {STR_VAR_2}, Ataque = Defensa"
+ },
+ {
+  "lote": "030",
+  "id": "0x88CB11",
+  "en": "LvlUp to {STR_VAR_2}, Atk < Def",
+  "es": "Subida de nivel a {STR_VAR_2}, Ataque < Defensa",
+  "max_px": 214,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Nivel {STR_VAR_2}, Ataque < Defensa"
+ },
+ {
+  "lote": "030",
+  "id": "0x88CB28",
+  "en": "LvlUp to {STR_VAR_2}, Silcoon persona",
+  "es": "Subida de nivel a {STR_VAR_2}, personalidad SILCOON",
+  "max_px": 214,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Nivel {STR_VAR_2}, personalidad SILCOON"
+ },
+ {
+  "lote": "030",
+  "id": "0x88CB45",
+  "en": "LvlUp to {STR_VAR_2}, Cascoon persona",
+  "es": "Subida de nivel a {STR_VAR_2}, personalidad CASCOON",
+  "max_px": 214,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Nivel {STR_VAR_2}, personalidad CASCOON"
+ },
+ {
+  "lote": "030",
+  "id": "0x88CB6E",
+  "en": "LvlUp to {STR_VAR_2}, party<6, 1x PlmbCap",
+  "es": "Subida de nivel a {STR_VAR_2}, equipo<6, 1x PlmbCap",
+  "max_px": 214,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Nivel {STR_VAR_2}, equipo<6, 1x PlmbCap"
+ },
+ {
+  "lote": "030",
+  "id": "0x88CBF2",
+  "en": "LvlUp to {STR_VAR_2}, dusk (5-6PM)",
+  "es": "Subida de nivel a {STR_VAR_2}, al atardecer (17-18 h)",
+  "max_px": 214,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "Nivel {STR_VAR_2}, atardecer (17-18 h)"
+ },
+ {
+  "lote": "029",
+  "id": "0x88B097",
+  "en": "SKIP MOVE LEARNING",
+  "es": "SALTAR MOVIMIENTOS",
+  "max_px": 102,
+  "max_lineas": 1,
+  "nivel": "AVISO",
+  "es_nuevo": "SALTAR ATAQUES"
+ }
+]

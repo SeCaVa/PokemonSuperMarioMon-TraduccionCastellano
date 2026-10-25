@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "0x808F34",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nDragon-type moves.",
+  "es": "Objeto equipable que\\npotencia mov. tipo\\nDragón."
+ },
+ {
+  "id": "0x808F6C",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nDark-type moves.",
+  "es": "Objeto equipable que\\npotencia mov. tipo\\nSiniestro."
+ },
+ {
+  "id": "0x808FA2",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nSteel-type moves.",
+  "es": "Objeto equipable que\\npotencia mov. tipo\\nAcero."
+ },
+ {
+  "id": "0x80900C",
+  "clase": "tabla",
+  "en": "Boosts Sp. Atk, but\\nallows the use of\\nonly one move.",
+  "es": "Aumenta el Atq. Esp.,\\npero solo permite\\nun movimiento."
+ },
+ {
+  "id": "0x809041",
+  "clase": "tabla",
+  "en": "Boosts Speed, but\\nallows the use of\\nonly one move.",
+  "es": "Aumenta la Vel.,\\npero solo permite\\nun movimiento."
+ },
+ {
+  "id": "0x809074",
+  "clase": "tabla",
+  "en": "A bizarre orb that\\ninflicts a burn on\\nholder in battle.",
+  "es": "Orbe extraño que\\ninflige quemaduras al\\nportador en combate."
+ },
+ {
+  "id": "0x8090AC",
+  "clase": "tabla",
+  "en": "A bizarre orb that\\nbadly poisons the\\nholder in battle.",
+  "es": "Orbe extraño que\\nenvenena gravemente\\nen combate."
+ },
+ {
+  "id": "0x8090E3",
+  "clase": "tabla",
+  "en": "Extends the length\\nof Rain Dance if\\nused by the holder.",
+  "es": "Alarga la duración de\\nDanza Lluvia que usa\\nel portador."
+ },
+ {
+  "id": "0x80911B",
+  "clase": "tabla",
+  "en": "Extends the length\\nof Sunny Day if\\nused by the holder.",
+  "es": "Alarga la duración de\\nDía Soleado si lo usa\\nel portador."
+ },
+ {
+  "id": "0x809152",
+  "clase": "tabla",
+  "en": "Extends the length\\nof Sandstorm if\\nused by the holder.",
+  "es": "Alarga la duración de\\nTormenta de Arena si\\nlo usa el portador."
+ },
+ {
+  "id": "0x809189",
+  "clase": "tabla",
+  "en": "Extends the length\\nof the move Hail\\nused by the holder.",
+  "es": "Alarga la duración de\\nGranizo que usa el\\nportador."
+ },
+ {
+  "id": "0x8091C1",
+  "clase": "tabla",
+  "en": "Boosts Defense on\\nElectric Terrain,\\nbut only one time.",
+  "es": "Sube la Defensa en\\nCampo Eléctrico,\\npero solo una vez."
+ },
+ {
+  "id": "0x8091F8",
+  "clase": "tabla",
+  "en": "Boosts Sp. Def. on\\nPsychic Terrain,\\nbut only one time.",
+  "es": "Sube la Def. Esp. en\\nCampo Psíquico,\\npero solo una vez."
+ },
+ {
+  "id": "0x80922F",
+  "clase": "tabla",
+  "en": "Boosts Sp. Def. on\\nMisty Terrain,\\nbut only one time.",
+  "es": "Sube la Def. Esp. en\\nCampo de Niebla,\\npero solo una vez."
+ },
+ {
+  "id": "0x809264",
+  "clase": "tabla",
+  "en": "Boosts Defense on\\nGrassy Terrain,\\nbut only one time.",
+  "es": "Sube la Defensa en\\nCampo de Hierba,\\npero solo una vez."
+ },
+ {
+  "id": "0x809299",
+  "clase": "tabla",
+  "en": "Raises Sp. Atk if\\nthe holder is hit by\\na Water-type move.",
+  "es": "Sube el Atq. Esp. si\\nel portador recibe\\nun movimiento Agua."
+ },
+ {
+  "id": "0x8092D3",
+  "clase": "tabla",
+  "en": "Raises Atk if the\\nholder is hit by an\\nElectric-type move.",
+  "es": "Sube el Atq. si el\\nportador recibe un\\nmov. Eléctrico."
+ },
+ {
+  "id": "0x80930D",
+  "clase": "tabla",
+  "en": "Raises Sp. Def if\\nthe holder is hit by\\na Water-type move.",
+  "es": "Sube la Def. Esp. si\\nel portador recibe\\nun movimiento Agua."
+ },
+ {
+  "id": "0x809347",
+  "clase": "tabla",
+  "en": "Raises Atk if its\\nholder is hit by an\\nIce-type move.",
+  "es": "Sube el Atq. si el\\nportador recibe un\\nmovimiento Hielo."
+ },
+ {
+  "id": "0x8093DB",
+  "clase": "tabla",
+  "en": "This device gives\\nexp. to other\\nparty members.",
+  "es": "Aparato que reparte\\nEXP. a los demás\\nmiembros del equipo."
+ },
+ {
+  "id": "0x809478",
+  "clase": "tabla",
+  "en": "Snaps CAPTURES out\\nof move-binding\\neffects.",
+  "es": "Libera a las\\nCAPTURAS de efectos\\nde atadura."
+ },
+ {
+  "id": "0x809510",
+  "clase": "tabla",
+  "en": "A hold item that\\nhelps repel wild\\nCAPTURES.",
+  "es": "Objeto equipable que\\nayuda a repeler\\nCAPTURAS salvajes."
+ },
+ {
+  "id": "0x80953C",
+  "clase": "tabla",
+  "en": "A hold item that\\nassures fleeing\\nfrom wild CAPTURES.",
+  "es": "Objeto equipable que\\ngarantiza la huida de\\nCAPTURAS salvajes."
+ },
+ {
+  "id": "0x8095A2",
+  "clase": "tabla",
+  "en": "A hold item that\\nboosts Exp. points\\nearned in battle.",
+  "es": "Objeto equipable que\\nsube los EXP.\\nganados en combate."
+ },
+ {
+  "id": "0x80966F",
+  "clase": "tabla",
+  "en": "A magnifying lens\\nthat boosts the\\naccuracy of moves.",
+  "es": "Lente de aumento que\\naumenta la precisión\\nde los movimientos."
+ },
+ {
+  "id": "0x8096A4",
+  "clase": "tabla",
+  "en": "A headband that\\nboosts the power of\\nphysical moves.",
+  "es": "Cinta que aumenta el\\npoder de movimientos\\nfísicos."
+ },
+ {
+  "id": "0x8096D8",
+  "clase": "tabla",
+  "en": "A pair of glasses\\nthat ups the power\\nof special moves.",
+  "es": "Gafas que aumentan\\nel poder de los\\nmov. especiales."
+ },
+ {
+  "id": "0x80970F",
+  "clase": "tabla",
+  "en": "A belt that boosts\\nthe power of super\\neffective moves.",
+  "es": "Cinturón que sube\\nel poder de los mov.\\nsupereficaces."
+ },
+ {
+  "id": "0x809746",
+  "clase": "tabla",
+  "en": "Extends the length\\nof barrier moves\\nused by the holder.",
+  "es": "Alarga la duración de\\nlas barreras que usa\\nel portador."
+ },
+ {
+  "id": "0x80977E",
+  "clase": "tabla",
+  "en": "Boosts the power of\\nmoves at the cost\\nof some HP per turn.",
+  "es": "Sube el poder de\\nlos mov., pero resta\\nPS cada turno."
+ },
+ {
+  "id": "0x8097B9",
+  "clase": "tabla",
+  "en": "Allows immediate\\nuse of a move that\\ncharges first.",
+  "es": "Permite usar ya un\\nmovimiento de carga."
+ },
+ {
+  "id": "0x8097EC",
+  "clase": "tabla",
+  "en": "If the holder has\\nfull HP, it endures\\nKO hits with 1 HP.",
+  "es": "Si el portador tiene\\nPS máximos, aguanta\\nun KO con 1 PS."
+ },
+ {
+  "id": "0x809825",
+  "clase": "tabla",
+  "en": "If the holder moves\\nafter the foe, it’ll\\nboost accuracy.",
+  "es": "Si el portador ataca\\ntras el rival, sube\\nla precisión."
+ },
+ {
+  "id": "0x80985E",
+  "clase": "tabla",
+  "en": "A held item that\\nboosts a move used\\nconsecutively.",
+  "es": "Objeto equipable que\\nsube un movimiento\\nsi se usa seguido."
+ },
+ {
+  "id": "0x809891",
+  "clase": "tabla",
+  "en": "Cuts Speed and lets\\nFlying-types be hit\\nby Ground moves.",
+  "es": "Reduce la Vel. y los\\nVoladores reciben\\nmovimientos Tierra."
+ },
+ {
+  "id": "0x8098CA",
+  "clase": "tabla",
+  "en": "A held item that\\nmakes the holder\\nmove slower.",
+  "es": "Objeto equipable que\\nhace que el portador\\nse mueva más lento."
+ },
+ {
+  "id": "0x8098F9",
+  "clase": "tabla",
+  "en": "If the holder falls\\nin love, the foe\\ndoes too.",
+  "es": "Si el portador se\\nenamora, el rival\\ntambién lo hace."
+ },
+ {
+  "id": "0x809928",
+  "clase": "tabla",
+  "en": "Gradually restores\\nHP of Poison-types.\\nDamages others.",
+  "es": "Restaura poco a poco\\nPS de tipo Veneno.\\nDaña a los demás."
+ },
+ {
+  "id": "0x80995F",
+  "clase": "tabla",
+  "en": "Makes binding moves\\nused by the holder\\ngo on for 7 turns.",
+  "es": "Hace que los mov. de\\natadura del portador\\nduren 7 turnos."
+ },
+ {
+  "id": "0x809999",
+  "clase": "tabla",
+  "en": "Damages the holder\\neach turn. May\\nlatch on to foes.",
+  "es": "Daña al portador\\ncada turno. Puede\\npegarse a rivales."
+ },
+ {
+  "id": "0x8099CD",
+  "clase": "tabla",
+  "en": "Enables the holder\\nto switch out of\\nbattle without fail.",
+  "es": "Permite al portador\\nsalir del combate\\nsin fallar."
+ },
+ {
+  "id": "0x809A06",
+  "clase": "tabla",
+  "en": "A held item that\\nboosts the power of\\nHP-stealing moves.",
+  "es": "Objeto equipable.\\nPotencia los ataques\\nque roban PS."
+ },
+ {
+  "id": "0x809A3E",
+  "clase": "tabla",
+  "en": "A hooked claw that\\nups the holder’s\\ncritical-hit ratio.",
+  "es": "Garra curvada que\\naumenta la prob. de\\ncrítico."
+ },
+ {
+  "id": "0x809AB0",
+  "clase": "tabla",
+  "en": "Raises the Def and\\nSp. Def of CAPTURES\\nthat can evolve.",
+  "es": "Sube Def. y Def. Esp.\\nde las CAPTURAS que\\nevolucionan."
+ },
+ {
+  "id": "0x809AE8",
+  "clase": "tabla",
+  "en": "It’s so light that\\nwhen held, it halves\\na CAPTURE’s weight.",
+  "es": "Al llevarlo, reduce\\na la mitad el peso\\nde la CAPTURA."
+ },
+ {
+  "id": "0x809B24",
+  "clase": "tabla",
+  "en": "Hurts the foe if\\nthey touch its\\nholder.",
+  "es": "Hiere al rival que\\nlo toque al\\nportador."
+ },
+ {
+  "id": "0x809B4C",
+  "clase": "tabla",
+  "en": "Elevates the holder\\nin the air. If hit,\\nthis item will burst.",
+  "es": "Eleva al portador en\\nel aire. Si lo golpean,\\neste objeto estalla."
+ },
+ {
+  "id": "0x809B8A",
+  "clase": "tabla",
+  "en": "Switches out the\\nfoe if they hit the\\nholder.",
+  "es": "Obliga al rival a\\ncambiar si golpea al\\nportador."
+ },
+ {
+  "id": "0x809BB7",
+  "clase": "tabla",
+  "en": "Moves that wouldn’t\\nhave effect will\\nland on its holder.",
+  "es": "Los movimientos sin\\nefecto caerán sobre\\nel portador."
+ },
+ {
+  "id": "0x809BF0",
+  "clase": "tabla",
+  "en": "Increases the\\npower of binding\\nmoves when held.",
+  "es": "Al llevarlo, aumenta\\nel poder de los\\nataques de atadura."
+ },
+ {
+  "id": "0x809C20",
+  "clase": "tabla",
+  "en": "Switches out the\\nuser if they’re hit\\nby the foe.",
+  "es": "Obliga al portador a\\ncambiar si le golpea\\nel rival."
+ },
+ {
+  "id": "0x809C51",
+  "clase": "tabla",
+  "en": "If hit by a Super\\nEffective move, ups\\nAtk and Sp. Atk.",
+  "es": "Si le golpea un\\nataque supereficaz,\\nsube Atq. y Atq. Esp."
+ },
+ {
+  "id": "0x809C88",
+  "clase": "tabla",
+  "en": "Raises Sp. Def but\\nprevents the use\\nof status moves.",
+  "es": "Sube Def. Esp., pero\\nimpide usar\\nataques de estado."
+ },
+ {
+  "id": "0x809CBD",
+  "clase": "tabla",
+  "en": "Protect from\\nweather damage and\\npowder moves.",
+  "es": "Protege del daño\\npor clima y de los\\nmovimientos de polvo."
+ },
+ {
+  "id": "0x809CEB",
+  "clase": "tabla",
+  "en": "Boosts Speed if the\\nuser is intimidated,\\nbut only one time.",
+  "es": "Sube la Vel. si le\\nintimidan, pero solo\\nuna vez."
+ },
+ {
+  "id": "0x809D27",
+  "clase": "tabla",
+  "en": "Extends the length\\nof the active\\nbattle terrain.",
+  "es": "Alarga la duración\\ndel campo activo en\\ncombate."
+ },
+ {
+  "id": "0x809D58",
+  "clase": "tabla",
+  "en": "Guard the holder\\nfrom contact move\\neffects.",
+  "es": "Protege al portador\\nde los efectos de\\ngolpes de contacto."
+ },
+ {
+  "id": "0x809D84",
+  "clase": "tabla",
+  "en": "Raises Sp. Atk. if\\nthe holder uses a\\nsound-based move.",
+  "es": "Sube Atq. Esp. si el\\nportador usa un\\nataque de sonido."
+ },
+ {
+  "id": "0x809DBB",
+  "clase": "tabla",
+  "en": "Forces the user to\\nswitch if its stats\\nare lowered.",
+  "es": "Obliga al usuario a\\ncambiar si le bajan\\nlas estadísticas."
+ },
+ {
+  "id": "0x809DEF",
+  "clase": "tabla",
+  "en": "Boots that prevent\\neffects of traps\\nset in the field.",
+  "es": "Botas que evitan\\nefectos de trampas\\npuestas en el campo."
+ },
+ {
+  "id": "0x809E25",
+  "clase": "tabla",
+  "en": "Raises Speed if\\nthe user misses\\ndue to Accuracy.",
+  "es": "Sube la Vel. si el\\nusuario falla por\\nla precisión."
+ },
+ {
+  "id": "0x809E56",
+  "clase": "tabla",
+  "en": "Lowers Speed if\\nTrick Room is\\nactive.",
+  "es": "Reduce la Vel. si\\nEspacio Raro está\\nactivo."
+ },
+ {
+  "id": "0x809E7C",
+  "clase": "tabla",
+  "en": "An umbrella that\\nprotects from\\nweather effects.",
+  "es": "Paraguas contra los\\nefectos climáticos."
+ },
+ {
+  "id": "0x809ED8",
+  "clase": "tabla",
+  "en": "A hold item that\\nawakens CAPTURES\\nin battle.",
+  "es": "Objeto equipable que\\ndespierta a las\\nCAPTURAS en batalla."
+ },
+ {
+  "id": "0x809F5A",
+  "clase": "tabla",
+  "en": "A hold item that\\ndefrosts CAPTURES\\nin battle.",
+  "es": "Objeto equipable que\\ndescongela a las\\nCAPTURAS en batalla."
+ },
+ {
+  "id": "0x80A03F",
+  "clase": "tabla",
+  "en": "A hold item that\\nrestores the user’s\\nHP a little.",
+  "es": "Equipable: restaura\\nun poco los PS\\ndel usuario."
+ },
+ {
+  "id": "0x80A157",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Razz.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Frambu."
+ },
+ {
+  "id": "0x80A18B",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Bluk.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Oram."
+ },
+ {
+  "id": "0x80A1BF",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Nanab.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Latano."
+ },
+ {
+  "id": "0x80A1F4",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Wepear.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Peragu."
+ },
+ {
+  "id": "0x80A22A",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Pinap.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Pinia."
+ },
+ {
+  "id": "0x80A25F",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase HP.",
+  "es": "Hace a una CAPTURA\\namistosa, pero baja\\nlos PS base."
+ },
+ {
+  "id": "0x80A28C",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase Attack.",
+  "es": "Hace a una CAPTURA\\namistosa, pero baja\\nel Atq. base."
+ },
+ {
+  "id": "0x80A2BD",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase Defense.",
+  "es": "Hace a una CAPTURA\\namistosa, pero baja\\nla Def. base."
+ },
+ {
+  "id": "0x80A2EF",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase Sp. Atk.",
+  "es": "Hace a una CAPTURA\\namistosa, pero baja\\nel Atq. Esp. base."
+ },
+ {
+  "id": "0x80A321",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase Sp. Def.",
+  "es": "Hace a una CAPTURA\\namistosa, pero baja\\nla Def. Esp. base."
+ },
+ {
+  "id": "0x80A353",
+  "clase": "tabla",
+  "en": "Makes a CAPTURE\\nfriendly but lowers\\nbase Speed.",
+  "es": "Hace a una CAPTURA\\namistosa, pero baja\\nla Vel. base."
+ },
+ {
+  "id": "0x80A383",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Cornn.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Mais."
+ },
+ {
+  "id": "0x80A3B8",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Magost.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Aostan."
+ },
+ {
+  "id": "0x80A3EE",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Rabuta.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Rautan."
+ },
+ {
+  "id": "0x80A424",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Nomel.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Monli."
+ },
+ {
+  "id": "0x80A459",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Spelon.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Wikano."
+ },
+ {
+  "id": "0x80A48F",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Pamtre.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Plama."
+ },
+ {
+  "id": "0x80A4C5",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Watmel.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Sambia."
+ },
+ {
+  "id": "0x80A4FB",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Durin.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Rudion."
+ },
+ {
+  "id": "0x80A530",
+  "clase": "tabla",
+  "en": "{PO}{KE}{BL}{OC}{K} ingredient.\\nPlant in loamy soil\\nto grow Belue.",
+  "es": "Ingr. de {PO}{KE}{BL}{OC}{K}.\\nPlántala en tierra\\nfértil: crece Andano."
+ },
+ {
+  "id": "0x80A565",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Normal\\nmove.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nNormal."
+ },
+ {
+  "id": "0x80A58D",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Fire\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nFuego si es débil."
+ },
+ {
+  "id": "0x80A5C1",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Water\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nAgua si es débil."
+ },
+ {
+  "id": "0x80A5F6",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Electric\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nEléctrico si es débil."
+ },
+ {
+  "id": "0x80A62E",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Grass\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nPlanta si es débil."
+ },
+ {
+  "id": "0x80A663",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Ice\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nHielo si es débil."
+ },
+ {
+  "id": "0x80A696",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Fighting\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nLucha si es débil."
+ },
+ {
+  "id": "0x80A6CE",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Poison\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nVeneno si es débil."
+ },
+ {
+  "id": "0x80A704",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Ground\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nTierra si es débil."
+ },
+ {
+  "id": "0x80A73A",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Flying\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nVolador si es débil."
+ },
+ {
+  "id": "0x80A770",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Psychic\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nPsíquico si es débil."
+ },
+ {
+  "id": "0x80A7A7",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Bug\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nBicho si es débil."
+ },
+ {
+  "id": "0x80A7DA",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Rock\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nRoca si es débil."
+ },
+ {
+  "id": "0x80A80E",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Ghost\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nFantasma si es débil."
+ },
+ {
+  "id": "0x80A843",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Dragon\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nDragón si es débil."
+ },
+ {
+  "id": "0x80A879",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Dark\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nSiniestro si es débil."
+ },
+ {
+  "id": "0x80A8AD",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Steel\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nAcero si es débil."
+ },
+ {
+  "id": "0x80A8E2",
+  "clase": "tabla",
+  "en": "A hold item that\\nweakens a Fairy\\nmove if weak to it.",
+  "es": "Equipable: debilita\\nun ataque tipo\\nHada si es débil."
+ },
+ {
+  "id": "0x80A917",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Attack in\\na pinch.",
+  "es": "Objeto equipable que\\nsube el Ataque en\\napuros."
+ },
+ {
+  "id": "0x80A942",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Defense in\\na pinch.",
+  "es": "Objeto equipable que\\nsube la Defensa en\\napuros."
+ },
+ {
+  "id": "0x80A96E",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Speed in\\na pinch.",
+  "es": "Objeto equipable que\\nsube la Velocidad\\nen apuros."
+ },
+ {
+  "id": "0x80A998",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Sp. Atk in\\na pinch.",
+  "es": "Objeto equipable que\\nsube Atq. Esp. en\\napuros."
+ },
+ {
+  "id": "0x80A9C4",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Sp. Def in\\na pinch.",
+  "es": "Objeto equipable que\\nsube Def. Esp. en\\napuros."
+ },
+ {
+  "id": "0x80AA5B",
+  "clase": "tabla",
+  "en": "A hold item that\\nheals from super\\neffective moves.",
+  "es": "Objeto equipable que\\ncura con movimientos\\nsupereficaces."
+ },
+ {
+  "id": "0x80AA8E",
+  "clase": "tabla",
+  "en": "When held, it ups\\nthe Accuracy of a\\nmove in a pinch.",
+  "es": "Al equiparlo, sube la\\nprecisión de un\\nataque en apuros."
+ },
+ {
+  "id": "0x80AAC3",
+  "clase": "tabla",
+  "en": "It allows a CAPTURE\\nin a pinch to move\\nfirst just once.",
+  "es": "En apuros, permite a\\nuna CAPTURA actuar\\nprimero solo una vez."
+ },
+ {
+  "id": "0x80AAFB",
+  "clase": "tabla",
+  "en": "If hit by a physical\\nmove, it will hurt\\nthe attacker a bit.",
+  "es": "Si le golpea un\\nataque físico, hiere\\nun poco al atacante."
+ },
+ {
+  "id": "0x80AB37",
+  "clase": "tabla",
+  "en": "If hit by a special\\nmove, it will hurt\\nthe attacker a bit.",
+  "es": "Si le golpea un\\nataque Esp., hiere\\nun poco al atacante."
+ },
+ {
+  "id": "0x80AB72",
+  "clase": "tabla",
+  "en": "If hit by a physical\\nmove, it raises the\\nDefense a bit.",
+  "es": "Si le golpea un\\nataque físico, sube\\nla Def. un poco."
+ },
+ {
+  "id": "0x80ABAA",
+  "clase": "tabla",
+  "en": "If hit by a special\\nmove, it raises the\\nSp. Def. a bit.",
+  "es": "Si le golpea un\\nataque Esp., sube\\nla Def. Esp. un poco."
+ },
+ {
+  "id": "0x80ACB3",
+  "clase": "tabla",
+  "en": "Raises Sp. Atk and\\nSp. Def by focusing\\nthe mind.",
+  "es": "Sube Atq. Esp. y\\nDef. Esp. al\\nconcentrar la mente."
+ },
+ {
+  "id": "0x80AD53",
+  "clase": "tabla",
+  "en": "Creates a hailstorm\\nthat damages all\\ntypes except Ice.",
+  "es": "Crea una granizada\\nque daña a todos los\\ntipos excepto Hielo."
+ },
+ {
+  "id": "0x80AD8A",
+  "clase": "tabla",
+  "en": "Bulks up the body\\nto boost both\\nAttack & Defense.",
+  "es": "Fortalece el cuerpo\\npara aumentar Atq.\\ny Def."
+ },
+ {
+  "id": "0x80ADEC",
+  "clase": "tabla",
+  "en": "The attack power\\nvaries among\\ndifferent CAPTURES.",
+  "es": "El poder de ataque\\nvaría entre\\ndistintas CAPTURAS."
+ },
+ {
+  "id": "0x80AE1E",
+  "clase": "tabla",
+  "en": "Raises the power of\\nFire-type moves\\nfor 5 turns.",
+  "es": "Sube el poder de\\nataques tipo Fuego\\ndurante 5 turnos."
+ },
+ {
+  "id": "0x80AF16",
+  "clase": "tabla",
+  "en": "Creates a wall of\\nlight that lowers\\nSp. Atk damage.",
+  "es": "Crea un muro de luz\\nque reduce el daño\\nde ataques Esp."
+ },
+ {
+  "id": "0x80AF82",
+  "clase": "tabla",
+  "en": "Raises the power of\\nWater-type moves\\nfor 5 turns.",
+  "es": "Sube el poder de\\nataques tipo Agua\\ndurante 5 turnos."
+ },
+ {
+  "id": "0x80B059",
+  "clase": "tabla",
+  "en": "Absorbs sunlight in\\nthe 1st turn, then\\nattacks next turn.",
+  "es": "Absorbe luz en el\\n1.er turno y luego\\nataca al siguiente."
+ },
+ {
+  "id": "0x80B093",
+  "clase": "tabla",
+  "en": "Slams the foe with\\na hard tail. It may\\nlower Defense.",
+  "es": "Golpea al rival con\\nuna cola dura. Puede\\nbajar la Defensa."
+ },
+ {
+  "id": "0x80B19F",
+  "clase": "tabla",
+  "en": "Digs underground\\nthe 1st turn, then\\nstrikes next turn.",
+  "es": "Cava bajo tierra en\\nel 1.er turno y golpea\\nen el siguiente."
+ },
+ {
+  "id": "0x80B1D6",
+  "clase": "tabla",
+  "en": "A powerful psychic\\nattack that may\\nlower Sp. Def.",
+  "es": "Potente ataque\\npsíquico que puede\\nbajar la Def. Esp."
+ },
+ {
+  "id": "0x80B208",
+  "clase": "tabla",
+  "en": "Hurls a dark lump\\nat the foe. It may\\nlower Sp. Def.",
+  "es": "Lanza una masa\\noscura al rival.\\nPuede bajar Def. Esp."
+ },
+ {
+  "id": "0x80B23C",
+  "clase": "tabla",
+  "en": "Destroys barriers\\nlike Light Screen\\nand causes damage.",
+  "es": "Destruye barreras\\ncomo Pantalla de Luz\\ny causa daño."
+ },
+ {
+  "id": "0x80B3DB",
+  "clase": "tabla",
+  "en": "Stops the foe from\\nmoving with rocks.\\nMay lower Speed.",
+  "es": "Impide que el rival\\nse mueva con rocas.\\nPuede bajar la Vel."
+ },
+ {
+  "id": "0x80B476",
+  "clase": "tabla",
+  "en": "Raises Attack when\\npoisoned, burned,\\nor paralyzed.",
+  "es": "Sube el Atq. si está\\nenvenenado, quemado\\no paralizado."
+ },
+ {
+  "id": "0x80B626",
+  "clase": "tabla",
+  "en": "Enables full-power\\nattack, but sharply\\nlowers Sp. Atk.",
+  "es": "Ataque a plena\\npotencia, pero baja\\nmucho el Atq. Esp."
+ },
+ {
+  "id": "0x80B7B5",
+  "clase": "tabla",
+  "en": "Flies up on the\\nfirst turn, then\\nattacks next turn.",
+  "es": "Sube volando en el\\n1.er turno y ataca\\nen el siguiente."
+ },
+ {
+  "id": "0x80B882",
+  "clase": "tabla",
+  "en": "A rock-crushingly\\ntough attack that\\nmay lower Defense.",
+  "es": "Ataque tan duro que\\naplasta rocas. Puede\\nbajar la Defensa."
+ },
+ {
+  "id": "0x80B8F0",
+  "clase": "tabla",
+  "en": "Dives underwater\\nthe 1st turn, then\\nattacks next turn.",
+  "es": "Bucea bajo el agua\\nen el 1.er turno\\ny ataca después."
+ },
+ {
+  "id": "0x80B927",
+  "clase": "tabla",
+  "en": "Raises the chance\\nof finding eggs\\nat the daycare.",
+  "es": "Aumenta la prob. de\\nencontrar huevos en\\nla guardería."
+ },
+ {
+  "id": "0x80B959",
+  "clase": "tabla",
+  "en": "A charm that will\\nraise the chance\\nof Shiny CAPTURES.",
+  "es": "Amuleto que aumenta\\nla probabilidad de\\nCAPTURAS variocolor."
+ },
+ {
+  "id": "0x80B98F",
+  "clase": "tabla",
+  "en": "A charm that raises\\nthe chance of\\nCritical Captures.",
+  "es": "Amuleto que aumenta\\nla probabilidad de\\ncapturas críticas."
+ },
+ {
+  "id": "0x80B9C4",
+  "clase": "tabla",
+  "en": "A charm that raises\\nthe amount of Exp.\\nearned in battle.",
+  "es": "Amuleto que aumenta\\nla cantidad de EXP.\\nganada en combate."
+ },
+ {
+  "id": "0x80B9FD",
+  "clase": "tabla",
+  "en": "A catalog full of\\ndevices liked by\\nRotom.",
+  "es": "Catálogo lleno de\\naparatos que le\\ngustan a Rotom."
+ },
+ {
+  "id": "0x80BA27",
+  "clase": "tabla",
+  "en": "Bouquets made with\\nit are offered as a\\ntoken of gratitude.",
+  "es": "Ramos hechos con\\nella se ofrecen como\\nmuestra de gratitud."
+ },
+ {
+  "id": "0x80BA62",
+  "clase": "tabla",
+  "en": "This glass returns\\na Pokémon back to\\nits original form.",
+  "es": "Este cristal\\ndevuelve un Pokémon\\na su forma original."
+ },
+ {
+  "id": "0x80BA9A",
+  "clase": "tabla",
+  "en": "Splicer that fuses\\nKyurem and a\\ncertain Pokémon.",
+  "es": "Dispositivo que\\nfusiona a Kyurem y\\na cierto Pokémon."
+ },
+ {
+  "id": "0x80BACB",
+  "clase": "tabla",
+  "en": "An item to store\\nZygarde Cores and\\nCells.",
+  "es": "Objeto para guardar\\nnúcleos y células\\nde Zygarde."
+ },
+ {
+  "id": "0x80BAF5",
+  "clase": "tabla",
+  "en": "A bottle used to\\nseal a certain\\nPokémon long ago.",
+  "es": "Botella para sellar\\na cierto Pokémon\\nde antaño."
+ },
+ {
+  "id": "0x80BB27",
+  "clase": "tabla",
+  "en": "A device to fuse\\nand split Necrozma\\nusing a Solgaleo.",
+  "es": "Aparato que fusiona\\ny separa a Necrozma\\ncon un Solgaleo."
+ },
+ {
+  "id": "0x80BB5D",
+  "clase": "tabla",
+  "en": "A device to fuse\\nand split Necrozma\\nusing a Lunala.",
+  "es": "Aparato que fusiona\\ny separa a Necrozma\\ncon un Lunala."
+ },
+ {
+  "id": "0x80BB91",
+  "clase": "tabla",
+  "en": "Reins that unite\\nCalyrex with its\\nbeloved steed.",
+  "es": "Riendas que unen a\\nCalyrex con su\\namada montura."
+ },
+ {
+  "id": "0x80BBC2",
+  "clase": "tabla",
+  "en": "Enables {PK}{MN} holding\\ntheir Mega Stone to\\nMega Evolve.",
+  "es": "Permite que los {PK}{MN}\\ncon su Mega Stone\\nhagan Mega Evolve."
+ },
+ {
+  "id": "0x80BBF6",
+  "clase": "tabla",
+  "en": "A strange ring\\nthat enables\\nZ-Move usage.",
+  "es": "Anillo extraño que\\npermite usar el\\nZ-Move."
+ },
+ {
+  "id": "0x80BC20",
+  "clase": "tabla",
+  "en": "A band carrying a\\nWishing Star that\\nallows Dynamaxing.",
+  "es": "Banda con una\\nWishing Star que\\npermite el Dinamax."
+ },
+ {
+  "id": "0x80BC57",
+  "clase": "tabla",
+  "en": "A folding bicycle\\nthat is faster than\\nthe Running Shoes.",
+  "es": "Bici plegable, más\\nrápida que las\\nDeportivas."
+ },
+ {
+  "id": "0x80BC90",
+  "clase": "tabla",
+  "en": "A racing kart\\nthat doubles your\\nspeed or better.",
+  "es": "Un kart de carreras\\nque duplica tu\\nvelocidad o más."
+ },
+ {
+  "id": "0x80BCC1",
+  "clase": "tabla",
+  "en": "A magic whistle\\nthat summons a\\nYOSHI to ride.",
+  "es": "Silbato mágico que\\ninvoca a un\\nYOSHI para montar."
+ },
+ {
+  "id": "0x80BCEF",
+  "clase": "tabla",
+  "en": "Use by any body of\\nwater to fish for\\nwild CAPTURES.",
+  "es": "En cualquier masa\\nde agua para pescar\\nCAPTURAS salvajes."
+ },
+ {
+  "id": "0x80BD23",
+  "clase": "tabla",
+  "en": "A decent fishing\\nrod for catching\\nwild CAPTURES.",
+  "es": "Caña aceptable para\\natrapar CAPTURAS\\nsalvajes."
+ },
+ {
+  "id": "0x80BD54",
+  "clase": "tabla",
+  "en": "The best fishing\\nrod for catching\\nwild CAPTURES.",
+  "es": "La mejor caña para\\natrapar CAPTURAS\\nsalvajes."
+ },
+ {
+  "id": "0x80BDEB",
+  "clase": "tabla",
+  "en": "A rechargeable unit\\nthat flags battle-\\nready Trainers.",
+  "es": "Unidad recargable\\nque marca a\\nentrenadores aptos."
+ },
+ {
+  "id": "0x80BE4D",
+  "clase": "tabla",
+  "en": "A convenient\\ncontainer that\\nholds Berries.",
+  "es": "Recipiente práctico\\nque guarda las\\nbayas."
+ },
+ {
+  "id": "0x80BE78",
+  "clase": "tabla",
+  "en": "This device grants\\naccess to the {PK}{MN}\\nStorage System.",
+  "es": "Da acceso al Sistema\\nde almacenamiento\\n{PK}{MN}."
+ },
+ {
+  "id": "0x80BEAC",
+  "clase": "tabla",
+  "en": "A case that holds\\nup to 9,999\\nPURPLE COINS.",
+  "es": "Estuche que guarda\\nhasta 9.999 MONEDAS\\nMORADAS."
+ },
+ {
+  "id": "0x80BED8",
+  "clase": "tabla",
+  "en": "Stores Berry\\nPowder made using\\na Berry Crusher.",
+  "es": "Guarda polvo de baya\\nhecho con un\\nMachacabayas."
+ },
+ {
+  "id": "0x80BF08",
+  "clase": "tabla",
+  "en": "A tool used for\\nwatering Berries\\nand plants.",
+  "es": "Herramienta para\\nregar bayas y\\nplantas."
+ },
+ {
+  "id": "0x80BF35",
+  "clase": "tabla",
+  "en": "A tool used to\\nsearch out Pokémon\\nhiding in grass.",
+  "es": "Sirve para buscar\\nPokémon escondidos\\nen la hierba."
+ },
+ {
+  "id": "0x80BF68",
+  "clase": "tabla",
+  "en": "A case for holding\\n{PO}{KE}{BL}{OC}{K}s made with\\na Berry Blender.",
+  "es": "Caja para guardar\\n{PO}{KE}{BL}{OC}{K}s hechos\\ncon un Licuabayas."
+ },
+ {
+  "id": "0x80BFCA",
+  "clase": "tabla",
+  "en": "A sweet-sounding\\nflute that awakens\\nPokémon.",
+  "es": "Flauta dulce que\\ndespierta a los\\nPokémon."
+ },
+ {
+  "id": "0x80C02F",
+  "clase": "tabla",
+  "en": "A TV set tuned to\\nan advice program\\nfor Trainers.",
+  "es": "Televisor con\\nconsejos para\\nentrenadores."
+ },
+ {
+  "id": "0x80C0C2",
+  "clase": "tabla",
+  "en": "A ticket required\\nto board the ship\\nto Navel Rock.",
+  "es": "Billete necesario\\npara subir al barco\\na Roca Ombligo."
+ },
+ {
+  "id": "0x80C0F5",
+  "clase": "tabla",
+  "en": "A ticket required\\nto board the ship\\nto Birth Island.",
+  "es": "Billete necesario\\npara subir al barco\\na Isla Origen."
+ },
+ {
+  "id": "0x80C164",
+  "clase": "tabla",
+  "en": "A letter to Steven\\nfrom the President\\nof the Devon Corp.",
+  "es": "Carta para Máximo\\ndel presidente de\\nDevon Corp."
+ },
+ {
+  "id": "0x80C19D",
+  "clase": "tabla",
+  "en": "A package that\\ncontains Devon’s\\nmachine parts.",
+  "es": "Paquete que\\ncontiene piezas\\nde máquina de Devon."
+ },
+ {
+  "id": "0x80C204",
+  "clase": "tabla",
+  "en": "A device by Devon\\nthat signals any\\nunseeable Pokémon.",
+  "es": "Aparato de Devon\\nque detecta\\nPokémon invisibles."
+ },
+ {
+  "id": "0x80C23A",
+  "clase": "tabla",
+  "en": "The key for New\\nMauville beneath\\nMauville City.",
+  "es": "La llave de\\nMalvalanova, bajo\\nCiudad Malvalona."
+ },
+ {
+  "id": "0x80C26A",
+  "clase": "tabla",
+  "en": "A device found\\ninside the\\nAbandoned Ship.",
+  "es": "Aparato hallado\\ndentro de la\\nNao Abandonada."
+ },
+ {
+  "id": "0x80C294",
+  "clase": "tabla",
+  "en": "The key to the\\nstorage inside the\\nAbandoned Ship.",
+  "es": "La llave del almacén\\ndentro de la\\nNao Abandonada."
+ },
+ {
+  "id": "0x80C2C6",
+  "clase": "tabla",
+  "en": "A key that opens a\\ndoor inside the\\nAbandoned Ship.",
+  "es": "Llave que abre una\\npuerta dentro de la\\nNao Abandonada."
+ },
+ {
+  "id": "0x80C2F9",
+  "clase": "tabla",
+  "en": "A key that opens a\\ndoor inside the\\nAbandoned Ship.",
+  "es": "Llave que abre una\\npuerta dentro de la\\nNao Abandonada."
+ },
+ {
+  "id": "0x80C32C",
+  "clase": "tabla",
+  "en": "A key that opens a\\ndoor inside the\\nAbandoned Ship.",
+  "es": "Llave que abre una\\npuerta dentro de la\\nNao Abandonada."
+ },
+ {
+  "id": "0x80C35F",
+  "clase": "tabla",
+  "en": "A key that opens a\\ndoor inside the\\nAbandoned Ship.",
+  "es": "Llave que abre una\\npuerta dentro de la\\nNao Abandonada."
+ },
+ {
+  "id": "0x80C392",
+  "clase": "tabla",
+  "en": "A meteorite found\\nat Meteor Falls.",
+  "es": "Meteorito hallado\\nen Cascada Meteoro."
+ },
+ {
+  "id": "0x80C3B5",
+  "clase": "tabla",
+  "en": "A medal-like item in\\nthe same shape as\\nTeam Magma’s mark.",
+  "es": "Objeto con forma de\\nmedalla igual a la\\nde Equipo Magma."
+ },
+ {
+  "id": "0x80C3EF",
+  "clase": "tabla",
+  "en": "The pass required\\nfor entering\\nPokémon Contests.",
+  "es": "El pase necesario\\npara entrar en los\\nConcursos Pokémon."
+ },
+ {
+  "id": "0x80C420",
+  "clase": "tabla",
+  "en": "A parcel for Prof.\\nOak from a Pokémon\\nMart’s clerk.",
+  "es": "Paquete para Prof.\\nOak, de un empleado\\nde Tienda Pokémon."
+ },
+ {
+  "id": "0x80C454",
+  "clase": "tabla",
+  "en": "The key to the\\nCinnabar Island\\nGym’s entrance.",
+  "es": "Llave de la entrada\\ndel gimnasio de\\nIsla Canela."
+ },
+ {
+  "id": "0x80C483",
+  "clase": "tabla",
+  "en": "A voucher for\\nobtaining a bicycle\\nfrom the Bike Shop.",
+  "es": "Bono para obtener\\nuna bici en la\\ntienda de bicis."
+ },
+ {
+  "id": "0x80C4B9",
+  "clase": "tabla",
+  "en": "Gold dentures lost\\nby the Safari\\nZone’s Warden.",
+  "es": "Dentadura de oro\\nperdida del Warden\\nde la Zona Safari."
+ },
+ {
+  "id": "0x80C4E9",
+  "clase": "tabla",
+  "en": "A card-type door\\nkey used in Silph\\nCo’s office.",
+  "es": "Llave tipo tarjeta\\npara la puerta de la\\noficina de Silph S.A."
+ },
+ {
+  "id": "0x80C519",
+  "clase": "tabla",
+  "en": "An elevator key\\nused in Team\\nRocket’s Hideout.",
+  "es": "Llave de ascensor\\nusada en la\\nGuarida Rocket."
+ },
+ {
+  "id": "0x80C548",
+  "clase": "tabla",
+  "en": "Silph Co’s scope\\nmakes unseeable\\nPOKéMON visible.",
+  "es": "El visor de Silph S.A.\\nhace visibles los\\nPOKéMON invisibles."
+ },
+ {
+  "id": "0x80C57A",
+  "clase": "tabla",
+  "en": "A pass for ferries\\nbetween One, Two,\\nand Three Island.",
+  "es": "Pase para barcos\\nentre Isla Prima,\\nSecunda e Isla Tera."
+ },
+ {
+  "id": "0x80C5B1",
+  "clase": "tabla",
+  "en": "For ferries serving\\nVermilion and the\\nSevii Islands.",
+  "es": "Para barcos que van\\na Ciudad Carmín y\\na las Sevii Islands."
+ },
+ {
+  "id": "0x80C67C",
+  "clase": "tabla",
+  "en": "Ability changes are\\nprevented for this\\nitems’s holder.",
+  "es": "Impide cambiar la\\nhabilidad de quien\\nlleve este objeto."
+ },
+ {
+  "id": "0x80C6B3",
+  "clase": "tabla",
+  "en": "Stat lowering is\\nprevented for this\\nitems’s holder.",
+  "es": "Impide que bajen las\\nestadísticas del\\nportador."
+ },
+ {
+  "id": "0x80C6E7",
+  "clase": "tabla",
+  "en": "Powers up punching\\nmoves and removes\\ntheir contact.",
+  "es": "Potencia los golpes\\nde puño y quita su\\ncontacto."
+ },
+ {
+  "id": "0x80C71B",
+  "clase": "tabla",
+  "en": "Protects the holder\\nfrom secondary\\nmove effects.",
+  "es": "Protege al portador\\nde los efectos\\nsecundarios."
+ },
+ {
+  "id": "0x80C74C",
+  "clase": "tabla",
+  "en": "Rolls high numbers.\\nMultihit strikes\\nhit more times.",
+  "es": "Saca números altos.\\nLos golpes múltiples\\nacertan más veces."
+ },
+ {
+  "id": "0x80C781",
+  "clase": "tabla",
+  "en": "Armor inhabited by\\nauspicious wishes.\\nCauses evolution.",
+  "es": "Armadura habitada\\npor buenos deseos.\\nCausa la evolución."
+ },
+ {
+  "id": "0x80C7B9",
+  "clase": "tabla",
+  "en": "Encapsuled energy\\nups Pokémon with\\ncertain Abilities.",
+  "es": "Energía encerrada\\npotencia a Pokémon\\ncon habilidades."
+ },
+ {
+  "id": "0x80C7EF",
+  "clase": "tabla",
+  "en": "A large and rare\\nbamboo shoot. Best\\nsold to gourmands.",
+  "es": "Brote de bambú\\ngrande y raro.\\nVenderlo a gourmets."
+ },
+ {
+  "id": "0x80C826",
+  "clase": "tabla",
+  "en": "Gimmighoul hoard\\nand treasure these\\ncurious coins.",
+  "es": "Gimmighoul acumula y\\natesora estas\\ncuriosas monedas."
+ },
+ {
+  "id": "0x80C859",
+  "clase": "tabla",
+  "en": "A shard of an old\\nblade of some sort.\\nHeld by Bisharp.",
+  "es": "Trozo de una vieja\\nhoja de algún tipo.\\nLo lleva Bisharp."
+ },
+ {
+  "id": "0x80C890",
+  "clase": "tabla",
+  "en": "Armor inhabited by\\nmalicious will.\\nCauses evolution.",
+  "es": "Armadura habitada\\npor mala voluntad.\\nCausa la evolución."
+ },
+ {
+  "id": "0x80C8C5",
+  "clase": "tabla",
+  "en": "Mirrors an enemy’s\\nstat increases\\nbut only once.",
+  "es": "Refleja subidas\\nde estadísticas del\\nrival, una sola vez."
+ },
+ {
+  "id": "0x80C8F6",
+  "clase": "tabla",
+  "en": "A peculiar scroll\\nwith secrets of\\nthe dark path.",
+  "es": "Pergamino peculiar\\ncon secretos de la\\nvía oscura."
+ },
+ {
+  "id": "0x80C927",
+  "clase": "tabla",
+  "en": "A peculiar scroll\\nwith secrets of\\nthe water path.",
+  "es": "Pergamino peculiar\\ncon secretos de la\\nvía acuática."
+ },
+ {
+  "id": "0x80C959",
+  "clase": "tabla",
+  "en": "Energy charges can\\nbe used to cause\\nTerastallization.",
+  "es": "Cargas de energía\\npueden usarse para\\nTeracristalización."
+ },
+ {
+  "id": "0x80C98F",
+  "clase": "tabla",
+  "en": "A small and rare\\nbamboo shoot. Best\\nsold to gourmands.",
+  "es": "Brote de bambú\\npequeño y raro.\\nVenderlo a gourmets."
+ },
+ {
+  "id": "0x80C9C6",
+  "clase": "tabla",
+  "en": "These shards may\\nform when a Tera\\nPokémon faints.",
+  "es": "Pueden formarse\\ncuando un Pokémon\\nTera se debilita."
+ },
+ {
+  "id": "0x80C9F8",
+  "clase": "tabla",
+  "en": "A large, glowing gem\\nthat lets Dialga\\nchange form.",
+  "es": "Gema brillante que\\npermite a Dialga\\ncambiar de forma."
+ },
+ {
+  "id": "0x80CA2B",
+  "clase": "tabla",
+  "en": "A large, glowing gem\\nthat lets Giratina\\nchange form.",
+  "es": "Gema brillante que\\npermite a Giratina\\ncambiar de forma."
+ },
+ {
+  "id": "0x80CA60",
+  "clase": "tabla",
+  "en": "A large, glowing gem\\nthat lets Palkia\\nchange form.",
+  "es": "Gema brillante que\\npermite a Palkia\\ncambiar de forma."
+ },
+ {
+  "id": "0x80CA93",
+  "clase": "tabla",
+  "en": "Sharply boosts\\nAttack, but causes\\nlasting confusion.",
+  "es": "Aumenta mucho el\\nAtq., pero causa\\nconfusión duradera."
+ },
+ {
+  "id": "0x80CAC8",
+  "clase": "tabla",
+  "en": "View info on\\ncurrently accepted\\nquests.",
+  "es": "Ver las misiones\\nque están aceptadas\\nactualmente."
+ },
+ {
+  "id": "0x80CAF0",
+  "clase": "tabla",
+  "en": "MONKEESE translator\\nso that MARIO can\\nunderstand KONGs.",
+  "es": "Traductor MONKEESE\\npara que MARIO\\nentienda a KONGs."
+ },
+ {
+  "id": "0x80CB28",
+  "clase": "tabla",
+  "en": "Use the R BUTTON in\\nthe party menu to\\naccess this.",
+  "es": "Usa el BOTÓN R en el\\nmenú del equipo para\\nacceder a esto."
+ },
+ {
+  "id": "0x80CB5B",
+  "clase": "tabla",
+  "en": "Allows warping to\\ntowns you’ve\\nbeen to.",
+  "es": "Permite viajar a\\npueblos que has\\nvisitado."
+ },
+ {
+  "id": "0x80CB83",
+  "clase": "tabla",
+  "en": "Star shards that\\nLUMA find\\ndelicious.",
+  "es": "Trozos de estrella\\nque los DESTELLOS\\nles encantan."
+ },
+ {
+  "id": "0x80CBA9",
+  "clase": "tabla",
+  "en": "Found in BOWSER’S\\nCASTLE. Shaped like\\na BULLET BILL.",
+  "es": "Hallado en el\\nCASTILLO de BOWSER.\\nForma de BILL BALA."
+ },
+ {
+  "id": "0x80CBDE",
+  "clase": "tabla",
+  "en": "Found in BOWSER’S\\nCASTLE. Shaped like\\na bubble?",
+  "es": "Hallado en el\\nCASTILLO de BOWSER.\\n¿Forma de burbuja?"
+ },
+ {
+  "id": "0x80CC0E",
+  "clase": "tabla",
+  "en": "Found in BOWSER’S\\nCASTLE. Shaped like\\nBOWSER’s head.",
+  "es": "Hallado en el\\nCASTILLO de BOWSER.\\nCabeza de BOWSER."
+ },
+ {
+  "id": "0x80CC43",
+  "clase": "tabla",
+  "en": "GADD SCIENCE\\ninvention that\\nprevents battles.",
+  "es": "Invento de\\nGADD SCIENCE que\\nimpide los combates."
+ },
+ {
+  "id": "0x80CC71",
+  "clase": "tabla",
+  "en": "This blue shell\\nis perfect for\\nriding waves.",
+  "es": "Esta concha azul\\nes perfecta para\\nsurfear las olas."
+ },
+ {
+  "id": "0x80CC9E",
+  "clase": "tabla",
+  "en": "A small cutting\\ninstrument best for\\nclearing bushes.",
+  "es": "Pequeño cortador\\nideal para despejar\\narbustos."
+ },
+ {
+  "id": "0x80CCD3",
+  "clase": "tabla",
+  "en": "A small wooden\\nmallet. It can\\nsmash rocks.",
+  "es": "Pequeño mazo de\\nmadera. Puede\\nromper rocas."
+ },
+ {
+  "id": "0x80CCFE",
+  "clase": "tabla",
+  "en": "Portable suit made\\nfor diving from\\nthe SURFBOARD.",
+  "es": "Traje portátil para\\nbucear desde la\\nSURFBOARD."
+ },
+ {
+  "id": "0x80CD30",
+  "clase": "tabla",
+  "en": "A bright lantern\\nthat can light dark\\ncaves.",
+  "es": "Linterna brillante\\nque ilumina cuevas\\noscuras."
+ },
+ {
+  "id": "0x80CD5C",
+  "clase": "tabla",
+  "en": "A special glove\\nthat makes moving\\nheavy rocks easy.",
+  "es": "Guante especial que\\nfacilita mover\\nrocas pesadas."
+ },
+ {
+  "id": "0x80E204",
+  "clase": "suelto",
+  "en": "ì   Poké Toy",
+  "es": "ì   Poké Toy"
+ },
+ {
+  "id": "0x810C10",
+  "clase": "suelto",
+  "en": "Soul Dew",
+  "es": "Rocío Bondad"
+ },
+ {
+  "id": "0x812088",
+  "clase": "dialogo",
+  "en": "Nanab Berry",
+  "es": "Baya Latano"
+ },
+ {
+  "id": "0x814E50",
+  "clase": "tabla",
+  "en": "An item that resets\\nall base points of\\na CAPTURE.",
+  "es": "Objeto que reinicia\\nlos puntos base de\\nuna CAPTURA."
+ },
+ {
+  "id": "0x814E82",
+  "clase": "tabla",
+  "en": "Raises the level\\nof a CAPTURE to\\nthe lvl cap.",
+  "es": "Sube el nivel de una\\nCAPTURA hasta el\\nlímite de nivel."
+ },
+ {
+  "id": "0x814EB0",
+  "clase": "tabla",
+  "en": "Raises the level\\nof a CAPTURE by\\none.",
+  "es": "Sube el nivel de una\\nCAPTURA en\\nuno."
+ },
+ {
+  "id": "0x8174F5",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}? And you wanted {STR_VAR_2}?\\nThat will be {STR_VAR_3} PURPLE COINS.",
+  "es": "¿{STR_VAR_1}? ¿Y querías {STR_VAR_2}?\\nSon {STR_VAR_3} MONEDAS MORADAS."
+ },
+ {
+  "id": "0x817579",
+  "clase": "suelto",
+  "en": "The bright red Berry is very spicy.",
+  "es": "La baya roja brillante es muy picante."
+ },
+ {
+  "id": "0x81759D",
+  "clase": "suelto",
+  "en": "The Berry’s thick skin and fruit are",
+  "es": "La piel gruesa y la fruta de la baya son"
+ },
+ {
+  "id": "0x81764C",
+  "clase": "suelto",
+  "en": "the Berry seems to grow very bitter.",
+  "es": "la baya parece crecer muy amarga."
+ },
+ {
+  "id": "0x817671",
+  "clase": "suelto",
+  "en": "The hard Berry is dense with a rich",
+  "es": "La baya dura es densa y de sabor rico."
+ },
+ {
+  "id": "0x8176AE",
+  "clase": "suelto",
+  "en": "Grows slower than Cheri and others.",
+  "es": "Crece más despacio que la Zreza y otras."
+ },
+ {
+  "id": "0x8176D2",
+  "clase": "suelto",
+  "en": "The smaller the Berry, the tastier.",
+  "es": "Cuanto más pequeña es la baya, más sabrosa."
+ },
+ {
+  "id": "0x8176F6",
+  "clase": "suelto",
+  "en": "A peculiar Berry with a mix of flavors.",
+  "es": "Una baya peculiar con una mezcla de sabores."
+ },
+ {
+  "id": "0x81771E",
+  "clase": "suelto",
+  "en": "Berries grow in half a day.",
+  "es": "Las bayas crecen en medio día."
+ },
+ {
+  "id": "0x81773A",
+  "clase": "suelto",
+  "en": "Loves sunlight. The Berry’s color",
+  "es": "Adora la luz solar. El color de la baya"
+ },
+ {
+  "id": "0x8177A5",
+  "clase": "suelto",
+  "en": "care, it may grow two Berries.",
+  "es": "cambia; con cuidado, puede dar dos bayas."
+ },
+ {
+  "id": "0x8177C4",
+  "clase": "suelto",
+  "en": "Closely related to Oran. The large",
+  "es": "Muy emparentada con la Aranja."
+ },
+ {
+  "id": "0x8177E7",
+  "clase": "suelto",
+  "en": "Berry has a well-rounded flavor.",
+  "es": "La baya grande tiene un sabor equilibrado."
+ },
+ {
+  "id": "0x817808",
+  "clase": "suelto",
+  "en": "The Berry, which looks chewed up,",
+  "es": "La baya, que parece mordisqueada,"
+ },
+ {
+  "id": "0x817847",
+  "clase": "suelto",
+  "en": "The Berry is said to have grown lumpy",
+  "es": "Se dice que la baya ha crecido llena de bultos"
+ },
+ {
+  "id": "0x81786D",
+  "clase": "suelto",
+  "en": "to help Pokémon grip it.",
+  "es": "para ayudar a los Pokémon a agarrarla."
+ },
+ {
+  "id": "0x817886",
+  "clase": "suelto",
+  "en": "The Berry turns curvy as it grows.",
+  "es": "La baya se vuelve curvada al crecer."
+ }
+]

@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "0x1C71",
+  "clase": "suelto",
+  "en": "♂ É Ó",
+  "es": "♂ É Ó"
+ },
+ {
+  "id": "0x1C85",
+  "clase": "suelto",
+  "en": "♂ É Ó",
+  "es": "♂ É Ó"
+ },
+ {
+  "id": "0x3C89A",
+  "clase": "suelto",
+  "en": "T{DYN_15}{KEY_00}É û WnmS{DYN_C7}",
+  "es": "T{DYN_15}{KEY_00}É û WnmS{DYN_C7}"
+ },
+ {
+  "id": "0xA2019",
+  "clase": "suelto",
+  "en": "ÉÁÁ",
+  "es": "ÉÁÁ"
+ },
+ {
+  "id": "0x196961",
+  "clase": "dialogo",
+  "en": "♂\\lüC\\p",
+  "es": "♂ üC\\p"
+ },
+ {
+  "id": "0x1F1B2D",
+  "clase": "suelto",
+  "en": "♂ É Ó",
+  "es": "♂ É Ó"
+ },
+ {
+  "id": "0x223030",
+  "clase": "dialogo",
+  "en": "If not, my name’s SCOTT.\\pI just saw TEAM AQUA run away from\\nhere like they were stung.\\pLet me guess--you drove them away?",
+  "es": "Si no, me llamo SCOTT.\\pAcabo de ver al EQUIPO AQUA\\nsalir huyendo de aquí como si\\lles hubieran picado.\\pA ver si lo adivino… ¿los has\\nahuyentado tú?"
+ },
+ {
+  "id": "0x2239F6",
+  "clase": "dialogo",
+  "en": "WALLY: Oh… If you won’t battle me,\\n{PLAYER}, my UNCLE won’t know that I’ve\\lbecome really strong.",
+  "es": "BLASCO: Oh… Si no quieres combatir\\nconmigo, {PLAYER}, mi TÍO no podrá ver\\llo fuerte que me he vuelto…"
+ },
+ {
+  "id": "0x223DA7",
+  "clase": "dialogo",
+  "en": "… … … … … …\\n… … … … … Beep!\\pWALLY: Oh, hello, {PLAYER}!\\pI just wanted to tell you that\\nmy uncle bought me a POKéNAV!\\pNow I can get in touch with you\\nanytime, {PLAYER}!\\p… … … … … …\\n… … … … … Click!",
+  "es": "… … … … … … … … … … … ¡Bip!\\pBLASCO: ¡Oh, hola, {PLAYER}!\\pSolo quería decirte que mi tío me ha\\ncomprado una POKéNAV.\\p¡Ahora puedo ponerme en contacto\\ncontigo cuando quiera, {PLAYER}!\\p… … … … … … … … … … … ¡Clic!"
+ },
+ {
+  "id": "0x223F90",
+  "clase": "dialogo",
+  "en": "WATTSON: Oh, {PLAYER}{KUN}!\\nYou look like you have a lot of zip!\\lThat’s a good thing, wahahahaha!\\pFine! I’ve decided!\\nI need a favor, {PLAYER}{KUN}!\\pMAUVILLE CITY has an underground\\nsector called NEW MAUVILLE.\\p{PLAYER}{KUN}, I’d like you to go there and\\nswitch off the GENERATOR.\\pThe GENERATOR has been running a bit\\nhaywire. It’s getting unsafe.\\pHere, this is the KEY to get into\\nNEW MAUVILLE.",
+  "es": "ERICO: ¡Anda, {PLAYER}{KUN}! ¡Te veo con mucha\\nchispa! Eso es bueno, ¡buajajá!\\pVale, ya está decidido. Necesito que\\nme hagas un favor, {PLAYER}{KUN}.\\pEn CIUDAD MALVALONA hay una zona\\nsubterránea llamada MALVALANOVA.\\p{PLAYER}{KUN}, quiero que vayas allí y apagues\\nel GENERADOR.\\pEl GENERADOR funciona de forma errática.\\nCada vez es más peligroso.\\pToma, ésta es la LLAVE para entrar\\nen MALVALANOVA."
+ },
+ {
+  "id": "0x2240D0",
+  "clase": "suelto",
+  "en": "Here, this is the KEY to get into\\nNEW MAUVILLE.",
+  "es": "Toma, ésta es la LLAVE para entrar\\nen MALVALANOVA."
+ },
+ {
+  "id": "0x225DE0",
+  "clase": "dialogo",
+  "en": "BRENDAN: By the way, {PLAYER}, I walked\\nby MR. BRINEY in PETALBURG WOODS.\\pI bet he was on his way home to his\\ncottage by the sea.\\p{PLAYER}, how’s your POKéDEX?\\nHave you filled in any pages yet?\\pMine rules.\\pWant to have a battle to test how\\nfar you’ve progressed?",
+  "es": "BRUNO: Por cierto, {PLAYER}, he visto\\nal SR. ARENQUE en el BOSQUE PETALIA.\\pSeguro que iba de camino a su casita de\\nla costa.\\p{PLAYER}, ¿cómo va tu POKéDEX?\\n¿Has completado alguna página?\\pLa mía va sobre ruedas.\\pDime, ¿quieres echar un combate para ver\\ncuánto has mejorado?"
+ },
+ {
+  "id": "0x2272D8",
+  "clase": "dialogo",
+  "en": "{PLAYER}{KUN}, what are you going to do?\\pCollect all the GYM BADGES and take\\nthe POKéMON LEAGUE challenge?\\pWell, while you’re collecting BADGES,\\n{PLAYER}{KUN}, I’m going to work on my\\lPOKéDEX. I’ll complete it before you!\\pSee you!",
+  "es": "{PLAYER}{KUN}, ¿qué vas a hacer?\\p¿Conseguir todas las MEDALLAS de\\nGIMNASIO e ir a la LIGA POKéMON?\\pMientras tú reúnes MEDALLAS, {PLAYER}{KUN},\\nyo voy a trabajar en mi POKéDEX.\\l¡La voy a completar antes que tú!\\p¡Nos vemos!"
+ },
+ {
+  "id": "0x22767C",
+  "clase": "dialogo",
+  "en": "BRENDAN: Aww, but you know I’m not\\ngoing to lose to no {PLAYER}.",
+  "es": "BRUNO: ¡Ay, pero que sepas que no pienso\\nperder contra {PLAYER}!"
+ },
+ {
+  "id": "0x22C619",
+  "clase": "dialogo",
+  "en": "{PLAYER}, we’re here, honey!\\pIt must be tiring riding with our things\\nin the moving truck.\\pWell, this is LITTLEROOT TOWN.\\pHow do you like it?\\nThis is our new home!\\pIt has a quaint feel, but it seems to be\\nan easy place to live, don’t you think?\\pAnd, you get your own room, {PLAYER}!\\nLet’s go inside.",
+  "es": "¡{PLAYER}, ya hemos llegado, cariño!\\pDebe de haber sido agotador viajar\\ncon nuestras cosas en el camión de\\lla mudanza.\\pBueno, esto es VILLA RAÍZ.\\p¿Qué te parece? ¡Es nuestra\\nnueva casa!\\pTiene un aire pintoresco, pero parece\\nun lugar fácil para vivir, ¿no crees?\\p¡Y tú tienes tu propia habitación,\\n{PLAYER}! Vamos dentro."
+ },
+ {
+  "id": "0x22C739",
+  "clase": "dialogo",
+  "en": "Wait, {PLAYER}!",
+  "es": "¡Espera, {PLAYER}!"
+ },
+ {
+  "id": "0x22C743",
+  "clase": "dialogo",
+  "en": "{PLAYER}! {PLAYER}! Did you\\nintroduce yourself to PROF. BIRCH?\\pOh! What an adorable POKéMON!\\nYou got it from PROF. BIRCH. How nice!\\pYou’re your father’s child, all right.\\nYou look good together with POKéMON!\\pHere, honey! If you’re going out on an\\nadventure, wear these RUNNING SHOES.\\pThey’ll put a zip in your step!",
+  "es": "¡{PLAYER}! ¡{PLAYER}! ¿Te has presentado\\nal PROF. ABEDUL?\\p¡Oh! ¡Qué POKéMON tan adorable!\\nTe lo ha dado el PROF. ABEDUL. ¡Qué bien!\\p¡Desde luego, eres igual que tu padre!\\n¡Haces muy buena pareja con\\llos POKéMON!\\pToma, cariño. Si vas a salir de aventuras,\\nponte estas ZAPATILLAS DE CORRER.\\p¡Te darán chispa en cada paso!"
+ },
+ {
+  "id": "0x22C89D",
+  "clase": "dialogo",
+  "en": "{PLAYER}, those shoes came with\\ninstructions.\\p“Press the B Button while wearing these\\nRUNNING SHOES to run extra-fast!\\p“Slip on these RUNNING SHOES and race\\nin the great outdoors!”",
+  "es": "{PLAYER}, esas zapatillas\\ntraían instrucciones.\\p“Pulsa el botón B mientras llevas\\nestas ZAPATILLAS DE CORRER para ir\\lmás rápido.\\p“Ponte estas ZAPATILLAS DE CORRER y\\ncorre por el campo abierto.”"
+ },
+ {
+  "id": "0x231BEA",
+  "clase": "suelto",
+  "en": "in the POKéNAV.",
+  "es": "en la POKéNAV."
+ },
+ {
+  "id": "0x234598",
+  "clase": "dialogo",
+  "en": "This is CYCLING ROAD.\\pIf you were to ride from MAUVILLE to\\nSLATEPORT on a MACH BIKE, you would\\lbe rated for the number of collisions\\land your total time.",
+  "es": "Esto es CYCLING ROAD.\\pSi fueras de CIUDAD MALVALONA a\\nCIUDAD PORTUAL en BICI CARRERA,\\lte valorarían según el número de\\lchoques y el tiempo total."
+ },
+ {
+  "id": "0x234632",
+  "clase": "dialogo",
+  "en": "Regardless of the results, I count on\\nseeing more challenges from you.\\lAlways aim higher!",
+  "es": "Sea cual sea el resultado,\\nconfío en que me traerás más desafíos.\\l¡Apunta siempre más alto!"
+ },
+ {
+  "id": "0x234955",
+  "clase": "dialogo",
+  "en": "THE BEST RECORD TO DATE…\\pNo. of collisions: {STR_VAR_1}\\pElapsed time: {STR_VAR_2}",
+  "es": "MEJOR RÉCORD HASTA LA FECHA…\\pN.º de choques: {STR_VAR_1}\\pTiempo transcurrido: {STR_VAR_2}"
+ },
+ {
+  "id": "0x234995",
+  "clase": "dialogo",
+  "en": "THE BEST RECORD TO DATE…\\pNo one seems to have taken the\\nchallenge. There is no record…",
+  "es": "MEJOR RÉCORD HASTA LA FECHA…\\pParece que nadie ha aceptado el desafío.\\nNo hay ningún récord…"
+ },
+ {
+  "id": "0x2349EC",
+  "clase": "dialogo",
+  "en": "PROF. BIRCH: Oh, {PLAYER}{KUN}!\\nImagine seeing you here!\\pAnd where might my {RIVAL} be?",
+  "es": "PROF. ABEDUL: ¡Oh, {PLAYER}{KUN}! ¡Qué sorpresa\\nverte aquí!\\pY ¿dónde andará mi {RIVAL}?"
+ },
+ {
+  "id": "0x239A27",
+  "clase": "dialogo",
+  "en": "STEVEN: {PLAYER}{KUN}, show me your true\\npower as a TRAINER!",
+  "es": "MÁXIMO: {PLAYER}{KUN}, ¡muéstrame\\ntu verdadero poder como ENTRENADOR!"
+ },
+ {
+  "id": "0x23B934",
+  "clase": "dialogo",
+  "en": "See, {PLAYER}?\\nIsn’t it nice in here, too?",
+  "es": "¿Lo ves, {PLAYER}? ¿Verdad que aquí\\ndentro también se está bien?"
+ },
+ {
+  "id": "0x23BA37",
+  "clase": "dialogo",
+  "en": "Well, {PLAYER}?\\pAren’t you interested in seeing your\\nvery own room?",
+  "es": "¿Y bien, {PLAYER}?\\p¿No tienes ganas de ver\\ntu propia habitación?"
+ },
+ {
+  "id": "0x23BA75",
+  "clase": "dialogo",
+  "en": "{PLAYER}.\\pGo set the clock in your room, honey.",
+  "es": "{PLAYER}.\\pVe a poner el reloj de tu habitación,\\ncariño."
+ },
+ {
+  "id": "0x23BA9F",
+  "clase": "dialogo",
+  "en": "Oh! {PLAYER}, {PLAYER}!\\nQuick! Come quickly!",
+  "es": "¡Oh! ¡{PLAYER}, {PLAYER}! ¡Rápido!\\n¡Ven pronto!"
+ },
+ {
+  "id": "0x23BAC0",
+  "clase": "dialogo",
+  "en": "Look! It’s PETALBURG GYM!\\nMaybe DAD will be on!",
+  "es": "¡Mira! ¡Es el GIMNASIO de CIUDAD PETALIA!\\n¡A lo mejor PAPÁ sale en la tele!"
+ },
+ {
+  "id": "0x23BAF0",
+  "clase": "dialogo",
+  "en": "Oh… It’s over.\\pI think DAD was on, but we missed him.\\nToo bad.",
+  "es": "Oh… Ya se acabó.\\pCreo que PAPÁ salía en la tele,\\npero no lo hemos visto. ¡Qué pena!"
+ },
+ {
+  "id": "0x23BBBD",
+  "clase": "dialogo",
+  "en": "See you, honey!",
+  "es": "¡Hasta luego, cariño!"
+ },
+ {
+  "id": "0x23BBCD",
+  "clase": "dialogo",
+  "en": "Did you introduce yourself to\\nPROF. BIRCH?",
+  "es": "¿Te has presentado al PROF. ABEDUL?"
+ },
+ {
+  "id": "0x23BBF8",
+  "clase": "dialogo",
+  "en": "How are you doing, {PLAYER}?\\nYou look a little tired.\\pI think you should rest a bit.",
+  "es": "¿Qué tal, {PLAYER}? Tienes cara\\nde cansancio.\\pCreo que deberías descansar un poco."
+ },
+ {
+  "id": "0x23BC47",
+  "clase": "dialogo",
+  "en": "MOM: Sorry honey, you are playing\\nwith the POKéCENTER challenge!",
+  "es": "MAMÁ: ¡Lo siento, cariño, estás jugando\\nal desafío del CENTRO POKéMON!"
+ },
+ {
+  "id": "0x23BC88",
+  "clase": "dialogo",
+  "en": "Take care, honey!",
+  "es": "¡Cuídate, cariño!"
+ },
+ {
+  "id": "0x23BC9A",
+  "clase": "dialogo",
+  "en": "Oh? Did DAD give you that BADGE?\\pThen here’s something from your MOM!",
+  "es": "¿Oh? ¿Te ha dado PAPÁ esa MEDALLA?\\pEntonces toma algo de parte de tu MAMÁ."
+ },
+ {
+  "id": "0x23BD30",
+  "clase": "dialogo",
+  "en": "What is that, honey? A POKéNAV?\\nSomeone from DEVON gave it to you?\\pWell, honey, how about registering\\nyour mom?\\p… … …",
+  "es": "¿Qué es eso, cariño? ¿Una POKéNAV?\\n¿Te la ha dado alguien de DEVON?\\pBueno, cariño, ¿qué tal si registras a\\ntu mamá?\\p… … …"
+ },
+ {
+  "id": "0x23BDEF",
+  "clase": "dialogo",
+  "en": "…We brought you this\\nreport from in front of PETALBURG GYM.",
+  "es": "…Te traemos este reportaje desde\\ndelante del GIMNASIO de CIUDAD PETALIA."
+ },
+ {
+  "id": "0x23C5B6",
+  "clase": "dialogo",
+  "en": "{PLAYER}, how do you like your\\nnew room?\\pGood! Everything’s put away neatly!\\pThey finished moving everything in\\ndownstairs, too.\\pPOKéMON movers are so convenient!\\pOh, you should make sure that\\neverything’s all there on your desk.",
+  "es": "{PLAYER}, ¿qué te parece\\ntu nueva habitación?\\p¡Estupendo! ¡Está todo muy\\nbien colocado!\\pTambién han terminado de subir todo\\nlo de abajo.\\p¡Las mudanzas POKéMON son\\nmuy cómodas!\\pOh, deberías asegurarte de que todo está\\nahí, sobre tu escritorio."
+ },
+ {
+  "id": "0x23C737",
+  "clase": "dialogo",
+  "en": "MARIO took a closer look at the\\nMUSHROOM KINGDOM map.",
+  "es": "MARIO ha examinado más de cerca el mapa\\ndel REINO CHAMPIÑÓN."
+ },
+ {
+  "id": "0x23CAE3",
+  "clase": "dialogo",
+  "en": "Oh, hello. And you are?\\p… … … … … … … … …\\n… … … … … … … … …\\pOh, you’re {PLAYER}{KUN}, our new next-door\\nneighbor! Hi!\\pWe have a {STR_VAR_1} about the same\\nage as you.\\pOur {STR_VAR_1} was excited about making\\na new friend.\\pOur {STR_VAR_1} is upstairs, I think.",
+  "es": "Hola. ¿Y tú quién eres?\\p… … … … … … … … … … … … … … … …\\p¡Ah, eres {PLAYER}{KUN}, nuestro nuevo vecino\\nde al lado! ¡Hola!\\pTenemos un {STR_VAR_1} más o menos de\\ntu edad.\\pNuestro {STR_VAR_1} estaba muy\\nilusionado con hacer un amigo nuevo.\\pNuestro {STR_VAR_1} está arriba, creo."
+ },
+ {
+  "id": "0x23CDE4",
+  "clase": "dialogo",
+  "en": "Huh?\\nWho… Who are you?\\p… … … … … … … …\\n… … … … … … … …\\pOh, you’re {PLAYER}{KUN}.\\nSo your move was today.\\pUm… I’m MAY.\\nGlad to meet you!\\pI…\\nI have this dream of becoming friends\\lwith POKéMON all over the world.\\pI… I heard about you, {PLAYER}{KUN}, from\\nmy dad, PROF. BIRCH.\\pI was hoping that you would be nice,\\n{PLAYER}{KUN}, and that we could be friends.\\pOh, this is silly, isn’t it?\\nI… I’ve just met you, {PLAYER}{KUN}.\\pEheheh…\\pOh, no! I forgot!\\pI was supposed to go help Dad catch\\nsome wild POKéMON!\\p{PLAYER}{KUN}, I’ll catch you later!",
+  "es": "¿Eh? ¿Quién… quién eres tú?\\p… … … … … … … … … … … … … … … …\\pAh… Eres {PLAYER}{KUN}. Acabas de mudarte,\\n¿no?\\pMmm… Yo me llamo AURA. ¡Encantada!\\pYo… sueño con hacerme amiga de POKéMON\\nde todo el mundo.\\pHe… oído hablar de ti, {PLAYER}{KUN},\\npor mi padre, el PROF. ABEDUL.\\pEsperaba que fueras amable, {PLAYER}{KUN},\\ny que pudiéramos hacer amistad.\\pQué tontería, ¿verdad? Si acabo de\\nconocerte, {PLAYER}{KUN}…\\pJi, ji…\\p¡Ay, no! ¡Se me había olvidado!\\p¡Tenía que ayudar a mi padre a atrapar\\nPOKéMON salvajes!\\p{PLAYER}{KUN}, ¡nos vemos luego!"
+ },
+ {
+  "id": "0x23E8EB",
+  "clase": "dialogo",
+  "en": "PROF. BIRCH: While you’re at it, why not\\ngive a nickname to that {STR_VAR_1}?\\p",
+  "es": "PROF. ABEDUL: Ya que estás, ¿por qué no\\nle pones un apodo a ese {STR_VAR_1}?\\p"
+ },
+ {
+  "id": "0x23EC86",
+  "clase": "dialogo",
+  "en": "PROF. BIRCH: The POKéDEX is a high-tech\\ntool that automatically makes a record\\lof any POKéMON you meet or catch.\\pMy kid, {RIVAL}, goes everywhere\\nwith it.\\pWhenever my kid catches a rare POKéMON\\nand records its data in the POKéDEX,\\lwhy, {RIVAL} looks for me while I’m out\\ldoing fieldwork, and shows me.",
+  "es": "PROF. ABEDUL: La POKéDEX es un aparato\\nde alta tecnología que registra todos\\llos POKéMON que avistas o atrapas.\\pMi retoño, {RIVAL}, no se separa de ella.\\pCada vez que atrapa un POKéMON raro\\ny registra sus datos en la POKéDEX,\\l{RIVAL} viene a buscarme allá donde\\lesté para enseñármelo."
+ },
+ {
+  "id": "0x246703",
+  "clase": "dialogo",
+  "en": "weakened POKéMON.\\pVERDANTURF is the only place you can\\nbuy it.",
+  "es": "POKéMON debilitados.\\pPUEBLO VERDEGAL es el único lugar donde\\npuedes comprarlo."
+ },
+ {
+  "id": "0x249DD0",
+  "clase": "dialogo",
+  "en": "DAD: Hm? Aren’t you going to the\\nPOKéMON GYM in RUSTBORO CITY?\\pThere’s no challenge for me to\\nbattle a greenhorn TRAINER.\\p{PLAYER}, I want you to challenge me\\nwhen you become a lot stronger.\\pI’ll battle you, {PLAYER}, when you\\ncan show me four GYM BADGES, okay?",
+  "es": "PAPÁ: ¿Y eso? ¿No vas a ir al GIMNASIO\\nPOKéMON de CIUDAD FÉRRICA?\\pDesafiar a un ENTRENADOR novato no\\ntiene ninguna emoción.\\p{PLAYER}, si quieres desafiarme, primero\\ntendrás que ser mucho más fuerte.\\pLucharé contigo, {PLAYER}, cuando hayas\\nganado cuatro MEDALLAS, ¿vale?"
+ },
+ {
+  "id": "0x24A123",
+  "clase": "dialogo",
+  "en": "…\\pI… I can’t…\\pI can’t believe it. {PLAYER}…\\pI lost to {PLAYER}?\\pBut, rules are rules!\\nHere, take this.",
+  "es": "…\\pYo… no puedo…\\pNo me lo puedo creer. {PLAYER}…\\p¿He perdido contra {PLAYER}?\\p¡Pero las reglas son las reglas! Toma,\\nquédate con esto."
+ },
+ {
+  "id": "0x24BECC",
+  "clase": "dialogo",
+  "en": "Do you have any ANTIDOTES with\\nyou?\\pIf you walk around with a poisoned\\nPOKéMON, it will lose HP until it faints.\\lTake some ANTIDOTES with you.",
+  "es": "¿Llevas ANTÍDOTOS contigo?\\pSi andas con un POKéMON envenenado,\\nperderá PS hasta debilitarse.\\lLleva algunos ANTÍDOTOS contigo."
+ },
+ {
+  "id": "0x2533B9",
+  "clase": "dialogo",
+  "en": "A BIKE moves in the direction that\\nthe + Control Pad is pressed.\\pIt will speed up once it gets rolling.\\pTo stop, release the + Control Pad.\\nThe BIKE will slow to a stop.\\pWant to read a different page?",
+  "es": "La BICI se mueve en la dirección en la que\\npulses el Control +.\\pSe acelera cuando ya va rodando.\\pPara frenar, suelta el Control +.\\nLa BICI irá frenando poco a poco.\\p¿Quieres leer otra página?"
+ },
+ {
+  "id": "0x254983",
+  "clase": "dialogo",
+  "en": "Up to three COINS can be used to play\\nthe SLOTS.",
+  "es": "Se pueden usar hasta tres MONEDAS para\\njugar a las TRAGAPERRAS."
+ },
+ {
+  "id": "0x2549B4",
+  "clase": "dialogo",
+  "en": "It’s very difficult to make it stop\\nright on “7.”\\pIf it stops on “7” during the REEL TIME\\nbonus game, you’ll receive extra COINS.",
+  "es": "Es muy difícil conseguir que se pare\\njusto en el “7”.\\pSi se para en el “7” durante el juego\\nde bonificación REEL TIME, recibirás\\lMONEDAS extra."
+ },
+ {
+  "id": "0x2579E1",
+  "clase": "dialogo",
+  "en": "… … … … … …\\n… … … … … Beep!\\pROXANNE: Oh, hello, {PLAYER}?\\nThis is ROXANNE of RUSTBORO CITY.\\pI heard from BRAWLY that you’re\\nmoving up through the ranks of\\lTRAINERS at an incredible clip.\\pWell, I’d rather not think that\\nI can’t beat you.\\pI promise, I will shape up my GYM\\nso that you may challenge us again.\\pI hope you’ll be looking forward to\\nthat occasion as much as me!\\p… … … … … …\\n… … … … … Click!",
+  "es": "… … … … … … … … … … … ¡Bip!\\pROXANNE: ¡Oh, hola, {PLAYER}! Soy ROXANNE,\\nde CIUDAD FÉRRICA.\\pBRAWLY me ha contado que estás subiendo\\nde rango entre los ENTRENADORES a\\lun ritmo increíble.\\pBueno, prefiero no pensar que no\\npuedo ganarte.\\pTe prometo que pondré a punto\\nmi GIMNASIO para que puedas volver\\la desafiarnos.\\p¡Espero que tengas tantas ganas como yo\\nde que llegue esa ocasión!\\p… … … … … … … … … … … ¡Clic!"
+ },
+ {
+  "id": "0x25C54B",
+  "clase": "suelto",
+  "en": "with greater safety.",
+  "es": "con mayor seguridad."
+ },
+ {
+  "id": "0x26149A",
+  "clase": "dialogo",
+  "en": "NORMAN battled with more power,\\ncharisma, and showmanship than you.\\pEven though people may say that\\nyou’re strong…\\pYou’ve still got a long way to go\\ncompared to your father.",
+  "es": "NORMAN ha luchado con más fuerza,\\ncarisma y espectáculo que tú.\\pAunque la gente diga que eres fuerte…\\pAún te queda mucho camino por recorrer\\ncomparado con tu padre."
+ },
+ {
+  "id": "0x261707",
+  "clase": "dialogo",
+  "en": "I’ll always cheer for you, {PLAYER}!\\nAlways, always!\\pI don’t want to see you lose ever,\\n{PLAYER}.\\pBecause I know you’re really,\\nreally strong, {PLAYER}!",
+  "es": "¡Yo siempre te animaré, {PLAYER}! ¡Siempre,\\nsiempre, siempre!\\p¡No quiero verte perder nunca, {PLAYER}!\\p¡Porque sé que eres muy, muy fuerte,\\n{PLAYER}!"
+ },
+ {
+  "id": "0x261B67",
+  "clase": "dialogo",
+  "en": "Wow, you really are strong.\\nMaybe even stronger than {STR_VAR_1}.\\pBut {STR_VAR_1} needs me.\\pIf I don’t cheer for {STR_VAR_1},\\nwho will?",
+  "es": "Vaya, eres muy fuerte. Quizás incluso más\\nfuerte que {STR_VAR_1}.\\pPero {STR_VAR_1} necesita apoyo.\\pSi no animo a {STR_VAR_1}, ¿quién lo hará?"
+ },
+ {
+  "id": "0x2638F6",
+  "clase": "dialogo",
+  "en": "1F: SERVICE COUNTER\\n    LOTTERY CORNER\\p2F: TRAINER’S ZONE\\p3F: BATTLE COLLECTION\\p4F: TM CORNER\\p5F: POKé DOLL FLOOR\\pROOFTOP: ROOFTOP PLAZA",
+  "es": "PB: MOSTRADOR\\n     DESPACHO de LOTERÍA\\pP1: ZONA de ENTRENADORES\\pP2: COLECCIÓN para el COMBATE\\pP3: RINCÓN de las MT\\pP4: PLANTA de POKéMUÑECOS\\pAZOTEA: PLAZA AZOTEA"
+ },
+ {
+  "id": "0x2644D9",
+  "clase": "dialogo",
+  "en": "It’s a VENDING MACHINE.\\nWhich snack would you like?",
+  "es": "Es una MÁQUINA EXPENDEDORA.\\n¿Qué tentempié quieres?"
+ },
+ {
+  "id": "0x26450D",
+  "clase": "dialogo",
+  "en": "Clang!\\pA {STR_VAR_1} dropped down.",
+  "es": "¡Clang!\\pHa caído un {STR_VAR_1}."
+ },
+ {
+  "id": "0x264527",
+  "clase": "dialogo",
+  "en": "Clang!\\pScore! An extra {STR_VAR_1}\\ndropped down!",
+  "es": "¡Clang!\\p¡Premio! ¡Ha caído un {STR_VAR_1} extra!"
+ },
+ {
+  "id": "0x264561",
+  "clase": "dialogo",
+  "en": "Decided against buying some snacks.",
+  "es": "Al final no compré tentempiés."
+ },
+ {
+  "id": "0x266ED0",
+  "clase": "dialogo",
+  "en": "SKITTY: Miyaan?",
+  "es": "SKITTY: ¿Miaau?"
+ },
+ {
+  "id": "0x26881B",
+  "clase": "dialogo",
+  "en": "All I want…\\nI just want to expand the land mass…",
+  "es": "Todo lo que quiero… Solo quiero ampliar\\nla masa terrestre…"
+ },
+ {
+  "id": "0x26884C",
+  "clase": "dialogo",
+  "en": "I’m with our leader…",
+  "es": "Estoy con nuestro líder…"
+ },
+ {
+  "id": "0x268C77",
+  "clase": "suelto",
+  "en": "Could I ask you to keep it down to\\na 3-on-3 match?",
+  "es": "¿Podríais limitaros\\na un combate 3 contra 3?"
+ },
+ {
+  "id": "0x26B454",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} {STR_VAR_1}!\\nOh, my gosh, this is a big one!\\pIt might even beat the big LOTAD\\nmy younger brother saw!\\pThanks for showing me.\\nThis is my thanks!",
+  "es": "¡{STR_VAR_2} {STR_VAR_1}! ¡Madre mía,\\nesta sí que es grande!\\p¡A ver si supera al enorme LOTAD que vio\\nmi hermano pequeño!\\p¡Gracias por enseñármelo! ¡Toma,\\nes mi forma de agradecértelo!"
+ },
+ {
+  "id": "0x26B514",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} {STR_VAR_1}, is it?\\pHmm… I’ve seen a bigger SEEDOT\\nthan this one.",
+  "es": "¿Es {STR_VAR_2} {STR_VAR_1}?\\pMmm… He visto un SEEDOT más grande\\nque este."
+ },
+ {
+  "id": "0x26B5E3",
+  "clase": "dialogo",
+  "en": "The biggest SEEDOT in history!\\n{STR_VAR_2}’s {STR_VAR_3}-{STR_VAR_1} giant!\\pA SEEDOT bigger than a LOTAD\\nalways wanted!",
+  "es": "¡El SEEDOT más grande de la historia!\\n¡El gigante {STR_VAR_3}-{STR_VAR_1}\\lde {STR_VAR_2}!\\p¡Siempre quise un SEEDOT más grande que\\nun LOTAD!"
+ },
+ {
+  "id": "0x26B736",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} {STR_VAR_1}!\\nWow, that is big!\\pIt might be even bigger than the huge\\nSEEDOT my big brother saw.\\pThanks for showing me!\\nThis is my thanks!",
+  "es": "¡{STR_VAR_2} {STR_VAR_1}! ¡Vaya,\\nqué grande es!\\pPuede que sea aún más grande que\\naquel SEEDOT gigantesco que vio\\lmi hermano mayor.\\p¡Gracias por enseñármelo! ¡Toma,\\nes mi forma de agradecértelo!"
+ },
+ {
+  "id": "0x26B7F0",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} {STR_VAR_1}?\\pHmm… I’ve seen a bigger LOTAD\\nthan this one here.",
+  "es": "¿{STR_VAR_2} {STR_VAR_1}?\\pMmm… He visto un LOTAD más grande\\nque este."
+ },
+ {
+  "id": "0x26B8B4",
+  "clase": "dialogo",
+  "en": "The biggest LOTAD in history!\\n{STR_VAR_2}’s {STR_VAR_3}-{STR_VAR_1} colossus!\\pA LOTAD bigger than a SEEDOT\\nalways wanted!",
+  "es": "¡El LOTAD más grande de la historia!\\n¡El coloso {STR_VAR_3}-{STR_VAR_1}\\lde {STR_VAR_2}!\\p¡Siempre quise un LOTAD más grande que\\nun SEEDOT!"
+ },
+ {
+  "id": "0x26E988",
+  "clase": "dialogo",
+  "en": "Oh, dear, dear.\\nAren’t your POKéMON exhausted?\\pIf you’d like, rest up here.\\nThat’s a fine idea! You should do that.",
+  "es": "Oh, vaya, vaya. ¿Tus POKéMON no\\nestán agotados?\\pSi quieres, puedes descansar aquí.\\n¡Qué buena idea! Deberías hacerlo."
+ },
+ {
+  "id": "0x27121A",
+  "clase": "dialogo",
+  "en": "Grah, keelhaul it all!\\pThat hostage POKéMON turned out to\\nbe worthless!\\pAnd to think I made a getaway…\\nIn this tunnel to nowhere!\\pHey! You!\\nSo you want to battle me?",
+  "es": "¡Grr, al diablo con todo!\\pEse POKéMON de rehén resultó no servir\\npara nada.\\pY pensar que me había escapado…\\n¡por este túnel a ninguna parte!\\p¡Eh, tú! ¿Así que quieres luchar\\ncontra mí?"
+ },
+ {
+  "id": "0x272652",
+  "clase": "dialogo",
+  "en": "Whew…\\nThat was awfully close!\\pThanks to you, he didn’t rob me of\\nthese important papers.\\pI know, I’ll give you a GREAT BALL as\\nmy thanks!",
+  "es": "Uf… ¡Ha estado muy cerca!\\pGracias a ti, no me ha robado estos\\ndocumentos tan importantes.\\p¡Ya sé! Te daré una SUPERBALL\\ncomo agradecimiento."
+ },
+ {
+  "id": "0x2726DC",
+  "clase": "dialogo",
+  "en": "Didn’t that TEAM AQUA thug say\\nthey were after something in\\lRUSTBORO, too?",
+  "es": "¿No dijo el matón del EQUIPO AQUA\\nque también iban detrás de algo en\\lCIUDAD FÉRRICA?"
+ },
+ {
+  "id": "0x272727",
+  "clase": "dialogo",
+  "en": "Uh-oh! It’s a crisis!\\nI can’t be wasting time!",
+  "es": "¡Oh, no! ¡Es una crisis! No puedo perder\\nel tiempo."
+ },
+ {
+  "id": "0x2742A7",
+  "clase": "dialogo",
+  "en": "The heat of MT. CHIMNEY warms\\nme up, baby!",
+  "es": "¡El calor del MONTE CENIZO me pone a tono,\\ncariño!"
+ },
+ {
+  "id": "0x274319",
+  "clase": "dialogo",
+  "en": "The way you battle…\\nIt’s like a MT. CHIMNEY eruption!",
+  "es": "Tu manera de combatir… ¡es como\\nuna erupción del MONTE CENIZO!"
+ },
+ {
+  "id": "0x274A41",
+  "clase": "dialogo",
+  "en": "Will you ever be back in this area?\\nIf you do return, I’d like a rematch.",
+  "es": "¿Volverás alguna vez por esta zona? Si\\nvuelves, me gustaría tener una revancha."
+ },
+ {
+  "id": "0x27A092",
+  "clase": "dialogo",
+  "en": "WALLY: Hi! {PLAYER}!\\pI’ve gotten stronger since that last\\ntime! I wanted to show you, {PLAYER}!\\pOkay… Here I come!",
+  "es": "BLASCO: ¡Hola, {PLAYER}!\\pHe mejorado mucho desde la última vez.\\n¡Quería enseñártelo, {PLAYER}!\\pMuy bien… ¡allá voy!"
+ },
+ {
+  "id": "0x27C052",
+  "clase": "dialogo",
+  "en": " Ô (FúËÌÁÁThis is a perfect place to go exploring!\\nIt’s exciting here!\\pI bet there’re amazing treasures on\\nboard.",
+  "es": " Ô (FúËÌÁÁThis is a perfect place to go exploring!\\nIt’s exciting here!\\pI bet there’re amazing treasures on\\nboard."
+ },
+ {
+  "id": "0x27C338",
+  "clase": "dialogo",
+  "en": "KIRA: Where could the treasures be?\\pI’ve already decided what I’m buying\\nwhen we find the treasures!",
+  "es": "KIRA: ¿Dónde estarán los tesoros?\\p¡Ya he decidido lo que voy a comprar\\ncuando encontremos los tesoros!"
+ },
+ {
+  "id": "0x27E412",
+  "clase": "dialogo",
+  "en": "(     ñpúË{KEY_E4}úËÔ {SUPER_ER}qúËÌÉÁI understand everything our leader\\nsays. But you know what?\\pDoing stuff like digging up a super-\\nancient POKéMON and ripping off\\lsomeone’s METEORITE…\\pI think we’re going a little too far.\\nWhat do you think?",
+  "es": "(     ñpúË{KEY_E4}úËÔ {SUPER_ER}qúËÌÉÁI understand everything our leader\\nsays. But you know what?\\pDoing stuff like digging up a super-\\nancient POKéMON and ripping off\\lsomeone’s METEORITE…\\pI think we’re going a little too far.\\nWhat do you think?"
+ },
+ {
+  "id": "0x280360",
+  "clase": "dialogo",
+  "en": "Something’s come up, so I have to\\ndisembark, but am I glad to see you!\\pCongratulations, LEAGUE CHAMPION!\\pThere’s a place I’d like to invite\\nsomeone like you.\\pIt’s the…\\nBATTLE FRONTIER!\\pWhat’s the place like?\\nYou’ll understand when you see it!\\pI’ve spoken with the ship’s CAPTAIN\\nabout this.\\pThe next time you take a ferry,\\nyou should be able to sail to\\lthe BATTLE FRONTIER.\\pOkay, {PLAYER}{KUN}, I’ll be waiting for you\\nat the BATTLE FRONTIER!",
+  "es": "Ha surgido algo y tengo que desembarcar,\\n¡pero qué alegría verte!\\p¡Enhorabuena por tu triunfo en\\nla LIGA POKéMON!\\pHay un lugar al que me gustaría invitar a\\nalguien como tú.\\pEs el… ¡FRENTE BATALLA!\\p¿Cómo es ese lugar? ¡Lo entenderás\\ncuando lo veas!\\pHe hablado de esto con el CAPITÁN\\ndel barco.\\pLa próxima vez que tomes un ferri,\\ndeberías poder navegar hasta\\lel FRENTE BATALLA.\\pBueno, {PLAYER}{KUN}, ¡te espero en\\nel FRENTE BATALLA!"
+ },
+ {
+  "id": "0x280BDE",
+  "clase": "dialogo",
+  "en": "Sorry, you are playing with\\nthe POKéCENTER challenge!",
+  "es": "¡Lo siento, estás jugando al desafío\\ndel CENTRO POKéMON!"
+ },
+ {
+  "id": "0x281E3B",
+  "clase": "dialogo",
+  "en": "Let’s play rock, paper, scissors!\\nOne, two, three!\\p… … … … … …",
+  "es": "¡Juguemos a piedra, papel o tijera! ¡Uno,\\ndos, tres!\\p… … … … … …"
+ },
+ {
+  "id": "0x281E7A",
+  "clase": "dialogo",
+  "en": "Yay! I won!\\nI will take the BATTLE PIKE challenge!",
+  "es": "¡Bien! ¡He ganado! Ahora haré el desafío\\ndel BATTLE PIKE."
+ },
+ {
+  "id": "0x281EAD",
+  "clase": "dialogo",
+  "en": "Oh, no…\\nI lost.\\pI guess I’m not very lucky today.\\nI’ll put off my BATTLE PIKE challenge\\luntil tomorrow.",
+  "es": "¡Oh, no…! He perdido.\\pSupongo que hoy no tengo mucha suerte.\\nDejaré mi desafío del BATTLE PIKE\\lpara mañana."
+ },
+ {
+  "id": "0x282246",
+  "clase": "suelto",
+  "en": "Munch, munch…",
+  "es": "Ñam, ñam…"
+ },
+ {
+  "id": "0x2824A0",
+  "clase": "dialogo",
+  "en": "You fair-weather fans should stick\\nto cheering for some GYM LEADER!\\pThe DOME ACE is mine!\\nThe only idol for me!",
+  "es": "¡Vosotros, fans de conveniencia,\\ndeberíais animar a algún LÍDER\\lDE GIMNASIO!\\p¡El DOME ACE es mío! ¡El único ídolo\\npara mí!"
+ },
+ {
+  "id": "0x283854",
+  "clase": "dialogo",
+  "en": "Before entering the arena, your\\nprogress will be saved. Please wait.",
+  "es": "Antes de entrar en la arena, se guardará\\ntu progreso. Por favor, espera."
+ },
+ {
+  "id": "0x283899",
+  "clase": "dialogo",
+  "en": "You’re finally about to face the\\n50th TRAINER.\\pFrom here on, every time you beat seven\\nTRAINERS in a row, your CAPTURES will\\lreceive a commemorative RIBBON.\\pGood luck!",
+  "es": "Por fin te vas a enfrentar\\nal ENTRENADOR 50.º.\\pA partir de ahora, cada vez que venzas\\na siete ENTRENADORES seguidos,\\ltus CAPTURAS recibirán\\luna CINTA conmemorativa.\\p¡Buena suerte!"
+ },
+ {
+  "id": "0x28399C",
+  "clase": "dialogo",
+  "en": "{PLAYER} put the RIBBONS on\\nthe challenger CAPTURES.",
+  "es": "{PLAYER} ha puesto las CINTAS a\\nlas CAPTURAS retadoras."
+ },
+ {
+  "id": "0x2841FC",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou don’t have three eligible CAPTURES.\\pYou must have three different CAPTURES\\nto enter.\\pThey also must be holding different\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pPlease come see me when you are ready.",
+  "es": "¡Perdona!\\pNo tienes tres CAPTURAS válidas.\\pDebes tener tres CAPTURAS distintas\\npara participar.\\pAdemás, deben llevar distintos tipos\\nde objeto.\\pLos HUEVOS{STR_VAR_1} participar.\\pVuelve cuando cumplas las condiciones."
+ },
+ {
+  "id": "0x2843B2",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou don’t have four eligible CAPTURES.\\pYou must have four different CAPTURES\\nto enter.\\pThey also must be holding different\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pPlease come see me when you are ready.",
+  "es": "¡Perdona!\\pNo tienes cuatro CAPTURAS válidas.\\pDebes tener cuatro CAPTURAS distintas\\npara participar.\\pAdemás, deben llevar distintos tipos\\nde objeto.\\pLos HUEVOS{STR_VAR_1} participar.\\pVuelve cuando cumplas las condiciones."
+ },
+ {
+  "id": "0x284482",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou don’t have two eligible CAPTURES.\\pYou must have two different CAPTURES\\nof Level 50 or less to enter.\\pThey also must be holding different\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pPlease come see me when you are ready.",
+  "es": "¡Perdona!\\pNo tienes dos CAPTURAS válidas.\\pDebes tener dos CAPTURAS distintas de\\nNivel 50 o inferior para participar.\\pAdemás, deben llevar distintos tipos\\nde objeto.\\pLos HUEVOS{STR_VAR_1} participar.\\pVuelve cuando cumplas las condiciones."
+ },
+ {
+  "id": "0x284564",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou don’t have two eligible CAPTURES.\\pYou must have two different CAPTURES\\nto enter.\\pThey also must be holding different\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pPlease come see me when you are ready.",
+  "es": "¡Perdona!\\pNo tienes dos CAPTURAS válidas.\\pDebes tener dos CAPTURAS distintas\\npara participar.\\pAdemás, deben llevar distintos tipos\\nde objeto.\\pLos HUEVOS{STR_VAR_1} participar.\\pVuelve cuando cumplas las condiciones."
+ },
+ {
+  "id": "0x2846E7",
+  "clase": "dialogo",
+  "en": "The BATTLE TOWER’s SINGLE BATTLE\\nROOMS are facilities for conducting\\lSINGLE BATTLES with three CAPTURES.\\pThere are many SINGLE BATTLE ROOMS\\nin the BATTLE TOWER for team battles.\\pIn each of the SINGLE BATTLE ROOMS,\\nseven TRAINERS await your challenge.\\pIf you manage to defeat all seven,\\nyou will earn Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": "Las SALAS BATALLA de COMBATE\\nINDIVIDUAL de la TORRE BATALLA\\lson instalaciones para combates\\lindividuales con tres CAPTURAS.\\pHay muchas SALAS BATALLA de COMBATE\\nINDIVIDUAL en la TORRE BATALLA para\\lcombates por equipos.\\pEn cada una de las SALAS BATALLA\\nde COMBATE INDIVIDUAL te esperan\\lsiete ENTRENADORES.\\pSi logras vencerlos a todos, ganarás\\npuntos batalla.\\pSi quieres interrumpir tu desafío,\\nguarda la partida.\\pSi no guardas antes de interrumpirlo,\\ntu desafío quedará descalificado."
+ },
+ {
+  "id": "0x2848A2",
+  "clase": "dialogo",
+  "en": "Now please select the three CAPTURES\\nthat are to be entered.",
+  "es": "Ahora selecciona las tres CAPTURAS que\\nvan a participar."
+ },
+ {
+  "id": "0x284994",
+  "clase": "dialogo",
+  "en": "The BATTLE TOWER’s DOUBLE BATTLE\\nROOMS are facilities for conducting\\lDOUBLE BATTLES with four CAPTURES.\\pThere are many DOUBLE BATTLE ROOMS\\nin the BATTLE TOWER for team battles.\\pIn each of the DOUBLE BATTLE ROOMS,\\nseven TRAINERS await your challenge.\\pIf you manage to defeat all seven,\\nyou will earn Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": "Las SALAS BATALLA de COMBATE\\nDOBLE de la TORRE BATALLA son\\linstalaciones para combates dobles con\\lcuatro CAPTURAS.\\pHay muchas SALAS BATALLA de COMBATE\\nDOBLE en la TORRE BATALLA para\\lcombates por equipos.\\pEn cada una de las SALAS BATALLA\\nde COMBATE DOBLE te esperan\\lsiete ENTRENADORES.\\pSi logras vencerlos a todos, ganarás\\npuntos batalla.\\pSi quieres interrumpir tu desafío,\\nguarda la partida.\\pSi no guardas antes de interrumpirlo,\\ntu desafío quedará descalificado."
+ },
+ {
+  "id": "0x284B4E",
+  "clase": "dialogo",
+  "en": "Now please select the four CAPTURES\\nthat are to be entered.",
+  "es": "Ahora selecciona las cuatro CAPTURAS\\nque van a participar."
+ },
+ {
+  "id": "0x284B8A",
+  "clase": "dialogo",
+  "en": "Where the talents of TRAINERS\\nare put to the test!\\pWelcome to the BATTLE TOWER!\\pI am your guide to the MULTI\\nBATTLE ROOMS.",
+  "es": "¡Aquí se pone a prueba el talento de\\nlos ENTRENADORES!\\p¡Te damos la bienvenida a\\nla TORRE BATALLA!\\pSoy tu guía por las SALAS BATALLA de\\nCOMBATE MÚLTIPLE."
+ },
+ {
+  "id": "0x284C3D",
+  "clase": "dialogo",
+  "en": "The BATTLE TOWER’s MULTI BATTLE\\nROOMS are facilities for conducting\\lMULTI BATTLES.\\pFor MULTI BATTLES, you must partner\\nwith a TRAINER in the TOWER and enter\\lwith two CAPTURES each.\\pInside the TOWER is a room named\\nthe BATTLE SALON where you may meet\\lother TRAINERS.\\pThere, you must find a TRAINER to act\\nas your partner in MULTI BATTLES.\\pOnce you have partnered up, you will\\nbe shown to a MULTI BATTLE ROOM.\\pIn the MULTI BATTLE ROOM, seven\\ntag teams await your challenge.\\pIf you manage to defeat all seven\\nteams, you will earn Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": "Las SALAS BATALLA de COMBATE MÚLTIPLE\\nde la TORRE BATALLA son instalaciones\\lpara combates múltiples.\\pPara los COMBATES MÚLTIPLES debes\\nformar pareja con un ENTRENADOR de\\lla TORRE y entrar con dos CAPTURAS\\lcada uno.\\pDentro de la TORRE hay una sala llamada\\nBATTLE SALON, donde puedes conocer a\\lotros ENTRENADORES.\\pAllí tienes que encontrar\\nun ENTRENADOR que sea tu compañero en\\llos COMBATES MÚLTIPLES.\\pUna vez formada la pareja, te llevarán a\\nuna SALA BATALLA de COMBATE MÚLTIPLE.\\pEn esa SALA BATALLA de COMBATE\\nMÚLTIPLE te esperan siete equipos\\lpara desafiarte.\\pSi logras vencer a los siete equipos,\\nganarás puntos batalla.\\pSi quieres interrumpir tu desafío,\\nguarda la partida.\\pSi no guardas antes de interrumpirlo,\\ntu desafío quedará descalificado."
+ },
+ {
+  "id": "0x284EDB",
+  "clase": "dialogo",
+  "en": "Now please select the two CAPTURES\\nthat are to be entered.",
+  "es": "Ahora selecciona las dos CAPTURAS que\\nvan a participar."
+ },
+ {
+  "id": "0x284FD3",
+  "clase": "dialogo",
+  "en": "The BATTLE TOWER’s MULTI BATTLE\\nROOMS are facilities for conducting\\lMULTI BATTLES with a friend.\\pYou must link with your friend using\\nWireless Adapters or a Game Boy\\lAdvance Game Link cable.\\pYou must partner with your friend and\\nenter two different kinds of CAPTURES.\\pThere are many MULTI BATTLE ROOMS\\nin the BATTLE TOWER for team battles.\\pIn a MULTI BATTLE ROOM, seven\\ntag teams await you and your friend\\lto make a tag-team challenge.\\pIf you manage to defeat all seven\\nteams, you will earn Battle Points.\\pPlease beware that unlike other ROOMS,\\nyou may not interrupt your challenge.\\pOnce you start, you must battle seven\\nMULTI BATTLES in a row nonstop.",
+  "es": "Las SALAS BATALLA de COMBATE MÚLTIPLE\\nde la TORRE BATALLA son instalaciones\\lpara combates múltiples con un amigo.\\pTú y tu amigo debéis conectaros mediante\\nAdaptadores inalámbricos o un cable\\lGame Link de Game Boy Advance.\\pTú y tu amigo tenéis que formar\\npareja e inscribir dos tipos distintos\\lde CAPTURAS.\\pHay muchas SALAS BATALLA de COMBATE\\nMÚLTIPLE en la TORRE BATALLA para\\lcombates por equipos.\\pEn una SALA BATALLA de COMBATE\\nMÚLTIPLE, siete equipos os esperan\\la ti y a tu amigo para un desafío\\lpor equipos.\\pSi logras vencer a los siete equipos,\\nganarás puntos batalla.\\pTen en cuenta que, a diferencia de\\notras SALAS, no puedes interrumpir\\ltu desafío.\\pUna vez empieces, debes librar siete\\nCOMBATES MÚLTIPLES seguidos, sin parar."
+ },
+ {
+  "id": "0x285260",
+  "clase": "dialogo",
+  "en": "Now please select the two CAPTURES\\nthat are to be entered.",
+  "es": "Ahora selecciona las dos CAPTURAS que\\nvan a participar."
+ },
+ {
+  "id": "0x28538A",
+  "clase": "dialogo",
+  "en": "Your friend has also selected\\nthe CAPTURES {STR_VAR_1}.",
+  "es": "Tu amigo también ha seleccionado\\nlas CAPTURAS {STR_VAR_1}."
+ },
+ {
+  "id": "0x2853B9",
+  "clase": "dialogo",
+  "en": "Your friend has also selected the\\nCAPTURES {STR_VAR_1} and {STR_VAR_2}.",
+  "es": "Tu amigo también ha seleccionado\\nlas CAPTURAS {STR_VAR_1} y {STR_VAR_2}."
+ },
+ {
+  "id": "0x2854E7",
+  "clase": "dialogo",
+  "en": "Please choose two CAPTURES different\\nfrom your friend’s, match the level\\lyou wish to enter, and register again.",
+  "es": "Elige dos CAPTURAS distintas de\\nlas de tu amigo, que tengan el nivel\\lcon el que quieres participar,\\ly volved a inscribiros."
+ },
+ {
+  "id": "0x28579D",
+  "clase": "dialogo",
+  "en": "Depending on the BATTLE ROOM you are\\nentering, you will be required to take\\la certain number of CAPTURES.\\pThe SINGLE BATTLE mode requires\\nthree CAPTURES.\\pThe DOUBLE BATTLE mode requires four,\\nand the MULTI modes both require two.",
+  "es": "Según la SALA BATALLA a la que entres,\\ntendrás que llevar un número\\ldeterminado de CAPTURAS.\\pEl modo COMBATE INDIVIDUAL requiere\\ntres CAPTURAS.\\pEl modo COMBATE DOBLE requiere cuatro,\\ny los modos MÚLTIPLES requieren dos."
+ },
+ {
+  "id": "0x285883",
+  "clase": "dialogo",
+  "en": "The BATTLE SALON is where you must\\nfind a partner to form a tag team for\\lthe MULTI BATTLE ROOM challenge.\\pChoose the best partner for you by\\nexamining other TRAINERS’\\lCAPTURES and their moves.\\pYou may choose a new tag partner\\nafter winning seven straight matches.",
+  "es": "El BATTLE SALON es donde debes\\nencontrar un compañero para formar\\lequipo en el desafío de la SALA BATALLA\\lde COMBATE MÚLTIPLE.\\pElige al mejor compañero examinando\\nlas CAPTURAS y los movimientos de\\lotros ENTRENADORES.\\pPuedes elegir un nuevo compañero\\nde equipo después de ganar siete\\lcombates seguidos."
+ },
+ {
+  "id": "0x28598B",
+  "clase": "dialogo",
+  "en": "The LINK MULTI BATTLE Mode is for two\\nfriends to mount a challenge together.\\pYou and your friend must be linked with\\nWireless Adapters or a GBA Game Link\\lcable.\\pYou must choose two CAPTURES at\\nthe registration counter.\\pThese CAPTURES must be different\\nfrom those of your friend.\\pYou may not interrupt this challenge\\nin the middle, unlike other modes.",
+  "es": "El modo de COMBATE MÚLTIPLE por\\nENLACE es para que dos amigos afronten\\lun desafío juntos.\\pTú y tu amigo debéis estar conectados\\nmediante Adaptadores inalámbricos o\\lun cable Game Link de GBA.\\pDebes elegir dos CAPTURAS en\\nel mostrador de inscripción.\\pEstas CAPTURAS deben ser distintas de\\nlas de tu amigo.\\pNo puedes interrumpir este desafío a\\nmitad, a diferencia de otros modos."
+ },
+ {
+  "id": "0x2864B2",
+  "clase": "dialogo",
+  "en": "Record your battle on your\\nVs. Recorder?",
+  "es": "¿Quieres registrar tu combate en tu Vs.\\nRecorder?"
+ },
+ {
+  "id": "0x2864DB",
+  "clase": "dialogo",
+  "en": "MARIO’s battle was recorded\\non the Vs. Recorder.",
+  "es": "El combate de MARIO se ha grabado en\\nel Vs. Recorder."
+ },
+ {
+  "id": "0x28655C",
+  "clase": "dialogo",
+  "en": "Would you like to cancel your GLITZ\\nPIT challenge?",
+  "es": "¿Quieres cancelar tu desafío de\\nla ARENA DOJO?"
+ },
+ {
+  "id": "0x287020",
+  "clase": "dialogo",
+  "en": "BATTLE FRONTIER RANKING HALL\\nSet your sights on new records!",
+  "es": "¡HALL de las CLASIFICACIONES!\\n¡Apúntate los mejores récords!"
+ },
+ {
+  "id": "0x287805",
+  "clase": "dialogo",
+  "en": "Do you know it?\\nThe legend of the BATTLE PYRAMID?\\pWhen there comes a confident TRAINER\\nreaching for the golden pinnacle,\\lthere shall appear a man among men.\\pDon’t know that legend?\\nWell, of course not!\\lI just made it up!\\pWhat’s it supposed to mean?\\nThat, my friend, I can’t say!",
+  "es": "¿La conoces? ¿Conoces la leyenda de\\nla PIRÁMIDE BATALLA?\\pCuando llegue un ENTRENADOR seguro\\nde sí mismo a la cima dorada, aparecerá\\lun hombre entre los hombres.\\p¿No conoces esa leyenda? ¡Pues claro que\\nno, me la acabo de inventar!\\p¿Y qué significa? Eso, amigo mío,\\n¡no puedo decírtelo!"
+ },
+ {
+  "id": "0x288602",
+  "clase": "tabla",
+  "en": "Hi, there! I’m {STR_VAR_3}!\\nI’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!",
+  "es": "¡Ah, hola! ¡Soy {STR_VAR_3},\\naprendiz n.º {STR_VAR_2} de {STR_VAR_1}!"
+ },
+ {
+  "id": "0x2886D8",
+  "clase": "tabla",
+  "en": "Aww, why?\\nI wanted to team up, {PLAYER}!",
+  "es": "Ay, ¿por qué?\\n¡Quería formar equipo, {PLAYER}!"
+ },
+ {
+  "id": "0x2886FB",
+  "clase": "tabla",
+  "en": "I’m {STR_VAR_3}, the no. {STR_VAR_2} apprentice\\nof the famous {STR_VAR_1}!",
+  "es": "¡Hola! ¡Soy {STR_VAR_3}, y {STR_VAR_1}\\nme eligió como su aprendiz n.º {STR_VAR_2}!"
+ },
+ {
+  "id": "0x28872B",
+  "clase": "tabla",
+  "en": "I looked to {STR_VAR_3} for advice.\\nOne {STR_VAR_1}-using {STR_VAR_2}",
+  "es": "Le pedí consejo a {STR_VAR_3}.\\nUn {STR_VAR_2} con {STR_VAR_1}"
+ },
+ {
+  "id": "0x2889E0",
+  "clase": "tabla",
+  "en": "Hi, I’m {STR_VAR_3}.\\nI’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!",
+  "es": "¡Hola, soy {STR_VAR_3},\\naprendiz n.º {STR_VAR_2} de {STR_VAR_1}!"
+ },
+ {
+  "id": "0x288BBC",
+  "clase": "tabla",
+  "en": "This is what {STR_VAR_3} recommended.\\nOne {STR_VAR_1}-using {STR_VAR_2}",
+  "es": "{STR_VAR_3} me recomendó este equipo:\\nUn {STR_VAR_2} que usa {STR_VAR_1}"
+ },
+ {
+  "id": "0x288BE9",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_1}-using\\n{STR_VAR_2}.\\pI put a lot of effort into raising\\nthem, even though I’m busy.\\pLet’s form a tag team\\nand give it a go!",
+  "es": "y un {STR_VAR_2} que usa {STR_VAR_1}.\\pMe he esforzado mucho en entrenarlos,\\naunque tengo mucho que hacer.\\p¿Y si formamos equipo a ver qué tal?"
+ },
+ {
+  "id": "0x288FDD",
+  "clase": "tabla",
+  "en": "On {STR_VAR_3}’s advice, I trained\\none {STR_VAR_1}-using {STR_VAR_2}",
+  "es": "Por consejo de {STR_VAR_3},\\nentrené a un {STR_VAR_2} que usa {STR_VAR_1}"
+ },
+ {
+  "id": "0x2890AB",
+  "clase": "tabla",
+  "en": "Waaah! Don’t you feel any pity?\\nBut that makes you cooler…",
+  "es": "¡Buaa! ¿No sientes ni pena?\\nPero eso te hace más guay…"
+ },
+ {
+  "id": "0x289126",
+  "clase": "tabla",
+  "en": "My mentor {STR_VAR_3} recommended\\none {STR_VAR_1}-master {STR_VAR_2}",
+  "es": "A mí, {STR_VAR_3} me recomendó\\nun {STR_VAR_2} con {STR_VAR_1}"
+ },
+ {
+  "id": "0x2891F9",
+  "clase": "dialogo",
+  "en": "Hey! There’s big trouble! This is\\nthe BATTLE TOWER’s last day!\\p… … … … … …\\nI’m only joking!\\pPeople call me {STR_VAR_3} and I do, too!\\nI’m {STR_VAR_1}’s 1,000th apprentice!\\lActually, I’m no. {STR_VAR_2}!",
+  "es": "¡Eh! ¡Hay un gran problema! ¡Hoy es\\nel último día de la TORRE BATALLA!\\p… … … … … … ¡Es broma!\\pLa gente me llama {STR_VAR_3},\\n¡y yo también! ¡Soy el aprendiz n.º\\l1.000 de {STR_VAR_1}! ¡En realidad soy\\lel n.º {STR_VAR_2}!"
+ },
+ {
+  "id": "0x289402",
+  "clase": "dialogo",
+  "en": "Hey, there, I’m rockin’ and a-rollin’!\\nPOKéMON, I be controllin’!\\pI’m {STR_VAR_3} the rappin’ SAILOR.\\nDon’t be mistakin’ me for no wailer!\\pI’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice.\\nMe, you shouldn’t be quick to dismiss!",
+  "es": "¡Eh, tú! ¡A mis POKéMON les gusta el mar\\nporque cada día los llevo a navegar!\\pSoy {STR_VAR_3}, un avezado MARINERO.\\n¡No me tomes por el pito de un sereno!\\pSoy el aprendiz n.º {STR_VAR_2} de\\n{STR_VAR_1}. ¡Ahí es nada!"
+ },
+ {
+  "id": "0x289648",
+  "clase": "tabla",
+  "en": "{STR_VAR_3} told me what to do.\\nSo one {STR_VAR_1}-using {STR_VAR_2}",
+  "es": "{STR_VAR_3} me dijo qué buscar:\\nun {STR_VAR_2} que usa {STR_VAR_1}"
+ },
+ {
+  "id": "0x289AD1",
+  "clase": "tabla",
+  "en": "I am {STR_VAR_3}, and that’s no lie.\\nI am {STR_VAR_1}’s no. {STR_VAR_2} apprentice.",
+  "es": "Me llamo {STR_VAR_3}, y no es mentira.\\nSoy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}."
+ },
+ {
+  "id": "0x289E73",
+  "clase": "tabla",
+  "en": "Know what I have with me?\\nMy {STR_VAR_1}-using {STR_VAR_2} and",
+  "es": "¿Sabes qué llevo conmigo?\\nMi {STR_VAR_2} que usa {STR_VAR_1} y"
+ },
+ {
+  "id": "0x28A06B",
+  "clase": "tabla",
+  "en": "I’ve got with me a team of one\\n{STR_VAR_1}-using {STR_VAR_2} and",
+  "es": "Llevo conmigo un equipo con\\nun {STR_VAR_2} que usa {STR_VAR_1} y"
+ },
+ {
+  "id": "0x28A873",
+  "clase": "tabla",
+  "en": "I bear with me one {STR_VAR_1}-using\\n{STR_VAR_2} together with one",
+  "es": "Hoy llevo conmigo un {STR_VAR_2}\\nque usa {STR_VAR_1} y también un"
+ },
+ {
+  "id": "0x28AC52",
+  "clase": "tabla",
+  "en": "I’ve been toughening up one\\n{STR_VAR_1}-using {STR_VAR_2} and",
+  "es": "¡He estado entrenando a\\nun {STR_VAR_2} que usa {STR_VAR_1} y"
+ },
+ {
+  "id": "0x28AC7E",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_1}-using {STR_VAR_2}!\\pDo you like that combo?\\nHow about you and me join up?",
+  "es": "un {STR_VAR_2} que usa {STR_VAR_1}!\\p¿Te gusta la combinación? ¿Formamos\\nequipo tú y yo?"
+ },
+ {
+  "id": "0x28B05F",
+  "clase": "tabla",
+  "en": "I am accompanied by my trusted\\n{STR_VAR_1}-using {STR_VAR_2} and",
+  "es": "Me acompaña un fiel\\n{STR_VAR_2} que usa {STR_VAR_1} y"
+ },
+ {
+  "id": "0x28BB89",
+  "clase": "tabla",
+  "en": "Keeping me company are one\\n{STR_VAR_1}-using {STR_VAR_2} and",
+  "es": "Me acompaña un\\n{STR_VAR_2} que usa {STR_VAR_1} y"
+ },
+ {
+  "id": "0x28C3C4",
+  "clase": "tabla",
+  "en": "I’ve been raising one {STR_VAR_1}-\\nusing {STR_VAR_2} and one",
+  "es": "He estado entrenando un {STR_VAR_2}\\nque usa {STR_VAR_1} y un"
+ },
+ {
+  "id": "0x28C774",
+  "clase": "tabla",
+  "en": "One {STR_VAR_1}-using {STR_VAR_2}",
+  "es": "Un {STR_VAR_2} que usa {STR_VAR_1}"
+ },
+ {
+  "id": "0x28C864",
+  "clase": "tabla",
+  "en": "The POKéMON I’ve raised are one\\n{STR_VAR_1}-using {STR_VAR_2} and",
+  "es": "Los POKéMON que he criado son\\nun {STR_VAR_2} que usa {STR_VAR_1} y"
+ },
+ {
+  "id": "0x28CA72",
+  "clase": "tabla",
+  "en": "One {STR_VAR_1}-using {STR_VAR_2}",
+  "es": "Un {STR_VAR_2} que usa {STR_VAR_1}"
+ },
+ {
+  "id": "0x28CA82",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_1}-using\\n{STR_VAR_2} are what I’ve trained.\\pYou and me, let’s make a tag team.",
+  "es": "y un {STR_VAR_2} que usa {STR_VAR_1} son\\nlos que he entrenado.\\p¿Tú y yo formamos equipo?"
+ },
+ {
+  "id": "0x29513D",
+  "clase": "dialogo",
+  "en": "The Battle Quest is a battling\\nevent in which you must explore\\lthe PYRAMID and try to reach the top.\\pIn the PYRAMID are seven floors of\\nmazes, all of them filled with not only\\lskilled TRAINERS but also wild CAPTURE.\\pYou must enter with three CAPTURE,\\nnone of them holding an item.\\pOn your ascent, you will be provided\\nwith a EXPLORER PACK for items.\\pIf you fail in your challenge, any item\\nplaced in the EXPLORER PACK disappears.\\pIf you want to interrupt your\\nchallenge, you must select “REST”\\land save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": "La MISIÓN BATALLA es un evento de\\ncombate en el que debes explorar\\lla PIRÁMIDE e intentar llegar a la cima.\\pEn la PIRÁMIDE hay siete plantas\\nde laberintos, llenas no solo de\\lENTRENADORES expertos, sino también de\\lCAPTURAS salvajes.\\pDebes entrar con tres CAPTURAS,\\nninguna con un objeto.\\pDurante el ascenso se te proporcionará\\nun EXPLORER PACK para los objetos.\\pSi fracasas en el desafío, cualquier\\nobjeto que hayas puesto en el EXPLORER\\lPACK desaparecerá.\\pSi quieres interrumpir tu desafío,\\ndebes seleccionar “DESCANSO” y\\lguardar la partida.\\pSi no guardas antes de interrumpirlo,\\ntu desafío quedará descalificado."
+ },
+ {
+  "id": "0x2953CE",
+  "clase": "dialogo",
+  "en": "Very good. Now, please select the three\\nCAPTURE you wish to accompany you.",
+  "es": "Muy bien. Ahora selecciona las tres\\nCAPTURAS que quieres que te acompañen."
+ },
+ {
+  "id": "0x295419",
+  "clase": "dialogo",
+  "en": "A slight problem, adventurer!\\pYou seem to not have the three\\nCAPTURE qualified for the challenge.\\pPlease also remember to take all\\nitems from your CAPTURE.\\pEGGS{STR_VAR_1} ineligible.\\pWhen you are ready, please have\\na word with me.",
+  "es": "¡Un pequeño problema, explorador!\\pParece que no tienes las tres CAPTURAS\\naptas para el desafío.\\pRecuerda también quitarles todos\\nlos objetos a tus CAPTURAS.\\pLos HUEVOS{STR_VAR_1} participar.\\pCuando estés listo, ven a hablar conmigo."
+ },
+ {
+  "id": "0x2954F8",
+  "clase": "dialogo",
+  "en": "A slight problem, adventurer!\\pYou seem to not have the three\\nCAPTURE qualified for the challenge.\\pThe three CAPTURE must be different\\nand each no higher than Level 50.\\pPlease also remember to take all\\nitems from your CAPTURE.\\pEGGS{STR_VAR_1} ineligible.\\pWhen you are ready, please have\\na word with me.",
+  "es": "¡Un pequeño problema, explorador!\\pParece que no tienes las tres CAPTURAS\\naptas para el desafío.\\pLas tres CAPTURAS deben ser distintas y\\nninguna superior al Nivel 50.\\pRecuerda también quitarles todos\\nlos objetos a tus CAPTURAS.\\pLos HUEVOS{STR_VAR_1} participar.\\pCuando estés listo, ven a hablar conmigo."
+ },
+ {
+  "id": "0x29561D",
+  "clase": "dialogo",
+  "en": "Before you enter the Pit,\\nthe game must be saved. Is that okay?",
+  "es": "Antes de entrar en el PIT hay que guardar\\nla partida. ¿Te parece bien?"
+ },
+ {
+  "id": "0x29565D",
+  "clase": "dialogo",
+  "en": "Very good. I will now show you into\\nthe PIT.",
+  "es": "Muy bien. Ahora te llevaré al PIT."
+ },
+ {
+  "id": "0x29568A",
+  "clase": "dialogo",
+  "en": "We will hold your BAG for safekeeping,\\nMARIO, while you are exploring.",
+  "es": "Guardaremos tu MOCHILA, MARIO,\\nmientras exploras."
+ },
+ {
+  "id": "0x2956D1",
+  "clase": "dialogo",
+  "en": "In exchange, please take this EXPLORER\\nPACK, the one you used previously.",
+  "es": "A cambio, por favor, toma este EXPLORER\\nPACK, el que usaste antes."
+ },
+ {
+  "id": "0x29571B",
+  "clase": "dialogo",
+  "en": "In exchange, please take this\\nEXPLORER PACK.",
+  "es": "A cambio, por favor, toma este\\nEXPLORER PACK."
+ },
+ {
+  "id": "0x295748",
+  "clase": "dialogo",
+  "en": "MARIO exchanged the BAG for\\nthe EXPLORER PACK.",
+  "es": "MARIO ha cambiado la MOCHILA por\\nel EXPLORER PACK."
+ },
+ {
+  "id": "0x295777",
+  "clase": "dialogo",
+  "en": "When you step on this floor panel,\\nyou will be transported to a lower\\lfloor in the PIT.\\pI hope for your sake that your\\nexploration goes safely!",
+  "es": "Al pisar esta losa, te transportará a\\nun piso inferior del PIT.\\p¡Espero que tu exploración salga bien!"
+ },
+ {
+  "id": "0x295807",
+  "clase": "dialogo",
+  "en": "A major problem, explorer!\\pYou did not save before ending\\nyour challenge the last time.\\pConsequently, your challenge has\\nbeen disqualified, I’m sorry to say.\\pHere is the BAG we’ve been holding\\nfor you.\\pMARIO got the BAG back.",
+  "es": "¡Un problema grave, explorador!\\pNo guardaste antes de terminar\\ntu desafío la última vez.\\pPor lo tanto, tu desafío ha quedado\\ndescalificado, lo siento.\\pAquí tienes la MOCHILA que hemos\\nguardado para ti.\\pMARIO ha recuperado la MOCHILA."
+ },
+ {
+  "id": "0x295930",
+  "clase": "dialogo",
+  "en": "Ah, a slight problem.\\pAt least one CAPTURE is holding\\nan item.\\pI’m sorry to say, items obtained in\\nthe PYRAMID cannot be taken away.",
+  "es": "Ah, un pequeño problema.\\pAl menos una CAPTURA lleva un objeto.\\pLo siento, pero los objetos obtenidos en\\nla PIRÁMIDE no se pueden quitar."
+ },
+ {
+  "id": "0x2959B5",
+  "clase": "dialogo",
+  "en": "All items held by your CAPTURE will be\\nmoved to your EXPLORER PACK, MARIO.",
+  "es": "Todos los objetos que lleve tu CAPTURA\\nse trasladarán a tu EXPLORER PACK,\\lMARIO."
+ },
+ {
+  "id": "0x295A00",
+  "clase": "dialogo",
+  "en": "The EXPLORER PACK cannot hold all your\\nitems, I’m sorry to say.\\pPlease pick the items you’ll keep in the\\nEXPLORER PACK, and with your CAPTURE.",
+  "es": "Lo siento, pero el EXPLORER PACK no\\npuede contener todos tus objetos.\\pElige qué objetos guardarás en\\nel EXPLORER PACK y cuáles llevará\\ltu CAPTURA."
+ },
+ {
+  "id": "0x295A8F",
+  "clase": "dialogo",
+  "en": "At least one CAPTURE is still\\nholding an item.",
+  "es": "Al menos una CAPTURA sigue llevando\\nun objeto."
+ },
+ {
+  "id": "0x295ABE",
+  "clase": "dialogo",
+  "en": "Please pick the items you’ll keep in the\\nEXPLORER PACK, and with your CAPTURE.",
+  "es": "Elige qué objetos guardarás en\\nel EXPLORER PACK y cuáles llevará\\ltu CAPTURA."
+ },
+ {
+  "id": "0x295B3E",
+  "clase": "dialogo",
+  "en": "The EXPLORER PACK you used will be kept\\nin readiness for your next challenge.\\pMARIO turned the EXPLORER PACK over\\nfor the BAG’s return.",
+  "es": "El EXPLORER PACK que usaste se guardará\\npara tu próximo desafío.\\pMARIO ha entregado el EXPLORER PACK a\\ncambio de la devolución de la MOCHILA."
+ },
+ {
+  "id": "0x295CAC",
+  "clase": "dialogo",
+  "en": "How disappointing for you…\\pHere is the BAG we’ve been holding\\nfor you.\\pMARIO got the BAG back.",
+  "es": "Qué decepción…\\pAquí tienes la MOCHILA que hemos\\nguardado para ti.\\pMARIO ha recuperado la MOCHILA."
+ },
+ {
+  "id": "0x295E08",
+  "clase": "dialogo",
+  "en": "I see a shower of sparks…\\p…And in it, I see your CAPTURE\\nstruggling with paralysis…",
+  "es": "Veo una lluvia de chispas…\\p…Y en ella veo a tu CAPTURA luchando\\ncontra la parálisis…"
+ },
+ {
+  "id": "0x295E5C",
+  "clase": "dialogo",
+  "en": "I see poison…\\p…And, I see your CAPTURE suffering\\nfrom the effects of poison…",
+  "es": "Veo veneno…\\p…Y veo a tu CAPTURA sufriendo\\nlos efectos del veneno…"
+ },
+ {
+  "id": "0x295EA9",
+  "clase": "dialogo",
+  "en": "I see bright red flames…\\p…And, I see your CAPTURE suffering\\nfrom burns…",
+  "es": "Veo llamas rojas y brillantes…\\p…Y veo a tu CAPTURA\\nsufriendo quemaduras…"
+ },
+ {
+  "id": "0x295EF1",
+  "clase": "dialogo",
+  "en": "I sense the tremendous pressure of\\nunrequited anger…\\pIt is a curse…\\p…And, I see your CAPTURE drained of\\nPower Points and having no recourse\\lbut to use STRUGGLE…",
+  "es": "Siento la tremenda presión de una ira\\nno correspondida…\\pEs una maldición…\\p…Y veo a tu CAPTURA sin PP y sin más\\nremedio que usar COMBATE…"
+ },
+ {
+  "id": "0x295F92",
+  "clase": "dialogo",
+  "en": "I see CAPTURE loftily airborne…\\p…And, I see your CAPTURE frustrated\\nby powerless GROUND-type moves…",
+  "es": "Veo CAPTURAS volando muy alto…\\p…Y veo a tu CAPTURA frustrada por\\nmovimientos de tipo TIERRA ineficaces…"
+ },
+ {
+  "id": "0x295FF6",
+  "clase": "dialogo",
+  "en": "I sense terrific energy rising from\\nthe ground below…\\p…And, I see your CAPTURE unable to\\nescape the power’s clutches…",
+  "es": "Siento una energía tremenda que sube\\ndesde el suelo…\\p…Y veo a tu CAPTURA incapaz de escapar\\nde las garras del poder…"
+ },
+ {
+  "id": "0x29606C",
+  "clase": "dialogo",
+  "en": "I see ICE-type POKéMON…\\p…And, I see your CAPTURE fighting\\nthe freezing effects of ice…",
+  "es": "Veo POKéMON de tipo HIELO…\\p…Y veo a tu CAPTURA luchando contra\\nlos efectos gélidos del hielo…"
+ },
+ {
+  "id": "0x2960C3",
+  "clase": "dialogo",
+  "en": "I see a flurry of moves that imperil\\nthe user…\\p…And, I see your CAPTURE falling\\nto them…",
+  "es": "Veo una ráfaga de movimientos que ponen\\nen peligro al usuario…\\p…Y veo a tu CAPTURA caer ante ellos…"
+ },
+ {
+  "id": "0x29611C",
+  "clase": "dialogo",
+  "en": "I see PSYCHIC-type POKéMON…\\p…And, I see your CAPTURE in torment\\nfrom PSYCHIC moves…",
+  "es": "Veo POKéMON de tipo PSÍQUICO…\\p…Y veo a tu CAPTURA atormentada por\\nmovimientos PSÍQUICOS…"
+ },
+ {
+  "id": "0x296170",
+  "clase": "dialogo",
+  "en": "I see ROCK-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom ROCK moves…",
+  "es": "Veo POKéMON de tipo ROCA…\\p…Y veo a tu CAPTURA sufriendo\\nmovimientos de tipo ROCA…"
+ },
+ {
+  "id": "0x2961BD",
+  "clase": "dialogo",
+  "en": "I see FIGHTING-type POKéMON…\\p…And, I see your CAPTURE pummeled\\nby FIGHTING moves…",
+  "es": "Veo POKéMON de tipo LUCHA…\\p…Y veo a tu CAPTURA machacada por\\nmovimientos de tipo LUCHA…"
+ },
+ {
+  "id": "0x29620F",
+  "clase": "dialogo",
+  "en": "RAIN DANCE… SUNNY DAY…\\nSANDSTORM… HAIL…\\pI see CAPTURE that become stronger\\nwith the weather…\\p…And, I see your CAPTURE confounded\\nby different types of moves…",
+  "es": "DANZA LLUVIA… DÍA SOLEADO… TORM. ARENA…\\nGRANIZO…\\pVeo CAPTURAS que se fortalecen con\\nel clima…\\p…Y veo a tu CAPTURA desconcertada por\\ndistintos tipos de movimientos…"
+ },
+ {
+  "id": "0x2962AD",
+  "clase": "dialogo",
+  "en": "I see BUG-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom different kinds of attacks…",
+  "es": "Veo POKéMON de tipo BICHO…\\p…Y veo a tu CAPTURA sufriendo distintos\\ntipos de ataques…"
+ },
+ {
+  "id": "0x296309",
+  "clase": "dialogo",
+  "en": "I see DARK-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom DARK-type moves…",
+  "es": "Veo POKéMON de tipo SINIESTRO…\\p…Y veo a tu CAPTURA sufriendo\\nmovimientos de tipo SINIESTRO…"
+ },
+ {
+  "id": "0x29635B",
+  "clase": "dialogo",
+  "en": "I see WATER-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom WATER-type moves…",
+  "es": "Veo POKéMON de tipo AGUA…\\p…Y veo a tu CAPTURA sufriendo\\nmovimientos de tipo AGUA…"
+ },
+ {
+  "id": "0x2963AF",
+  "clase": "dialogo",
+  "en": "I see GHOST-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom GHOST-type moves…",
+  "es": "Veo POKéMON de tipo FANTASMA…\\p…Y veo a tu CAPTURA sufriendo\\nmovimientos de tipo FANTASMA…"
+ },
+ {
+  "id": "0x296403",
+  "clase": "dialogo",
+  "en": "I see STEEL-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom enormously powerful moves…",
+  "es": "Veo POKéMON de tipo ACERO…\\p…Y veo a tu CAPTURA sufriendo\\nmovimientos tremendamente poderosos…"
+ },
+ {
+  "id": "0x296460",
+  "clase": "dialogo",
+  "en": "I see flying POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom enormously powerful moves…",
+  "es": "Veo POKéMON voladores…\\p…Y veo a tu CAPTURA sufriendo\\nmovimientos tremendamente poderosos…"
+ },
+ {
+  "id": "0x2964B9",
+  "clase": "dialogo",
+  "en": "I see those that have evolved from\\nthe power of stones…\\pI also sense fire, water,\\nand electricity…\\p…And, I see your CAPTURE suffering\\nfrom those three powers…",
+  "es": "Veo a los que han evolucionado gracias\\nal poder de las piedras…\\pTambién percibo fuego, agua\\ny electricidad…\\p…Y veo a tu CAPTURA sufriendo esos\\ntres poderes…"
+ },
+ {
+  "id": "0x296558",
+  "clase": "dialogo",
+  "en": "I see NORMAL-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom enormously powerful moves…",
+  "es": "Veo POKéMON de tipo NORMAL…\\p…Y veo a tu CAPTURA sufriendo\\nmovimientos tremendamente poderosos…"
+ },
+ {
+  "id": "0x296851",
+  "clase": "dialogo",
+  "en": "When the PYRAMID is conquered,\\nthe wild CAPTURE that appear in it\\lare replaced by different kinds.\\pExplore, observe, and learn what kinds\\nof wild CAPTURE you may encounter.",
+  "es": "Cuando se conquiste la PIRÁMIDE,\\nlas CAPTURAS salvajes que aparezcan en\\lella serán sustituidas por otros tipos.\\pExplora, observa y aprende qué tipos de\\nCAPTURAS salvajes puedes encontrar."
+ },
+ {
+  "id": "0x2969AF",
+  "clase": "dialogo",
+  "en": "The mazes in the PYRAMID rearrange\\nthemselves every time you enter it.\\pThe mazes are poorly lit.\\nYou must advance with caution.\\pThe light grows brighter whenever you\\ndefeat a wild CAPTURE or a TRAINER.",
+  "es": "Los laberintos de la PIRÁMIDE\\nse reorganizan cada vez que entras.\\pLos laberintos tienen poca luz.\\nDebes avanzar con cautela.\\pLa luz se hace más intensa cada vez\\nque derrotas a una CAPTURA salvaje o a\\lun ENTRENADOR."
+ },
+ {
+  "id": "0x296A79",
+  "clase": "dialogo",
+  "en": "The EXPLORER PACK serves as your BAG\\nwhile in the PYRAMID.\\pThere are two separate EXPLORER PACKS--\\none each for the Level 50 and\\lOpen Level adventures.\\pThey each can hold up to 99 pieces\\nof ten kinds of items.\\pThe contents of the EXPLORER PACK are\\nlost if you fail in your quest.",
+  "es": "El EXPLORER PACK hace de MOCHILA\\nmientras estás en la PIRÁMIDE.\\pHay dos EXPLORER PACK distintos:\\nuno para las aventuras de Nivel 50 y\\lotro para las de Nivel libre.\\pCada uno puede contener hasta 99\\nobjetos de diez tipos.\\pEl contenido del EXPLORER PACK se pierde\\nsi fracasas en tu misión."
+ },
+ {
+  "id": "0x296DF5",
+  "clase": "dialogo",
+  "en": "Your BATTLE PIT quest will be\\nsaved so that you may quit for now.\\lIs that okay?",
+  "es": "Tu misión en el BATTLE PIT se guardará\\npara que puedas dejarla por ahora.\\l¿Te parece bien?"
+ },
+ {
+  "id": "0x296E45",
+  "clase": "suelto",
+  "en": "Are you sure you want to quit your\\nPIT quest?",
+  "es": "¿Seguro que quieres abandonar tu\\nmisión del PIT?"
+ },
+ {
+  "id": "0x297EDC",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are eight items…",
+  "es": "En este piso del PIT,\\noigo que hay ocho objetos…"
+ },
+ {
+  "id": "0x297F14",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are seven items…",
+  "es": "En este piso del PIT,\\noigo que hay siete objetos…"
+ },
+ {
+  "id": "0x297F4C",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are six items…",
+  "es": "En este piso del PIT,\\noigo que hay seis objetos…"
+ },
+ {
+  "id": "0x297F82",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are five items…",
+  "es": "En este piso del PIT,\\noigo que hay cinco objetos…"
+ },
+ {
+  "id": "0x297FB9",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are four items…",
+  "es": "En este piso del PIT,\\noigo que hay cuatro objetos…"
+ },
+ {
+  "id": "0x297FF0",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are three items…",
+  "es": "En este piso del PIT,\\noigo que hay tres objetos…"
+ },
+ {
+  "id": "0x298028",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are two items…",
+  "es": "En este piso del PIT,\\noigo que hay dos objetos…"
+ },
+ {
+  "id": "0x29805E",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there is one item…",
+  "es": "En este piso del PIT,\\noigo que hay un objeto…"
+ },
+ {
+  "id": "0x298092",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are no items…",
+  "es": "En este piso del PIT,\\noigo que no hay ningún objeto…"
+ },
+ {
+  "id": "0x299A88",
+  "clase": "dialogo",
+  "en": "young explorer…\\pYour love of adventure seems to come\\ndeep from within your heart…\\pYes… You are exactly as I was in\\nmy own youth…\\p… … …Ah…\\pThe passionate!\\pThe dangerous!\\pThe desperate!\\pThose days of death-defying,\\nlife-affirming adventures are back…",
+  "es": "joven explorador…\\pTu amor por la aventura parece nacer\\ndesde lo más profundo de tu corazón…\\pSí… Eres exactamente como era yo en\\nmi juventud…\\p… … …¡Ah…!\\p¡Lo apasionado!\\p¡Lo peligroso!\\p¡Lo desesperado!\\p¡Esos días de aventuras temerarias y\\nllenas de vida han vuelto…!"
+ },
+ {
+  "id": "0x29BDFD",
+  "clase": "dialogo",
+  "en": "Your CAPTURE will be restored to\\nfull health.",
+  "es": "Tu CAPTURA recupera toda su salud."
+ },
+ {
+  "id": "0x29CDDB",
+  "clase": "dialogo",
+  "en": "Thank you for participating!\\pI will return your CAPTURES in exchange\\nfor our rental CAPTURES.\\pI must also save the event results.\\nPlease wait.",
+  "es": "¡Gracias por participar!\\pTe devolveré tus CAPTURAS a cambio de\\nlas CAPTURAS de alquiler.\\pTambién debo guardar los resultados\\ndel evento. Por favor, espera."
+ },
+ {
+  "id": "0x29D439",
+  "clase": "dialogo",
+  "en": "Let me exchange your CAPTURES\\nfor our rental CAPTURES.\\pI need to save the battle data,\\nso please wait.",
+  "es": "Voy a cambiar tus CAPTURAS por nuestras\\nCAPTURAS de alquiler.\\pNecesito guardar los datos del combate,\\nasí que espera, por favor."
+ },
+ {
+  "id": "0x29D4A0",
+  "clase": "dialogo",
+  "en": "Would you like to record your last\\nBATTLE FACTORY match on your\\lVs. Recorder?",
+  "es": "¿Quieres grabar tu último combate de\\nBATTLE FACTORY en tu Vs. Recorder?"
+ },
+ {
+  "id": "0x29E2F3",
+  "clase": "dialogo",
+  "en": "First, we will hold your CAPTURES for\\nsafekeeping.\\pYou may then choose from our\\nselection of CAPTURES.",
+  "es": "Primero guardaremos tus CAPTURAS\\npara custodiarlas.\\pDespués podrás elegir entre nuestra\\nselección de CAPTURAS."
+ },
+ {
+  "id": "0x29E35A",
+  "clase": "dialogo",
+  "en": "Thank you for competing!\\nLet us restore your CAPTURES!",
+  "es": "¡Gracias por competir! ¡Ahora curamos a\\ntus CAPTURAS!"
+ },
+ {
+  "id": "0x29E97C",
+  "clase": "dialogo",
+  "en": "The TRAINER is apparently skilled\\nin the handling of the FAIRY type.",
+  "es": "Al parecer, el ENTRENADOR es experto en\\nel manejo de POKéMON de tipo HADA."
+ },
+ {
+  "id": "0x29ECA1",
+  "clase": "dialogo",
+  "en": "Before starting the battle, would you\\nlike to swap a CAPTURE?",
+  "es": "Antes de empezar el combate, ¿quieres\\ncambiar una CAPTURA?"
+ },
+ {
+  "id": "0x29ECDF",
+  "clase": "dialogo",
+  "en": "Thank you!\\nYour CAPTURE swap is complete.",
+  "es": "¡Gracias! El cambio de CAPTURA\\nse ha completado."
+ },
+ {
+  "id": "0x29ED45",
+  "clase": "dialogo",
+  "en": "Would you like to record your latest\\nbattle on your Vs. Recorder?",
+  "es": "¿Quieres grabar tu último combate en\\nel Vs. Recorder?"
+ },
+ {
+  "id": "0x29EDCA",
+  "clase": "dialogo",
+  "en": "…Uh-huh? What?! …Whoa!\\nUnderstood, ma’am! Will do!",
+  "es": "…¿Ajá? ¿Qué?! …¡Uy! ¡Entendido, jefa!\\n¡Enseguida!"
+ },
+ {
+  "id": "0x29EDFD",
+  "clase": "dialogo",
+  "en": "Oh, my…\\nSorry to keep you waiting!\\pI have a message from this facility’s\\nboss, the FACTORY HEAD.\\pShe says, “We’re going to do it!\\nCome here right now!”",
+  "es": "Oh, vaya… ¡Perdona la espera!\\pTengo un mensaje de la JEFA DE\\nLA FÁBRICA, que dirige esta instalación.\\pDice: “¡Vamos a hacerlo! ¡Ven aquí\\nahora mismo!”"
+ },
+ {
+  "id": "0x29EE95",
+  "clase": "dialogo",
+  "en": "The FACTORY HEAD is demanding you.\\nAre you prepared to face her?",
+  "es": "La JEFA DE LA FÁBRICA te reclama.\\n¿Tienes fuerzas para enfrentarte a ella?"
+ },
+ {
+  "id": "0x29F370",
+  "clase": "dialogo",
+  "en": "Mister MARIO! You finally made it!\\pI don’t think I need to introduce\\nmyself again, but for formalities,\\lHi, I’m PENNY, the FACTORY HEAD!\\pAll the data we’ve collected from\\nyour battles is going to make this\\lplace even more amazing!\\pNow, are you ready to face a\\nscientist in her creation?\\pSame conditions!\\nSame rental CAPTURES!",
+  "es": "¡Señor MARIO! ¡Por fin has llegado!\\pNo creo que haga falta presentarme\\notra vez, pero por formalidad: ¡Hola,\\lsoy PENNY, la JEFA DE LA FÁBRICA!\\pTodos los datos que hemos recogido de\\ntus combates van a hacer este lugar\\laún más increíble.\\p¿Te ves con fuerzas para enfrentarte a\\nuna científica y a su creación?\\p¡Mismas condiciones! ¡Mismas CAPTURAS\\nde alquiler!"
+ },
+ {
+  "id": "0x29F4F2",
+  "clase": "dialogo",
+  "en": "Smart going!\\nYou’re really something else!",
+  "es": "¡Buen trabajo! ¡Eres de otro mundo!"
+ },
+ {
+  "id": "0x29F555",
+  "clase": "dialogo",
+  "en": "That was perfect data! But I’m\\nnot done analyzing the CAPTURES…\\pNext time, we’ll be using stronger\\nCAPTURES! That means we’re gonna\\pbattle with everything we got!",
+  "es": "¡Han sido datos perfectos! Pero\\ntodavía no he terminado de analizar\\llas CAPTURAS…\\pLa próxima vez usaremos CAPTURAS más\\nfuertes. Eso quiere decir que…\\p¡vamos a luchar con todo lo que tenemos!"
+ },
+ {
+  "id": "0x29F5F8",
+  "clase": "dialogo",
+  "en": "Mister MARIO! Wow, we’re really\\nplaying with some experimental\\lCAPTURE builds!\\pThis time, I don’t think our\\nbattle will go in your favor!\\pNow, I’ll be watching you and\\nyour CAPTURES carefully!\\pLet’s restart the experiment!",
+  "es": "¡Señor MARIO! ¡Vaya, estamos\\njugando con unas CAPTURAS de\\lprueba experimentales!\\pEsta vez, no creo que el combate vaya a\\nsalir a tu favor.\\pAhora te vigilaré a ti y a tus CAPTURAS\\ncon atención.\\p¡Reiniciemos el experimento!"
+ },
+ {
+  "id": "0x29F6EF",
+  "clase": "dialogo",
+  "en": "Experiment complete!\\pYou’re better than me at my\\nown project!\\pCongratulations, MARIO!",
+  "es": "¡Experimento completado!\\p¡Eres mejor que yo en\\nmi propio proyecto!\\p¡Enhorabuena, MARIO!"
+ },
+ {
+  "id": "0x29F772",
+  "clase": "dialogo",
+  "en": "You’ve been such an amazing help,\\pbut this is too fun to end here!\\nLet’s battle with RENTALS again!\\pBut only when I’m done analyzing!?",
+  "es": "Has sido de gran ayuda,\\ppero esto es demasiado divertido como\\npara acabar aquí. ¡Volvamos a combatir\\lcon CAPTURAS de alquiler!\\p¿Pero solo cuando termine de analizar?"
+ },
+ {
+  "id": "0x2A3B3D",
+  "clase": "dialogo",
+  "en": "You’ve chosen the CYNDAQUIL DOLL.\\nIs that correct?",
+  "es": "Has elegido el MUÑECO CYNDAQUIL.\\n¿Es correcto?"
+ },
+ {
+  "id": "0x2A759E",
+  "clase": "dialogo",
+  "en": "Oh…",
+  "es": "Oh…"
+ },
+ {
+  "id": "0x2A7F10",
+  "clase": "dialogo",
+  "en": "SCOTT: Every TRAINER is an individual.\\nThey all lead lives of their own.\\pBut when they’re in a battle,\\nit doesn’t matter who they are.\\pThey’re all the same!\\pI love the purity of battle,\\nwhere everyone is equal.\\pThat’s why I go everywhere seeking\\nTRAINERS who are serious about\\lbattling, and invite them here.",
+  "es": "SCOTT: Cada ENTRENADOR es un individuo.\\nCada uno lleva su propia vida.\\pPero cuando están en combate,\\nno importa quiénes sean.\\p¡Todos son iguales!\\pMe encanta la pureza del combate,\\ndonde todos somos iguales.\\pPor eso recorro todas partes buscando\\nENTRENADORES que se tomen el combate\\len serio, y los invito aquí."
+ },
+ {
+  "id": "0x2AED41",
+  "clase": "dialogo",
+  "en": "YOUR PC STATUS: FULL AGAIN.\\nMEAN, YOU ARE.",
+  "es": "TU PC ESTAR LLENO OTRA VEZ. ESTO NO\\nSER BUENO."
+ },
+ {
+  "id": "0x2B358E",
+  "clase": "dialogo",
+  "en": "Oh!\\nYou’ve got a lot of ashes, huff-puff!\\pI’ll make you a glass item, huff-puff!\\nWhich one would you like, huff-puff?",
+  "es": "¡Oh! ¡Tienes muchísimas cenizas, uf, uf!\\p¡Te haré un objeto de cristal, uf, uf!\\n¿Cuál quieres, uf, uf?"
+ },
+ {
+  "id": "0x2B40BC",
+  "clase": "dialogo",
+  "en": "Sorry, you are playing with\\nthe POKéCENTER challenge!",
+  "es": "¡Lo siento, estás jugando al desafío\\ndel CENTRO POKéMON!"
+ },
+ {
+  "id": "0x2B5426",
+  "clase": "dialogo",
+  "en": "{CLEAR_TO 0A}Wanted item{CLEAR_TO 7C}Trade item\\n{CLEAR_TO 0F}RED SHARD{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 7B}FIRE STONE{CLEAR_TO C8}\\p{CLEAR_TO 0A}Wanted item{CLEAR_TO 7C}Trade item\\n{CLEAR_TO 06}YELLOW SHARD{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 73}THUNDERSTONE{CLEAR_TO C8}\\p{CLEAR_TO 0A}Wanted item{CLEAR_TO 7C}Trade item\\n{CLEAR_TO 0C}BLUE SHARD{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 79}WATER STONE{CLEAR_TO C8}\\p{CLEAR_TO 0A}Wanted item{CLEAR_TO 7C}Trade item\\n{CLEAR_TO 08}GREEN SHARD{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 7B}LEAF STONE",
+  "es": "{CLEAR_TO 0A}Objeto deseado{CLEAR_TO 7C}Objeto cambiado\\n{CLEAR_TO 0F}PARTE ROJA{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 7B}PIEDRA FUEGO{CLEAR_TO C8}\\p{CLEAR_TO 0A}Objeto deseado{CLEAR_TO 7C}Objeto cambiado\\n{CLEAR_TO 06}P. AMARILLA{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 73}PIEDRATRUENO{CLEAR_TO C8}\\p{CLEAR_TO 0A}Objeto deseado{CLEAR_TO 7C}Objeto cambiado\\n{CLEAR_TO 0C}PARTE AZUL{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 79}PIEDRA AGUA{CLEAR_TO C8}\\p{CLEAR_TO 0A}Objeto deseado{CLEAR_TO 7C}Objeto cambiado\\n{CLEAR_TO 08}PARTE VERDE{CLEAR_TO 59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 7B}PIEDRA HOJA"
+ },
+ {
+  "id": "0x2B5C8D",
+  "clase": "dialogo",
+  "en": "SaveBlock2 size: {STR_VAR_1}b/{STR_VAR_2}b.\\nFree space: {STR_VAR_3}b.",
+  "es": "Tamaño de SaveBlock2:\\n{STR_VAR_1}b/{STR_VAR_2}b. Espacio\\llibre: {STR_VAR_3}b."
+ },
+ {
+  "id": "0x2B5CB8",
+  "clase": "dialogo",
+  "en": "{PK}{MN}Storage size: {STR_VAR_1}b/{STR_VAR_2}b.\\nFree space: {STR_VAR_3}b.",
+  "es": "Tamaño del almacén {PK}{MN}:\\n{STR_VAR_1}b/{STR_VAR_2}b. Espacio\\llibre: {STR_VAR_3}b."
+ },
+ {
+  "id": "0x2B5D46",
+  "clase": "dialogo",
+  "en": "That’s not a Pokémon Egg.",
+  "es": "Eso no es un huevo Pokémon."
+ },
+ {
+  "id": "0x2B5D9E",
+  "clase": "dialogo",
+  "en": "You have only one Pokémon at Daycare.",
+  "es": "Solo tienes un Pokémon en la guardería."
+ },
+ {
+  "id": "0x2B5DC4",
+  "clase": "dialogo",
+  "en": "Your Pokémon at Daycare can’t\\nhave babies together!",
+  "es": "¡Tus Pokémon de la guardería no pueden\\ntener crías juntos!"
+ },
+ {
+  "id": "0x2B5E06",
+  "clase": "dialogo",
+  "en": "ROM size: {STR_VAR_1}MB/32MB.\\nFree space: {STR_VAR_2}MB.",
+  "es": "Tamaño de la ROM: {STR_VAR_1}MB/32MB.\\nEspacio libre: {STR_VAR_2}MB."
+ },
+ {
+  "id": "0x2B6541",
+  "clase": "suelto",
+  "en": "LUIGI",
+  "es": "LUIGI"
+ },
+ {
+  "id": "0x2B6547",
+  "clase": "dialogo",
+  "en": "Hey bro! I’ve got information for you,\\nneed my advice?",
+  "es": "¡Eh, colega! Tengo información para ti.\\n¿Necesitas mi consejo?"
+ },
+ {
+  "id": "0x2B657E",
+  "clase": "dialogo",
+  "en": "I hear the PROFESSOR has something for\\nyou, bro. You should head to NEW DONK\\lCITY and see what he wants!",
+  "es": "Me han dicho que el PROFESOR tiene algo\\npara ti, colega. ¡Deberías ir a NUEVA\\lDONK a ver qué quiere!"
+ },
+ {
+  "id": "0x2B65E7",
+  "clase": "dialogo",
+  "en": "Have you heard, bro? The GLITZ PIT is\\nopen again! You should go and compete\\lagain, I’m a huge fan of the GREAT\\lGONZALES!\\pJust head on over to the docks in TOAD\\nTOWN to get there!",
+  "es": "¿Te has enterado, colega?\\n¡La ARENA DOJO vuelve a estar abierto!\\lDeberías ir a competir otra vez,\\l¡soy un gran fan de GRAN GONZÁLEZ!\\pSolo tienes que ir a los muelles de VILLA\\nTOAD para llegar."
+ },
+ {
+  "id": "0x2B669A",
+  "clase": "dialogo",
+  "en": "Bro, did you hear? PENNY started up a\\nbrand new BATTLE FACTORY at the\\lDIAMOND ACADEMY! You should really go\\lcheck it out, I hear rental battles are\\ltough!",
+  "es": "¡Colega! ¿Te has enterado? ¡PENNY ha\\nabierto una nueva BATTLE FACTORY en\\lla DIAMOND ACADEMY! Deberías echarle\\lun ojo, dicen que los combates de\\lalquiler son duros."
+ },
+ {
+  "id": "0x2B6735",
+  "clase": "dialogo",
+  "en": "The POWER STAR holders of each WORLD\\nwant a rematch, bro! You should head on\\lover to each of them and show them\\lwho’s boss!",
+  "es": "¡Los poseedores de la ESTRELLA DE\\nPODER de cada MUNDO quieren revancha,\\lcolega! ¡Deberías ir a verlos a todos y\\ldemostrarles quién manda!"
+ },
+ {
+  "id": "0x2B67B1",
+  "clase": "dialogo",
+  "en": "Wow! You’ve defeated all eight POWER\\nSTAR holders again? You’re so amazing,\\lbro!\\pYou know, I’ve been honing my skills as\\nwell. How about you come to MUSHROOM\\lHILL and fight me again?",
+  "es": "¡Vaya! ¿Has vencido otra vez a los ocho\\nposeedores de la ESTRELLA DE PODER?\\l¡Eres increíble, colega!\\pYo también he estado entrenando. ¿Qué\\ntal si vienes a la COLINA DEL CHAMPIÑÓN\\ly me desafías otra vez?"
+ },
+ {
+  "id": "0x2B6868",
+  "clase": "dialogo",
+  "en": "Head over to MUSHROOM HILL soon, bro! I\\nwant a rematch!",
+  "es": "¡Pásate pronto por COLINA\\nDEL CHAMPIÑÓN, colega! ¡Quiero revancha!"
+ },
+ {
+  "id": "0x2B68A0",
+  "clase": "dialogo",
+  "en": "ROSALINA told me there’s a LUMA that’s\\nlooking for you at the COMET\\lOBSERVATORY.\\pApparently it has somewhere it wants to\\ntake you!",
+  "es": "ESTELA me ha dicho que hay un DESTELLO\\nque te busca en el PLANETARIUM\\lDEL COMETA.\\pAl parecer, ¡tiene un sitio al que\\nquiere llevarte!"
+ },
+ {
+  "id": "0x2B6923",
+  "clase": "dialogo",
+  "en": "Have you gone and checked out what\\nthat LUMA at the COMET OBSERVATORY\\lwants from you yet?",
+  "es": "¿Ya has ido a ver qué quiere de ti ese\\nDESTELLO del PLANETARIUM DEL COMETA?"
+ },
+ {
+  "id": "0x2B697D",
+  "clase": "dialogo",
+  "en": "Have you heard about GLITTERING CAVE?\\nI hear there’s been scary stories\\lcoming out of there, lately. Like the\\lroars of a dragon from below… Too scary\\lfor me! You should check it out, though.",
+  "es": "¿Has oído hablar de GLITTERING CAVE?\\nDicen que últimamente salen historias\\lde miedo de allí. Como los rugidos de\\lun dragón desde abajo… ¡Demasiado\\lmiedo para mí! Pero deberías echarle\\lun vistazo."
+ },
+ {
+  "id": "0x2B6A3C",
+  "clase": "dialogo",
+  "en": "Did you ever check out the TOAD TOWN\\nUNDERGROUND? It’s a little out of the\\lway, but if you find it, I’m sure there’s\\lsomething there!",
+  "es": "¿Has visitado alguna vez la VILLA TOAD\\nUNDERGROUND? Está un poco apartado,\\lpero si lo encuentras, ¡seguro que hay\\lalgo allí!"
+ },
+ {
+  "id": "0x2B6AC2",
+  "clase": "dialogo",
+  "en": "Have you been to the NEW DONK CITY\\nPITS yet? I hear its a really cool\\lfacility where you can explore the\\ldepths of the underground!",
+  "es": "¿Has ido ya a las NUEVA DONK PITS? Dicen\\nque es una instalación chulísima donde\\lpuedes explorar las profundidades\\ldel subsuelo."
+ },
+ {
+  "id": "0x2B6B46",
+  "clase": "dialogo",
+  "en": "There’s this weird game developer who\\nwants to fight you, bro! Go to NEW DONK\\lCITY and see how strong they are!",
+  "es": "¡Hay un desarrollador de juegos muy raro\\nque quiere desafiarte, colega! ¡Ve a\\lNUEVA DONK y comprueba lo fuerte que es!"
+ },
+ {
+  "id": "0x2B6BB6",
+  "clase": "dialogo",
+  "en": "Good luck out there, bro!",
+  "es": "¡Buena suerte ahí fuera, colega!"
+ },
+ {
+  "id": "0x2B6BD0",
+  "clase": "dialogo",
+  "en": "If you ever don’t know what to do, just\\ncome ask me! I’ll do my best to give you\\lsound advice, bro.",
+  "es": "Si alguna vez no sabes qué hacer,\\n¡ven a preguntarme! Haré lo posible por\\ldarte buenos consejos, colega."
+ },
+ {
+  "id": "0x2B6C34",
+  "clase": "dialogo",
+  "en": "MARIO! You’re finally awake.",
+  "es": "¡MARIO! Por fin te has despertado."
+ },
+ {
+  "id": "0x2B6C51",
+  "clase": "dialogo",
+  "en": "That was one heck of a battle, eh bro?\\nYou really walloped me, even in my\\lspecial disguise!\\pHere, I wanted to give you something, as\\nthanks for being an awesome brother\\land congratulations for defeating me.",
+  "es": "Vaya combate, ¿eh, colega?\\n¡Me has dado una buena paliza,\\lincluso con mi disfraz especial!\\pToma, quería darte algo como\\nagradecimiento por ser un hermano\\lincreíble y por haberme derrotado."
+ },
+ {
+  "id": "0x2B6D2D",
+  "clase": "suelto",
+  "en": "Jerry",
+  "es": "Jerry"
+ },
+ {
+  "id": "0x2B6D33",
+  "clase": "dialogo",
+  "en": "LUIGI gave you a {STR_VAR_1}!",
+  "es": "¡LUIGI te ha dado un {STR_VAR_1}!"
+ }
+]

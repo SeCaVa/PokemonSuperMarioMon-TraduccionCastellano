@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x14111D9",
+  "clase": "tabla",
+  "en": "MUS-SHOWTIME-TEST",
+  "es": ""
+ },
+ {
+  "id": "0x14111EB",
+  "clase": "tabla",
+  "en": "MUS-PEACH-CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x14111FC",
+  "clase": "tabla",
+  "en": "MUS-COMET-OBSERVATORY",
+  "es": ""
+ },
+ {
+  "id": "0x1411212",
+  "clase": "tabla",
+  "en": "MUS-SHOWTIME-MIMI",
+  "es": ""
+ },
+ {
+  "id": "0x1411224",
+  "clase": "tabla",
+  "en": "MUS-BRAMBLE-BLAST",
+  "es": ""
+ },
+ {
+  "id": "0x1411236",
+  "clase": "tabla",
+  "en": "MUS-WALUIGI-PINBALL",
+  "es": ""
+ },
+ {
+  "id": "0x141124A",
+  "clase": "tabla",
+  "en": "MUS-TOUGH-GUY-ALERT",
+  "es": ""
+ },
+ {
+  "id": "0x141125E",
+  "clase": "tabla",
+  "en": "MUS-ML3-BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x141126D",
+  "clase": "tabla",
+  "en": "MUS-VS-GIGA-BOWSER",
+  "es": ""
+ },
+ {
+  "id": "0x1411280",
+  "clase": "tabla",
+  "en": "MUS-ALL-STAR-REST",
+  "es": ""
+ },
+ {
+  "id": "0x1411292",
+  "clase": "tabla",
+  "en": "MUS-VS-LUIGI",
+  "es": ""
+ },
+ {
+  "id": "0x141129F",
+  "clase": "tabla",
+  "en": "MUS-VS-ELITE-FOUR",
+  "es": ""
+ },
+ {
+  "id": "0x14112B1",
+  "clase": "tabla",
+  "en": "MUS-EGADD",
+  "es": ""
+ },
+ {
+  "id": "0x14112BB",
+  "clase": "tabla",
+  "en": "MUS-VS-MARIO-GYM",
+  "es": ""
+ },
+ {
+  "id": "0x14112CC",
+  "clase": "tabla",
+  "en": "MUS-NEW-DONK",
+  "es": ""
+ },
+ {
+  "id": "0x14112D9",
+  "clase": "tabla",
+  "en": "MUS-CLOUD-CAP",
+  "es": ""
+ },
+ {
+  "id": "0x14112E7",
+  "clase": "tabla",
+  "en": "MUS-TOAD-TOWN",
+  "es": ""
+ },
+ {
+  "id": "0x14112F5",
+  "clase": "tabla",
+  "en": "MUS-SAND-KINGDOM",
+  "es": ""
+ },
+ {
+  "id": "0x1411306",
+  "clase": "tabla",
+  "en": "MUS-BOWSER-CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x1411318",
+  "clase": "tabla",
+  "en": "MUS-VS-ALAINA",
+  "es": ""
+ },
+ {
+  "id": "0x1411326",
+  "clase": "tabla",
+  "en": "MUS-PEACHES",
+  "es": ""
+ },
+ {
+  "id": "0x1411332",
+  "clase": "tabla",
+  "en": "MUS-ROUTE-3-1-UNUSED",
+  "es": ""
+ },
+ {
+  "id": "0x1411347",
+  "clase": "tabla",
+  "en": "MUS-CPT-TOAD",
+  "es": ""
+ },
+ {
+  "id": "0x1411354",
+  "clase": "tabla",
+  "en": "MUS-MARIO-PAD",
+  "es": ""
+ },
+ {
+  "id": "0x1411362",
+  "clase": "tabla",
+  "en": "MUS-VS-ANTASMA",
+  "es": ""
+ },
+ {
+  "id": "0x1411371",
+  "clase": "tabla",
+  "en": "MUS-SPACE-JUNK-GALAXY",
+  "es": ""
+ },
+ {
+  "id": "0x1411387",
+  "clase": "tabla",
+  "en": "MUS-NSMB-WORLD-1",
+  "es": ""
+ },
+ {
+  "id": "0x1411398",
+  "clase": "tabla",
+  "en": "MUS-NSMB-ATHLETIC",
+  "es": ""
+ },
+ {
+  "id": "0x14113AA",
+  "clase": "tabla",
+  "en": "MUS-WARIO-WARE",
+  "es": ""
+ },
+ {
+  "id": "0x14113B9",
+  "clase": "tabla",
+  "en": "MUS-WARIOLAND-RUINS",
+  "es": ""
+ },
+ {
+  "id": "0x14113CD",
+  "clase": "tabla",
+  "en": "MUS-WALUIGIS-ISLAND",
+  "es": ""
+ },
+ {
+  "id": "0x14113E1",
+  "clase": "tabla",
+  "en": "MUS-WINDBREAK-BAY",
+  "es": ""
+ },
+ {
+  "id": "0x14113F3",
+  "clase": "tabla",
+  "en": "MUS-JIMMY-T",
+  "es": ""
+ },
+ {
+  "id": "0x14113FF",
+  "clase": "tabla",
+  "en": "MUS-ASHLEY",
+  "es": ""
+ },
+ {
+  "id": "0x141140A",
+  "clase": "tabla",
+  "en": "MUS-PENNY-ROCK-THE-MIC",
+  "es": ""
+ },
+ {
+  "id": "0x1411421",
+  "clase": "tabla",
+  "en": "MUS-MARIO-TUTORIAL",
+  "es": ""
+ },
+ {
+  "id": "0x1411434",
+  "clase": "tabla",
+  "en": "MUS-FINAL-BOWSER-UNUSED",
+  "es": ""
+ },
+ {
+  "id": "0x141144C",
+  "clase": "tabla",
+  "en": "MUS-NSMBW-WORLD-5",
+  "es": ""
+ },
+ {
+  "id": "0x141145E",
+  "clase": "tabla",
+  "en": "MUS-WORLD-5",
+  "es": ""
+ },
+ {
+  "id": "0x141146A",
+  "clase": "tabla",
+  "en": "MUS-DK-ADV-UNUSED",
+  "es": ""
+ },
+ {
+  "id": "0x141147C",
+  "clase": "tabla",
+  "en": "MUS-RAINBOW-ROAD",
+  "es": ""
+ },
+ {
+  "id": "0x141148D",
+  "clase": "tabla",
+  "en": "MUS-UNDERGROUND",
+  "es": ""
+ },
+ {
+  "id": "0x141149D",
+  "clase": "tabla",
+  "en": "MUS-GHOST",
+  "es": ""
+ },
+ {
+  "id": "0x14114A7",
+  "clase": "tabla",
+  "en": "MUS-GRITZY-DESERT",
+  "es": ""
+ },
+ {
+  "id": "0x14114B9",
+  "clase": "tabla",
+  "en": "MUS-YOSHI-VILLAGE",
+  "es": ""
+ },
+ {
+  "id": "0x14114CB",
+  "clase": "tabla",
+  "en": "MUS-YOSHI-MOUNTAIN",
+  "es": ""
+ },
+ {
+  "id": "0x14114DE",
+  "clase": "tabla",
+  "en": "MUS-MARIO-VICTORY",
+  "es": ""
+ },
+ {
+  "id": "0x14114F0",
+  "clase": "tabla",
+  "en": "MUS-HOOKTAIL",
+  "es": ""
+ },
+ {
+  "id": "0x14114FD",
+  "clase": "tabla",
+  "en": "MUS-MARIO-CREDITS",
+  "es": ""
+ },
+ {
+  "id": "0x141150F",
+  "clase": "tabla",
+  "en": "MUS-THWOMP-VOLCANO",
+  "es": ""
+ },
+ {
+  "id": "0x1411522",
+  "clase": "tabla",
+  "en": "MUS-XENOBLADE",
+  "es": ""
+ },
+ {
+  "id": "0x1411530",
+  "clase": "tabla",
+  "en": "MUS-GREEN-HILL-ZONE",
+  "es": ""
+ },
+ {
+  "id": "0x1411544",
+  "clase": "tabla",
+  "en": "MUS-VS-CANNONS",
+  "es": ""
+ },
+ {
+  "id": "0x1411553",
+  "clase": "tabla",
+  "en": "MUS-VS-MARIO-FRONTIER",
+  "es": ""
+ },
+ {
+  "id": "0x1411569",
+  "clase": "tabla",
+  "en": "MUS-GLITZ-PIT",
+  "es": ""
+ },
+ {
+  "id": "0x1411577",
+  "clase": "tabla",
+  "en": "MUS-VS-TTYD",
+  "es": ""
+ },
+ {
+  "id": "0x1411583",
+  "clase": "tabla",
+  "en": "MUS-VS-RAWK-HAWK",
+  "es": ""
+ },
+ {
+  "id": "0x1411594",
+  "clase": "tabla",
+  "en": "LIST-END",
+  "es": ""
+ },
+ {
+  "id": "0x1411AB8",
+  "clase": "tabla",
+  "en": "SE-PC-LOGIN",
+  "es": ""
+ },
+ {
+  "id": "0x1411AC4",
+  "clase": "tabla",
+  "en": "SE-PC-OFF",
+  "es": ""
+ },
+ {
+  "id": "0x1411ACE",
+  "clase": "tabla",
+  "en": "SE-PC-ON",
+  "es": ""
+ },
+ {
+  "id": "0x1411AD7",
+  "clase": "tabla",
+  "en": "SE-SELECT",
+  "es": ""
+ },
+ {
+  "id": "0x1411AE1",
+  "clase": "tabla",
+  "en": "SE-WIN-OPEN",
+  "es": ""
+ },
+ {
+  "id": "0x1411AED",
+  "clase": "tabla",
+  "en": "SE-WALL-HIT",
+  "es": ""
+ },
+ {
+  "id": "0x1411AF9",
+  "clase": "tabla",
+  "en": "SE-DOOR",
+  "es": ""
+ },
+ {
+  "id": "0x1411B01",
+  "clase": "tabla",
+  "en": "SE-EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x1411B09",
+  "clase": "tabla",
+  "en": "SE-LEDGE",
+  "es": ""
+ },
+ {
+  "id": "0x1411B12",
+  "clase": "tabla",
+  "en": "SE-BIKE-BELL",
+  "es": ""
+ },
+ {
+  "id": "0x1411B1F",
+  "clase": "tabla",
+  "en": "SE-NOT-EFFECTIVE",
+  "es": ""
+ },
+ {
+  "id": "0x1411B30",
+  "clase": "tabla",
+  "en": "SE-EFFECTIVE",
+  "es": ""
+ },
+ {
+  "id": "0x1411B3D",
+  "clase": "tabla",
+  "en": "SE-SUPER-EFFECTIVE",
+  "es": ""
+ },
+ {
+  "id": "0x1411B50",
+  "clase": "tabla",
+  "en": "SE-BALL-OPEN",
+  "es": ""
+ },
+ {
+  "id": "0x1411B5D",
+  "clase": "tabla",
+  "en": "SE-FAINT",
+  "es": ""
+ },
+ {
+  "id": "0x1411B66",
+  "clase": "tabla",
+  "en": "SE-FLEE",
+  "es": ""
+ },
+ {
+  "id": "0x1411B6E",
+  "clase": "tabla",
+  "en": "SE-SLIDING-DOOR",
+  "es": ""
+ },
+ {
+  "id": "0x1411B7E",
+  "clase": "tabla",
+  "en": "SE-SHIP",
+  "es": ""
+ },
+ {
+  "id": "0x1411B86",
+  "clase": "tabla",
+  "en": "SE-BANG",
+  "es": ""
+ },
+ {
+  "id": "0x1411B8E",
+  "clase": "tabla",
+  "en": "SE-PIN",
+  "es": ""
+ },
+ {
+  "id": "0x1411B95",
+  "clase": "tabla",
+  "en": "SE-BOO",
+  "es": ""
+ },
+ {
+  "id": "0x1411B9C",
+  "clase": "tabla",
+  "en": "SE-BALL",
+  "es": ""
+ },
+ {
+  "id": "0x1411BA4",
+  "clase": "tabla",
+  "en": "SE-CONTEST-PLACE",
+  "es": ""
+ },
+ {
+  "id": "0x1411BB5",
+  "clase": "tabla",
+  "en": "SE-A",
+  "es": ""
+ },
+ {
+  "id": "0x1411BBA",
+  "clase": "tabla",
+  "en": "SE-I",
+  "es": ""
+ },
+ {
+  "id": "0x1411BBF",
+  "clase": "tabla",
+  "en": "SE-U",
+  "es": ""
+ },
+ {
+  "id": "0x1411BC4",
+  "clase": "tabla",
+  "en": "SE-E",
+  "es": ""
+ },
+ {
+  "id": "0x1411BC9",
+  "clase": "tabla",
+  "en": "SE-O",
+  "es": ""
+ },
+ {
+  "id": "0x1411BCE",
+  "clase": "tabla",
+  "en": "SE-N",
+  "es": ""
+ },
+ {
+  "id": "0x1411BD3",
+  "clase": "tabla",
+  "en": "SE-SUCCESS",
+  "es": ""
+ },
+ {
+  "id": "0x1411BDE",
+  "clase": "tabla",
+  "en": "SE-FAILURE",
+  "es": ""
+ },
+ {
+  "id": "0x1411BE9",
+  "clase": "tabla",
+  "en": "SE-EXP",
+  "es": ""
+ },
+ {
+  "id": "0x1411BF0",
+  "clase": "tabla",
+  "en": "SE-BIKE-HOP",
+  "es": ""
+ },
+ {
+  "id": "0x1411BFC",
+  "clase": "tabla",
+  "en": "SE-SWITCH",
+  "es": ""
+ },
+ {
+  "id": "0x1411C06",
+  "clase": "tabla",
+  "en": "SE-CLICK",
+  "es": ""
+ },
+ {
+  "id": "0x1411C0F",
+  "clase": "tabla",
+  "en": "SE-FU-ZAKU",
+  "es": ""
+ },
+ {
+  "id": "0x1411C1A",
+  "clase": "tabla",
+  "en": "SE-CONTEST-CONDITION-LOSE",
+  "es": ""
+ },
+ {
+  "id": "0x1411C34",
+  "clase": "tabla",
+  "en": "SE-LAVARIDGE-FALL-WARP",
+  "es": ""
+ },
+ {
+  "id": "0x1411C4B",
+  "clase": "tabla",
+  "en": "SE-ICE-STAIRS",
+  "es": ""
+ },
+ {
+  "id": "0x1411C59",
+  "clase": "tabla",
+  "en": "SE-ICE-BREAK",
+  "es": ""
+ },
+ {
+  "id": "0x1411C66",
+  "clase": "tabla",
+  "en": "SE-ICE-CRACK",
+  "es": ""
+ },
+ {
+  "id": "0x1411C73",
+  "clase": "tabla",
+  "en": "SE-FALL",
+  "es": ""
+ },
+ {
+  "id": "0x1411C7B",
+  "clase": "tabla",
+  "en": "SE-UNLOCK",
+  "es": ""
+ },
+ {
+  "id": "0x1411C85",
+  "clase": "tabla",
+  "en": "SE-WARP-IN",
+  "es": ""
+ },
+ {
+  "id": "0x1411C90",
+  "clase": "tabla",
+  "en": "SE-WARP-OUT",
+  "es": ""
+ },
+ {
+  "id": "0x1411C9C",
+  "clase": "tabla",
+  "en": "SE-REPEL",
+  "es": ""
+ },
+ {
+  "id": "0x1411CA5",
+  "clase": "tabla",
+  "en": "SE-ROTATING-GATE",
+  "es": ""
+ },
+ {
+  "id": "0x1411CB6",
+  "clase": "tabla",
+  "en": "SE-TRUCK-MOVE",
+  "es": ""
+ },
+ {
+  "id": "0x1411CC4",
+  "clase": "tabla",
+  "en": "SE-TRUCK-STOP",
+  "es": ""
+ },
+ {
+  "id": "0x1411CD2",
+  "clase": "tabla",
+  "en": "SE-TRUCK-UNLOAD",
+  "es": ""
+ },
+ {
+  "id": "0x1411CE2",
+  "clase": "tabla",
+  "en": "SE-TRUCK-DOOR",
+  "es": ""
+ },
+ {
+  "id": "0x1411CF0",
+  "clase": "tabla",
+  "en": "SE-BERRY-BLENDER",
+  "es": ""
+ },
+ {
+  "id": "0x1411D01",
+  "clase": "tabla",
+  "en": "SE-CARD",
+  "es": ""
+ },
+ {
+  "id": "0x1411D09",
+  "clase": "tabla",
+  "en": "SE-SAVE",
+  "es": ""
+ },
+ {
+  "id": "0x1411D11",
+  "clase": "tabla",
+  "en": "SE-BALL-BOUNCE-1",
+  "es": ""
+ },
+ {
+  "id": "0x1411D22",
+  "clase": "tabla",
+  "en": "SE-BALL-BOUNCE-2",
+  "es": ""
+ },
+ {
+  "id": "0x1411D33",
+  "clase": "tabla",
+  "en": "SE-BALL-BOUNCE-3",
+  "es": ""
+ },
+ {
+  "id": "0x1411D44",
+  "clase": "tabla",
+  "en": "SE-BALL-BOUNCE-4",
+  "es": ""
+ },
+ {
+  "id": "0x1411D55",
+  "clase": "tabla",
+  "en": "SE-BALL-TRADE",
+  "es": ""
+ },
+ {
+  "id": "0x1411D63",
+  "clase": "tabla",
+  "en": "SE-BALL-THROW",
+  "es": ""
+ },
+ {
+  "id": "0x1411D71",
+  "clase": "tabla",
+  "en": "SE-NOTE-C",
+  "es": ""
+ },
+ {
+  "id": "0x1411D7B",
+  "clase": "tabla",
+  "en": "SE-NOTE-D",
+  "es": ""
+ },
+ {
+  "id": "0x1411D85",
+  "clase": "tabla",
+  "en": "SE-NOTE-E",
+  "es": ""
+ },
+ {
+  "id": "0x1411D8F",
+  "clase": "tabla",
+  "en": "SE-NOTE-F",
+  "es": ""
+ },
+ {
+  "id": "0x1411D99",
+  "clase": "tabla",
+  "en": "SE-NOTE-G",
+  "es": ""
+ },
+ {
+  "id": "0x1411DA3",
+  "clase": "tabla",
+  "en": "SE-NOTE-A",
+  "es": ""
+ },
+ {
+  "id": "0x1411DAD",
+  "clase": "tabla",
+  "en": "SE-NOTE-B",
+  "es": ""
+ },
+ {
+  "id": "0x1411DB7",
+  "clase": "tabla",
+  "en": "SE-NOTE-C-HIGH",
+  "es": ""
+ },
+ {
+  "id": "0x1411DC6",
+  "clase": "tabla",
+  "en": "SE-PUDDLE",
+  "es": ""
+ },
+ {
+  "id": "0x1411DD0",
+  "clase": "tabla",
+  "en": "SE-BRIDGE-WALK",
+  "es": ""
+ },
+ {
+  "id": "0x1411DDF",
+  "clase": "tabla",
+  "en": "SE-ITEMFINDER",
+  "es": ""
+ },
+ {
+  "id": "0x1411DED",
+  "clase": "tabla",
+  "en": "SE-DING-DONG",
+  "es": ""
+ },
+ {
+  "id": "0x1411DFA",
+  "clase": "tabla",
+  "en": "SE-BALLOON-RED",
+  "es": ""
+ },
+ {
+  "id": "0x1411E09",
+  "clase": "tabla",
+  "en": "SE-BALLOON-BLUE",
+  "es": ""
+ },
+ {
+  "id": "0x1411E19",
+  "clase": "tabla",
+  "en": "SE-BALLOON-YELLOW",
+  "es": ""
+ },
+ {
+  "id": "0x1411E2B",
+  "clase": "tabla",
+  "en": "SE-BREAKABLE-DOOR",
+  "es": ""
+ },
+ {
+  "id": "0x1411E3D",
+  "clase": "tabla",
+  "en": "SE-MUD-BALL",
+  "es": ""
+ },
+ {
+  "id": "0x1411E49",
+  "clase": "tabla",
+  "en": "SE-FIELD-POISON",
+  "es": ""
+ },
+ {
+  "id": "0x1411E59",
+  "clase": "tabla",
+  "en": "SE-ESCALATOR",
+  "es": ""
+ },
+ {
+  "id": "0x1411E66",
+  "clase": "tabla",
+  "en": "SE-THUNDERSTORM",
+  "es": ""
+ },
+ {
+  "id": "0x1411E76",
+  "clase": "tabla",
+  "en": "SE-THUNDERSTORM-STOP",
+  "es": ""
+ },
+ {
+  "id": "0x1411E8B",
+  "clase": "tabla",
+  "en": "SE-DOWNPOUR",
+  "es": ""
+ },
+ {
+  "id": "0x1411E97",
+  "clase": "tabla",
+  "en": "SE-DOWNPOUR-STOP",
+  "es": ""
+ },
+ {
+  "id": "0x1411EA8",
+  "clase": "tabla",
+  "en": "SE-RAIN",
+  "es": ""
+ },
+ {
+  "id": "0x1411EB0",
+  "clase": "tabla",
+  "en": "SE-RAIN-STOP",
+  "es": ""
+ },
+ {
+  "id": "0x1411EBD",
+  "clase": "tabla",
+  "en": "SE-THUNDER",
+  "es": ""
+ },
+ {
+  "id": "0x1411EC8",
+  "clase": "tabla",
+  "en": "SE-THUNDER2",
+  "es": ""
+ },
+ {
+  "id": "0x1411ED4",
+  "clase": "tabla",
+  "en": "SE-ELEVATOR",
+  "es": ""
+ },
+ {
+  "id": "0x1411EE0",
+  "clase": "tabla",
+  "en": "SE-LOW-HEALTH",
+  "es": ""
+ },
+ {
+  "id": "0x1411EEE",
+  "clase": "tabla",
+  "en": "SE-EXP-MAX",
+  "es": ""
+ },
+ {
+  "id": "0x1411EF9",
+  "clase": "tabla",
+  "en": "SE-ROULETTE-BALL",
+  "es": ""
+ },
+ {
+  "id": "0x1411F0A",
+  "clase": "tabla",
+  "en": "SE-ROULETTE-BALL2",
+  "es": ""
+ },
+ {
+  "id": "0x1411F1C",
+  "clase": "tabla",
+  "en": "SE-TAILLOW-WING-FLAP",
+  "es": ""
+ },
+ {
+  "id": "0x1411F31",
+  "clase": "tabla",
+  "en": "SE-SHOP",
+  "es": ""
+ },
+ {
+  "id": "0x1411F39",
+  "clase": "tabla",
+  "en": "SE-CONTEST-HEART",
+  "es": ""
+ },
+ {
+  "id": "0x1411F4A",
+  "clase": "tabla",
+  "en": "SE-CONTEST-CURTAIN-RISE",
+  "es": ""
+ },
+ {
+  "id": "0x1411F62",
+  "clase": "tabla",
+  "en": "SE-CONTEST-CURTAIN-FALL",
+  "es": ""
+ },
+ {
+  "id": "0x1411F7A",
+  "clase": "tabla",
+  "en": "SE-CONTEST-ICON-CHANGE",
+  "es": ""
+ },
+ {
+  "id": "0x1411F91",
+  "clase": "tabla",
+  "en": "SE-CONTEST-ICON-CLEAR",
+  "es": ""
+ },
+ {
+  "id": "0x1411FA7",
+  "clase": "tabla",
+  "en": "SE-CONTEST-MONS-TURN",
+  "es": ""
+ },
+ {
+  "id": "0x1411FBC",
+  "clase": "tabla",
+  "en": "SE-SHINY",
+  "es": ""
+ },
+ {
+  "id": "0x1411FC5",
+  "clase": "tabla",
+  "en": "SE-INTRO-BLAST",
+  "es": ""
+ },
+ {
+  "id": "0x1411FD4",
+  "clase": "tabla",
+  "en": "SE-MUGSHOT",
+  "es": ""
+ },
+ {
+  "id": "0x1411FDF",
+  "clase": "tabla",
+  "en": "SE-APPLAUSE",
+  "es": ""
+ },
+ {
+  "id": "0x1411FEB",
+  "clase": "tabla",
+  "en": "SE-VEND",
+  "es": ""
+ },
+ {
+  "id": "0x1411FF3",
+  "clase": "tabla",
+  "en": "SE-ORB",
+  "es": ""
+ },
+ {
+  "id": "0x1411FFA",
+  "clase": "tabla",
+  "en": "SE-DEX-SCROLL",
+  "es": ""
+ },
+ {
+  "id": "0x1412008",
+  "clase": "tabla",
+  "en": "SE-DEX-PAGE",
+  "es": ""
+ },
+ {
+  "id": "0x1412014",
+  "clase": "tabla",
+  "en": "SE-POKENAV-ON",
+  "es": ""
+ },
+ {
+  "id": "0x1412022",
+  "clase": "tabla",
+  "en": "SE-POKENAV-OFF",
+  "es": ""
+ },
+ {
+  "id": "0x1412031",
+  "clase": "tabla",
+  "en": "SE-DEX-SEARCH",
+  "es": ""
+ },
+ {
+  "id": "0x141203F",
+  "clase": "tabla",
+  "en": "SE-EGG-HATCH",
+  "es": ""
+ },
+ {
+  "id": "0x141204C",
+  "clase": "tabla",
+  "en": "SE-BALL-TRAY-ENTER",
+  "es": ""
+ },
+ {
+  "id": "0x141205F",
+  "clase": "tabla",
+  "en": "SE-BALL-TRAY-BALL",
+  "es": ""
+ },
+ {
+  "id": "0x1412071",
+  "clase": "tabla",
+  "en": "SE-BALL-TRAY-EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x1412083",
+  "clase": "tabla",
+  "en": "SE-GLASS-FLUTE",
+  "es": ""
+ },
+ {
+  "id": "0x1412092",
+  "clase": "tabla",
+  "en": "SE-M-THUNDERBOLT",
+  "es": ""
+ },
+ {
+  "id": "0x14120A3",
+  "clase": "tabla",
+  "en": "SE-M-THUNDERBOLT2",
+  "es": ""
+ },
+ {
+  "id": "0x14120B5",
+  "clase": "tabla",
+  "en": "SE-M-HARDEN",
+  "es": ""
+ },
+ {
+  "id": "0x14120C1",
+  "clase": "tabla",
+  "en": "SE-M-NIGHTMARE",
+  "es": ""
+ },
+ {
+  "id": "0x14120D0",
+  "clase": "tabla",
+  "en": "SE-M-VITAL-THROW",
+  "es": ""
+ },
+ {
+  "id": "0x14120E1",
+  "clase": "tabla",
+  "en": "SE-M-VITAL-THROW2",
+  "es": ""
+ },
+ {
+  "id": "0x14120F3",
+  "clase": "tabla",
+  "en": "SE-M-BUBBLE",
+  "es": ""
+ },
+ {
+  "id": "0x14120FF",
+  "clase": "tabla",
+  "en": "SE-M-BUBBLE2",
+  "es": ""
+ },
+ {
+  "id": "0x141210C",
+  "clase": "tabla",
+  "en": "SE-M-BUBBLE3",
+  "es": ""
+ },
+ {
+  "id": "0x1412119",
+  "clase": "tabla",
+  "en": "SE-M-RAIN-DANCE",
+  "es": ""
+ },
+ {
+  "id": "0x1412129",
+  "clase": "tabla",
+  "en": "SE-M-CUT",
+  "es": ""
+ },
+ {
+  "id": "0x1412132",
+  "clase": "tabla",
+  "en": "SE-M-STRING-SHOT",
+  "es": ""
+ },
+ {
+  "id": "0x1412143",
+  "clase": "tabla",
+  "en": "SE-M-STRING-SHOT2",
+  "es": ""
+ },
+ {
+  "id": "0x1412155",
+  "clase": "tabla",
+  "en": "SE-M-ROCK-THROW",
+  "es": ""
+ },
+ {
+  "id": "0x1412165",
+  "clase": "tabla",
+  "en": "SE-M-GUST",
+  "es": ""
+ },
+ {
+  "id": "0x141216F",
+  "clase": "tabla",
+  "en": "SE-M-GUST2",
+  "es": ""
+ },
+ {
+  "id": "0x141217A",
+  "clase": "tabla",
+  "en": "SE-M-DOUBLE-SLAP",
+  "es": ""
+ },
+ {
+  "id": "0x141218B",
+  "clase": "tabla",
+  "en": "SE-M-DOUBLE-TEAM",
+  "es": ""
+ },
+ {
+  "id": "0x141219C",
+  "clase": "tabla",
+  "en": "SE-M-RAZOR-WIND",
+  "es": ""
+ },
+ {
+  "id": "0x14121AC",
+  "clase": "tabla",
+  "en": "SE-M-ICY-WIND",
+  "es": ""
+ },
+ {
+  "id": "0x14121BA",
+  "clase": "tabla",
+  "en": "SE-M-THUNDER-WAVE",
+  "es": ""
+ },
+ {
+  "id": "0x14121CC",
+  "clase": "tabla",
+  "en": "SE-M-COMET-PUNCH",
+  "es": ""
+ },
+ {
+  "id": "0x14121DD",
+  "clase": "tabla",
+  "en": "SE-M-MEGA-KICK",
+  "es": ""
+ },
+ {
+  "id": "0x14121EC",
+  "clase": "tabla",
+  "en": "SE-M-MEGA-KICK2",
+  "es": ""
+ },
+ {
+  "id": "0x14121FC",
+  "clase": "tabla",
+  "en": "SE-M-CRABHAMMER",
+  "es": ""
+ },
+ {
+  "id": "0x141220C",
+  "clase": "tabla",
+  "en": "SE-M-JUMP-KICK",
+  "es": ""
+ },
+ {
+  "id": "0x141221B",
+  "clase": "tabla",
+  "en": "SE-M-FLAME-WHEEL",
+  "es": ""
+ },
+ {
+  "id": "0x141222C",
+  "clase": "tabla",
+  "en": "SE-M-FLAME-WHEEL2",
+  "es": ""
+ },
+ {
+  "id": "0x141223E",
+  "clase": "tabla",
+  "en": "SE-M-FLAMETHROWER",
+  "es": ""
+ },
+ {
+  "id": "0x1412250",
+  "clase": "tabla",
+  "en": "SE-M-FIRE-PUNCH",
+  "es": ""
+ },
+ {
+  "id": "0x1412260",
+  "clase": "tabla",
+  "en": "SE-M-TOXIC",
+  "es": ""
+ },
+ {
+  "id": "0x141226B",
+  "clase": "tabla",
+  "en": "SE-M-SACRED-FIRE",
+  "es": ""
+ },
+ {
+  "id": "0x141227C",
+  "clase": "tabla",
+  "en": "SE-M-SACRED-FIRE2",
+  "es": ""
+ },
+ {
+  "id": "0x141228E",
+  "clase": "tabla",
+  "en": "SE-M-EMBER",
+  "es": ""
+ },
+ {
+  "id": "0x1412299",
+  "clase": "tabla",
+  "en": "SE-M-TAKE-DOWN",
+  "es": ""
+ },
+ {
+  "id": "0x14122A8",
+  "clase": "tabla",
+  "en": "SE-M-BLIZZARD",
+  "es": ""
+ },
+ {
+  "id": "0x14122B6",
+  "clase": "tabla",
+  "en": "SE-M-BLIZZARD2",
+  "es": ""
+ },
+ {
+  "id": "0x14122C5",
+  "clase": "tabla",
+  "en": "SE-M-SCRATCH",
+  "es": ""
+ },
+ {
+  "id": "0x14122D2",
+  "clase": "tabla",
+  "en": "SE-M-VICEGRIP",
+  "es": ""
+ },
+ {
+  "id": "0x14122E0",
+  "clase": "tabla",
+  "en": "SE-M-WING-ATTACK",
+  "es": ""
+ },
+ {
+  "id": "0x14122F1",
+  "clase": "tabla",
+  "en": "SE-M-FLY",
+  "es": ""
+ },
+ {
+  "id": "0x14122FA",
+  "clase": "tabla",
+  "en": "SE-M-SAND-ATTACK",
+  "es": ""
+ },
+ {
+  "id": "0x141230B",
+  "clase": "tabla",
+  "en": "SE-M-RAZOR-WIND2",
+  "es": ""
+ },
+ {
+  "id": "0x141231C",
+  "clase": "tabla",
+  "en": "SE-M-BITE",
+  "es": ""
+ },
+ {
+  "id": "0x1412326",
+  "clase": "tabla",
+  "en": "SE-M-HEADBUTT",
+  "es": ""
+ },
+ {
+  "id": "0x1412334",
+  "clase": "tabla",
+  "en": "SE-M-SURF",
+  "es": ""
+ },
+ {
+  "id": "0x141233E",
+  "clase": "tabla",
+  "en": "SE-M-HYDRO-PUMP",
+  "es": ""
+ },
+ {
+  "id": "0x141234E",
+  "clase": "tabla",
+  "en": "SE-M-WHIRLPOOL",
+  "es": ""
+ },
+ {
+  "id": "0x141235D",
+  "clase": "tabla",
+  "en": "SE-M-HORN-ATTACK",
+  "es": ""
+ },
+ {
+  "id": "0x141236E",
+  "clase": "tabla",
+  "en": "SE-M-TAIL-WHIP",
+  "es": ""
+ },
+ {
+  "id": "0x141237D",
+  "clase": "tabla",
+  "en": "SE-M-MIST",
+  "es": ""
+ },
+ {
+  "id": "0x1412387",
+  "clase": "tabla",
+  "en": "SE-M-POISON-POWDER",
+  "es": ""
+ },
+ {
+  "id": "0x141239A",
+  "clase": "tabla",
+  "en": "SE-M-BIND",
+  "es": ""
+ },
+ {
+  "id": "0x14123A4",
+  "clase": "tabla",
+  "en": "SE-M-DRAGON-RAGE",
+  "es": ""
+ },
+ {
+  "id": "0x14123B5",
+  "clase": "tabla",
+  "en": "SE-M-SING",
+  "es": ""
+ },
+ {
+  "id": "0x14123BF",
+  "clase": "tabla",
+  "en": "SE-M-PERISH-SONG",
+  "es": ""
+ },
+ {
+  "id": "0x14123D0",
+  "clase": "tabla",
+  "en": "SE-M-PAY-DAY",
+  "es": ""
+ },
+ {
+  "id": "0x14123DD",
+  "clase": "tabla",
+  "en": "SE-M-DIG",
+  "es": ""
+ },
+ {
+  "id": "0x14123E6",
+  "clase": "tabla",
+  "en": "SE-M-DIZZY-PUNCH",
+  "es": ""
+ },
+ {
+  "id": "0x14123F7",
+  "clase": "tabla",
+  "en": "SE-M-SELF-DESTRUCT",
+  "es": ""
+ },
+ {
+  "id": "0x141240A",
+  "clase": "tabla",
+  "en": "SE-M-EXPLOSION",
+  "es": ""
+ },
+ {
+  "id": "0x1412419",
+  "clase": "tabla",
+  "en": "SE-M-ABSORB-2",
+  "es": ""
+ },
+ {
+  "id": "0x1412427",
+  "clase": "tabla",
+  "en": "SE-M-ABSORB",
+  "es": ""
+ },
+ {
+  "id": "0x1412433",
+  "clase": "tabla",
+  "en": "SE-M-SCREECH",
+  "es": ""
+ },
+ {
+  "id": "0x1412440",
+  "clase": "tabla",
+  "en": "SE-M-BUBBLE-BEAM",
+  "es": ""
+ },
+ {
+  "id": "0x1412451",
+  "clase": "tabla",
+  "en": "SE-M-BUBBLE-BEAM2",
+  "es": ""
+ },
+ {
+  "id": "0x1412463",
+  "clase": "tabla",
+  "en": "SE-M-SUPERSONIC",
+  "es": ""
+ },
+ {
+  "id": "0x1412473",
+  "clase": "tabla",
+  "en": "SE-M-BELLY-DRUM",
+  "es": ""
+ },
+ {
+  "id": "0x1412483",
+  "clase": "tabla",
+  "en": "SE-M-METRONOME",
+  "es": ""
+ },
+ {
+  "id": "0x1412492",
+  "clase": "tabla",
+  "en": "SE-M-BONEMERANG",
+  "es": ""
+ },
+ {
+  "id": "0x14124A2",
+  "clase": "tabla",
+  "en": "SE-M-LICK",
+  "es": ""
+ },
+ {
+  "id": "0x14124AC",
+  "clase": "tabla",
+  "en": "SE-M-PSYBEAM",
+  "es": ""
+ },
+ {
+  "id": "0x14124B9",
+  "clase": "tabla",
+  "en": "SE-M-FAINT-ATTACK",
+  "es": ""
+ },
+ {
+  "id": "0x14124CB",
+  "clase": "tabla",
+  "en": "SE-M-SWORDS-DANCE",
+  "es": ""
+ },
+ {
+  "id": "0x14124DD",
+  "clase": "tabla",
+  "en": "SE-M-LEER",
+  "es": ""
+ },
+ {
+  "id": "0x14124E7",
+  "clase": "tabla",
+  "en": "SE-M-SWAGGER",
+  "es": ""
+ },
+ {
+  "id": "0x14124F4",
+  "clase": "tabla",
+  "en": "SE-M-SWAGGER2",
+  "es": ""
+ },
+ {
+  "id": "0x1412502",
+  "clase": "tabla",
+  "en": "SE-M-HEAL-BELL",
+  "es": ""
+ },
+ {
+  "id": "0x1412511",
+  "clase": "tabla",
+  "en": "SE-M-CONFUSE-RAY",
+  "es": ""
+ },
+ {
+  "id": "0x1412522",
+  "clase": "tabla",
+  "en": "SE-M-SNORE",
+  "es": ""
+ },
+ {
+  "id": "0x141252D",
+  "clase": "tabla",
+  "en": "SE-M-BRICK-BREAK",
+  "es": ""
+ },
+ {
+  "id": "0x141253E",
+  "clase": "tabla",
+  "en": "SE-M-GIGA-DRAIN",
+  "es": ""
+ },
+ {
+  "id": "0x141254E",
+  "clase": "tabla",
+  "en": "SE-M-PSYBEAM2",
+  "es": ""
+ },
+ {
+  "id": "0x141255C",
+  "clase": "tabla",
+  "en": "SE-M-SOLAR-BEAM",
+  "es": ""
+ },
+ {
+  "id": "0x141256C",
+  "clase": "tabla",
+  "en": "SE-M-PETAL-DANCE",
+  "es": ""
+ },
+ {
+  "id": "0x141257D",
+  "clase": "tabla",
+  "en": "SE-M-TELEPORT",
+  "es": ""
+ },
+ {
+  "id": "0x141258B",
+  "clase": "tabla",
+  "en": "SE-M-MINIMIZE",
+  "es": ""
+ },
+ {
+  "id": "0x1412599",
+  "clase": "tabla",
+  "en": "SE-M-SKETCH",
+  "es": ""
+ },
+ {
+  "id": "0x14125A5",
+  "clase": "tabla",
+  "en": "SE-M-SWIFT",
+  "es": ""
+ },
+ {
+  "id": "0x14125B0",
+  "clase": "tabla",
+  "en": "SE-M-REFLECT",
+  "es": ""
+ },
+ {
+  "id": "0x14125BD",
+  "clase": "tabla",
+  "en": "SE-M-BARRIER",
+  "es": ""
+ },
+ {
+  "id": "0x14125CA",
+  "clase": "tabla",
+  "en": "SE-M-DETECT",
+  "es": ""
+ },
+ {
+  "id": "0x14125D6",
+  "clase": "tabla",
+  "en": "SE-M-LOCK-ON",
+  "es": ""
+ },
+ {
+  "id": "0x14125E3",
+  "clase": "tabla",
+  "en": "SE-M-MOONLIGHT",
+  "es": ""
+ },
+ {
+  "id": "0x14125F2",
+  "clase": "tabla",
+  "en": "SE-M-CHARM",
+  "es": ""
+ },
+ {
+  "id": "0x14125FD",
+  "clase": "tabla",
+  "en": "SE-M-CHARGE",
+  "es": ""
+ },
+ {
+  "id": "0x1412609",
+  "clase": "tabla",
+  "en": "SE-M-STRENGTH",
+  "es": ""
+ },
+ {
+  "id": "0x1412617",
+  "clase": "tabla",
+  "en": "SE-M-HYPER-BEAM",
+  "es": ""
+ },
+ {
+  "id": "0x1412627",
+  "clase": "tabla",
+  "en": "SE-M-WATERFALL",
+  "es": ""
+ },
+ {
+  "id": "0x1412636",
+  "clase": "tabla",
+  "en": "SE-M-REVERSAL",
+  "es": ""
+ },
+ {
+  "id": "0x1412644",
+  "clase": "tabla",
+  "en": "SE-M-ACID-ARMOR",
+  "es": ""
+ },
+ {
+  "id": "0x1412654",
+  "clase": "tabla",
+  "en": "SE-M-SANDSTORM",
+  "es": ""
+ },
+ {
+  "id": "0x1412663",
+  "clase": "tabla",
+  "en": "SE-M-TRI-ATTACK",
+  "es": ""
+ },
+ {
+  "id": "0x1412673",
+  "clase": "tabla",
+  "en": "SE-M-TRI-ATTACK2",
+  "es": ""
+ },
+ {
+  "id": "0x1412684",
+  "clase": "tabla",
+  "en": "SE-M-ENCORE",
+  "es": ""
+ },
+ {
+  "id": "0x1412690",
+  "clase": "tabla",
+  "en": "SE-M-ENCORE2",
+  "es": ""
+ },
+ {
+  "id": "0x141269D",
+  "clase": "tabla",
+  "en": "SE-M-BATON-PASS",
+  "es": ""
+ },
+ {
+  "id": "0x14126AD",
+  "clase": "tabla",
+  "en": "SE-M-MILK-DRINK",
+  "es": ""
+ },
+ {
+  "id": "0x14126BD",
+  "clase": "tabla",
+  "en": "SE-M-ATTRACT",
+  "es": ""
+ },
+ {
+  "id": "0x14126CA",
+  "clase": "tabla",
+  "en": "SE-M-ATTRACT2",
+  "es": ""
+ },
+ {
+  "id": "0x14126D8",
+  "clase": "tabla",
+  "en": "SE-M-MORNING-SUN",
+  "es": ""
+ },
+ {
+  "id": "0x14126E9",
+  "clase": "tabla",
+  "en": "SE-M-FLATTER",
+  "es": ""
+ },
+ {
+  "id": "0x14126F6",
+  "clase": "tabla",
+  "en": "SE-M-SAND-TOMB",
+  "es": ""
+ },
+ {
+  "id": "0x1412705",
+  "clase": "tabla",
+  "en": "SE-M-GRASSWHISTLE",
+  "es": ""
+ },
+ {
+  "id": "0x1412717",
+  "clase": "tabla",
+  "en": "SE-M-SPIT-UP",
+  "es": ""
+ },
+ {
+  "id": "0x1412724",
+  "clase": "tabla",
+  "en": "SE-M-DIVE",
+  "es": ""
+ },
+ {
+  "id": "0x141272E",
+  "clase": "tabla",
+  "en": "SE-M-EARTHQUAKE",
+  "es": ""
+ },
+ {
+  "id": "0x141273E",
+  "clase": "tabla",
+  "en": "SE-M-TWISTER",
+  "es": ""
+ },
+ {
+  "id": "0x141274B",
+  "clase": "tabla",
+  "en": "SE-M-SWEET-SCENT",
+  "es": ""
+ },
+ {
+  "id": "0x141275C",
+  "clase": "tabla",
+  "en": "SE-M-YAWN",
+  "es": ""
+ },
+ {
+  "id": "0x1412766",
+  "clase": "tabla",
+  "en": "SE-M-SKY-UPPERCUT",
+  "es": ""
+ },
+ {
+  "id": "0x1412778",
+  "clase": "tabla",
+  "en": "SE-M-STAT-INCREASE",
+  "es": ""
+ },
+ {
+  "id": "0x141278B",
+  "clase": "tabla",
+  "en": "SE-M-HEAT-WAVE",
+  "es": ""
+ },
+ {
+  "id": "0x141279A",
+  "clase": "tabla",
+  "en": "SE-M-UPROAR",
+  "es": ""
+ },
+ {
+  "id": "0x14127A6",
+  "clase": "tabla",
+  "en": "SE-M-HAIL",
+  "es": ""
+ },
+ {
+  "id": "0x14127B0",
+  "clase": "tabla",
+  "en": "SE-M-COSMIC-POWER",
+  "es": ""
+ }
+]

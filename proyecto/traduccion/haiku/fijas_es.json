@@ -1,0 +1,2243 @@
+[
+ {
+  "tabla": "movimiento",
+  "i": 136,
+  "en": "High Jump Kick",
+  "oficial_completo": "Patada Salto Alta",
+  "max_letras": 16,
+  "nota": "",
+  "es": "Pat. S. Alta"
+ },
+ {
+  "tabla": "movimiento",
+  "i": 201,
+  "en": "Sandstorm",
+  "oficial_completo": "Tormenta de Arena",
+  "max_letras": 16,
+  "nota": "",
+  "es": "Torm. Arena"
+ },
+ {
+  "tabla": "movimiento",
+  "i": 245,
+  "en": "Extreme Speed",
+  "oficial_completo": "Velocidad Extrema",
+  "max_letras": 16,
+  "nota": "",
+  "es": "Vel. Extrema"
+ },
+ {
+  "tabla": "movimiento",
+  "i": 344,
+  "en": "Volt Tackle",
+  "oficial_completo": "Placaje Eléctrico",
+  "max_letras": 16,
+  "nota": "",
+  "es": "Placaje Eléc"
+ },
+ {
+  "tabla": "movimiento",
+  "i": 591,
+  "en": "Diamond Storm",
+  "oficial_completo": "Tormenta de Diamantes",
+  "max_letras": 16,
+  "nota": "",
+  "es": "Torm. de Diam."
+ },
+ {
+  "tabla": "movimiento",
+  "i": 829,
+  "en": "Hammer Throw",
+  "oficial_completo": "",
+  "max_letras": 16,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Lanz. martillo"
+ },
+ {
+  "tabla": "movimiento",
+  "i": 830,
+  "en": "Boomerang",
+  "oficial_completo": "",
+  "max_letras": 16,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Bumerán"
+ },
+ {
+  "tabla": "movimiento",
+  "i": 831,
+  "en": "Fire Ball",
+  "oficial_completo": "",
+  "max_letras": 16,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Bola de fuego"
+ },
+ {
+  "tabla": "movimiento",
+  "i": 832,
+  "en": "Ice Toss",
+  "oficial_completo": "",
+  "max_letras": 16,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Lanz. hielo"
+ },
+ {
+  "tabla": "movimiento",
+  "i": 840,
+  "en": "Breakneck Blitz",
+  "oficial_completo": "Carrera Arrolladora",
+  "max_letras": 16,
+  "nota": "",
+  "es": "Carr. Arrollad."
+ },
+ {
+  "tabla": "movimiento",
+  "i": 841,
+  "en": "ll Out Pummeling",
+  "oficial_completo": "Ráfaga Demoledora",
+  "max_letras": 16,
+  "nota": "",
+  "es": "Ráf. Demoledora"
+ },
+ {
+  "tabla": "habilidad",
+  "i": 9,
+  "en": "Static",
+  "oficial_completo": "Electricidad Estática",
+  "max_letras": 16,
+  "nota": "",
+  "es": "Elec. Estát."
+ },
+ {
+  "tabla": "habilidad",
+  "i": 10,
+  "en": "Volt Absorb",
+  "oficial_completo": "Absorbe Electricidad",
+  "max_letras": 16,
+  "nota": "",
+  "es": "Absor. Elec."
+ },
+ {
+  "tabla": "habilidad",
+  "i": 211,
+  "en": "Chaos Emeralds",
+  "oficial_completo": "",
+  "max_letras": 16,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Esmer. del Caos"
+ },
+ {
+  "tabla": "objeto",
+  "i": 1,
+  "en": "Plumber Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra fontan."
+ },
+ {
+  "tabla": "objeto",
+  "i": 2,
+  "en": "Baseball Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra béisbol"
+ },
+ {
+  "tabla": "objeto",
+  "i": 3,
+  "en": "Helmet Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra casco"
+ },
+ {
+  "tabla": "objeto",
+  "i": 4,
+  "en": "Crown Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra corona"
+ },
+ {
+  "tabla": "objeto",
+  "i": 5,
+  "en": "Employee Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra empl."
+ },
+ {
+  "tabla": "objeto",
+  "i": 6,
+  "en": "Chef Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra chef"
+ },
+ {
+  "tabla": "objeto",
+  "i": 7,
+  "en": "Pirate Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra pirata"
+ },
+ {
+  "tabla": "objeto",
+  "i": 8,
+  "en": "Party Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra fiesta"
+ },
+ {
+  "tabla": "objeto",
+  "i": 9,
+  "en": "Scuba Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra buceo"
+ },
+ {
+  "tabla": "objeto",
+  "i": 10,
+  "en": "Fedora Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra fedora"
+ },
+ {
+  "tabla": "objeto",
+  "i": 11,
+  "en": "Sombrero Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra sombr."
+ },
+ {
+  "tabla": "objeto",
+  "i": 12,
+  "en": "Football Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra fútbol"
+ },
+ {
+  "tabla": "objeto",
+  "i": 13,
+  "en": "Cowboy Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra vaquero"
+ },
+ {
+  "tabla": "objeto",
+  "i": 14,
+  "en": "Top Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra copa"
+ },
+ {
+  "tabla": "objeto",
+  "i": 23,
+  "en": "Explorer Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra explor."
+ },
+ {
+  "tabla": "objeto",
+  "i": 27,
+  "en": "Legacy Cap",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gorra legado"
+ },
+ {
+  "tabla": "objeto",
+  "i": 29,
+  "en": "Super Shroom",
+  "oficial_completo": "Superchampiñón",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Superchamp."
+ },
+ {
+  "tabla": "objeto",
+  "i": 30,
+  "en": "Ultra Shroom",
+  "oficial_completo": "Ultrachampiñón",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Ultrachamp."
+ },
+ {
+  "tabla": "objeto",
+  "i": 31,
+  "en": "Max Mushroom",
+  "oficial_completo": "Champiñón milagroso",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Champ. milag."
+ },
+ {
+  "tabla": "objeto",
+  "i": 32,
+  "en": "Golden Shroom",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Champ. dorado"
+ },
+ {
+  "tabla": "objeto",
+  "i": 33,
+  "en": "1-Up Mushroom",
+  "oficial_completo": "Champiñón vida extra",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Champ. v. ex."
+ },
+ {
+  "tabla": "objeto",
+  "i": 34,
+  "en": "1-Up DX",
+  "oficial_completo": "Champiñón cura",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Champ. cura"
+ },
+ {
+  "tabla": "objeto",
+  "i": 38,
+  "en": "Max Nut",
+  "oficial_completo": "Fruto milagroso",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Fruto milag."
+ },
+ {
+  "tabla": "objeto",
+  "i": 44,
+  "en": "Paralyze Heal",
+  "oficial_completo": "Antiparalizador",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Antiparaliz."
+ },
+ {
+  "tabla": "objeto",
+  "i": 52,
+  "en": "Max Syrup",
+  "oficial_completo": "Jarabe milagroso",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Jarabe milag."
+ },
+ {
+  "tabla": "objeto",
+  "i": 58,
+  "en": "RageCandyBar",
+  "oficial_completo": "Caramelo furia",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Caram. furia"
+ },
+ {
+  "tabla": "objeto",
+  "i": 59,
+  "en": "Yoshi Cookie",
+  "oficial_completo": "La Galleta de Yoshi",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Galleta Yoshi"
+ },
+ {
+  "tabla": "objeto",
+  "i": 62,
+  "en": "LumioseGlete",
+  "oficial_completo": "Crêpe Luminalia",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Crêpe Lumin."
+ },
+ {
+  "tabla": "objeto",
+  "i": 63,
+  "en": "ShalourSable",
+  "oficial_completo": "Galleta Yantra",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Gall. Yantra"
+ },
+ {
+  "tabla": "objeto",
+  "i": 65,
+  "en": "HP Bean",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Judía PS"
+ },
+ {
+  "tabla": "objeto",
+  "i": 66,
+  "en": "Atk. Bean",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Judía Atq."
+ },
+ {
+  "tabla": "objeto",
+  "i": 67,
+  "en": "Def. Bean",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Judía Def."
+ },
+ {
+  "tabla": "objeto",
+  "i": 68,
+  "en": "SpA. Bean",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Judía AtqEsp"
+ },
+ {
+  "tabla": "objeto",
+  "i": 69,
+  "en": "SpD. Bean",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Judía DefEsp"
+ },
+ {
+  "tabla": "objeto",
+  "i": 70,
+  "en": "Speed Bean",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Judía Vel."
+ },
+ {
+  "tabla": "objeto",
+  "i": 71,
+  "en": "Bros. Bean",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Judía Bros."
+ },
+ {
+  "tabla": "objeto",
+  "i": 72,
+  "en": "Max Bean",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Judía máxima"
+ },
+ {
+  "tabla": "objeto",
+  "i": 76,
+  "en": "GeniusFeather",
+  "oficial_completo": "Pluma intelecto",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Pluma intel."
+ },
+ {
+  "tabla": "objeto",
+  "i": 79,
+  "en": "AbilityCapsle",
+  "oficial_completo": "Cápsula habilidad",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Cáps. habil."
+ },
+ {
+  "tabla": "objeto",
+  "i": 80,
+  "en": "AbilityPatch",
+  "oficial_completo": "Parche habilidad",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Parche habil."
+ },
+ {
+  "tabla": "objeto",
+  "i": 103,
+  "en": "Exp.Candy XS",
+  "oficial_completo": "Caramelo experiencia XS",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Caram. Exp XS"
+ },
+ {
+  "tabla": "objeto",
+  "i": 104,
+  "en": "Exp.Candy S",
+  "oficial_completo": "Caramelo experiencia S",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Caram. Exp. S"
+ },
+ {
+  "tabla": "objeto",
+  "i": 105,
+  "en": "Exp.Candy M",
+  "oficial_completo": "Caramelo experiencia M",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Caram. Exp. M"
+ },
+ {
+  "tabla": "objeto",
+  "i": 106,
+  "en": "Exp.Candy L",
+  "oficial_completo": "Caramelo experiencia L",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Caram. Exp. L"
+ },
+ {
+  "tabla": "objeto",
+  "i": 107,
+  "en": "Exp.Candy XL",
+  "oficial_completo": "Caramelo experiencia XL",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Caram. Exp XL"
+ },
+ {
+  "tabla": "objeto",
+  "i": 108,
+  "en": "DynamaxCandy",
+  "oficial_completo": "Caramelo Dinamax",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Caram. Dinam."
+ },
+ {
+  "tabla": "objeto",
+  "i": 119,
+  "en": "Max Lure",
+  "oficial_completo": "Colonia máxima",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Colonia máx."
+ },
+ {
+  "tabla": "objeto",
+  "i": 123,
+  "en": "X Sp. Atk",
+  "oficial_completo": "Ataque Especial X",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Atq. Esp. X"
+ },
+ {
+  "tabla": "objeto",
+  "i": 124,
+  "en": "X Sp. Def",
+  "oficial_completo": "Defensa Especial X",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Def. Esp. X"
+ },
+ {
+  "tabla": "objeto",
+  "i": 133,
+  "en": "Bottle Cap",
+  "oficial_completo": "Chapa Plateada",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Chapa Plat."
+ },
+ {
+  "tabla": "objeto",
+  "i": 136,
+  "en": "Big Nugget",
+  "oficial_completo": "Maxipepita de oro",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Maxipep. oro"
+ },
+ {
+  "tabla": "objeto",
+  "i": 142,
+  "en": "Pearl String",
+  "oficial_completo": "Sarta de perlas",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Sarta perlas"
+ },
+ {
+  "tabla": "objeto",
+  "i": 145,
+  "en": "Comet Shard",
+  "oficial_completo": "Fragmento de cometa",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Fragm. cometa"
+ },
+ {
+  "tabla": "objeto",
+  "i": 155,
+  "en": "Odd Keystone",
+  "oficial_completo": "Piedra Espíritu",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Piedra Espír."
+ },
+ {
+  "tabla": "objeto",
+  "i": 160,
+  "en": "Relic Vase",
+  "oficial_completo": "Ánfora antigua",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Ánfora antig."
+ },
+ {
+  "tabla": "objeto",
+  "i": 161,
+  "en": "Relic Band",
+  "oficial_completo": "Brazal antiguo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Brazal antig."
+ },
+ {
+  "tabla": "objeto",
+  "i": 162,
+  "en": "Relic Statue",
+  "oficial_completo": "Efigie antigua",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Efigie antig."
+ },
+ {
+  "tabla": "objeto",
+  "i": 163,
+  "en": "Relic Crown",
+  "oficial_completo": "Corona antigua",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Corona antig."
+ },
+ {
+  "tabla": "objeto",
+  "i": 164,
+  "en": "StrngeSouvnr",
+  "oficial_completo": "Estatuilla rara",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Estat. rara"
+ },
+ {
+  "tabla": "objeto",
+  "i": 174,
+  "en": "Jaw Fossil",
+  "oficial_completo": "Fósil mandíbula",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Fósil mandíb."
+ },
+ {
+  "tabla": "objeto",
+  "i": 185,
+  "en": "SurprseMulch",
+  "oficial_completo": "Abono sorpresa",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Abono sorpr."
+ },
+ {
+  "tabla": "objeto",
+  "i": 186,
+  "en": "Boost Mulch",
+  "oficial_completo": "Abono fructífero",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Abono fruct."
+ },
+ {
+  "tabla": "objeto",
+  "i": 187,
+  "en": "Amaze Mulch",
+  "oficial_completo": "Abono insólito",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Abono insól."
+ },
+ {
+  "tabla": "objeto",
+  "i": 190,
+  "en": "YellwApricorn",
+  "oficial_completo": "Bonguri amarillo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Bonguri amar."
+ },
+ {
+  "tabla": "objeto",
+  "i": 193,
+  "en": "WhiteApricorn",
+  "oficial_completo": "Bonguri blanco",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Bonguri blan."
+ },
+ {
+  "tabla": "objeto",
+  "i": 196,
+  "en": "GalaricaTwig",
+  "oficial_completo": "Rama de galanuez",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Rama galanuez"
+ },
+ {
+  "tabla": "objeto",
+  "i": 211,
+  "en": "Red Shell",
+  "oficial_completo": "Caparazón rojo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Capar. rojo"
+ },
+ {
+  "tabla": "objeto",
+  "i": 212,
+  "en": "Blue Shell",
+  "oficial_completo": "Caparazón azul",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Capar. azul"
+ },
+ {
+  "tabla": "objeto",
+  "i": 213,
+  "en": "Yellow Shell",
+  "oficial_completo": "Caparazón amarillo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Capar. amar."
+ },
+ {
+  "tabla": "objeto",
+  "i": 214,
+  "en": "Green Shell",
+  "oficial_completo": "Caparazón verde",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Capar. verde"
+ },
+ {
+  "tabla": "objeto",
+  "i": 223,
+  "en": "Cracked Pot",
+  "oficial_completo": "Tetera agrietada",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Tetera agri."
+ },
+ {
+  "tabla": "objeto",
+  "i": 225,
+  "en": "GalaricaCuff",
+  "oficial_completo": "Brazal galanuez",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Brazal galan."
+ },
+ {
+  "tabla": "objeto",
+  "i": 226,
+  "en": "GalrcaWreath",
+  "oficial_completo": "Corona galanuez",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Corona galan."
+ },
+ {
+  "tabla": "objeto",
+  "i": 236,
+  "en": "Sachet",
+  "oficial_completo": "Saquito fragante",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Saq. fragante"
+ },
+ {
+  "tabla": "objeto",
+  "i": 239,
+  "en": "Love Sweet",
+  "oficial_completo": "Confite corazón",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Conf. corazón"
+ },
+ {
+  "tabla": "objeto",
+  "i": 241,
+  "en": "Clover Sweet",
+  "oficial_completo": "Confite trébol",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Conf. trébol"
+ },
+ {
+  "tabla": "objeto",
+  "i": 243,
+  "en": "Star Sweet",
+  "oficial_completo": "Confite estrella",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Conf. estrel."
+ },
+ {
+  "tabla": "objeto",
+  "i": 247,
+  "en": "Yellow Nectar",
+  "oficial_completo": "Néctar amarillo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Néctar amar."
+ },
+ {
+  "tabla": "objeto",
+  "i": 249,
+  "en": "Purple Nectar",
+  "oficial_completo": "Néctar violeta",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Néctar viol."
+ },
+ {
+  "tabla": "objeto",
+  "i": 273,
+  "en": "ElectrcMemory",
+  "oficial_completo": "Disco eléctrico",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Disco eléc."
+ },
+ {
+  "tabla": "objeto",
+  "i": 280,
+  "en": "PsychicMemory",
+  "oficial_completo": "Disco psíquico",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Disco psíq."
+ },
+ {
+  "tabla": "objeto",
+  "i": 283,
+  "en": "Ghost Memory",
+  "oficial_completo": "Disco fantasma",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Disco fant."
+ },
+ {
+  "tabla": "objeto",
+  "i": 285,
+  "en": "Dark Memory",
+  "oficial_completo": "Disco Siniestro",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Disco sinie."
+ },
+ {
+  "tabla": "objeto",
+  "i": 288,
+  "en": "RustedSword",
+  "oficial_completo": "Espada oxidada",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Espada oxid."
+ },
+ {
+  "tabla": "objeto",
+  "i": 289,
+  "en": "RustedShield",
+  "oficial_completo": "Escudo oxidado",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Escudo oxid."
+ },
+ {
+  "tabla": "objeto",
+  "i": 293,
+  "en": "CharizarditeX",
+  "oficial_completo": "Charizardita X",
+  "max_letras": 13,
+  "nota": "",
+  "es": "CharizarditaX"
+ },
+ {
+  "tabla": "objeto",
+  "i": 294,
+  "en": "CharizarditeY",
+  "oficial_completo": "Charizardita Y",
+  "max_letras": 13,
+  "nota": "",
+  "es": "CharizarditaY"
+ },
+ {
+  "tabla": "objeto",
+  "i": 342,
+  "en": "Electric Gem",
+  "oficial_completo": "Gema eléctrico",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Gema eléc."
+ },
+ {
+  "tabla": "objeto",
+  "i": 354,
+  "en": "Dark Gem",
+  "oficial_completo": "Gema siniestro",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Gema sinie."
+ },
+ {
+  "tabla": "objeto",
+  "i": 370,
+  "en": "Ghostium Z",
+  "oficial_completo": "Espectrostal Z",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Espectr. Z"
+ },
+ {
+  "tabla": "objeto",
+  "i": 386,
+  "en": "Solganium Z",
+  "oficial_completo": "Solgaleostal Z",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Solgaleo. Z"
+ },
+ {
+  "tabla": "objeto",
+  "i": 390,
+  "en": "Pikashunium Z",
+  "oficial_completo": "Ash-Pikastal Z",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Ash-Pikas. Z"
+ },
+ {
+  "tabla": "objeto",
+  "i": 391,
+  "en": "U-Necrozium Z",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "U-Necrozio Z"
+ },
+ {
+  "tabla": "objeto",
+  "i": 408,
+  "en": "Full Incense",
+  "oficial_completo": "Incienso Lento",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Incien. Lento"
+ },
+ {
+  "tabla": "objeto",
+  "i": 410,
+  "en": "Rose Incense",
+  "oficial_completo": "Incienso Floral",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Incien. Flor."
+ },
+ {
+  "tabla": "objeto",
+  "i": 411,
+  "en": "Luck Incense",
+  "oficial_completo": "Incienso Duplo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Incien. Duplo"
+ },
+ {
+  "tabla": "objeto",
+  "i": 430,
+  "en": "Never-MeltIce",
+  "oficial_completo": "Hielo Perpetuo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Hielo perpet."
+ },
+ {
+  "tabla": "objeto",
+  "i": 435,
+  "en": "Twisted Spoon",
+  "oficial_completo": "Cuchara Torcida",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Cuch. torcida"
+ },
+ {
+  "tabla": "objeto",
+  "i": 443,
+  "en": "Choice Specs",
+  "oficial_completo": "Gafas elección",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Gafas elecc."
+ },
+ {
+  "tabla": "objeto",
+  "i": 444,
+  "en": "Choice Scarf",
+  "oficial_completo": "Pañuelo Elección",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Pañ. elecc."
+ },
+ {
+  "tabla": "objeto",
+  "i": 451,
+  "en": "Electric Seed",
+  "oficial_completo": "Semilla electro",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Semil. elect."
+ },
+ {
+  "tabla": "objeto",
+  "i": 452,
+  "en": "Psychic Seed",
+  "oficial_completo": "Semilla psique",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Semil. psique"
+ },
+ {
+  "tabla": "objeto",
+  "i": 454,
+  "en": "Grassy Seed",
+  "oficial_completo": "Semilla hierba",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Semil. hierba"
+ },
+ {
+  "tabla": "objeto",
+  "i": 457,
+  "en": "Luminous Moss",
+  "oficial_completo": "Musgo brillante",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Musgo brill."
+ },
+ {
+  "tabla": "objeto",
+  "i": 476,
+  "en": "Wise Glasses",
+  "oficial_completo": "Gafas especiales",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Gafas especi."
+ },
+ {
+  "tabla": "objeto",
+  "i": 477,
+  "en": "Expert Belt",
+  "oficial_completo": "Cinturón de experto",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Cint. experto"
+ },
+ {
+  "tabla": "objeto",
+  "i": 493,
+  "en": "Razor Fang",
+  "oficial_completo": "Colmillo agudo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Colm. agudo"
+ },
+ {
+  "tabla": "objeto",
+  "i": 494,
+  "en": "Eviolite",
+  "oficial_completo": "Mineral evolutivo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Mineral evol."
+ },
+ {
+  "tabla": "objeto",
+  "i": 502,
+  "en": "WeaknssPolicy",
+  "oficial_completo": "Seguro debilidad",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Seg. debilid."
+ },
+ {
+  "tabla": "objeto",
+  "i": 503,
+  "en": "Assault Vest",
+  "oficial_completo": "Chaleco asalto",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Chaleco asal."
+ },
+ {
+  "tabla": "objeto",
+  "i": 504,
+  "en": "SafetyGoggles",
+  "oficial_completo": "Gafa protectora",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Gafa protec."
+ },
+ {
+  "tabla": "objeto",
+  "i": 509,
+  "en": "Eject Pack",
+  "oficial_completo": "Mochila escape",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Mochila esc."
+ },
+ {
+  "tabla": "objeto",
+  "i": 513,
+  "en": "UtltyUmbrlla",
+  "oficial_completo": "Parasol multiuso",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Par. multiuso"
+ },
+ {
+  "tabla": "objeto",
+  "i": 692,
+  "en": "CatchngCharm",
+  "oficial_completo": "Amuleto captura",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Amul. captura"
+ },
+ {
+  "tabla": "objeto",
+  "i": 693,
+  "en": "Exp. Charm",
+  "oficial_completo": "Amuleto experiencia",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Amul. Exp."
+ },
+ {
+  "tabla": "objeto",
+  "i": 694,
+  "en": "RotomCatalog",
+  "oficial_completo": "Catálogo Rotom",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Catál. Rotom"
+ },
+ {
+  "tabla": "objeto",
+  "i": 698,
+  "en": "Zygarde Cube",
+  "oficial_completo": "Arca de Zygarde",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Arca Zygarde"
+ },
+ {
+  "tabla": "objeto",
+  "i": 699,
+  "en": "Prison Bottle",
+  "oficial_completo": "Vasija castigo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Vasija cast."
+ },
+ {
+  "tabla": "objeto",
+  "i": 704,
+  "en": "Z-Power Ring",
+  "oficial_completo": "Superpulsera Z",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Superpuls. Z"
+ },
+ {
+  "tabla": "objeto",
+  "i": 708,
+  "en": "Yoshi Whistle",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Silbato Yoshi"
+ },
+ {
+  "tabla": "objeto",
+  "i": 717,
+  "en": "{PK}{MN} Box Link",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "{PK}{MN} Caja"
+ },
+ {
+  "tabla": "objeto",
+  "i": 722,
+  "en": "{PO}{KE}{BL}{OC}{K} Case",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Tubo bloques"
+ },
+ {
+  "tabla": "objeto",
+  "i": 739,
+  "en": "Key to Room 1",
+  "oficial_completo": "Llave habitación 1",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Llave hab. 1"
+ },
+ {
+  "tabla": "objeto",
+  "i": 740,
+  "en": "Key to Room 2",
+  "oficial_completo": "Llave habitación 2",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Llave hab. 2"
+ },
+ {
+  "tabla": "objeto",
+  "i": 741,
+  "en": "Key to Room 4",
+  "oficial_completo": "Llave habitación 4",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Llave hab. 4"
+ },
+ {
+  "tabla": "objeto",
+  "i": 742,
+  "en": "Key to Room 6",
+  "oficial_completo": "Llave habitación 6",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Llave hab. 6"
+ },
+ {
+  "tabla": "objeto",
+  "i": 746,
+  "en": "Oak’s Parcel",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Correo-Oak"
+ },
+ {
+  "tabla": "objeto",
+  "i": 758,
+  "en": "AbilityShield",
+  "oficial_completo": "Escudo habilidad",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Escudo habil."
+ },
+ {
+  "tabla": "objeto",
+  "i": 760,
+  "en": "PunchingGlove",
+  "oficial_completo": "Guante de boxeo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Guante boxeo"
+ },
+ {
+  "tabla": "objeto",
+  "i": 763,
+  "en": "AuspciousArmr",
+  "oficial_completo": "Armadura auspiciosa",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Armad. auspi."
+ },
+ {
+  "tabla": "objeto",
+  "i": 764,
+  "en": "BoosterEnergy",
+  "oficial_completo": "Energía potenciadora",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Energ. poten."
+ },
+ {
+  "tabla": "objeto",
+  "i": 766,
+  "en": "GimighoulCoin",
+  "oficial_completo": "Moneda de Gimmighoul",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Mon. Gimmig."
+ },
+ {
+  "tabla": "objeto",
+  "i": 767,
+  "en": "Leader’sCrest",
+  "oficial_completo": "Distintivo de líder",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Dist. líder"
+ },
+ {
+  "tabla": "objeto",
+  "i": 768,
+  "en": "MaliciousArmr",
+  "oficial_completo": "Armadura maldita",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Armad. mald."
+ },
+ {
+  "tabla": "objeto",
+  "i": 770,
+  "en": "ScrllOfDrknss",
+  "oficial_completo": "Manuscrito sombras",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Manusc. somb."
+ },
+ {
+  "tabla": "objeto",
+  "i": 771,
+  "en": "ScrollOfWatrs",
+  "oficial_completo": "Manuscrito aguas",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Manusc. aguas"
+ },
+ {
+  "tabla": "objeto",
+  "i": 772,
+  "en": "Tera Orb",
+  "oficial_completo": "Orbe Teracristal",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Orbe Teracr."
+ },
+ {
+  "tabla": "objeto",
+  "i": 774,
+  "en": "Bug TeraShard",
+  "oficial_completo": "Teralito bicho",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. bicho"
+ },
+ {
+  "tabla": "objeto",
+  "i": 775,
+  "en": "DarkTeraShard",
+  "oficial_completo": "Teralito siniestro",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. sinie."
+ },
+ {
+  "tabla": "objeto",
+  "i": 776,
+  "en": "DragnTeraShrd",
+  "oficial_completo": "Teralito dragón",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. dragón"
+ },
+ {
+  "tabla": "objeto",
+  "i": 777,
+  "en": "EltrcTeraShrd",
+  "oficial_completo": "Teralito eléctrico",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. eléc."
+ },
+ {
+  "tabla": "objeto",
+  "i": 779,
+  "en": "FghtngTerShrd",
+  "oficial_completo": "Teralito lucha",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. lucha"
+ },
+ {
+  "tabla": "objeto",
+  "i": 780,
+  "en": "FireTeraShard",
+  "oficial_completo": "Teralito fuego",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. fuego"
+ },
+ {
+  "tabla": "objeto",
+  "i": 781,
+  "en": "FlyngTeraShrd",
+  "oficial_completo": "Teralito volador",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. volad."
+ },
+ {
+  "tabla": "objeto",
+  "i": 782,
+  "en": "GhostTeraShrd",
+  "oficial_completo": "Teralito fantasma",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. fant."
+ },
+ {
+  "tabla": "objeto",
+  "i": 783,
+  "en": "GrassTeraShrd",
+  "oficial_completo": "Teralito planta",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. planta"
+ },
+ {
+  "tabla": "objeto",
+  "i": 784,
+  "en": "GrondTeraShrd",
+  "oficial_completo": "Teralito tierra",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. tierra"
+ },
+ {
+  "tabla": "objeto",
+  "i": 785,
+  "en": "Ice TeraShard",
+  "oficial_completo": "Teralito hielo",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. hielo"
+ },
+ {
+  "tabla": "objeto",
+  "i": 786,
+  "en": "NormlTeraShrd",
+  "oficial_completo": "Teralito normal",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. normal"
+ },
+ {
+  "tabla": "objeto",
+  "i": 787,
+  "en": "PoisnTeraShrd",
+  "oficial_completo": "Teralito veneno",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. veneno"
+ },
+ {
+  "tabla": "objeto",
+  "i": 788,
+  "en": "PschcTeraShrd",
+  "oficial_completo": "Teralito psíquico",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. psíq."
+ },
+ {
+  "tabla": "objeto",
+  "i": 790,
+  "en": "SteelTeraShrd",
+  "oficial_completo": "Teralito acero",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Teral. acero"
+ },
+ {
+  "tabla": "objeto",
+  "i": 792,
+  "en": "AdamantCrystl",
+  "oficial_completo": "Gran diamansfera",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Gran diamans."
+ },
+ {
+  "tabla": "objeto",
+  "i": 793,
+  "en": "Griseous Core",
+  "oficial_completo": "Gran griseosfera",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Gran griseos."
+ },
+ {
+  "tabla": "objeto",
+  "i": 794,
+  "en": "LustrousGlobe",
+  "oficial_completo": "Gran lustresfera",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Gran lustres."
+ },
+ {
+  "tabla": "objeto",
+  "i": 797,
+  "en": "Peat Block",
+  "oficial_completo": "Bloque de turba",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Bloq. turba"
+ },
+ {
+  "tabla": "objeto",
+  "i": 799,
+  "en": "Quest Book",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Lib. misiones"
+ },
+ {
+  "tabla": "objeto",
+  "i": 803,
+  "en": "Diving Suit",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Traje buceo"
+ },
+ {
+  "tabla": "objeto",
+  "i": 804,
+  "en": "Lantern",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Linterna"
+ },
+ {
+  "tabla": "objeto",
+  "i": 805,
+  "en": "Power Glove",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Guante poder"
+ },
+ {
+  "tabla": "objeto",
+  "i": 806,
+  "en": "Sturdy Shell",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Capar. duro"
+ },
+ {
+  "tabla": "objeto",
+  "i": 807,
+  "en": "Goomba Boots",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Botas Goomba"
+ },
+ {
+  "tabla": "objeto",
+  "i": 808,
+  "en": "NightmareSt",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "NightmareSt"
+ },
+ {
+  "tabla": "objeto",
+  "i": 809,
+  "en": "Translator",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Traductor"
+ },
+ {
+  "tabla": "objeto",
+  "i": 810,
+  "en": "PSS",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "PSS"
+ },
+ {
+  "tabla": "objeto",
+  "i": 811,
+  "en": "Chili Dog",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Perrito chili"
+ },
+ {
+  "tabla": "objeto",
+  "i": 813,
+  "en": "Star Bits",
+  "oficial_completo": "Trozo de estrella",
+  "max_letras": 13,
+  "nota": "",
+  "es": "Trozo estrel."
+ },
+ {
+  "tabla": "objeto",
+  "i": 814,
+  "en": "Bullet Key",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Llave bala"
+ },
+ {
+  "tabla": "objeto",
+  "i": 815,
+  "en": "Bubble Key",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Llave burbuja"
+ },
+ {
+  "tabla": "objeto",
+  "i": 816,
+  "en": "Bowser Key",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Llave Bowser"
+ },
+ {
+  "tabla": "objeto",
+  "i": 817,
+  "en": "GADD-PEL",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "GADD-PEL"
+ },
+ {
+  "tabla": "objeto",
+  "i": 818,
+  "en": "Inf. Candy",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Caram. inf."
+ },
+ {
+  "tabla": "objeto",
+  "i": 819,
+  "en": "Cap Candy",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Caram. gorra"
+ },
+ {
+  "tabla": "objeto",
+  "i": 820,
+  "en": "Bingly Cookie",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Gall. Bingly"
+ },
+ {
+  "tabla": "objeto",
+  "i": 821,
+  "en": "Music Player",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Reproductor"
+ },
+ {
+  "tabla": "objeto",
+  "i": 822,
+  "en": "Reset Bean",
+  "oficial_completo": "",
+  "max_letras": 13,
+  "nota": "sin oficial: exclusivo del hack o pendiente",
+  "es": "Judía reset"
+ },
+ {
+  "tabla": "especie",
+  "i": 906,
+  "en": "PIRANHA P.",
+  "oficial_completo": "PLANTA PIRAÑA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Piranha Plant",
+  "es": "PL. PIRAÑA"
+ },
+ {
+  "tabla": "especie",
+  "i": 907,
+  "en": "PEEWEE P.",
+  "oficial_completo": "BEBÉ DINOPIRAÑA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Peewee Piranha",
+  "es": "DINOPIRAÑA"
+ },
+ {
+  "tabla": "especie",
+  "i": 908,
+  "en": "PETEY P.",
+  "oficial_completo": "FLORO PIRAÑA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Petey Piranha",
+  "es": "FL. PIRAÑA"
+ },
+ {
+  "tabla": "especie",
+  "i": 910,
+  "en": "BUBBLE B.",
+  "oficial_completo": "ACUABLOOPER",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Bubble Blooper",
+  "es": "ACUABLOOP."
+ },
+ {
+  "tabla": "especie",
+  "i": 911,
+  "en": "GOOPER B.",
+  "oficial_completo": "BLOOPER MANCHURRÓN",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Gooper Blooper",
+  "es": "BLOOPER M."
+ },
+ {
+  "tabla": "especie",
+  "i": 914,
+  "en": "KINGBOBOMB",
+  "oficial_completo": "REY BOB-OMB",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: King Bob-omb",
+  "es": "R. BOB-OMB"
+ },
+ {
+  "tabla": "especie",
+  "i": 916,
+  "en": "GOOMBASTAK",
+  "oficial_completo": "TORRE GOOMBA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Goomba Tower",
+  "es": "T. GOOMBA"
+ },
+ {
+  "tabla": "especie",
+  "i": 918,
+  "en": "HORNED ANT",
+  "oficial_completo": "HORMIGOIDE PICUDO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Horned Ant Trooper",
+  "es": "H. PICUDO"
+ },
+ {
+  "tabla": "especie",
+  "i": 919,
+  "en": "CHEEPCHEEP",
+  "oficial_completo": "CHEEP CHEEP",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Cheep Cheep",
+  "es": "CHEEPCHEEP"
+ },
+ {
+  "tabla": "especie",
+  "i": 920,
+  "en": "CHEEPCHOMP",
+  "oficial_completo": "CHEEP CHOMP",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Cheep Chomp",
+  "es": "CHEEPCHOMP"
+ },
+ {
+  "tabla": "especie",
+  "i": 921,
+  "en": "PORCUPUFF",
+  "oficial_completo": "PORCUPUFFER",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Porcupuffer",
+  "es": "PORCUPUF."
+ },
+ {
+  "tabla": "especie",
+  "i": 922,
+  "en": "PODOBOO",
+  "oficial_completo": "GOTA DE LAVA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Lava Bubble",
+  "es": "G. DE LAVA"
+ },
+ {
+  "tabla": "especie",
+  "i": 924,
+  "en": "BIDDYBUD",
+  "oficial_completo": "MARCHIMOTAS",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Biddybud",
+  "es": "MARCHIMOT."
+ },
+ {
+  "tabla": "especie",
+  "i": 925,
+  "en": "PARABIDDY",
+  "oficial_completo": "MARCHIMOTAS ALADO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Para-Biddybud",
+  "es": "M. ALADO"
+ },
+ {
+  "tabla": "especie",
+  "i": 929,
+  "en": "LAVA DROP",
+  "oficial_completo": "GOTA DE LAVA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Lava Drop",
+  "es": "GOTA LAVA"
+ },
+ {
+  "tabla": "especie",
+  "i": 933,
+  "en": "THWIMP",
+  "oficial_completo": "PIEDRA PICUDA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Thwimp",
+  "es": "P. PICUDA"
+ },
+ {
+  "tabla": "especie",
+  "i": 934,
+  "en": "THWOMP",
+  "oficial_completo": "ROCA PICUDA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Thwomp",
+  "es": "R. PICUDA"
+ },
+ {
+  "tabla": "especie",
+  "i": 947,
+  "en": "Y. YOSHI",
+  "oficial_completo": "YOSHI AMARILLO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Yellow Yoshi",
+  "es": "Y. AMARIL."
+ },
+ {
+  "tabla": "especie",
+  "i": 953,
+  "en": "BALD CLEFT",
+  "oficial_completo": "CLEFT CALVO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Bald Cleft",
+  "es": "C. CALVO"
+ },
+ {
+  "tabla": "especie",
+  "i": 954,
+  "en": "IRON CLEFT",
+  "oficial_completo": "HERMANOS TACHUELA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Iron Cleft",
+  "es": "H. TACHUE."
+ },
+ {
+  "tabla": "especie",
+  "i": 957,
+  "en": "BANZAI B.",
+  "oficial_completo": "BILL BALAZO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Bomber Bill",
+  "es": "BILL BAL."
+ },
+ {
+  "tabla": "especie",
+  "i": 963,
+  "en": "BUZZY B.",
+  "oficial_completo": "BUZZY BEETLE",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Buzzy Beetle",
+  "es": "BUZZY BET."
+ },
+ {
+  "tabla": "especie",
+  "i": 970,
+  "en": "POISON P.",
+  "oficial_completo": "POKEY VENENOSO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Poison Pokey",
+  "es": "POKEY VEN."
+ },
+ {
+  "tabla": "especie",
+  "i": 976,
+  "en": "CHAINCHOMP",
+  "oficial_completo": "CHOMP CADENAS",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Chain Chomp",
+  "es": "CHOMP CAD."
+ },
+ {
+  "tabla": "especie",
+  "i": 977,
+  "en": "HAMMER BRO",
+  "oficial_completo": "HERMANO MARTILLO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Hammer Bro",
+  "es": "H. MARTIL."
+ },
+ {
+  "tabla": "especie",
+  "i": 979,
+  "en": "CHILL BULL",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Chill Bully",
+  "es": "BULLY FRÍO"
+ },
+ {
+  "tabla": "especie",
+  "i": 980,
+  "en": "GUSHEN",
+  "oficial_completo": "PULPICHORRO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Gushen",
+  "es": "PULPICHOR."
+ },
+ {
+  "tabla": "especie",
+  "i": 981,
+  "en": "MOLLUSQUEL",
+  "oficial_completo": "BRIGADIER PULPIERRE III",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Mollusque-Lanceur",
+  "es": "PULPIERRE"
+ },
+ {
+  "tabla": "especie",
+  "i": 982,
+  "en": "TREX",
+  "oficial_completo": "TIRANOSAURIO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: T. Rex",
+  "es": "TIRANOSAU."
+ },
+ {
+  "tabla": "especie",
+  "i": 989,
+  "en": "FIGHTERFLY",
+  "oficial_completo": "RECLUTA ZZZ",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Fighter Fly",
+  "es": "RECL. ZZZ"
+ },
+ {
+  "tabla": "especie",
+  "i": 990,
+  "en": "SUPER FLY",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Super Fly",
+  "es": "SUPERMOSCA"
+ },
+ {
+  "tabla": "especie",
+  "i": 992,
+  "en": "PARABEANIE",
+  "oficial_completo": "GUISANTÓN ALADO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Parabeanie",
+  "es": "G. ALADO"
+ },
+ {
+  "tabla": "especie",
+  "i": 995,
+  "en": "SHROOBLET",
+  "oficial_completo": "MINI SHROOB",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Shrooblet",
+  "es": "M. SHROOB"
+ },
+ {
+  "tabla": "especie",
+  "i": 997,
+  "en": "SHROOBOID",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Shrooboid",
+  "es": "SHROOBOIDE"
+ },
+ {
+  "tabla": "especie",
+  "i": 998,
+  "en": "CRYSTAL K.",
+  "oficial_completo": "REY CRISTAL",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Crystal King",
+  "es": "R. CRISTAL"
+ },
+ {
+  "tabla": "especie",
+  "i": 1002,
+  "en": "MINION",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: ",
+  "es": "SECUAZ"
+ },
+ {
+  "tabla": "especie",
+  "i": 1003,
+  "en": "HISSTOCRAT",
+  "oficial_completo": "SU SERPENTEZA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Hisstocrat",
+  "es": "SU SERPEN."
+ },
+ {
+  "tabla": "especie",
+  "i": 1005,
+  "en": "SPARK",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Spark",
+  "es": "CHISPA"
+ },
+ {
+  "tabla": "especie",
+  "i": 1007,
+  "en": "SPANGLER",
+  "oficial_completo": "ARAÑA DESLIZADORA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Spangler",
+  "es": "ARAÑ. DES."
+ },
+ {
+  "tabla": "especie",
+  "i": 1008,
+  "en": "TARANTOX",
+  "oficial_completo": "REINA ARAÑA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Tarantox",
+  "es": "R. ARAÑA"
+ },
+ {
+  "tabla": "especie",
+  "i": 1011,
+  "en": "HAPPY MOON",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: ",
+  "es": "LUNA FELIZ"
+ },
+ {
+  "tabla": "especie",
+  "i": 1015,
+  "en": "STARBAG",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: ",
+  "es": "STARBAG"
+ },
+ {
+  "tabla": "especie",
+  "i": 1021,
+  "en": "MUNCHER",
+  "oficial_completo": "MORDISCADOR",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Muncher",
+  "es": "MORDISCAD."
+ },
+ {
+  "tabla": "especie",
+  "i": 1022,
+  "en": "SUMO BRO",
+  "oficial_completo": "HERMANO SUMO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Sumo Bro",
+  "es": "H. SUMO"
+ },
+ {
+  "tabla": "especie",
+  "i": 1028,
+  "en": "MAD PIANO",
+  "oficial_completo": "KILLER PIANO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Mad Piano",
+  "es": "K. PIANO"
+ },
+ {
+  "tabla": "especie",
+  "i": 1041,
+  "en": "E. XNAUT",
+  "oficial_completo": "SOLDADO DE ÉLITE",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Elite X-Naut",
+  "es": "S. ÉLITE"
+ },
+ {
+  "tabla": "especie",
+  "i": 1044,
+  "en": "GHOSTMOUSE",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: ",
+  "es": "GHOSTMOUSE"
+ },
+ {
+  "tabla": "especie",
+  "i": 1045,
+  "en": "TWIRLER",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: ",
+  "es": "GIRADOR"
+ },
+ {
+  "tabla": "especie",
+  "i": 1047,
+  "en": "B. BROLDER",
+  "oficial_completo": "ROCORRODÓN JEFE",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Boss Brolder",
+  "es": "ROC. JEFE"
+ },
+ {
+  "tabla": "especie",
+  "i": 1048,
+  "en": "PHANTO",
+  "oficial_completo": "FANTASMÁSCARA",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Phanto",
+  "es": "FANTASMÁS."
+ },
+ {
+  "tabla": "especie",
+  "i": 1050,
+  "en": "MINIYUX",
+  "oficial_completo": "MINI-CENTINELA X",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Mini-Yux",
+  "es": "M. CENT. X"
+ },
+ {
+  "tabla": "especie",
+  "i": 1051,
+  "en": "YUX",
+  "oficial_completo": "CENTINELA X",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Yux",
+  "es": "CENTIN. X"
+ },
+ {
+  "tabla": "especie",
+  "i": 1052,
+  "en": "EXOR",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Exor",
+  "es": "EXOR"
+ },
+ {
+  "tabla": "especie",
+  "i": 1058,
+  "en": "ANTASMA",
+  "oficial_completo": "CONDE PESADILLO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Antasma",
+  "es": "CONDE PES."
+ },
+ {
+  "tabla": "especie",
+  "i": 1061,
+  "en": "FUZZYSWARM",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: ",
+  "es": "ENJAMBRE"
+ },
+ {
+  "tabla": "especie",
+  "i": 1063,
+  "en": "SUPERSONIC",
+  "oficial_completo": "",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: List of Final Smashes",
+  "es": "SUPERSÓN."
+ },
+ {
+  "tabla": "especie",
+  "i": 1066,
+  "en": "FIRE BRO",
+  "oficial_completo": "HERMANO FUEGO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Fire Bro",
+  "es": "H. FUEGO"
+ },
+ {
+  "tabla": "especie",
+  "i": 1067,
+  "en": "BOOMER BRO",
+  "oficial_completo": "HERMANO BOOMERANG",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Boomerang Bro",
+  "es": "H. BOOMER."
+ },
+ {
+  "tabla": "especie",
+  "i": 1068,
+  "en": "ICE BRO",
+  "oficial_completo": "HERMANO GÉLIDO",
+  "max_letras": 10,
+  "nota": "nombre completo inglés: Ice Bro",
+  "es": "H. GÉLIDO"
+ }
+]

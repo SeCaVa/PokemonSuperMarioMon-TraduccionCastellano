@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x28ACC5",
+  "clase": "dialogo",
+  "en": "Why, thanks!\\pI’ll get the registration done\\nright now!",
+  "es": ""
+ },
+ {
+  "id": "0x28ACFC",
+  "clase": "tabla",
+  "en": "With you, I thought we could form\\nthe ultimate tag team…",
+  "es": ""
+ },
+ {
+  "id": "0x28AD35",
+  "clase": "tabla",
+  "en": "I’m TRIATHLETE {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28AD48",
+  "clase": "tabla",
+  "en": "I’ve been running with one {STR_VAR_2}\\nthat knows how to use {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x28AD7F",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_2} with {STR_VAR_1}!\\pWe could be in a tag team.\\nWouldn’t that be great?",
+  "es": ""
+ },
+ {
+  "id": "0x28ADC6",
+  "clase": "dialogo",
+  "en": "Thank you!\\pI’ll go register us, and that’s\\nright now!",
+  "es": ""
+ },
+ {
+  "id": "0x28ADFC",
+  "clase": "tabla",
+  "en": "Aww, that’s too bad. We would’ve been\\nthe toughest tag team around!",
+  "es": ""
+ },
+ {
+  "id": "0x28AE40",
+  "clase": "tabla",
+  "en": "Me?\\nI’m TUBER {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28AE52",
+  "clase": "tabla",
+  "en": "What do I have with me?\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28AE7D",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pHey?\\nYou’ll team up with me, right?",
+  "es": ""
+ },
+ {
+  "id": "0x28AEB1",
+  "clase": "dialogo",
+  "en": "Okay!\\pI’ll go register!\\nLet’s be excellent together!",
+  "es": ""
+ },
+ {
+  "id": "0x28AEE6",
+  "clase": "tabla",
+  "en": "My POKéMON are tough for sure…\\nIt’s too bad you don’t want to team up.",
+  "es": ""
+ },
+ {
+  "id": "0x28AF2D",
+  "clase": "tabla",
+  "en": "Yay-hey!\\nCall me GUITARIST {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28AF4C",
+  "clase": "tabla",
+  "en": "Check out my entourage!\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28AF77",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pYay-hey! Pretty wild, huh?\\nWe’ll have to do a duet in a tag team!",
+  "es": ""
+ },
+ {
+  "id": "0x28AFC9",
+  "clase": "tabla",
+  "en": "Yay-hey! Right on!\\nI’ll do that registration stuff now!",
+  "es": ""
+ },
+ {
+  "id": "0x28B001",
+  "clase": "tabla",
+  "en": "My POKéMON rock hard!\\nYou’ll be sorry, I tell you!",
+  "es": ""
+ },
+ {
+  "id": "0x28B034",
+  "clase": "tabla",
+  "en": "Pleased to meet you.\\nI am {STR_VAR_1}, a GENTLEMAN.",
+  "es": ""
+ },
+ {
+  "id": "0x28B05F",
+  "clase": "tabla",
+  "en": "I am accompanied by my trusted\\n{STR_VAR_1}-using {STR_VAR_2} and",
+  "es": ""
+ },
+ {
+  "id": "0x28B08E",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_1}-using {STR_VAR_2}.\\pMay I ask you to join me in a tag-team\\npartnership arrangement?",
+  "es": ""
+ },
+ {
+  "id": "0x28B0DF",
+  "clase": "tabla",
+  "en": "Ah, I thank you for your trust.\\nI shall be done with the registration.",
+  "es": ""
+ },
+ {
+  "id": "0x28B126",
+  "clase": "dialogo",
+  "en": "That is most unfortunate…\\pI shall look forward to the next\\nopportunity…",
+  "es": ""
+ },
+ {
+  "id": "0x28B16E",
+  "clase": "tabla",
+  "en": "Hello, I’m {STR_VAR_1},\\nand I’m a POKéFAN.",
+  "es": ""
+ },
+ {
+  "id": "0x28B190",
+  "clase": "tabla",
+  "en": "I have with me now one {STR_VAR_2}\\nthat knows the move {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28B1C5",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\pDo you like what you see?\\nWhy don’t you be my tag partner?",
+  "es": ""
+ },
+ {
+  "id": "0x28B210",
+  "clase": "tabla",
+  "en": "Thank you!\\nI’ll look after the registration!",
+  "es": ""
+ },
+ {
+  "id": "0x28B23D",
+  "clase": "tabla",
+  "en": "My POKéMON are top grade…\\nIt’s too bad you can’t appreciate that.",
+  "es": ""
+ },
+ {
+  "id": "0x28B27F",
+  "clase": "tabla",
+  "en": "Hm!\\nI am {STR_VAR_1}, and an EXPERT am I!",
+  "es": ""
+ },
+ {
+  "id": "0x28B2A0",
+  "clase": "tabla",
+  "en": "The POKéMON that I’ve toughened up are\\none {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28B2DA",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pWhat say you to a tag team with me?",
+  "es": ""
+ },
+ {
+  "id": "0x28B30E",
+  "clase": "dialogo",
+  "en": "Hm!\\nI shall register us right away!\\lLet us both do our best!",
+  "es": ""
+ },
+ {
+  "id": "0x28B34B",
+  "clase": "tabla",
+  "en": "I will hope that your choice is\\nindeed correct…",
+  "es": ""
+ },
+ {
+  "id": "0x28B37B",
+  "clase": "tabla",
+  "en": "Hello, hello.\\nI’m {STR_VAR_1}, and I’m an EXPERT.",
+  "es": ""
+ },
+ {
+  "id": "0x28B3A4",
+  "clase": "tabla",
+  "en": "I’ve raised my POKéMON thoroughly.\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28B3DA",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}--\\nthey’re what I have.\\pWouldn’t you like to team up with me?",
+  "es": ""
+ },
+ {
+  "id": "0x28B426",
+  "clase": "tabla",
+  "en": "Good, good.\\nI’ll see to the registration right away.",
+  "es": ""
+ },
+ {
+  "id": "0x28B45B",
+  "clase": "tabla",
+  "en": "Perhaps we can form a team the next\\ntime we meet.",
+  "es": ""
+ },
+ {
+  "id": "0x28B48D",
+  "clase": "tabla",
+  "en": "I’m DRAGON TAMER {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28B4A2",
+  "clase": "tabla",
+  "en": "The team I’ve been toughening up is\\none {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28B4D9",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pHow about it?\\nWant to be my partner?",
+  "es": ""
+ },
+ {
+  "id": "0x28B50E",
+  "clase": "tabla",
+  "en": "Okay, I’ll give it my best!\\nI’ll go register now, all right?",
+  "es": ""
+ },
+ {
+  "id": "0x28B54B",
+  "clase": "tabla",
+  "en": "You’re not going to find many tougher\\npartners than me!",
+  "es": ""
+ },
+ {
+  "id": "0x28B583",
+  "clase": "tabla",
+  "en": "I’m BIRD KEEPER {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28B597",
+  "clase": "tabla",
+  "en": "What POKéMON do I have?\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28B5C2",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\pDon’t you think we’d make a decent\\ntag team?",
+  "es": ""
+ },
+ {
+  "id": "0x28B5FF",
+  "clase": "tabla",
+  "en": "Great, thanks!\\nI’ll look after the registration!",
+  "es": ""
+ },
+ {
+  "id": "0x28B630",
+  "clase": "tabla",
+  "en": "My POKéMON and I are strong.\\nWhat a letdown.",
+  "es": ""
+ },
+ {
+  "id": "0x28B65D",
+  "clase": "tabla",
+  "en": "I’m NINJA BOY {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28B66F",
+  "clase": "tabla",
+  "en": "My POKéMON team consists of one\\n{STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28B69E",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pLet’s be in a tag team together!",
+  "es": ""
+ },
+ {
+  "id": "0x28B6CF",
+  "clase": "tabla",
+  "en": "Yay!\\nLet me go register!",
+  "es": ""
+ },
+ {
+  "id": "0x28B6E8",
+  "clase": "tabla",
+  "en": "You’ll regret not having my tough\\nPOKéMON on your side!",
+  "es": ""
+ },
+ {
+  "id": "0x28B720",
+  "clase": "tabla",
+  "en": "Hello!\\nI’m PARASOL LADY {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28B73C",
+  "clase": "tabla",
+  "en": "Escorting me now are my {STR_VAR_2}\\nthat uses {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28B768",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} that uses\\n{STR_VAR_1}.\\pAren’t they nice?\\nCare to join us in a tag team?",
+  "es": ""
+ },
+ {
+  "id": "0x28B7AE",
+  "clase": "dialogo",
+  "en": "Thanks a bunch!\\pI’ll go register at the counter.\\nLet’s not disappoint each other!",
+  "es": ""
+ },
+ {
+  "id": "0x28B800",
+  "clase": "tabla",
+  "en": "My POKéMON are tremendously strong.\\nHow disappointing…",
+  "es": ""
+ },
+ {
+  "id": "0x28B837",
+  "clase": "tabla",
+  "en": "Hello.\\nI’m {STR_VAR_1}, and I’m a BUG MANIAC!",
+  "es": ""
+ },
+ {
+  "id": "0x28B85C",
+  "clase": "tabla",
+  "en": "I have found my POKéMON, yes.\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28B88D",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}--\\nthey are what I found.\\pCould I interest you in forming\\na tag team?",
+  "es": ""
+ },
+ {
+  "id": "0x28B8E1",
+  "clase": "dialogo",
+  "en": "Okay!\\nUnderstood!\\pI won’t be long with the registration!",
+  "es": ""
+ },
+ {
+  "id": "0x28B91A",
+  "clase": "tabla",
+  "en": "With the POKéMON I found, we wouldn’t\\nhave lost…",
+  "es": ""
+ },
+ {
+  "id": "0x28B94B",
+  "clase": "tabla",
+  "en": "Ahoy, there!\\nI’m SAILOR {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28B967",
+  "clase": "tabla",
+  "en": "Let me show you my pride and joy!\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28B99C",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pOf course you’re not going to turn\\nme down. We will team up, right?",
+  "es": ""
+ },
+ {
+  "id": "0x28B9F0",
+  "clase": "tabla",
+  "en": "I didn’t expect any less!\\nI’ll go register now.",
+  "es": ""
+ },
+ {
+  "id": "0x28BA20",
+  "clase": "tabla",
+  "en": "We would’ve stormed through\\nthe opposition! Too bad!",
+  "es": ""
+ },
+ {
+  "id": "0x28BA55",
+  "clase": "tabla",
+  "en": "Hi, I’m {STR_VAR_1}.\\nI’m a COLLECTOR.",
+  "es": ""
+ },
+ {
+  "id": "0x28BA72",
+  "clase": "tabla",
+  "en": "The jewels in my collection are\\nmy {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28BAA4",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pSwell, huh?\\nWe should be in a team together.",
+  "es": ""
+ },
+ {
+  "id": "0x28BAE1",
+  "clase": "dialogo",
+  "en": "Oh, yeah!\\pWell, let’s not waste any time.\\nI’ll go register the two of us.",
+  "es": ""
+ },
+ {
+  "id": "0x28BB2B",
+  "clase": "tabla",
+  "en": "Well, that’s upsetting.\\nYou don’t appreciate my POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x28BB64",
+  "clase": "tabla",
+  "en": "Howdy, I’m {STR_VAR_1}.\\nI’m a POKéMON RANGER.",
+  "es": ""
+ },
+ {
+  "id": "0x28BB89",
+  "clase": "tabla",
+  "en": "Keeping me company are one\\n{STR_VAR_1}-using {STR_VAR_2} and",
+  "es": ""
+ },
+ {
+  "id": "0x28BBB4",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pDon’t you think we’d make an impressive\\ntag team?",
+  "es": ""
+ },
+ {
+  "id": "0x28BBF6",
+  "clase": "tabla",
+  "en": "That’s super!\\nI’ll deal with the registration now.",
+  "es": ""
+ },
+ {
+  "id": "0x28BC29",
+  "clase": "tabla",
+  "en": "Next time, choose my POKéMON,\\nwill you?",
+  "es": ""
+ },
+ {
+  "id": "0x28BC51",
+  "clase": "tabla",
+  "en": "My name’s {STR_VAR_1}.\\nI’m a POKéMON RANGER!",
+  "es": ""
+ },
+ {
+  "id": "0x28BC75",
+  "clase": "tabla",
+  "en": "Let me tell you about my team. I have\\none {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28BCAE",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pHow would you like to form a tag team\\nwith my little posse?",
+  "es": ""
+ },
+ {
+  "id": "0x28BCFA",
+  "clase": "tabla",
+  "en": "We’ll be at our best!\\nI’ll get the registration done quick!",
+  "es": ""
+ },
+ {
+  "id": "0x28BD36",
+  "clase": "tabla",
+  "en": "I hope you’ll choose my POKéMON\\nnext time.",
+  "es": ""
+ },
+ {
+  "id": "0x28BD61",
+  "clase": "tabla",
+  "en": "Pleased to meet you. I’m {STR_VAR_1}.\\nI consider myself an AROMA LADY.",
+  "es": ""
+ },
+ {
+  "id": "0x28BD9F",
+  "clase": "tabla",
+  "en": "I travel with one {STR_VAR_2}\\nthat uses {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28BDC5",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} that uses\\n{STR_VAR_1}.\\pI hope they strike your fancy.\\nWould you care to be my partner?",
+  "es": ""
+ },
+ {
+  "id": "0x28BE1A",
+  "clase": "tabla",
+  "en": "I’m honored by your acceptance.\\nI will go register right this instant.",
+  "es": ""
+ },
+ {
+  "id": "0x28BE61",
+  "clase": "tabla",
+  "en": "It would be wonderful if we could form\\na tag team the next time we meet.",
+  "es": ""
+ },
+ {
+  "id": "0x28BEAA",
+  "clase": "tabla",
+  "en": "Want to know who I am?\\nI’m {STR_VAR_1}, the RUIN MANIAC!",
+  "es": ""
+ },
+ {
+  "id": "0x28BEDA",
+  "clase": "tabla",
+  "en": "The POKéMON that I have with me are\\none {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28BF11",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pIntriguing, eh?\\nHow about you and I partner up?",
+  "es": ""
+ },
+ {
+  "id": "0x28BF51",
+  "clase": "tabla",
+  "en": "That’s a sound decision!\\nI’ll go do the registration paperwork.",
+  "es": ""
+ },
+ {
+  "id": "0x28BF91",
+  "clase": "tabla",
+  "en": "Hmm…\\nI think my POKéMON are tough…",
+  "es": ""
+ },
+ {
+  "id": "0x28BFB4",
+  "clase": "tabla",
+  "en": "I’m COOLTRAINER {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28BFC8",
+  "clase": "tabla",
+  "en": "The POKéMON I have right now are one\\n{STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28BFFC",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\nCool, huh?\\pDon’t you think it’d be pretty cool\\nif we made a tag team?",
+  "es": ""
+ },
+ {
+  "id": "0x28C052",
+  "clase": "tabla",
+  "en": "Cool!\\nI’ll go do the registration in a flash!",
+  "es": ""
+ },
+ {
+  "id": "0x28C080",
+  "clase": "tabla",
+  "en": "I thought that we’d make just\\nthe greatest team ever.",
+  "es": ""
+ },
+ {
+  "id": "0x28C0B6",
+  "clase": "tabla",
+  "en": "I’m COOLTRAINER {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28C0CA",
+  "clase": "tabla",
+  "en": "The team I’ve been raising has one\\n{STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28C0FC",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\pDoes that sound okay?\\nHow about we become tag partners?",
+  "es": ""
+ },
+ {
+  "id": "0x28C144",
+  "clase": "tabla",
+  "en": "Sounds A-OK!\\nI’d better do the registration.",
+  "es": ""
+ },
+ {
+  "id": "0x28C171",
+  "clase": "tabla",
+  "en": "I was thinking how we would be\\none tough team…",
+  "es": ""
+ },
+ {
+  "id": "0x28C1A0",
+  "clase": "tabla",
+  "en": "Heyo!\\nI’m {STR_VAR_1}, the POKéMANIAC!",
+  "es": ""
+ },
+ {
+  "id": "0x28C1BE",
+  "clase": "tabla",
+  "en": "What does a guy like me have?\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28C1EF",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1},\\nthat’s what!\\pLet’s do it!\\nWe’ll stomp around as a tag team!",
+  "es": ""
+ },
+ {
+  "id": "0x28C23B",
+  "clase": "tabla",
+  "en": "Good call!\\nI’ll register the both of us!",
+  "es": ""
+ },
+ {
+  "id": "0x28C264",
+  "clase": "tabla",
+  "en": "My POKéMON are brutal!\\nIt’s not my fault if you regret this!",
+  "es": ""
+ },
+ {
+  "id": "0x28C2A1",
+  "clase": "tabla",
+  "en": "Yo, there!\\nI’m KINDLER {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28C2BC",
+  "clase": "tabla",
+  "en": "You know what my training cooked up?\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28C2F4",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pWell, what do you say?\\nWant to form a tag team?",
+  "es": ""
+ },
+ {
+  "id": "0x28C334",
+  "clase": "tabla",
+  "en": "All right!\\nI’ll get on with the registration.",
+  "es": ""
+ },
+ {
+  "id": "0x28C362",
+  "clase": "tabla",
+  "en": "Promise you’ll partner up with me\\nthe next time we run into each other.",
+  "es": ""
+ },
+ {
+  "id": "0x28C3AA",
+  "clase": "tabla",
+  "en": "I’m {STR_VAR_1}, and I’m a CAMPER!",
+  "es": ""
+ },
+ {
+  "id": "0x28C3C4",
+  "clase": "tabla",
+  "en": "I’ve been raising one {STR_VAR_1}-\\nusing {STR_VAR_2} and one",
+  "es": ""
+ },
+ {
+  "id": "0x28C3EF",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1}-using {STR_VAR_2}.\\pDo you think it’d be fun to team up?\\nI bet it would be!",
+  "es": ""
+ },
+ {
+  "id": "0x28C434",
+  "clase": "tabla",
+  "en": "Yeah!\\nOff I go to register!",
+  "es": ""
+ },
+ {
+  "id": "0x28C450",
+  "clase": "tabla",
+  "en": "Next time, okay?\\nI want to be on your team.",
+  "es": ""
+ },
+ {
+  "id": "0x28C47C",
+  "clase": "tabla",
+  "en": "Hello!\\nI’m {STR_VAR_1}, and I’m a PICNICKER!",
+  "es": ""
+ },
+ {
+  "id": "0x28C4A0",
+  "clase": "tabla",
+  "en": "The POKéMON I’ve been taking are\\none {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28C4D4",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\pAre you interested in joining me\\non a tag team?",
+  "es": ""
+ },
+ {
+  "id": "0x28C514",
+  "clase": "tabla",
+  "en": "Why, thank you!\\nI will do the registration now.",
+  "es": ""
+ },
+ {
+  "id": "0x28C544",
+  "clase": "tabla",
+  "en": "It would be nice if I could join you\\nsome other time.",
+  "es": ""
+ },
+ {
+  "id": "0x28C57A",
+  "clase": "tabla",
+  "en": "I’m PSYCHIC {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28C58A",
+  "clase": "tabla",
+  "en": "The twosome I’ve been raising are\\none {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28C5BF",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\pWould you like to form a tag team\\nwith me?",
+  "es": ""
+ },
+ {
+  "id": "0x28C5FA",
+  "clase": "tabla",
+  "en": "Sure thing!\\nI’ll take care of the registration!",
+  "es": ""
+ },
+ {
+  "id": "0x28C62A",
+  "clase": "tabla",
+  "en": "If we meet again, that’s when I’d like\\nto team up with you.",
+  "es": ""
+ },
+ {
+  "id": "0x28C666",
+  "clase": "tabla",
+  "en": "I’m {STR_VAR_1}.\\nI’m a PSYCHIC.",
+  "es": ""
+ },
+ {
+  "id": "0x28C67D",
+  "clase": "tabla",
+  "en": "One {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28C690",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}--\\nthey’re my disciples.\\pDoesn’t the idea of forming a tag-team\\npartnership intrigue you?",
+  "es": ""
+ },
+ {
+  "id": "0x28C6F8",
+  "clase": "tabla",
+  "en": "Thank you.\\nI’ll go deal with the registration.",
+  "es": ""
+ },
+ {
+  "id": "0x28C727",
+  "clase": "tabla",
+  "en": "I hope there will be another chance\\nto forge an alliance.",
+  "es": ""
+ },
+ {
+  "id": "0x28C761",
+  "clase": "tabla",
+  "en": "I’m SCHOOL KID {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28C774",
+  "clase": "tabla",
+  "en": "One {STR_VAR_1}-using {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x28C784",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_1}-using\\n{STR_VAR_2} are my POKéMON pair.\\pMay I please be your partner on\\na tag team?",
+  "es": ""
+ },
+ {
+  "id": "0x28C7D9",
+  "clase": "tabla",
+  "en": "Ooh, thank you!\\nI’ll register at the counter right away!",
+  "es": ""
+ },
+ {
+  "id": "0x28C812",
+  "clase": "tabla",
+  "en": "Please?\\nMay I join you the next time?",
+  "es": ""
+ },
+ {
+  "id": "0x28C838",
+  "clase": "tabla",
+  "en": "Hiya! The name’s {STR_VAR_1}!\\nI’m a POKéMON BREEDER!",
+  "es": ""
+ },
+ {
+  "id": "0x28C864",
+  "clase": "tabla",
+  "en": "The POKéMON I’ve raised are one\\n{STR_VAR_1}-using {STR_VAR_2} and",
+  "es": ""
+ },
+ {
+  "id": "0x28C894",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_1}-using {STR_VAR_2}.\\pSound interesting?\\nHow about we form a tag team, then?",
+  "es": ""
+ },
+ {
+  "id": "0x28C8DC",
+  "clase": "tabla",
+  "en": "All righty!\\nYou leave the registration to me!",
+  "es": ""
+ },
+ {
+  "id": "0x28C90A",
+  "clase": "tabla",
+  "en": "You have to team up with me next time,\\nall right?",
+  "es": ""
+ },
+ {
+  "id": "0x28C93C",
+  "clase": "tabla",
+  "en": "I’m {STR_VAR_1}, and I’m proud to say\\nthat I am a POKéFAN.",
+  "es": ""
+ },
+ {
+  "id": "0x28C96E",
+  "clase": "tabla",
+  "en": "The darling POKéMON I’ve raised are\\none {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28C9A5",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}.\\pAren’t they just the cutest?\\nWe ought to make a team!",
+  "es": ""
+ },
+ {
+  "id": "0x28C9EB",
+  "clase": "tabla",
+  "en": "Thank you, dear!\\nI’ll be on my way to register!",
+  "es": ""
+ },
+ {
+  "id": "0x28CA1B",
+  "clase": "tabla",
+  "en": "My darling POKéMON are the best,\\nI’ll have you know. How annoying!",
+  "es": ""
+ },
+ {
+  "id": "0x28CA5E",
+  "clase": "tabla",
+  "en": "Hi, I’m SWIMMER {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x28CA72",
+  "clase": "tabla",
+  "en": "One {STR_VAR_1}-using {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x28CA82",
+  "clase": "dialogo",
+  "en": "and one {STR_VAR_1}-using\\n{STR_VAR_2} are what I’ve trained.\\pYou and me, let’s make a tag team.",
+  "es": ""
+ },
+ {
+  "id": "0x28CAD0",
+  "clase": "tabla",
+  "en": "That’s cool!\\nI’ll register the two of us.",
+  "es": ""
+ },
+ {
+  "id": "0x28CAFA",
+  "clase": "tabla",
+  "en": "If we meet again, you owe me\\na tag team!",
+  "es": ""
+ },
+ {
+  "id": "0x28CB23",
+  "clase": "tabla",
+  "en": "What’s happening?\\nI’m {STR_VAR_1}, and I’m a TRIATHLETE.",
+  "es": ""
+ },
+ {
+  "id": "0x28CB53",
+  "clase": "tabla",
+  "en": "I got a couple decent POKéMON.\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28CB85",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pIt’d be neat if we made a tag team\\ntogether, so how about it?",
+  "es": ""
+ },
+ {
+  "id": "0x28CBD3",
+  "clase": "tabla",
+  "en": "Right on!\\nYou wait while I register, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x28CBFE",
+  "clase": "tabla",
+  "en": "I expect you’ll let me join you\\nnext time, how’s that?",
+  "es": ""
+ },
+ {
+  "id": "0x28CC35",
+  "clase": "tabla",
+  "en": "I’m the TRIATHLETE {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x28CC4C",
+  "clase": "tabla",
+  "en": "One {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28CC5F",
+  "clase": "dialogo",
+  "en": "another {STR_VAR_2} that knows how\\nto use {STR_VAR_1}. That’s my pair.\\pWhat do you think?\\nWe’d make a good team, I’d say.",
+  "es": ""
+ },
+ {
+  "id": "0x28CCC7",
+  "clase": "tabla",
+  "en": "I like that answer!\\nI’ll get done with registration fast!",
+  "es": ""
+ },
+ {
+  "id": "0x28CD01",
+  "clase": "tabla",
+  "en": "You’ll give me another chance to form\\na partnership, won’t you?",
+  "es": ""
+ },
+ {
+  "id": "0x28CD41",
+  "clase": "tabla",
+  "en": "Hi, there! Hello!\\nI’m {STR_VAR_1}, and I’m a SWIMMER!",
+  "es": ""
+ },
+ {
+  "id": "0x28CD6E",
+  "clase": "tabla",
+  "en": "Check out what I’ve been raising!\\nOne {STR_VAR_2} with {STR_VAR_1} and",
+  "es": ""
+ },
+ {
+  "id": "0x28CDA3",
+  "clase": "dialogo",
+  "en": "one {STR_VAR_2} with {STR_VAR_1}!\\pSweet, huh?\\nIt’d be sweet to form a team, too!",
+  "es": ""
+ },
+ {
+  "id": "0x28CDE2",
+  "clase": "tabla",
+  "en": "Much obliged!\\nI’ll get this registration thing done!",
+  "es": ""
+ },
+ {
+  "id": "0x28CE17",
+  "clase": "tabla",
+  "en": "If we meet again, you have to team up\\nwith me. You’ll do that, right?",
+  "es": ""
+ },
+ {
+  "id": "0x28D65A",
+  "clase": "dialogo",
+  "en": "The 2nd set of opponents is next.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28D68B",
+  "clase": "dialogo",
+  "en": "The 3rd set of opponents is next.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28D6BC",
+  "clase": "dialogo",
+  "en": "The 4th set of opponents is next.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28D6ED",
+  "clase": "dialogo",
+  "en": "The 5th set of opponents is next.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28D71E",
+  "clase": "dialogo",
+  "en": "The 6th set of opponents is next.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28D74F",
+  "clase": "dialogo",
+  "en": "The 7th set of opponents is next.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28D8A0",
+  "clase": "dialogo",
+  "en": "Link standby…",
+  "es": ""
+ },
+ {
+  "id": "0x28D8AE",
+  "clase": "dialogo",
+  "en": "Your partner has retired.\\pYour BATTLE ROOM challenge\\nwill be canceled.",
+  "es": ""
+ },
+ {
+  "id": "0x28E04D",
+  "clase": "dialogo",
+  "en": "Would you like to challenge\\nthe SINGLE BATTLE Tournament?",
+  "es": ""
+ },
+ {
+  "id": "0x28E087",
+  "clase": "dialogo",
+  "en": "We hope to see you again.",
+  "es": ""
+ },
+ {
+  "id": "0x28E0A1",
+  "clase": "dialogo",
+  "en": "The SINGLE BATTLE Tournament\\nis exactly as the name suggests--\\la tournament of SINGLE BATTLES.\\pAll participating TRAINERS must\\nenter three POKéMON each.\\pIn each battle, one of the three\\nPOKéMON must be held in reserve.\\pThe other two POKéMON can battle\\none at a time.\\pChoose the two battling POKéMON after\\nexamining the opponent’s trio.\\pYou win the tournament by defeating\\nfour TRAINERS.\\pBattle Points are awarded to\\nthe tournament winner.\\pIf you want to interrupt your\\ntournament, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": ""
+ },
+ {
+  "id": "0x28E2D9",
+  "clase": "dialogo",
+  "en": "Before I show you to the BATTLE DOME,\\nI must save the data. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x28E323",
+  "clase": "dialogo",
+  "en": "The tournament offers two levels\\nof challenge, Level 50 and Open Level.\\lWhich is your choice?",
+  "es": ""
+ },
+ {
+  "id": "0x28E381",
+  "clase": "dialogo",
+  "en": "Now select the three POKéMON that\\nyou wish to enter, please.",
+  "es": ""
+ },
+ {
+  "id": "0x28E3BE",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou don’t have three eligible POKéMON.\\pAlso, the POKéMON must be holding\\ndifferent kinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pPlease come see me when you are ready.",
+  "es": ""
+ },
+ {
+  "id": "0x28E466",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou don’t have three eligible POKéMON.\\pYou must have three different POKéMON\\nof Level 50 or less to enter.\\pThey also must be holding different\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pPlease come see me when you are ready.",
+  "es": ""
+ },
+ {
+  "id": "0x28E54A",
+  "clase": "dialogo",
+  "en": "I will now show you to\\nthe BATTLE DOME.",
+  "es": ""
+ },
+ {
+  "id": "0x28E572",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pYou didn’t save before you quit your\\nchallenge last time.\\pBecause of that, your challenge so far\\nhas been disqualified. Sorry!",
+  "es": ""
+ },
+ {
+  "id": "0x28E5FC",
+  "clase": "dialogo",
+  "en": "Congratulations for winning\\nyour Battle Tournament!",
+  "es": ""
+ },
+ {
+  "id": "0x28E667",
+  "clase": "dialogo",
+  "en": "{PLAYER} received the prize\\n{STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x28E6D2",
+  "clase": "dialogo",
+  "en": "Thank you for playing!",
+  "es": ""
+ },
+ {
+  "id": "0x28E6E9",
+  "clase": "dialogo",
+  "en": "Your record will be saved.\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x28E711",
+  "clase": "dialogo",
+  "en": "We’ve been waiting for you!",
+  "es": ""
+ },
+ {
+  "id": "0x28E72D",
+  "clase": "dialogo",
+  "en": "Before I show you to the BATTLE DOME,\\nI must save the data. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x28E777",
+  "clase": "dialogo",
+  "en": "Where the strategies of TRAINERS\\nare put to the test!\\pWelcome to the BATTLE DOME!\\pI am your guide to the DOUBLE BATTLE\\nTournament.",
+  "es": ""
+ },
+ {
+  "id": "0x28E7FA",
+  "clase": "dialogo",
+  "en": "Would you like to challenge\\nthe DOUBLE BATTLE Tournament?",
+  "es": ""
+ },
+ {
+  "id": "0x28E834",
+  "clase": "dialogo",
+  "en": "The DOUBLE BATTLE Tournament\\nis exactly as the name suggests--\\la tournament of DOUBLE BATTLES.\\pAll participating TRAINERS must\\nenter three POKéMON each.\\pIn each battle, one of the three\\nPOKéMON must be held in reserve.\\pThe remaining two POKéMON must take\\npart in a DOUBLE BATTLE.\\pChoose the two battling POKéMON after\\nexamining the opponent’s trio.\\pYou win the tournament by defeating\\nfour TRAINERS.\\pBattle Points are awarded to\\nthe tournament winner.\\pIf you want to interrupt your\\ntournament, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": ""
+ },
+ {
+  "id": "0x28EA79",
+  "clase": "dialogo",
+  "en": "They’re the results of the last\\nLevel 50 SINGLE BATTLE Tournament.",
+  "es": ""
+ },
+ {
+  "id": "0x28EABC",
+  "clase": "dialogo",
+  "en": "They’re the results of the last\\nLevel 50 DOUBLE BATTLE Tournament.",
+  "es": ""
+ },
+ {
+  "id": "0x28EAFF",
+  "clase": "dialogo",
+  "en": "They’re the results of the last\\nOpen Level SINGLE BATTLE Tournament.",
+  "es": ""
+ },
+ {
+  "id": "0x28EB44",
+  "clase": "dialogo",
+  "en": "They’re the results of the last\\nOpen Level DOUBLE BATTLE Tournament.",
+  "es": ""
+ },
+ {
+  "id": "0x28EB89",
+  "clase": "dialogo",
+  "en": "Did you see it?\\nThe last Battle Tournament?\\pThe winner, {STR_VAR_1}, was seriously\\ntough.\\pYou should check out the results\\non the monitor beside the PC.",
+  "es": ""
+ },
+ {
+  "id": "0x28EC19",
+  "clase": "dialogo",
+  "en": "The BATTLE FRONTIER…\\nI’ve long dreamed about a place like it.",
+  "es": ""
+ },
+ {
+  "id": "0x28EC57",
+  "clase": "dialogo",
+  "en": "The BATTLE DOME\\nBecome the Unbeatable Superstar!",
+  "es": ""
+ },
+ {
+  "id": "0x28EC88",
+  "clase": "dialogo",
+  "en": "The ??????\\nUnder Construction!",
+  "es": ""
+ },
+ {
+  "id": "0x28ECA7",
+  "clase": "dialogo",
+  "en": "When a TRAINER chains tournament\\nwins at the BATTLE DOME, he or she\\lgains a reputation as a star.\\pTough TRAINERS are drawn by that\\nreputation to the BATTLE DOME.\\pA true superstar is a TRAINER who\\ncan keep winning tournaments.",
+  "es": ""
+ },
+ {
+  "id": "0x28ED89",
+  "clase": "dialogo",
+  "en": "I ran into one of the tournament\\nfavorites in the very first round.\\pOf course I got trashed…",
+  "es": ""
+ },
+ {
+  "id": "0x28EDE6",
+  "clase": "dialogo",
+  "en": "I would’ve won if I’d kept this POKéMON\\nheld in reserve.\\pYou need to check your opponent’s\\nPOKéMON carefully before choosing\\lyour battling POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x28EE7A",
+  "clase": "dialogo",
+  "en": "Congratulations!\\pYou defeated the DOME ACE and won\\nthe Battle Tournament!",
+  "es": ""
+ },
+ {
+  "id": "0x28EEC4",
+  "clase": "dialogo",
+  "en": "In recognition of your strategy--\\na thing of beauty it was, too--\\lwe award you these Battle Point(s)!",
+  "es": ""
+ },
+ {
+  "id": "0x28EF2A",
+  "clase": "dialogo",
+  "en": "Would you like to record your\\nlast BATTLE DOME match on your\\lFRONTIER PASS?",
+  "es": ""
+ },
+ {
+  "id": "0x28EF76",
+  "clase": "dialogo",
+  "en": "The Battle Tournament rules\\nare listed.",
+  "es": ""
+ },
+ {
+  "id": "0x28EF9E",
+  "clase": "dialogo",
+  "en": "Which heading do you want to read?",
+  "es": ""
+ },
+ {
+  "id": "0x28EFC1",
+  "clase": "dialogo",
+  "en": "The tournament matchups are drawn up\\nbased on the toughness of POKéMON\\lheld by TRAINERS.\\pThe matchups avoid having tough\\nTRAINERS face each other right away.",
+  "es": ""
+ },
+ {
+  "id": "0x28F05F",
+  "clase": "dialogo",
+  "en": "The tournament chart, or as we call it,\\nthe “Tree,” is available for viewing\\lin the Waiting Room from any guide.\\pThe Tournament Tree will provide\\nseveral kinds of data.\\pThe data on view includes the previous\\ntournament’s results, the POKéMON held\\lby TRAINERS, and the battle styles of\\lTRAINERS.",
+  "es": ""
+ },
+ {
+  "id": "0x28F186",
+  "clase": "dialogo",
+  "en": "If battling POKéMON faint at the same\\ntime--a double KO--in a tournament\\lmatch, the REFEREES will review\\lthe match and declare the winner.",
+  "es": ""
+ },
+ {
+  "id": "0x28F76F",
+  "clase": "dialogo",
+  "en": "Your 1st-round match is next.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28F79C",
+  "clase": "dialogo",
+  "en": "Your 2nd-round match is next.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28F7C9",
+  "clase": "dialogo",
+  "en": "Your semifinal match is next.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28F7F6",
+  "clase": "dialogo",
+  "en": "Your final match is next.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28F81F",
+  "clase": "dialogo",
+  "en": "Please choose the two POKéMON\\nthat are to appear in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x28F85B",
+  "clase": "dialogo",
+  "en": "Right this way, please.",
+  "es": ""
+ },
+ {
+  "id": "0x28F873",
+  "clase": "dialogo",
+  "en": "Thank you for competing!\\pI’ll restore your POKéMON to\\nfull health.",
+  "es": ""
+ },
+ {
+  "id": "0x28F8B6",
+  "clase": "dialogo",
+  "en": "All 1st-round matches have been\\ncompleted.\\pThese are the teams that advanced!",
+  "es": ""
+ },
+ {
+  "id": "0x28F904",
+  "clase": "dialogo",
+  "en": "All 2nd-round matches have been\\ncompleted.\\pThese are the teams that advanced!",
+  "es": ""
+ },
+ {
+  "id": "0x28F952",
+  "clase": "dialogo",
+  "en": "All semifinal matches have been\\ncompleted.\\pThese are the teams that advanced!",
+  "es": ""
+ },
+ {
+  "id": "0x28FAC8",
+  "clase": "dialogo",
+  "en": "{PLAYER}’s next opponent\\nis this TRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x28FAEC",
+  "clase": "dialogo",
+  "en": "The tournament is in the 1st round.",
+  "es": ""
+ },
+ {
+  "id": "0x28FB10",
+  "clase": "dialogo",
+  "en": "The tournament is in the 2nd round.",
+  "es": ""
+ },
+ {
+  "id": "0x28FB34",
+  "clase": "dialogo",
+  "en": "The tournament is in the semifinals.",
+  "es": ""
+ },
+ {
+  "id": "0x28FB59",
+  "clase": "dialogo",
+  "en": "The tournament is up to the final.",
+  "es": ""
+ },
+ {
+  "id": "0x28FB7C",
+  "clase": "dialogo",
+  "en": "Would you like to save and\\nquit the game?",
+  "es": ""
+ },
+ {
+  "id": "0x28FBA6",
+  "clase": "dialogo",
+  "en": "Would you like to retire from your\\nBattle Tournament challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x28FBE6",
+  "clase": "dialogo",
+  "en": "I am saving your data.\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x28FC41",
+  "clase": "dialogo",
+  "en": "Congratulations for advancing\\nto the final match.\\pFor the final match, you will challenge\\nthe DOME ACE TUCKER.\\pAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28FCBF",
+  "clase": "dialogo",
+  "en": "Congratulations for advancing\\nto the final match.\\pFor the final match, you will challenge\\nthe DOME ACE TUCKER.\\pAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28FD3D",
+  "clase": "dialogo",
+  "en": "Your final battle against TUCKER is\\nnext. Are you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x28FD76",
+  "clase": "dialogo",
+  "en": "Your final battle against TUCKER is\\nnext. Are you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x290B11",
+  "clase": "dialogo",
+  "en": "{PLAYER} is the winner!\\nCongratulations!",
+  "es": ""
+ },
+ {
+  "id": "0x290B34",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} is the winner!\\nCongratulations!",
+  "es": ""
+ },
+ {
+  "id": "0x290B57",
+  "clase": "dialogo",
+  "en": "{PLAYER} is the Level 50\\nBattle Tournament Champion!\\pCongratulations!",
+  "es": ""
+ },
+ {
+  "id": "0x290B97",
+  "clase": "dialogo",
+  "en": "{PLAYER} is the Open Level\\nBattle Tournament Champion!\\pCongratulations!",
+  "es": ""
+ },
+ {
+  "id": "0x290BD9",
+  "clase": "dialogo",
+  "en": "What an unbelievable finish!\\nWe have a double knockout!\\pIn this event, the Battle Tournament\\nrules call for a REFEREE’S decision.\\pPlease wait while the judging\\nis under way.",
+  "es": ""
+ },
+ {
+  "id": "0x290C87",
+  "clase": "dialogo",
+  "en": "The REFEREES have reached\\na decision!\\pThe winner is…\\nOh, my goodness!\\lThe winner is {STR_VAR_1}!\\lCongratulations!",
+  "es": ""
+ },
+ {
+  "id": "0x290CF0",
+  "clase": "dialogo",
+  "en": "The REFEREES have reached\\na decision!\\pThe winner is…\\nOh, my goodness!\\lThe winner is {PLAYER}!\\lCongratulations!",
+  "es": ""
+ },
+ {
+  "id": "0x290D59",
+  "clase": "dialogo",
+  "en": "The bright new hope!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290D6F",
+  "clase": "dialogo",
+  "en": "The rising star!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290D81",
+  "clase": "dialogo",
+  "en": "Will this TRAINER race to\\nthe championship?\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290DAE",
+  "clase": "dialogo",
+  "en": "Can the feat of a championship\\non the first try be achieved?\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290DEC",
+  "clase": "dialogo",
+  "en": "Can the loss of the last match\\nbe avenged?\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290E18",
+  "clase": "dialogo",
+  "en": "The TRAINER is on fire for\\nthe first championship try!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290E50",
+  "clase": "dialogo",
+  "en": "A win here means this TRAINER\\nadvances to the final!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290E86",
+  "clase": "dialogo",
+  "en": "Will the long-held dream of\\na championship finally come true?\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290EC5",
+  "clase": "dialogo",
+  "en": "The invincible champion!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290EDF",
+  "clase": "dialogo",
+  "en": "Can anyone hope to beat this\\nTRAINER?\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290F06",
+  "clase": "dialogo",
+  "en": "Do battles exist solely for\\nthis TRAINER?\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290F31",
+  "clase": "dialogo",
+  "en": "The current champion aiming to\\nretain the title!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290F63",
+  "clase": "dialogo",
+  "en": "The former champion has returned!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290F86",
+  "clase": "dialogo",
+  "en": "The former toughness has returned!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290FAA",
+  "clase": "dialogo",
+  "en": "Will this TRAINER do as expected\\nand advance to the finals?\\p",
+  "es": ""
+ },
+ {
+  "id": "0x290FE7",
+  "clase": "dialogo",
+  "en": "Will the former champ regain\\nlost glory?\\p",
+  "es": ""
+ },
+ {
+  "id": "0x291011",
+  "clase": "dialogo",
+  "en": "Feel the glow of a true master!",
+  "es": ""
+ },
+ {
+  "id": "0x291031",
+  "clase": "dialogo",
+  "en": "And now… The TRAINER standing in\\n{PLAYER}’s record-setting path…\\pYes! The one and only!\\nThe BATTLE DOME COMMISSIONER!\\lOur very own DOME ACE!\\lMake way for TUCKER!",
+  "es": ""
+ },
+ {
+  "id": "0x2910CD",
+  "clase": "dialogo",
+  "en": "Spectators: TUCKER! TUCKER!\\nTUCKER! TUCKER! TUCKER!",
+  "es": ""
+ },
+ {
+  "id": "0x291101",
+  "clase": "dialogo",
+  "en": "TUCKER: Ahahah!\\pDo you hear it? This crowd!\\nThey’re all itching to see our match!\\pAhahah!\\pI bet you’re twitching all over from\\nthe tension of getting to battle me!\\pBut don’t you worry about a thing!\\pI’m the no. 1 star of the BATTLE DOME!\\nI, TUCKER the DOME ACE, will bathe you\\lin my brilliant glow!",
+  "es": ""
+ },
+ {
+  "id": "0x29122C",
+  "clase": "dialogo",
+  "en": "Your strategy!\\nLet’s see it!",
+  "es": ""
+ },
+ {
+  "id": "0x291249",
+  "clase": "dialogo",
+  "en": "Unbelievable! It’s incredible!\\nThe victor is {PLAYER}!",
+  "es": ""
+ },
+ {
+  "id": "0x29127A",
+  "clase": "dialogo",
+  "en": "The winner is TUCKER!\\nThe DOME ACE has prevailed!\\pCongratulations, TUCKER!",
+  "es": ""
+ },
+ {
+  "id": "0x2912C5",
+  "clase": "dialogo",
+  "en": "TUCKER: Rules are rules!\\nLet me see your FRONTIER PASS.",
+  "es": ""
+ },
+ {
+  "id": "0x2912FD",
+  "clase": "dialogo",
+  "en": "The Tactics Symbol was embossed on\\nthe FRONTIER PASS!",
+  "es": ""
+ },
+ {
+  "id": "0x291333",
+  "clase": "dialogo",
+  "en": "… … … … … …\\pI sorely underestimated you. I won’t\\nmake the same mistake next time…",
+  "es": ""
+ },
+ {
+  "id": "0x291385",
+  "clase": "dialogo",
+  "en": "Can the win streak be stretched?\\nThe confidence is there!",
+  "es": ""
+ },
+ {
+  "id": "0x2913BF",
+  "clase": "dialogo",
+  "en": "Ladies and gentlemen!\\nBoys, girls, and POKéMON!\\pFinally!\\nFinally, the legend has returned!\\pYes, the name of that legend!\\nOur very own DOME ACE!\\lIt’s none other than TUCKER!",
+  "es": ""
+ },
+ {
+  "id": "0x29146C",
+  "clase": "dialogo",
+  "en": "TUCKER: Ah…\\nThe pummeling roar of the crowd…\\lTheir furnace-like heat of excitement…\\lThis is a wonderful place…\\pTo the crowd, I am the DOME ACE…\\nI represent their hopes and dreams…\\lI must never fade from their sight…\\pI must burn!\\nBrighter and more brilliant!\\lI must light all that gather here!",
+  "es": ""
+ },
+ {
+  "id": "0x291591",
+  "clase": "dialogo",
+  "en": "I will unleash all the power that\\nI possess! Right here and now!",
+  "es": ""
+ },
+ {
+  "id": "0x2915D2",
+  "clase": "dialogo",
+  "en": "TUCKER: You’re genuinely fantastic!\\pNever before! I haven’t ever lost in the\\ntimes I’ve had to unleash my power.\\pYes, quite fantastic!\\nYour FRONTIER PASS, please?",
+  "es": ""
+ },
+ {
+  "id": "0x291675",
+  "clase": "dialogo",
+  "en": "The Tactics Symbol took on\\na golden shine!",
+  "es": ""
+ },
+ {
+  "id": "0x2916A0",
+  "clase": "dialogo",
+  "en": "You’re strong, but above all,\\nyou have a unique charm!\\pIn you, I see a definite potential for\\na superstar like me.\\pI will very much look forward to\\nour next encounter!",
+  "es": ""
+ },
+ {
+  "id": "0x2917CA",
+  "clase": "dialogo",
+  "en": "The final match!\\p{PLAYER} versus the DOME ACE, TUCKER!\\pLet the battle begin!",
+  "es": ""
+ },
+ {
+  "id": "0x291811",
+  "clase": "dialogo",
+  "en": "The REFEREES have reached\\na decision!\\pThe winner is…\\nOh, my goodness!\\lThe winner is our very own DOME ACE!\\lIt’s TUCKER!\\pCongratulations! And thank you!\\nLet’s hear it for the DOME ACE, TUCKER!",
+  "es": ""
+ },
+ {
+  "id": "0x291F34",
+  "clase": "dialogo",
+  "en": "Do you wish to take\\nthe SINGLE BATTLE HALL challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x291F6A",
+  "clase": "dialogo",
+  "en": "In the BATTLE PALACE, there are\\nseveral auditoriums for SINGLE BATTLES\\lthat are named SINGLE BATTLE HALLS.\\pThe SINGLE BATTLES are conducted in\\nthe usual way, except with one crucial\\lrule that must be obeyed.\\pTRAINERS are permitted only to switch\\ntheir POKéMON in and out.\\pTRAINERS are otherwise forbidden to\\ncommand their POKéMON.\\pThe POKéMON are to behave according\\nto their nature and battle on their own.\\pYou must put your trust in your\\nPOKéMON and watch over them.\\pIf you achieve the honor of beating\\nseven TRAINERS in succession,\\lwe will present you with Battle Points.\\pIf you want to interrupt your\\nchallenge, you must save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": ""
+ },
+ {
+  "id": "0x29222B",
+  "clase": "dialogo",
+  "en": "When you have fortified your heart\\nand POKéMON, you must return.",
+  "es": ""
+ },
+ {
+  "id": "0x29226C",
+  "clase": "dialogo",
+  "en": "There are two BATTLE HALLS,\\nLevel 50 and Open Level.\\lWhich is your choice of a challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x2922C6",
+  "clase": "dialogo",
+  "en": "Sigh…\\pYou do not have the three POKéMON\\nrequired for the challenge.\\pTo enter, you must provide three\\ndifferent kinds of POKéMON.\\pThese POKéMON must all be of\\nLevel 50 or lower.\\pThey also must not be holding\\nthe same kinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pCome back when you have made\\nyour preparations.",
+  "es": ""
+ },
+ {
+  "id": "0x2923F1",
+  "clase": "dialogo",
+  "en": "Sigh…\\pYou do not have the three POKéMON\\nrequired for the challenge.\\pTo enter, you must provide three\\ndifferent kinds of POKéMON.\\pThey also must not be holding\\nthe same kinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pCome back when you have made\\nyour preparations.",
+  "es": ""
+ },
+ {
+  "id": "0x2924EC",
+  "clase": "dialogo",
+  "en": "Good. Now, you must select your\\nthree POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x29251B",
+  "clase": "dialogo",
+  "en": "I must save before I show you to\\nthe BATTLE HALL. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x29255B",
+  "clase": "dialogo",
+  "en": "Good.\\nNow, follow me.",
+  "es": ""
+ },
+ {
+  "id": "0x292571",
+  "clase": "dialogo",
+  "en": "I feel privileged for having seen\\nyour POKéMON’s exploits.\\pThe results will be recorded.\\nI must ask you to briefly wait.",
+  "es": ""
+ },
+ {
+  "id": "0x2925EA",
+  "clase": "dialogo",
+  "en": "To achieve a 7-win streak…\\pThe bonds that bind your heart with\\nyour POKéMON seem firm and true.",
+  "es": ""
+ },
+ {
+  "id": "0x29264A",
+  "clase": "dialogo",
+  "en": "Your feat will be recorded.\\nI must ask you to briefly wait.",
+  "es": ""
+ },
+ {
+  "id": "0x2926CE",
+  "clase": "dialogo",
+  "en": "You seem to have no space for\\nour prize.\\pYou should return when you have\\norganized your BAG.",
+  "es": ""
+ },
+ {
+  "id": "0x29272B",
+  "clase": "dialogo",
+  "en": "We have been waiting for you…",
+  "es": ""
+ },
+ {
+  "id": "0x292749",
+  "clase": "dialogo",
+  "en": "I must save before I show you to\\nthe BATTLE HALL. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x292789",
+  "clase": "dialogo",
+  "en": "Sigh…\\pYou failed to save before you ended\\nyour challenge the last time.\\pAs a result, your challenge has been\\ndisqualified. It is most unfortunate.",
+  "es": ""
+ },
+ {
+  "id": "0x292836",
+  "clase": "dialogo",
+  "en": "For a hardy fellow like me,\\nhardy POKéMON are the best.\\pOffense is the best defense!\\nA relentless attack is the ultimate!\\pBut that’s not what I wanted to chat\\nabout.\\pEvery so often a really cute lady\\nswings by here.\\pShe says that she can tell what\\nPOKéMON are thinking.\\pI don’t know about that part,\\nbut she is really cute.\\pHuh?\\nWhy are you looking at me like that?",
+  "es": ""
+ },
+ {
+  "id": "0x2929A4",
+  "clase": "dialogo",
+  "en": "Hmm…\\pIt appears that the nature of POKéMON\\nand the moves that they have been\\ltaught are the keys to battle here.\\pTo be more precise, it’s how well\\nthe moves match the nature of\\lthe POKéMON.\\pIf your POKéMON is in trouble and\\nunable to live up to its potential,\\lyou may need to examine how well\\lits moves match its nature.",
+  "es": ""
+ },
+ {
+  "id": "0x292AE5",
+  "clase": "dialogo",
+  "en": "My POKéMON is usually very docile.\\pBut when it’s in a BATTLE HALL,\\nit sometimes seems to become\\ltransformed into something wicked!\\pIt becomes totally intimidating.\\nIt’s shocking, even.",
+  "es": ""
+ },
+ {
+  "id": "0x292B9E",
+  "clase": "dialogo",
+  "en": "I wonder what sort of nature a POKéMON\\nwould have if it favored enfeebling its\\lopponents and chipping away slowly.\\pI’d be surprised if it was a LAX nature.\\pBut, nah, that can’t be right.",
+  "es": ""
+ },
+ {
+  "id": "0x292C59",
+  "clase": "dialogo",
+  "en": "Where the hearts of TRAINERS\\nare put to the test.\\pI welcome you to the BATTLE PALACE.\\pI accept challenges to the DOUBLE\\nBATTLE HALLS.",
+  "es": ""
+ },
+ {
+  "id": "0x292CDF",
+  "clase": "dialogo",
+  "en": "Do you wish to take\\nthe DOUBLE BATTLE HALL challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x292D15",
+  "clase": "dialogo",
+  "en": "In the BATTLE PALACE, there are\\nseveral auditoriums for DOUBLE BATTLES\\lthat are named DOUBLE BATTLE HALLS.\\pThe DOUBLE BATTLES are conducted in\\nthe usual way, except with one crucial\\lrule that must be obeyed.\\pTRAINERS are permitted only to switch\\ntheir POKéMON in and out.\\pTRAINERS are otherwise forbidden to\\ncommand their POKéMON.\\pThe POKéMON are to behave according\\nto their nature and battle on their own.\\pYou must put your trust in your\\nPOKéMON and watch over them.\\pIf you achieve the honor of beating\\nseven TRAINERS in succession,\\lwe will present you with Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": ""
+ }
+]

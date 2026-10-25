@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x320738",
+  "clase": "suelto",
+  "en": "that’s a part of PACIFIDLOG!",
+  "es": ""
+ },
+ {
+  "id": "0x320755",
+  "clase": "dialogo",
+  "en": "IAN: If you have two POKéMON,\\nwe’ll take you on!",
+  "es": ""
+ },
+ {
+  "id": "0x320786",
+  "clase": "dialogo",
+  "en": "If you can beat me, I’ll give you some\\ngreat information!",
+  "es": ""
+ },
+ {
+  "id": "0x3207C0",
+  "clase": "dialogo",
+  "en": "Oh?\\nDid I lose?",
+  "es": ""
+ },
+ {
+  "id": "0x3207D0",
+  "clase": "dialogo",
+  "en": "There is an odd place nearby.\\nThere’s a huge tower there.\\lWhy don’t you go take a look?",
+  "es": ""
+ },
+ {
+  "id": "0x320828",
+  "clase": "dialogo",
+  "en": "The people of PACIFIDLOG are\\na peaceful bunch.\\pThey never get angry.\\nThat goes for me, too.",
+  "es": ""
+ },
+ {
+  "id": "0x320884",
+  "clase": "dialogo",
+  "en": "Oops!",
+  "es": ""
+ },
+ {
+  "id": "0x32088A",
+  "clase": "dialogo",
+  "en": "Tch! …Oh, wait.\\nI’m not angry. Honestly!\\pBut, boy, you’re strong!\\nHahaha!",
+  "es": ""
+ },
+ {
+  "id": "0x3208D4",
+  "clase": "dialogo",
+  "en": "I used to catch colds all the time as\\na kid, but I became totally fit after\\lI started swimming.",
+  "es": ""
+ },
+ {
+  "id": "0x320934",
+  "clase": "dialogo",
+  "en": "I crave more power…",
+  "es": ""
+ },
+ {
+  "id": "0x320948",
+  "clase": "dialogo",
+  "en": "TRAINERS travel the fields and\\nmountains, so they must be fit, too.",
+  "es": ""
+ },
+ {
+  "id": "0x32098C",
+  "clase": "dialogo",
+  "en": "I try not to swim where the currents\\nare too strong.",
+  "es": ""
+ },
+ {
+  "id": "0x3209C1",
+  "clase": "dialogo",
+  "en": "Oh, please, no!",
+  "es": ""
+ },
+ {
+  "id": "0x3209D1",
+  "clase": "dialogo",
+  "en": "If I get swept away, I’ll lose all my\\nsense of place…",
+  "es": ""
+ },
+ {
+  "id": "0x320A07",
+  "clase": "dialogo",
+  "en": "Win or lose, you’ll never know until\\nyou try!",
+  "es": ""
+ },
+ {
+  "id": "0x320A35",
+  "clase": "dialogo",
+  "en": "Waah!\\nI sank in defeat!",
+  "es": ""
+ },
+ {
+  "id": "0x320A4D",
+  "clase": "dialogo",
+  "en": "I never battle when I know I’ll win.\\nI like to battle at the razor’s edge of\\lvictory and defeat!",
+  "es": ""
+ },
+ {
+  "id": "0x320AAE",
+  "clase": "dialogo",
+  "en": "I contemplate POKéMON 24 hours a day.\\nHow could you possibly beat me?",
+  "es": ""
+ },
+ {
+  "id": "0x320AF4",
+  "clase": "dialogo",
+  "en": "I lose.\\nI will concede defeat.",
+  "es": ""
+ },
+ {
+  "id": "0x320B13",
+  "clase": "dialogo",
+  "en": "Urggh…\\nYou’re a POKéMON fanatic, aren’t you?\\pYou must contemplate POKéMON 24 hours\\na day, don’t you?",
+  "es": ""
+ },
+ {
+  "id": "0x320B78",
+  "clase": "dialogo",
+  "en": "I’m always with my husband,\\nbut I can win even without him.",
+  "es": ""
+ },
+ {
+  "id": "0x320BB4",
+  "clase": "dialogo",
+  "en": "Oh, I guess I wasn’t good enough.",
+  "es": ""
+ },
+ {
+  "id": "0x320BD6",
+  "clase": "dialogo",
+  "en": "That young man over there looks just\\nlike my husband when he was young.\\pHe’s making me blush!",
+  "es": ""
+ },
+ {
+  "id": "0x320C34",
+  "clase": "dialogo",
+  "en": "Someone’s been watching me intently.\\nWas it you?",
+  "es": ""
+ },
+ {
+  "id": "0x320C65",
+  "clase": "dialogo",
+  "en": "Wow!\\nThat’s pretty strong, all right!",
+  "es": ""
+ },
+ {
+  "id": "0x320C8B",
+  "clase": "dialogo",
+  "en": "I can’t shake this feeling that\\nsomeone’s watching me.\\pI can’t concentrate!",
+  "es": ""
+ },
+ {
+  "id": "0x320CD7",
+  "clase": "dialogo",
+  "en": "Now where could my wife have gone?\\nI’m always with her.\\lI wonder if I can win on my own.",
+  "es": ""
+ },
+ {
+  "id": "0x320D30",
+  "clase": "dialogo",
+  "en": "Ah, I see that I couldn’t manage\\nto win on my own after all.",
+  "es": ""
+ },
+ {
+  "id": "0x320D6D",
+  "clase": "dialogo",
+  "en": "My wife must be looking for me.\\nI’d best go find her right away.",
+  "es": ""
+ },
+ {
+  "id": "0x320DAE",
+  "clase": "dialogo",
+  "en": "I liked training here by myself.\\nIt’s awful that all these people came!",
+  "es": ""
+ },
+ {
+  "id": "0x320DF6",
+  "clase": "dialogo",
+  "en": "Okay! I won’t complain about other\\npeople being here.",
+  "es": ""
+ },
+ {
+  "id": "0x320E2C",
+  "clase": "dialogo",
+  "en": "I suppose I can partner up with that\\nold man and challenge that other team.",
+  "es": ""
+ },
+ {
+  "id": "0x320E78",
+  "clase": "dialogo",
+  "en": "Did the currents carry you here, too?\\nThis must have been fated.\\lLet’s battle!",
+  "es": ""
+ },
+ {
+  "id": "0x320EC7",
+  "clase": "dialogo",
+  "en": "Strong!\\nToo much so!",
+  "es": ""
+ },
+ {
+  "id": "0x320EDC",
+  "clase": "dialogo",
+  "en": "It’s just my luck that a tough TRAINER\\nlike you would drift here…\\lI must be cursed…",
+  "es": ""
+ },
+ {
+  "id": "0x320F30",
+  "clase": "dialogo",
+  "en": "I’ve led a life of woe and misery…\\nI’ve been cast away, and this is where\\lI’ve drifted…",
+  "es": ""
+ },
+ {
+  "id": "0x320F88",
+  "clase": "dialogo",
+  "en": "Another loss…",
+  "es": ""
+ },
+ {
+  "id": "0x320F96",
+  "clase": "dialogo",
+  "en": "A life adrift…\\nI don’t want it anymore!",
+  "es": ""
+ },
+ {
+  "id": "0x320FBE",
+  "clase": "dialogo",
+  "en": "Welcome!\\nI’ve been expecting you!",
+  "es": ""
+ },
+ {
+  "id": "0x320FE0",
+  "clase": "dialogo",
+  "en": "No! Please!",
+  "es": ""
+ },
+ {
+  "id": "0x320FEC",
+  "clase": "dialogo",
+  "en": "A strong child TRAINER…\\nThat’s so annoying!",
+  "es": ""
+ },
+ {
+  "id": "0x321018",
+  "clase": "dialogo",
+  "en": "I want to win like everyone else, but I\\nwon’t raise POKéMON like everyone else.",
+  "es": ""
+ },
+ {
+  "id": "0x321068",
+  "clase": "dialogo",
+  "en": "Darn it!\\nMy way is still too slack!",
+  "es": ""
+ },
+ {
+  "id": "0x32108C",
+  "clase": "dialogo",
+  "en": "It’s way more fun to do things the way\\nI want than to be like everybody else.\\lI mean, that’s obvious!",
+  "es": ""
+ },
+ {
+  "id": "0x3210F2",
+  "clase": "dialogo",
+  "en": "I came all the way out here with my\\nBIRD POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x321124",
+  "clase": "dialogo",
+  "en": "You…\\nYou’re stunningly cool!",
+  "es": ""
+ },
+ {
+  "id": "0x321141",
+  "clase": "dialogo",
+  "en": "I’d like to go back to FORTREE,\\nbut I’ve grown to like this place, too.",
+  "es": ""
+ },
+ {
+  "id": "0x321189",
+  "clase": "dialogo",
+  "en": "I must have battled thousands\\nof times. I’ve lost count.",
+  "es": ""
+ },
+ {
+  "id": "0x3211C2",
+  "clase": "dialogo",
+  "en": "I may have lost thousands of times,\\nbut a loss still stings.",
+  "es": ""
+ },
+ {
+  "id": "0x3211FF",
+  "clase": "dialogo",
+  "en": "Keep at this, youngster. So you can\\nbecome like my husband and me.",
+  "es": ""
+ },
+ {
+  "id": "0x321242",
+  "clase": "dialogo",
+  "en": "Young people are too happy to go with\\nthe flow. They’re without direction.",
+  "es": ""
+ },
+ {
+  "id": "0x32128D",
+  "clase": "dialogo",
+  "en": "You have a firm sense of purpose.",
+  "es": ""
+ },
+ {
+  "id": "0x3212AF",
+  "clase": "dialogo",
+  "en": "Don’t let others lead you astray.\\nDon’t lose direction as you grow older.",
+  "es": ""
+ },
+ {
+  "id": "0x3212F9",
+  "clase": "dialogo",
+  "en": "Even those POKéMON that can swim are\\ncarried along by the rapid currents.",
+  "es": ""
+ },
+ {
+  "id": "0x321343",
+  "clase": "dialogo",
+  "en": "Aiyeeeeh!",
+  "es": ""
+ },
+ {
+  "id": "0x32134D",
+  "clase": "dialogo",
+  "en": "I think POKéMON enjoy the fast-running\\ncurrents around these parts.",
+  "es": ""
+ },
+ {
+  "id": "0x321391",
+  "clase": "dialogo",
+  "en": "My LUVDISC are looking for a fun\\nmatch. Will you join us?",
+  "es": ""
+ },
+ {
+  "id": "0x3213CB",
+  "clase": "dialogo",
+  "en": "Oopsie!",
+  "es": ""
+ },
+ {
+  "id": "0x3213D3",
+  "clase": "dialogo",
+  "en": "There’s a collector who’s after\\nthe SCALES of LUVDISC.",
+  "es": ""
+ },
+ {
+  "id": "0x32140A",
+  "clase": "dialogo",
+  "en": "Okeydokey! That’s enough rest, gang!\\nIt’s time for a match!",
+  "es": ""
+ },
+ {
+  "id": "0x321446",
+  "clase": "dialogo",
+  "en": "Tuckered out again…",
+  "es": ""
+ },
+ {
+  "id": "0x32145A",
+  "clase": "dialogo",
+  "en": "My BIRD POKéMON get tired quickly after\\na long flight…",
+  "es": ""
+ },
+ {
+  "id": "0x321491",
+  "clase": "dialogo",
+  "en": "You’re a POKéMON TRAINER.\\nNo need for words. We battle now.",
+  "es": ""
+ },
+ {
+  "id": "0x3214E5",
+  "clase": "dialogo",
+  "en": "It was I who challenged you, and yet\\nI lost. I am deeply shamed…",
+  "es": ""
+ },
+ {
+  "id": "0x321526",
+  "clase": "dialogo",
+  "en": "The savage tide in this area serves to\\nmake us stronger than ever.",
+  "es": ""
+ },
+ {
+  "id": "0x321569",
+  "clase": "dialogo",
+  "en": "I willingly concede defeat.",
+  "es": ""
+ },
+ {
+  "id": "0x321585",
+  "clase": "dialogo",
+  "en": "We will return for more training at\\nMETEOR FALLS.\\pIf you’d like, you should go, too.\\nIt will definitely toughen you up!",
+  "es": ""
+ },
+ {
+  "id": "0x3215FD",
+  "clase": "dialogo",
+  "en": "O-our boat!\\nThe tide carried it away!",
+  "es": ""
+ },
+ {
+  "id": "0x321623",
+  "clase": "dialogo",
+  "en": "Awawawawah!\\nPlease, stop! Please!",
+  "es": ""
+ },
+ {
+  "id": "0x321645",
+  "clase": "dialogo",
+  "en": "If we can’t SURF, how are we supposed\\nto get home?\\pActually, I know a fainted POKéMON\\ncan still SURF, but it feels wrong.",
+  "es": ""
+ },
+ {
+  "id": "0x3216BF",
+  "clase": "dialogo",
+  "en": "Can your POKéMON dodge our\\nlightning-quick attacks?",
+  "es": ""
+ },
+ {
+  "id": "0x3216F3",
+  "clase": "dialogo",
+  "en": "I never knew such a technique existed!\\nYou’ve defeated us thoroughly.",
+  "es": ""
+ },
+ {
+  "id": "0x321739",
+  "clase": "dialogo",
+  "en": "I haven’t lost my passion for speed.\\nI will try harder.",
+  "es": ""
+ },
+ {
+  "id": "0x321771",
+  "clase": "dialogo",
+  "en": "My POKéMON can’t be taken down\\neasily!",
+  "es": ""
+ },
+ {
+  "id": "0x321798",
+  "clase": "dialogo",
+  "en": "You’re kidding!\\nExplain how I lost!",
+  "es": ""
+ },
+ {
+  "id": "0x3217BC",
+  "clase": "dialogo",
+  "en": "Haha!\\nYou won, all right!\\pI’ll work my way back up by taking on\\nTRAINERS I happen to meet!",
+  "es": ""
+ },
+ {
+  "id": "0x321817",
+  "clase": "dialogo",
+  "en": "Listen, have you seen another SAILOR\\naround here?",
+  "es": ""
+ },
+ {
+  "id": "0x321849",
+  "clase": "dialogo",
+  "en": "Now, that’s something!",
+  "es": ""
+ },
+ {
+  "id": "0x321860",
+  "clase": "dialogo",
+  "en": "Our boat drifted out to sea.\\pMy buddy’s a timid fellow, so I’m\\nworried about him.",
+  "es": ""
+ },
+ {
+  "id": "0x321A11",
+  "clase": "dialogo",
+  "en": "REPEL’s effect wore off!\\nUse another?",
+  "es": ""
+ },
+ {
+  "id": "0x321A37",
+  "clase": "dialogo",
+  "en": "Lure’s effect wore off…",
+  "es": ""
+ },
+ {
+  "id": "0x321A4F",
+  "clase": "dialogo",
+  "en": "Lure’s effect wore off!\\nUse another?",
+  "es": ""
+ },
+ {
+  "id": "0x321A74",
+  "clase": "dialogo",
+  "en": "MARIO used the\\n{STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x321B61",
+  "clase": "dialogo",
+  "en": "Ding-dong! Time’s up!\\nYour SAFARI Game is over.",
+  "es": ""
+ },
+ {
+  "id": "0x321B91",
+  "clase": "dialogo",
+  "en": "You’ve run out of SAFARI BALLS.\\nYour SAFARI Game is over.",
+  "es": ""
+ },
+ {
+  "id": "0x321BCB",
+  "clase": "dialogo",
+  "en": "Would you like to place a {PO}{KE}{BL}{OC}{K}\\non the {PO}{KE}{BL}{OC}{K} FEEDER?",
+  "es": ""
+ },
+ {
+  "id": "0x321C00",
+  "clase": "dialogo",
+  "en": "The {STR_VAR_1} you left\\nbefore is still here.",
+  "es": ""
+ },
+ {
+  "id": "0x321C26",
+  "clase": "dialogo",
+  "en": "The {STR_VAR_1} was placed\\non the {PO}{KE}{BL}{OC}{K} FEEDER.",
+  "es": ""
+ },
+ {
+  "id": "0x321C4D",
+  "clase": "dialogo",
+  "en": "Welcome to the SAFARI ZONE!\\pHere, you may witness many kinds of\\nPOKéMON rarely seen in HOENN.\\pAnd, you’ll see them in their wild,\\nuntamed state in natural habitats.\\pWhat’s more, we’ve thrown open the\\ngates to POKéMON TRAINERS.\\pYou’re encouraged to catch POKéMON\\nfor keeps!\\pCome in and enjoy the SAFARI ZONE!",
+  "es": ""
+ },
+ {
+  "id": "0x321D81",
+  "clase": "dialogo",
+  "en": "Welcome to the SAFARI ZONE!\\nIs it your first time here?",
+  "es": ""
+ },
+ {
+  "id": "0x321DB9",
+  "clase": "dialogo",
+  "en": "Come in and enjoy the SAFARI ZONE!",
+  "es": ""
+ },
+ {
+  "id": "0x321DDC",
+  "clase": "dialogo",
+  "en": "When you enter the SAFARI ZONE, you\\nstart with 30 SAFARI BALLS for\\lcatching POKéMON.\\pThe SAFARI Game is over when you run\\nout of SAFARI BALLS, or when you’ve\\lwalked 500 steps.\\pCome in and enjoy the SAFARI ZONE!",
+  "es": ""
+ },
+ {
+  "id": "0x321EAF",
+  "clase": "dialogo",
+  "en": "Welcome to the SAFARI ZONE!\\pAll you can catch for just ¥500!\\nWould you like to play a SAFARI Game?",
+  "es": ""
+ },
+ {
+  "id": "0x321F12",
+  "clase": "dialogo",
+  "en": "Okay.\\nPlease play another time!",
+  "es": ""
+ },
+ {
+  "id": "0x321F32",
+  "clase": "dialogo",
+  "en": "You don’t have enough money.\\nSorry.",
+  "es": ""
+ },
+ {
+  "id": "0x321F56",
+  "clase": "dialogo",
+  "en": "That will be ¥500, please.",
+  "es": ""
+ },
+ {
+  "id": "0x321F71",
+  "clase": "dialogo",
+  "en": "Here are your SAFARI BALLS.",
+  "es": ""
+ },
+ {
+  "id": "0x321F8D",
+  "clase": "dialogo",
+  "en": "{PLAYER} received 30 SAFARI BALLS.",
+  "es": ""
+ },
+ {
+  "id": "0x321FAA",
+  "clase": "dialogo",
+  "en": "We’ll let you know when your game\\nis over.\\pSo, until then, enjoy yourself, please!\\nOff you go on your wild excursion!",
+  "es": ""
+ },
+ {
+  "id": "0x322020",
+  "clase": "dialogo",
+  "en": "Excuse me!\\nYour PC BOX is full.",
+  "es": ""
+ },
+ {
+  "id": "0x322040",
+  "clase": "dialogo",
+  "en": "Excuse me!\\nYou seem to be without a {PO}{KE}{BL}{OC}{K} CASE.\\pYour SAFARI Game will be much more\\nfruitful if you use {PO}{KE}{BL}{OC}{K}S.\\pPlease come back with a {PO}{KE}{BL}{OC}{K} CASE.\\pYou may obtain a {PO}{KE}{BL}{OC}{K} CASE from\\nthe LILYCOVE CONTEST HALL.",
+  "es": ""
+ },
+ {
+  "id": "0x32210F",
+  "clase": "dialogo",
+  "en": "You still have time left. Would you like\\nto exit the SAFARI ZONE now?",
+  "es": ""
+ },
+ {
+  "id": "0x322155",
+  "clase": "dialogo",
+  "en": "Please enjoy the rest of your wild\\nadventure!",
+  "es": ""
+ },
+ {
+  "id": "0x322183",
+  "clase": "dialogo",
+  "en": "Okay.\\pI’ll take back your remaining SAFARI\\nBALLS.\\pThank you for playing.\\nWe hope to see you again.",
+  "es": ""
+ },
+ {
+  "id": "0x3221E6",
+  "clase": "dialogo",
+  "en": "Good luck!\\pIf you need anything, don’t hesitate\\nto tell me, please!",
+  "es": ""
+ },
+ {
+  "id": "0x32222A",
+  "clase": "dialogo",
+  "en": "Did you know?\\pIf you put a {PO}{KE}{BL}{OC}{K} in that square box,\\nPOKéMON gather around.",
+  "es": ""
+ },
+ {
+  "id": "0x322276",
+  "clase": "dialogo",
+  "en": "I want to keep going deeper, but I\\nforgot to bring a BIKE.\\pSomething tells me that rare POKéMON\\nlive in the outlying areas.",
+  "es": ""
+ },
+ {
+  "id": "0x3222F2",
+  "clase": "dialogo",
+  "en": "Sometimes, when I toss a {PO}{KE}{BL}{OC}{K} at \\nPOKéMON, it gets ignored.\\pDo POKéMON have likes and dislikes\\nabout what they eat?",
+  "es": ""
+ },
+ {
+  "id": "0x322367",
+  "clase": "dialogo",
+  "en": "Gasp… Gasp…\\nI…made it out here…but…\\pI’m exhausted… I don’t have the\\nenergy to catch POKéMON…",
+  "es": ""
+ },
+ {
+  "id": "0x3223C4",
+  "clase": "dialogo",
+  "en": "I’m on a mission to find WATER POKéMON\\nyou don’t see in HOENN.\\pDo you have any idea where the lake is?",
+  "es": ""
+ },
+ {
+  "id": "0x32242B",
+  "clase": "dialogo",
+  "en": "I’m going to catch a lot of rare POKéMON\\nhere and trade them with my friends!",
+  "es": ""
+ },
+ {
+  "id": "0x322479",
+  "clase": "dialogo",
+  "en": "I put a {PO}{KE}{BL}{OC}{K} on the {PO}{KE}{BL}{OC}{K} FEEDER.\\nBut it seems to have disappeared.\\pI guess POKéMON must have eaten it\\nwithout me noticing.",
+  "es": ""
+ },
+ {
+  "id": "0x3224F6",
+  "clase": "dialogo",
+  "en": "SAFARI ZONE TRAINER TIP!\\pThrow {PO}{KE}{BL}{OC}{K}S at wild POKéMON to make\\nthem less likely to flee.",
+  "es": ""
+ },
+ {
+  "id": "0x32254E",
+  "clase": "dialogo",
+  "en": "“Relieve your tired feet.”\\nREST HOUSE",
+  "es": ""
+ },
+ {
+  "id": "0x322574",
+  "clase": "dialogo",
+  "en": "I don’t have any {PO}{KE}{BL}{OC}{K}S, but I caught\\na good number of POKéMON.\\pYou can improve your chances of making\\na catch by getting closer to them\\lbefore throwing a SAFARI BALL.",
+  "es": ""
+ },
+ {
+  "id": "0x32261C",
+  "clase": "dialogo",
+  "en": "If you use {PO}{KE}{BL}{OC}{K}S, wild POKéMON won’t\\nbe so quick to run away.\\pIt’s not much use to give {PO}{KE}{BL}{OC}{K}S to\\nPOKéMON that don’t flee easily.",
+  "es": ""
+ },
+ {
+  "id": "0x32269F",
+  "clase": "dialogo",
+  "en": "If you put a {PO}{KE}{BL}{OC}{K} on the FEEDER,\\nPOKéMON are attracted to it.\\pI think POKéMON with the same sort of\\nnature are drawn by a certain {PO}{KE}{BL}{OC}{K}.",
+  "es": ""
+ },
+ {
+  "id": "0x322729",
+  "clase": "dialogo",
+  "en": "This area is still under construction.\\nIt’s off-limits, sorry!",
+  "es": ""
+ },
+ {
+  "id": "0x322768",
+  "clase": "dialogo",
+  "en": "The SAFARI ZONE’s expansion project\\nis finished now.\\pWe hope you will enjoy the new area.",
+  "es": ""
+ },
+ {
+  "id": "0x3227C2",
+  "clase": "dialogo",
+  "en": "This area is still under construction.\\nIt’s off-limits, sorry!",
+  "es": ""
+ },
+ {
+  "id": "0x322801",
+  "clase": "dialogo",
+  "en": "Wow! Whee! I haven’t seen any of\\nthese POKéMON before!",
+  "es": ""
+ },
+ {
+  "id": "0x322838",
+  "clase": "dialogo",
+  "en": "The POKéMON in this area are all\\nnew to me.\\pAnd I’m allowed to catch these rare\\nPOKéMON! Too cool!",
+  "es": ""
+ },
+ {
+  "id": "0x32289B",
+  "clase": "dialogo",
+  "en": "The POKéMON around here seem to be\\nfrom somewhere other than HOENN.",
+  "es": ""
+ },
+ {
+  "id": "0x3228DF",
+  "clase": "dialogo",
+  "en": "I only have a couple SAFARI BALLS left.\\pI’m having a hard time trying to\\ndecide what I should catch.",
+  "es": ""
+ },
+ {
+  "id": "0x322944",
+  "clase": "dialogo",
+  "en": "I heard that you can see PIKACHU here.\\nWhere might one be?",
+  "es": ""
+ },
+ {
+  "id": "0x32297F",
+  "clase": "dialogo",
+  "en": "Oh, boo!\\nI can’t seem to catch anything!\\pI’ll end up wasting the admission\\nprice if I don’t catch something!",
+  "es": ""
+ },
+ {
+  "id": "0x322A89",
+  "clase": "suelto",
+  "en": "You don’t have enough COINS.",
+  "es": ""
+ },
+ {
+  "id": "0x322AA6",
+  "clase": "suelto",
+  "en": "Special rate table right now!",
+  "es": ""
+ },
+ {
+  "id": "0x322AC4",
+  "clase": "suelto",
+  "en": "Place your wager with the + Control\\nPad, then press the A Button.",
+  "es": ""
+ },
+ {
+  "id": "0x322B06",
+  "clase": "suelto",
+  "en": "It’s a hit!",
+  "es": ""
+ },
+ {
+  "id": "0x322B12",
+  "clase": "suelto",
+  "en": "Jackpot!",
+  "es": ""
+ },
+ {
+  "id": "0x322B1B",
+  "clase": "suelto",
+  "en": "Nothing doing!",
+  "es": ""
+ },
+ {
+  "id": "0x322B2A",
+  "clase": "suelto",
+  "en": "You’ve won {STR_VAR_1} COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x322B3F",
+  "clase": "suelto",
+  "en": "No COINS left…",
+  "es": ""
+ },
+ {
+  "id": "0x322B4E",
+  "clase": "suelto",
+  "en": "Keep playing?",
+  "es": ""
+ },
+ {
+  "id": "0x322B5C",
+  "clase": "suelto",
+  "en": "The ROULETTE board will be cleared.",
+  "es": ""
+ },
+ {
+  "id": "0x322B9C",
+  "clase": "suelto",
+  "en": "Your COIN CASE is full!\\nCoins can be exchanged for prizes.",
+  "es": ""
+ },
+ {
+  "id": "0x322BD7",
+  "clase": "dialogo",
+  "en": "PROF. BIRCH: Ah, {PLAYER}{KUN}!\\pAre you curious about how your\\nPOKéDEX is coming along?",
+  "es": ""
+ },
+ {
+  "id": "0x322C26",
+  "clase": "dialogo",
+  "en": "Hm? Oh, you haven’t caught enough\\nPOKéMON to make it worthwhile.",
+  "es": ""
+ },
+ {
+  "id": "0x322C67",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pSo, you’ve seen {STR_VAR_1} POKéMON,\\nand you’ve caught {STR_VAR_2} POKéMON…",
+  "es": ""
+ },
+ {
+  "id": "0x322CA7",
+  "clase": "tabla",
+  "en": "Check your TATTLEDEX to see\\nwhere CAPTURES are!",
+  "es": ""
+ },
+ {
+  "id": "0x322CD7",
+  "clase": "tabla",
+  "en": "I guess you’re getting the hang\\nof it. But, it gets harder from here.",
+  "es": ""
+ },
+ {
+  "id": "0x322D1D",
+  "clase": "dialogo",
+  "en": "Some POKéMON only appear in\\ncertain areas.\\lYou must be persistent.",
+  "es": ""
+ },
+ {
+  "id": "0x322D60",
+  "clase": "dialogo",
+  "en": "Well, it could use more quantity,\\nbut this is looking more like\\la POKéDEX now.",
+  "es": ""
+ },
+ {
+  "id": "0x322DAF",
+  "clase": "tabla",
+  "en": "This is coming along pretty good.\\nKeep up the effort.",
+  "es": ""
+ },
+ {
+  "id": "0x322DE5",
+  "clase": "tabla",
+  "en": "Are you using any RODS?\\nThere are many POKéMON in the sea.",
+  "es": ""
+ },
+ {
+  "id": "0x322E20",
+  "clase": "tabla",
+  "en": "Instead of just catching POKéMON,\\nhow about making them evolve, too?",
+  "es": ""
+ },
+ {
+  "id": "0x322E65",
+  "clase": "dialogo",
+  "en": "This is going to be a fantastic\\nPOKéDEX.\\lThat’s the feeling I’m getting.",
+  "es": ""
+ },
+ {
+  "id": "0x322EAE",
+  "clase": "tabla",
+  "en": "You’ve collected this many…\\nYour talent is remarkable!",
+  "es": ""
+ },
+ {
+  "id": "0x322EE5",
+  "clase": "dialogo",
+  "en": "Have you visited the SAFARI ZONE?\\pI hear there are some POKéMON that\\ncan only be caught there.",
+  "es": ""
+ },
+ {
+  "id": "0x322F44",
+  "clase": "dialogo",
+  "en": "You’ve finally reached\\nthe 100-kind mark.\\pThis is an impressive POKéDEX!",
+  "es": ""
+ },
+ {
+  "id": "0x322F8D",
+  "clase": "tabla",
+  "en": "There might be POKéMON that can be\\nfound using ROCK SMASH.",
+  "es": ""
+ },
+ {
+  "id": "0x322FC8",
+  "clase": "tabla",
+  "en": "You should get some more POKéMON\\nby trading with others.",
+  "es": ""
+ },
+ {
+  "id": "0x323001",
+  "clase": "dialogo",
+  "en": "I’ve heard of POKéMON that evolve\\nwhen they come to fully love their\\lTRAINERS.",
+  "es": ""
+ },
+ {
+  "id": "0x323050",
+  "clase": "dialogo",
+  "en": "I had no idea that there were so\\nmany POKéMON species in the HOENN\\lregion.",
+  "es": ""
+ },
+ {
+  "id": "0x32309B",
+  "clase": "dialogo",
+  "en": "On occasion, some POKéMON appear\\nin large numbers like outbreaks.\\pDon’t miss opportunities like\\nthose.",
+  "es": ""
+ },
+ {
+  "id": "0x323102",
+  "clase": "dialogo",
+  "en": "One can get a very good idea about\\nthe POKéMON of the HOENN region\\lby looking through your POKéDEX.",
+  "es": ""
+ },
+ {
+  "id": "0x323166",
+  "clase": "dialogo",
+  "en": "I would say you already qualify as\\na POKéMON PROFESSOR, and a good\\lone, too!",
+  "es": ""
+ },
+ {
+  "id": "0x3231B3",
+  "clase": "tabla",
+  "en": "With a POKéDEX this complete,\\nyou’re a real professional at this!",
+  "es": ""
+ },
+ {
+  "id": "0x3231F5",
+  "clase": "dialogo",
+  "en": "You’re very close to completing\\nthis POKéDEX.\\lI can feel it in my bones!",
+  "es": ""
+ },
+ {
+  "id": "0x32323E",
+  "clase": "tabla",
+  "en": "Congratulations!\\nYour TATTLEDEX is complete!",
+  "es": ""
+ },
+ {
+  "id": "0x32326B",
+  "clase": "dialogo",
+  "en": "Hmhm…\\nOn a nationwide basis…\\pYou’ve seen {STR_VAR_1} POKéMON,\\nand you’ve caught {STR_VAR_2} POKéMON…",
+  "es": ""
+ },
+ {
+  "id": "0x3232BE",
+  "clase": "dialogo",
+  "en": "This is the C.A.P. LOTTERY CORNER.\\pAll shoppers at our DEPARTMENT STORE\\nget to draw a C.A.P. LOTO TICKET.\\pIf the LOTO TICKET’s number matches\\nthe ID number of any of your CAPTURES,\\lyou will receive a fabulous gift.\\pWould you like to draw a C.A.P.\\nLOTO TICKET?",
+  "es": ""
+ },
+ {
+  "id": "0x3233C2",
+  "clase": "dialogo",
+  "en": "Please do visit again.",
+  "es": ""
+ },
+ {
+  "id": "0x3233D9",
+  "clase": "dialogo",
+  "en": "Please do visit again.",
+  "es": ""
+ },
+ {
+  "id": "0x3233F0",
+  "clase": "dialogo",
+  "en": "Please pick a LOTO TICKET.\\n…{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}…{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}…{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x323433",
+  "clase": "dialogo",
+  "en": "The LOTO TICKET number is {STR_VAR_1}.\\pI need to run a check on this number\\nto see if it matches any of your\\lCAPTURES’ ID numbers. Please wait.",
+  "es": ""
+ },
+ {
+  "id": "0x3234BA",
+  "clase": "dialogo",
+  "en": "Congratulations!\\pThe ID number of your team’s\\n{STR_VAR_1} matches your\\lLOTO TICKET’s number!",
+  "es": ""
+ },
+ {
+  "id": "0x32350E",
+  "clase": "dialogo",
+  "en": "Congratulations!\\pThe ID number of your PC-boxed\\n{STR_VAR_1} matches your\\lLOTO TICKET’s number!",
+  "es": ""
+ },
+ {
+  "id": "0x323564",
+  "clase": "dialogo",
+  "en": "I’m sorry.\\nNone of the numbers matched.",
+  "es": ""
+ },
+ {
+  "id": "0x32358C",
+  "clase": "dialogo",
+  "en": "Two digits matched, so you win the\\nthird prize!\\lYou’ve won the {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x3235CF",
+  "clase": "dialogo",
+  "en": "Three digits matched, so you win the\\nsecond prize!\\lYou’ve won the {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x323615",
+  "clase": "dialogo",
+  "en": "Four digits matched, so you win the\\nfirst prize!\\lYou’ve won the {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x323659",
+  "clase": "dialogo",
+  "en": "Oh, my goodness, all five digits\\nmatched!\\pYou’ve won the jackpot prize!\\nYou’ve won the {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x3236B4",
+  "clase": "dialogo",
+  "en": "Oh?\\nYou seem to have no room for this.\\pPlease make room in your BAG and\\nlet me know.",
+  "es": ""
+ },
+ {
+  "id": "0x323709",
+  "clase": "dialogo",
+  "en": "{PLAYER}?\\nYes, I’ve been expecting you.\\pThis is the prize we’ve been holding\\nfor you.",
+  "es": ""
+ },
+ {
+  "id": "0x323759",
+  "clase": "dialogo",
+  "en": "Please do visit again.",
+  "es": ""
+ },
+ {
+  "id": "0x323770",
+  "clase": "dialogo",
+  "en": "The ferry to SLATEPORT is…\\pI beg your pardon?\\nCan we sail to this place on the map?\\pI know someone who will help you better.\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x3237FA",
+  "clase": "dialogo",
+  "en": "The ferry to SLATEPORT is…\\pOh?\\nThat PASS…",
+  "es": ""
+ },
+ {
+  "id": "0x323824",
+  "clase": "dialogo",
+  "en": "Aye, mate, are you the one who brought\\nthat mighty odd PASS?\\pI’ll tell you, you’re trying to reach a\\ntiny spit of an island far in the south.\\pThere’s no telling what we’ll encounter\\nonce we reach there, aye.\\lThat shivers my timbers!\\pAll aboard!",
+  "es": ""
+ },
+ {
+  "id": "0x323919",
+  "clase": "dialogo",
+  "en": "Aye, mate, there’s nothing here to\\nsee or do on this forgettable island.\\pWhat say we sail back to LILYCOVE?",
+  "es": ""
+ },
+ {
+  "id": "0x323985",
+  "clase": "dialogo",
+  "en": "Aye, right, then!\\nSail home we will!",
+  "es": ""
+ },
+ {
+  "id": "0x3239AA",
+  "clase": "dialogo",
+  "en": "Aye, right, as you like, then.",
+  "es": ""
+ },
+ {
+  "id": "0x3239C9",
+  "clase": "dialogo",
+  "en": "“All dreams are but another reality.\\nNever forget…”",
+  "es": ""
+ },
+ {
+  "id": "0x3239FD",
+  "clase": "dialogo",
+  "en": "“Those whose memories fade seek to\\ncarve them in their hearts…”",
+  "es": ""
+ },
+ {
+  "id": "0x323C65",
+  "clase": "dialogo",
+  "en": "DAD: Hi, {PLAYER}!\\pI just received a very rare BERRY.\\nI’d like you to have it.",
+  "es": ""
+ },
+ {
+  "id": "0x323CAE",
+  "clase": "dialogo",
+  "en": "If you see BERRIES growing in loamy\\nsoil, feel free to take them.\\pBut make sure you plant a BERRY in the\\nsame spot. That’s common courtesy.\\pHere, I’ll share this with you.",
+  "es": ""
+ },
+ {
+  "id": "0x323D5A",
+  "clase": "dialogo",
+  "en": "The way you look, you must be a\\nTRAINER, no?\\pTRAINERS often make POKéMON hold\\nBERRIES.\\pIt’s up to you whether to grow BERRIES\\nor use them.",
+  "es": ""
+ },
+ {
+  "id": "0x323DE5",
+  "clase": "dialogo",
+  "en": "I watered the plants every day.\\nThey grew lots of flowers.\\pAnd they gave me lots of BERRIES, too.\\pHere you go!\\nYou can have it!",
+  "es": ""
+ },
+ {
+  "id": "0x323E65",
+  "clase": "dialogo",
+  "en": "I’m going to try really hard and make\\nBERRIES in different colors.\\pI hope you try hard, too!",
+  "es": ""
+ },
+ {
+  "id": "0x323EC2",
+  "clase": "dialogo",
+  "en": "I wonder what color BERRIES I’ll look\\nfor today?",
+  "es": ""
+ },
+ {
+  "id": "0x323EF3",
+  "clase": "dialogo",
+  "en": "I love using the BERRY CRUSH machine,\\nso I’m collecting BERRIES.\\pI’ll share one with you, if you’d like.",
+  "es": ""
+ },
+ {
+  "id": "0x323F5C",
+  "clase": "dialogo",
+  "en": "You should try the BERRY CRUSH\\nmachine with your friends.",
+  "es": ""
+ },
+ {
+  "id": "0x323F96",
+  "clase": "dialogo",
+  "en": "Which BERRY should be planted?\\nShould you use or hoard BERRIES?\\pIt’s fun to think about.",
+  "es": ""
+ },
+ {
+  "id": "0x323FEF",
+  "clase": "dialogo",
+  "en": "BERRIES grow by soaking up sunlight.\\pWe help the BERRIES grow by watering\\nthem regularly.\\pIt’s an expression of love, isn’t it?",
+  "es": ""
+ },
+ {
+  "id": "0x32406F",
+  "clase": "dialogo",
+  "en": "Yes, yes.\\nYou understand what I mean.\\pYou should take this.",
+  "es": ""
+ },
+ {
+  "id": "0x3240AB",
+  "clase": "dialogo",
+  "en": "Oh… But it is important to make your\\nown impressions, I guess…\\pYou can have this.",
+  "es": ""
+ },
+ {
+  "id": "0x3240FD",
+  "clase": "dialogo",
+  "en": "I think that BERRY is rare.\\nI hope you raise it with loving care.",
+  "es": ""
+ },
+ {
+  "id": "0x32413F",
+  "clase": "dialogo",
+  "en": "I’ll get more BERRIES from\\nthe BERRY MASTER.",
+  "es": ""
+ },
+ {
+  "id": "0x32416C",
+  "clase": "dialogo",
+  "en": "When it gets right down to it…\\pThe same way suits suit me perfectly,\\na crisp breeze suits the sea.\\pAnd you, a BERRY suits you to a “T”…\\pWhy should that be so?",
+  "es": ""
+ },
+ {
+  "id": "0x32420B",
+  "clase": "dialogo",
+  "en": "When it gets right down to it…\\pIt’s because you’re a TRAINER!",
+  "es": ""
+ },
+ {
+  "id": "0x324249",
+  "clase": "dialogo",
+  "en": "When it gets right down to it…\\pThe way dignified simplicity suits me,\\n{PO}{KE}{BL}{OC}{K}S perfectly suit POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x3242AE",
+  "clase": "dialogo",
+  "en": "You may call me the BERRY MASTER.\\pI dream of filling the world with\\nbeautiful flowers, so I raise BERRIES\\land hand them out to everyone.\\pYou’re deserving of one!",
+  "es": ""
+ },
+ {
+  "id": "0x324350",
+  "clase": "dialogo",
+  "en": "Why be stingy?\\nTake another!",
+  "es": ""
+ },
+ {
+  "id": "0x32436D",
+  "clase": "dialogo",
+  "en": "Be sure to visit the PRETTY PETAL\\nflower shop near RUSTBORO.\\pLet flowers fill the world!",
+  "es": ""
+ },
+ {
+  "id": "0x3243C6",
+  "clase": "dialogo",
+  "en": "I’m done for today.\\nCome again another day.\\pLet flowers fill the world!",
+  "es": ""
+ },
+ {
+  "id": "0x32440E",
+  "clase": "dialogo",
+  "en": "The way my husband grows BERRIES,\\noh, he’s the best in the world.\\pHe makes me proud, that he does.\\pIncidentally, child, have you heard\\na good saying lately?",
+  "es": ""
+ },
+ {
+  "id": "0x3244AB",
+  "clase": "dialogo",
+  "en": "Ah! What a remarkable saying!\\nInspirational, it is!\\pI want you to have this.",
+  "es": ""
+ },
+ {
+  "id": "0x3244F8",
+  "clase": "dialogo",
+  "en": "Oh! A good saying it is.\\nYou’re quite remarkable.\\pI want you to have this.",
+  "es": ""
+ },
+ {
+  "id": "0x324543",
+  "clase": "dialogo",
+  "en": "Our four grandchildren should become\\nmore accomplished than my husband.\\pJoy never goes out of my life!",
+  "es": ""
+ },
+ {
+  "id": "0x3245AA",
+  "clase": "dialogo",
+  "en": "Ah…",
+  "es": ""
+ },
+ {
+  "id": "0x3245AE",
+  "clase": "dialogo",
+  "en": "Hello!\\pThis is the PRETTY PETAL flower shop.\\nSpreading flowers all over the world!",
+  "es": ""
+ },
+ {
+  "id": "0x324601",
+  "clase": "dialogo",
+  "en": "{PLAYER}{KUN}, would you like to learn about\\nBERRIES?",
+  "es": ""
+ },
+ {
+  "id": "0x32462E",
+  "clase": "dialogo",
+  "en": "Your name is?\\p{PLAYER}{KUN}.\\nThat’s a nice name.\\p{PLAYER}{KUN}, would you like to learn about\\nBERRIES?",
+  "es": ""
+ },
+ {
+  "id": "0x324683",
+  "clase": "dialogo",
+  "en": "BERRIES grow on trees that thrive\\nonly in soft, loamy soil.\\pIf you take some BERRIES, be sure to\\nplant one in the loamy soil again.\\pA planted BERRY will soon sprout,\\ngrow into a plant, flower beautifully,\\lthen grow BERRIES again.\\pI want to see the whole wide world\\nfilled with beautiful flowers.\\lThat’s my dream.\\pPlease help me, {PLAYER}{KUN}. Plant BERRIES\\nand bring more flowers into the world.",
+  "es": ""
+ },
+ {
+  "id": "0x324807",
+  "clase": "dialogo",
+  "en": "Flowers bring so much happiness to\\npeople, don’t they?",
+  "es": ""
+ },
+ {
+  "id": "0x32483E",
+  "clase": "dialogo",
+  "en": "Hello!\\pThe more attention you give to flowers,\\nthe more beautifully they bloom.\\pYou’ll like tending flowers. I’m sure\\nof it. You can have this.",
+  "es": ""
+ },
+ {
+  "id": "0x3248CE",
+  "clase": "dialogo",
+  "en": "While BERRY plants are growing,\\nwater them with the WAILMER PAIL.\\pOh, another thing.\\pIf you don’t pick BERRIES for a while,\\nthey’ll drop off onto the ground.\\lBut they’ll sprout again.\\pIsn’t that awesome?\\nIt’s like they have the will to live.",
+  "es": ""
+ },
+ {
+  "id": "0x3249C0",
+  "clase": "dialogo",
+  "en": "I’m trying to be like my big sisters.\\nI’m growing flowers, too!\\pHere you go!\\nIt’s for you!",
+  "es": ""
+ },
+ {
+  "id": "0x324A1B",
+  "clase": "dialogo",
+  "en": "You can plant a BERRY and grow it big,\\nor you can make a POKéMON hold it.\\pBut now they have a machine that mixes\\nup different BERRIES and makes candies\\lfor POKéMON.\\pI want some candy, too.",
+  "es": ""
+ },
+ {
+  "id": "0x324AD8",
+  "clase": "dialogo",
+  "en": "Hi, what’s your name?\\p… … …  … … …  … … …\\nOkay. That’s nice!\\pMy name is KIRI.\\pMy mommy and daddy named me that so\\nI would grow healthy and warmhearted.\\lThat’s what they wished.\\pYou can have one of these.",
+  "es": ""
+ },
+ {
+  "id": "0x324BA4",
+  "clase": "dialogo",
+  "en": "KIRI will give you this BERRY, too!\\nI really like it lots!",
+  "es": ""
+ },
+ {
+  "id": "0x324BDF",
+  "clase": "dialogo",
+  "en": "I wonder what kind of wish is included\\nin your name.",
+  "es": ""
+ },
+ {
+  "id": "0x324C14",
+  "clase": "dialogo",
+  "en": "Spring, summer, autumn, and winter.\\pIf you’re born in springtime, do you like\\nthe spring, and if you’re born in the\\lsummer, do you like the summer?",
+  "es": ""
+ },
+ {
+  "id": "0x324CA8",
+  "clase": "dialogo",
+  "en": "Then KIRI was born in the autumn,\\nso I love the autumn!\\pWhich season do you like?",
+  "es": ""
+ },
+ {
+  "id": "0x324CFA",
+  "clase": "dialogo",
+  "en": "Oh…\\nIt doesn’t matter…\\pThere’s so much that I want to know…",
+  "es": ""
+ },
+ {
+  "id": "0x324D36",
+  "clase": "dialogo",
+  "en": "Are you planning on going deep\\nin there?\\pHow about bringing me back some\\nSHOAL SALT and SHOAL SHELLS?\\pI can make you something good if\\nyou bring me the ingredients.",
+  "es": ""
+ },
+ {
+  "id": "0x324DDB",
+  "clase": "dialogo",
+  "en": "If you bring me four each of the\\nSHOAL SALT and SHOAL SHELLS,\\lI can make you a SHELL BELL…\\pYou can get those ingredients\\nevery day.",
+  "es": ""
+ },
+ {
+  "id": "0x324E5F",
+  "clase": "dialogo",
+  "en": "Oh, hey! SHOAL SALT and SHOAL SHELLS!\\nAnd enough of them, too!\\pWould you like me to make you\\na SHELL BELL with them?",
+  "es": ""
+ },
+ {
+  "id": "0x324ED4",
+  "clase": "dialogo",
+  "en": "All righty, then! I’ll make you\\na SHELL BELL right away.\\p… … … … … … … …\\n… … … … … … … …\\pThere! Done!",
+  "es": ""
+ },
+ {
+  "id": "0x324F3A",
+  "clase": "dialogo",
+  "en": "Have a POKéMON hold on to that.\\nIt’ll love it, that’s for certain.\\pWhy, the SHELL BELL’s chime…\\nIt’s simply sublime!\\pYou can get its ingredients every day,\\nso I can make you more.",
+  "es": ""
+ },
+ {
+  "id": "0x324FEE",
+  "clase": "dialogo",
+  "en": "Oh… Is that so…\\nI wanted to make a SHELL BELL…",
+  "es": ""
+ },
+ {
+  "id": "0x32501D",
+  "clase": "dialogo",
+  "en": "You don’t have space in your BAG\\nif I were to make it for you.\\pYou should make room and come back\\nfor a SHELL BELL.",
+  "es": ""
+ },
+ {
+  "id": "0x325091",
+  "clase": "dialogo",
+  "en": "There was some SHOAL SALT here.\\nBut, there’s nothing here now.",
+  "es": ""
+ },
+ {
+  "id": "0x3250D0",
+  "clase": "dialogo",
+  "en": "There was a SHOAL SHELL here.\\nBut, there’s nothing here now.",
+  "es": ""
+ },
+ {
+  "id": "0x32510D",
+  "clase": "dialogo",
+  "en": "There’s a set of picture books.",
+  "es": ""
+ },
+ {
+  "id": "0x32512D",
+  "clase": "dialogo",
+  "en": "It’s filled with all sorts of books.",
+  "es": ""
+ },
+ {
+  "id": "0x325152",
+  "clase": "dialogo",
+  "en": "POKéMON magazines!\\nPOKéMON PAL…\\pPOKéMON HANDBOOK…\\nADORABLE POKéMON…",
+  "es": ""
+ },
+ {
+  "id": "0x325196",
+  "clase": "dialogo",
+  "en": "This vase looks expensive…\\nPeered inside…\\pBut, it was empty.",
+  "es": ""
+ },
+ {
+  "id": "0x3251D3",
+  "clase": "dialogo",
+  "en": "MARIO rummages through the trash...\\pNothing but half-eaten MUSHROOMS...",
+  "es": ""
+ },
+ {
+  "id": "0x32521B",
+  "clase": "dialogo",
+  "en": "The shelves brim with all sorts of\\nmerchandise.",
+  "es": ""
+ },
+ {
+  "id": "0x32524B",
+  "clase": "dialogo",
+  "en": "A blueprint of some sort?\\nIt’s too complicated!",
+  "es": ""
+ },
+ {
+  "id": "0x3259D1",
+  "clase": "dialogo",
+  "en": "I’ve recently developed an obsession\\nfor {STR_VAR_1} things…",
+  "es": ""
+ },
+ {
+  "id": "0x325A05",
+  "clase": "dialogo",
+  "en": "Oh…\\nThank you for last time…",
+  "es": ""
+ },
+ {
+  "id": "0x325A22",
+  "clase": "dialogo",
+  "en": "Before, I think it was {STR_VAR_3}…\\p{STR_VAR_3} gave me one {STR_VAR_2},\\nsaying it was {STR_VAR_1}.\\pBut it wasn’t {STR_VAR_1}.\\nNot in the least bit.",
+  "es": ""
+ },
+ {
+  "id": "0x325A8A",
+  "clase": "dialogo",
+  "en": "Before, {STR_VAR_3} gave me a very\\n{STR_VAR_1} {STR_VAR_2}.\\pI cherish it now.",
+  "es": ""
+ },
+ {
+  "id": "0x325ABD",
+  "clase": "dialogo",
+  "en": "Listen, if you have anything that\\nis {STR_VAR_1}, will you share it\\lwith me?",
+  "es": ""
+ },
+ {
+  "id": "0x325B01",
+  "clase": "dialogo",
+  "en": "…Really?\\nWhat will you give me?",
+  "es": ""
+ },
+ {
+  "id": "0x325B21",
+  "clase": "dialogo",
+  "en": "Is that so?\\nThen, it’s good-bye…",
+  "es": ""
+ },
+ {
+  "id": "0x325B42",
+  "clase": "dialogo",
+  "en": "Oh…\\nYou’re not willing to share?",
+  "es": ""
+ },
+ {
+  "id": "0x325B63",
+  "clase": "dialogo",
+  "en": "Oh?\\nThat {STR_VAR_2} is {STR_VAR_1}?\\p…Oh, is that right?\\pWell, I owe you a thanks anyway.\\nI’ll try to cherish it…",
+  "es": ""
+ },
+ {
+  "id": "0x325BC3",
+  "clase": "dialogo",
+  "en": "Oh…\\pThat’s a quite {STR_VAR_1}\\n{STR_VAR_2}…\\pIsn’t it nice?\\nIt’s so dreamy…\\pThank you…\\nI will cherish this…",
+  "es": ""
+ },
+ {
+  "id": "0x325C1C",
+  "clase": "dialogo",
+  "en": "…Oh, oh, oh…\\pThis is amazing!\\nThis really is {STR_VAR_1}!\\pI never knew that one {STR_VAR_2}\\ncould be this {STR_VAR_1}!\\pThank you!\\pI will treasure this for the rest\\nof my life!",
+  "es": ""
+ },
+ {
+  "id": "0x325CB1",
+  "clase": "dialogo",
+  "en": "I’ll give you this wonderful item in\\nreturn for your fabulous gift.\\pI hope you will cherish it…",
+  "es": ""
+ },
+ {
+  "id": "0x325D11",
+  "clase": "dialogo",
+  "en": "Oh, you can’t have it if you don’t have\\nthe space for it.\\pPlease come see me when you get\\nyour BAG organized…",
+  "es": ""
+ },
+ {
+  "id": "0x325D7F",
+  "clase": "dialogo",
+  "en": "I’m the QUIZ LADY!\\nI love quizzes!",
+  "es": ""
+ },
+ {
+  "id": "0x325DA2",
+  "clase": "dialogo",
+  "en": "Oh?\\pI’m waiting for a challenger to answer\\nthe quiz you made.\\pWe can chat another time, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x325E00",
+  "clase": "dialogo",
+  "en": "I’m waiting for someone to challenge\\na quiz this {STR_VAR_1} thought up!",
+  "es": ""
+ },
+ {
+  "id": "0x325E40",
+  "clase": "dialogo",
+  "en": "If you answer correctly, you can win\\nfabulous prizes!\\pWould you like to take the quiz\\nchallenge?",
+  "es": ""
+ },
+ {
+  "id": "0x325EB9",
+  "clase": "dialogo",
+  "en": "Oh, how boring!\\nBye-bye!",
+  "es": ""
+ },
+ {
+  "id": "0x325ED2",
+  "clase": "dialogo",
+  "en": "Awww!\\nYou’re going to quit?",
+  "es": ""
+ },
+ {
+  "id": "0x325EEE",
+  "clase": "dialogo",
+  "en": "Please take the quiz challenge\\nanother time!",
+  "es": ""
+ },
+ {
+  "id": "0x325F1B",
+  "clase": "dialogo",
+  "en": "You’re amazing! You’ve got it right!\\nYou’re one sharp customer!",
+  "es": ""
+ },
+ {
+  "id": "0x325F5B",
+  "clase": "dialogo",
+  "en": "Congratulations!\\nYou’ve got the quiz right!\\pYou’ve won a prize provided by\\n{STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x325FBE",
+  "clase": "dialogo",
+  "en": "Oh? Your BAG is filled up!\\nCome see me when you have room.",
+  "es": ""
+ },
+ {
+  "id": "0x325FF9",
+  "clase": "dialogo",
+  "en": "Hmm… Wrong!\\nThe correct answer is “{STR_VAR_3}”!",
+  "es": ""
+ },
+ {
+  "id": "0x326021",
+  "clase": "dialogo",
+  "en": "Too bad!\\pI get to keep the quiz prize\\n{STR_VAR_1} now!",
+  "es": ""
+ },
+ {
+  "id": "0x32604F",
+  "clase": "dialogo",
+  "en": "Listen, listen!\\nWould you like to make your own quiz?",
+  "es": ""
+ },
+ {
+  "id": "0x326085",
+  "clase": "dialogo",
+  "en": "Oh, I see…\\nWell, maybe next time!",
+  "es": ""
+ },
+ {
+  "id": "0x3260A7",
+  "clase": "dialogo",
+  "en": "Okay, the first thing you have to do\\nis pick the prize for the person that\\lanswers your quiz correctly.\\pBut beware, if the person taking\\nthe quiz can’t get it right, I get to\\lkeep the prize!",
+  "es": ""
+ },
+ {
+  "id": "0x326166",
+  "clase": "dialogo",
+  "en": "If you don’t choose a prize,\\nyour quiz can’t be made.\\pAre you going to quit making\\nyour quiz?",
+  "es": ""
+ },
+ {
+  "id": "0x3261C4",
+  "clase": "dialogo",
+  "en": "Oh, how nice!\\nThat’s a wonderful prize!\\pNext, you need to write your quiz\\nquestion and its answer.",
+  "es": ""
+ },
+ {
+  "id": "0x326227",
+  "clase": "dialogo",
+  "en": "Are you going to quit writing\\nyour quiz question?",
+  "es": ""
+ },
+ {
+  "id": "0x32628A",
+  "clase": "dialogo",
+  "en": "Thank you!\\nYou’ve put together a nice quiz.\\pI’ll go look for someone who’ll take\\nyour quiz challenge right away.",
+  "es": ""
+ },
+ {
+  "id": "0x3262FB",
+  "clase": "dialogo",
+  "en": "I’m the CONTEST LADY!\\nI sure do love CONTESTS!",
+  "es": ""
+ },
+ {
+  "id": "0x32632A",
+  "clase": "dialogo",
+  "en": "Thanks for your {PO}{KE}{BL}{OC}{K} before!",
+  "es": ""
+ },
+ {
+  "id": "0x326348",
+  "clase": "dialogo",
+  "en": "This is my friend {STR_VAR_1}!\\nIt’s the epitome of {STR_VAR_2}!\\pBut I think that it will display\\neven more {STR_VAR_2}!",
+  "es": ""
+ },
+ {
+  "id": "0x3263A5",
+  "clase": "dialogo",
+  "en": "So, I need your help!\\pPlease, may I have one {PO}{KE}{BL}{OC}{K}?\\nAll I’m asking for is one!\\p…Oh, but…\\nDon’t you have a {PO}{KE}{BL}{OC}{K} CASE?\\lThat’s no good. Next time, then!",
+  "es": ""
+ },
+ {
+  "id": "0x32643C",
+  "clase": "dialogo",
+  "en": "So, I need your help!\\pPlease, may I have one {PO}{KE}{BL}{OC}{K}?\\nAll I’m asking for is one!",
+  "es": ""
+ },
+ {
+  "id": "0x32648B",
+  "clase": "dialogo",
+  "en": "Awww!\\nI can’t have one {PO}{KE}{BL}{OC}{K}?!",
+  "es": ""
+ },
+ {
+  "id": "0x3264AA",
+  "clase": "dialogo",
+  "en": "Sheesh!\\nWhat a cheapskate!",
+  "es": ""
+ },
+ {
+  "id": "0x3264C5",
+  "clase": "dialogo",
+  "en": "Yay!\\nThank you!\\pI’ll feed my POKéMON your {PO}{KE}{BL}{OC}{K}\\nright away.",
+  "es": ""
+ },
+ {
+  "id": "0x326501",
+  "clase": "dialogo",
+  "en": "…It doesn’t seem to have changed\\nin any way at all…\\pHmm…\\pOh, well!\\nThank you very much!",
+  "es": ""
+ },
+ {
+  "id": "0x326559",
+  "clase": "dialogo",
+  "en": "Oh, yay!\\nIt’s really delighted!\\pI think it really improved {STR_VAR_1}’s\\n{STR_VAR_2} quality, too.\\pThank you so much!",
+  "es": ""
+ },
+ {
+  "id": "0x3265BD",
+  "clase": "dialogo",
+  "en": "Hmm…\\pI think we may be ready to enter\\nsome CONTESTS.\\pIf you see us in one somewhere,\\nI hope you’ll cheer for us.",
+  "es": ""
+ },
+ {
+  "id": "0x32662E",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1}: Guguuh!",
+  "es": ""
+ },
+ {
+  "id": "0x32663A",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1}: Igigigiiih!",
+  "es": ""
+ },
+ {
+  "id": "0x32664A",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1}: Baaarun…",
+  "es": ""
+ },
+ {
+  "id": "0x326657",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1}: Pikka!",
+  "es": ""
+ },
+ {
+  "id": "0x326662",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1}: Umyaaaan!",
+  "es": ""
+ },
+ {
+  "id": "0x326670",
+  "clase": "dialogo",
+  "en": "Hi! {PLAYER}{KUN}, hello!\\nThis is {STR_VAR_1}.\\pI saw this {STR_VAR_2} a while back\\nbut I couldn’t catch it.\\pIt was so close, too!\\nWell, see you again!",
+  "es": ""
+ },
+ {
+  "id": "0x3266EC",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}{KUN}.\\nIt’s {STR_VAR_1}.\\pI tried to catch a nice {STR_VAR_2}\\na little while ago.\\pBut, it got away.\\nI was sure disappointed!\\pOkay, bye!",
+  "es": ""
+ },
+ {
+  "id": "0x326767",
+  "clase": "dialogo",
+  "en": "Hey there, {PLAYER}!\\nIt’s me, {STR_VAR_1}.\\pI just took a shot at catching\\nthis {STR_VAR_2}, but it took off.\\pI came oh so close, too!\\pIt spoiled my day…\\nAll right, see you!",
+  "es": ""
+ },
+ {
+  "id": "0x3267FC",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here.\\pYou know the POKéMON {STR_VAR_2}?\\nI came close to getting one.\\pIt was just a while back.\\nI thought I had it but it escaped.\\pIf I see it again, I’ll get it for\\nsure, though.\\pOkay, catch you later.",
+  "es": ""
+ },
+ {
+  "id": "0x3268CB",
+  "clase": "dialogo",
+  "en": "Hiya, {PLAYER}{KUN}!\\nIt’s {STR_VAR_1}.\\lCatching any POKéMON lately?\\pA little while ago I came close to\\nnabbing one, but it got loose.\\pRight, take care!",
+  "es": ""
+ },
+ {
+  "id": "0x326951",
+  "clase": "dialogo",
+  "en": "Hey, {PLAYER}{KUN}.\\n{STR_VAR_1} here.\\lCaught any POKéMON lately?\\pI nearly nabbed one the other day.\\nBut it evaded me somehow.\\pYou take care.",
+  "es": ""
+ },
+ {
+  "id": "0x3269CC",
+  "clase": "dialogo",
+  "en": "…Uh, {PLAYER}{KUN}?\\nIt’s me, {STR_VAR_1}.\\pOh, wait! Wait!\\nI can catch this {STR_VAR_2}…\\pAaarrrgh! It bolted loose!\\nThat wasn’t just close!",
+  "es": ""
+ },
+ {
+  "id": "0x326A3C",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, how do you do?\\nThis is {STR_VAR_1} speaking.\\pHave you had success catching\\nPOKéMON lately?\\pI came very close a little while\\nago, but my target got free.\\pI need to try harder!\\nSee you again!",
+  "es": ""
+ },
+ {
+  "id": "0x326AFB",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hi there!\\nThis is {STR_VAR_1}!\\pSo? Are you getting more POKéMON\\ntogether?\\pI’m having a rotten time of it!\\nThey all get away from me!\\pSee you!",
+  "es": ""
+ },
+ {
+  "id": "0x326B8A",
+  "clase": "dialogo",
+  "en": "Oh, {PLAYER}{KUN}, hello…\\nThis is {STR_VAR_1}.\\pListen, I came within a whisker of\\ncatching this {STR_VAR_2}…\\pBut, it gave me the slip…\\pI need to try harder.\\nSee you around.",
+  "es": ""
+ }
+]

@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x2F50A0",
+  "clase": "dialogo",
+  "en": "The link partners appear to have\\nmade different selections.",
+  "es": ""
+ },
+ {
+  "id": "0x2F50DC",
+  "clase": "dialogo",
+  "en": "Please do visit again.",
+  "es": ""
+ },
+ {
+  "id": "0x2F50F3",
+  "clase": "dialogo",
+  "en": "The number of participants is\\nincorrect.",
+  "es": ""
+ },
+ {
+  "id": "0x2F511C",
+  "clase": "dialogo",
+  "en": "The SINGLE BATTLE Mode can’t be\\nplayed by {STR_VAR_1} players.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5152",
+  "clase": "dialogo",
+  "en": "The DOUBLE BATTLE Mode can’t be\\nplayed by {STR_VAR_1} players.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5188",
+  "clase": "dialogo",
+  "en": "There must be four players to play\\nthis Battle Mode.",
+  "es": ""
+ },
+ {
+  "id": "0x2F51BD",
+  "clase": "dialogo",
+  "en": "Please confirm the number of\\nplayers and start again.",
+  "es": ""
+ },
+ {
+  "id": "0x2F51F3",
+  "clase": "dialogo",
+  "en": "The link will be terminated if you\\nleave the room. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x2F5234",
+  "clase": "dialogo",
+  "en": "Terminating link…\\nYou will be escorted out of\\lthe room. Please wait.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5279",
+  "clase": "dialogo",
+  "en": "This TRAINER is too busy to\\nnotice…",
+  "es": ""
+ },
+ {
+  "id": "0x2F529D",
+  "clase": "dialogo",
+  "en": "Score! Got to look at {STR_VAR_1}’s\\nTRAINER CARD!",
+  "es": ""
+ },
+ {
+  "id": "0x2F52C6",
+  "clase": "dialogo",
+  "en": "Score! Got to look at {STR_VAR_1}’s\\nTRAINER CARD!\\pIt’s a {STR_VAR_2} card!",
+  "es": ""
+ },
+ {
+  "id": "0x2F52FF",
+  "clase": "dialogo",
+  "en": "Please take your place and start\\nyour battle.",
+  "es": ""
+ },
+ {
+  "id": "0x2F532D",
+  "clase": "dialogo",
+  "en": "Please take your seat and start\\nyour trade.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5359",
+  "clase": "dialogo",
+  "en": "Thanks for coming.",
+  "es": ""
+ },
+ {
+  "id": "0x2F536C",
+  "clase": "dialogo",
+  "en": "The TRAINER CARD data will\\nbe overwritten.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5397",
+  "clase": "dialogo",
+  "en": "I hope to see you again!",
+  "es": ""
+ },
+ {
+  "id": "0x2F53B0",
+  "clase": "dialogo",
+  "en": "I’m awfully sorry.\\pWe’re not set up to conduct trades\\nwith TRAINERS far away in another\\lregion yet…",
+  "es": ""
+ },
+ {
+  "id": "0x2F5414",
+  "clase": "dialogo",
+  "en": "The other TRAINER is not ready.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5434",
+  "clase": "dialogo",
+  "en": "You have at least one CAPTURE\\nthat can’t be taken.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5467",
+  "clase": "dialogo",
+  "en": "Please take your seat and wait.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5487",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} sent over one\\n{STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x2F549C",
+  "clase": "dialogo",
+  "en": "Sorry, there is a transmission error.\\pYou may not mix records with  \\nJapanese Ruby or Sapphire games.\\pAlso, you can’t mix records with\\nJapanese Emerald and overseas Ruby\\lor Sapphire games at the same time.",
+  "es": ""
+ },
+ {
+  "id": "0x2F556A",
+  "clase": "dialogo",
+  "en": "The Wireless Adapter is not\\nconnected properly.",
+  "es": ""
+ },
+ {
+  "id": "0x2F559A",
+  "clase": "dialogo",
+  "en": "Participants are asked to step up\\nto the reception counter.",
+  "es": ""
+ },
+ {
+  "id": "0x2F55EA",
+  "clase": "tabla",
+  "en": "You may trade your CAPTURE here\\nwith another TRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5620",
+  "clase": "tabla",
+  "en": "You may battle with your friends\\nhere.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5647",
+  "clase": "tabla",
+  "en": "Two to five TRAINERS can make\\nBERRY POWDER together.",
+  "es": ""
+ },
+ {
+  "id": "0x2F567C",
+  "clase": "tabla",
+  "en": "The records of two to four players\\ncan be mixed together.",
+  "es": ""
+ },
+ {
+  "id": "0x2F56E7",
+  "clase": "tabla",
+  "en": "Cancels the selected MENU item.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5747",
+  "clase": "dialogo",
+  "en": "To use the BERRY CRUSH service,\\nyou must have at least one BERRY.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5789",
+  "clase": "dialogo",
+  "en": "To enter the UNION ROOM, you must\\nhave at least two CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x2F57C6",
+  "clase": "dialogo",
+  "en": "No CAPTURE holding the {STR_VAR_1}\\nBERRY may enter the UNION ROOM.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5800",
+  "clase": "dialogo",
+  "en": "This is the CAPTURE WIRELESS CLUB\\nUNION ROOM.\\pUnfortunately, your Wireless\\nAdapter is not connected properly.\\pPlease do come again.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5893",
+  "clase": "dialogo",
+  "en": "It appears as if {STR_VAR_1} is playing\\nright now.\\lGo for it!",
+  "es": ""
+ },
+ {
+  "id": "0x2F58C8",
+  "clase": "dialogo",
+  "en": "I can explain game rules to you,\\nif you’d like.\\pWhich game should I describe?",
+  "es": ""
+ },
+ {
+  "id": "0x2F5916",
+  "clase": "dialogo",
+  "en": "“CAPTURE JUMP”\\pMake your CAPTURE skip the VINE WHIP\\nrope with the A Button.\\pOnly mini CAPTURE around 28 inches\\nor less may participate.\\pCAPTURE that only swim, burrow,\\nor fly are not good at jumping.\\pAs a result, those CAPTURE may not\\nparticipate.\\pGood things happen if everyone\\njumps in time.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5AF7",
+  "clase": "dialogo",
+  "en": "If you want to play a game,\\nplease tell the old man beside me.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5B36",
+  "clase": "dialogo",
+  "en": "Hi, welcome!\\nAre you here to play games using\\lWireless Communication?\\pCan you wait just a little bit?",
+  "es": ""
+ },
+ {
+  "id": "0x2F5B9C",
+  "clase": "dialogo",
+  "en": "All right, come again!",
+  "es": ""
+ },
+ {
+  "id": "0x2F5BB3",
+  "clase": "dialogo",
+  "en": "The Wireless Adapter isn’t connected.\\nCome back when it’s hooked up!",
+  "es": ""
+ },
+ {
+  "id": "0x2F5BF8",
+  "clase": "dialogo",
+  "en": "All right, which game did you want\\nto play?",
+  "es": ""
+ },
+ {
+  "id": "0x2F5C24",
+  "clase": "dialogo",
+  "en": "Which CAPTURE would you like to\\nenter?",
+  "es": ""
+ },
+ {
+  "id": "0x2F5C4B",
+  "clase": "dialogo",
+  "en": "Okay, you’re all good to go.\\nDon’t let the others beat you!",
+  "es": ""
+ },
+ {
+  "id": "0x2F5CAB",
+  "clase": "dialogo",
+  "en": "It doesn’t look like you have any\\nCAPTURE that you can enter…\\pWould you like me to explain what\\nkinds of CAPTURE can enter?",
+  "es": ""
+ },
+ {
+  "id": "0x2F5D27",
+  "clase": "dialogo",
+  "en": "“CAPTURE JUMP” is open to CAPTURE\\naround 28 inches or less.\\pWhat you can’t enter are those\\nCAPTURE that can’t jump.\\pYou know, like CAPTURE that only\\nswim, burrow, or fly.\\pThat’s all you need to know.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5DEF",
+  "clase": "dialogo",
+  "en": "DODRIO BERRY-PICKING is a game that \\nonly DODRIO may enter.",
+  "es": ""
+ },
+ {
+  "id": "0x2F5E5E",
+  "clase": "dialogo",
+  "en": "Welcome to the CAPTURE WIRELESS\\nCLUB DIRECT CORNER.\\pYou may interact directly with\\nyour friends here.\\pWhich room would you like to\\nenter?",
+  "es": ""
+ },
+ {
+  "id": "0x2F5EE8",
+  "clase": "dialogo",
+  "en": "Would you like to trade CAPTURE?",
+  "es": ""
+ },
+ {
+  "id": "0x2F5F09",
+  "clase": "dialogo",
+  "en": "Which Battle Mode would you like\\nto play?",
+  "es": ""
+ },
+ {
+  "id": "0x2F5F33",
+  "clase": "dialogo",
+  "en": "Would you like to access\\nthe RECORD CORNER?",
+  "es": ""
+ },
+ {
+  "id": "0x2F5F5F",
+  "clase": "dialogo",
+  "en": "Would you like to use the\\nBERRY CRUSH System?",
+  "es": ""
+ },
+ {
+  "id": "0x2F5F8D",
+  "clase": "dialogo",
+  "en": "There are three Battle Modes.\\pSINGLE BATTLE is for two TRAINERS\\nwith one or more CAPTURE each.\\pEach TRAINER can have one CAPTURE\\nin battle at a time.\\pDOUBLE BATTLE is for two TRAINERS\\nwith two or more CAPTURE each.\\pEach TRAINER will send out two\\nCAPTURE in battle at a time.\\pMULTI BATTLE is for four TRAINERS\\nwith one or more CAPTURE each.\\pEach TRAINER can have one CAPTURE\\nin battle at a time.",
+  "es": ""
+ },
+ {
+  "id": "0x2F6118",
+  "clase": "dialogo",
+  "en": "Please decide which of you two\\nwill become the LEADER.\\pThe other player must then choose\\n“JOIN GROUP.”",
+  "es": ""
+ },
+ {
+  "id": "0x2F617F",
+  "clase": "dialogo",
+  "en": "Please decide which of you four\\nwill become the GROUP LEADER.\\pThe other players must then choose\\n“JOIN GROUP.”",
+  "es": ""
+ },
+ {
+  "id": "0x2F61EE",
+  "clase": "dialogo",
+  "en": "Please decide which of you will\\nbecome the GROUP LEADER.\\pThe other players must then choose\\n“JOIN GROUP.”",
+  "es": ""
+ },
+ {
+  "id": "0x2F6258",
+  "clase": "dialogo",
+  "en": "Welcome to the CAPTURE WIRELESS\\nCLUB UNION ROOM.\\pYou may interact directly with\\nother TRAINERS here, some of\\lwhom you may not even know.\\pWould you like to enter the ROOM?",
+  "es": ""
+ },
+ {
+  "id": "0x2F6303",
+  "clase": "dialogo",
+  "en": "The TRAINERS in the UNION ROOM\\nwill be those players around you\\lwho have also entered the ROOM.\\pYou may do all sorts of things\\nhere, such as exchanging greetings.\\pYou may enter two CAPTURE up to\\nLv. 30 for a one-on-one battle.\\pYou may take part in a chat with\\ntwo to five people.\\pOr, you may register a CAPTURE for\\ntrade.\\pWould you like to enter the ROOM?",
+  "es": ""
+ },
+ {
+  "id": "0x2F6467",
+  "clase": "dialogo",
+  "en": "I hope you enjoy your time in\\nthe UNION ROOM.",
+  "es": ""
+ },
+ {
+  "id": "0x2F6495",
+  "clase": "dialogo",
+  "en": "Hello!\\nMy name is TEALA.\\pThis must be your first time\\nup here.\\pI’ll show you how the Wireless\\nCommunication System works.\\pFirst, I need to show you this\\nfloor of our CAPTURE CENTER.\\pRight this way, please.",
+  "es": ""
+ },
+ {
+  "id": "0x2F6563",
+  "clase": "dialogo",
+  "en": "On the top floor, there are two\\nrooms.\\pFirst, the room on the left.\\nIt’s the UNION ROOM.\\pYou may link up with TRAINERS\\naround you who have also entered\\lthe UNION ROOM.\\pWith them, you may do things like\\nchat, battle, and trade.\\pSecond, the room on the right is\\nthe DIRECT CORNER.\\pYou may trade or battle CAPTURE\\nwith your friends in this room.\\pIf the Wireless Adapter isn’t\\nconnected, you may still link up\\lusing a GBA Game Link cable.\\pIf that is the case, you must go\\nto the DIRECT CORNER.\\pI hope you enjoy the Wireless \\nCommunication System.",
+  "es": ""
+ },
+ {
+  "id": "0x2F6782",
+  "clase": "dialogo",
+  "en": "Hello, {PLAYER}!\\pIt’s me, TEALA, the CAPTURE\\nCENTER 2F attendant.\\pIs there something you needed to\\nask me about linking?",
+  "es": ""
+ },
+ {
+  "id": "0x2F67F5",
+  "clase": "dialogo",
+  "en": "Let me explain how the CAPTURE\\nWIRELESS CLUB works.\\pOn this, the top floor, there are\\ntwo rooms.\\pFirst, the room on the left.\\nIt’s the UNION ROOM.\\pYou may link up with TRAINERS\\naround you who have also entered\\lthe UNION ROOM.\\pWith them, you may do things like\\nchat, battle, and trade.\\pSecond, the room on the right is\\nthe DIRECT CORNER.\\pYou may trade or battle CAPTURE\\nwith your friends in this room.\\pSometimes, you may not be able to\\nfind your friends in the UNION ROOM\\lor the DIRECT CORNER.\\pIn that case, please move closer\\nto your friends.\\pIf the Wireless Adapter isn’t\\nconnected, you may still link up\\lusing a GBA Game Link cable.\\pIf that is the case, you must go\\nto the DIRECT CORNER.\\pI hope you enjoy the Wireless \\nCommunication System.",
+  "es": ""
+ },
+ {
+  "id": "0x2F6ADC",
+  "clase": "dialogo",
+  "en": "I hope you enjoy the Wireless\\nCommunication System.",
+  "es": ""
+ },
+ {
+  "id": "0x2F7C92",
+  "clase": "dialogo",
+  "en": "Okay, now that we’ve cleared that\\nup…\\pHello!\\pThis is the reception counter for\\nPOKéMON CONTESTS.",
+  "es": ""
+ },
+ {
+  "id": "0x2F7CF3",
+  "clase": "dialogo",
+  "en": "Hello!\\pThis is the reception counter for\\nPOKéMON CONTESTS.",
+  "es": ""
+ },
+ {
+  "id": "0x2F7D73",
+  "clase": "dialogo",
+  "en": "Would you like to enter your POKéMON\\nin our CONTESTS?",
+  "es": ""
+ },
+ {
+  "id": "0x2F7DA9",
+  "clase": "dialogo",
+  "en": "Which topic would you like?",
+  "es": ""
+ },
+ {
+  "id": "0x2F7DC5",
+  "clase": "dialogo",
+  "en": "A POKéMON CONTEST involves four\\nTRAINERS entering one POKéMON each\\lin competitive judging.\\pA CONTEST has two stages of judging,\\nprimary and secondary.\\pPrimary judging is a popularity poll\\ninvolving the audience.\\pSecondary judging features appeals\\nby the POKéMON using their moves.\\pPlan appeals carefully to earn the\\nmost attention of the JUDGE and\\lexcite the audience.\\lDo your best to stand out.\\pThe primary and secondary scores are\\nadded at the end.\\pThe POKéMON garnering the highest\\nscore is declared the winner.",
+  "es": ""
+ },
+ {
+  "id": "0x2F7FC8",
+  "clase": "dialogo",
+  "en": "There are five kinds of CONTESTS.\\pCOOL, BEAUTY, CUTE, SMART, and\\nTOUGH are the five categories.\\pChoose the CONTEST that is right for\\nthe POKéMON you plan to enter.",
+  "es": ""
+ },
+ {
+  "id": "0x2F806C",
+  "clase": "dialogo",
+  "en": "There are four ranks of POKéMON\\nCONTESTS.\\pNORMAL, SUPER, HYPER, and MASTER\\nare the four ranks.\\pIn the NORMAL Rank, any POKéMON may\\nenter.\\pAny POKéMON that won a NORMAL Rank\\nCONTEST may move up to the SUPER Rank\\lin the same category.\\pIn the same way, a SUPER Rank winner\\ncan move up to the HYPER Rank, and\\la HYPER Rank winner can advance to\\lthe MASTER Rank in the same category.\\pA POKéMON that won in the MASTER Rank\\nmay compete in the MASTER Rank as\\loften as its TRAINER wants.",
+  "es": ""
+ },
+ {
+  "id": "0x2F824A",
+  "clase": "dialogo",
+  "en": "Which Rank would you like to enter?",
+  "es": ""
+ },
+ {
+  "id": "0x2F826E",
+  "clase": "dialogo",
+  "en": "Which CONTEST would you like to enter?",
+  "es": ""
+ },
+ {
+  "id": "0x2F8295",
+  "clase": "dialogo",
+  "en": "Which POKéMON would you like to enter?",
+  "es": ""
+ },
+ {
+  "id": "0x2F82BC",
+  "clase": "dialogo",
+  "en": "I’m terribly sorry, but your POKéMON\\nis not qualified to compete at this\\lRank yet…",
+  "es": ""
+ },
+ {
+  "id": "0x2F830F",
+  "clase": "dialogo",
+  "en": "I’m sorry, but an EGG cannot take part\\nin a POKéMON CONTEST.",
+  "es": ""
+ },
+ {
+  "id": "0x2F834C",
+  "clase": "dialogo",
+  "en": "Your POKéMON appears to be in no\\ncondition to take part in a CONTEST…",
+  "es": ""
+ },
+ {
+  "id": "0x2F8392",
+  "clase": "dialogo",
+  "en": "Oh, but that RIBBON…\\pYour POKéMON has won this CONTEST\\nbefore, hasn’t it?\\pWould you like to enter it in this\\nCONTEST anyway?",
+  "es": ""
+ },
+ {
+  "id": "0x2F840F",
+  "clase": "dialogo",
+  "en": "Is that your CONTEST POKéMON?",
+  "es": ""
+ },
+ {
+  "id": "0x2F842D",
+  "clase": "dialogo",
+  "en": "Okay, your POKéMON will be entered\\nin this CONTEST.\\pYour POKéMON is Entry No. 4.\\nThe CONTEST will begin shortly.",
+  "es": ""
+ },
+ {
+  "id": "0x2F849E",
+  "clase": "dialogo",
+  "en": "Please come in through here.\\nGood luck!",
+  "es": ""
+ },
+ {
+  "id": "0x2F84C6",
+  "clase": "dialogo",
+  "en": "Congratulations! Your POKéMON is the\\nCONTEST winner!\\pWe have your prize right here.\\nPlease, right this way!",
+  "es": ""
+ },
+ {
+  "id": "0x2F8532",
+  "clase": "dialogo",
+  "en": "Please come back for your prize\\nlater on.",
+  "es": ""
+ },
+ {
+  "id": "0x2F855C",
+  "clase": "dialogo",
+  "en": "MC: Hello! We’re just getting started\\nwith a {STR_VAR_3} Rank POKéMON\\l{STR_VAR_2}!\\pThe participating TRAINERS and their\\nPOKéMON are as follows:",
+  "es": ""
+ },
+ {
+  "id": "0x2F85DA",
+  "clase": "dialogo",
+  "en": "MC: Hello! We’re just getting started\\nwith a 4-player linked POKéMON\\l{STR_VAR_2}!\\pThe participating TRAINERS and their\\nPOKéMON are as follows:",
+  "es": ""
+ },
+ {
+  "id": "0x2F8660",
+  "clase": "dialogo",
+  "en": "MC: Entry No. {STR_VAR_2}!\\n{STR_VAR_1}’s {STR_VAR_3}!",
+  "es": ""
+ },
+ {
+  "id": "0x2F867B",
+  "clase": "dialogo",
+  "en": "MC: We’ve just seen the four POKéMON\\ncontestants.\\pNow it’s time for primary judging!\\pThe audience will vote on their\\nfavorite POKéMON contestants.\\pWithout any further ado, let the\\nvoting begin!",
+  "es": ""
+ },
+ {
+  "id": "0x2F873D",
+  "clase": "dialogo",
+  "en": "Voting under way…",
+  "es": ""
+ },
+ {
+  "id": "0x2F874F",
+  "clase": "dialogo",
+  "en": "Voting is now complete!\\pWhile the votes are being tallied,\\nlet’s move on to secondary judging!\\pThe second stage of judging is the\\nmuch anticipated appeal time!\\pMay the contestants amaze us with\\nsuperb appeals of dazzling moves!\\pLet’s see a little enthusiasm!\\nLet’s appeal!",
+  "es": ""
+ },
+ {
+  "id": "0x2F8860",
+  "clase": "dialogo",
+  "en": "MC: That’s it for judging!",
+  "es": ""
+ },
+ {
+  "id": "0x2F887B",
+  "clase": "dialogo",
+  "en": "Thank you all for a most wonderful\\ndisplay of quality appeals!\\pThis concludes all judging!\\nThank you for your fine efforts!",
+  "es": ""
+ },
+ {
+  "id": "0x2F88F7",
+  "clase": "dialogo",
+  "en": "Now, all that remains is the pulse-\\npounding proclamation of the winner.\\pThe JUDGE looks ready to make\\nthe announcement!",
+  "es": ""
+ },
+ {
+  "id": "0x2F8970",
+  "clase": "dialogo",
+  "en": "JUDGE: We will now declare the winner!",
+  "es": ""
+ },
+ {
+  "id": "0x2F8997",
+  "clase": "dialogo",
+  "en": "MC: Entry No. {STR_VAR_2}!\\p{STR_VAR_3} and {STR_VAR_1},\\ncongratulations!",
+  "es": ""
+ },
+ {
+  "id": "0x2F89C5",
+  "clase": "dialogo",
+  "en": "MC: Congratulations!\\nPlease do compete again!",
+  "es": ""
+ },
+ {
+  "id": "0x2F89F3",
+  "clase": "dialogo",
+  "en": "MC: Here you are!\\nPlease accept your prize!",
+  "es": ""
+ },
+ {
+  "id": "0x2F8A1F",
+  "clase": "dialogo",
+  "en": "We confer on you this RIBBON\\nas your prize!",
+  "es": ""
+ },
+ {
+  "id": "0x2F8A4B",
+  "clase": "dialogo",
+  "en": "{PLAYER} received a RIBBON.",
+  "es": ""
+ },
+ {
+  "id": "0x2F8A61",
+  "clase": "dialogo",
+  "en": "{PLAYER} put the RIBBON on\\n{STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x2F8A7A",
+  "clase": "dialogo",
+  "en": "Please pick up your prize at\\nthe reception counter later.\\lPlease do compete again!",
+  "es": ""
+ },
+ {
+  "id": "0x2F8B62",
+  "clase": "dialogo",
+  "en": "Before entering a CONTEST, your\\nprogress will be saved.",
+  "es": ""
+ },
+ {
+  "id": "0x2F8B9A",
+  "clase": "dialogo",
+  "en": "We hope you will participate another\\ntime.",
+  "es": ""
+ },
+ {
+  "id": "0x2F8D45",
+  "clase": "dialogo",
+  "en": "Transmission error…",
+  "es": ""
+ },
+ {
+  "id": "0x2F8D59",
+  "clase": "dialogo",
+  "en": "You may have chosen a different\\nCONTEST than another player.",
+  "es": ""
+ },
+ {
+  "id": "0x2F8D96",
+  "clase": "dialogo",
+  "en": "You may have made a different\\nchoice than another player.",
+  "es": ""
+ },
+ {
+  "id": "0x2F8DD0",
+  "clase": "dialogo",
+  "en": "Please wait.\\n… … B Button: Cancel",
+  "es": ""
+ },
+ {
+  "id": "0x2F8E43",
+  "clase": "dialogo",
+  "en": "Your POKéMON will be entered in\\nthe CONTEST.\\pYour POKéMON is Entry No. {STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x2F8E8E",
+  "clase": "dialogo",
+  "en": "The CONTEST will begin shortly.",
+  "es": ""
+ },
+ {
+  "id": "0x2F8EAE",
+  "clase": "dialogo",
+  "en": "Welcome! This is the POKéMON CONTEST\\nlink reception counter.\\pYou may enter CONTESTS together with\\none or more friends.",
+  "es": ""
+ },
+ {
+  "id": "0x2F8F25",
+  "clase": "dialogo",
+  "en": "Which topic would you like?",
+  "es": ""
+ },
+ {
+  "id": "0x2F8F41",
+  "clase": "dialogo",
+  "en": "Would you like to enter a CONTEST?",
+  "es": ""
+ },
+ {
+  "id": "0x2F8F64",
+  "clase": "dialogo",
+  "en": "Which CONTEST would you like to enter?",
+  "es": ""
+ },
+ {
+  "id": "0x2F8F8B",
+  "clase": "dialogo",
+  "en": "Your POKéMON appears to be in no\\ncondition to take part in a CONTEST…",
+  "es": ""
+ },
+ {
+  "id": "0x2F8FD1",
+  "clase": "dialogo",
+  "en": "I’m sorry, but an EGG cannot take part\\nin a POKéMON CONTEST.",
+  "es": ""
+ },
+ {
+  "id": "0x2F900E",
+  "clase": "dialogo",
+  "en": "Which POKéMON would you like to enter?",
+  "es": ""
+ },
+ {
+  "id": "0x2F9035",
+  "clase": "dialogo",
+  "en": "Please decide which of you will\\nbecome the GROUP LEADER.\\pThe other players must then choose\\n“JOIN GROUP.”",
+  "es": ""
+ },
+ {
+  "id": "0x2F909F",
+  "clase": "dialogo",
+  "en": "At least one player has entered using\\nthe 4-player reception counter.\\pThere must be four players connected\\nusing a GBA Game Link cable.\\pWhen the four players are ready,\\nselect G-MODE (GLOBAL MODE),\\lthen register to enter again, please.",
+  "es": ""
+ },
+ {
+  "id": "0x2F918B",
+  "clase": "dialogo",
+  "en": "This is a CONTEST for two to four\\nplayers linked using a Wireless\\lAdapter or a GBA Game Link cable.\\pParticipants are first asked to choose\\nthe mode they wish to enter.\\pThere are two different modes.\\pE-MODE (EMERALD MODE) is for\\ntwo to four players, each with a\\lPOKéMON Emerald Game Pak.\\pG-MODE (GLOBAL MODE) is only for\\nfour players, each with a POKéMON\\lEmerald, Ruby, or Sapphire Game Pak.\\pThe players should discuss which mode\\nthey want, then choose the same mode.\\pOnce all the players have chosen\\nthe same CONTEST in the same mode,\\lthe entry registration is complete.\\pAfter that, a CONTEST will start in\\nthe usual manner.",
+  "es": ""
+ },
+ {
+  "id": "0x2F93FC",
+  "clase": "dialogo",
+  "en": "In E-MODE (EMERALD MODE),\\na LINK CONTEST can be held with\\ltwo to four players. Each player must\\lhave a POKéMON Emerald Game Pak.\\pThe players must be linked with each\\nother using Wireless Adapters or\\lGBA Game Link cables.\\pIf there are fewer than four players,\\nTRAINERS in the hall will join to fill\\lthe 4-player CONTEST lineup.\\pPlease be aware that E-MODE is not\\navailable in POKéMON Ruby or Sapphire.",
+  "es": ""
+ },
+ {
+  "id": "0x2F958D",
+  "clase": "dialogo",
+  "en": "G-MODE (GLOBAL MODE) is specifically\\nfor four players who are linked using\\lGBA Game Link cables.\\pEach player must have a POKéMON\\nEmerald, Ruby, or Sapphire Game Pak.\\pThe CONTEST starts after all players\\nchoose G-MODE (POKéMON Emerald) or\\lenter through the 4-player reception\\lcounter (POKéMON Ruby or Sapphire).",
+  "es": ""
+ },
+ {
+  "id": "0x2F96C4",
+  "clase": "dialogo",
+  "en": "I’m terribly sorry.\\pG-MODE does not function\\nwith Wireless Adapters.\\pPlease select E-MODE or try\\nagain using a GBA Game Link cable.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9748",
+  "clase": "dialogo",
+  "en": "Which CONTEST MODE would you like\\nto enter?",
+  "es": ""
+ },
+ {
+  "id": "0x2F9774",
+  "clase": "dialogo",
+  "en": "MC: Hello! We’re just getting started\\nwith a 4-player linked POKéMON\\l{STR_VAR_2}!",
+  "es": ""
+ },
+ {
+  "id": "0x2F97BD",
+  "clase": "dialogo",
+  "en": "The participating TRAINERS and their\\nPOKéMON are as follows:",
+  "es": ""
+ },
+ {
+  "id": "0x2F97FA",
+  "clase": "dialogo",
+  "en": "MC: We’ve just seen the four POKéMON\\ncontestants.\\pNow it’s time for primary judging!",
+  "es": ""
+ },
+ {
+  "id": "0x2F984F",
+  "clase": "dialogo",
+  "en": "The audience will vote on their\\nfavorite POKéMON contestants.",
+  "es": ""
+ },
+ {
+  "id": "0x2F988D",
+  "clase": "dialogo",
+  "en": "Without any further ado,\\nlet the voting begin!",
+  "es": ""
+ },
+ {
+  "id": "0x2F98BC",
+  "clase": "dialogo",
+  "en": "Voting is now complete!\\pWhile the votes are being tallied,\\nlet’s move on to secondary judging!",
+  "es": ""
+ },
+ {
+  "id": "0x2F991B",
+  "clase": "dialogo",
+  "en": "The second stage of judging is\\nthe much-anticipated appeal time!\\pMay the contestants amaze us with\\nsuperb appeals of dazzling moves!",
+  "es": ""
+ },
+ {
+  "id": "0x2F99A0",
+  "clase": "dialogo",
+  "en": "Let’s see a little enthusiasm!\\nLet’s appeal!",
+  "es": ""
+ },
+ {
+  "id": "0x2F99CD",
+  "clase": "tabla",
+  "en": "A highly appealing move.",
+  "es": ""
+ },
+ {
+  "id": "0x2F99E6",
+  "clase": "tabla",
+  "en": "After this move, the user is\\nmore easily startled.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9A19",
+  "clase": "tabla",
+  "en": "Makes a great appeal, but\\nallows no more to the end.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9A4E",
+  "clase": "tabla",
+  "en": "Can be repeatedly used\\nwithout boring the JUDGE.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9A7F",
+  "clase": "tabla",
+  "en": "Can avoid being startled\\nby others once.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9AA8",
+  "clase": "tabla",
+  "en": "Can avoid being startled\\nby others.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9ACC",
+  "clase": "tabla",
+  "en": "Can avoid being startled\\nby others a little.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9AF9",
+  "clase": "tabla",
+  "en": "After this move, the user is\\nless likely to be startled.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9B32",
+  "clase": "tabla",
+  "en": "Slightly startles the\\nPOKéMON in front.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9B5A",
+  "clase": "tabla",
+  "en": "Slightly startles those\\nthat have made appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9B8A",
+  "clase": "tabla",
+  "en": "Startles the POKéMON that\\nappealed before the user.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9BBE",
+  "clase": "tabla",
+  "en": "Startles all POKéMON that\\nhave done their appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9BF1",
+  "clase": "tabla",
+  "en": "Badly startles the\\nPOKéMON in front.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9C16",
+  "clase": "tabla",
+  "en": "Badly startles those that\\nhave made appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9C43",
+  "clase": "tabla",
+  "en": "Startles the POKéMON that\\nappealed before the user.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9C77",
+  "clase": "tabla",
+  "en": "Startles all POKéMON that\\nhave done their appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9CAA",
+  "clase": "tabla",
+  "en": "Shifts the JUDGE’s\\nattention from others.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9CD4",
+  "clase": "tabla",
+  "en": "Startles the POKéMON that\\nhas the JUDGE’s attention.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9D09",
+  "clase": "tabla",
+  "en": "Jams the others, and misses\\none turn of appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9D3A",
+  "clase": "tabla",
+  "en": "Startles POKéMON that\\nmade a same-type appeal.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9D69",
+  "clase": "tabla",
+  "en": "Badly startles POKéMON\\nthat made COOL appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9D98",
+  "clase": "tabla",
+  "en": "Badly startles POKéMON\\nthat made BEAUTY appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9DC9",
+  "clase": "tabla",
+  "en": "Badly startles POKéMON\\nthat made CUTE appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9DF8",
+  "clase": "tabla",
+  "en": "Badly startles POKéMON\\nthat made SMART appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9E28",
+  "clase": "tabla",
+  "en": "Badly startles POKéMON\\nthat made TOUGH appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9E58",
+  "clase": "tabla",
+  "en": "Makes one POKéMON after\\nthe user nervous.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9E82",
+  "clase": "tabla",
+  "en": "Makes all POKéMON after\\nthe user nervous.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9EAC",
+  "clase": "tabla",
+  "en": "Worsens the condition of\\nthose that made appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9EDE",
+  "clase": "tabla",
+  "en": "Badly startles POKéMON in\\ngood condition.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9F08",
+  "clase": "tabla",
+  "en": "The appeal works great if\\nperformed first.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9F33",
+  "clase": "tabla",
+  "en": "The appeal works great if\\nperformed last.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9F5D",
+  "clase": "tabla",
+  "en": "Makes the appeal as good\\nas those before it.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9F8A",
+  "clase": "tabla",
+  "en": "Makes the appeal as good\\nas the one before it.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9FB9",
+  "clase": "tabla",
+  "en": "The appeal works better\\nthe later it is performed.",
+  "es": ""
+ },
+ {
+  "id": "0x2F9FEC",
+  "clase": "tabla",
+  "en": "The appeal’s quality varies\\ndepending on its timing.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA021",
+  "clase": "tabla",
+  "en": "Works well if it’s the same\\ntype as the one before.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA055",
+  "clase": "tabla",
+  "en": "Works well if different in\\ntype than the one before.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA08A",
+  "clase": "tabla",
+  "en": "Affected by how well the\\nappeal in front goes.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA0B9",
+  "clase": "tabla",
+  "en": "Ups the user’s condition.\\nHelps prevent nervousness.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA0EE",
+  "clase": "tabla",
+  "en": "The appeal works well if the\\nuser’s condition is good.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA125",
+  "clase": "tabla",
+  "en": "The next appeal can be\\nmade earlier next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA154",
+  "clase": "tabla",
+  "en": "The next appeal can be\\nmade later next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA181",
+  "clase": "tabla",
+  "en": "Makes the next turn’s order\\nmore easily scrambled.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA1B4",
+  "clase": "tabla",
+  "en": "Scrambles the order of\\nappeals on the next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA1E5",
+  "clase": "tabla",
+  "en": "An appeal that excites the\\naudience in any CONTEST.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA219",
+  "clase": "tabla",
+  "en": "Badly startles all POKéMON\\nthat made good appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA24C",
+  "clase": "tabla",
+  "en": "The appeal works best the\\nmore the crowd is excited.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA281",
+  "clase": "tabla",
+  "en": "Temporarily stops the\\ncrowd from growing excited.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA2B3",
+  "clase": "tabla",
+  "en": "RAIN DANCE",
+  "es": ""
+ },
+ {
+  "id": "0x2FA2BE",
+  "clase": "tabla",
+  "en": "RAGE",
+  "es": ""
+ },
+ {
+  "id": "0x2FA2C3",
+  "clase": "tabla",
+  "en": "FOCUS ENERGY",
+  "es": ""
+ },
+ {
+  "id": "0x2FA2D0",
+  "clase": "tabla",
+  "en": "HYPNOSIS",
+  "es": ""
+ },
+ {
+  "id": "0x2FA2D9",
+  "clase": "tabla",
+  "en": "SOFTBOILED",
+  "es": ""
+ },
+ {
+  "id": "0x2FA2E4",
+  "clase": "tabla",
+  "en": "HORN ATTACK",
+  "es": ""
+ },
+ {
+  "id": "0x2FA2F0",
+  "clase": "tabla",
+  "en": "SWORDS DANCE",
+  "es": ""
+ },
+ {
+  "id": "0x2FA2FD",
+  "clase": "tabla",
+  "en": "CONVERSION",
+  "es": ""
+ },
+ {
+  "id": "0x2FA308",
+  "clase": "tabla",
+  "en": "SUNNY DAY",
+  "es": ""
+ },
+ {
+  "id": "0x2FA312",
+  "clase": "tabla",
+  "en": "REST",
+  "es": ""
+ },
+ {
+  "id": "0x2FA317",
+  "clase": "tabla",
+  "en": "VICEGRIP",
+  "es": ""
+ },
+ {
+  "id": "0x2FA320",
+  "clase": "tabla",
+  "en": "DEFENSE CURL",
+  "es": ""
+ },
+ {
+  "id": "0x2FA32D",
+  "clase": "tabla",
+  "en": "LOCK-ON",
+  "es": ""
+ },
+ {
+  "id": "0x2FA335",
+  "clase": "tabla",
+  "en": "COOL",
+  "es": ""
+ },
+ {
+  "id": "0x2FA33A",
+  "clase": "tabla",
+  "en": "BEAUTY",
+  "es": ""
+ },
+ {
+  "id": "0x2FA341",
+  "clase": "tabla",
+  "en": "CUTE",
+  "es": ""
+ },
+ {
+  "id": "0x2FA346",
+  "clase": "tabla",
+  "en": "SMART",
+  "es": ""
+ },
+ {
+  "id": "0x2FA34C",
+  "clase": "tabla",
+  "en": "TOUGH",
+  "es": ""
+ },
+ {
+  "id": "0x2FA352",
+  "clase": "suelto",
+  "en": "Appeal no. {STR_VAR_1}!\\nWhich move will be played?",
+  "es": ""
+ },
+ {
+  "id": "0x2FA37C",
+  "clase": "suelto",
+  "en": "Appeal no. {STR_VAR_1}!\\nBut it can’t participate!",
+  "es": ""
+ },
+ {
+  "id": "0x2FA3A5",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} appealed with\\n{STR_VAR_2}!",
+  "es": ""
+ },
+ {
+  "id": "0x2FA3BA",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} was watching\\nthe others.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FA3E2",
+  "clase": "suelto",
+  "en": "We’re all out of\\nAppeal Time!{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FA40C",
+  "clase": "tabla",
+  "en": "But the appeal was\\njammed.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA427",
+  "clase": "tabla",
+  "en": "It followed another\\nPOKéMON’s lead.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA44B",
+  "clase": "tabla",
+  "en": "But it messed up.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA45D",
+  "clase": "tabla",
+  "en": "It went better than\\nusual.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA478",
+  "clase": "tabla",
+  "en": "The JUDGE looked away\\nfor some reason.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA49F",
+  "clase": "tabla",
+  "en": "It worked hard to build on\\npast mistakes.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA4C9",
+  "clase": "tabla",
+  "en": "It can’t make any more\\nmoves.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA4E7",
+  "clase": "tabla",
+  "en": "It worked frighteningly\\nwell.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA505",
+  "clase": "tabla",
+  "en": "It worked as hard as the\\nstandout POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA530",
+  "clase": "tabla",
+  "en": "The JUDGE looked on\\nexpectantly.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA551",
+  "clase": "tabla",
+  "en": "It worked rather well.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA568",
+  "clase": "tabla",
+  "en": "It worked a little better\\nthan usual.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA58E",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} failed to\\nstand out at all…{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x2FA5AF",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} didn’t stand\\nout very much…{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x2FA5D0",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} caught a\\nlittle attention.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x2FA5F0",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} attracted a\\nlot of attention.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x2FA613",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} commanded\\ntotal attention.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x2FA633",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} hasn’t made\\nits appeal.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x2FA67C",
+  "clase": "tabla",
+  "en": "The JUDGE ’s views on\\n{STR_VAR_1} held firm.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA6A0",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s {STR_VAR_3}\\nchanged perceptions.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA6BD",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal\\neffect wore off.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA6DA",
+  "clase": "tabla",
+  "en": "The special appeal’s\\neffect wore off.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA700",
+  "clase": "tabla",
+  "en": "Everyone’s appeals were\\nmade to look the same.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA72F",
+  "clase": "tabla",
+  "en": "It cheapened\\n{STR_VAR_2}’s appeal.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA749",
+  "clase": "tabla",
+  "en": "It cheapened the appeal\\nof those ahead.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA771",
+  "clase": "tabla",
+  "en": "It stole attention away\\nfrom {STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA792",
+  "clase": "tabla",
+  "en": "It cheapened\\n{STR_VAR_2}’s appeal.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA7AC",
+  "clase": "tabla",
+  "en": "It severely cheapened\\nother appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA7D1",
+  "clase": "tabla",
+  "en": "Anticipation swelled for\\n{STR_VAR_1}’s appeal next.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA7FC",
+  "clase": "tabla",
+  "en": "It cheapened the appeal\\nof those ahead.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA824",
+  "clase": "tabla",
+  "en": "It cheapened the JUDGE’s\\nfavorite appeal.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA84E",
+  "clase": "tabla",
+  "en": "The appeals of others\\nwere cheapened by half.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA87C",
+  "clase": "tabla",
+  "en": "It stood out to make up\\nfor being jammed.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA8A6",
+  "clase": "tabla",
+  "en": "It can’t participate in\\nappeals any more.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA8D0",
+  "clase": "tabla",
+  "en": "It touched the JUDGE for\\na fantastic appeal.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA8FD",
+  "clase": "tabla",
+  "en": "Anticipation rose for\\nupcoming appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA925",
+  "clase": "tabla",
+  "en": "It stood out as much as\\nspecial appeals.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA94E",
+  "clase": "tabla",
+  "en": "It stood out as much as\\n{STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA96A",
+  "clase": "tabla",
+  "en": "Jammed appeals were made\\neven less noticeable.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA999",
+  "clase": "tabla",
+  "en": "Everyone’s appeals were\\nmade the same.",
+  "es": ""
+ },
+ {
+  "id": "0x2FA9C0",
+  "clase": "tabla",
+  "en": "It became more conscious\\nof the other POKéMON.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FA9FB",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} can’t make an\\nappeal after this.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAA2B",
+  "clase": "tabla",
+  "en": "It settled down just a\\nlittle bit.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAA5A",
+  "clase": "tabla",
+  "en": "It became oblivious to\\nthe other POKéMON.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAA90",
+  "clase": "tabla",
+  "en": "It became less aware of\\nthe other POKéMON.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAAC7",
+  "clase": "tabla",
+  "en": "It stopped caring about\\nother POKéMON much.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAAFF",
+  "clase": "tabla",
+  "en": "It tried to startle the\\nother POKéMON.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAB32",
+  "clase": "tabla",
+  "en": "It tried to dazzle the\\nothers.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAB5D",
+  "clase": "tabla",
+  "en": "The JUDGE looked away\\nfrom {STR_VAR_1}.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAB88",
+  "clase": "tabla",
+  "en": "It tried to unnerve the\\nnext POKéMON.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FABBA",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} became\\nnervous.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FABD9",
+  "clase": "tabla",
+  "en": "The appeal tried to\\nunnerve waiting POKéMON.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAC12",
+  "clase": "tabla",
+  "en": "It taunted POKéMON\\ndoing well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAC3D",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} regained its\\nform.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAC5F",
+  "clase": "tabla",
+  "en": "It tried to jam POKéMON\\ndoing well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAC8F",
+  "clase": "tabla",
+  "en": "The standout {STR_VAR_1}\\nhustled even more.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FACBE",
+  "clase": "tabla",
+  "en": "The largely unnoticed\\n{STR_VAR_1} worked hard.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FACF0",
+  "clase": "tabla",
+  "en": "It worked as much as\\nPOKéMON before it.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAD24",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal did\\nnot go well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAD4D",
+  "clase": "tabla",
+  "en": "It worked as much as the\\npreceding POKéMON.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAD85",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal did\\nnot go well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FADAE",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal did\\nnot go well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FADD7",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal\\nwent slightly well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAE03",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal\\nwent pretty well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAE2D",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal\\nwent excellently.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAE57",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal was\\na dud.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAE7A",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal did\\nnot work very well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAEAA",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal\\nwent slightly well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAED6",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal\\nwent pretty well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAF00",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal\\nwent very well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAF28",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s appeal\\nwent excellently.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAF52",
+  "clase": "tabla",
+  "en": "It’s the same type as the\\nPOKéMON before--good!{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAF8E",
+  "clase": "tabla",
+  "en": "It’s not the same type as\\nthe one before--good!{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FAFCA",
+  "clase": "tabla",
+  "en": "It stood out much more\\nthan the POKéMON before.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB006",
+  "clase": "tabla",
+  "en": "It didn’t do as well as the\\nPOKéMON before.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB03E",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s condition\\nrose above usual.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB06B",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}’s hot status\\nmade it a great appeal!{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB09F",
+  "clase": "tabla",
+  "en": "It moved up in line for\\nthe next appeal.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB0D4",
+  "clase": "tabla",
+  "en": "It moved back in line once\\nfor the next appeal.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB110",
+  "clase": "tabla",
+  "en": "It scrambled up the\\norder for the next turn.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB149",
+  "clase": "tabla",
+  "en": "The JUDGE looked at\\n{STR_VAR_1} expectantly.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB179",
+  "clase": "tabla",
+  "en": "The appeal combo went\\nover well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB1A6",
+  "clase": "tabla",
+  "en": "The appeal combo went\\nover very well.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB1D8",
+  "clase": "tabla",
+  "en": "The appeal combo went\\nover excellently.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB20C",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} managed to\\navert its gaze.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB236",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} managed to\\navoid seeing it.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB261",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} isn’t fazed\\nby that sort of thing.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB293",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} became a\\nlittle distracted.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB2BE",
+  "clase": "tabla",
+  "en": "It tried to startle the\\nother POKéMON.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB2F1",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} looked down\\nout of distraction.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB320",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} turned back\\nout of distraction.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB34F",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} couldn’t help\\nuttering a cry.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB37C",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} couldn’t help\\nleaping up.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB3A5",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} tripped over\\nout of distraction.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB3D5",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} was too\\nnervous to move.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB3FD",
+  "clase": "tabla",
+  "en": "But it messed up.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB41B",
+  "clase": "tabla",
+  "en": "But it failed to make\\nthe target nervous.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB451",
+  "clase": "tabla",
+  "en": "But it failed to make\\nanyone nervous.{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ },
+ {
+  "id": "0x2FB483",
+  "clase": "tabla",
+  "en": "But it was ignored…{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}{PAUSE 0F}",
+  "es": ""
+ }
+]

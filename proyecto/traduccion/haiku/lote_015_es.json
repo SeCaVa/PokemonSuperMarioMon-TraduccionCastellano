@@ -1,0 +1,1529 @@
+[
+ {
+  "id": "0x36A53C",
+  "clase": "dialogo",
+  "en": "Use the BULLET KEY?",
+  "es": "¿Usar la BULLET KEY?"
+ },
+ {
+  "id": "0x36A550",
+  "clase": "dialogo",
+  "en": "The key fit perfectly!",
+  "es": "¡La llave encaja perfectamente!"
+ },
+ {
+  "id": "0x36A567",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 3\\nDOOR TO: 1F - 2",
+  "es": "SALA ACTUAL: 1F - 3\\nPUERTA A: 1F - 2",
+  "fija": true
+ },
+ {
+  "id": "0x36A58C",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 3\\nPIPE TO: 1F - 4",
+  "es": "SALA ACTUAL: 1F - 3\\nTUBERÍA A: 1F - 4",
+  "fija": true
+ },
+ {
+  "id": "0x36A5B1",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 3\\nDOOR TO: 1F - 6",
+  "es": "SALA ACTUAL: 1F - 3\\nPUERTA A: 1F - 6",
+  "fija": true
+ },
+ {
+  "id": "0x36A5D6",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 3\\nDOOR TO: 1F - 4",
+  "es": "SALA ACTUAL: 1F - 3\\nPUERTA A: 1F - 4",
+  "fija": true
+ },
+ {
+  "id": "0x36A812",
+  "clase": "dialogo",
+  "en": "We stick together through everything!",
+  "es": "¡Pase lo que pase, nos mantenemos unidos!"
+ },
+ {
+  "id": "0x36A838",
+  "clase": "dialogo",
+  "en": "How could this be?!",
+  "es": "¡¿Cómo es posible?!"
+ },
+ {
+  "id": "0x36A84C",
+  "clase": "dialogo",
+  "en": "I know we’re not the strongest, but\\nwe’re definitely the proudest.",
+  "es": "Sé que no somos los más fuertes, pero, sin duda, somos los más orgullosos."
+ },
+ {
+  "id": "0x36A88F",
+  "clase": "dialogo",
+  "en": "Intruder!",
+  "es": "¡Intruso!"
+ },
+ {
+  "id": "0x36A899",
+  "clase": "dialogo",
+  "en": "I have been defeated!",
+  "es": "¡Me han derrotado!"
+ },
+ {
+  "id": "0x36A8AF",
+  "clase": "dialogo",
+  "en": "This is what I say after a battle!",
+  "es": "¡Esto es lo que digo después de cada combate!"
+ },
+ {
+  "id": "0x36A8D2",
+  "clase": "dialogo",
+  "en": "MARIO! You’re not going anywhere!",
+  "es": "¡MARIO! ¡No vas a ir a ninguna parte!"
+ },
+ {
+  "id": "0x36A8F4",
+  "clase": "dialogo",
+  "en": "Why must we only use our CAPTURES…",
+  "es": "¿Por qué solo podemos usar nuestras CAPTURAS…?"
+ },
+ {
+  "id": "0x36A917",
+  "clase": "dialogo",
+  "en": "I wish I could use my spear in battle.",
+  "es": "Ojalá pudiera usar mi lanza en combate."
+ },
+ {
+  "id": "0x36A93E",
+  "clase": "dialogo",
+  "en": "I’m here doing a safety audit on the\\ncastle, and I can say with utmost\\lcertainty that it’s TOO HOT and TOO\\lSCARY!",
+  "es": "Estoy haciendo una auditoría de seguridad del castillo, ¡y puedo afirmar con total certeza que hace DEMASIADO CALOR y DA DEMASIADO MIEDO!"
+ },
+ {
+  "id": "0x36A9B0",
+  "clase": "dialogo",
+  "en": "MARIO! If you’re here, then that\\nmeans…HA, you beat PARAPLONK!\\pI hope he wasn’t too easy, because I’m\\nnot holding back!",
+  "es": "¡MARIO! Si estás aquí, eso significa… ¡JA! ¡Has vencido a CABO PARATROOPI!\\pEspero que no fuera muy fácil, ¡porque no me pienso contener!"
+ },
+ {
+  "id": "0x36AA28",
+  "clase": "dialogo",
+  "en": "Wait, that means you just beat me!",
+  "es": "¡Espera, eso significa que acabas de vencerme!"
+ },
+ {
+  "id": "0x36AA4B",
+  "clase": "dialogo",
+  "en": "All that’s left is SERGEANT GUY\\nprotecting BOWSER’s KEY.\\pI don’t think he’s as strong as me, but\\nhe’s all that’s left, so go easy on him.",
+  "es": "Solo queda SARGENTO GUY protegiendo la LLAVE de BOWSER.\\pNo creo que sea tan fuerte como yo, pero es lo único que queda, así que trátalo con cuidado."
+ },
+ {
+  "id": "0x36AAD5",
+  "clase": "dialogo",
+  "en": "This brick seems breakable, but not by\\nyour HAMMER.",
+  "es": "Este ladrillo parece que se puede romper, pero no con tu MARTILLO."
+ },
+ {
+  "id": "0x36AB09",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 4\\nPIPE TO: 1F - 1",
+  "es": "SALA ACTUAL: 1F - 4\\nTUBERÍA A: 1F - 1",
+  "fija": true
+ },
+ {
+  "id": "0x36AB2E",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 4\\nDOOR TO: 1F - 3",
+  "es": "SALA ACTUAL: 1F - 4\\nPUERTA A: 1F - 3",
+  "fija": true
+ },
+ {
+  "id": "0x36AB53",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 4\\nPIPE TO: 1F - 3",
+  "es": "SALA ACTUAL: 1F - 4\\nTUBERÍA A: 1F - 3",
+  "fija": true
+ },
+ {
+  "id": "0x36AB78",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 4\\nDOOR TO: 1F - 5",
+  "es": "SALA ACTUAL: 1F - 4\\nPUERTA A: 1F - 5",
+  "fija": true
+ },
+ {
+  "id": "0x36AD29",
+  "clase": "dialogo",
+  "en": "Or did you scare me?",
+  "es": "¿O es que te he dado miedo?"
+ },
+ {
+  "id": "0x36AD3E",
+  "clase": "dialogo",
+  "en": "There are many more surprises to come.",
+  "es": "Aún quedan muchas más sorpresas por llegar."
+ },
+ {
+  "id": "0x36AD65",
+  "clase": "dialogo",
+  "en": "Don’t get cocky because you have 7\\nPOWER STARS! I’ll still defeat you!",
+  "es": "No te confíes solo porque tengas 7 ESTRELLAS DE PODER, ¡que aun así te derrotaré!"
+ },
+ {
+  "id": "0x36ADAC",
+  "clase": "dialogo",
+  "en": "I think I was too cocky…",
+  "es": "Creo que me confié demasiado…"
+ },
+ {
+  "id": "0x36ADC5",
+  "clase": "dialogo",
+  "en": "Do the POWER STARS actually give you\\nmore power?",
+  "es": "¿Las ESTRELLAS DE PODER te dan de verdad más poder?"
+ },
+ {
+  "id": "0x36ADF6",
+  "clase": "dialogo",
+  "en": "All these doors don’t make moving\\naround the castle any easier.\\pWhoever designed this must really hate\\nfun and want to see everyone suffer.",
+  "es": "Todas estas puertas no facilitan nada moverse por el castillo.\\pQuien lo diseñó debe de odiar la diversión y querer ver sufrir a todo el mundo."
+ },
+ {
+  "id": "0x36AE82",
+  "clase": "dialogo",
+  "en": "Oh boy! I can’t wait to start my journey\\nin the C.A.P. CHALLENGE!\\pI hope I can get all 8 POWER STARS\\nbefore anyone else does?\\pHey MARIO? How many do you have?\\pYou have 7 and are about to get your\\n8th!\\pWow! That’s fantastic! Thanks for\\ntelling me!\\pI’m going to quit before I get too\\ninvested!",
+  "es": "¡Madre mía, qué ganas tengo de empezar mi viaje en el DESAFÍO C.A.P.!\\p¡Espero poder conseguir las 8 ESTRELLAS DE PODER antes que nadie!\\p¿Oye, MARIO? ¿Cuántas tienes?\\pTienes 7 y estás a punto de conseguir la octava.\\p¡Vaya, qué fantástico! ¡Gracias por decírmelo!\\pMe voy a retirar antes de involucrarme demasiado."
+ },
+ {
+  "id": "0x36AFA6",
+  "clase": "dialogo",
+  "en": "You beat PARAPLONK and GOOMP?\\pLook, I’m one day away from vacation\\nand one step away from lava, so let’s\\lnot drag this out.",
+  "es": "¿Has derrotado a CABO PARATROOPI y a RECLUTA GOOMBILÓN?\\pMira, me queda un día para las vacaciones y estoy a un paso de la lava, así que no alarguemos esto."
+ },
+ {
+  "id": "0x36B022",
+  "clase": "dialogo",
+  "en": "That was completely expected.",
+  "es": "Era de esperar."
+ },
+ {
+  "id": "0x36B040",
+  "clase": "dialogo",
+  "en": "There’s nothing we can do to stop you\\nnow.\\pI just hope we weakened you enough.",
+  "es": "Ya no podemos hacer nada para detenerte.\\pSolo espero que te hayamos debilitado lo suficiente."
+ },
+ {
+  "id": "0x36B08F",
+  "clase": "dialogo",
+  "en": "There’s no need to turn this switch\\nback ON.",
+  "es": "No hace falta volver a poner este interruptor en ON."
+ },
+ {
+  "id": "0x36B0BC",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 5\\nDOOR TO: 1F - 1",
+  "es": "SALA ACTUAL: 1F - 5\\nPUERTA A: 1F - 1",
+  "fija": true
+ },
+ {
+  "id": "0x36B0E1",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 5\\nDOOR TO: 1F - 4",
+  "es": "SALA ACTUAL: 1F - 5\\nPUERTA A: 1F - 4",
+  "fija": true
+ },
+ {
+  "id": "0x36B106",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 5\\nDOOR TO: 1F - 6",
+  "es": "SALA ACTUAL: 1F - 5\\nPUERTA A: 1F - 6",
+  "fija": true
+ },
+ {
+  "id": "0x36B38E",
+  "clase": "dialogo",
+  "en": "Having trouble fishing up that LAVA\\nDROP? Make sure you’re using a GOOD ROD\\lif you can’t find it!",
+  "es": "¿Te cuesta pescar esa GOTA DE LAVA? Asegúrate de usar una CAÑA BUENA si no la encuentras."
+ },
+ {
+  "id": "0x36B3F0",
+  "clase": "dialogo",
+  "en": "Thanks again for showing me that LAVA\\nDROP, now I’m on a mission to find my\\lown!",
+  "es": "¡Gracias otra vez por enseñarme esa GOTA DE LAVA! Ahora tengo la misión de encontrar la mía."
+ },
+ {
+  "id": "0x36B441",
+  "clase": "dialogo",
+  "en": "Wait a minute! That’s a LAVA DROP! So\\nyou CAN fish in lava, huh! I’ll just have\\lto keep trying, I guess.\\pThanks for showing me the way of lava\\nfishing! Go on, take this.",
+  "es": "¡Espera! ¡Eso es una GOTA DE LAVA! ¡Así que SÍ se puede pescar en lava! Supongo que tendré que seguir intentándolo.\\p¡Gracias por enseñarme a pescar en lava! Venga, toma esto."
+ },
+ {
+  "id": "0x36B4EB",
+  "clase": "dialogo",
+  "en": "Obtained 10 MAX LURES!",
+  "es": "¡Has obtenido 10 CEBOS MÁX.!"
+ },
+ {
+  "id": "0x36B502",
+  "clase": "dialogo",
+  "en": "LURES are handy items that will\\nincrease the odds of getting into a\\lfight!\\pOh! And they’ll also increase the odds\\nyou’ll get a rare find, like something\\lwith a different color!",
+  "es": "Los CEBOS son objetos muy útiles que aumentan las probabilidades de entrar en combate.\\p¡Ah! ¡Y también aumentan las de encontrar algo raro, como una CAPTURA de otro color!"
+ },
+ {
+  "id": "0x36B5B3",
+  "clase": "dialogo",
+  "en": "HAHAHAHAHAHA!",
+  "es": "¡JAJAJAJAJÁ!"
+ },
+ {
+  "id": "0x36B5C1",
+  "clase": "dialogo",
+  "en": "Hut, two, three, four! Hut, two, three,\\nfour!",
+  "es": "¡Uno, dos, tres, cuatro! ¡Uno, dos, tres, cuatro!"
+ },
+ {
+  "id": "0x36B5EF",
+  "clase": "dialogo",
+  "en": "Oh boy, I’m out of breath.",
+  "es": "Madre mía, me he quedado sin aliento."
+ },
+ {
+  "id": "0x36B60A",
+  "clase": "suelto",
+  "en": "The heat and all the pacing are making\\nme really sweaty.",
+  "es": "El calor y tanto ir de un lado a otro\\nme están dando un sudor tremendo."
+ },
+ {
+  "id": "0x36B643",
+  "clase": "dialogo",
+  "en": "Hey! Do you want to join our game of\\ntag?",
+  "es": "¡Eh! ¿Quieres unirte a nuestro juego de pilla-pilla?"
+ },
+ {
+  "id": "0x36B66D",
+  "clase": "dialogo",
+  "en": "No fair!",
+  "es": "¡Eso no vale!"
+ },
+ {
+  "id": "0x36B676",
+  "clase": "dialogo",
+  "en": "I’ve been ’it’ for 2 hours now!",
+  "es": "¡Llevo dos horas siendo ’el pilla’!"
+ },
+ {
+  "id": "0x36B696",
+  "clase": "dialogo",
+  "en": "You have been stopped by CORPORAL\\nPARAPLONK! Prepare to be beaten silly!",
+  "es": "¡Te ha parado el CABO PARATROOPI! ¡Prepárate para recibir una buena paliza!"
+ },
+ {
+  "id": "0x36B6DF",
+  "clase": "dialogo",
+  "en": "What? How have you still made a fool of\\nme?",
+  "es": "¿Qué? ¿Cómo es posible que aún me hayas dejado en ridículo?"
+ },
+ {
+  "id": "0x36B70B",
+  "clase": "dialogo",
+  "en": "On second thought, you defeating me\\nmeans you get to beat up PRIVATE GOOMP\\lnow!\\pKick his butt!",
+  "es": "Pensándolo mejor, si me derrotas, ahora podrás darle una paliza al RECLUTA GOOMBILÓN.\\p¡Patéale el trasero!"
+ },
+ {
+  "id": "0x36B76A",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 6\\nDOOR TO: 1F - 3",
+  "es": "SALA ACTUAL: 1F - 6\\nPUERTA A: 1F - 3",
+  "fija": true
+ },
+ {
+  "id": "0x36B78F",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 1F - 6\\nDOOR TO: 1F - 5",
+  "es": "SALA ACTUAL: 1F - 6\\nPUERTA A: 1F - 5",
+  "fija": true
+ },
+ {
+  "id": "0x36B8D5",
+  "clase": "dialogo",
+  "en": "Hey, hey, hey! Are you looking to buy,\\nbuy, buy?",
+  "es": "¡Eh, eh, eh! ¿Buscas comprar, comprar, comprar?"
+ },
+ {
+  "id": "0x36B906",
+  "clase": "dialogo",
+  "en": "MARIO! You made it! Some of us have set\\nup a rest stop in this room. You should\\ltake advantage of this and use the\\lchance to rest up.",
+  "es": "¡MARIO! ¡Lo has conseguido! Algunos hemos montado un área de descanso en esta sala. Deberías aprovecharla para descansar un poco."
+ },
+ {
+  "id": "0x36B98C",
+  "clase": "dialogo",
+  "en": "The power of science is amazing! Now\\nyou can connect to someone else’s PC\\land battle against them!\\pWhat? You were expecting to hear\\nsomething like this around 20 hours\\lago? Sorry! I couldn’t find the time to\\lmake it to TOAD TOWN.",
+  "es": "¡El poder de la ciencia es increíble! Ahora puedes conectarte al PC de otra persona y combatir contra ella.\\p¿Qué? ¿Esperabas oír algo así hace unas 20 horas? ¡Perdón! No encontré tiempo para llegar a VILLA TOAD."
+ },
+ {
+  "id": "0x36BA72",
+  "clase": "dialogo",
+  "en": "Hey, have you seen my bro? We were\\nmaking a stack so we could impress a\\llady GOOMBA, but it looks like he fell\\loff somewhere along the way.",
+  "es": "Oye, ¿has visto a mi hermano? Estábamos haciendo una torre para impresionar a una GOOMBA, pero parece que se cayó por el camino."
+ },
+ {
+  "id": "0x36BAFE",
+  "clase": "dialogo",
+  "en": "You been picking up any KEYS? You’re\\ngonna need at least THREE if you wanna\\lget through the entire castle, but you\\ldidn’t hear that from me.",
+  "es": "¿Has recogido alguna LLAVE? Vas a necesitar al menos TRES si quieres atravesar todo el castillo, pero no me has oído decirlo."
+ },
+ {
+  "id": "0x36BB8B",
+  "clase": "dialogo",
+  "en": "I’m used to warm conditions, but this\\nplace is ridiculous! How does anyone\\lget anything done like this?",
+  "es": "Con el calor me llevo bien, ¡pero este sitio es ridículo! ¿Cómo se puede hacer nada aquí?"
+ },
+ {
+  "id": "0x36BBF3",
+  "clase": "dialogo",
+  "en": "You thinking of proceeding to the\\nsecond floor? A word of advice: don’t\\lbe afraid to fall down.\\pOh, and you can also always ESCAPE back\\nto this rest area, if you know what I\\lmean.",
+  "es": "¿Piensas subir al segundo piso? Un consejo: no tengas miedo de caerte.\\p¡Ah! Y siempre puedes ESCAPAR de vuelta a esta zona de descanso, si me entiendes."
+ },
+ {
+  "id": "0x36BCA7",
+  "clase": "dialogo",
+  "en": "OF COURSE\\nMY FRANK",
+  "es": "POR SUPUESTO\\nMI FRANK",
+  "fija": true
+ },
+ {
+  "id": "0x36BDB0",
+  "clase": "dialogo",
+  "en": "That’s…not good…",
+  "es": "Eso… no es bueno…"
+ },
+ {
+  "id": "0x36BDC1",
+  "clase": "dialogo",
+  "en": "I’m staying right here until further\\norders!",
+  "es": "¡Me quedaré aquí hasta nueva orden!"
+ },
+ {
+  "id": "0x36BDEE",
+  "clase": "dialogo",
+  "en": "I wonder if you’re going to fight LORD\\nBOWSER or BOWSER JR. later.",
+  "es": "Me pregunto si luego te enfrentarás al SEÑOR BOWSER o a BOWSY"
+ },
+ {
+  "id": "0x36BE31",
+  "clase": "dialogo",
+  "en": "It’s not like I’m holding you back.",
+  "es": "No es que te esté frenando."
+ },
+ {
+  "id": "0x36BE55",
+  "clase": "dialogo",
+  "en": "I only follow orders. I don’t know much\\nabout their family dynamic.",
+  "es": "Solo sigo órdenes. No sé mucho sobre su dinámica familiar."
+ },
+ {
+  "id": "0x36BE99",
+  "clase": "dialogo",
+  "en": "MARIO! I’ll stop you from saving the\\nPRINCESS!",
+  "es": "¡MARIO! ¡Te impediré salvar a la PRINCESA!"
+ },
+ {
+  "id": "0x36BEC8",
+  "clase": "dialogo",
+  "en": "What do you mean she’s in another\\ncastle?",
+  "es": "¿Qué quieres decir con que está en otro castillo?"
+ },
+ {
+  "id": "0x36BEF2",
+  "clase": "dialogo",
+  "en": "Wait, if PRINCESS PEACH isn’t here, then\\nwhat’s the point of any of this?",
+  "es": "Espera, si la PRINCESA PEACH no está aquí, ¿de qué sirve todo esto?"
+ },
+ {
+  "id": "0x36BF3C",
+  "clase": "dialogo",
+  "en": "Lava is flowing through a hole in the\\nfloor.\\pFollow it and drop to the level below?",
+  "es": "La lava fluye por un agujero del suelo.\\p¿Seguirla y caer al nivel inferior?"
+ },
+ {
+  "id": "0x36BF90",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 2F - 1\\nPIPE TO: 2F - 3",
+  "es": "SALA ACTUAL: 2F - 1\\nTUBERÍA A: 2F - 3",
+  "fija": true
+ },
+ {
+  "id": "0x36BFB5",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 2F - 1\\nDOOR TO: 2F - 2",
+  "es": "SALA ACTUAL: 2F - 1\\nPUERTA A: 2F - 2",
+  "fija": true
+ },
+ {
+  "id": "0x36BFDA",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 2F - 1\\nDOOR TO: 2F - 4",
+  "es": "SALA ACTUAL: 2F - 1\\nPUERTA A: 2F - 4",
+  "fija": true
+ },
+ {
+  "id": "0x36C0DF",
+  "clase": "dialogo",
+  "en": "I’ve been ejected!",
+  "es": "¡Me han expulsado!"
+ },
+ {
+  "id": "0x36C0F2",
+  "clase": "dialogo",
+  "en": "I need to tell LORD BOWSER that MARIO\\nis among us!",
+  "es": "¡Tengo que avisar al SEÑOR BOWSER de que MARIO está entre nosotros!"
+ },
+ {
+  "id": "0x36C125",
+  "clase": "dialogo",
+  "en": "Gahahaha! Can you win against this?",
+  "es": "¡Gajajajá! ¿Podrás vencer a esto?"
+ },
+ {
+  "id": "0x36C149",
+  "clase": "dialogo",
+  "en": "But, how…",
+  "es": "Pero… ¿cómo?"
+ },
+ {
+  "id": "0x36C153",
+  "clase": "dialogo",
+  "en": "DRY BONES is supposed to be\\nundefeatable! What gives?!",
+  "es": "¡HUESITOS se supone que es invencible! ¡¿Qué pasa aquí?!"
+ },
+ {
+  "id": "0x36C18A",
+  "clase": "suelto",
+  "en": "KAMEK",
+  "es": "KAMEK"
+ },
+ {
+  "id": "0x36C190",
+  "clase": "dialogo",
+  "en": "Where am I? How’d I get here?",
+  "es": "¿Dónde estoy? ¿Cómo he llegado hasta aquí?"
+ },
+ {
+  "id": "0x36C1AE",
+  "clase": "dialogo",
+  "en": "Lava is flowing through a hole in the\\nfloor.\\pFollow it and drop to the level below?",
+  "es": "La lava fluye por un agujero del suelo.\\p¿Seguirla y caer al nivel inferior?"
+ },
+ {
+  "id": "0x36C202",
+  "clase": "dialogo",
+  "en": "Evri1 arownd me is a posr. I havnt sen\\nane1 but LORD BEWSR and MORTN that\\lisnt a reel goff.",
+  "es": "Tod0s a mi alrededor son unos farsant3s. No he vist0 a nadi3, aparte del SEÑ0R BEWSR y de MORTN, que no sea un tont0 de verdad."
+ },
+ {
+  "id": "0x36C25E",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 2F - 2\\nDOOR TO: 2F - 1",
+  "es": "SALA ACTUAL: 2F - 2\\nPUERTA A: 2F - 1",
+  "fija": true
+ },
+ {
+  "id": "0x36C283",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 2F - 2\\nDOOR TO: 2F - 4",
+  "es": "SALA ACTUAL: 2F - 2\\nPUERTA A: 2F - 4",
+  "fija": true
+ },
+ {
+  "id": "0x36C3BE",
+  "clase": "dialogo",
+  "en": "The door appears to be locked. The\\nkeyhole is kind of shaped like BUBBLES…",
+  "es": "La puerta parece cerrada con llave. La cerradura tiene forma de BUBBLES…"
+ },
+ {
+  "id": "0x36C409",
+  "clase": "dialogo",
+  "en": "Use the BUBBLE KEY?",
+  "es": "¿Usar la BURBUJA KEY?"
+ },
+ {
+  "id": "0x36C41D",
+  "clase": "dialogo",
+  "en": "The key fit perfectly!",
+  "es": "¡La llave encaja perfectamente!"
+ },
+ {
+  "id": "0x36C434",
+  "clase": "dialogo",
+  "en": "Get blasted, NERD!",
+  "es": "¡Toma explosión, FRIKI!"
+ },
+ {
+  "id": "0x36C447",
+  "clase": "dialogo",
+  "en": "I’ve been blasted!",
+  "es": "¡Me han volado por los aires!"
+ },
+ {
+  "id": "0x36C45A",
+  "clase": "dialogo",
+  "en": "No, I don’t think 4 BLASTERS is\\nexcessive.",
+  "es": "No, no creo que 4 BLASTERS sea excesivo."
+ },
+ {
+  "id": "0x36C485",
+  "clase": "dialogo",
+  "en": "Don’t worry, MARIO! I’ll block the\\nBULLET BILLS for you! It won’t hurt!\\lMuch…",
+  "es": "¡No te preocupes, MARIO! ¡Bloquearé a los BILLS BALA por ti! ¡No dolerá! Mucho…"
+ },
+ {
+  "id": "0x36C4D3",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 2F - 3\\nDOOR TO: 2F - 4",
+  "es": "SALA ACTUAL: 2F - 3\\nPUERTA A: 2F - 4",
+  "fija": true
+ },
+ {
+  "id": "0x36C4F8",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 2F - 3\\nDOOR TO: 2F - 5",
+  "es": "SALA ACTUAL: 2F - 3\\nPUERTA A: 2F - 5",
+  "fija": true
+ },
+ {
+  "id": "0x36C51D",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 2F - 3\\nPIPE TO: 2F - 1",
+  "es": "SALA ACTUAL: 2F - 3\\nTUBERÍA A: 2F - 1",
+  "fija": true
+ },
+ {
+  "id": "0x36C628",
+  "clase": "dialogo",
+  "en": "Mmm… fumes…",
+  "es": "Mmm… humos…"
+ },
+ {
+  "id": "0x36C634",
+  "clase": "dialogo",
+  "en": "I once tried drinking some of the LAVA.\\nWhat happened? The cup melted.",
+  "es": "Una vez intenté beber un poco de LAVA. ¿Qué pasó? ¡Se derritió el vaso!"
+ },
+ {
+  "id": "0x36C67B",
+  "clase": "dialogo",
+  "en": "Oh you don’t want to fight? Womp womp.",
+  "es": "¿Ah, no quieres pelear? Bu, bu."
+ },
+ {
+  "id": "0x36C6A2",
+  "clase": "dialogo",
+  "en": "It’s not like I provide a purpose\\noutside of stalling you.",
+  "es": "No es que tenga otra utilidad que retenerte."
+ },
+ {
+  "id": "0x36C6DD",
+  "clase": "dialogo",
+  "en": "Womp womp.",
+  "es": "Bu, bu."
+ },
+ {
+  "id": "0x36C6E8",
+  "clase": "dialogo",
+  "en": "Lava is flowing through a hole in the\\nfloor.\\pFollow it and drop to the level below?",
+  "es": "La lava fluye por un agujero del suelo.\\p¿Seguirla y caer al nivel inferior?"
+ },
+ {
+  "id": "0x36C73C",
+  "clase": "dialogo",
+  "en": "Nah, I’m not gonna fight you. Not as\\nlong as LORD BOWSER keeps stationing\\lus directly in front of BULLET BILL\\lblasters.",
+  "es": "Ni hablar, no voy a pelear contigo. Mientras el SEÑOR BOWSER nos siga poniendo justo delante de los BILL BALA BLASTERS."
+ },
+ {
+  "id": "0x36C7B4",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 2F - 4\\nDOOR TO: 2F - 2",
+  "es": "SALA ACTUAL: 2F - 4\\nPUERTA A: 2F - 2",
+  "fija": true
+ },
+ {
+  "id": "0x36C7D9",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 2F - 4\\nDOOR TO: 2F - 1",
+  "es": "SALA ACTUAL: 2F - 4\\nPUERTA A: 2F - 1",
+  "fija": true
+ },
+ {
+  "id": "0x36C7FE",
+  "clase": "dialogo",
+  "en": "CURRENT ROOM: 2F - 4\\nDOOR TO: 2F - 3",
+  "es": "SALA ACTUAL: 2F - 4\\nPUERTA A: 2F - 3",
+  "fija": true
+ },
+ {
+  "id": "0x36CEAB",
+  "clase": "suelto",
+  "en": "PEACH",
+  "es": "PEACH"
+ },
+ {
+  "id": "0x36CEB1",
+  "clase": "dialogo",
+  "en": "Thanks for accompanying us, MARIO.\\pWe really must be going, as we have\\nbusiness to attend at MUSHROOM HILL.\\pHere though, take this as thanks.",
+  "es": "Gracias por acompañarnos, MARIO.\\pDe verdad que tenemos que irnos, pues tenemos asuntos que atender en COLINA DEL CHAMPIÑÓN.\\pPero antes, toma esto como agradecimiento."
+ },
+ {
+  "id": "0x36CF3F",
+  "clase": "dialogo",
+  "en": "I hope that will help you on your\\nchallenge.\\pGood luck, MARIO. You’ll need it.",
+  "es": "Espero que te ayude en tu desafío.\\p¡Mucha suerte, MARIO! La vas a necesitar."
+ },
+ {
+  "id": "0x36CF8E",
+  "clase": "dialogo",
+  "en": "MARIO! Wanna head back to TOAD TOWN?",
+  "es": "¡MARIO! ¿Quieres volver a VILLA TOAD?"
+ },
+ {
+  "id": "0x36CFB3",
+  "clase": "dialogo",
+  "en": "Right! Anchors aweigh!",
+  "es": "¡Vale! ¡A zarpar!"
+ },
+ {
+  "id": "0x36CFCA",
+  "clase": "dialogo",
+  "en": "No problem, just let me know if you\\nwanna ship off!",
+  "es": "No hay problema. ¡Solo dime si quieres zarpar!"
+ },
+ {
+  "id": "0x36CFFE",
+  "clase": "dialogo",
+  "en": "Welcome to the battle shop!",
+  "es": "¡Bienvenido a la tienda de combate!"
+ },
+ {
+  "id": "0x36D01A",
+  "clase": "dialogo",
+  "en": "Welcome to the TM shop!",
+  "es": "¡Bienvenido a la tienda de MT!"
+ },
+ {
+  "id": "0x36D032",
+  "clase": "dialogo",
+  "en": "Yoshi! (Welcome to the tasty snack\\nshop!)",
+  "es": "¡Yoshi! (¡Bienvenido a la tienda de tentempiés!)"
+ },
+ {
+  "id": "0x36D05C",
+  "clase": "dialogo",
+  "en": "Yoshi! (Please come again!)",
+  "es": "¡Yoshi! (¡Vuelve cuando quieras!)"
+ },
+ {
+  "id": "0x36D078",
+  "clase": "dialogo",
+  "en": "Excuse me! Please come over here for a\\nmoment.",
+  "es": "¡Perdona! Ven aquí un momento, por favor."
+ },
+ {
+  "id": "0x36D0A7",
+  "clase": "dialogo",
+  "en": "Only those with all eight POWER STARS\\nmay pass this point.\\pAllow me to check how many you’ve\\nobtained.",
+  "es": "Solo pueden pasar quienes tengan las ocho ESTRELLAS DE PODER.\\pDéjame comprobar cuántas has conseguido."
+ },
+ {
+  "id": "0x36D10E",
+  "clase": "dialogo",
+  "en": "Good luck in RAINBOW ROAD!",
+  "es": "¡Buena suerte en SENDA ARCO IRIS!"
+ },
+ {
+  "id": "0x36D129",
+  "clase": "dialogo",
+  "en": "I’ve verified you have all eight POWER\\nSTARS! Good luck in RAINBOW ROAD!",
+  "es": "¡He comprobado que tienes las ocho ESTRELLAS DE PODER! ¡Buena suerte en SENDA ARCO IRIS!"
+ },
+ {
+  "id": "0x36D172",
+  "clase": "dialogo",
+  "en": "I’m sorry, but you don’t have all eight\\nPOWER STARS. Please return once you do.",
+  "es": "Lo siento, pero no tienes las ocho ESTRELLAS DE PODER. Vuelve cuando las tengas."
+ },
+ {
+  "id": "0x36D1C2",
+  "clase": "dialogo",
+  "en": "MUSHROOM HILL -\\nWhere the strong gather.",
+  "es": "COLINA DEL CHAMPIÑÓN -\\nDonde se reúnen los fuertes.",
+  "fija": true
+ },
+ {
+  "id": "0x36D1EB",
+  "clase": "dialogo",
+  "en": "FORTUNE TELLER -\\nAwaken your inner strength.\\pA note is scribbled on at the bottom…\\nBring BOTTLE CAPs!",
+  "es": "VIDENTE -\\nDespierta tu fuerza interior.\\pAl pie hay una nota garabateada…\\n¡Trae BOTTLE CAPs!",
+  "fija": true
+ },
+ {
+  "id": "0x36D251",
+  "clase": "dialogo",
+  "en": "Finally…I’ve made it… MUSHROOM HILL,\\npinnacle of strength for all C.A.P.\\ltrainers.",
+  "es": "Por fin… lo he conseguido… COLINA DEL CHAMPIÑÓN, la cumbre de la fuerza para todos los ENTRENADORES C.A.P."
+ },
+ {
+  "id": "0x36D2A4",
+  "clase": "dialogo",
+  "en": "Oh man, I can’t wait to see the final\\nbattles of the C.A.P. CHALLENGE!\\lPROFESSOR E. GADD has set up a way for\\lus to watch the event live, it’s gonna\\lbe awesome!",
+  "es": "¡Madre mía, qué ganas tengo de ver los combates finales del DESAFÍO C.A.P.! El PROFESOR FESOR ha preparado la forma de que veamos el evento en directo. ¡Va a ser genial!"
+ },
+ {
+  "id": "0x36D345",
+  "clase": "dialogo",
+  "en": "I wonder who’s gonna be the victor of\\nthe C.A.P. CHALLENGE? You? Your\\lbrother? Maybe someone else entirely?!",
+  "es": "Me pregunto quién será el vencedor del DESAFÍO C.A.P. ¿Tú? ¿Tu hermano? ¡¿O tal vez alguien totalmente distinto?!"
+ },
+ {
+  "id": "0x36D3B2",
+  "clase": "dialogo",
+  "en": "Welcome, MARIO. You stand on MUSHROOM\\nHILL, where the strong gather.",
+  "es": "Bienvenido, MARIO. Estás en COLINA DEL CHAMPIÑÓN, donde se reúnen los fuertes."
+ },
+ {
+  "id": "0x36D3F7",
+  "clase": "dialogo",
+  "en": "Hey! MARIO! Remember me? I’m the first\\nTOAD from 1-2! I’ve managed to get all\\leight POWER STARs, just like you! Think\\lwe’ll have to fight?",
+  "es": "¡Eh, MARIO! ¿Te acuerdas de mí? ¡Soy el primer TOAD de 1-2! He conseguido las ocho ESTRELLAS DE PODER, igual que tú. ¿Crees que tendremos que pelear?"
+ },
+ {
+  "id": "0x36D482",
+  "clase": "dialogo",
+  "en": "MARIO! Over here! Come on, give us a\\ncomment before your big battle!",
+  "es": "¡MARIO! ¡Por aquí! ¡Venga, dinos unas palabras antes de tu gran combate!"
+ },
+ {
+  "id": "0x36D4C7",
+  "clase": "dialogo",
+  "en": "All these stores are top notch! I knew I\\ncould count on MUSHROOM HILL for\\lnothing but the greatest!",
+  "es": "¡Todas estas tiendas son de primera! Sabía que podía contar con COLINA DEL CHAMPIÑÓN para lo mejor de lo mejor."
+ },
+ {
+  "id": "0x36D52B",
+  "clase": "dialogo",
+  "en": "I wonder if he’s here… LUIGI… Please\\ndon’t hold it against us. Win this\\lchallenge for us!",
+  "es": "Me pregunto si estará aquí… LUIGI… Por favor, no nos guardes rencor. ¡Gana este desafío por nosotros!"
+ },
+ {
+  "id": "0x36D585",
+  "clase": "dialogo",
+  "en": "Whew! So much to do in order to prepare,\\nam I right? Wonder what these BOTTLE\\lCAPs I got are for…",
+  "es": "¡Uf! Hay mucho que hacer para prepararse, ¿verdad? Me pregunto para qué sirven estas BOTTLE CAPs que me dieron…"
+ },
+ {
+  "id": "0x36D6C0",
+  "clase": "dialogo",
+  "en": "Your skills are as superb as ever,\\nMASTER MARIO. You are assuredly worthy\\lof the PRINCESS’s wish. Now then,\\lproceed through this door and continue\\lyour challenge.",
+  "es": "Tus habilidades son tan magníficas como siempre, MAESTRO MARIO. Sin duda eres digno del deseo de la PRINCESA. Así que adelante, por esta puerta, y continúa tu desafío."
+ },
+ {
+  "id": "0x36D763",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, you’ve returned. The\\nPRINCESS told me that our duties here\\lat MUSHROOM HILL were not over, and\\lthat we must fight once more.\\pHonestly, this outcome pleases me. I am\\never ready to serve the PRINCESS, and\\lequally as ready to prove myself!",
+  "es": "MAESTRO MARIO, has vuelto. La PRINCESA me dijo que nuestras obligaciones aquí, en COLINA DEL CHAMPIÑÓN, no habían terminado y que debíamos luchar una vez más.\\pSinceramente, este resultado me complace. Siempre estoy preparado para servir a la PRINCESA, ¡y también para demostrar mi valía!"
+ },
+ {
+  "id": "0x36D85E",
+  "clase": "dialogo",
+  "en": "Splendid. Simply splendid, MASTER MARIO.",
+  "es": "Espléndido. Simplemente espléndido, MAESTRO MARIO."
+ },
+ {
+  "id": "0x36D887",
+  "clase": "dialogo",
+  "en": "MASTER MARIO. You and your brother are\\ntruly superb. Please, keep advancing\\ltowards your bout with MASTER LUIGI.",
+  "es": "MAESTRO MARIO. Tú y tu hermano sois realmente magníficos. Por favor, sigue avanzando hacia tu combate con el MAESTRO LUIGI."
+ },
+ {
+  "id": "0x36D8F8",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, you’ve done well to make\\nit this far. The PRINCESS has given me\\lthe great honor of being in charge of\\lthis arena.\\pWhat type will I use? Well, I’ll have you\\nknow I used to work a lot with DRAGONS\\lback in my day.\\pNow then, let us do battle!",
+  "es": "MAESTRO MARIO, has hecho bien en llegar hasta aquí. La PRINCESA me ha concedido el gran honor de estar al cargo de esta arena.\\p¿Qué tipo usaré? Pues debes saber que en mis tiempos trabajé mucho con DRAGONES.\\p¡Bueno, pues empecemos el combate!"
+ },
+ {
+  "id": "0x36DB63",
+  "clase": "suelto",
+  "en": "WARIO",
+  "es": "WARIO"
+ },
+ {
+  "id": "0x36DB69",
+  "clase": "dialogo",
+  "en": "Your skills are as superb as ever,\\nMASTER MARIO. You are assuredly worthy\\lof the PRINCESS’s wish. Now then,\\lproceed through this door and continue\\lyour challenge.",
+  "es": "Tus habilidades son tan magníficas como siempre, MAESTRO MARIO. Sin duda eres digno del deseo de la PRINCESA. Así que adelante, por esta puerta, y continúa tu desafío."
+ },
+ {
+  "id": "0x36DC0C",
+  "clase": "dialogo",
+  "en": "WAHAHAHA! So you’ve come back to lose\\nto us, MARIO?",
+  "es": "¡WAJAJAJAJÁ! ¿Así que has vuelto para perder contra nosotros, MARIO?"
+ },
+ {
+  "id": "0x36DC40",
+  "clase": "suelto",
+  "en": "WALUIGI",
+  "es": "WALUIGI"
+ },
+ {
+  "id": "0x36DC48",
+  "clase": "dialogo",
+  "en": "And to finally admit that I’m the\\nultimate gamer?",
+  "es": "¿Y para admitir por fin que soy el gamer definitivo?"
+ },
+ {
+  "id": "0x36DC7A",
+  "clase": "dialogo",
+  "en": "This time, we’ll take you down and take\\nyou for everything you’ve got!",
+  "es": "¡Esta vez te hundiremos y te desplumaremos!"
+ },
+ {
+  "id": "0x36DCDB",
+  "clase": "dialogo",
+  "en": "Pah! We don’t have to put up with this\\nstupid game anymore, do we, WALUIGI?",
+  "es": "¡Bah! ¿Ya no tenemos que aguantar este estúpido juego, verdad, WALUIGI?"
+ },
+ {
+  "id": "0x36DD27",
+  "clase": "dialogo",
+  "en": "Absolutely not! I quit!",
+  "es": "¡Para nada! ¡Yo lo dejo!"
+ },
+ {
+  "id": "0x36DD3F",
+  "clase": "dialogo",
+  "en": "WAHAHAHAHA! Bet you weren’t expecting\\nus, MARIO!",
+  "es": "¡WAJAJAJAJAJÁ! ¡Seguro que no te lo esperabas, MARIO!"
+ },
+ {
+  "id": "0x36DD70",
+  "clase": "dialogo",
+  "en": "That’s right! We’re back for revenge!\\pI’ll finally prove that I am the ultimate\\ngamer!",
+  "es": "¡Así es! ¡Hemos vuelto para vengarnos!\\p¡Por fin demostraré que soy el gamer definitivo!"
+ },
+ {
+  "id": "0x36DDC7",
+  "clase": "dialogo",
+  "en": "And I’ll make you cover the costs of the\\ngame I developed!\\pWAHAHAHA!",
+  "es": "¡Y te haré pagar los gastos del juego que desarrollé!\\p¡WAJAJAJAJÁ!"
+ },
+ {
+  "id": "0x36DF22",
+  "clase": "dialogo",
+  "en": "MARIO?! You even followed me here after\\nI ditched-I mean made a tactical\\lretreat from the young LORD?\\pKehehe, no matter, I’m more prepared for\\nyou now than I ever was before!",
+  "es": "¡¿MARIO?! ¿Incluso me has seguido hasta aquí después de que yo… quiero decir, después de que hiciera una retirada táctica del joven SEÑOR?\\p¡Jejejé! ¡No importa, ahora estoy más preparado para ti que nunca!"
+ },
+ {
+  "id": "0x36DFD1",
+  "clase": "dialogo",
+  "en": "No! Not again! Why?!",
+  "es": "¡No! ¡Otra vez no! ¡¿Por qué?!"
+ },
+ {
+  "id": "0x36DFE6",
+  "clase": "dialogo",
+  "en": "Bah! My defeat here is of little\\nconsequence. I’ll keep getting stronger\\land stronger, and then I’ll defeat you\\lin the name of LORD BOWSER!",
+  "es": "¡Bah! Mi derrota aquí tiene poca importancia. Seguiré haciéndome cada vez más fuerte, ¡y luego te derrotaré en nombre del SEÑOR BOWSER!"
+ },
+ {
+  "id": "0x36E072",
+  "clase": "dialogo",
+  "en": "GAH! MARIO?! Wait, I’m supposed to be\\nhere, calm down…\\pAhem! I, the honorable KAMEK, am here in\\nLORD BOWSER’S place. He was officially\\linvited by the PRINCESS to be a part of\\lthis so-called ’ELITE FOUR’, but he’s\\lbeing somewhat of a sore loser-I MEAN\\lHE’S NOT FEELING WELL!\\pAnd so! That is why I am here! Me and my\\nmasterful stratagems shall finally\\ldefeat you, MARIO!",
+  "es": "¡GAH! ¡¿MARIO?! Espera, se supone que debo estar aquí, cálmate…\\p¡Ejem! Yo, el honorable KAMEK, estoy aquí en lugar del SEÑOR BOWSER. La PRINCESA lo invitó oficialmente a formar parte de este llamado ’ALTO MANDO’, pero está siendo un tanto mal perdedor… ¡QUIERO DECIR, NO SE ENCUENTRA BIEN!\\p¡Y así! ¡Por eso estoy aquí! ¡Mis magistrales estrategias y yo te derrotaremos por fin, MARIO!"
+ },
+ {
+  "id": "0x36E1E3",
+  "clase": "dialogo",
+  "en": "My plans… All in defeat.",
+  "es": "Mis planes… todo ha sido derrota."
+ },
+ {
+  "id": "0x36E1FC",
+  "clase": "dialogo",
+  "en": "…What, are you expecting me to yell out\\nto LORD BOWSER for forgiveness?\\pI’ll have you know, I actually rather\\nenjoyed this game the PRINCESS put on!\\pThis was my one chance to show off my\\nstrategies to their full potential, so\\lI’m just a little depressed.\\pLet me wallow in peace already…",
+  "es": "…¿Qué, esperas que grite al SEÑOR BOWSER pidiendo perdón?\\p¡Que sepas que en realidad me gustó bastante este juego que organizó la PRINCESA!\\pEsta era mi única oportunidad de lucir mis estrategias en todo su potencial, así que estoy un poquito deprimido.\\pDéjame lamentarme en paz, ya…"
+ },
+ {
+  "id": "0x36E3FE",
+  "clase": "dialogo",
+  "en": "You’ve done wonderfully, MARIO. Between\\nstopping BOWSER’s schemes and\\lcollecting the POWER STARS, I’m not\\lsurprised to see you at the top.\\pGo on, you’ve got more challenges\\nawaiting you!",
+  "es": "Lo has hecho de maravilla, MARIO. Entre frenar los planes de BOWSER y reunir las ESTRELLAS DE PODER, no me sorprende verte en lo más alto.\\pVenga, ¡aún te esperan más desafíos!"
+ },
+ {
+  "id": "0x36E4B9",
+  "clase": "dialogo",
+  "en": "MARIO, you’ve returned! Everyone\\nrushed back to MUSHROOM HILL when your\\lbrother told us about wanting a\\lrematch.\\pIt seems my game has made us all rather\\ncompetitive, and that includes me!",
+  "es": "¡MARIO, has vuelto! Todos regresamos corriendo a COLINA DEL CHAMPIÑÓN cuando tu hermano nos contó que quería una revancha.\\pParece que mi juego nos ha vuelto a todos bastante competitivos, ¡y yo incluido!"
+ },
+ {
+  "id": "0x36E575",
+  "clase": "dialogo",
+  "en": "Oh, did I lose?",
+  "es": "¿Oh, he perdido?"
+ },
+ {
+  "id": "0x36E585",
+  "clase": "dialogo",
+  "en": "I expected no less from our CHAMPION.\\nGo on, MARIO. Best not to keep LUIGI\\lwaiting.",
+  "es": "No esperaba menos de nuestro CAMPEÓN. Venga, MARIO, mejor no hagas esperar a LUIGI."
+ },
+ {
+  "id": "0x36E5D9",
+  "clase": "dialogo",
+  "en": "MARIO! Great job on collecting all eight\\nPOWER STARS!\\pNow you only have one more challenge in\\nfront of you: defeating me and the rest\\lof the ELITE FOUR!",
+  "es": "¡MARIO! ¡Buen trabajo al reunir las ocho ESTRELLAS DE PODER!\\pAhora solo te queda un desafío por delante: ¡derrotarme a mí y al resto del ALTO MANDO!"
+ },
+ {
+  "id": "0x36E672",
+  "clase": "dialogo",
+  "en": "Excellent job! I knew you’d have no\\nissue with a challenge like that.",
+  "es": "¡Excelente trabajo! Sabía que no tendrías problemas con un desafío así."
+ },
+ {
+  "id": "0x36E94D",
+  "clase": "dialogo",
+  "en": "Oh? That glitter… You have a GOLD\\nBOTTLE CAP? Would you like to use that\\lto raise all of your CAPTURE’s\\lpotential?",
+  "es": "¿Oh? Ese brillo… ¿Tienes una GOLD CHAPA PLATEADA? ¿Quieres usarla para elevar todo el potencial de tu CAPTURA?"
+ },
+ {
+  "id": "0x36E9C0",
+  "clase": "dialogo",
+  "en": "Very well. Please, select who you wish to\\nmake stronger.",
+  "es": "Muy bien. Por favor, elige a quién quieres hacer más fuerte."
+ },
+ {
+  "id": "0x36E9F9",
+  "clase": "dialogo",
+  "en": "Changed your mind? Very well. Return\\nwhen you are certain.",
+  "es": "¿Has cambiado de opinión? Muy bien. Vuelve cuando estés seguro."
+ },
+ {
+  "id": "0x36EA34",
+  "clase": "dialogo",
+  "en": "It is done. Please, come back if you\\ndesire to become even stronger.",
+  "es": "Ya está. Vuelve si quieres hacerte aún más fuerte."
+ },
+ {
+  "id": "0x36EA79",
+  "clase": "dialogo",
+  "en": "It seems something has gone amiss. Your\\nchosen ally is already as strong as\\lpossible. Please, try a different\\lattribute.",
+  "es": "Parece que algo no ha salido bien. Tu aliado elegido ya es lo más fuerte posible. Por favor, prueba con otro atributo."
+ },
+ {
+  "id": "0x36EAF2",
+  "clase": "dialogo",
+  "en": "You do not have any BOTTLE CAPs.\\nReturn here once you have obtained\\lsome.",
+  "es": "No tienes ninguna CHAPA PLATEADA. Vuelve aquí cuando consigas algunas."
+ },
+ {
+  "id": "0x36EB3C",
+  "clase": "dialogo",
+  "en": "Very well, a normal BOTTLE CAP it is.\\nPlease, select who you wish to make\\lstronger.",
+  "es": "Muy bien, una CHAPA PLATEADA normal. Por favor, elige a quién quieres hacer más fuerte."
+ },
+ {
+  "id": "0x36EB90",
+  "clase": "dialogo",
+  "en": "Now decide which of its attributes I\\nshall enhance.",
+  "es": "Ahora decide qué atributo voy a potenciar."
+ },
+ {
+  "id": "0x36EBC4",
+  "clase": "dialogo",
+  "en": "Did you know each of your troops has\\nsomething we call INDIVIDUAL VALUES,\\lor IVs for short? Apparently, you can\\lview them by pressing the ’A button’\\lwhen viewing their stats!",
+  "es": "¿Sabías que cada una de tus CAPTURAS tiene algo que llamamos VALORES INDIVIDUALES, o IV para abreviar? Al parecer, puedes verlos si pulsas el ’botón A’ mientras consultas sus estadísticas."
+ },
+ {
+  "id": "0x36EC73",
+  "clase": "dialogo",
+  "en": "The fortune teller here is really\\npopular as of late. Who knows what he’s\\ldoing with those BOTTLE CAPs everyone\\lseems to be giving him though.",
+  "es": "El VIDENTE de aquí está muy de moda últimamente. Quién sabe qué hace con esas BOTTLE CAPs que todo el mundo parece darle."
+ },
+ {
+  "id": "0x36EF92",
+  "clase": "dialogo",
+  "en": "Sorry, but participants are not\\npermitted to leave until they have\\leither completed or failed the\\lchallenge.",
+  "es": "Lo siento, pero los participantes no pueden marcharse hasta haber completado o fracasado en el desafío."
+ },
+ {
+  "id": "0x36EFFF",
+  "clase": "dialogo",
+  "en": "Four halls await. Proceed in any order,\\nbut do so with caution.",
+  "es": "Cuatro salas te esperan. Puedes avanzar en el orden que quieras, pero con precaución."
+ },
+ {
+  "id": "0x36F03F",
+  "clase": "dialogo",
+  "en": "The control panel is turned off.",
+  "es": "El panel de control está apagado."
+ },
+ {
+  "id": "0x36F060",
+  "clase": "dialogo",
+  "en": "The control panel hums with energy. On\\nit, the following text is displayed:\\pMUSHROOM HILL - GROUND ARENA\\pWould you like to put your hand on the\\ndisplay?",
+  "es": "El panel de control zumba con energía. En él se muestra el siguiente texto:\\pMUSHROOM HILL - ARENA TIERRA\\p¿Quieres poner la mano sobre la pantalla?"
+ },
+ {
+  "id": "0x36F0F9",
+  "clase": "dialogo",
+  "en": "The control panel hums with energy. On\\nit, the following text is displayed:\\pMUSHROOM HILL - CASTLE ARENA\\pWould you like to put your hand on the\\ndisplay?",
+  "es": "El panel de control zumba con energía. En él se muestra el siguiente texto:\\pMUSHROOM HILL - ARENA CASTILLO\\p¿Quieres poner la mano sobre la pantalla?"
+ },
+ {
+  "id": "0x36F192",
+  "clase": "dialogo",
+  "en": "The control panel hums with energy. On\\nit, the following text is displayed:\\pMUSHROOM HILL - CITY ARENA\\pWould you like to put your hand on the\\ndisplay?",
+  "es": "El panel de control zumba con energía. En él se muestra el siguiente texto:\\pMUSHROOM HILL - ARENA CIUDAD\\p¿Quieres poner la mano sobre la pantalla?"
+ },
+ {
+  "id": "0x36F229",
+  "clase": "dialogo",
+  "en": "The control panel hums with energy. On\\nit, the following text is displayed:\\pMUSHROOM HILL - LAVA ARENA\\pWould you like to put your hand on the\\ndisplay?",
+  "es": "El panel de control zumba con energía. En él se muestra el siguiente texto:\\pMUSHROOM HILL - ARENA LAVA\\p¿Quieres poner la mano sobre la pantalla?"
+ },
+ {
+  "id": "0x36F2C0",
+  "clase": "dialogo",
+  "en": "The control panel hums with energy. On\\nit, the following text is displayed:\\pMUSHROOM HILL - CHAMPION ARENA\\pWould you like to put your hand on the\\ndisplay?",
+  "es": "El panel de control zumba con energía. En él se muestra el siguiente texto:\\pMUSHROOM HILL - ARENA CAMPEÓN\\p¿Quieres poner la mano sobre la pantalla?"
+ },
+ {
+  "id": "0x36F35B",
+  "clase": "dialogo",
+  "en": "You have not yet defeated each ARENA.\\nPlease return once you have.",
+  "es": "Aún no has derrotado a cada ARENA. Vuelve cuando lo hayas hecho."
+ },
+ {
+  "id": "0x36F39E",
+  "clase": "dialogo",
+  "en": "{LEFT_ARROW} MUSHROOM HILL - GROUND ARENA",
+  "es": "{LEFT_ARROW} COLINA DEL CHAMPIÑÓN - ARENA TIERRA"
+ },
+ {
+  "id": "0x36F3BD",
+  "clase": "dialogo",
+  "en": "MUSHROOM HILL - CASTLE ARENA {RIGHT_ARROW}",
+  "es": "COLINA DEL CHAMPIÑÓN - ARENA CASTILLO {RIGHT_ARROW}"
+ },
+ {
+  "id": "0x36F3DC",
+  "clase": "dialogo",
+  "en": "MUSHROOM HILL - CITY ARENA {RIGHT_ARROW}",
+  "es": "COLINA DEL CHAMPIÑÓN - ARENA CIUDAD {RIGHT_ARROW}"
+ },
+ {
+  "id": "0x36F3F9",
+  "clase": "dialogo",
+  "en": "{LEFT_ARROW} MUSHROOM HILL - LAVA ARENA",
+  "es": "{LEFT_ARROW} COLINA DEL CHAMPIÑÓN - ARENA LAVA"
+ },
+ {
+  "id": "0x36F416",
+  "clase": "dialogo",
+  "en": "MUSHROOM HILL - CHAMPION’S ROOM {RIGHT_ARROW}",
+  "es": "COLINA DEL CHAMPIÑÓN - SALA del CAMPEÓN {RIGHT_ARROW}"
+ },
+ {
+  "id": "0x36F438",
+  "clase": "dialogo",
+  "en": "{LEFT_ARROW} MUSHROOM HILL- CHAMPION’S ROOM",
+  "es": "{LEFT_ARROW} COLINA DEL CHAMPIÑÓN- SALA del CAMPEÓN"
+ },
+ {
+  "id": "0x36FAB0",
+  "clase": "suelto",
+  "en": "MR. L",
+  "es": "SR. L"
+ },
+ {
+  "id": "0x36FAB6",
+  "clase": "dialogo",
+  "en": "I…beat MARIO here? I can’t believe it!",
+  "es": "¿Yo… he vencido a MARIO aquí? ¡No me lo puedo creer!"
+ },
+ {
+  "id": "0x36FADD",
+  "clase": "dialogo",
+  "en": "No, it’s not over.\\pI need to wait here for the PRINCESS\\nand the PROFESSOR to come so they know\\lit’s me, LUIGI, in this disguise.\\pUntil then, I need to hold this position.\\nWhich means…",
+  "es": "No, no ha terminado.\\pNecesito esperar aquí a la PRINCESA y al PROFESOR, para que sepan que soy yo, LUIGI, con este disfraz.\\pHasta entonces, debo mantener esta posición. Lo que significa…"
+ },
+ {
+  "id": "0x36FB95",
+  "clase": "dialogo",
+  "en": "HARK!\\nI hear a challenger approaches.\\pHow will they fare against…the GREEN\\nLIGHTNING-\\pTHE C.A.P. CHAMPION-\\pTHE MYSTERIOUS MR. L!",
+  "es": "¡ATENCIÓN!\\nOigo que se acerca un retador.\\p¿Cómo le irá contra… el RELÁMPAGO VERDE-\\pel CAMPEÓN C.A.P.-\\pel MISTERIOSO SR. L!"
+ },
+ {
+  "id": "0x36FC16",
+  "clase": "dialogo",
+  "en": "MARIO! I-I mean…",
+  "es": "¡MARIO! Q-quiero decir…"
+ },
+ {
+  "id": "0x36FC27",
+  "clase": "dialogo",
+  "en": "Ah yes, MARIO! The hero of the MUSHROOM\\nKINGDOM!\\pIt’s too bad your brother, and the\\nother hero of the MUSHROOM KINGDOM,\\lLUIGI, is nowhere to be seen to\\lspectate our bout.\\pI, MR. L, have been here the whole time\\nto serve as the CHAMPION of the C.A.P.\\lCHALLENGE, and will gladly accept your\\lchallenge!\\pHave at you!",
+  "es": "¡Ah, sí, MARIO! ¡El héroe del REINO CHAMPIÑÓN!\\pLástima que tu hermano, el otro héroe del REINO CHAMPIÑÓN, LUIGI, no se vea por ninguna parte para presenciar nuestro combate.\\pYo, el SR. L, he estado aquí todo el tiempo para ejercer de CAMPEÓN del DESAFÍO C.A.P., ¡y con gusto aceptaré tu desafío!\\p¡Ven a por mí!"
+ },
+ {
+  "id": "0x36FD60",
+  "clase": "dialogo",
+  "en": "I, the mysterious MR. L, defeated?",
+  "es": "¿Yo, el misterioso SR. L, derrotado?"
+ },
+ {
+  "id": "0x36FD83",
+  "clase": "dialogo",
+  "en": "I guess I should drop the disguise now.",
+  "es": "Supongo que ya debería quitarme el disfraz."
+ },
+ {
+  "id": "0x36FDAB",
+  "clase": "suelto",
+  "en": "LUIGI",
+  "es": "LUIGI"
+ },
+ {
+  "id": "0x36FDB1",
+  "clase": "dialogo",
+  "en": "Couldn’t tell I was your own bro, right!\\nThe costume makes me feel powerful, and\\lmade sure that none of the ELITE FOUR\\lwould give me an easy fight.",
+  "es": "¡No te habías dado cuenta de que era tu propio hermano, verdad! El disfraz me hace sentir poderoso, y me aseguró de que ninguno del ALTO MANDO me lo pusiera fácil."
+ },
+ {
+  "id": "0x36FE45",
+  "clase": "dialogo",
+  "en": "Even though I lost to you, I’m still\\nsmiling.",
+  "es": "Aunque haya perdido contra ti, sigo sonriendo."
+ },
+ {
+  "id": "0x36FE73",
+  "clase": "dialogo",
+  "en": "I have had so much fun with you, the\\nPRINCESS, the PROFESSOR, BOWSER,\\leveryone, that I can’t be sad about any\\lof this.\\pI am so glad that we were given this\\nopportunity to play in the C.A.P.\\lCHALLENGE, and I wouldn’t change it for\\lanything in the world.",
+  "es": "Me lo he pasado tan bien contigo, con la PRINCESA, el PROFESOR, BOWSER, todos, que no puedo estar triste por nada de esto.\\pMe alegra muchísimo que nos hayan dado esta oportunidad de jugar en el DESAFÍO C.A.P., y no lo cambiaría por nada en el mundo."
+ },
+ {
+  "id": "0x36FF74",
+  "clase": "dialogo",
+  "en": "Very well said, LUIGI.",
+  "es": "Muy bien dicho, LUIGI."
+ },
+ {
+  "id": "0x36FF8B",
+  "clase": "suelto",
+  "en": "PEACH",
+  "es": "PEACH"
+ },
+ {
+  "id": "0x36FF91",
+  "clase": "dialogo",
+  "en": "We heard the last part of your speech,\\nand it almost brought me to tears.",
+  "es": "Escuché la última parte de tu discurso y casi me saca las lágrimas."
+ },
+ {
+  "id": "0x36FFDB",
+  "clase": "dialogo",
+  "en": "Oh PRINCESS, I’m sorry! I never want to\\nmake you cry!",
+  "es": "¡Oh, PRINCESA, lo siento! ¡Nunca quiero hacerte llorar!"
+ },
+ {
+  "id": "0x370011",
+  "clase": "suelto",
+  "en": "E. GADD",
+  "es": "PROFESOR FESOR"
+ },
+ {
+  "id": "0x370019",
+  "clase": "dialogo",
+  "en": "Now, I’m a little confused. I see two\\nbrothers, but who’s the CHAMPION?",
+  "es": "Bueno, estoy un poco confundido. Veo a dos hermanos, ¿pero quién es el CAMPEÓN?"
+ },
+ {
+  "id": "0x370061",
+  "clase": "dialogo",
+  "en": "It’s MARIO, PROFESSOR E. GADD! He beat\\nme fair and square!",
+  "es": "¡Es MARIO, PROFESOR FESOR! ¡Me ha vencido limpiamente!"
+ },
+ {
+  "id": "0x37009C",
+  "clase": "dialogo",
+  "en": "I suppose that would make MARIO the\\nwinner of the C.A.P. CHALLENGE then!\\lWell done, MARIO.\\pAnd you too, LUIGI, for making it just\\nas far.",
+  "es": "Supongo que eso convierte a MARIO en el ganador del DESAFÍO C.A.P., ¡entonces! Bien hecho, MARIO.\\pY tú también, LUIGI, por haber llegado hasta aquí."
+ },
+ {
+  "id": "0x370126",
+  "clase": "dialogo",
+  "en": "Come, we must record you in the HALL of\\nFAME!",
+  "es": "¡Vamos, debemos registrarte en el HALL de la FAMA!"
+ },
+ {
+  "id": "0x370154",
+  "clase": "dialogo",
+  "en": "You go on ahead, bro! I’ll wait for you\\nhere for when you’re done getting your\\lwish!",
+  "es": "¡Adelante, hermano! Te esperaré aquí a que termines de pedir tu deseo."
+ },
+ {
+  "id": "0x3701A9",
+  "clase": "dialogo",
+  "en": "LUIGI, please, join us! You also\\ncompleted the C.A.P. CHALLENGE, you’ll\\lbe recorded after MARIO!",
+  "es": "¡LUIGI, por favor, únete a nosotros! Tú también completaste el DESAFÍO C.A.P., ¡te registraremos después de MARIO!"
+ },
+ {
+  "id": "0x37020A",
+  "clase": "suelto",
+  "en": "But what about the wish?",
+  "es": "¿Y el deseo?"
+ },
+ {
+  "id": "0x370223",
+  "clase": "dialogo",
+  "en": "The wish can come afterwards. Please,\\nfollow us.",
+  "es": "El deseo puede esperar después. Por favor, acompáñanos."
+ },
+ {
+  "id": "0x370254",
+  "clase": "dialogo",
+  "en": "Ok! Let’s do this together, bro!",
+  "es": "¡Vale! ¡Hagámoslo juntos, hermano!"
+ },
+ {
+  "id": "0x370275",
+  "clase": "suelto",
+  "en": "MARIO BROS.",
+  "es": "MARIO BROS."
+ },
+ {
+  "id": "0x370281",
+  "clase": "dialogo",
+  "en": "WAHOO!",
+  "es": "¡YUJÚ!"
+ },
+ {
+  "id": "0x370288",
+  "clase": "dialogo",
+  "en": "defeated Mr. L",
+  "es": "derrotó al SR. L"
+ },
+ {
+  "id": "0x370297",
+  "clase": "dialogo",
+  "en": "MARIO? Have you returned to challenge\\nme once more?",
+  "es": "¿MARIO? ¿Has vuelto para desafiarme una vez más?"
+ },
+ {
+  "id": "0x3702CB",
+  "clase": "dialogo",
+  "en": "Aha! I was correct in my judgement.",
+  "es": "¡Ajá! Tenía razón en mi suposición."
+ },
+ {
+  "id": "0x3702EF",
+  "clase": "dialogo",
+  "en": "This time, I shall prevail as the victor!\\nYou don’t stand a chance, MARIO!",
+  "es": "¡Esta vez saldré victorioso! ¡No tienes la menor oportunidad, MARIO!"
+ },
+ {
+  "id": "0x37033A",
+  "clase": "dialogo",
+  "en": "I guess there’s no need for this\\nanymore.",
+  "es": "Supongo que ya no hace falta esto."
+ },
+ {
+  "id": "0x370364",
+  "clase": "dialogo",
+  "en": "I guess it’s not much of a disguise if\\nyou already know who’s behind it. Oh\\lwell, it still helps me fight better.",
+  "es": "Supongo que no es mucho disfraz si ya sabes quién hay detrás. Bueno, aun así me ayuda a luchar mejor."
+ },
+ {
+  "id": "0x3703D6",
+  "clase": "dialogo",
+  "en": "Wonderful fight, MARIO BROS.!",
+  "es": "¡Qué pelea tan magnífica, MARIO BROS.!"
+ },
+ {
+  "id": "0x3703F4",
+  "clase": "dialogo",
+  "en": "You two were as splendid as ever. The\\nPROFESSOR and I feel lucky to see your\\lbattles unfold.",
+  "es": "Habéis estado tan espléndidos como siempre. El PROFESOR y yo nos sentimos afortunados de ver cómo se desarrollan vuestros combates."
+ },
+ {
+  "id": "0x370451",
+  "clase": "dialogo",
+  "en": "That’s right! You’ve been of great help\\nto me and my research on the creatures\\lof the MUSHROOM KINGDOM.",
+  "es": "¡Así es! Me habéis ayudado muchísimo en mis investigaciones sobre las criaturas del REINO CHAMPIÑÓN."
+ },
+ {
+  "id": "0x3704B9",
+  "clase": "dialogo",
+  "en": "Do you hear that bro? We’ve been\\nhelping the PROFESSOR with his\\lresearch through our battles!",
+  "es": "¿Lo oyes, hermano? ¡Hemos estado ayudando al PROFESOR con su investigación a través de nuestros combates!"
+ },
+ {
+  "id": "0x370517",
+  "clase": "dialogo",
+  "en": "Let’s not dilly dally, eh lads? Onwards\\nto the HALL of FAME!",
+  "es": "¡No nos entretengamos, eh, chicos! ¡Adelante, al HALL de la FAMA!"
+ },
+ {
+  "id": "0x3716BE",
+  "clase": "suelto",
+  "en": "LUIGI",
+  "es": "LUIGI"
+ },
+ {
+  "id": "0x3716C4",
+  "clase": "dialogo",
+  "en": "MAAAAAAAAAAARIOOOOOOOOOOO!",
+  "es": "¡MAAAAAAAAAAARIOOOOOOOOOOO!"
+ },
+ {
+  "id": "0x3716DF",
+  "clase": "suelto",
+  "en": "KAMEK",
+  "es": "KAMEK"
+ },
+ {
+  "id": "0x3716E5",
+  "clase": "dialogo",
+  "en": "Quit your yelling! Your brother isn’t\\ngoing to save you this time.",
+  "es": "¡Deja de gritar! Tu hermano no te va a salvar esta vez."
+ },
+ {
+  "id": "0x371728",
+  "clase": "suelto",
+  "en": "BOWSER JR.",
+  "es": "BOWSY"
+ },
+ {
+  "id": "0x371733",
+  "clase": "dialogo",
+  "en": "Yeah, quit your yelling! You’re going to\\nstay locked up till PAPA and pizza gets\\lhere.",
+  "es": "¡Sí, deja de gritar! Vas a seguir encerrado hasta que llegue PAPÁ con la pizza."
+ },
+ {
+  "id": "0x37178A",
+  "clase": "dialogo",
+  "en": "You actually ordered the pizza?\\pWait, you still kidnapped me! I didn’t\\neven get a chance to command my\\lCAPTURES!\\pThis isn’t fair!",
+  "es": "¿De verdad pediste la pizza?\\p¡Espera, de todos modos me has secuestrado! ¡Ni siquiera tuve oportunidad de dar órdenes a mis CAPTURAS!\\p¡Esto no es justo!"
+ },
+ {
+  "id": "0x371810",
+  "clase": "dialogo",
+  "en": "Fair? Who said anything about fair?",
+  "es": "¿Justo? ¿Y quién ha dicho algo de justo?"
+ },
+ {
+  "id": "0x371834",
+  "clase": "dialogo",
+  "en": "PAPA! I trapped him and took his POWER\\nSTARS and CAPs, just like you asked!",
+  "es": "¡PAPÁ! ¡Lo he atrapado y le he quitado sus ESTRELLAS DE PODER y sus GORRAS, tal como me pediste!"
+ },
+ {
+  "id": "0x371880",
+  "clase": "dialogo",
+  "en": "BOWSER, this was your plan?",
+  "es": "BOWSER, ¿este era tu plan?"
+ },
+ {
+  "id": "0x37189C",
+  "clase": "suelto",
+  "en": "BOWSER",
+  "es": "BOWSER"
+ },
+ {
+  "id": "0x3718A3",
+  "clase": "dialogo",
+  "en": "Of course I planned this!\\nThat’s my kind of thing!\\pI helped you get the POWER STARS so I\\ncould take them for myself in the end!",
+  "es": "¡Claro que lo planeé todo! ¡Es lo mío!\\p¡Te ayudé a conseguir las ESTRELLAS DE PODER para poder quedármelas yo al final!"
+ },
+ {
+  "id": "0x371923",
+  "clase": "dialogo",
+  "en": "I thought what we had was special!\\pWere none of our memories together\\nreal?",
+  "es": "¡Creía que lo nuestro era especial!\\p¿Ninguno de nuestros recuerdos juntos fue real?"
+ },
+ {
+  "id": "0x37196F",
+  "clase": "dialogo",
+  "en": "BAHAHA! You can’t be serious!",
+  "es": "¡BUAJAJAJÁ! ¡No puedes estar hablando en serio!"
+ },
+ {
+  "id": "0x37198D",
+  "clase": "dialogo",
+  "en": "Get a load of this guy!",
+  "es": "¡Mira a este tipo!"
+ },
+ {
+  "id": "0x3719A5",
+  "clase": "dialogo",
+  "en": "Yeah! What a chump!",
+  "es": "¡Sí! ¡Qué pardillo!"
+ },
+ {
+  "id": "0x3719B9",
+  "clase": "dialogo",
+  "en": "LORD BOWSER really played you!",
+  "es": "¡El SEÑOR BOWSER te ha tomado el pelo de verdad!"
+ },
+ {
+  "id": "0x3719D8",
+  "clase": "dialogo",
+  "en": "I’m always the bad guy!\\pYou shouldn’t trust me!",
+  "es": "¡Siempre soy el malo!\\p¡No deberías confiar en mí!"
+ },
+ {
+  "id": "0x371A08",
+  "clase": "dialogo",
+  "en": "Is that really what you want?",
+  "es": "¿De verdad es eso lo que quieres?"
+ },
+ {
+  "id": "0x371A26",
+  "clase": "dialogo",
+  "en": "I got what I wanted.",
+  "es": "He conseguido lo que quería."
+ },
+ {
+  "id": "0x371A3B",
+  "clase": "dialogo",
+  "en": "MARIO!\\nYou’re here!\\pBOWSER trapped me and took all my\\nstuff!\\pAlso, do you have your EMERGENCY PIZZA\\nSTASH?",
+  "es": "¡MARIO!\\n¡Estás aquí!\\pBOWSER me atrapó y se llevó todas mis cosas.\\pPor cierto, ¿tienes tu EMERGENCY PIZZA STASH?"
+ },
+ {
+  "id": "0x371AA6",
+  "clase": "dialogo",
+  "en": "PAPA didn’t trap you!\\nI did!",
+  "es": "¡PAPÁ no te atrapó! ¡Lo hice yo!"
+ },
+ {
+  "id": "0x371AC3",
+  "clase": "dialogo",
+  "en": "GRRRR!\\nPAPA!\\pI wanna fight MARIO!\\nLet me show you how strong I am!",
+  "es": "¡GRRRR!\\n¡PAPÁ!\\p¡Quiero luchar contra MARIO!\\n¡Déjame enseñarte lo fuerte que soy!"
+ },
+ {
+  "id": "0x371B06",
+  "clase": "dialogo",
+  "en": "JUNIOR, you have the very important job\\nof making sure LUIGI doesn’t escape\\land keeping KAMEK entertained.",
+  "es": "JUNIOR, tienes el importantísimo trabajo de asegurarte de que LUIGI no escape y de entretener a KAMEK."
+ },
+ {
+  "id": "0x371B71",
+  "clase": "dialogo",
+  "en": "{FONT 00}Yes and I have been here the whole time,\\nyour rashness.",
+  "es": "{FONT 00}Sí, y llevo aquí todo este rato,\\njoven impulsivo."
+ },
+ {
+  "id": "0x371BAC",
+  "clase": "dialogo",
+  "en": "{FONT 01}MARIO is MY RIVAL! And I will not let\\nthis MUSHROOM MUNCHING-",
+  "es": "{FONT 01}¡MARIO es MI RIVAL! ¡Y no voy a dejar que\\neste COMESETAS-"
+ }
+]

@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "0x8D2CF6",
+  "clase": "tabla",
+  "en": "Swaps any stat changes\\nwith the foe.",
+  "es": "Intercambia los cambios de\\nestadísticas con el rival."
+ },
+ {
+  "id": "0x8D2D1B",
+  "clase": "tabla",
+  "en": "Forms a veil of water\\nthat restores HP.",
+  "es": "Forma un velo de agua\\nque restaura PS."
+ },
+ {
+  "id": "0x8D2D43",
+  "clase": "tabla",
+  "en": "The user levitates with\\nelectromagnetism.",
+  "es": "Levita gracias al\\nelectromagnetismo."
+ },
+ {
+  "id": "0x8D2D6D",
+  "clase": "tabla",
+  "en": "A charge that may burn the\\nfoe. Also hurts the user.",
+  "es": "Carga que puede quemar\\nal rival y daña al usuario."
+ },
+ {
+  "id": "0x8D2DA2",
+  "clase": "tabla",
+  "en": "A shock wave attack that\\nmay paralyze the foe.",
+  "es": "Onda de choque que puede\\nparalizar al rival."
+ },
+ {
+  "id": "0x8D2DD1",
+  "clase": "tabla",
+  "en": "Attacks with an aura blast\\nthat cannot be evaded.",
+  "es": "Ataca con un estallido de\\naura que no puede evitarse."
+ },
+ {
+  "id": "0x8D2E03",
+  "clase": "tabla",
+  "en": "Polishes the body to\\nsharply raise Speed.",
+  "es": "Pule su cuerpo para\\nsubir mucho la Velocidad."
+ },
+ {
+  "id": "0x8D2E2D",
+  "clase": "tabla",
+  "en": "A stabbing attack that\\nmay poison the foe.",
+  "es": "Ataque con púas que puede\\nenvenenar al rival."
+ },
+ {
+  "id": "0x8D2E58",
+  "clase": "tabla",
+  "en": "Attacks with a horrible\\naura. May cause flinching.",
+  "es": "Ataca con un aura horrible.\\nPuede hacer retroceder."
+ },
+ {
+  "id": "0x8D2E8B",
+  "clase": "tabla",
+  "en": "Hits as soon as possible.\\nHigh critical-hit ratio.",
+  "es": "Ataca antes que nadie.\\nAlta probabilidad de crítico."
+ },
+ {
+  "id": "0x8D2EBE",
+  "clase": "tabla",
+  "en": "The user swings its tail\\nlike a wave to attack.",
+  "es": "Agita la cola como una ola\\npara atacar."
+ },
+ {
+  "id": "0x8D2EEE",
+  "clase": "tabla",
+  "en": "A barrage of hard seeds\\nis fired at the foe.",
+  "es": "Lanza una ráfaga de semillas\\nduras al rival."
+ },
+ {
+  "id": "0x8D2F1B",
+  "clase": "tabla",
+  "en": "Attacks with a blade of\\nair. May cause flinching.",
+  "es": "Ataca con filo de aire.\\nPuede hacer retroceder."
+ },
+ {
+  "id": "0x8D2F4D",
+  "clase": "tabla",
+  "en": "Slashes the foe with crossed\\nscythes, claws, etc.",
+  "es": "Corta al rival con guadañas\\ncruzadas, garras, etc."
+ },
+ {
+  "id": "0x8D2F7F",
+  "clase": "tabla",
+  "en": "A damaging sound wave that\\nmay lower Sp. Def.",
+  "es": "Onda de sonido que daña y\\npuede bajar la Defensa Esp."
+ },
+ {
+  "id": "0x8D2FAD",
+  "clase": "tabla",
+  "en": "Generates a shock wave to\\ndamage the foe.",
+  "es": "Genera una onda de choque\\npara dañar al rival."
+ },
+ {
+  "id": "0x8D2FD7",
+  "clase": "tabla",
+  "en": "Tackles the foe with menace.\\nMay cause flinching.",
+  "es": "Embiste con amenaza.\\nPuede hacer retroceder."
+ },
+ {
+  "id": "0x8D3009",
+  "clase": "tabla",
+  "en": "Attacks with rays of light\\nthat sparkle like diamonds.",
+  "es": "Ataca con rayos de luz que\\nbrillan como diamantes."
+ },
+ {
+  "id": "0x8D3040",
+  "clase": "tabla",
+  "en": "Whirls its fists to send\\na wave that strikes first.",
+  "es": "Agita los puños y lanza una\\nonda que ataca primero."
+ },
+ {
+  "id": "0x8D3074",
+  "clase": "tabla",
+  "en": "Attacks at full power.\\nMay lower Sp. Def.",
+  "es": "Ataca con toda su potencia.\\nPuede bajar la Defensa Esp."
+ },
+ {
+  "id": "0x8D309E",
+  "clase": "tabla",
+  "en": "Draws power from nature to\\nattack. May lower Sp. Def.",
+  "es": "Ataca con poder natural.\\nPuede bajar la Defensa Esp."
+ },
+ {
+  "id": "0x8D30D4",
+  "clase": "tabla",
+  "en": "A low altitude charge that\\nalso hurts the user.",
+  "es": "Embestida a baja altura que\\ntambién daña al usuario."
+ },
+ {
+  "id": "0x8D3104",
+  "clase": "tabla",
+  "en": "Makes the ground erupt with\\npower. May lower Sp. Def.",
+  "es": "Hace estallar el suelo.\\nPuede bajar la Defensa Esp."
+ },
+ {
+  "id": "0x8D313A",
+  "clase": "tabla",
+  "en": "Swaps items with the foe\\nfaster than the eye can see.",
+  "es": "Intercambia objetos con el\\nrival a toda velocidad."
+ },
+ {
+  "id": "0x8D3170",
+  "clase": "tabla",
+  "en": "Thinks bad thoughts to\\nsharply boost Sp. Atk.",
+  "es": "Piensa cosas malas para\\nsubir mucho el Ataque Esp."
+ },
+ {
+  "id": "0x8D319E",
+  "clase": "tabla",
+  "en": "Punches as fast as a bul-\\nlet. It always hits first.",
+  "es": "Golpea tan rápido como una\\nbala. Siempre ataca primero."
+ },
+ {
+  "id": "0x8D31D3",
+  "clase": "tabla",
+  "en": "Hurls a chunk of ice that\\nalways strike first.",
+  "es": "Lanza un trozo de hielo que\\nsiempre ataca primero."
+ },
+ {
+  "id": "0x8D3202",
+  "clase": "tabla",
+  "en": "Strikes with a shadow claw.\\nHigh critical-hit ratio.",
+  "es": "Ataca con garra de sombra.\\nAlta probabilidad de crítico."
+ },
+ {
+  "id": "0x8D3237",
+  "clase": "tabla",
+  "en": "May cause flinching or\\nleave the foe paralyzed.",
+  "es": "Puede hacer retroceder o\\ndejar al rival paralizado."
+ },
+ {
+  "id": "0x8D3267",
+  "clase": "tabla",
+  "en": "May cause flinching or\\nleave the foe frozen.",
+  "es": "Puede hacer retroceder o\\ndejar al rival congelado."
+ },
+ {
+  "id": "0x8D3294",
+  "clase": "tabla",
+  "en": "May cause flinching or\\nleave the foe with a burn.",
+  "es": "Puede hacer retroceder o\\ndejar al rival quemado."
+ },
+ {
+  "id": "0x8D32C6",
+  "clase": "tabla",
+  "en": "Extends the user’s shadow\\nto strike first.",
+  "es": "Extiende su sombra para\\natacar primero."
+ },
+ {
+  "id": "0x8D32F1",
+  "clase": "tabla",
+  "en": "Throws a blob of mud to\\ndamage and cut accuracy.",
+  "es": "Lanza barro que daña y\\nbaja la Precisión."
+ },
+ {
+  "id": "0x8D3322",
+  "clase": "tabla",
+  "en": "Tears with psychic blades.\\nHigh critical-hit ratio.",
+  "es": "Desgarra con hojas psíquicas.\\nAlta probabilidad de crítico."
+ },
+ {
+  "id": "0x8D3356",
+  "clase": "tabla",
+  "en": "Hits with a strong head-\\nbutt. May cause flinching.",
+  "es": "Cabezazo fuerte que puede\\nhacer retroceder."
+ },
+ {
+  "id": "0x8D338A",
+  "clase": "tabla",
+  "en": "Emits a flash of energy to\\ndamage and cut accuracy.",
+  "es": "Emite energía que daña\\ny baja la Precisión."
+ },
+ {
+  "id": "0x8D33BE",
+  "clase": "tabla",
+  "en": "Releases a blast of light\\nthat may lower Sp. Def.",
+  "es": "Libera un destello de luz\\nque puede bajar Defensa Esp."
+ },
+ {
+  "id": "0x8D33F0",
+  "clase": "tabla",
+  "en": "A charging attack that may\\nconfuse the foe.",
+  "es": "Embestida que puede\\nconfundir al rival."
+ },
+ {
+  "id": "0x8D341C",
+  "clase": "tabla",
+  "en": "Removes obstacles and\\nlowers evasion.",
+  "es": "Quita obstáculos y\\nbaja la evasión."
+ },
+ {
+  "id": "0x8D3442",
+  "clase": "tabla",
+  "en": "Slower CAPTURES get to move\\nfirst for 5 turns.",
+  "es": "Las CAPTURAS lentas actúan\\nprimero durante 5 turnos."
+ },
+ {
+  "id": "0x8D3471",
+  "clase": "tabla",
+  "en": "Casts comets onto the foe.\\nHarshly lowers the Sp. Atk.",
+  "es": "Lanza cometas al rival.\\nBaja mucho el Ataque Esp."
+ },
+ {
+  "id": "0x8D34A8",
+  "clase": "tabla",
+  "en": "Zaps the foes with electri-\\ncity. May paralyze them.",
+  "es": "Electrocuta a los rivales.\\nPuede paralizarlos."
+ },
+ {
+  "id": "0x8D34DD",
+  "clase": "tabla",
+  "en": "Violently lashes the foe\\nwith vines or tentacles.",
+  "es": "Azota violentamente al rival\\ncon lianas o tentáculos."
+ },
+ {
+  "id": "0x8D350F",
+  "clase": "tabla",
+  "en": "A slash that may poison a\\nfoe and do critical damage.",
+  "es": "Corte que puede envenenar\\ny causar daño crítico."
+ },
+ {
+  "id": "0x8D3545",
+  "clase": "tabla",
+  "en": "Shoots filthy garbage at\\nthe foe. May also poison.",
+  "es": "Lanza basura asquerosa al\\nrival. Puede envenenar."
+ },
+ {
+  "id": "0x8D3578",
+  "clase": "tabla",
+  "en": "Slams the foe with a hard\\nhead. May cause flinching.",
+  "es": "Golpea con la cabeza dura.\\nPuede hacer retroceder."
+ },
+ {
+  "id": "0x8D35AD",
+  "clase": "tabla",
+  "en": "Launches a magnet that\\nstrikes without fail.",
+  "es": "Lanza un imán que golpea\\nsin fallar."
+ },
+ {
+  "id": "0x8D35DA",
+  "clase": "tabla",
+  "en": "Stabs the foe with stones.\\nHigh critical-hit ratio.",
+  "es": "Apuñala al rival con piedras.\\nAlta probabilidad de crítico."
+ },
+ {
+  "id": "0x8D360E",
+  "clase": "tabla",
+  "en": "Makes the opposite gender\\nsharply reduce its Sp. Atk.",
+  "es": "Hace que el sexo opuesto\\nbaje mucho su Ataque Esp."
+ },
+ {
+  "id": "0x8D3644",
+  "clase": "tabla",
+  "en": "Sets floating stones that\\nhurt a foe switching in.",
+  "es": "Coloca piedras flotantes que\\ndañan a quien entra."
+ },
+ {
+  "id": "0x8D3677",
+  "clase": "tabla",
+  "en": "A snare attack that does\\nmore damage to heavier foes.",
+  "es": "Ataque de lazo que hace\\nmás daño a rivales pesados."
+ },
+ {
+  "id": "0x8D36AD",
+  "clase": "tabla",
+  "en": "Attacks with a sound wave\\nthat causes confusion.",
+  "es": "Ataca con ondas sonoras que\\ncausan confusión."
+ },
+ {
+  "id": "0x8D36DE",
+  "clase": "tabla",
+  "en": "The type varies with the\\nkind of Plate held.",
+  "es": "El tipo cambia según la\\nTabla equipada."
+ },
+ {
+  "id": "0x8D370B",
+  "clase": "tabla",
+  "en": "Fires a beam of electricity.\\nMay raise Sp. Atk.",
+  "es": "Dispara un rayo eléctrico.\\nPuede subir Ataque Esp."
+ },
+ {
+  "id": "0x8D373B",
+  "clase": "tabla",
+  "en": "Slams the body into a foe.\\nThe user gets hurt too.",
+  "es": "Embiste con todo el cuerpo.\\nTambién daña al usuario."
+ },
+ {
+  "id": "0x8D376E",
+  "clase": "tabla",
+  "en": "Strikes first by dashing\\nat the foe at a high speed.",
+  "es": "Ataca primero embistiendo\\na gran velocidad."
+ },
+ {
+  "id": "0x8D37A3",
+  "clase": "tabla",
+  "en": "Underlings pummel the foe.\\nHigh critical-hit ratio.",
+  "es": "Sus secuaces golpean al rival.\\nAlta probabilidad de crítico."
+ },
+ {
+  "id": "0x8D37D7",
+  "clase": "tabla",
+  "en": "Raises Defense and Sp. Def\\nwith a living shield.",
+  "es": "Sube Defensa y Defensa Esp.\\ncon un escudo viviente."
+ },
+ {
+  "id": "0x8D3808",
+  "clase": "tabla",
+  "en": "The user’s underlings show\\nup to heal half its max HP.",
+  "es": "Sus secuaces aparecen para\\ncurar la mitad de sus PS."
+ },
+ {
+  "id": "0x8D383F",
+  "clase": "tabla",
+  "en": "A life-risking headbutt that\\nseriously hurts the user.",
+  "es": "Cabezazo arriesgado que\\nhiere gravemente al usuario."
+ },
+ {
+  "id": "0x8D3876",
+  "clase": "tabla",
+  "en": "Slams the foe with a tail\\netc. Strikes twice.",
+  "es": "Golpea al rival con la cola\\ny ataca dos veces."
+ },
+ {
+  "id": "0x8D38DA",
+  "clase": "tabla",
+  "en": "Tears the foe, and space.\\nHigh critical-hit ratio.",
+  "es": "Desgarra al rival y al\\nespacio. Crítico muy probable."
+ },
+ {
+  "id": "0x8D390D",
+  "clase": "tabla",
+  "en": "Traps the foe in a vortex\\nof fire for 4 or 5 turns.",
+  "es": "Atrapa al rival en un\\nvórtice de fuego 4-5 turnos."
+ },
+ {
+  "id": "0x8D3941",
+  "clase": "tabla",
+  "en": "Drags the foe into total\\ndarkness, inducing Sleep.",
+  "es": "Hunde al rival en la\\noscuridad y lo hace dormir."
+ },
+ {
+  "id": "0x8D3974",
+  "clase": "tabla",
+  "en": "Generates a shock wave that\\nsharply reduces Sp. Def.",
+  "es": "Onda de choque que baja\\nmucho la Defensa Esp."
+ },
+ {
+  "id": "0x8D39A9",
+  "clase": "tabla",
+  "en": "A repulsive attack that may\\nraise all stats.",
+  "es": "Ataque repulsivo que puede\\nsubir todas sus estadísticas."
+ },
+ {
+  "id": "0x8D39D6",
+  "clase": "tabla",
+  "en": "Vanishes on the first turn\\nthen strikes the next turn.",
+  "es": "Se esconde el primer turno y\\nataca el siguiente."
+ },
+ {
+  "id": "0x8D3A0D",
+  "clase": "tabla",
+  "en": "Sharpens its claws to raise\\nAttack and Accuracy.",
+  "es": "Afila sus garras para subir\\nAtaque y Precisión."
+ },
+ {
+  "id": "0x8D3A3E",
+  "clase": "tabla",
+  "en": "Evades wide-ranging attacks\\nfor one turn.",
+  "es": "Esquiva ataques de área\\ndurante un turno."
+ },
+ {
+  "id": "0x8D3A68",
+  "clase": "tabla",
+  "en": "Averages changes to Defense\\nand Sp. Def with the foe.",
+  "es": "Promedia cambios de Defensa\\ny Defensa Esp. con el rival."
+ },
+ {
+  "id": "0x8D3A9E",
+  "clase": "tabla",
+  "en": "Averages changes to Attack\\nand Sp. Atk with the foe.",
+  "es": "Promedia cambios de Ataque\\ny Ataque Esp. con el rival."
+ },
+ {
+  "id": "0x8D3AD3",
+  "clase": "tabla",
+  "en": "Defense and Sp. Def stats\\nare swapped for 5 turns.",
+  "es": "Intercambia Defensa y\\nDefensa Esp. durante 5 turnos."
+ },
+ {
+  "id": "0x8D3B06",
+  "clase": "tabla",
+  "en": "Attacks with a psychic wave\\nthat does physical damage.",
+  "es": "Ataca con una onda psíquica\\nque causa daño físico."
+ },
+ {
+  "id": "0x8D3B3D",
+  "clase": "tabla",
+  "en": "Strikes the foe with its\\ntail 2 to 5 times.",
+  "es": "Golpea al rival con la cola\\nde 2 a 5 veces."
+ },
+ {
+  "id": "0x8D3B69",
+  "clase": "tabla",
+  "en": "Does double damage if the\\nfoe is poisoned.",
+  "es": "Daño doble si el rival\\nestá envenenado."
+ },
+ {
+  "id": "0x8D3B94",
+  "clase": "tabla",
+  "en": "Sheds additional weight to\\nsharply boost Speed.",
+  "es": "Se libera de peso y sube\\nmucho la Velocidad."
+ },
+ {
+  "id": "0x8D3BC4",
+  "clase": "tabla",
+  "en": "Scatters powder to make\\nfoes attack only the user.",
+  "es": "Esparce polvo y obliga a los\\nrivales a atacar al usuario."
+ },
+ {
+  "id": "0x8D3BF7",
+  "clase": "tabla",
+  "en": "Makes the foe float. It is\\neasier to hit for 3 turns.",
+  "es": "Hace flotar al rival. Es fácil\\nde golpear durante 3 turnos."
+ },
+ {
+  "id": "0x8D3C2D",
+  "clase": "tabla",
+  "en": "Hold items lose their\\neffects for 5 turns.",
+  "es": "Objetos equipados sin efecto\\ndurante 5 turnos."
+ },
+ {
+  "id": "0x8D3C58",
+  "clase": "tabla",
+  "en": "Throws a rock to knock the\\nfoe down to the ground.",
+  "es": "Lanza una roca para tirar al\\nrival al suelo."
+ },
+ {
+  "id": "0x8D3C8B",
+  "clase": "tabla",
+  "en": "This attack always results\\nin a critical hit.",
+  "es": "Este ataque siempre causa\\nun golpe crítico."
+ },
+ {
+  "id": "0x8D3CB9",
+  "clase": "tabla",
+  "en": "A bursting flame that does\\ndamage to all foes.",
+  "es": "Llamarada que daña a todos\\nlos rivales."
+ },
+ {
+  "id": "0x8D3CE8",
+  "clase": "tabla",
+  "en": "Swamps the foe with a wave\\nof sludge. May also poison.",
+  "es": "Ola de lodo que cubre al\\nrival. Puede envenenar."
+ },
+ {
+  "id": "0x8D3D1F",
+  "clase": "tabla",
+  "en": "Dances to raise Sp. Atk\\nSp. Def and Speed.",
+  "es": "Baila y sube Ataque Esp.,\\nDefensa Esp. y Velocidad."
+ },
+ {
+  "id": "0x8D3D4A",
+  "clase": "tabla",
+  "en": "Does more damage if the\\nuser outweighs the foe.",
+  "es": "Más daño si el usuario pesa\\nmás que el rival."
+ },
+ {
+  "id": "0x8D3D7A",
+  "clase": "tabla",
+  "en": "An odd shock wave that only\\ndamages same-type foes.",
+  "es": "Onda extraña que solo daña a\\nrivales del mismo tipo."
+ },
+ {
+  "id": "0x8D3DAE",
+  "clase": "tabla",
+  "en": "Hurls an orb that does more\\ndamage to slower foes.",
+  "es": "Lanza una esfera que daña\\nmás a rivales lentos."
+ },
+ {
+  "id": "0x8D3DE1",
+  "clase": "tabla",
+  "en": "Sprays water at the foe\\nmaking it Water-type.",
+  "es": "Rocía agua al rival y lo\\nvuelve tipo Agua."
+ },
+ {
+  "id": "0x8D3E0F",
+  "clase": "tabla",
+  "en": "Attacks in a cloak of\\nflames. Raises Speed.",
+  "es": "Ataca envuelto en llamas.\\nSube la Velocidad."
+ },
+ {
+  "id": "0x8D3E3B",
+  "clase": "tabla",
+  "en": "Coils up to raise Attack\\nDefense and Accuracy.",
+  "es": "Se enrosca para subir Ataque,\\nDefensa y Precisión."
+ },
+ {
+  "id": "0x8D3E6A",
+  "clase": "tabla",
+  "en": "Attacks the foe’s legs\\nlowering its Speed.",
+  "es": "Ataca las patas del rival y\\nbaja su Velocidad."
+ },
+ {
+  "id": "0x8D3E95",
+  "clase": "tabla",
+  "en": "Sprays a hide-melting acid.\\nSharply reduces Sp. Def.",
+  "es": "Ácido que derrite la piel.\\nBaja mucho la Defensa Esp."
+ },
+ {
+  "id": "0x8D3ECA",
+  "clase": "tabla",
+  "en": "The higher the foe’s Attack\\nthe more damage caused.",
+  "es": "Cuanto más Ataque tenga el\\nrival, más daño causa."
+ },
+ {
+  "id": "0x8D3EFE",
+  "clase": "tabla",
+  "en": "A beam that changes the\\nfoe’s ability to Simple.",
+  "es": "Rayo que cambia la habilidad\\ndel rival a Simple."
+ },
+ {
+  "id": "0x8D3F2F",
+  "clase": "tabla",
+  "en": "Makes the foe mimic the\\nuser, gaining its ability.",
+  "es": "El rival imita al usuario\\ny gana su habilidad."
+ },
+ {
+  "id": "0x8D3F62",
+  "clase": "tabla",
+  "en": "Helps out the foe, letting\\nit move next.",
+  "es": "Ayuda al rival: le deja\\nactuar el siguiente."
+ },
+ {
+  "id": "0x8D3F8B",
+  "clase": "tabla",
+  "en": "A song that inflicts damage.\\nOthers can join in too.",
+  "es": "Canción que causa daño.\\nOtros también pueden unirse."
+ },
+ {
+  "id": "0x8D3FC0",
+  "clase": "tabla",
+  "en": "Does more damage every turn\\nit is used.",
+  "es": "Causa más daño cada turno\\nque se usa."
+ },
+ {
+  "id": "0x8D3FE8",
+  "clase": "tabla",
+  "en": "Strikes through the foe’s\\nstat changes.",
+  "es": "Ignora los cambios de\\nestadísticas del rival."
+ },
+ {
+  "id": "0x8D4010",
+  "clase": "tabla",
+  "en": "Attacks with white haze that\\neliminates all stat changes.",
+  "es": "Ataca con neblina blanca que\\nelimina todos los cambios."
+ },
+ {
+  "id": "0x8D404A",
+  "clase": "tabla",
+  "en": "The higher the user’s stats\\nthe more damage caused.",
+  "es": "Más daño cuanto más altas\\nsean sus estadísticas."
+ },
+ {
+  "id": "0x8D407E",
+  "clase": "tabla",
+  "en": "Evades priority attacks\\nfor one turn.",
+  "es": "Esquiva ataques prioritarios\\ndurante un turno."
+ },
+ {
+  "id": "0x8D40A4",
+  "clase": "tabla",
+  "en": "The user switches places\\nwith its partner.",
+  "es": "Intercambia sitio con su\\ncompañero."
+ },
+ {
+  "id": "0x8D40CF",
+  "clase": "tabla",
+  "en": "Shoots boiling water at the\\nfoe. May inflict a burn.",
+  "es": "Lanza agua hirviendo al\\nrival. Puede quemarlo."
+ },
+ {
+  "id": "0x8D4104",
+  "clase": "tabla",
+  "en": "Raises offensive stats, but\\nlowers defensive stats.",
+  "es": "Sube los ataques, pero baja\\nlas defensas."
+ },
+ {
+  "id": "0x8D4138",
+  "clase": "tabla",
+  "en": "Recovers up to half the\\ntarget’s maximum HP.",
+  "es": "Recupera hasta la mitad de\\nPS máximos del objetivo."
+ },
+ {
+  "id": "0x8D4165",
+  "clase": "tabla",
+  "en": "Does double damage if the\\nfoe has a status problem.",
+  "es": "Daño doble si el rival\\ntiene un problema de estado."
+ },
+ {
+  "id": "0x8D4199",
+  "clase": "tabla",
+  "en": "Takes the foe into the sky\\nthen drops it the next turn.",
+  "es": "Eleva al rival al cielo y lo\\nsuelta al turno siguiente."
+ },
+ {
+  "id": "0x8D41D1",
+  "clase": "tabla",
+  "en": "Rotates its gears to raise\\nAttack and Speed.",
+  "es": "Gira sus engranajes y sube\\nAtaque y Velocidad."
+ },
+ {
+  "id": "0x8D41FE",
+  "clase": "tabla",
+  "en": "Knocks the foe away to end\\nthe battle.",
+  "es": "Expulsa al rival y termina\\nel combate."
+ },
+ {
+  "id": "0x8D4225",
+  "clase": "tabla",
+  "en": "Burns up Berries and Gems\\npreventing their use.",
+  "es": "Quema bayas y gemas para\\nimpedir su uso."
+ },
+ {
+  "id": "0x8D4255",
+  "clase": "tabla",
+  "en": "Suppresses the foe, making\\nit move last.",
+  "es": "Somete al rival: hará que\\nactúe el último."
+ },
+ {
+  "id": "0x8D427E",
+  "clase": "tabla",
+  "en": "Does double damage if the\\nuser has no item.",
+  "es": "Daño doble si el usuario no\\nlleva objeto equipado."
+ },
+ {
+  "id": "0x8D42AA",
+  "clase": "tabla",
+  "en": "The user reflects the foe’s\\ntype, copying it.",
+  "es": "Refleja el tipo del rival,\\ncopiándolo."
+ },
+ {
+  "id": "0x8D42D8",
+  "clase": "tabla",
+  "en": "An attack that does more\\ndamage if an ally fainted.",
+  "es": "Causa más daño si un aliado\\nse ha debilitado."
+ },
+ {
+  "id": "0x8D430C",
+  "clase": "tabla",
+  "en": "The user faints to damage\\nthe foe equal to its HP.",
+  "es": "Se debilita para causar daño\\nigual a sus PS."
+ },
+ {
+  "id": "0x8D433F",
+  "clase": "tabla",
+  "en": "The user gives its held\\nitem to the foe.",
+  "es": "Entrega su objeto equipado\\nal rival."
+ },
+ {
+  "id": "0x8D4368",
+  "clase": "tabla",
+  "en": "Powerful and sure to inflict\\na burn, but inaccurate.",
+  "es": "Potente y quema seguro,\\npero es imprecisa."
+ },
+ {
+  "id": "0x8D439D",
+  "clase": "tabla",
+  "en": "Attacks with a column of\\nwater. May make a rainbow.",
+  "es": "Ataca con columna de agua.\\nPuede formar un arcoíris."
+ },
+ {
+  "id": "0x8D43D1",
+  "clase": "tabla",
+  "en": "Attacks with a column of\\nfire. May burn the grass.",
+  "es": "Ataca con columna de fuego.\\nPuede quemar la hierba."
+ },
+ {
+  "id": "0x8D4404",
+  "clase": "tabla",
+  "en": "Attacks with a column of\\ngrass. May create a swamp.",
+  "es": "Ataca con columna de hierba.\\nPuede crear un pantano."
+ },
+ {
+  "id": "0x8D4438",
+  "clase": "tabla",
+  "en": "Resisting, the user attacks\\nthe foe. Lowers Sp. Atk.",
+  "es": "Aguanta y ataca al rival.\\nBaja el Ataque Esp."
+ },
+ {
+  "id": "0x8D446D",
+  "clase": "tabla",
+  "en": "Stomps down on the ground.\\nLowers Speed.",
+  "es": "Pisa el suelo con fuerza.\\nBaja la Velocidad."
+ },
+ {
+  "id": "0x8D4496",
+  "clase": "tabla",
+  "en": "The user is roused.\\nUps Attack and Sp. Atk.",
+  "es": "El usuario se despierta.\\nSube Ataque y Ataque Esp."
+ },
+ {
+  "id": "0x8D44C2",
+  "clase": "tabla",
+  "en": "Snares the foe with an\\nelectric net. Lowers Speed.",
+  "es": "Atrapa al rival con una red\\neléctrica. Baja la Velocidad."
+ },
+ {
+  "id": "0x8D44F5",
+  "clase": "tabla",
+  "en": "An electrical tackle that\\nalso hurts the user.",
+  "es": "Embestida eléctrica que\\ntambién daña al usuario."
+ },
+ {
+  "id": "0x8D4524",
+  "clase": "tabla",
+  "en": "Spins its body like a drill.\\nHigh critical-hit ratio.",
+  "es": "Gira el cuerpo como un taladro.\\nAlta probabilidad de crítico."
+ },
+ {
+  "id": "0x8D455A",
+  "clase": "tabla",
+  "en": "Attacks with brutal hits\\nthat strike twice.",
+  "es": "Ataca con golpes brutales\\nque impactan dos veces."
+ },
+ {
+  "id": "0x8D4586",
+  "clase": "tabla",
+  "en": "A sudden blow after a cute\\nact. May cause flinching.",
+  "es": "Golpe tras una monada.\\nPuede hacer retroceder."
+ },
+ {
+  "id": "0x8D45BB",
+  "clase": "tabla",
+  "en": "Tears at the foe with sharp\\nshells. May lower Defense.",
+  "es": "Corta con conchas afiladas.\\nPuede bajar la Defensa."
+ },
+ {
+  "id": "0x8D45F2",
+  "clase": "tabla",
+  "en": "Circles the foe with leaves\\nto damage and cut accuracy.",
+  "es": "Rodea al rival con hojas que\\ndañan y bajan la Precisión."
+ },
+ {
+  "id": "0x8D462A",
+  "clase": "tabla",
+  "en": "Crushes the foe with its\\nbody. May cause flinching.",
+  "es": "Aplasta con el cuerpo.\\nPuede hacer retroceder."
+ },
+ {
+  "id": "0x8D465E",
+  "clase": "tabla",
+  "en": "Wraps its body in cotton.\\nDrastically raises Defense.",
+  "es": "Envuelve su cuerpo en algodón.\\nSube muchísimo la Defensa."
+ },
+ {
+  "id": "0x8D4694",
+  "clase": "tabla",
+  "en": "Looses a pitch-black shock\\nwave. May lower accuracy.",
+  "es": "Onda de choque negra que\\npuede bajar la Precisión."
+ },
+ {
+  "id": "0x8D46C9",
+  "clase": "tabla",
+  "en": "Traps the foe in a fierce\\nwind. May cause confusion.",
+  "es": "Atrapa al rival en viento\\nferoz. Puede confundirlo."
+ },
+ {
+  "id": "0x8D46FE",
+  "clase": "tabla",
+  "en": "A charge using guard hair.\\nIt hurts the user a little.",
+  "es": "Embiste con pelo protector.\\nDaña un poco al usuario."
+ },
+ {
+  "id": "0x8D4735",
+  "clase": "tabla",
+  "en": "Throws two steel gears\\nthat strike twice.",
+  "es": "Lanza dos engranajes de\\nacero que golpean dos veces."
+ },
+ {
+  "id": "0x8D475F",
+  "clase": "tabla",
+  "en": "The type varies with the\\nkind of Drive held.",
+  "es": "El tipo varía según el ROM\\nque lleve equipado."
+ },
+ {
+  "id": "0x8D478C",
+  "clase": "tabla",
+  "en": "Attacks with an ancient\\nsong. May induce sleep.",
+  "es": "Ataca con un canto antiguo.\\nPuede dormir al rival."
+ },
+ {
+  "id": "0x8D47BC",
+  "clase": "tabla",
+  "en": "Cuts with a long horn that\\ndoes physical damage.",
+  "es": "Corta con un cuerno largo que\\ncausa daño físico."
+ },
+ {
+  "id": "0x8D47ED",
+  "clase": "tabla",
+  "en": "Blows very cold air at the\\nfoe. It lowers their Speed.",
+  "es": "Sopla aire muy frío al rival.\\nBaja su Velocidad."
+ },
+ {
+  "id": "0x8D4824",
+  "clase": "tabla",
+  "en": "Strikes with a great amount\\nof lightning. May paralyze.",
+  "es": "Golpea con mucha electricidad.\\nPuede paralizar."
+ },
+ {
+  "id": "0x8D485C",
+  "clase": "tabla",
+  "en": "Engulfs the foe in a blue\\nflame. May inflict a burn.",
+  "es": "Envuelve al rival en llama\\nazul. Puede quemarlo."
+ },
+ {
+  "id": "0x8D4891",
+  "clase": "tabla",
+  "en": "Dances cloaked in flames.\\nMay raise Sp. Atk.",
+  "es": "Baila envuelto en llamas.\\nPuede subir Ataque Esp."
+ },
+ {
+  "id": "0x8D48BE",
+  "clase": "tabla",
+  "en": "A powerful 2-turn move that\\nmay paralyze the foe.",
+  "es": "Potente de 2 turnos que puede\\nparalizar al rival."
+ },
+ {
+  "id": "0x8D48F0",
+  "clase": "tabla",
+  "en": "A powerful 2-turn move that\\nmay inflict a burn.",
+  "es": "Potente de 2 turnos que puede\\nquemar al rival."
+ },
+ {
+  "id": "0x8D4920",
+  "clase": "tabla",
+  "en": "Yells and rants at the foe\\nlowering its Sp. Atk.",
+  "es": "Grita y regaña al rival:\\nbaja su Ataque Esp."
+ },
+ {
+  "id": "0x8D4951",
+  "clase": "tabla",
+  "en": "Drops large icicles on the\\nfoe. May cause flinching.",
+  "es": "Grandes carámbanos al rival.\\nPuede hacer retroceder."
+ },
+ {
+  "id": "0x8D4986",
+  "clase": "tabla",
+  "en": "Very powerful, but lowers\\nDefense, Sp. Def and Speed.",
+  "es": "Muy potente. Baja Defensa,\\nDefensa Esp. y Velocidad."
+ },
+ {
+  "id": "0x8D49BC",
+  "clase": "tabla",
+  "en": "Summons a fireball. Works\\nwell with a thunderbolt.",
+  "es": "Invoca una bola de fuego.\\nCombina bien con un rayo."
+ },
+ {
+  "id": "0x8D49EF",
+  "clase": "tabla",
+  "en": "Summons a thunderbolt.\\nWorks well with a fireball.",
+  "es": "Invoca un rayo.\\nVa bien con una bola de fuego."
+ },
+ {
+  "id": "0x8D4A22",
+  "clase": "tabla",
+  "en": "This attack does Fighting\\nand Flying-type damage.",
+  "es": "Causa daño de tipo Lucha y\\nVolador a la vez."
+ },
+ {
+  "id": "0x8D4A54",
+  "clase": "tabla",
+  "en": "Evades damaging moves\\nfor one turn.",
+  "es": "Esquiva movimientos dañinos\\ndurante un turno."
+ },
+ {
+  "id": "0x8D4A78",
+  "clase": "tabla",
+  "en": "Lets out a loud belch.\\nMust eat a Berry to use it.",
+  "es": "Eructa fuerte. Debe comer\\nuna baya para usarlo."
+ },
+ {
+  "id": "0x8D4AAB",
+  "clase": "tabla",
+  "en": "Ups the Attack and Sp. Atk\\nof Grass-type CAPTURES.",
+  "es": "Sube Ataque y Ataque Esp.\\nde CAPTURAS tipo Planta."
+ },
+ {
+  "id": "0x8D4ADE",
+  "clase": "tabla",
+  "en": "Weaves a sticky net that\\nslows foes switching in.",
+  "es": "Teje una red pegajosa que\\nralentiza a quien entra."
+ },
+ {
+  "id": "0x8D4B10",
+  "clase": "tabla",
+  "en": "If it knocks out a foe\\nthe Attack stat is raised.",
+  "es": "Si derrota a un rival,\\nsube el Ataque."
+ },
+ {
+  "id": "0x8D4B42",
+  "clase": "tabla",
+  "en": "Goes trick-or-treating\\nmaking the foe Ghost-type.",
+  "es": "Truco o trato: el rival\\npasa a tipo Fantasma."
+ },
+ {
+  "id": "0x8D4B74",
+  "clase": "tabla",
+  "en": "Intimidates the foe, to cut\\nAttack and Sp. Atk.",
+  "es": "Intimida al rival, bajando\\nAtaque y Ataque Esp."
+ },
+ {
+  "id": "0x8D4BA4",
+  "clase": "tabla",
+  "en": "Electrifies Normal-type\\nmoves with charged atoms.",
+  "es": "Electrifica ataques tipo\\nNormal con átomos cargados."
+ },
+ {
+  "id": "0x8D4BD6",
+  "clase": "tabla",
+  "en": "Damages adjacent CAPTURES and\\nheals up by half of it.",
+  "es": "Daña a CAPTURAS cercanas y\\nse cura la mitad del daño."
+ },
+ {
+  "id": "0x8D4C0C",
+  "clase": "tabla",
+  "en": "Puts a curse on the foe\\nmaking the foe Grass-type.",
+  "es": "Maldice al rival y lo vuelve\\ntipo Planta."
+ },
+ {
+  "id": "0x8D4C3F",
+  "clase": "tabla",
+  "en": "Stirs up a violent storm\\nof petals to attack.",
+  "es": "Tormenta violenta de pétalos\\npara atacar."
+ },
+ {
+  "id": "0x8D4C6D",
+  "clase": "tabla",
+  "en": "Super effective on Water-\\ntypes. May cause freezing.",
+  "es": "Muy eficaz contra tipo Agua.\\nPuede congelar."
+ },
+ {
+  "id": "0x8D4CA2",
+  "clase": "tabla",
+  "en": "Lets out a charming cry\\nthat cannot be evaded.",
+  "es": "Lanza un grito encantador\\nque no puede esquivarse."
+ },
+ {
+  "id": "0x8D4CD1",
+  "clase": "tabla",
+  "en": "Lowers the foe’s Attack and\\nSp. Atk, then switches out.",
+  "es": "Baja Ataque y Ataque Esp.\\ndel rival y luego cambia."
+ },
+ {
+  "id": "0x8D4D09",
+  "clase": "tabla",
+  "en": "Swaps all stat changes that\\naffect the target.",
+  "es": "Intercambia los cambios de\\nestadísticas del objetivo."
+ },
+ {
+  "id": "0x8D4D38",
+  "clase": "tabla",
+  "en": "An attack that absorbs over\\nhalf the damage inflicted.",
+  "es": "Ataque que absorbe más de la\\nmitad del daño causado."
+ },
+ {
+  "id": "0x8D4D6F",
+  "clase": "tabla",
+  "en": "Evades status moves for\\none turn.",
+  "es": "Esquiva movimientos de estado\\ndurante un turno."
+ },
+ {
+  "id": "0x8D4D91",
+  "clase": "tabla",
+  "en": "Raises the Defense of\\nGrass-type CAPTURES.",
+  "es": "Sube la Defensa de CAPTURAS\\ntipo Planta."
+ },
+ {
+  "id": "0x8D4DBC",
+  "clase": "tabla",
+  "en": "The ground turns to grass\\nfor 5 turns. Restores HP.",
+  "es": "Hierba en el suelo durante\\n5 turnos. Restaura PS."
+ },
+ {
+  "id": "0x8D4DF0",
+  "clase": "tabla",
+  "en": "Covers the ground with mist\\nfor 5 turns. Blocks status.",
+  "es": "Niebla en el suelo durante\\n5 turnos. Bloquea estados."
+ },
+ {
+  "id": "0x8D4E28",
+  "clase": "tabla",
+  "en": "Electrifies the foe, making\\nits next move Electric-type.",
+  "es": "Electrifica al rival. Su\\nsiguiente ataque es eléctrico."
+ },
+ {
+  "id": "0x8D4E61",
+  "clase": "tabla",
+  "en": "Plays rough with the foe.\\nMay lower Attack.",
+  "es": "Juega brusco con el rival.\\nPuede bajar el Ataque."
+ },
+ {
+  "id": "0x8D4E8D",
+  "clase": "tabla",
+  "en": "Stirs up a fairy wind to\\nstrike the foe.",
+  "es": "Levanta un viento de hada\\npara atacar al rival."
+ },
+ {
+  "id": "0x8D4EB6",
+  "clase": "tabla",
+  "en": "Attacks with the power of\\nthe moon. May lower Sp. Atk.",
+  "es": "Ataca con poder lunar.\\nPuede bajar Ataque Esp."
+ },
+ {
+  "id": "0x8D4EED",
+  "clase": "tabla",
+  "en": "Attacks everything with a\\ndestructive sound wave.",
+  "es": "Ataca a todos con una onda\\nsonora destructiva."
+ },
+ {
+  "id": "0x8D4F1F",
+  "clase": "tabla",
+  "en": "Locks down the battlefield\\npreventing escape next turn.",
+  "es": "Bloquea el campo e impide\\nhuir en el siguiente turno."
+ },
+ {
+  "id": "0x8D4F57",
+  "clase": "tabla",
+  "en": "Evades damage, and sharply\\nreduces Attack if struck.",
+  "es": "Esquiva el daño y baja mucho\\nel Ataque si lo golpean."
+ },
+ {
+  "id": "0x8D4F8C",
+  "clase": "tabla",
+  "en": "Befriend the foe, lowering\\nits Attack without fail.",
+  "es": "Gana al rival y baja su\\nAtaque sin fallar."
+ },
+ {
+  "id": "0x8D4FC0",
+  "clase": "tabla",
+  "en": "Shares a secret with the\\nfoe, lowering Sp. Atk.",
+  "es": "Comparte un secreto con el\\nrival y baja su Ataque Esp."
+ },
+ {
+  "id": "0x8D4FF0",
+  "clase": "tabla",
+  "en": "Whips up a storm of\\ndiamonds. May up Defense.",
+  "es": "Tormenta de diamantes que\\npuede subir la Defensa."
+ },
+ {
+  "id": "0x8D501E",
+  "clase": "tabla",
+  "en": "Immerses the foe in heated\\nsteam. May inflict a burn.",
+  "es": "Sumerge al rival en vapor\\ncaliente. Puede quemarlo."
+ },
+ {
+  "id": "0x8D5054",
+  "clase": "tabla",
+  "en": "Uses a warp hole to attack.\\nCan’t be evaded.",
+  "es": "Ataque de agujero de gusano\\nque no puede esquivarse."
+ },
+ {
+  "id": "0x8D5081",
+  "clase": "tabla",
+  "en": "Throws 2 to 5 stars that\\nare sure to strike first.",
+  "es": "Lanza de 2 a 5 estrellas que\\natacan primero sin falta."
+ },
+ {
+  "id": "0x8D50B4",
+  "clase": "tabla",
+  "en": "Breathes a special, hot\\nfire. Lowers Sp. Atk.",
+  "es": "Exhala fuego caliente y\\nbaja el Ataque Esp."
+ },
+ {
+  "id": "0x8D50E2",
+  "clase": "tabla",
+  "en": "Evades attack, and damages\\nthe foe if struck.",
+  "es": "Esquiva ataques, y daña al\\nrival si lo golpean."
+ },
+ {
+  "id": "0x8D5110",
+  "clase": "tabla",
+  "en": "Raises the Sp. Def of a\\npartner CAPTURE.",
+  "es": "Sube la Defensa Esp. de una\\nCAPTURA aliada."
+ },
+ {
+  "id": "0x8D5139",
+  "clase": "tabla",
+  "en": "Exposes the foe to a pulse\\nthat sharply cuts Sp. Atk.",
+  "es": "Expone al rival a un pulso.\\nBaja mucho el Ataque Esp."
+ },
+ {
+  "id": "0x8D516F",
+  "clase": "tabla",
+  "en": "Lowers the Attack, Sp. Atk\\nand Speed of a poisoned foe.",
+  "es": "Baja Ataque, Ataque Esp. y\\nVelocidad si está envenenado."
+ },
+ {
+  "id": "0x8D51A7",
+  "clase": "tabla",
+  "en": "Damages the foe if it uses\\na Fire-type move.",
+  "es": "Daña al rival si usa un\\nmovimiento tipo Fuego."
+ },
+ {
+  "id": "0x8D51D4",
+  "clase": "tabla",
+  "en": "Raises Sp. Atk, Sp. Def and\\nSpeed on the 2nd turn.",
+  "es": "Sube Ataque Esp., Defensa Esp.\\ny Velocidad en el 2.º turno."
+ },
+ {
+  "id": "0x8D5207",
+  "clase": "tabla",
+  "en": "Boosts the defenses of\\nthose with Plus or Minus.",
+  "es": "Sube las defensas de quienes\\ntengan Más o Menos."
+ },
+ {
+  "id": "0x8D5238",
+  "clase": "tabla",
+  "en": "Doubles the amount of\\nPrize Money received.",
+  "es": "Duplica el dinero que se\\nrecibe como premio."
+ },
+ {
+  "id": "0x8D5264",
+  "clase": "tabla",
+  "en": "Electrifies the ground for\\n5 turns. Prevents sleep.",
+  "es": "Electrifica el suelo durante\\n5 turnos. Impide el sueño."
+ },
+ {
+  "id": "0x8D5298",
+  "clase": "tabla",
+  "en": "Damages foes by emitting\\na bright flash.",
+  "es": "Daña a rivales con un destello\\nbrillante."
+ },
+ {
+  "id": "0x8D52C1",
+  "clase": "tabla",
+  "en": "Congratulates you on your\\nspecial day.",
+  "es": "Te felicita en tu día\\nespecial."
+ },
+ {
+  "id": "0x8D52E8",
+  "clase": "tabla",
+  "en": "The user and ally hold hands\\nmaking them happy.",
+  "es": "El usuario y su aliado se\\ndan la mano y se alegran."
+ },
+ {
+  "id": "0x8D5318",
+  "clase": "tabla",
+  "en": "Lowers the foe’s Attack\\nbefore it can move.",
+  "es": "Baja el Ataque del rival\\nantes de que actúe."
+ },
+ {
+  "id": "0x8D5344",
+  "clase": "tabla",
+  "en": "Rubs its cheecks against\\nthe foe, paralyzing it.",
+  "es": "Frota sus mejillas contra el\\nrival y lo paraliza."
+ },
+ {
+  "id": "0x8D5375",
+  "clase": "tabla",
+  "en": "The foe is infested and\\nattacked for 4 or 5 turns.",
+  "es": "Infesta al rival y lo ataca\\ndurante 4 o 5 turnos."
+ },
+ {
+  "id": "0x8D53A8",
+  "clase": "tabla",
+  "en": "A hard punch that raises\\nthe user’s Attack.",
+  "es": "Puñetazo fuerte que sube el\\nAtaque del usuario."
+ },
+ {
+  "id": "0x8D53D4",
+  "clase": "tabla",
+  "en": "Can hit Flying foes, then\\nknocks them to the ground.",
+  "es": "Golpea a tipo Volador y luego\\nlos tira al suelo."
+ },
+ {
+  "id": "0x8D5409",
+  "clase": "tabla",
+  "en": "Those hit by the wave can\\nno longer escape.",
+  "es": "Los alcanzados por la onda ya\\nno pueden huir."
+ },
+ {
+  "id": "0x8D5435",
+  "clase": "tabla",
+  "en": "Gathers the energy of the\\nland to attack every foe.",
+  "es": "Reúne energía terrestre y\\nataca a todos los rivales."
+ },
+ {
+  "id": "0x8D5469",
+  "clase": "tabla",
+  "en": "Fires a great beam of light\\nthat also hurts the user.",
+  "es": "Dispara un gran rayo de luz\\nque también daña al usuario."
+ },
+ {
+  "id": "0x8D549F",
+  "clase": "tabla",
+  "en": "Beams of glowing blue light\\nblast both foes.",
+  "es": "Rayos de luz azul que\\nalcanzan a ambos rivales."
+ },
+ {
+  "id": "0x8D54CC",
+  "clase": "tabla",
+  "en": "Fearsome blades of stone\\nattack both foes.",
+  "es": "Temibles hojas de piedra\\nque atacan a ambos rivales."
+ },
+ {
+  "id": "0x8D54F7",
+  "clase": "tabla",
+  "en": "Scarlet flames torch\\neverything around the user.",
+  "es": "Llamas escarlata que arrasan\\ntodo alrededor del usuario."
+ },
+ {
+  "id": "0x8D5528",
+  "clase": "tabla",
+  "en": "Whips up a storm of leaves.\\nHarshly lowers the Sp. Atk.",
+  "es": "Tormenta de hojas que baja\\nmucho el Ataque Esp."
+ },
+ {
+  "id": "0x8D5560",
+  "clase": "tabla",
+  "en": "Restores the user’s HP.\\nMore HP in a sandstorm.",
+  "es": "Restaura PS del usuario.\\nMás con tormenta de arena."
+ },
+ {
+  "id": "0x8D5590",
+  "clase": "tabla",
+  "en": "Hits hard and first.\\nOnly works first turn.",
+  "es": "Golpea fuerte y primero.\\nSolo actúa el primer turno."
+ },
+ {
+  "id": "0x8D55BC",
+  "clase": "tabla",
+  "en": "Protects user and poisons\\nfoes on contact.",
+  "es": "Protege y envenena al rival\\nque toca al usuario."
+ },
+ {
+  "id": "0x8D55E7",
+  "clase": "tabla",
+  "en": "After being hit, foes can\\nno longer escape.",
+  "es": "Tras recibir un golpe, los\\nrivales no pueden huir."
+ },
+ {
+  "id": "0x8D5613",
+  "clase": "tabla",
+  "en": "Swings the arms to strike\\nIt ignores stat changes.",
+  "es": "Golpea agitando los brazos.\\nIgnora cambios de estadística."
+ },
+ {
+  "id": "0x8D5646",
+  "clase": "tabla",
+  "en": "Sings with bubbles. Cures\\nburns on contact.",
+  "es": "Canta con burbujas. Cura las\\nquemaduras al contacto."
+ },
+ {
+  "id": "0x8D5672",
+  "clase": "tabla",
+  "en": "Swings the fist to strike.\\nLowers the user’s Speed.",
+  "es": "Golpea con el puño.\\nBaja su Velocidad."
+ },
+ {
+  "id": "0x8D56A6",
+  "clase": "tabla",
+  "en": "Restores an ally’s HP.\\nHeals more on grass.",
+  "es": "Restaura PS de un aliado.\\nCura más sobre hierba."
+ },
+ {
+  "id": "0x8D56D2",
+  "clase": "tabla",
+  "en": "Slams hard into the foe with\\nits entire body.",
+  "es": "Embiste con todo su cuerpo\\ncontra el rival."
+ },
+ {
+  "id": "0x8D5700",
+  "clase": "tabla",
+  "en": "Saps the foe’s Attack to\\nheal HP, then drops Attack.",
+  "es": "Drena Ataque al rival para\\ncurar PS y baja el Ataque."
+ },
+ {
+  "id": "0x8D5735",
+  "clase": "tabla",
+  "en": "Charges first turn, then\\nchops with a blade of light.",
+  "es": "Carga el primer turno, luego\\ncorta con hoja de luz."
+ },
+ {
+  "id": "0x8D576B",
+  "clase": "tabla",
+  "en": "Attacks with a flurry of\\nsmall leaves.",
+  "es": "Ataca con una lluvia de\\nhojas pequeñas."
+ },
+ {
+  "id": "0x8D5792",
+  "clase": "tabla",
+  "en": "Makes the foe attack the\\nspotlighted CAPTURE.",
+  "es": "Obliga al rival a atacar a la\\nCAPTURA destacada."
+ },
+ {
+  "id": "0x8D57C0",
+  "clase": "tabla",
+  "en": "Attacks with a thread that\\npoisons and drops Speed.",
+  "es": "Ataca con hilo que envenena\\ny baja la Velocidad."
+ },
+ {
+  "id": "0x8D57F4",
+  "clase": "tabla",
+  "en": "Guarantees the next move\\nwill be a critical hit.",
+  "es": "Garantiza que el siguiente\\nmovimiento sea crítico."
+ },
+ {
+  "id": "0x8D5825",
+  "clase": "tabla",
+  "en": "Boosts the attacks of\\nthose with Plus or Minus.",
+  "es": "Sube los ataques de quienes\\ntengan Más o Menos."
+ },
+ {
+  "id": "0x8D5855",
+  "clase": "tabla",
+  "en": "Chops the throat to disable\\nsound moves for a while.",
+  "es": "Corta la garganta y anula\\nmovimientos sonoros un tiempo."
+ },
+ {
+  "id": "0x8D588A",
+  "clase": "tabla",
+  "en": "Explodes on foes, but\\nrestores ally’s HP.",
+  "es": "Explota contra rivales, pero\\ncura PS de aliados."
+ },
+ {
+  "id": "0x8D58B4",
+  "clase": "tabla",
+  "en": "Strangles the foe with a\\nchain. The foe can’t escape.",
+  "es": "Estrangula al rival con una\\ncadena. No puede huir."
+ },
+ {
+  "id": "0x8D58EA",
+  "clase": "tabla",
+  "en": "The ground turns weird for\\n5 turns. Blocks priority.",
+  "es": "El suelo se vuelve raro\\n5 turnos. Bloquea prioridad."
+ },
+ {
+  "id": "0x8D591F",
+  "clase": "tabla",
+  "en": "Lunges at the foe to lower\\nits Attack stat.",
+  "es": "Se abalanza sobre el rival y\\nbaja su Ataque."
+ },
+ {
+  "id": "0x8D594B",
+  "clase": "tabla",
+  "en": "Whips the foe with fire\\nlowering its Defense.",
+  "es": "Azota al rival con fuego,\\nbajando su Defensa."
+ },
+ {
+  "id": "0x8D5979",
+  "clase": "tabla",
+  "en": "It hits harder the more\\nstat boosts the user has.",
+  "es": "Pega más fuerte cuantas más\\nmejoras tenga el usuario."
+ },
+ {
+  "id": "0x8D59AB",
+  "clase": "tabla",
+  "en": "Burns out the user fully\\nremoving the Fire type.",
+  "es": "El usuario se quema del todo\\ny pierde el tipo Fuego."
+ },
+ {
+  "id": "0x8D59DC",
+  "clase": "tabla",
+  "en": "Swaps user’s Speed with\\nthe target’s.",
+  "es": "Intercambia la Velocidad con\\nel objetivo."
+ },
+ {
+  "id": "0x8D5A02",
+  "clase": "tabla",
+  "en": "Hits with an accurate\\nhorn that never misses.",
+  "es": "Cornada precisa que\\nnunca falla."
+ },
+ {
+  "id": "0x8D5A30",
+  "clase": "tabla",
+  "en": "Cures the foe’s status\\nto restore HP.",
+  "es": "Cura los estados del rival\\npara restaurar PS."
+ },
+ {
+  "id": "0x8D5A56",
+  "clase": "tabla",
+  "en": "Dances with mystical power.\\nMatches user’s first type.",
+  "es": "Baila con poder místico.\\nToma el primer tipo del usuario."
+ },
+ {
+  "id": "0x8D5A8D",
+  "clase": "tabla",
+  "en": "Hits with a ray that\\nnullifies the foe’s ability.",
+  "es": "Rayo que anula la habilidad\\ndel rival."
+ },
+ {
+  "id": "0x8D5ABF",
+  "clase": "tabla",
+  "en": "An intense kick from the\\ntropics. Lowers Attack.",
+  "es": "Patada tropical intensa.\\nBaja el Ataque."
+ },
+ {
+  "id": "0x8D5AF0",
+  "clase": "tabla",
+  "en": "Orders the target to use\\nits last move again.",
+  "es": "Obliga al objetivo a repetir\\nsu último movimiento."
+ },
+ {
+  "id": "0x8D5B1E",
+  "clase": "tabla",
+  "en": "Heats up beak to attack.\\nBurns foe on contact.",
+  "es": "Calienta el pico y ataca.\\nQuema al rival por contacto."
+ },
+ {
+  "id": "0x8D5B4D",
+  "clase": "tabla",
+  "en": "Makes a big noise with\\nits scales. Drops Defense.",
+  "es": "Hace mucho ruido con sus\\nescamas. Baja la Defensa."
+ },
+ {
+  "id": "0x8D5B7F",
+  "clase": "tabla",
+  "en": "Swings its whole body\\nlike a hammer to damage.",
+  "es": "Blande su cuerpo como un\\nmartillo para dañar."
+ },
+ {
+  "id": "0x8D5BAE",
+  "clase": "tabla",
+  "en": "Violently swings around\\nto hurt everyone nearby.",
+  "es": "Gira violentamente y daña a\\ntodos los cercanos."
+ },
+ {
+  "id": "0x8D5BDF",
+  "clase": "tabla",
+  "en": "Weakens all attacks, but\\nonly usable with hail.",
+  "es": "Debilita todos los ataques,\\npero solo se usa con granizo."
+ },
+ {
+  "id": "0x8D5C0F",
+  "clase": "tabla",
+  "en": "Sets a shell trap that\\ndamages on contact.",
+  "es": "Coloca una trampa de concha\\nque daña al contacto."
+ },
+ {
+  "id": "0x8D5C3A",
+  "clase": "tabla",
+  "en": "A strong ray that harshly\\nlowers Sp. Attack.",
+  "es": "Rayo fuerte que baja mucho\\nel Ataque Esp."
+ },
+ {
+  "id": "0x8D5C67",
+  "clase": "tabla",
+  "en": "Chomps with psychic fangs.\\nDestroys any barriers.",
+  "es": "Muerde con colmillos\\npsíquicos. Rompe barreras."
+ },
+ {
+  "id": "0x8D5C99",
+  "clase": "tabla",
+  "en": "Stomps around angrily.\\nStronger after a failure.",
+  "es": "Pisotea furioso.\\nMás fuerte tras un fallo."
+ }
+]

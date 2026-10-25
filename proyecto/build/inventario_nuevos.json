@@ -1,0 +1,1121 @@
+[
+{
+"id": "0x296DDB",
+"en": "This is a sample message.",
+"sitios": [
+"0x296DA3",
+"0x296DA7"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo",
+"es": "Mensaje de prueba."
+},
+{
+"id": "0x2B5B64",
+"en": "Feature unavailable!\\nPlease define a usable flag in:\\l’include/config/overworld.h’!",
+"sitios": [
+"0x2B5B5B"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x2B5BC1",
+"en": "Feature unavailable!\\nPlease define a usable flag in:\\l’include/config/battle.h’!",
+"sitios": [
+"0x2B5BB8"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x2B5C1B",
+"en": "Storage boxes filled!",
+"sitios": [
+"0x2B5C12"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x2C0868",
+"en": "Hey MARIO! What’d you like to do?",
+"sitios": [
+"0x2C0699"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x2C421A",
+"en": "Your team looks rather tired… Would you\\nlike to rest here for a bit?",
+"sitios": [
+"0x2C41F8"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x2C7E0C",
+"en": "I.\\pLOVE.\\pFISHING.\\pSO.\\pMUCH.",
+"sitios": [
+"0x2C7DF2"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x2C9B6D",
+"en": "Man, how did I even get here?",
+"sitios": [
+"0x2C9B62"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x2CBB08",
+"en": "Hey! Do you know how to get out of\\nhere? TOADSWORTH is probably worried\\lsick about me back in TOSTARENA!",
+"sitios": [
+"0x2CBAFD"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x2CEEA1",
+"en": "Is that you, MARIO? You may not know\\nme, but I’m your biggest fan! I booked\\lthis entire suite just to watch your\\lmatch against princess DAISY! Here,\\ltake this, I insist.",
+"sitios": [
+"0x2CEE87"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x2D0DA6",
+"en": "{NBSP}ÉÁ",
+"sitios": [
+"0x2D0CD8"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x2D2D67",
+"en": "DIAMOND CITY DEPARTMENT STORE\\nYou are at the {COLOR 08}BLUE squares{COLOR 02}.\\pTourists should check out the PURPLE\\nareas{COLOR 02}, or the northen half of the CITY!",
+"sitios": [
+"0x2D2B73"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x2E462F",
+"en": "Hey, I don’t recognize you… Are you\\nhere to steal the gems I found?",
+"sitios": [
+"0x2E45C2"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x2E6095",
+"en": "You feel as if you’re being watched…",
+"sitios": [
+"0x2E5F0F"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x352949",
+"en": "DIAMOND CITY NATURE RESERVE -\\nPlease don’t feed the PYORO.",
+"sitios": [
+"0x35281D"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x355A58",
+"en": "CAPTAIN TOAD",
+"sitios": [
+"0x3555E8"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x356CB9",
+"en": "Ohhhhh… banana…",
+"sitios": [
+"0x356B1B"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x35B698",
+"en": "I love SUPER MARIO BROS. 3!",
+"sitios": [
+"0x35B65C"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x35B873",
+"en": "Working for BOWSER is cool and all, but\\nwould you look at this house!\\pI’m set to settle here and now!",
+"sitios": [
+"0x35B80D"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x35BA41",
+"en": "Aaaeee. Eee A A!",
+"sitios": [
+"0x35B9AF"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x36A7E5",
+"en": "There’s no need to turn this switch\\nback ON.",
+"sitios": [
+"0x36A6DC"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x36C868",
+"en": "Lava is flowing through a hole in the\\nfloor.\\pFollow it and drop to the level below?",
+"sitios": [
+"0x36C83F"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x3732C2",
+"en": "ROSALINA",
+"sitios": [
+"0x373204",
+"0x373234",
+"0x37324C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x37BFD0",
+"en": "Thank you for helping my best friend\\nout!\\pShe told me how you two jumped into the\\nclouds together. Scary!",
+"sitios": [
+"0x37BF91"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x37C1B9",
+"en": "We took out an insurance policy on this\\nbuilding, but turns out it doesn’t end\\lup being very valid when you work with\\lPURPLE COINS. Here, you can just have\\lit. You’d be doing us a favor.",
+"sitios": [
+"0x37C19F"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x37F229",
+"en": "Wait, is there a PHYSICAL/SPECIAL\\nsplit, or is it TYPE-based in this game?",
+"sitios": [
+"0x37F1E0"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x38101E",
+"en": "úÁ{ZWS}ÓÎ ",
+"sitios": [
+"0x381050"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x38312B",
+"en": "Hey MARIO, I’ve got a little challenge\\nhere for you.\\pIf you can beat the BULLET BILL to the\\nend of the track, you’ll find yourself a\\lfantastic reward!\\pIt might be a little tough to win just by\\nrunning, I recommend hopping on a YOSHI\\lor into a KART.",
+"sitios": [
+"0x38303E"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x3D6E44",
+"en": "1 player\\nneeded.",
+"sitios": [
+"0x3D6EC4",
+"0x3D6EE0",
+"0x3D6EEC",
+"0x3D6F04",
+"0x3D6F14"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla",
+"es": "Falta 1\\njugador."
+},
+{
+"id": "0x3D70BC",
+"en": "The {STR_VAR_1} MODE with\\nthese members will be canceled.{PAUSE 3C}",
+"sitios": [
+"0x1325C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "Se cancelará\\n{STR_VAR_1}\\lpara este grupo.{PAUSE 3C}"
+},
+{
+"id": "0x3D7130",
+"en": "The other TRAINER appears\\nunavailable…\\p",
+"sitios": [
+"0x3D7208"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "No parece que el otro ENTRENADOR\\nesté disponible…\\p"
+},
+{
+"id": "0x3D7228",
+"en": "The WIRELESS COMMUNICATION\\nSYSTEM link has been established.",
+"sitios": [
+"0x15934"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "Se ha establecido la COMUNICACIÓN\\nINALÁMBRICA."
+},
+{
+"id": "0x3D74EC",
+"en": "Hiya! Is there something that you\\nwanted to do?",
+"sitios": [
+"0x3D75B0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "¡Hola! ¿Querías algo?"
+},
+{
+"id": "0x3D75C0",
+"en": "Want to do something?",
+"sitios": [
+"0x3D763C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "¿Quieres hacer algo?"
+},
+{
+"id": "0x3D764C",
+"en": "Somebody has contacted you.{PAUSE 3C}",
+"sitios": [
+"0x3D7688"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "Se están comunicando contigo.{PAUSE 3C}"
+},
+{
+"id": "0x3D7690",
+"en": "Awaiting a response from\\nthe other TRAINER…",
+"sitios": [
+"0x3D76DC"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "Esperando respuesta del otro\\nENTRENADOR…"
+},
+{
+"id": "0x3D76E4",
+"en": "The other TRAINER showed\\nyou their TRAINER CARD.\\pWould you like to show your\\nTRAINER CARD?",
+"sitios": [
+"0x18380",
+"0x3D7914"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "El otro ENTRENADOR te ha mostrado\\nsu FICHA de ENTRENADOR.\\p¿Quieres enseñarle la tuya?"
+},
+{
+"id": "0x3D7924",
+"en": "Oh, hey! We’re in a chat right now.\\nWant to join us?",
+"sitios": [
+"0x3D7A1C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "¡Eh, hola! ¡Estamos chateando!\\n¿Te apuntas?"
+},
+{
+"id": "0x3D7A2C",
+"en": "……\\nThe TRAINER appears to be busy…\\p",
+"sitios": [
+"0x15F9C",
+"0x15FD0",
+"0x17F1C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "(?)… Parece que el ENTRENADOR\\nestá comunicando…\\p"
+},
+{
+"id": "0x3D7D18",
+"en": "Sorry! My POKéMON don’t seem to\\nbe feeling too well right now.\\lLet me battle you another time.\\p",
+"sitios": [
+"0x3D7DCC"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "Lo siento, pero mis POKéMON\\nno se encuentran muy allá…\\lDejémoslo para otra ocasión.\\p"
+},
+{
+"id": "0x3D7DD4",
+"en": "Huh? My TRAINER CARD…\\nWhere’d it go now?\\lSorry! I’ll show you another time!\\p",
+"sitios": [
+"0x3D7E6C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "¿Mmm? ¿Dónde habré puesto\\nmi FICHA de ENTRENADOR?…\\l¡Bueno, otra vez será!\\p"
+},
+{
+"id": "0x3D7E74",
+"en": "If you want to do something with\\nme, just give me a shout!\\p",
+"sitios": [
+"0x3D7EE4"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "Cuando quieras que hagamos algo,\\n¡ya sabes dónde estoy!\\p"
+},
+{
+"id": "0x3D7EEC",
+"en": "Whoops! Sorry, but I have to do\\nsomething else.\\lAnother time, okay?\\p",
+"sitios": [
+"0x16138",
+"0x161E0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "¡Anda, si yo tenía que hacer\\nun montón de cosas!\\lOtra vez será, ¡lo siento!\\p"
+},
+{
+"id": "0x3D8008",
+"en": "Oh, sorry!\\nI just can’t right this instant.\\lLet’s chat another time.\\p",
+"sitios": [
+"0x3D80A0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "Lo siento, ahora mismo no me\\nviene bien.\\lYa chatearemos en otro momento.\\p"
+},
+{
+"id": "0x3D80A8",
+"en": "Whoa!\\nI can tell you’re pretty tough!\\p",
+"sitios": [
+"0x3D8210"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "¡Guauuu!\\n¡Sí que sois fuertes!\\p"
+},
+{
+"id": "0x3D8230",
+"en": "Oh, I see!\\nThis is educational!\\p",
+"sitios": [
+"0x3D8374"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "¡Hay cosas que se aprenden\\ndesde pequeño!\\p"
+},
+{
+"id": "0x3D8394",
+"en": "I’m just showing my TRAINER CARD\\nas my way of greeting.\\p",
+"sitios": [
+"0x3D8464"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "Mira mi FICHA de ENTRENADOR.\\p"
+},
+{
+"id": "0x3D8474",
+"en": "Yeahah!\\nI really wanted this POKéMON!\\p",
+"sitios": [
+"0x3D8530"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "¡Yuuuujuu!\\n¡Siempre he querido este POKéMON!\\p"
+},
+{
+"id": "0x3D8B14",
+"en": "Your trade offer was rejected.\\p",
+"sitios": [
+"0x181B0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "Tu oferta ha sido rechazada.\\p"
+},
+{
+"id": "0x3D8F2C",
+"en": "Searching for a WIRELESS\\nCOMMUNICATION SYSTEM. Wait...",
+"sitios": [
+"0x15768"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "Buscando el sistema de\\nCOMUNICACIÓN INALÁMBRICA…"
+},
+{
+"id": "0x3D90C4",
+"en": "BATTLE",
+"sitios": [
+"0x3D9590"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x3D92C8",
+"en": "This is {DYN_00} {DYN_01}’s\\nTRAINER CARD…\\l{DYN_02}\\pPOKéDEX: {DYN_03}\\nTIME:    {DYN_04}:{DYN_05}\\p",
+"sitios": [
+"0x18790"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo",
+"es": "Ésta es la FICHA de ENTRENADOR\\nde {DYN_00} {DYN_01}…\\l{DYN_02}\\pPOKéDEX: {DYN_03}\\nTIEMPO J.:    {DYN_04}:{DYN_05}\\p"
+},
+{
+"id": "0x3D9384",
+"en": "Finished checking {DYN_01}’s\\nTRAINER CARD.{PAUSE 3C}",
+"sitios": [
+"0x187A0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "Leída la FICHA de ENTRENADOR\\nde {DYN_01}.{PAUSE 3C}"
+},
+{
+"id": "0x3DBED8",
+"en": "Canceled reading\\nthe Card.",
+"sitios": [
+"0x3DC104"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "Cancelada la lectura\\nde la tarjeta."
+},
+{
+"id": "0x3E15A4",
+"en": "lÀ  OÚ  vÚ  ",
+"sitios": [
+"0x2B198"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "lÀ  OÚ  vÚ  "
+},
+{
+"id": "0x430AC4",
+"en": "Hold Effect",
+"sitios": [
+"0x431264"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x47AFB8",
+"en": "TX RANDOM WILD PKMN",
+"sitios": [
+"0x90D70",
+"0x90DD0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x49C8EC",
+"en": "DOTS",
+"sitios": [
+"0x9FAAC",
+"0xA2684",
+"0xA26DC",
+"0xA284C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x6785D4",
+"en": "ÊÁÊÁÊÁÊÁFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉFÉ",
+"sitios": [
+"0x679264"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x698A04",
+"en": "Á   z",
+"sitios": [
+"0x698A14"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x6990AC",
+"en": "Á   y",
+"sitios": [
+"0x6990BC"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x6990C0",
+"en": "Á   r",
+"sitios": [
+"0x6990DC"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x699894",
+"en": "Á   J",
+"sitios": [
+"0x6998B0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "Á   J"
+},
+{
+"id": "0x699AB8",
+"en": "Á   J",
+"sitios": [
+"0x699AE0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "Á   J"
+},
+{
+"id": "0x699C28",
+"en": "Á   x",
+"sitios": [
+"0x699C44"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "Á   x"
+},
+{
+"id": "0x7EFCF4",
+"en": "l l     ",
+"sitios": [
+"0x7EFD04"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "l l     "
+},
+{
+"id": "0x81B0C0",
+"en": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!",
+"sitios": [
+"0x10F7C8"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!"
+},
+{
+"id": "0x82751C",
+"en": "l l     ",
+"sitios": [
+"0x82756C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "l l     "
+},
+{
+"id": "0x828674",
+"en": "F F     Á {PH_FF} È  \\n",
+"sitios": [
+"0x828694"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "F F     Á {PH_FF} È  \\n"
+},
+{
+"id": "0x862504",
+"en": "was too spicy!",
+"sitios": [
+"0x862550"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "demasiado picante!"
+},
+{
+"id": "0x862564",
+"en": "You used\\n{PH_16}!",
+"sitios": [
+"0x866524"
+],
+"tipo": [
+"ptr"
+],
+"clase": "combate"
+},
+{
+"id": "0x8670FC",
+"en": "{HIGHLIGHT 02}SAFARI BALLS",
+"sitios": [
+"0x9764C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "{HIGHLIGHT 02}SAFARI BALLS"
+},
+{
+"id": "0x8677D4",
+"en": "Would you like to forfeit the match\\nand quit now?",
+"sitios": [
+"0x8666F4"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla",
+"es": "¿Quieres abandonar el encuentro\\ny salir?"
+},
+{
+"id": "0x883804",
+"en": "Alpharad",
+"sitios": [
+"0x8838A0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0x885A24",
+"en": "Return to\\n{STR_VAR_1}.",
+"sitios": [
+"0x1E2DDC",
+"0x1FD0EC"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "Volver\\n{STR_VAR_1}."
+},
+{
+"id": "0x88B8E0",
+"en": "WONDER CARDS",
+"sitios": [
+"0x3D9BB4"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x8D8E20",
+"en": "Hardy",
+"sitios": [
+"0x8D8EC4"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0x8E038C",
+"en": "2003 REGIONAL TOURNEY",
+"sitios": [
+"0x8E0710",
+"0x8E0728",
+"0x8E0740"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla",
+"es": "TORNEO REGIONAL 2003"
+},
+{
+"id": "0x8E8234",
+"en": "{CLEAR 0B}A{CLEAR 06}B{CLEAR 06}C{CLEAR 1A}D{CLEAR 06}E{CLEAR 06}F{CLEAR 1A}others",
+"sitios": [
+"0x82DA84"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto",
+"es": "{CLEAR 0B}A{CLEAR 06}B{CLEAR 06}C{CLEAR 1A}D{CLEAR 06}E{CLEAR 06}F{CLEAR 1A}otros"
+},
+{
+"id": "0xE9646C",
+"en": "NUZLOCKE",
+"sitios": [
+"0xE964A4"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0xE964BC",
+"en": "DIFFICULTY",
+"sitios": [
+"0xE96560"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0xE96580",
+"en": "EVO LIMIT",
+"sitios": [
+"0xE965C8"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0xE96C0C",
+"en": "Nuzlocke mode is disabled.",
+"sitios": [
+"0xE96EB0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0xE96F10",
+"en": "Challenge mode! Based on challenge\\nromhacks (B. Black, I. Emerald, etc.).",
+"sitios": [
+"0xE975E8"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0xE9795C",
+"en": "Only usable with random starter,\\nTrainer, wild or static CAPTURES.",
+"sitios": [
+"0xE97A44"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0xE97A50",
+"en": "Only usable with Nuzlocke!",
+"sitios": [
+"0xE97A70",
+"0xE97A74",
+"0xE97A78",
+"0xE97A7C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0xE97AA8",
+"en": "Only usable with Mirror Mode!",
+"sitios": [
+"0xE97AD8"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0xE97AE0",
+"en": "{KEY_02}BACK",
+"sitios": [
+"0x21825C",
+"0x2182B4",
+"0x218380"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0xE97B9C",
+"en": "CHALLENGE",
+"sitios": [
+"0x219FE0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0xE97BF0",
+"en": "FIRST",
+"sitios": [
+"0x21A380"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0xE9865C",
+"en": "Begun",
+"sitios": [
+"0xE98688"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x1411AAC",
+"en": "SE-USE-ITEM",
+"sitios": [
+"0x1412984"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0x14146D4",
+"en": "Choose the speed of battles. Hold {KEY_02}\\nto reduce speed to normal mid-battle.",
+"sitios": [
+"0x141493C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x141496C",
+"en": "Only active if xyz.",
+"sitios": [
+"0x1414980"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x14149A8",
+"en": "Only active if xyz.",
+"sitios": [
+"0x14149BC"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x14149D4",
+"en": "GENERAL",
+"sitios": [
+"0x140C2F4"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+}
+]

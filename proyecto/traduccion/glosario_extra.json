@@ -1,0 +1,182 @@
+{
+ "ISLE DELFINO": {
+  "es": "Isla Delfino",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Isle_Delfino",
+  "nota": "tabla «Names in other languages»: Spa=Isla Delfino"
+ },
+ "WART": {
+  "es": "Wart",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Wart",
+  "nota": "Spa=Wart (se queda igual)"
+ },
+ "FAWFUL": {
+  "es": "Grácovitz",
+  "clave": "SpaE",
+  "fuente": "https://www.mariowiki.com/Fawful",
+  "nota": "SpaE=Grácovitz (Bowser's Inside Story y remake); SpaE2=Fawful solo en Partners in Time; SpaE3=Esbirro Jijí en Superstar Saga. SpaA=Fawful (no vale)"
+ },
+ "SHADOW QUEEN": {
+  "es": "Reina de las Sombras",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Shadow_Queen",
+  "nota": "primera tabla del artículo (la del personaje): Spa=Reina de las Sombras; las otras tablas son sus Manos"
+ },
+ "BILL BLASTER": {
+  "es": "Cañón Bill",
+  "clave": "SpaE",
+  "fuente": "https://www.mariowiki.com/Bill_Blaster",
+  "nota": "SpaE=Cañón Bill; SpaE2=Bill Blaster solo en Mario & Luigi: Superstar Saga. Plural: Cañones Bill"
+ },
+ "SMITHY GANG": {
+  "es": "Banda de Fraguo",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Smithy_Gang",
+  "nota": "Spa=Banda de Fraguo"
+ },
+ "STROLLIN STU": {
+  "es": "Pipo",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Strollin'_Stu",
+  "nota": "artículo «Strollin' Stu»: Spa=Pipo"
+ },
+ "KOOPER": {
+  "es": "Kooper",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Kooper",
+  "nota": "Spa=Kooper (igual)"
+ },
+ "DR. CRYGOR": {
+  "es": "Dr. Crygor",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Dr._Crygor",
+  "nota": "Spa=Dr. Crygor (igual)"
+ },
+ "FISHBONE": {
+  "es": "Pezueso",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Fish_Bone",
+  "nota": "artículo «Fish Bone»: Spa=Pezueso"
+ },
+ "ODYSSEY": {
+  "es": "Odyssey",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Odyssey",
+  "nota": "la nave de Super Mario Odyssey: Spa=Odyssey (igual)"
+ },
+ "GLITZVILLE": {
+  "es": "Ciudad Dojo",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Glitzville",
+  "nota": "Spa=Ciudad Dojo (coherente con Glitz Pit = Arena Dojo, Spa)"
+ },
+ "STAR BIT": {
+  "es": "Trozo de estrella",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Star_Bit",
+  "nota": "Spa=Trozo de estrella (plural: Trozos de estrella)"
+ },
+ "POW": {
+  "es": "POW",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/POW_Block",
+  "nota": "Spa=Bloque POW; Spa2=POW (Super Mario All-Stars). «POW blocks» = «Bloques POW»"
+ },
+ "SUPER HORN": {
+  "es": "Superbocina",
+  "clave": "SpaE",
+  "fuente": "https://www.mariowiki.com/Super_Horn",
+  "nota": "SpaE=Superbocina (SpaA=Superclaxon, no vale)"
+ },
+ "MEGA STRIKE": {
+  "es": "Supertrallazo",
+  "clave": "SpaE",
+  "fuente": "https://www.mariowiki.com/Mega_Strike",
+  "nota": "SpaE=Supertrallazo (SpaA=SuperTiro, no vale)"
+ },
+ "ITEM BLOCKS": {
+  "es": "Bloque ?",
+  "clave": "SpaE",
+  "fuente": "https://www.mariowiki.com/%3F_Block",
+  "nota": "«Item Block» redirige a «? Block»: SpaE=Bloque ? (plural: Bloques ?)"
+ },
+ "YOSHI COOKIES": {
+  "es": "Galleta Yoshi",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Yoshi_Cookie",
+  "nota": "artículo del alimento «Yoshi Cookie»: Spa2=Galleta Yoshi (Super Mario RPG, cita del juego, language=es); Spa=La Galleta de Yoshi es el título del juego Yoshi's Cookie. Plural: Galletas Yoshi"
+ },
+ "CHAIN-CHOMP": {
+  "es": "Chomp Cadenas",
+  "clave": "SpaE",
+  "fuente": "https://www.mariowiki.com/Chain_Chomp",
+  "nota": "SpaE=Chomp Cadenas"
+ },
+ "SNIFITS": {
+  "es": "Olfiti",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/Snifit",
+  "nota": "Spa=Olfiti (plural: Olfitis)"
+ },
+ "PI’ILLO": {
+  "es": "Almohada",
+  "clave": "SpaE",
+  "fuente": "https://www.mariowiki.com/Pi'illo",
+  "nota": "SpaE=Almohada (juego de palabras almohada/hada); SpaA=Modorro (no vale)"
+ },
+ "DREAM WORLD": {
+  "es": "Mundo de los sueños",
+  "clave": "SpaE",
+  "fuente": "https://www.mariowiki.com/Dream_World",
+  "nota": "redirige a «Dream world»: SpaE=Mundo de los sueños (SpaA=Mundo onírico)"
+ },
+ "WEAPON WORLD": {
+  "es": "Mundo de las armas",
+  "clave": "SpaE",
+  "fuente": "https://www.mariowiki.com/Weapon_World",
+  "nota": "SpaE=Mundo de las armas"
+ },
+ "EXOR": {
+  "es": "Exor",
+  "clave": "SpaE",
+  "fuente": "https://www.mariowiki.com/Exor",
+  "nota": "primera tabla (el jefe): SpaE=Exor (igual)"
+ },
+ "CITY HALL": {
+  "es": "Ayuntamiento",
+  "clave": "SpaE",
+  "fuente": "https://www.mariowiki.com/New_Donk_City_Hall",
+  "nota": "en contexto de Nueva Donk; artículo «New Donk City Hall»: SpaE=Ayuntamiento de Nueva Donk"
+ },
+ "GONZALES": {
+  "es": "El Gran González",
+  "clave": "Spa",
+  "fuente": "https://www.mariowiki.com/List_of_Mario_names_in_other_languages#The_Great_Gonzales",
+  "nota": "sección «The Great Gonzales»: Spa=El Gran González (con z). Corrobora «Yoshi Kid» § The Great Gonzales Jr.: Spa=El pequeño Gran González. Aplica también a GREAT GONZALES"
+ },
+ "WARIO WARE INC": {
+  "es": "WarioWare, Inc.",
+  "clave": "fandom-es",
+  "fuente": "https://mario.fandom.com/es/wiki/WarioWare,_Inc.:_Mega_Microgame$!",
+  "nota": "Fandom es: «WarioWare, Inc.: Mega Microgames$!, conocido como WarioWare, Inc.: Minigame Mania en Europa» → «WarioWare, Inc.» se mantiene en la versión europea. Super Mario Wiki no da nombre español"
+ },
+ "WARIOWARE": {
+  "es": "WarioWare",
+  "clave": "fandom-es",
+  "fuente": "https://mario.fandom.com/es/wiki/WarioWare_(saga)",
+  "nota": "Fandom es «WarioWare (saga)»: títulos europeos con «WarioWare» (p. ej. «WarioWare, Inc.: Minigame Mania en Europa»). Aplica también a WARIO WARE"
+ },
+ "SUPER MARIO BROS": {
+  "es": "Super Mario Bros.",
+  "clave": "fandom-es",
+  "fuente": "https://mario.fandom.com/es/wiki/Super_Mario_Bros.",
+  "nota": "Fandom es: título igual, lanzado en Europa (fechaeuropa NES 15-5-1987). Super Mario Wiki no da nombre español (tabla vacía)"
+ },
+ "MARIO BROS": {
+  "es": "Mario Bros.",
+  "clave": "fandom-es",
+  "fuente": "https://mario.fandom.com/es/wiki/Mario_Bros.",
+  "nota": "Fandom es «Mario Bros.»: galería con «Portada - Europa (España)» con el mismo título"
+ }
+}

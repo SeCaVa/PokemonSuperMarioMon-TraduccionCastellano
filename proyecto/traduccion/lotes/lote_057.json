@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x8898FD",
+  "clase": "tabla",
+  "en": "ENDURE{CLEAR_TO 4E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x88990B",
+  "clase": "tabla",
+  "en": "PSYCH UP{CLEAR_TO 4E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x88991B",
+  "clase": "tabla",
+  "en": "ICE PUNCH{CLEAR_TO 4E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x88992C",
+  "clase": "tabla",
+  "en": "THUNDERPUNCH{CLEAR_TO 4E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889940",
+  "clase": "tabla",
+  "en": "FIRE PUNCH{CLEAR_TO 4E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889952",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} survived the poisoning.\\nThe poison faded away!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x889985",
+  "clase": "suelto",
+  "en": "MARCO",
+  "es": ""
+ },
+ {
+  "id": "0x88998B",
+  "clase": "suelto",
+  "en": "NAME: ",
+  "es": ""
+ },
+ {
+  "id": "0x889992",
+  "clase": "suelto",
+  "en": "IDNo.",
+  "es": ""
+ },
+ {
+  "id": "0x889998",
+  "clase": "suelto",
+  "en": "MONEY",
+  "es": ""
+ },
+ {
+  "id": "0x8899A0",
+  "clase": "suelto",
+  "en": "TATTLEDEX",
+  "es": ""
+ },
+ {
+  "id": "0x8899B5",
+  "clase": "suelto",
+  "en": "TIME",
+  "es": ""
+ },
+ {
+  "id": "0x8899C2",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s STATS",
+  "es": ""
+ },
+ {
+  "id": "0x8899CD",
+  "clase": "suelto",
+  "en": "HALL OF FAME DEBUT  ",
+  "es": ""
+ },
+ {
+  "id": "0x8899E2",
+  "clase": "suelto",
+  "en": "LINK BATTLES",
+  "es": ""
+ },
+ {
+  "id": "0x8899EF",
+  "clase": "suelto",
+  "en": "LINK CABLE BATTLES",
+  "es": ""
+ },
+ {
+  "id": "0x889A25",
+  "clase": "suelto",
+  "en": "POKéMON TRADES",
+  "es": ""
+ },
+ {
+  "id": "0x889A34",
+  "clase": "suelto",
+  "en": "CURRENT SWEET SCENT CHAIN",
+  "es": ""
+ },
+ {
+  "id": "0x889A4E",
+  "clase": "suelto",
+  "en": "BERRY CRUSH",
+  "es": ""
+ },
+ {
+  "id": "0x889A5A",
+  "clase": "suelto",
+  "en": "Waiting for the other TRAINER to\\nfinish reading your TRAINER CARD.",
+  "es": ""
+ },
+ {
+  "id": "0x889A9D",
+  "clase": "suelto",
+  "en": "{FONT 07}SHINY CAPTURES CAUGHT",
+  "es": ""
+ },
+ {
+  "id": "0x889ABF",
+  "clase": "suelto",
+  "en": "{FONT 07}DISCUSSED SUPER MARIO BROS. 3",
+  "es": ""
+ },
+ {
+  "id": "0x889AE0",
+  "clase": "suelto",
+  "en": "{FONT 07}DISCUSSED SUPER MARIO BROS. 3 {COLOR 00}{COLOR 04}TOO MANY TIMES",
+  "es": ""
+ },
+ {
+  "id": "0x889B33",
+  "clase": "suelto",
+  "en": "BATTLE TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x889B40",
+  "clase": "suelto",
+  "en": "{FONT 07}SINGLES/{COLOR 04}{SHADOW 05}{STR_VAR_1}{COLOR 02}{SHADOW 03}  DOUBLES/{COLOR 04}{SHADOW 05}{STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x889B6C",
+  "clase": "combate",
+  "en": "{FONT 07}SINGLES/{COLOR 04}{SHADOW 05}{STR_VAR_3}{COLOR 02}{SHADOW 03}  DOUBLES/{COLOR 04}{SHADOW 05}{PH_0E}",
+  "es": ""
+ },
+ {
+  "id": "0x889B98",
+  "clase": "tabla",
+  "en": "BATTLE TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x889BA5",
+  "clase": "tabla",
+  "en": "BATTLE DOME",
+  "es": ""
+ },
+ {
+  "id": "0x889BB1",
+  "clase": "tabla",
+  "en": "BATTLE PALACE",
+  "es": ""
+ },
+ {
+  "id": "0x889BBF",
+  "clase": "tabla",
+  "en": "BATTLE FACTORY",
+  "es": ""
+ },
+ {
+  "id": "0x889BCE",
+  "clase": "suelto",
+  "en": "{FONT 07}FACTORY",
+  "es": ""
+ },
+ {
+  "id": "0x889BD9",
+  "clase": "tabla",
+  "en": "BATTLE ARENA",
+  "es": ""
+ },
+ {
+  "id": "0x889BE6",
+  "clase": "tabla",
+  "en": "BATTLE PIKE",
+  "es": ""
+ },
+ {
+  "id": "0x889BF2",
+  "clase": "tabla",
+  "en": "PIT",
+  "es": ""
+ },
+ {
+  "id": "0x889BF8",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} SINGLE",
+  "es": ""
+ },
+ {
+  "id": "0x889C04",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} DOUBLE",
+  "es": ""
+ },
+ {
+  "id": "0x889C10",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} MULTI",
+  "es": ""
+ },
+ {
+  "id": "0x889C1C",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} LINK",
+  "es": ""
+ },
+ {
+  "id": "0x889C27",
+  "clase": "suelto",
+  "en": "Give",
+  "es": ""
+ },
+ {
+  "id": "0x889C2C",
+  "clase": "suelto",
+  "en": "No need",
+  "es": ""
+ },
+ {
+  "id": "0x889C4C",
+  "clase": "suelto",
+  "en": "Announcing the results!",
+  "es": ""
+ },
+ {
+  "id": "0x889C64",
+  "clase": "suelto",
+  "en": "The preliminary results!",
+  "es": ""
+ },
+ {
+  "id": "0x889C7D",
+  "clase": "suelto",
+  "en": "Round 2 results!",
+  "es": ""
+ },
+ {
+  "id": "0x889C8E",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s {STR_VAR_2} won!",
+  "es": ""
+ },
+ {
+  "id": "0x889C9B",
+  "clase": "suelto",
+  "en": "Communication standby…",
+  "es": ""
+ },
+ {
+  "id": "0x889CD0",
+  "clase": "suelto",
+  "en": "UPPER",
+  "es": ""
+ },
+ {
+  "id": "0x889CD6",
+  "clase": "suelto",
+  "en": "lower",
+  "es": ""
+ },
+ {
+  "id": "0x889CE3",
+  "clase": "suelto",
+  "en": "SYMBOLS",
+  "es": ""
+ },
+ {
+  "id": "0x889CEB",
+  "clase": "suelto",
+  "en": "REGISTER",
+  "es": ""
+ },
+ {
+  "id": "0x889CF4",
+  "clase": "suelto",
+  "en": "EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x889CF9",
+  "clase": "tabla",
+  "en": "Quit chatting?",
+  "es": ""
+ },
+ {
+  "id": "0x889D08",
+  "clase": "tabla",
+  "en": "Register text where?",
+  "es": ""
+ },
+ {
+  "id": "0x889D1D",
+  "clase": "tabla",
+  "en": "Register text here?",
+  "es": ""
+ },
+ {
+  "id": "0x889D31",
+  "clase": "tabla",
+  "en": "Input text.",
+  "es": ""
+ },
+ {
+  "id": "0x889D7C",
+  "clase": "tabla",
+  "en": "Exiting the chat…",
+  "es": ""
+ },
+ {
+  "id": "0x889D8E",
+  "clase": "tabla",
+  "en": "The LEADER, {DYN_00}, has\\nleft, ending the chat.",
+  "es": ""
+ },
+ {
+  "id": "0x889DB9",
+  "clase": "tabla",
+  "en": "The registered text has been changed.\\nIs it okay to save the game?",
+  "es": ""
+ },
+ {
+  "id": "0x889DFC",
+  "clase": "tabla",
+  "en": "There is already a saved file.\\nIs it okay to overwrite it?",
+  "es": ""
+ },
+ {
+  "id": "0x889E37",
+  "clase": "tabla",
+  "en": "SAVING…\\nDON’T TURN OFF THE POWER.",
+  "es": ""
+ },
+ {
+  "id": "0x889E6C",
+  "clase": "suelto",
+  "en": "If the LEADER leaves, the chat\\nwill end. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x889EA3",
+  "clase": "suelto",
+  "en": "HELLO",
+  "es": ""
+ },
+ {
+  "id": "0x889EA9",
+  "clase": "suelto",
+  "en": "CAPTURE",
+  "es": ""
+ },
+ {
+  "id": "0x889EB1",
+  "clase": "suelto",
+  "en": "TRADE",
+  "es": ""
+ },
+ {
+  "id": "0x889EB7",
+  "clase": "suelto",
+  "en": "BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x889EBE",
+  "clase": "suelto",
+  "en": "LET’S",
+  "es": ""
+ },
+ {
+  "id": "0x889EC4",
+  "clase": "suelto",
+  "en": "OK!",
+  "es": ""
+ },
+ {
+  "id": "0x889EC8",
+  "clase": "suelto",
+  "en": "SORRY",
+  "es": ""
+ },
+ {
+  "id": "0x889ED4",
+  "clase": "suelto",
+  "en": "THANK YOU",
+  "es": ""
+ },
+ {
+  "id": "0x889EDE",
+  "clase": "suelto",
+  "en": "BYE-BYE!",
+  "es": ""
+ },
+ {
+  "id": "0x889EE7",
+  "clase": "suelto",
+  "en": "Attack the weak points!",
+  "es": ""
+ },
+ {
+  "id": "0x889EFF",
+  "clase": "suelto",
+  "en": "Ultimate STEEL POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x889F17",
+  "clase": "suelto",
+  "en": "I’d climb even waterfalls",
+  "es": ""
+ },
+ {
+  "id": "0x889F31",
+  "clase": "suelto",
+  "en": "to find a rare stone!",
+  "es": ""
+ },
+ {
+  "id": "0x889F47",
+  "clase": "suelto",
+  "en": "I’m the strongest and most",
+  "es": ""
+ },
+ {
+  "id": "0x889F62",
+  "clase": "suelto",
+  "en": "energetic after all!",
+  "es": ""
+ },
+ {
+  "id": "0x889F77",
+  "clase": "suelto",
+  "en": "Battle with knowledge!",
+  "es": ""
+ },
+ {
+  "id": "0x889F8E",
+  "clase": "suelto",
+  "en": "I will use various POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x889FAA",
+  "clase": "suelto",
+  "en": "I’ll be a better POKéMON",
+  "es": ""
+ },
+ {
+  "id": "0x889FC3",
+  "clase": "suelto",
+  "en": "prof than my father is!",
+  "es": ""
+ },
+ {
+  "id": "0x889FDB",
+  "clase": "suelto",
+  "en": "I’m not so good at battles.",
+  "es": ""
+ },
+ {
+  "id": "0x889FF7",
+  "clase": "suelto",
+  "en": "I’ll use any POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x88A00D",
+  "clase": "suelto",
+  "en": "My POKéMON and I help",
+  "es": ""
+ },
+ {
+  "id": "0x88A023",
+  "clase": "suelto",
+  "en": "my father’s research.",
+  "es": ""
+ },
+ {
+  "id": "0x88A039",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} hatched from the EGG!",
+  "es": ""
+ },
+ {
+  "id": "0x88A052",
+  "clase": "suelto",
+  "en": "Would you like to nickname the newly\\nhatched {STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x88A084",
+  "clase": "dialogo",
+  "en": "Are you ready to BERRY-CRUSH?\\nPlease pick a BERRY for use.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x88A0C0",
+  "clase": "tabla",
+  "en": "Please wait while each member\\nchooses a BERRY.",
+  "es": ""
+ },
+ {
+  "id": "0x88A0F0",
+  "clase": "dialogo",
+  "en": "{PAUSE_MUSIC}{PLAY_BGM 6F 01}You ended up with {STR_VAR_1} units of\\nsilky-smooth BERRY POWDER.{RESUME_MUSIC}\\pYour total amount of BERRY POWDER\\nis {STR_VAR_2}.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x88A15C",
+  "clase": "dialogo",
+  "en": "Recording your game results in the\\nsave file.\\lPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x88A198",
+  "clase": "tabla",
+  "en": "Want to play BERRY CRUSH again?",
+  "es": ""
+ },
+ {
+  "id": "0x88A1B8",
+  "clase": "tabla",
+  "en": "You have no BERRIES.\\nThe game will be canceled.",
+  "es": ""
+ },
+ {
+  "id": "0x88A1E8",
+  "clase": "tabla",
+  "en": "A member dropped out.\\nThe game will be canceled.",
+  "es": ""
+ },
+ {
+  "id": "0x88A21C",
+  "clase": "dialogo",
+  "en": "Time’s up.\\pGood BERRY POWDER could not be\\nmade…\\p",
+  "es": ""
+ },
+ {
+  "id": "0x88A250",
+  "clase": "tabla",
+  "en": "Communication standby…",
+  "es": ""
+ },
+ {
+  "id": "0x88A290",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} BERRY",
+  "es": ""
+ },
+ {
+  "id": "0x88A29C",
+  "clase": "suelto",
+  "en": "Time:",
+  "es": ""
+ },
+ {
+  "id": "0x88A2A4",
+  "clase": "suelto",
+  "en": "Pressing Speed:",
+  "es": ""
+ },
+ {
+  "id": "0x88A2B4",
+  "clase": "suelto",
+  "en": "Silkiness:",
+  "es": ""
+ },
+ {
+  "id": "0x88A2F4",
+  "clase": "suelto",
+  "en": "No. of Presses Rankings",
+  "es": ""
+ },
+ {
+  "id": "0x88A30C",
+  "clase": "suelto",
+  "en": "Crushing Results",
+  "es": ""
+ },
+ {
+  "id": "0x88A320",
+  "clase": "suelto",
+  "en": "Neatness Rankings",
+  "es": ""
+ },
+ {
+  "id": "0x88A334",
+  "clase": "suelto",
+  "en": "Cooperative Rankings",
+  "es": ""
+ },
+ {
+  "id": "0x88A34C",
+  "clase": "suelto",
+  "en": "Pressing-Power Rankings",
+  "es": ""
+ },
+ {
+  "id": "0x88A364",
+  "clase": "suelto",
+  "en": "BERRY CRUSH",
+  "es": ""
+ },
+ {
+  "id": "0x88A370",
+  "clase": "suelto",
+  "en": "Pressing-Speed Rankings",
+  "es": ""
+ },
+ {
+  "id": "0x88A388",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} PLAYERS",
+  "es": ""
+ },
+ {
+  "id": "0x88A393",
+  "clase": "suelto",
+  "en": "Symbols Earned",
+  "es": ""
+ },
+ {
+  "id": "0x88A3A2",
+  "clase": "suelto",
+  "en": "Battle Record",
+  "es": ""
+ },
+ {
+  "id": "0x88A3B0",
+  "clase": "suelto",
+  "en": "Battle Points",
+  "es": ""
+ },
+ {
+  "id": "0x88A3C6",
+  "clase": "tabla",
+  "en": "Check BATTLE FRONTIER MAP.",
+  "es": ""
+ },
+ {
+  "id": "0x88A3E1",
+  "clase": "tabla",
+  "en": "Check TRAINER CARD.",
+  "es": ""
+ },
+ {
+  "id": "0x88A3F5",
+  "clase": "tabla",
+  "en": "View recorded battle.",
+  "es": ""
+ },
+ {
+  "id": "0x88A40B",
+  "clase": "tabla",
+  "en": "Put away the FRONTIER PASS.",
+  "es": ""
+ },
+ {
+  "id": "0x88A427",
+  "clase": "tabla",
+  "en": "Your current Battle Points.",
+  "es": ""
+ },
+ {
+  "id": "0x88A443",
+  "clase": "tabla",
+  "en": "Your collected Symbols.",
+  "es": ""
+ },
+ {
+  "id": "0x88A45B",
+  "clase": "tabla",
+  "en": "Battle Tower - Ability Symbol",
+  "es": ""
+ },
+ {
+  "id": "0x88A479",
+  "clase": "tabla",
+  "en": "Battle Dome - Tactics Symbol",
+  "es": ""
+ },
+ {
+  "id": "0x88A496",
+  "clase": "tabla",
+  "en": "Battle Palace - Spirits Symbol",
+  "es": ""
+ },
+ {
+  "id": "0x88A4B5",
+  "clase": "tabla",
+  "en": "Battle Arena - Guts Symbol",
+  "es": ""
+ },
+ {
+  "id": "0x88A4D0",
+  "clase": "tabla",
+  "en": "Battle Factory - Knowledge Symbol",
+  "es": ""
+ },
+ {
+  "id": "0x88A4F2",
+  "clase": "tabla",
+  "en": "Battle Pike - Luck Symbol",
+  "es": ""
+ },
+ {
+  "id": "0x88A50C",
+  "clase": "tabla",
+  "en": "Battle Pyramid - Brave Symbol",
+  "es": ""
+ },
+ {
+  "id": "0x88A52A",
+  "clase": "tabla",
+  "en": "There is no Battle Record.",
+  "es": ""
+ },
+ {
+  "id": "0x88A545",
+  "clase": "suelto",
+  "en": "BATTLE TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x88A552",
+  "clase": "suelto",
+  "en": "BATTLE DOME",
+  "es": ""
+ },
+ {
+  "id": "0x88A55E",
+  "clase": "suelto",
+  "en": "BATTLE PALACE",
+  "es": ""
+ },
+ {
+  "id": "0x88A56C",
+  "clase": "suelto",
+  "en": "BATTLE ARENA",
+  "es": ""
+ },
+ {
+  "id": "0x88A579",
+  "clase": "suelto",
+  "en": "BATTLE FACTORY",
+  "es": ""
+ },
+ {
+  "id": "0x88A588",
+  "clase": "suelto",
+  "en": "BATTLE PIKE",
+  "es": ""
+ },
+ {
+  "id": "0x88A594",
+  "clase": "suelto",
+  "en": "PIT",
+  "es": ""
+ },
+ {
+  "id": "0x88A598",
+  "clase": "suelto",
+  "en": "KO opponents and aim for the top!\\nYour ability will be tested.",
+  "es": ""
+ },
+ {
+  "id": "0x88A5D7",
+  "clase": "suelto",
+  "en": "Keep winning at the tournament!\\nYour tactics will be tested.",
+  "es": ""
+ },
+ {
+  "id": "0x88A614",
+  "clase": "suelto",
+  "en": "Watch your POKéMON battle!\\nYour spirit will be tested.",
+  "es": ""
+ },
+ {
+  "id": "0x88A64B",
+  "clase": "suelto",
+  "en": "Win battles with teamed-up POKéMON!\\nYour guts will be tested.",
+  "es": ""
+ },
+ {
+  "id": "0x88A689",
+  "clase": "suelto",
+  "en": "Aim for victory using rental POKéMON!\\nYour knowledge will be tested.",
+  "es": ""
+ },
+ {
+  "id": "0x88A6CE",
+  "clase": "suelto",
+  "en": "Select one of three paths to battle!\\nYour luck will be tested.",
+  "es": ""
+ },
+ {
+  "id": "0x88A70D",
+  "clase": "suelto",
+  "en": "Aim for the top with exploration!\\nYour bravery will be tested.",
+  "es": ""
+ },
+ {
+  "id": "0x88A74C",
+  "clase": "suelto",
+  "en": "PLAYER",
+  "es": ""
+ },
+ {
+  "id": "0x88A753",
+  "clase": "suelto",
+  "en": "TIME",
+  "es": ""
+ },
+ {
+  "id": "0x88A758",
+  "clase": "suelto",
+  "en": "TATTLEDEX",
+  "es": ""
+ },
+ {
+  "id": "0x88A762",
+  "clase": "suelto",
+  "en": "STARS",
+  "es": ""
+ },
+ {
+  "id": "0x88A768",
+  "clase": "suelto",
+  "en": "POWDER",
+  "es": ""
+ },
+ {
+  "id": "0x88A76F",
+  "clase": "suelto",
+  "en": "DODRIO BERRY-PICKING RECORDS",
+  "es": ""
+ },
+ {
+  "id": "0x88A78C",
+  "clase": "suelto",
+  "en": "BERRIES picked:",
+  "es": ""
+ },
+ {
+  "id": "0x88A79C",
+  "clase": "suelto",
+  "en": "Best score:",
+  "es": ""
+ },
+ {
+  "id": "0x88A7A8",
+  "clase": "suelto",
+  "en": "BERRIES picked in a row with\\nfive players:",
+  "es": ""
+ },
+ {
+  "id": "0x88A7D3",
+  "clase": "suelto",
+  "en": "Announcing BERRY-PICKING results!",
+  "es": ""
+ },
+ {
+  "id": "0x88A810",
+  "clase": "suelto",
+  "en": "Announcing rankings!",
+  "es": ""
+ },
+ {
+  "id": "0x88A825",
+  "clase": "suelto",
+  "en": "Announcing prizes!",
+  "es": ""
+ },
+ {
+  "id": "0x88A847",
+  "clase": "suelto",
+  "en": "The first-place winner gets\\nthis {DYN_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x88A86C",
+  "clase": "suelto",
+  "en": "You can’t hold any more!",
+  "es": ""
+ },
+ {
+  "id": "0x88A885",
+  "clase": "suelto",
+  "en": "It filled its storage space.",
+  "es": ""
+ },
+ {
+  "id": "0x88A8A2",
+  "clase": "suelto",
+  "en": "Want to play again?",
+  "es": ""
+ },
+ {
+  "id": "0x88A8B6",
+  "clase": "suelto",
+  "en": "Somebody dropped out.\\nThe link will be canceled.",
+  "es": ""
+ },
+ {
+  "id": "0x88A8EF",
+  "clase": "suelto",
+  "en": "Communication standby…",
+  "es": ""
+ },
+ {
+  "id": "0x88A917",
+  "clase": "suelto",
+  "en": "POKéMON JUMP RECORDS",
+  "es": ""
+ },
+ {
+  "id": "0x88A92C",
+  "clase": "suelto",
+  "en": "Jumps in a row:",
+  "es": ""
+ },
+ {
+  "id": "0x88A93C",
+  "clase": "suelto",
+  "en": "Best score:",
+  "es": ""
+ },
+ {
+  "id": "0x88A948",
+  "clase": "suelto",
+  "en": "EXCELLENTS in a row:",
+  "es": ""
+ },
+ {
+  "id": "0x88A95D",
+  "clase": "suelto",
+  "en": "Awesome score! You’ve\\nwon {DYN_01} {DYN_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x88A97E",
+  "clase": "suelto",
+  "en": "It filled its storage space.",
+  "es": ""
+ },
+ {
+  "id": "0x88A99B",
+  "clase": "suelto",
+  "en": "You can’t hold any more!",
+  "es": ""
+ },
+ {
+  "id": "0x88A9B4",
+  "clase": "suelto",
+  "en": "Want to play again?",
+  "es": ""
+ },
+ {
+  "id": "0x88A9C8",
+  "clase": "suelto",
+  "en": "Somebody dropped out.\\nThe link will be canceled.",
+  "es": ""
+ },
+ {
+  "id": "0x88A9F9",
+  "clase": "suelto",
+  "en": "Communication standby…",
+  "es": ""
+ },
+ {
+  "id": "0x88AA10",
+  "clase": "tabla",
+  "en": "{PLAYER}’s Link Contest Results",
+  "es": ""
+ },
+ {
+  "id": "0x88AA2A",
+  "clase": "tabla",
+  "en": "1st",
+  "es": ""
+ },
+ {
+  "id": "0x88AA2E",
+  "clase": "tabla",
+  "en": "2nd",
+  "es": ""
+ },
+ {
+  "id": "0x88AA32",
+  "clase": "tabla",
+  "en": "3rd",
+  "es": ""
+ },
+ {
+  "id": "0x88AA36",
+  "clase": "tabla",
+  "en": "4th",
+  "es": ""
+ },
+ {
+  "id": "0x88AA3A",
+  "clase": "suelto",
+  "en": "Friend",
+  "es": ""
+ },
+ {
+  "id": "0x88ABD5",
+  "clase": "tabla",
+  "en": "RED",
+  "es": ""
+ },
+ {
+  "id": "0x88ABD9",
+  "clase": "tabla",
+  "en": "BLUE",
+  "es": ""
+ },
+ {
+  "id": "0x88ABE2",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Single Battle Arena Results",
+  "es": ""
+ },
+ {
+  "id": "0x88AC03",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Double Battle Arena Results",
+  "es": ""
+ },
+ {
+  "id": "0x88AC24",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Multi Battle Room Results",
+  "es": ""
+ },
+ {
+  "id": "0x88AC43",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Link Multi Battle Room Results",
+  "es": ""
+ },
+ {
+  "id": "0x88AC67",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Single Battle Tourney Results",
+  "es": ""
+ },
+ {
+  "id": "0x88AC8A",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Double Battle Tourney Results",
+  "es": ""
+ },
+ {
+  "id": "0x88ACAD",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Single Battle Hall Results",
+  "es": ""
+ },
+ {
+  "id": "0x88ACCD",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Double Battle Hall Results",
+  "es": ""
+ },
+ {
+  "id": "0x88ACED",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Battle Choice Results",
+  "es": ""
+ },
+ {
+  "id": "0x88AD08",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Set KO Tourney Results",
+  "es": ""
+ },
+ {
+  "id": "0x88AD24",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Battle Swap Single Results",
+  "es": ""
+ },
+ {
+  "id": "0x88AD44",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Battle Swap Double Results",
+  "es": ""
+ },
+ {
+  "id": "0x88AD64",
+  "clase": "suelto",
+  "en": "{PLAYER}’s Trials Results",
+  "es": ""
+ },
+ {
+  "id": "0x88AD78",
+  "clase": "suelto",
+  "en": "PIT STATS",
+  "es": ""
+ },
+ {
+  "id": "0x88AD82",
+  "clase": "suelto",
+  "en": "N/A",
+  "es": ""
+ },
+ {
+  "id": "0x88AD86",
+  "clase": "suelto",
+  "en": "GLITZ PIT",
+  "es": ""
+ },
+ {
+  "id": "0x88AD90",
+  "clase": "suelto",
+  "en": "{FONT 07}GLITZ PIT",
+  "es": ""
+ },
+ {
+  "id": "0x88AD9D",
+  "clase": "suelto",
+  "en": "FACTORY STATS",
+  "es": ""
+ },
+ {
+  "id": "0x88ADAB",
+  "clase": "suelto",
+  "en": "Win streak: {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x88ADBA",
+  "clase": "suelto",
+  "en": "CURRENT",
+  "es": ""
+ },
+ {
+  "id": "0x88ADC2",
+  "clase": "suelto",
+  "en": "RECORD",
+  "es": ""
+ },
+ {
+  "id": "0x88ADC9",
+  "clase": "suelto",
+  "en": "PREV.",
+  "es": ""
+ },
+ {
+  "id": "0x88ADCF",
+  "clase": "suelto",
+  "en": "Rental/Swap",
+  "es": ""
+ },
+ {
+  "id": "0x88ADDB",
+  "clase": "suelto",
+  "en": "Total",
+  "es": ""
+ },
+ {
+  "id": "0x88ADE1",
+  "clase": "suelto",
+  "en": "Clear streak: {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x88ADF2",
+  "clase": "suelto",
+  "en": "Championships: {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x88AE04",
+  "clase": "suelto",
+  "en": "Rooms cleared: {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x88AE16",
+  "clase": "suelto",
+  "en": "Times cleared:{CLEAR 05}{STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x88AE2A",
+  "clase": "suelto",
+  "en": "KOs in a row: {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x88AE3B",
+  "clase": "suelto",
+  "en": "Times: {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x88AE45",
+  "clase": "suelto",
+  "en": "Floors cleared: {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x88AE60",
+  "clase": "tabla",
+  "en": "OPEN LEVEL",
+  "es": ""
+ },
+ {
+  "id": "0x88AE6C",
+  "clase": "tabla",
+  "en": "Win streak: {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88AE7C",
+  "clase": "tabla",
+  "en": "Clear streak: {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88AE90",
+  "clase": "tabla",
+  "en": "Rooms cleared: {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88AEA4",
+  "clase": "tabla",
+  "en": "KOs in a row: {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88AEB8",
+  "clase": "tabla",
+  "en": "Floors cleared: {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88AED5",
+  "clase": "suelto",
+  "en": "SAVING…\\nDON’T TURN OFF THE POWER.",
+  "es": ""
+ },
+ {
+  "id": "0x88AEF7",
+  "clase": "suelto",
+  "en": "BERRY BLENDER\\nMAXIMUM SPEED RECORD!",
+  "es": ""
+ },
+ {
+  "id": "0x88AF1B",
+  "clase": "suelto",
+  "en": "2 PLAYERS\\n3 PLAYERS\\n4 PLAYERS",
+  "es": ""
+ },
+ {
+  "id": "0x88AF39",
+  "clase": "suelto",
+  "en": "YES\\nNO",
+  "es": ""
+ },
+ {
+  "id": "0x88AF42",
+  "clase": "suelto",
+  "en": "PEEKABOO!",
+  "es": ""
+ },
+ {
+  "id": "0x88AF4C",
+  "clase": "suelto",
+  "en": "Communication error…\\nPlease check all connections,\\nthen turn the power OFF and ON.",
+  "es": ""
+ },
+ {
+  "id": "0x88AF9F",
+  "clase": "suelto",
+  "en": "Communication error…",
+  "es": ""
+ },
+ {
+  "id": "0x88AFB4",
+  "clase": "suelto",
+  "en": "Move closer to your link partner(s).\\nAvoid obstacles between partners.",
+  "es": ""
+ },
+ {
+  "id": "0x88AFFB",
+  "clase": "suelto",
+  "en": "A Button: Registration Counter",
+  "es": ""
+ },
+ {
+  "id": "0x88B01A",
+  "clase": "suelto",
+  "en": "A Button: Title Screen",
+  "es": ""
+ },
+ {
+  "id": "0x88B031",
+  "clase": "suelto",
+  "en": "OPTION",
+  "es": ""
+ },
+ {
+  "id": "0x88B038",
+  "clase": "tabla",
+  "en": "TEXT SPEED",
+  "es": ""
+ },
+ {
+  "id": "0x88B043",
+  "clase": "tabla",
+  "en": "BATTLE SCENE",
+  "es": ""
+ },
+ {
+  "id": "0x88B050",
+  "clase": "tabla",
+  "en": "BATTLE STYLE",
+  "es": ""
+ },
+ {
+  "id": "0x88B05D",
+  "clase": "tabla",
+  "en": "TEXT SKIP",
+  "es": ""
+ },
+ {
+  "id": "0x88B067",
+  "clase": "tabla",
+  "en": "AUTOSAVE",
+  "es": ""
+ },
+ {
+  "id": "0x88B070",
+  "clase": "tabla",
+  "en": "SOUND",
+  "es": ""
+ },
+ {
+  "id": "0x88B076",
+  "clase": "tabla",
+  "en": "FRAME",
+  "es": ""
+ },
+ {
+  "id": "0x88B07C",
+  "clase": "suelto",
+  "en": "CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x88B083",
+  "clase": "tabla",
+  "en": "FONT",
+  "es": ""
+ },
+ {
+  "id": "0x88B088",
+  "clase": "tabla",
+  "en": "TATTLEDEX EVOS",
+  "es": ""
+ },
+ {
+  "id": "0x88B097",
+  "clase": "tabla",
+  "en": "SKIP MOVE LEARNING",
+  "es": ""
+ },
+ {
+  "id": "0x88B0BA",
+  "clase": "tabla",
+  "en": "SAVE",
+  "es": ""
+ },
+ {
+  "id": "0x88B0BF",
+  "clase": "tabla",
+  "en": "BUTTON MODE",
+  "es": ""
+ },
+ {
+  "id": "0x88B0CB",
+  "clase": "suelto",
+  "en": "SLOW",
+  "es": ""
+ },
+ {
+  "id": "0x88B0D0",
+  "clase": "suelto",
+  "en": "MID",
+  "es": ""
+ },
+ {
+  "id": "0x88B0D4",
+  "clase": "suelto",
+  "en": "FAST",
+  "es": ""
+ },
+ {
+  "id": "0x88B0D9",
+  "clase": "suelto",
+  "en": "ON",
+  "es": ""
+ },
+ {
+  "id": "0x88B0DC",
+  "clase": "suelto",
+  "en": "OFF",
+  "es": ""
+ },
+ {
+  "id": "0x88B0E0",
+  "clase": "suelto",
+  "en": "SHIFT",
+  "es": ""
+ },
+ {
+  "id": "0x88B0E6",
+  "clase": "suelto",
+  "en": "SET",
+  "es": ""
+ },
+ {
+  "id": "0x88B0EA",
+  "clase": "suelto",
+  "en": "METRIC",
+  "es": ""
+ },
+ {
+  "id": "0x88B0F1",
+  "clase": "suelto",
+  "en": "IMPERIAL",
+  "es": ""
+ },
+ {
+  "id": "0x88B0FA",
+  "clase": "suelto",
+  "en": "EMERALD",
+  "es": ""
+ },
+ {
+  "id": "0x88B102",
+  "clase": "suelto",
+  "en": "FRLG",
+  "es": ""
+ },
+ {
+  "id": "0x88B107",
+  "clase": "suelto",
+  "en": "MONO",
+  "es": ""
+ },
+ {
+  "id": "0x88B10C",
+  "clase": "suelto",
+  "en": "STEREO",
+  "es": ""
+ },
+ {
+  "id": "0x88B113",
+  "clase": "suelto",
+  "en": "TYPE",
+  "es": ""
+ },
+ {
+  "id": "0x88B119",
+  "clase": "suelto",
+  "en": "NORMAL",
+  "es": ""
+ },
+ {
+  "id": "0x88B120",
+  "clase": "suelto",
+  "en": "LR",
+  "es": ""
+ },
+ {
+  "id": "0x88B123",
+  "clase": "suelto",
+  "en": "L=A",
+  "es": ""
+ },
+ {
+  "id": "0x88B127",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}P LINK",
+  "es": ""
+ },
+ {
+  "id": "0x88B130",
+  "clase": "suelto",
+  "en": "BRONZE",
+  "es": ""
+ },
+ {
+  "id": "0x88B137",
+  "clase": "suelto",
+  "en": "COPPER",
+  "es": ""
+ },
+ {
+  "id": "0x88B13E",
+  "clase": "suelto",
+  "en": "SILVER",
+  "es": ""
+ },
+ {
+  "id": "0x88B145",
+  "clase": "suelto",
+  "en": "GOLD",
+  "es": ""
+ },
+ {
+  "id": "0x88B14A",
+  "clase": "suelto",
+  "en": "DAY",
+  "es": ""
+ },
+ {
+  "id": "0x88B150",
+  "clase": "suelto",
+  "en": "CONFIRM",
+  "es": ""
+ },
+ {
+  "id": "0x88B183",
+  "clase": "tabla",
+  "en": "TATTLDEX",
+  "es": ""
+ },
+ {
+  "id": "0x88B18C",
+  "clase": "tabla",
+  "en": "CAPTURES",
+  "es": ""
+ },
+ {
+  "id": "0x88B195",
+  "clase": "tabla",
+  "en": "POCKETS",
+  "es": ""
+ },
+ {
+  "id": "0x88B19D",
+  "clase": "tabla",
+  "en": "POKéNAV",
+  "es": ""
+ },
+ {
+  "id": "0x88B1A5",
+  "clase": "tabla",
+  "en": "MARIO",
+  "es": ""
+ },
+ {
+  "id": "0x88B1AE",
+  "clase": "suelto",
+  "en": "TOAD",
+  "es": ""
+ },
+ {
+  "id": "0x88B1B3",
+  "clase": "suelto",
+  "en": "CPT. TO",
+  "es": ""
+ },
+ {
+  "id": "0x88B1BB",
+  "clase": "tabla",
+  "en": "SAVE",
+  "es": ""
+ },
+ {
+  "id": "0x88B1C0",
+  "clase": "tabla",
+  "en": "OPTION",
+  "es": ""
+ },
+ {
+  "id": "0x88B1C7",
+  "clase": "tabla",
+  "en": "EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x88B1CC",
+  "clase": "tabla",
+  "en": "RETIRE",
+  "es": ""
+ },
+ {
+  "id": "0x88B1D3",
+  "clase": "tabla",
+  "en": "REST",
+  "es": ""
+ },
+ {
+  "id": "0x88B1D8",
+  "clase": "suelto",
+  "en": "SAFARI BALLS\\nStock: {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x88B1EF",
+  "clase": "suelto",
+  "en": "PIT\\n{STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x88B1F6",
+  "clase": "tabla",
+  "en": "Floor 1",
+  "es": ""
+ },
+ {
+  "id": "0x88B1FE",
+  "clase": "tabla",
+  "en": "Floor 2",
+  "es": ""
+ },
+ {
+  "id": "0x88B206",
+  "clase": "tabla",
+  "en": "Floor 3",
+  "es": ""
+ },
+ {
+  "id": "0x88B20E",
+  "clase": "tabla",
+  "en": "Floor 4",
+  "es": ""
+ },
+ {
+  "id": "0x88B216",
+  "clase": "tabla",
+  "en": "Floor 5",
+  "es": ""
+ },
+ {
+  "id": "0x88B21E",
+  "clase": "tabla",
+  "en": "Floor 6",
+  "es": ""
+ },
+ {
+  "id": "0x88B226",
+  "clase": "tabla",
+  "en": "Floor 7",
+  "es": ""
+ },
+ {
+  "id": "0x88B22E",
+  "clase": "tabla",
+  "en": "Depths",
+  "es": ""
+ },
+ {
+  "id": "0x88B235",
+  "clase": "suelto",
+  "en": "Link standby…\\n… … B Button: Cancel",
+  "es": ""
+ },
+ {
+  "id": "0x88B258",
+  "clase": "suelto",
+  "en": "Press the A Button to load event.\\n… … B Button: Cancel",
+  "es": ""
+ },
+ {
+  "id": "0x88B28F",
+  "clase": "suelto",
+  "en": "Loading event…",
+  "es": ""
+ },
+ {
+  "id": "0x88B29E",
+  "clase": "suelto",
+  "en": "Don’t remove the Game Link cable.\\nDon’t turn off the power.",
+  "es": ""
+ },
+ {
+  "id": "0x88B2DA",
+  "clase": "suelto",
+  "en": "The event was safely loaded.",
+  "es": ""
+ },
+ {
+  "id": "0x88B2F7",
+  "clase": "suelto",
+  "en": "Loading error.\\nEnding session.",
+  "es": ""
+ },
+ {
+  "id": "0x88B31F",
+  "clase": "suelto",
+  "en": "MUSHROOM",
+  "es": ""
+ },
+ {
+  "id": "0x88B328",
+  "clase": "suelto",
+  "en": "NATIONAL",
+  "es": ""
+ },
+ {
+  "id": "0x88B331",
+  "clase": "suelto",
+  "en": "PLAYER: {CLEAR 10}{COLOR 04}{SHADOW 05}{PLAYER}{COLOR 02}{SHADOW 03}\\n\\nThis document certifies\\nthat you have successfully\\ncompleted the\\nSUPER MARIOMON TATTLEDEX.\\n\\n{CLEAR_TO 32}{COLOR 04}{SHADOW 05}TEAM SUPER MARIOMON",
+  "es": ""
+ },
+ {
+  "id": "0x88B3E0",
+  "clase": "suelto",
+  "en": "Oh! A bite!",
+  "es": ""
+ },
+ {
+  "id": "0x88B3EC",
+  "clase": "suelto",
+  "en": "A CAPTURE’s on the hook!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88B407",
+  "clase": "suelto",
+  "en": "Not even a nibble…{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88B41C",
+  "clase": "suelto",
+  "en": "It got away…{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88B42B",
+  "clase": "suelto",
+  "en": "{STR_VAR_2} will be\\nsent to {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x88B442",
+  "clase": "suelto",
+  "en": "Bye-bye, {STR_VAR_2}!",
+  "es": ""
+ },
+ {
+  "id": "0x88B44F",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} sent over {STR_VAR_3}.",
+  "es": ""
+ },
+ {
+  "id": "0x88B460",
+  "clase": "suelto",
+  "en": "Take good care of {STR_VAR_3}!",
+  "es": ""
+ },
+ {
+  "id": "0x88B476",
+  "clase": "tabla",
+  "en": "CAPTURE",
+  "es": ""
+ },
+ {
+  "id": "0x88B47E",
+  "clase": "tabla",
+  "en": "TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x88B486",
+  "clase": "tabla",
+  "en": "STATUS",
+  "es": ""
+ }
+]

@@ -1,0 +1,1504 @@
+[
+ {
+  "id": "0x8631A8",
+  "clase": "tabla",
+  "en": "The effects of Mud Sport have faded.",
+  "es": "Los efectos de CHAPOTEO LODO se han disipado.",
+  "fija": true
+ },
+ {
+  "id": "0x8631CD",
+  "clase": "tabla",
+  "en": "The effects of Water Sport have faded.",
+  "es": "Los efectos de HIDROCHORRO se han disipado.",
+  "fija": true
+ },
+ {
+  "id": "0x8631F4",
+  "clase": "tabla",
+  "en": "Gravity returned to normal!",
+  "es": "¡La GRAVEDAD ha vuelto a la normalidad!"
+ },
+ {
+  "id": "0x863210",
+  "clase": "combate",
+  "en": "Aqua Ring restored\\n{PH_0F}’s HP!",
+  "es": "¡ACUA ARO ha restaurado los PS de {PH_0F}!"
+ },
+ {
+  "id": "0x86322C",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nraised its {PH_00}!",
+  "es": "¡{PH_19} de {PH_10} ha subido su {PH_00}!"
+ },
+ {
+  "id": "0x863243",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nlowered its {PH_00}!",
+  "es": "¡{PH_19} de {PH_10} ha bajado su {PH_00}!"
+ },
+ {
+  "id": "0x86325B",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_18}\\nraised its {PH_00}!",
+  "es": "¡{PH_18} de {PH_0F} ha subido su {PH_00}!"
+ },
+ {
+  "id": "0x863272",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nraised its {PH_00}!",
+  "es": "¡{PH_1A} de {PH_13} ha subido su {PH_00}!"
+ },
+ {
+  "id": "0x863289",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nwore off!",
+  "es": "¡{PH_19} de {PH_10} se ha agotado!"
+ },
+ {
+  "id": "0x86329B",
+  "clase": "tabla",
+  "en": "The electricity disappeared\\nfrom the battlefield.",
+  "es": "La electricidad ha desaparecido\\ndel campo de batalla."
+ },
+ {
+  "id": "0x8632CD",
+  "clase": "tabla",
+  "en": "The mist disappeared\\nfrom the battlefield.",
+  "es": "La niebla ha desaparecido\\ndel campo de batalla."
+ },
+ {
+  "id": "0x8632F8",
+  "clase": "tabla",
+  "en": "The weirdness disappeared\\nfrom the battlefield.",
+  "es": "La rareza ha desaparecido\\ndel campo de batalla."
+ },
+ {
+  "id": "0x863328",
+  "clase": "tabla",
+  "en": "The grass disappeared\\nfrom the battlefield.",
+  "es": "La hierba ha desaparecido\\ndel campo de batalla."
+ },
+ {
+  "id": "0x863354",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19} maxed\\nits {PH_00}!",
+  "es": "¡{PH_19} de {PH_10} ha subido al máximo su {PH_00}!"
+ },
+ {
+  "id": "0x86336A",
+  "clase": "combate",
+  "en": "The poisoning healed {PH_0F}\\na little bit!",
+  "es": "¡El envenenamiento ha curado un poco a {PH_0F}!"
+ },
+ {
+  "id": "0x863390",
+  "clase": "combate",
+  "en": "{PH_10} is tormented!",
+  "es": "¡{PH_10} ha sido sometido a TORMENTO!"
+ },
+ {
+  "id": "0x8633A1",
+  "clase": "combate",
+  "en": "{PH_13} breaks the mold!",
+  "es": "¡{PH_13} rompe el molde!"
+ },
+ {
+  "id": "0x8633B5",
+  "clase": "combate",
+  "en": "{PH_13} is radiating\\na bursting aura!",
+  "es": "¡{PH_13} irradia un aura explosiva!"
+ },
+ {
+  "id": "0x8633D6",
+  "clase": "combate",
+  "en": "{PH_13} is radiating\\na blazing aura!",
+  "es": "¡{PH_13} irradia un aura ardiente!"
+ },
+ {
+  "id": "0x8633F6",
+  "clase": "combate",
+  "en": "{PH_13} can’t get it going!",
+  "es": "¡{PH_13} no consigue ponerse en marcha!"
+ },
+ {
+  "id": "0x86340D",
+  "clase": "combate",
+  "en": "{PH_0F} finally got\\nits act together!",
+  "es": "¡{PH_0F} por fin se ha puesto las pilas!"
+ },
+ {
+  "id": "0x86342E",
+  "clase": "combate",
+  "en": "The {PH_0F}’s {PH_18}\\ntakes its toll!",
+  "es": "¡{PH_18} de {PH_0F} pasa factura!"
+ },
+ {
+  "id": "0x86344A",
+  "clase": "combate",
+  "en": "{PH_0F} is hurt!",
+  "es": "¡{PH_0F} ha sufrido daño!"
+ },
+ {
+  "id": "0x863456",
+  "clase": "combate",
+  "en": "{PH_13} shuddered\\nin anticipation!",
+  "es": "¡{PH_13} se ha estremecido de anticipación!"
+ },
+ {
+  "id": "0x863474",
+  "clase": "combate",
+  "en": "{PH_1A} alerted {PH_13}\\nto the {PH_10}’s {PH_00}!",
+  "es": "¡{PH_1A} ha alertado a {PH_13} sobre {PH_00} de {PH_10}!"
+ },
+ {
+  "id": "0x863492",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_18}\\nhealed it a little bit!",
+  "es": "¡{PH_18} de {PH_0F} lo ha curado un poco!"
+ },
+ {
+  "id": "0x8634C6",
+  "clase": "tabla",
+  "en": "It started to snow!",
+  "es": "¡Ha empezado a nevar!"
+ },
+ {
+  "id": "0x8634DA",
+  "clase": "combate",
+  "en": "{PH_0F} frisked {PH_10} and\\nfound its {PH_16}!",
+  "es": "¡{PH_0F} ha registrado a {PH_10} y ha encontrado su {PH_16}!"
+ },
+ {
+  "id": "0x8634FA",
+  "clase": "tabla",
+  "en": "The opposing team is too nervous\\nto eat Berries!",
+  "es": "¡El equipo rival está muy nervioso\\npara comer BAYAS!"
+ },
+ {
+  "id": "0x86352B",
+  "clase": "combate",
+  "en": "{PH_0F} harvested\\nits {PH_16}!",
+  "es": "¡{PH_0F} ha cosechado su {PH_16}!"
+ },
+ {
+  "id": "0x863540",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_17}\\nraised its {PH_00}!",
+  "es": "¡{PH_17} de {PH_0F} ha subido su {PH_00}!"
+ },
+ {
+  "id": "0x863557",
+  "clase": "combate",
+  "en": "The {PH_10} bounced the\\n{PH_0F} back!",
+  "es": "¡{PH_10} ha rebotado a {PH_0F}!"
+ },
+ {
+  "id": "0x863573",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_18} transformed\\nit into the {PH_00} type!",
+  "es": "¡{PH_18} de {PH_0F} ha cambiado su tipo a tipo {PH_00}!"
+ },
+ {
+  "id": "0x86359C",
+  "clase": "combate",
+  "en": "{PH_13} passed its {PH_16}\\nto {PH_0F} through {PH_17}!",
+  "es": "¡{PH_13} ha pasado su {PH_16} a {PH_0F} gracias a {PH_17}!"
+ },
+ {
+  "id": "0x8635BF",
+  "clase": "combate",
+  "en": "Pointed stones dug into\\n{PH_13}!",
+  "es": "¡Piedras puntiagudas se clavaron en {PH_13}!"
+ },
+ {
+  "id": "0x8635DB",
+  "clase": "tabla",
+  "en": "The poison spikes disappeared\\nfrom around the opposing team’s feet!",
+  "es": "¡Las PÚAS TÓXICAS han desaparecido\\nde alrededor de los pies del equipo rival!"
+ },
+ {
+  "id": "0x86361F",
+  "clase": "combate",
+  "en": "{PH_13} was poisoned!",
+  "es": "¡{PH_13} ha sido envenenado!"
+ },
+ {
+  "id": "0x863630",
+  "clase": "combate",
+  "en": "{PH_13} was\\ncaught in a Sticky Web!",
+  "es": "¡{PH_13} ha quedado atrapado en una RED VISCOSA!"
+ },
+ {
+  "id": "0x86364F",
+  "clase": "combate",
+  "en": "The healing wish came true\\nfor {PH_0F}!",
+  "es": "¡El DESEO CURA se ha hecho realidad para {PH_0F}!"
+ },
+ {
+  "id": "0x863672",
+  "clase": "combate",
+  "en": "{PH_0F} regained health!",
+  "es": "¡{PH_0F} ha recuperado salud!"
+ },
+ {
+  "id": "0x863686",
+  "clase": "combate",
+  "en": "{PH_0F} became cloaked\\nin mystical moonlight!",
+  "es": "¡{PH_0F} se ha envuelto en una luz lunar mística!"
+ },
+ {
+  "id": "0x8636AF",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_00} was disabled\\nby {PH_10}’s {PH_19}!",
+  "es": "¡{PH_00} de {PH_0F} ha sido anulado por {PH_19} de {PH_10}!"
+ },
+ {
+  "id": "0x8636D0",
+  "clase": "combate",
+  "en": "{PH_0F} acquired\\n{PH_17}!",
+  "es": "¡{PH_0F} ha adquirido {PH_17}!"
+ },
+ {
+  "id": "0x8636E0",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_00}\\nwon’t go higher!",
+  "es": "¡{PH_00} de {PH_10} no puede subir más!"
+ },
+ {
+  "id": "0x8636F9",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_14} was\\nbounced back by {PH_10}’s\\l{PH_19}!",
+  "es": "¡{PH_14} de {PH_0F} ha sido devuelto por {PH_19} de {PH_10}!"
+ },
+ {
+  "id": "0x86371E",
+  "clase": "combate",
+  "en": "{PH_0F} transformed into\\n{PH_10} using {PH_17}!",
+  "es": "¡{PH_0F} se ha transformado en {PH_10} gracias a {PH_17}!"
+ },
+ {
+  "id": "0x86373F",
+  "clase": "dialogo",
+  "en": "This move effect is not done yet!\\p",
+  "es": "¡El efecto de este movimiento todavía no está terminado!\\p"
+ },
+ {
+  "id": "0x863762",
+  "clase": "combate",
+  "en": "{PH_0F} blew away\\nToxic Spikes!",
+  "es": "¡{PH_0F} ha eliminado las PÚAS TÓXICAS!"
+ },
+ {
+  "id": "0x86377D",
+  "clase": "combate",
+  "en": "{PH_0F} blew away\\nSticky Web!",
+  "es": "¡{PH_0F} ha eliminado la RED VISCOSA!"
+ },
+ {
+  "id": "0x863796",
+  "clase": "combate",
+  "en": "{PH_0F} blew away\\nStealth Rock!",
+  "es": "¡{PH_0F} ha eliminado la TRAMPA ROCAS!"
+ },
+ {
+  "id": "0x8637B1",
+  "clase": "combate",
+  "en": "The spikes disappeared from\\nthe ground around {PH_38} team!",
+  "es": "¡Las PÚAS han desaparecido del suelo alrededor del equipo {PH_38}!"
+ },
+ {
+  "id": "0x8637E8",
+  "clase": "combate",
+  "en": "The poison spikes disappeared from\\nthe ground around {PH_38} team!",
+  "es": "¡Las PÚAS TÓXICAS han desaparecido del suelo alrededor del equipo {PH_38}!"
+ },
+ {
+  "id": "0x863826",
+  "clase": "combate",
+  "en": "The pointed stones disappeared\\nfrom around {PH_38} team!",
+  "es": "¡Las piedras puntiagudas han desaparecido de alrededor del equipo {PH_38}!"
+ },
+ {
+  "id": "0x86385A",
+  "clase": "combate",
+  "en": "The sticky web has disappeared from\\nthe ground around {PH_38} team!",
+  "es": "¡La RED VISCOSA ha desaparecido del suelo alrededor del equipo {PH_38}!"
+ },
+ {
+  "id": "0x863899",
+  "clase": "combate",
+  "en": "A sticky web spreads out on the\\nground around {PH_3B} team!",
+  "es": "¡Una RED VISCOSA se extiende por el suelo alrededor del equipo {PH_3B}!"
+ },
+ {
+  "id": "0x8638D0",
+  "clase": "combate",
+  "en": "The opposing {PH_10}’s\\nmove was postponed!",
+  "es": "¡El movimiento del rival {PH_10} se ha aplazado!"
+ },
+ {
+  "id": "0x8638F6",
+  "clase": "tabla",
+  "en": "A deluge of ions showers\\nthe battlefield!",
+  "es": "¡Una lluvia de iones cae\\nsobre el campo de batalla!"
+ },
+ {
+  "id": "0x863920",
+  "clase": "combate",
+  "en": "{PH_10}’s stat changes were\\nall reversed!",
+  "es": "¡Todos los cambios de estadísticas de {PH_10} se han invertido!"
+ },
+ {
+  "id": "0x863945",
+  "clase": "tabla",
+  "en": "Mist swirled about\\nthe battlefield!",
+  "es": "¡La niebla se arremolinó\\nen el campo de batalla!"
+ },
+ {
+  "id": "0x863969",
+  "clase": "tabla",
+  "en": "Grass grew to cover\\nthe battlefield!",
+  "es": "¡La hierba creció hasta cubrir\\nel campo de batalla!"
+ },
+ {
+  "id": "0x86398E",
+  "clase": "tabla",
+  "en": "An electric current runs across\\nthe battlefield!",
+  "es": "¡Una corriente eléctrica recorre\\nel campo de batalla!"
+ },
+ {
+  "id": "0x8639BF",
+  "clase": "tabla",
+  "en": "The battlefield got weird!",
+  "es": "¡El campo de batalla se ha vuelto raro!"
+ },
+ {
+  "id": "0x8639DA",
+  "clase": "combate",
+  "en": "The {PH_10}’s moves\\nhave been electrified!",
+  "es": "¡Los movimientos de {PH_10} se han electrificado!"
+ },
+ {
+  "id": "0x863A00",
+  "clase": "combate",
+  "en": "{PH_16}’s effects prevent\\nstatus moves from being used!\\p",
+  "es": "¡Los efectos de {PH_16} impiden usar movimientos de estado!\\p"
+ },
+ {
+  "id": "0x863A34",
+  "clase": "combate",
+  "en": "{PH_0F} can’t use {PH_14}\\nbecause of gravity!\\p",
+  "es": "¡{PH_0F} no puede usar {PH_14} por culpa de la GRAVEDAD!\\p"
+ },
+ {
+  "id": "0x863A59",
+  "clase": "combate",
+  "en": "{PH_0F} was\\nprevented from healing!\\p",
+  "es": "¡{PH_0F} no puede curarse!\\p"
+ },
+ {
+  "id": "0x863A79",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_16} is\\nreacting to {PH_35}’s Mega Ring!",
+  "es": "¡{PH_16} de {PH_0F} está reaccionando al MEGA-ARO de {PH_35}!"
+ },
+ {
+  "id": "0x863AA0",
+  "clase": "combate",
+  "en": "{PH_35}’s fervent wish\\nhas reached {PH_0F}!",
+  "es": "¡El ferviente deseo de {PH_35} ha llegado a {PH_0F}!"
+ },
+ {
+  "id": "0x863AC2",
+  "clase": "combate",
+  "en": "{PH_0F} has Mega Evolved into\\nMega {PH_00}!",
+  "es": "¡{PH_0F} ha megaevolucionado en Mega {PH_00}!"
+ },
+ {
+  "id": "0x863AE4",
+  "clase": "tabla",
+  "en": "drastically ",
+  "es": "drásticamente "
+ },
+ {
+  "id": "0x863AF1",
+  "clase": "tabla",
+  "en": "severely ",
+  "es": "gravemente "
+ },
+ {
+  "id": "0x863AFB",
+  "clase": "combate",
+  "en": "{PH_10} has been afflicted\\nwith an infestation by {PH_0F}!",
+  "es": "¡{PH_10} ha sufrido una infestación de {PH_0F}!"
+ },
+ {
+  "id": "0x863B2C",
+  "clase": "combate",
+  "en": "It had no effect\\non {PH_10}!",
+  "es": "¡No ha tenido efecto sobre {PH_10}!"
+ },
+ {
+  "id": "0x863B44",
+  "clase": "combate",
+  "en": "The bursting flames\\nhit {PH_13}!",
+  "es": "¡Las llamas explosivas golpean a {PH_13}!"
+ },
+ {
+  "id": "0x863B60",
+  "clase": "combate",
+  "en": "{PH_10} received {PH_16}\\nfrom {PH_0F}!",
+  "es": "¡{PH_10} ha recibido {PH_16} de {PH_0F}!"
+ },
+ {
+  "id": "0x863B78",
+  "clase": "combate",
+  "en": "{PH_00} type was added to\\n{PH_10}!",
+  "es": "¡Se ha añadido el tipo {PH_00} a {PH_10}!"
+ },
+ {
+  "id": "0x863B91",
+  "clase": "combate",
+  "en": "{PH_10} fell for\\nthe feint!",
+  "es": "¡{PH_10} ha caído en el AMAGO!"
+ },
+ {
+  "id": "0x863BA8",
+  "clase": "combate",
+  "en": "{PH_0F} cannot\\nuse {PH_14}!",
+  "es": "¡{PH_0F} no puede usar {PH_14}!"
+ },
+ {
+  "id": "0x863BBA",
+  "clase": "combate",
+  "en": "{PH_10} is covered in powder!",
+  "es": "¡Un polvo cubre a {PH_10}!"
+ },
+ {
+  "id": "0x863BD3",
+  "clase": "tabla",
+  "en": "When the flame touched the powder\\non the Pokémon, it exploded!",
+  "es": "¡Cuando la llama tocó el polvo\\nde la CAPTURA, explotó!"
+ },
+ {
+  "id": "0x863C12",
+  "clase": "dialogo",
+  "en": "Belch cannot be used!\\p",
+  "es": "¡ERUCTO no se puede usar!\\p"
+ },
+ {
+  "id": "0x863C29",
+  "clase": "combate",
+  "en": "{PH_0F} stole the target’s\\nboosted stats!",
+  "es": "¡{PH_0F} ha robado las estadísticas aumentadas del objetivo!"
+ },
+ {
+  "id": "0x863C4E",
+  "clase": "combate",
+  "en": "{PH_10} can’t stay airborne\\nbecause of gravity!",
+  "es": "¡{PH_10} no puede mantenerse en el aire por culpa de la GRAVEDAD!"
+ },
+ {
+  "id": "0x863C79",
+  "clase": "combate",
+  "en": "{PH_10} surrounds itself\\nwith a protective mist!",
+  "es": "¡{PH_10} se rodea de una niebla protectora!"
+ },
+ {
+  "id": "0x863CA5",
+  "clase": "combate",
+  "en": "{PH_0F} is healed\\nby the grassy terrain!",
+  "es": "¡{PH_0F} se cura gracias al CAMPO DE HIERBA!"
+ },
+ {
+  "id": "0x863CC9",
+  "clase": "combate",
+  "en": "{PH_10} surrounds itself\\nwith electrified terrain!",
+  "es": "¡{PH_10} se rodea de CAMPO ELÉCTRICO!"
+ },
+ {
+  "id": "0x863CF7",
+  "clase": "combate",
+  "en": "{PH_10} surrounds itself\\nwith psychic terrain!",
+  "es": "¡{PH_10} se rodea de CAMPO PSÍQUICO!"
+ },
+ {
+  "id": "0x863D21",
+  "clase": "combate",
+  "en": "{PH_10} is not affected\\nthanks to its {PH_16}!",
+  "es": "¡{PH_10} no sufre efectos gracias a su {PH_16}!"
+ },
+ {
+  "id": "0x863D46",
+  "clase": "combate",
+  "en": "{PH_10} surrounded itself\\nwith a veil of petals!",
+  "es": "¡{PH_10} se rodeó de un velo de pétalos!"
+ },
+ {
+  "id": "0x863D72",
+  "clase": "combate",
+  "en": "{PH_10} surrounded itself\\nwith a veil of sweetness!",
+  "es": "¡{PH_10} se rodeó de un velo de dulzura!"
+ },
+ {
+  "id": "0x863DA1",
+  "clase": "combate",
+  "en": "{PH_10} is protected\\nby an aromatic veil!",
+  "es": "¡Un velo aromático protege a {PH_10}!"
+ },
+ {
+  "id": "0x863DC6",
+  "clase": "combate",
+  "en": "Congratulations, {PH_23}!",
+  "es": "¡Enhorabuena, {PH_23}!"
+ },
+ {
+  "id": "0x863DDB",
+  "clase": "combate",
+  "en": "{PH_0F} used the move\\ninstructed by {PH_00}!",
+  "es": "¡{PH_0F} ha usado el movimiento indicado por {PH_00}!"
+ },
+ {
+  "id": "0x863DFE",
+  "clase": "combate",
+  "en": "{PH_0F}\\nconcentrated intensely!",
+  "es": "¡{PH_0F} se ha concentrado intensamente!"
+ },
+ {
+  "id": "0x863E19",
+  "clase": "combate",
+  "en": "{PH_16} strengthened\\n{PH_0F}’s power!",
+  "es": "¡{PH_16} ha reforzado el poder de {PH_0F}!"
+ },
+ {
+  "id": "0x863E35",
+  "clase": "combate",
+  "en": "{PH_16} weakened the damage\\nto {PH_10}!",
+  "es": "¡{PH_16} ha reducido el daño a {PH_10}!"
+ },
+ {
+  "id": "0x863E53",
+  "clase": "combate",
+  "en": "{PH_10} ate its {PH_16}!",
+  "es": "¡{PH_10} se ha comido su {PH_16}!"
+ },
+ {
+  "id": "0x863E62",
+  "clase": "combate",
+  "en": "{PH_13} floats in the air\\nwith its {PH_16}!",
+  "es": "¡{PH_13} flota en el aire gracias a su {PH_16}!"
+ },
+ {
+  "id": "0x863E84",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_16} popped!",
+  "es": "¡{PH_16} de {PH_10} ha explotado!"
+ },
+ {
+  "id": "0x863E94",
+  "clase": "combate",
+  "en": "{PH_11}’s {PH_16}\\nwas burnt up!",
+  "es": "¡{PH_16} de {PH_11} se ha quemado!"
+ },
+ {
+  "id": "0x863EAA",
+  "clase": "combate",
+  "en": "{PH_0F} stole and ate\\n{PH_11}’s {PH_16}!",
+  "es": "¡{PH_0F} ha robado y se ha comido {PH_16} de {PH_11}!"
+ },
+ {
+  "id": "0x863EC4",
+  "clase": "combate",
+  "en": "{PH_10}’s Illusion wore off!",
+  "es": "¡La ILUSIÓN de {PH_10} se ha disipado!"
+ },
+ {
+  "id": "0x863EDC",
+  "clase": "combate",
+  "en": "{PH_0F} cured\\n{PH_10}’s problem!",
+  "es": "¡{PH_0F} ha curado el problema de {PH_10}!"
+ },
+ {
+  "id": "0x863EF3",
+  "clase": "combate",
+  "en": "{PH_0F} burned itself out!",
+  "es": "¡La quemadura de {PH_0F} se ha extinguido sola!"
+ },
+ {
+  "id": "0x863F09",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_17}\\ncured {PH_13}’s problem!",
+  "es": "¡{PH_17} de {PH_0F} ha curado el problema de {PH_13}!"
+ },
+ {
+  "id": "0x863F25",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nwas taken over!",
+  "es": "¡{PH_1A} de {PH_13} ha sido arrebatada!"
+ },
+ {
+  "id": "0x863F3D",
+  "clase": "combate",
+  "en": "{PH_0F} is absorbing power!",
+  "es": "¡{PH_0F} está absorbiendo energía!"
+ },
+ {
+  "id": "0x863F54",
+  "clase": "tabla",
+  "en": "No one will be able to run away\\nduring the next turn!",
+  "es": "¡Nadie podrá huir\\ndurante el próximo turno!"
+ },
+ {
+  "id": "0x863F8A",
+  "clase": "combate",
+  "en": "{PH_13} fell in love\\nfrom the {PH_16}!",
+  "es": "¡{PH_13} se ha enamorado gracias a {PH_16}!"
+ },
+ {
+  "id": "0x863FA7",
+  "clase": "combate",
+  "en": "{PH_0F} became cloaked\\nin a freezing light!",
+  "es": "¡{PH_0F} se ha envuelto en una luz gélida!"
+ },
+ {
+  "id": "0x863FCE",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_00}\\nwas not lowered!",
+  "es": "¡{PH_00} de {PH_10} no ha bajado!"
+ },
+ {
+  "id": "0x863FE7",
+  "clase": "combate",
+  "en": "{PH_10}’s aura flared to life!",
+  "es": "¡El aura de {PH_10} se ha encendido!"
+ },
+ {
+  "id": "0x864001",
+  "clase": "tabla",
+  "en": "The effects of weather\\ndisappeared.",
+  "es": "Los efectos del clima\\nhan desaparecido."
+ },
+ {
+  "id": "0x864025",
+  "clase": "combate",
+  "en": "{PH_13} is exerting its\\npressure!",
+  "es": "¡{PH_13} está ejerciendo su presión!"
+ },
+ {
+  "id": "0x864042",
+  "clase": "combate",
+  "en": "{PH_13} is radiating\\na dark aura!",
+  "es": "¡{PH_13} irradia un aura oscura!"
+ },
+ {
+  "id": "0x86405F",
+  "clase": "combate",
+  "en": "{PH_13} is radiating\\na fairy aura!",
+  "es": "¡{PH_13} irradia un aura feérica!"
+ },
+ {
+  "id": "0x86407D",
+  "clase": "combate",
+  "en": "{PH_13} reversed all\\nother Pokémon’s auras!",
+  "es": "¡{PH_13} ha invertido las auras de todas las demás CAPTURAS!"
+ },
+ {
+  "id": "0x8640A4",
+  "clase": "combate",
+  "en": "{PH_13} is drowsing!",
+  "es": "¡{PH_13} se está adormilando!"
+ },
+ {
+  "id": "0x8640B4",
+  "clase": "tabla",
+  "en": "All screens on the field were\\ncleansed!",
+  "es": "¡Todas las pantallas del campo\\nse han eliminado!"
+ },
+ {
+  "id": "0x8640DC",
+  "clase": "combate",
+  "en": "{PH_13} found\\na {PH_16}!",
+  "es": "¡{PH_13} ha encontrado {PH_16}!"
+ },
+ {
+  "id": "0x8640EB",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nraised its {PH_00}!",
+  "es": "¡{PH_1A} de {PH_13} ha subido su {PH_00}!"
+ },
+ {
+  "id": "0x864102",
+  "clase": "tabla",
+  "en": "A sandstorm kicked up!",
+  "es": "¡Se ha desatado una tormenta de arena!"
+ },
+ {
+  "id": "0x864119",
+  "clase": "tabla",
+  "en": "Both Pokémon will perish\\nin three turns!",
+  "es": "¡Ambas CAPTURAS perecerán\\nen tres turnos!"
+ },
+ {
+  "id": "0x864142",
+  "clase": "combate",
+  "en": "{PH_19} raised {PH_10}’s\\n{PH_00} drastically!",
+  "es": "¡{PH_19} ha aumentado {PH_00} de {PH_10} drásticamente!"
+ },
+ {
+  "id": "0x864161",
+  "clase": "combate",
+  "en": "{PH_13} has two Abilities!",
+  "es": "¡{PH_13} tiene dos HABILIDADES!"
+ },
+ {
+  "id": "0x864177",
+  "clase": "combate",
+  "en": "{PH_11}’s\\nstat changes were reset!",
+  "es": "¡Los cambios de estadísticas de {PH_11} se han reiniciado!"
+ },
+ {
+  "id": "0x864195",
+  "clase": "combate",
+  "en": "{PH_0F} can act faster,\\nthanks to {PH_00}!",
+  "es": "¡{PH_0F} puede actuar más rápido gracias a {PH_00}!"
+ },
+ {
+  "id": "0x8641B6",
+  "clase": "combate",
+  "en": "{PH_13} boosted the accuracy of its\\nnext move using {PH_16}!",
+  "es": "¡{PH_13} ha aumentado la precisión de su próximo movimiento gracias a {PH_16}!"
+ },
+ {
+  "id": "0x8641E9",
+  "clase": "combate",
+  "en": "{PH_13} shook off\\nthe taunt!",
+  "es": "¡{PH_13} se ha librado de la MOFA!"
+ },
+ {
+  "id": "0x864201",
+  "clase": "combate",
+  "en": "{PH_13} got over\\nits infatuation!",
+  "es": "¡{PH_13} ha superado su enamoramiento!"
+ },
+ {
+  "id": "0x86421E",
+  "clase": "combate",
+  "en": "{PH_0F} surrounds\\nitself with its Z-Power!",
+  "es": "¡{PH_0F} se rodea de su Z-Power!"
+ },
+ {
+  "id": "0x864244",
+  "clase": "combate",
+  "en": "{PH_0F} unleashes\\nits full-force Z-Move!",
+  "es": "¡{PH_0F} desata su movimiento Z con toda su fuerza!"
+ },
+ {
+  "id": "0x864268",
+  "clase": "combate",
+  "en": "{PH_13} returned its\\ndecreased stats to normal using\\lits Z-Power!",
+  "es": "¡{PH_13} ha devuelto sus estadísticas reducidas a la normalidad gracias a su Z-Power!"
+ },
+ {
+  "id": "0x8642A5",
+  "clase": "combate",
+  "en": "{PH_13} boosted all\\nof its stats using its Z-Power!",
+  "es": "¡{PH_13} ha aumentado todas sus estadísticas gracias a su Z-Power!"
+ },
+ {
+  "id": "0x8642D4",
+  "clase": "combate",
+  "en": "{PH_13} boosted its\\ncritical-hit ratio using its Z-Power!",
+  "es": "¡{PH_13} ha aumentado su probabilidad de golpe crítico gracias a su Z-Power!"
+ },
+ {
+  "id": "0x864309",
+  "clase": "combate",
+  "en": "{PH_13} restored its\\nHP using its Z-Power!",
+  "es": "¡{PH_13} ha restaurado sus PS gracias a su Z-Power!"
+ },
+ {
+  "id": "0x86432F",
+  "clase": "combate",
+  "en": "{PH_13} boosted\\nits stats using its Z-Power!",
+  "es": "¡{PH_13} ha aumentado sus estadísticas gracias a su Z-Power!"
+ },
+ {
+  "id": "0x864357",
+  "clase": "combate",
+  "en": "{PH_13}’s HP was restored by the Z-Power!",
+  "es": "¡Los PS de {PH_13} han sido restaurados por el Z-Power!"
+ },
+ {
+  "id": "0x86439C",
+  "clase": "combate",
+  "en": "{PH_0F}’s item cannot be removed!",
+  "es": "¡El objeto de {PH_0F} no se puede quitar!"
+ },
+ {
+  "id": "0x8643B9",
+  "clase": "combate",
+  "en": "The {PH_16} attached itself to\\n{PH_0F}!",
+  "es": "¡{PH_16} se ha adherido a {PH_0F}!"
+ },
+ {
+  "id": "0x8643D7",
+  "clase": "combate",
+  "en": "{PH_10}’s\\nburn was healed.",
+  "es": "Se ha curado la quemadura de {PH_10}."
+ },
+ {
+  "id": "0x8643ED",
+  "clase": "combate",
+  "en": "{PH_13} held up its {PH_16}\\nagainst {PH_0F}!",
+  "es": "¡{PH_13} ha alzado su {PH_16} contra {PH_0F}!"
+ },
+ {
+  "id": "0x86440B",
+  "clase": "combate",
+  "en": "{PH_13} is switched\\nout with the {PH_16}!",
+  "es": "¡{PH_13} sale del combate gracias a {PH_16}!"
+ },
+ {
+  "id": "0x86442B",
+  "clase": "combate",
+  "en": "{PH_0F} got over\\nits infatuation!",
+  "es": "¡{PH_0F} ha superado su enamoramiento!"
+ },
+ {
+  "id": "0x864448",
+  "clase": "combate",
+  "en": "{PH_0F} is\\ntormented no more!",
+  "es": "¡{PH_0F} ya no está sometido a TORMENTO!"
+ },
+ {
+  "id": "0x864461",
+  "clase": "combate",
+  "en": "{PH_0F} is cured of\\nits heal block!",
+  "es": "¡{PH_0F} se ha librado de su ANTICURA!"
+ },
+ {
+  "id": "0x864480",
+  "clase": "combate",
+  "en": "{PH_0F} became fully charged\\ndue to its bond with its trainer!\\p",
+  "es": "¡{PH_0F} se ha cargado por completo gracias al vínculo con su ENTRENADOR!\\p"
+ },
+ {
+  "id": "0x8644BB",
+  "clase": "combate",
+  "en": "{PH_0F} became Ash-{PH_00}!\\p",
+  "es": "¡{PH_0F} se ha convertido en Ash-{PH_00}!\\p"
+ },
+ {
+  "id": "0x8644CE",
+  "clase": "tabla",
+  "en": "The sunlight turned\\nextremely harsh!",
+  "es": "¡El sol se ha vuelto\\nextremadamente intenso!"
+ },
+ {
+  "id": "0x8644F3",
+  "clase": "tabla",
+  "en": "The extreme sunlight faded.{PAUSE 40}",
+  "es": "La luz solar extrema se ha desvanecido.{PAUSE 40}"
+ },
+ {
+  "id": "0x864512",
+  "clase": "tabla",
+  "en": "The Water-type attack evaporated\\nin the harsh sunlight!",
+  "es": "¡El ataque de tipo Agua se evaporó\\nbajo la luz solar intensa!"
+ },
+ {
+  "id": "0x86454A",
+  "clase": "tabla",
+  "en": "The extremely harsh sunlight\\nwas not lessened at all!",
+  "es": "¡La luz solar extrema\\nno ha disminuido en absoluto!"
+ },
+ {
+  "id": "0x864580",
+  "clase": "tabla",
+  "en": "A heavy rain began to fall!",
+  "es": "¡Empieza a caer una lluvia intensa!"
+ },
+ {
+  "id": "0x86459C",
+  "clase": "tabla",
+  "en": "The heavy rain has lifted!{PAUSE 40}",
+  "es": "¡La lluvia intensa ha cesado!{PAUSE 40}"
+ },
+ {
+  "id": "0x8645BA",
+  "clase": "tabla",
+  "en": "The Fire-type attack fizzled out\\nin the heavy rain!",
+  "es": "¡El ataque de tipo Fuego se apagó\\nbajo la lluvia intensa!"
+ },
+ {
+  "id": "0x8645EE",
+  "clase": "tabla",
+  "en": "There is no relief from\\nthis heavy rain!",
+  "es": "¡No hay alivio ante\\nesta lluvia intensa!"
+ },
+ {
+  "id": "0x864617",
+  "clase": "tabla",
+  "en": "A mysterious air current is\\nprotecting Flying-type Pokémon!",
+  "es": "¡Una corriente de aire misteriosa\\nprotege a las CAPTURAS voladoras!"
+ },
+ {
+  "id": "0x864653",
+  "clase": "tabla",
+  "en": "The mysterious strong winds\\nhave dissipated!{PAUSE 40}",
+  "es": "¡Los misteriosos vientos fuertes\\nse han disipado!{PAUSE 40}"
+ },
+ {
+  "id": "0x864683",
+  "clase": "tabla",
+  "en": "The mysterious air current\\nblows on regardless!",
+  "es": "¡La misteriosa corriente de aire\\nsigue soplando igual!"
+ },
+ {
+  "id": "0x8646B3",
+  "clase": "tabla",
+  "en": "The mysterious strong winds\\nweakened the attack!",
+  "es": "¡Los misteriosos vientos fuertes\\nhan debilitado el ataque!"
+ },
+ {
+  "id": "0x8646E4",
+  "clase": "dialogo",
+  "en": "Stuff Cheeks cannot be\\nselected without a Berry!\\p",
+  "es": "¡ATIBORRAMIENTO no se puede seleccionar sin BAYA!\\p"
+ },
+ {
+  "id": "0x864716",
+  "clase": "combate",
+  "en": "{PH_0F}’s Primal Reversion!\\nIt reverted to its primal form!",
+  "es": "¡Primal Reversion de {PH_0F}! ¡Ha vuelto a su forma primigenia!"
+ },
+ {
+  "id": "0x86474D",
+  "clase": "combate",
+  "en": "But {PH_0F} can’t\\nuse the move!",
+  "es": "¡Pero {PH_0F} no puede usar el movimiento!"
+ },
+ {
+  "id": "0x864768",
+  "clase": "tabla",
+  "en": "But Hoopa can’t use it\\nthe way it is now!",
+  "es": "¡Pero Hoopa no puede usarlo\\ntal como está ahora!"
+ },
+ {
+  "id": "0x864792",
+  "clase": "combate",
+  "en": "It broke through the\\n{PH_10}’s protection!",
+  "es": "¡Ha atravesado la protección de {PH_10}!"
+ },
+ {
+  "id": "0x8647B8",
+  "clase": "combate",
+  "en": "{PH_18} allows the\\nuse of only {PH_14}!\\p",
+  "es": "¡{PH_18} solo permite usar {PH_14}!\\p"
+ },
+ {
+  "id": "0x8647D7",
+  "clase": "combate",
+  "en": "{PH_10} swapped Abilities\\nwith its target!",
+  "es": "¡{PH_10} ha intercambiado HABILIDADES con su objetivo!"
+ },
+ {
+  "id": "0x8647FD",
+  "clase": "combate",
+  "en": "{PH_10} is protected\\nby a pastel veil!",
+  "es": "¡Un VELO PASTEL protege a {PH_10}!"
+ },
+ {
+  "id": "0x86481F",
+  "clase": "combate",
+  "en": "{PH_10} was cured\\nof its poisoning!",
+  "es": "¡{PH_10} se ha curado del envenenamiento!"
+ },
+ {
+  "id": "0x86483E",
+  "clase": "combate",
+  "en": "{PH_13}’s type\\nchanged to {PH_00}!",
+  "es": "¡El tipo de {PH_13} ha cambiado a {PH_00}!"
+ },
+ {
+  "id": "0x864857",
+  "clase": "tabla",
+  "en": "Neither Pokémon can run away!",
+  "es": "¡Ninguna de las dos CAPTURAS puede huir!"
+ },
+ {
+  "id": "0x864875",
+  "clase": "combate",
+  "en": "{PH_0F} can no longer escape\\nbecause it used {PH_14}!",
+  "es": "¡{PH_0F} ya no puede escapar por haber usado {PH_14}!"
+ },
+ {
+  "id": "0x8648A1",
+  "clase": "combate",
+  "en": "{PH_10} became\\nweaker to fire!",
+  "es": "¡{PH_10} se ha vuelto más débil al fuego!"
+ },
+ {
+  "id": "0x8648BB",
+  "clase": "combate",
+  "en": "{PH_10} is about\\nto be attacked by its {PH_00}!",
+  "es": "¡{PH_10} está a punto de recibir el ataque de su {PH_00}!"
+ },
+ {
+  "id": "0x8648E1",
+  "clase": "combate",
+  "en": "{PH_10} can no longer escape\\nbecause of {PH_14}!",
+  "es": "¡{PH_10} ya no puede escapar por culpa de {PH_14}!"
+ },
+ {
+  "id": "0x864908",
+  "clase": "tabla",
+  "en": "Neutralizing Gas filled the area!",
+  "es": "¡El GAS REACTIVO ha llenado la zona!"
+ },
+ {
+  "id": "0x86492A",
+  "clase": "tabla",
+  "en": "The effects of Neutralizing\\nGas wore off!",
+  "es": "¡Los efectos del GAS REACTIVO\\nse han disipado!"
+ },
+ {
+  "id": "0x864954",
+  "clase": "combate",
+  "en": "{PH_0F} took {PH_10}\\ninto the air!",
+  "es": "¡{PH_0F} ha levantado a {PH_10} por los aires!"
+ },
+ {
+  "id": "0x86496D",
+  "clase": "tabla",
+  "en": "But the target\\nwas too heavy!",
+  "es": "¡Pero el objetivo\\nera demasiado pesado!"
+ },
+ {
+  "id": "0x86498B",
+  "clase": "combate",
+  "en": "{PH_0F} is overflowing\\nwith space energy!",
+  "es": "¡{PH_0F} rebosa energía espacial!"
+ },
+ {
+  "id": "0x8649B0",
+  "clase": "combate",
+  "en": "{PH_0F} started\\nheating up its beak!",
+  "es": "¡{PH_0F} ha empezado a calentar su pico!"
+ },
+ {
+  "id": "0x8649D0",
+  "clase": "combate",
+  "en": "{PH_0F} swapped the battle\\neffects affecting each side!",
+  "es": "¡{PH_0F} ha intercambiado los efectos de combate que afectan a cada bando!"
+ },
+ {
+  "id": "0x864A03",
+  "clase": "combate",
+  "en": "{PH_0F} managed to\\nexpel the poison!",
+  "es": "¡{PH_0F} ha conseguido expulsar el veneno!"
+ },
+ {
+  "id": "0x864A23",
+  "clase": "combate",
+  "en": "{PH_0F} shook itself awake!",
+  "es": "¡{PH_0F} se ha sacudido para despertar!"
+ },
+ {
+  "id": "0x864A3A",
+  "clase": "combate",
+  "en": "{PH_0F} gathered all its energy\\nto overcome its paralysis!",
+  "es": "¡{PH_0F} ha reunido toda su energía para superar su parálisis!"
+ },
+ {
+  "id": "0x864A70",
+  "clase": "combate",
+  "en": "{PH_0F} healed its burn with\\nits sheer determination!",
+  "es": "¡{PH_0F} ha curado su quemadura con pura determinación!"
+ },
+ {
+  "id": "0x864AA1",
+  "clase": "combate",
+  "en": "{PH_0F} healed its frostbite with\\nits sheer determination!",
+  "es": "¡{PH_0F} ha curado su congelación con pura determinación!"
+ },
+ {
+  "id": "0x864AD7",
+  "clase": "combate",
+  "en": "{PH_0F} melted the ice with\\nits fiery determination!",
+  "es": "¡{PH_0F} ha derretido el hielo con su ardiente determinación!"
+ },
+ {
+  "id": "0x864B07",
+  "clase": "combate",
+  "en": "{PH_10} toughed it out\\nto show you its best side!",
+  "es": "¡{PH_10} ha aguantado para mostrarte su mejor cara!"
+ },
+ {
+  "id": "0x864B34",
+  "clase": "combate",
+  "en": "{PH_0F} used up all\\nof its electricity!",
+  "es": "¡{PH_0F} ha gastado toda su electricidad!"
+ },
+ {
+  "id": "0x864B57",
+  "clase": "combate",
+  "en": "{PH_0F} switched {PH_00}\\nwith its target!",
+  "es": "¡{PH_0F} ha intercambiado {PH_00} con su objetivo!"
+ },
+ {
+  "id": "0x864B77",
+  "clase": "combate",
+  "en": "Being hit by {PH_14}\\ncharged {PH_10} with power!",
+  "es": "¡Recibir el golpe de {PH_14} ha cargado de energía a {PH_10}!"
+ },
+ {
+  "id": "0x864B9E",
+  "clase": "combate",
+  "en": "The harsh sunlight activated\\n{PH_13}’s {PH_17}!",
+  "es": "¡La luz solar intensa ha activado {PH_17} de {PH_13}!"
+ },
+ {
+  "id": "0x864BC4",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_00} was heightened!",
+  "es": "¡{PH_00} de {PH_13} se ha intensificado!"
+ },
+ {
+  "id": "0x864BDC",
+  "clase": "combate",
+  "en": "The Electric Terrain activated\\n{PH_13}’s {PH_17}!",
+  "es": "¡El CAMPO ELÉCTRICO ha activado {PH_17} de {PH_13}!"
+ },
+ {
+  "id": "0x864C04",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_18}\\nweakened the {PH_00} of\\lall surrounding Pokémon!\\p",
+  "es": "¡{PH_18} de {PH_0F} ha debilitado en {PH_00} a todas las CAPTURAS cercanas!\\p"
+ },
+ {
+  "id": "0x864C39",
+  "clase": "tabla",
+  "en": "BOWSER gained strength\\nfrom the fallen!",
+  "es": "¡BOWSER ha ganado fuerza\\ngracias a los caídos!"
+ },
+ {
+  "id": "0x864C61",
+  "clase": "combate",
+  "en": "{PH_0F} set a shell trap!",
+  "es": "¡{PH_0F} ha preparado una CORAZA TRAMPA!"
+ },
+ {
+  "id": "0x864C76",
+  "clase": "combate",
+  "en": "{PH_0F}’s shell trap didn’t work!",
+  "es": "¡La CORAZA TRAMPA de {PH_0F} no ha funcionado!"
+ },
+ {
+  "id": "0x864C93",
+  "clase": "combate",
+  "en": "{PH_10} couldn’t fully protect\\nitself and got hurt!",
+  "es": "¡{PH_10} no ha podido protegerse del todo y ha sufrido daño!"
+ },
+ {
+  "id": "0x864CC2",
+  "clase": "combate",
+  "en": "{PH_0F}’s stockpiled\\neffect wore off!",
+  "es": "¡El efecto de RESERVA de {PH_0F} se ha agotado!"
+ },
+ {
+  "id": "0x864CE3",
+  "clase": "tabla",
+  "en": "{PH_00} was revived and\\nis ready to fight again!",
+  "es": "¡{PH_00} ha vuelto a la vida y\\nestá listo para luchar de nuevo!"
+ },
+ {
+  "id": "0x864D0F",
+  "clase": "tabla",
+  "en": "{PH_00} had its\\nHP restored!",
+  "es": "¡{PH_00} ha recuperado\\nsus PS!"
+ },
+ {
+  "id": "0x864D27",
+  "clase": "tabla",
+  "en": "{PH_00} had\\nits status healed!",
+  "es": "¡{PH_00} ha recuperado\\nsu estado!"
+ },
+ {
+  "id": "0x864D41",
+  "clase": "tabla",
+  "en": "{PH_00} had its\\nPP restored!",
+  "es": "¡{PH_00} ha recuperado\\nsus PP!"
+ },
+ {
+  "id": "0x864D59",
+  "clase": "combate",
+  "en": "{PH_0F} trapped\\nthe {PH_10}!",
+  "es": "¡{PH_0F} ha atrapado a {PH_10}!"
+ },
+ {
+  "id": "0x864D6C",
+  "clase": "combate",
+  "en": "{PH_13} used its {PH_16}\\nto mirror its opponent’s stat changes!",
+  "es": "¡{PH_13} ha usado su {PH_16} para reflejar los cambios de estadísticas de su rival!"
+ },
+ {
+  "id": "0x864DA2",
+  "clase": "combate",
+  "en": "{PH_0F} corroded\\n{PH_10}’s {PH_16}!",
+  "es": "¡{PH_0F} ha corroído {PH_16} de {PH_10}!"
+ },
+ {
+  "id": "0x864DB7",
+  "clase": "combate",
+  "en": "Bright light is about to\\nburst out of {PH_0F}!",
+  "es": "¡Una luz brillante está a punto de estallar desde {PH_0F}!"
+ },
+ {
+  "id": "0x864DE1",
+  "clase": "combate",
+  "en": "{PH_0F} regained its\\ntrue power through Ultra Burst!",
+  "es": "¡{PH_0F} ha recuperado su verdadero poder gracias a Ultra Burst!"
+ },
+ {
+  "id": "0x864E11",
+  "clase": "combate",
+  "en": "The rest of your team gained EXP.\\nPoints thanks to the {PH_16}!\\p",
+  "es": "¡El resto de tu equipo ha ganado PUNTOS EXP. gracias a {PH_16}!\\p"
+ },
+ {
+  "id": "0x864E4D",
+  "clase": "dialogo",
+  "en": "{PH_00} cannot be used!\\p",
+  "es": "¡{PH_00} no se puede usar!\\p"
+ },
+ {
+  "id": "0x864E61",
+  "clase": "combate",
+  "en": "{PH_10} is being salt cured!",
+  "es": "¡{PH_10} está sufriendo SALAZÓN!"
+ },
+ {
+  "id": "0x864E79",
+  "clase": "combate",
+  "en": "{PH_10} is hurt by {PH_00}!",
+  "es": "¡{PH_10} ha sufrido daño por {PH_00}!"
+ },
+ {
+  "id": "0x864E8B",
+  "clase": "combate",
+  "en": "{PH_13} copied its\\nopponent’s stat changes!",
+  "es": "¡{PH_13} ha copiado los cambios de estadísticas de su rival!"
+ },
+ {
+  "id": "0x864EB2",
+  "clase": "combate",
+  "en": "{PH_10} got covered\\nin sticky candy syrup!",
+  "es": "¡{PH_10} se ha cubierto de un almíbar pegajoso!"
+ },
+ {
+  "id": "0x864ED8",
+  "clase": "combate",
+  "en": "{PH_0F} shed its tail to create a decoy!",
+  "es": "¡{PH_0F} ha soltado su cola para crear un señuelo!"
+ },
+ {
+  "id": "0x864EFC",
+  "clase": "combate",
+  "en": "{PH_0F} is preparing to tell\\na chillingly bad joke!",
+  "es": "¡{PH_0F} se prepara para contar un chiste espantosamente malo!"
+ },
+ {
+  "id": "0x864F2B",
+  "clase": "combate",
+  "en": "{PH_0F} is waiting for\\n{PH_0E}’s move…{PAUSE 10}",
+  "es": "{PH_0F} espera el movimiento de {PH_0E}…{PAUSE 10}"
+ },
+ {
+  "id": "0x864F4B",
+  "clase": "combate",
+  "en": "A rainbow appeared in the sky on\\n{PH_38} team’s side!",
+  "es": "¡Ha aparecido un arcoíris en el cielo, del lado del equipo {PH_38}!"
+ },
+ {
+  "id": "0x864F7C",
+  "clase": "combate",
+  "en": "The rainbow on {PH_38} team’s side disappeared!",
+  "es": "¡El arcoíris del lado del equipo {PH_38} ha desaparecido!"
+ },
+ {
+  "id": "0x864FA7",
+  "clase": "combate",
+  "en": "A sea of fire enveloped\\n{PH_3B} team!",
+  "es": "¡Un mar de fuego envolvió al equipo {PH_3B}!"
+ },
+ {
+  "id": "0x864FC8",
+  "clase": "combate",
+  "en": "{PH_0F} was hurt\\nby the sea of fire!",
+  "es": "¡{PH_0F} ha sufrido daño por el mar de fuego!"
+ },
+ {
+  "id": "0x864FE8",
+  "clase": "combate",
+  "en": "The sea of fire around\\n{PH_38} team disappeared!",
+  "es": "¡El mar de fuego alrededor del equipo {PH_38} ha desaparecido!"
+ },
+ {
+  "id": "0x865014",
+  "clase": "combate",
+  "en": "A swamp enveloped {PH_3B} team!",
+  "es": "¡Un pantano envolvió al equipo {PH_3B}!"
+ },
+ {
+  "id": "0x86502F",
+  "clase": "combate",
+  "en": "The swamp around {PH_38} team disappeared!",
+  "es": "¡El pantano alrededor del equipo {PH_38} ha desaparecido!"
+ },
+ {
+  "id": "0x865055",
+  "clase": "tabla",
+  "en": "The two moves have become one!\\nIt’s a combined move!{PAUSE 10}",
+  "es": "¡Los dos movimientos se han unido!\\n¡Es un movimiento combinado!{PAUSE 10}"
+ },
+ {
+  "id": "0x86508D",
+  "clase": "tabla",
+  "en": "SONIC used the power of the\\nCHAOS EMERALDS!",
+  "es": "¡SONIC ha usado el poder de las\\nCHAOS EMERALDS!"
+ },
+ {
+  "id": "0x8650B9",
+  "clase": "dialogo",
+  "en": "The CHAOS EMERALDS dispelled\\nall stat changes and ABILITIES!\\p",
+  "es": "¡Las CHAOS EMERALD han disipado todos los cambios de estadísticas y HABILIDADES!\\p"
+ },
+ {
+  "id": "0x8650F7",
+  "clase": "tabla",
+  "en": "BOWSER used the eight POWER STARS!",
+  "es": "¡BOWSER ha usado las ocho ESTRELLAS DE PODER!"
+ },
+ {
+  "id": "0x86511A",
+  "clase": "dialogo",
+  "en": "The POWER STARS dispelled\\nall stat changes!\\p",
+  "es": "¡Las ESTRELLAS DE PODER han disipado todos los cambios de estadísticas!\\p"
+ },
+ {
+  "id": "0x865147",
+  "clase": "dialogo",
+  "en": "Bro, you’re really\\ngood at this!\\p",
+  "es": "¡Hermano, se te da genial esto!\\p"
+ },
+ {
+  "id": "0x865169",
+  "clase": "dialogo",
+  "en": "How’d you do that,\\nbro?!\\p",
+  "es": "¡¿Cómo lo has hecho, hermano?!\\p"
+ },
+ {
+  "id": "0x865183",
+  "clase": "dialogo",
+  "en": "Wow!\\nThat did more damage than I thought!\\p",
+  "es": "¡Vaya! ¡Ha hecho más daño de lo que pensaba!\\p"
+ },
+ {
+  "id": "0x8651AE",
+  "clase": "dialogo",
+  "en": "Ok, Bitey!\\nLet’s work together!\\p",
+  "es": "¡Vale, Bitey! ¡Trabajemos juntos!\\p"
+ },
+ {
+  "id": "0x8651CF",
+  "clase": "dialogo",
+  "en": "Ok, Blooey!\\nLet’s work together!\\p",
+  "es": "¡Vale, Blooey! ¡Trabajemos juntos!\\p"
+ },
+ {
+  "id": "0x8651F1",
+  "clase": "dialogo",
+  "en": "Ok, Jerry!\\nLet’s work together!\\p",
+  "es": "¡Vale, Jerry! ¡Trabajemos juntos!\\p"
+ },
+ {
+  "id": "0x865212",
+  "clase": "dialogo",
+  "en": "I don’t know if I can win, but\\nI’m going to give it my all!\\p",
+  "es": "No sé si puedo ganar, ¡pero voy a dar todo lo que tengo!\\p"
+ },
+ {
+  "id": "0x86524F",
+  "clase": "dialogo",
+  "en": "You did great, Chuck!\\nNow, who wants to battle next?\\p",
+  "es": "¡Lo has hecho genial, Chuck! Y ahora, ¿quién quiere combatir?\\p"
+ },
+ {
+  "id": "0x865285",
+  "clase": "dialogo",
+  "en": "Let’s do this together, Chuck!\\p",
+  "es": "¡Hagámoslo juntos, Chuck!\\p"
+ },
+ {
+  "id": "0x8652A5",
+  "clase": "dialogo",
+  "en": "I think I got my balance back!\\nWhat’s happening?\\p",
+  "es": "¡Creo que he recuperado el equilibrio! ¿Qué está pasando?\\p"
+ },
+ {
+  "id": "0x8652D7",
+  "clase": "dialogo",
+  "en": "Wait is Chuckstack down?\\nI can barely keep up…\\p",
+  "es": "¡Espera! ¿Chuckstack ha caído? Apenas puedo seguir el ritmo…\\p"
+ },
+ {
+  "id": "0x865307",
+  "clase": "dialogo",
+  "en": "Oof…I’m still pretty dizzy…\\p",
+  "es": "Uf… Todavía tengo bastante mareo…\\p"
+ },
+ {
+  "id": "0x865324",
+  "clase": "dialogo",
+  "en": "The crowd is cheering loud for us,\\naren’t they, MARIO!\\p",
+  "es": "La multitud nos anima a gritos, ¿verdad, MARIO?\\p"
+ },
+ {
+  "id": "0x86535C",
+  "clase": "dialogo",
+  "en": "Chuckstack did great!\\nWe’re not done yet!\\p",
+  "es": "¡Chuckstack lo ha hecho genial! ¡Todavía no hemos acabado!\\p"
+ },
+ {
+  "id": "0x865387",
+  "clase": "dialogo",
+  "en": "It’s been a while since we’ve battled,\\nMARIO. I’m excited!\\p",
+  "es": "Hace tiempo que no combatimos, MARIO. ¡Qué ilusión!\\p"
+ },
+ {
+  "id": "0x8653C3",
+  "clase": "dialogo",
+  "en": "Maybe I was distracted by\\nthis RAINBOW ROAD.\\p",
+  "es": "Quizá me ha distraído esta SENDA ARCO IRIS.\\p"
+ },
+ {
+  "id": "0x8653F1",
+  "clase": "dialogo",
+  "en": "MARIO, that’s a cool\\nteam you got there!\\p",
+  "es": "¡MARIO, qué buen equipo tienes ahí!\\p"
+ },
+ {
+  "id": "0x86541B",
+  "clase": "dialogo",
+  "en": "Don’t let the RAINBOW\\ndistract you, BRO!\\p",
+  "es": "¡No dejes que el ARCO IRIS te distraiga, hermano!\\p"
+ },
+ {
+  "id": "0x865445",
+  "clase": "dialogo",
+  "en": "It seems I’m on my last legs!\\nVery well!\\p",
+  "es": "Parece que estoy al límite de mis fuerzas. ¡De acuerdo!\\p"
+ }
+]

@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x88808F",
+  "clase": "suelto",
+  "en": "PROTEIN{CLEAR_TO 63}{FONT 00}1,000",
+  "es": ""
+ },
+ {
+  "id": "0x8880C4",
+  "clase": "suelto",
+  "en": "CALCIUM{CLEAR_TO 63}{FONT 00}1,000",
+  "es": ""
+ },
+ {
+  "id": "0x888109",
+  "clase": "tabla",
+  "en": "RANKING HALL",
+  "es": ""
+ },
+ {
+  "id": "0x888116",
+  "clase": "tabla",
+  "en": "EXCHANGE SERVICE",
+  "es": ""
+ },
+ {
+  "id": "0x888127",
+  "clase": "tabla",
+  "en": "LILYCOVE CITY",
+  "es": ""
+ },
+ {
+  "id": "0x888135",
+  "clase": "tabla",
+  "en": "SLATEPORT CITY",
+  "es": ""
+ },
+ {
+  "id": "0x888144",
+  "clase": "tabla",
+  "en": "CAVE OF ORIGIN",
+  "es": ""
+ },
+ {
+  "id": "0x888153",
+  "clase": "tabla",
+  "en": "MT. PYRE",
+  "es": ""
+ },
+ {
+  "id": "0x88815C",
+  "clase": "tabla",
+  "en": "SKY PILLAR",
+  "es": ""
+ },
+ {
+  "id": "0x888167",
+  "clase": "tabla",
+  "en": "Don’t remember",
+  "es": ""
+ },
+ {
+  "id": "0x888176",
+  "clase": "tabla",
+  "en": "EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x88817B",
+  "clase": "suelto",
+  "en": "Exit from the BOX?",
+  "es": ""
+ },
+ {
+  "id": "0x88818E",
+  "clase": "suelto",
+  "en": "What do you want to do?",
+  "es": ""
+ },
+ {
+  "id": "0x8881A6",
+  "clase": "suelto",
+  "en": "Please pick a theme.",
+  "es": ""
+ },
+ {
+  "id": "0x8881BB",
+  "clase": "suelto",
+  "en": "Pick the wallpaper.",
+  "es": ""
+ },
+ {
+  "id": "0x8881DF",
+  "clase": "suelto",
+  "en": "Jump to which BOX?",
+  "es": ""
+ },
+ {
+  "id": "0x8881F2",
+  "clase": "suelto",
+  "en": "Deposit in which BOX?",
+  "es": ""
+ },
+ {
+  "id": "0x88821A",
+  "clase": "suelto",
+  "en": "The BOX is full.",
+  "es": ""
+ },
+ {
+  "id": "0x88822B",
+  "clase": "suelto",
+  "en": "Release this CAPTURE?",
+  "es": ""
+ },
+ {
+  "id": "0x888252",
+  "clase": "tabla",
+  "en": "Bye-bye, {DYN_00}!",
+  "es": ""
+ },
+ {
+  "id": "0x88825F",
+  "clase": "tabla",
+  "en": "Mark your CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x888272",
+  "clase": "tabla",
+  "en": "That’s your last CAPTURE!",
+  "es": ""
+ },
+ {
+  "id": "0x88828C",
+  "clase": "tabla",
+  "en": "Your party’s full!",
+  "es": ""
+ },
+ {
+  "id": "0x88829F",
+  "clase": "tabla",
+  "en": "You’re holding a CAPTURE!",
+  "es": ""
+ },
+ {
+  "id": "0x8882B9",
+  "clase": "tabla",
+  "en": "Which one will you take?",
+  "es": ""
+ },
+ {
+  "id": "0x8882D2",
+  "clase": "tabla",
+  "en": "You can’t release an EGG.",
+  "es": ""
+ },
+ {
+  "id": "0x8882EC",
+  "clase": "tabla",
+  "en": "Continue BOX operations?",
+  "es": ""
+ },
+ {
+  "id": "0x888313",
+  "clase": "suelto",
+  "en": "Was it worried about you?",
+  "es": ""
+ },
+ {
+  "id": "0x888337",
+  "clase": "suelto",
+  "en": "Please remove the MAIL.",
+  "es": ""
+ },
+ {
+  "id": "0x88834F",
+  "clase": "suelto",
+  "en": "GIVE to a CAPTURE?",
+  "es": ""
+ },
+ {
+  "id": "0x888362",
+  "clase": "suelto",
+  "en": "Placed item in the BAG.",
+  "es": ""
+ },
+ {
+  "id": "0x88837A",
+  "clase": "suelto",
+  "en": "The BAG is full.",
+  "es": ""
+ },
+ {
+  "id": "0x88838B",
+  "clase": "suelto",
+  "en": "Put this item in the BAG?",
+  "es": ""
+ },
+ {
+  "id": "0x8883B5",
+  "clase": "suelto",
+  "en": "Changed to {DYN_00}.",
+  "es": ""
+ },
+ {
+  "id": "0x8883C4",
+  "clase": "suelto",
+  "en": "MAIL can’t be stored!",
+  "es": ""
+ },
+ {
+  "id": "0x8883DA",
+  "clase": "suelto",
+  "en": "{PK}{MN} fainted in Nuzlocke!",
+  "es": ""
+ },
+ {
+  "id": "0x8883F2",
+  "clase": "suelto",
+  "en": "TOAD can’t use this feature.",
+  "es": ""
+ },
+ {
+  "id": "0x88840F",
+  "clase": "suelto",
+  "en": "Can’t place in active party!",
+  "es": ""
+ },
+ {
+  "id": "0x88842C",
+  "clase": "tabla",
+  "en": "CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x888433",
+  "clase": "tabla",
+  "en": "STORE",
+  "es": ""
+ },
+ {
+  "id": "0x888439",
+  "clase": "tabla",
+  "en": "WITHDRAW",
+  "es": ""
+ },
+ {
+  "id": "0x888442",
+  "clase": "tabla",
+  "en": "SHIFT",
+  "es": ""
+ },
+ {
+  "id": "0x888448",
+  "clase": "tabla",
+  "en": "MOVE",
+  "es": ""
+ },
+ {
+  "id": "0x88844D",
+  "clase": "tabla",
+  "en": "PLACE",
+  "es": ""
+ },
+ {
+  "id": "0x888453",
+  "clase": "tabla",
+  "en": "SUMMARY",
+  "es": ""
+ },
+ {
+  "id": "0x88845B",
+  "clase": "tabla",
+  "en": "RELEASE",
+  "es": ""
+ },
+ {
+  "id": "0x888463",
+  "clase": "tabla",
+  "en": "MARK",
+  "es": ""
+ },
+ {
+  "id": "0x888468",
+  "clase": "tabla",
+  "en": "NAME",
+  "es": ""
+ },
+ {
+  "id": "0x88846D",
+  "clase": "tabla",
+  "en": "JUMP",
+  "es": ""
+ },
+ {
+  "id": "0x888472",
+  "clase": "tabla",
+  "en": "WALLPAPER",
+  "es": ""
+ },
+ {
+  "id": "0x88847C",
+  "clase": "tabla",
+  "en": "TAKE",
+  "es": ""
+ },
+ {
+  "id": "0x888481",
+  "clase": "tabla",
+  "en": "GIVE",
+  "es": ""
+ },
+ {
+  "id": "0x888486",
+  "clase": "tabla",
+  "en": "SWITCH",
+  "es": ""
+ },
+ {
+  "id": "0x88848D",
+  "clase": "tabla",
+  "en": "POCKETS",
+  "es": ""
+ },
+ {
+  "id": "0x888495",
+  "clase": "tabla",
+  "en": "INFO",
+  "es": ""
+ },
+ {
+  "id": "0x88849A",
+  "clase": "tabla",
+  "en": "SCENERY 1",
+  "es": ""
+ },
+ {
+  "id": "0x8884A4",
+  "clase": "tabla",
+  "en": "SCENERY 2",
+  "es": ""
+ },
+ {
+  "id": "0x8884AE",
+  "clase": "tabla",
+  "en": "SCENERY 3",
+  "es": ""
+ },
+ {
+  "id": "0x8884B8",
+  "clase": "tabla",
+  "en": "ETCETERA",
+  "es": ""
+ },
+ {
+  "id": "0x8884C1",
+  "clase": "tabla",
+  "en": "FRIENDS",
+  "es": ""
+ },
+ {
+  "id": "0x8884C9",
+  "clase": "tabla",
+  "en": "PLAINS",
+  "es": ""
+ },
+ {
+  "id": "0x8884D0",
+  "clase": "tabla",
+  "en": "NEW DONK",
+  "es": ""
+ },
+ {
+  "id": "0x8884D9",
+  "clase": "tabla",
+  "en": "DESERT",
+  "es": ""
+ },
+ {
+  "id": "0x8884E0",
+  "clase": "tabla",
+  "en": "JUNGLE",
+  "es": ""
+ },
+ {
+  "id": "0x8884E7",
+  "clase": "tabla",
+  "en": "CAVE WATER",
+  "es": ""
+ },
+ {
+  "id": "0x8884F2",
+  "clase": "tabla",
+  "en": "BOWSER’s CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x888502",
+  "clase": "tabla",
+  "en": "SNOW",
+  "es": ""
+ },
+ {
+  "id": "0x888507",
+  "clase": "tabla",
+  "en": "CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x88850C",
+  "clase": "tabla",
+  "en": "BEACH",
+  "es": ""
+ },
+ {
+  "id": "0x888512",
+  "clase": "tabla",
+  "en": "SEA FLOOR",
+  "es": ""
+ },
+ {
+  "id": "0x88851C",
+  "clase": "tabla",
+  "en": "RIVER",
+  "es": ""
+ },
+ {
+  "id": "0x888522",
+  "clase": "tabla",
+  "en": "SKY",
+  "es": ""
+ },
+ {
+  "id": "0x888526",
+  "clase": "tabla",
+  "en": "POLKA DOT",
+  "es": ""
+ },
+ {
+  "id": "0x888530",
+  "clase": "tabla",
+  "en": "POKéCENTER",
+  "es": ""
+ },
+ {
+  "id": "0x88853B",
+  "clase": "tabla",
+  "en": "MACHINE",
+  "es": ""
+ },
+ {
+  "id": "0x888543",
+  "clase": "tabla",
+  "en": "SIMPLE",
+  "es": ""
+ },
+ {
+  "id": "0x888565",
+  "clase": "tabla",
+  "en": "WITHDRAW CAPTURE",
+  "es": ""
+ },
+ {
+  "id": "0x888576",
+  "clase": "tabla",
+  "en": "DEPOSIT CAPTURE",
+  "es": ""
+ },
+ {
+  "id": "0x888586",
+  "clase": "tabla",
+  "en": "MOVE CAPTURE",
+  "es": ""
+ },
+ {
+  "id": "0x888593",
+  "clase": "tabla",
+  "en": "MOVE ITEMS",
+  "es": ""
+ },
+ {
+  "id": "0x88859E",
+  "clase": "tabla",
+  "en": "SEE YA!",
+  "es": ""
+ },
+ {
+  "id": "0x8885A6",
+  "clase": "tabla",
+  "en": "Move CAPTURES stored in BOXES to\\nyour party.",
+  "es": ""
+ },
+ {
+  "id": "0x8885D3",
+  "clase": "tabla",
+  "en": "Store CAPTURES in your party in BOXES.",
+  "es": ""
+ },
+ {
+  "id": "0x8885FA",
+  "clase": "tabla",
+  "en": "Organize the CAPTURES in BOXES and\\nin your party.",
+  "es": ""
+ },
+ {
+  "id": "0x88862C",
+  "clase": "tabla",
+  "en": "Move items held by any CAPTURES\\nin a BOX or your party.",
+  "es": ""
+ },
+ {
+  "id": "0x888664",
+  "clase": "tabla",
+  "en": "Return to the previous menu.",
+  "es": ""
+ },
+ {
+  "id": "0x888681",
+  "clase": "suelto",
+  "en": "There is just one CAPTURE with you.",
+  "es": ""
+ },
+ {
+  "id": "0x8886A5",
+  "clase": "suelto",
+  "en": "Your party is full!",
+  "es": ""
+ },
+ {
+  "id": "0x8886B9",
+  "clase": "suelto",
+  "en": "BOX",
+  "es": ""
+ },
+ {
+  "id": "0x8886BD",
+  "clase": "suelto",
+  "en": "CPT BOX",
+  "es": ""
+ },
+ {
+  "id": "0x8886C5",
+  "clase": "tabla",
+  "en": "Check the map of the HOENN region.",
+  "es": ""
+ },
+ {
+  "id": "0x8886E8",
+  "clase": "tabla",
+  "en": "Check CAPTURES in detail.",
+  "es": ""
+ },
+ {
+  "id": "0x888702",
+  "clase": "tabla",
+  "en": "Call a registered TRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x88871D",
+  "clase": "tabla",
+  "en": "Check obtained RIBBONS.",
+  "es": ""
+ },
+ {
+  "id": "0x888735",
+  "clase": "tabla",
+  "en": "Put away the POKéNAV.",
+  "es": ""
+ },
+ {
+  "id": "0x88874B",
+  "clase": "suelto",
+  "en": "There are no RIBBON winners.",
+  "es": ""
+ },
+ {
+  "id": "0x888784",
+  "clase": "tabla",
+  "en": "Check party CAPTURE in detail.",
+  "es": ""
+ },
+ {
+  "id": "0x8887A3",
+  "clase": "tabla",
+  "en": "Check all CAPTURES in detail.",
+  "es": ""
+ },
+ {
+  "id": "0x8887C1",
+  "clase": "tabla",
+  "en": "Return to the POKéNAV menu.",
+  "es": ""
+ },
+ {
+  "id": "0x8887DD",
+  "clase": "tabla",
+  "en": "Find cool POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x8887F0",
+  "clase": "tabla",
+  "en": "Find beautiful POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x888808",
+  "clase": "tabla",
+  "en": "Find cute POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x88881B",
+  "clase": "tabla",
+  "en": "Find smart POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x88882F",
+  "clase": "tabla",
+  "en": "Find tough POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x888843",
+  "clase": "tabla",
+  "en": "Return to the CONDITION menu.",
+  "es": ""
+ },
+ {
+  "id": "0x888861",
+  "clase": "suelto",
+  "en": "No. registered",
+  "es": ""
+ },
+ {
+  "id": "0x888870",
+  "clase": "suelto",
+  "en": "No. of battles",
+  "es": ""
+ },
+ {
+  "id": "0x888890",
+  "clase": "suelto",
+  "en": "Can’t call opponent here.",
+  "es": ""
+ },
+ {
+  "id": "0x8888AA",
+  "clase": "suelto",
+  "en": "STRATEGY",
+  "es": ""
+ },
+ {
+  "id": "0x8888B3",
+  "clase": "suelto",
+  "en": "TRAINER’S POKéMON",
+  "es": ""
+ },
+ {
+  "id": "0x8888C5",
+  "clase": "suelto",
+  "en": "SELF-INTRODUCTION",
+  "es": ""
+ },
+ {
+  "id": "0x8888DB",
+  "clase": "tabla",
+  "en": "{KEY_00}ZOOM {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x8888DD",
+  "clase": "suelto",
+  "en": "ZOOM {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x8888EB",
+  "clase": "tabla",
+  "en": "{KEY_00}FULL {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x8888FB",
+  "clase": "tabla",
+  "en": "{KEY_00}CONDITION {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x888910",
+  "clase": "tabla",
+  "en": "{KEY_00}MARKINGS {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x888924",
+  "clase": "tabla",
+  "en": "{KEY_00}SELECT MARK {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x88893B",
+  "clase": "tabla",
+  "en": "{KEY_00}MENU {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x88894B",
+  "clase": "tabla",
+  "en": "{KEY_00}OK {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x888959",
+  "clase": "tabla",
+  "en": "{KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x888962",
+  "clase": "tabla",
+  "en": "{KEY_00}RIBBONS {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x888975",
+  "clase": "tabla",
+  "en": "{KEY_00}CHECK {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x888986",
+  "clase": "tabla",
+  "en": "{KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x88898F",
+  "clase": "suelto",
+  "en": "NATURE/",
+  "es": ""
+ },
+ {
+  "id": "0x888997",
+  "clase": "suelto",
+  "en": "That TRAINER is close by.\\nTalk to the TRAINER in person!",
+  "es": ""
+ },
+ {
+  "id": "0x8889D0",
+  "clase": "suelto",
+  "en": "IN PARTY",
+  "es": ""
+ },
+ {
+  "id": "0x8889D9",
+  "clase": "suelto",
+  "en": "No. ",
+  "es": ""
+ },
+ {
+  "id": "0x888A11",
+  "clase": "suelto",
+  "en": "UNKNOWN",
+  "es": ""
+ },
+ {
+  "id": "0x888A19",
+  "clase": "suelto",
+  "en": "CALL",
+  "es": ""
+ },
+ {
+  "id": "0x888A1E",
+  "clase": "suelto",
+  "en": "CHECK",
+  "es": ""
+ },
+ {
+  "id": "0x888A24",
+  "clase": "suelto",
+  "en": "CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x888A2B",
+  "clase": "suelto",
+  "en": "No. {DYN_00}",
+  "es": ""
+ },
+ {
+  "id": "0x888A32",
+  "clase": "suelto",
+  "en": "RIBBONS {DYN_00}",
+  "es": ""
+ },
+ {
+  "id": "0x888A6E",
+  "clase": "suelto",
+  "en": "Combine four words or phrases",
+  "es": ""
+ },
+ {
+  "id": "0x888A8C",
+  "clase": "suelto",
+  "en": "and make your profile.",
+  "es": ""
+ },
+ {
+  "id": "0x888AA3",
+  "clase": "suelto",
+  "en": "Combine six words or phrases",
+  "es": ""
+ },
+ {
+  "id": "0x888AC0",
+  "clase": "suelto",
+  "en": "and make a message.",
+  "es": ""
+ },
+ {
+  "id": "0x888AD4",
+  "clase": "suelto",
+  "en": "Find words that describe your",
+  "es": ""
+ },
+ {
+  "id": "0x888AF2",
+  "clase": "suelto",
+  "en": "feelings right now.",
+  "es": ""
+ },
+ {
+  "id": "0x888B19",
+  "clase": "suelto",
+  "en": "Combine nine words or phrases",
+  "es": ""
+ },
+ {
+  "id": "0x888B37",
+  "clase": "suelto",
+  "en": "and make a message.",
+  "es": ""
+ },
+ {
+  "id": "0x888B4B",
+  "clase": "suelto",
+  "en": "Change just one word or phrase",
+  "es": ""
+ },
+ {
+  "id": "0x888B6A",
+  "clase": "suelto",
+  "en": "and improve the BARD’s song.",
+  "es": ""
+ },
+ {
+  "id": "0x888B87",
+  "clase": "suelto",
+  "en": "Your profile",
+  "es": ""
+ },
+ {
+  "id": "0x888B94",
+  "clase": "suelto",
+  "en": "Your feeling at the battle’s start",
+  "es": ""
+ },
+ {
+  "id": "0x888BB7",
+  "clase": "suelto",
+  "en": "What you say if you win a battle",
+  "es": ""
+ },
+ {
+  "id": "0x888BD8",
+  "clase": "suelto",
+  "en": "What you say if you lose a battle",
+  "es": ""
+ },
+ {
+  "id": "0x888BFA",
+  "clase": "suelto",
+  "en": "The answer",
+  "es": ""
+ },
+ {
+  "id": "0x888C05",
+  "clase": "suelto",
+  "en": "The MAIL message",
+  "es": ""
+ },
+ {
+  "id": "0x888C2A",
+  "clase": "suelto",
+  "en": "The new song",
+  "es": ""
+ },
+ {
+  "id": "0x888C37",
+  "clase": "suelto",
+  "en": "Combine two words or phrases",
+  "es": ""
+ },
+ {
+  "id": "0x888C54",
+  "clase": "suelto",
+  "en": "and make a trendy saying.",
+  "es": ""
+ },
+ {
+  "id": "0x888C6E",
+  "clase": "suelto",
+  "en": "The trendy saying",
+  "es": ""
+ },
+ {
+  "id": "0x888C80",
+  "clase": "suelto",
+  "en": "is as shown. Okay?",
+  "es": ""
+ },
+ {
+  "id": "0x888C93",
+  "clase": "suelto",
+  "en": "Combine two words or phrases",
+  "es": ""
+ },
+ {
+  "id": "0x888CB0",
+  "clase": "suelto",
+  "en": "to teach her a good saying.",
+  "es": ""
+ },
+ {
+  "id": "0x888CCC",
+  "clase": "suelto",
+  "en": "Find words which fit",
+  "es": ""
+ },
+ {
+  "id": "0x888CE1",
+  "clase": "suelto",
+  "en": "the TRAINER’s image.",
+  "es": ""
+ },
+ {
+  "id": "0x888CF6",
+  "clase": "suelto",
+  "en": "The image:",
+  "es": ""
+ },
+ {
+  "id": "0x888D01",
+  "clase": "suelto",
+  "en": "Out of the listed choices,",
+  "es": ""
+ },
+ {
+  "id": "0x888D1C",
+  "clase": "suelto",
+  "en": "select the answer to the quiz!",
+  "es": ""
+ },
+ {
+  "id": "0x888D3B",
+  "clase": "suelto",
+  "en": "and create a quiz!",
+  "es": ""
+ },
+ {
+  "id": "0x888D4E",
+  "clase": "suelto",
+  "en": "Pick a word or phrase and",
+  "es": ""
+ },
+ {
+  "id": "0x888D68",
+  "clase": "suelto",
+  "en": "set the quiz answer.",
+  "es": ""
+ },
+ {
+  "id": "0x888D7D",
+  "clase": "suelto",
+  "en": "The answer:",
+  "es": ""
+ },
+ {
+  "id": "0x888D93",
+  "clase": "suelto",
+  "en": "Apprentice’s phrase:",
+  "es": ""
+ },
+ {
+  "id": "0x888DA8",
+  "clase": "suelto",
+  "en": "Quit editing?",
+  "es": ""
+ },
+ {
+  "id": "0x888DB6",
+  "clase": "suelto",
+  "en": "Stop giving the POKéMON MAIL?",
+  "es": ""
+ },
+ {
+  "id": "0x888DD4",
+  "clase": "suelto",
+  "en": "and fill out the questionnaire.",
+  "es": ""
+ },
+ {
+  "id": "0x888DF4",
+  "clase": "suelto",
+  "en": "Let’s reply to the interview!",
+  "es": ""
+ },
+ {
+  "id": "0x888E12",
+  "clase": "suelto",
+  "en": "All the text being edited will",
+  "es": ""
+ },
+ {
+  "id": "0x888E31",
+  "clase": "suelto",
+  "en": "be deleted. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x888ECB",
+  "clase": "suelto",
+  "en": "Only one phrase may be changed.",
+  "es": ""
+ },
+ {
+  "id": "0x888EEB",
+  "clase": "suelto",
+  "en": "The original song will be used.",
+  "es": ""
+ },
+ {
+  "id": "0x888F22",
+  "clase": "suelto",
+  "en": "Combine two words or phrases.",
+  "es": ""
+ },
+ {
+  "id": "0x888FAC",
+  "clase": "suelto",
+  "en": "PROFILE",
+  "es": ""
+ },
+ {
+  "id": "0x888FB4",
+  "clase": "suelto",
+  "en": "At the battle’s start:",
+  "es": ""
+ },
+ {
+  "id": "0x888FCB",
+  "clase": "suelto",
+  "en": "Upon winning a battle:",
+  "es": ""
+ },
+ {
+  "id": "0x888FE2",
+  "clase": "suelto",
+  "en": "Upon losing a battle:",
+  "es": ""
+ },
+ {
+  "id": "0x888FF8",
+  "clase": "suelto",
+  "en": "The BARD’s Song",
+  "es": ""
+ },
+ {
+  "id": "0x889008",
+  "clase": "suelto",
+  "en": "What’s hip and happening?",
+  "es": ""
+ },
+ {
+  "id": "0x889022",
+  "clase": "suelto",
+  "en": "Interview",
+  "es": ""
+ },
+ {
+  "id": "0x88902C",
+  "clase": "suelto",
+  "en": "Good saying",
+  "es": ""
+ },
+ {
+  "id": "0x889038",
+  "clase": "suelto",
+  "en": "Fan’s question",
+  "es": ""
+ },
+ {
+  "id": "0x889052",
+  "clase": "suelto",
+  "en": "Apprentice’s phrase",
+  "es": ""
+ },
+ {
+  "id": "0x889066",
+  "clase": "suelto",
+  "en": "QUESTIONNAIRE",
+  "es": ""
+ },
+ {
+  "id": "0x889074",
+  "clase": "suelto",
+  "en": "You cannot quit here.",
+  "es": ""
+ },
+ {
+  "id": "0x88908A",
+  "clase": "suelto",
+  "en": "This section must be completed.",
+  "es": ""
+ },
+ {
+  "id": "0x8890B4",
+  "clase": "suelto",
+  "en": "Lady",
+  "es": ""
+ },
+ {
+  "id": "0x8890B9",
+  "clase": "suelto",
+  "en": "After you have read the quiz",
+  "es": ""
+ },
+ {
+  "id": "0x8890D6",
+  "clase": "suelto",
+  "en": "question, press the A Button.",
+  "es": ""
+ },
+ {
+  "id": "0x8890F4",
+  "clase": "suelto",
+  "en": "The quiz answer is?",
+  "es": ""
+ },
+ {
+  "id": "0x889108",
+  "clase": "suelto",
+  "en": "Would you like to quit this quiz",
+  "es": ""
+ },
+ {
+  "id": "0x889129",
+  "clase": "suelto",
+  "en": "challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x889134",
+  "clase": "suelto",
+  "en": "Is this quiz OK?",
+  "es": ""
+ },
+ {
+  "id": "0x889145",
+  "clase": "suelto",
+  "en": "Create a quiz!",
+  "es": ""
+ },
+ {
+  "id": "0x889154",
+  "clase": "suelto",
+  "en": "Select the answer!",
+  "es": ""
+ },
+ {
+  "id": "0x889167",
+  "clase": "suelto",
+  "en": "The lyrics can’t be deleted.",
+  "es": ""
+ },
+ {
+  "id": "0x889184",
+  "clase": "suelto",
+  "en": "DOWNTOWN",
+  "es": ""
+ },
+ {
+  "id": "0x88918D",
+  "clase": "suelto",
+  "en": "SUBURBS",
+  "es": ""
+ },
+ {
+  "id": "0x8891A4",
+  "clase": "suelto",
+  "en": "Coolness ",
+  "es": ""
+ },
+ {
+  "id": "0x8891AE",
+  "clase": "suelto",
+  "en": "Beauty ",
+  "es": ""
+ },
+ {
+  "id": "0x8891B6",
+  "clase": "suelto",
+  "en": "Cuteness ",
+  "es": ""
+ },
+ {
+  "id": "0x8891C0",
+  "clase": "suelto",
+  "en": "Smartness ",
+  "es": ""
+ },
+ {
+  "id": "0x8891CB",
+  "clase": "suelto",
+  "en": "Toughness ",
+  "es": ""
+ },
+ {
+  "id": "0x8891D6",
+  "clase": "suelto",
+  "en": "was enhanced!",
+  "es": ""
+ },
+ {
+  "id": "0x8891E4",
+  "clase": "suelto",
+  "en": "Nothing changed!",
+  "es": ""
+ },
+ {
+  "id": "0x8891F5",
+  "clase": "suelto",
+  "en": "It won’t eat anymore…",
+  "es": ""
+ },
+ {
+  "id": "0x88920B",
+  "clase": "suelto",
+  "en": "Save failed. Checking the backup\\nmemory… Please wait.\\n{COLOR 04}“Time required: about 1 minute”",
+  "es": ""
+ },
+ {
+  "id": "0x889264",
+  "clase": "suelto",
+  "en": "The backup memory is damaged, or\\nthe internal battery has run dry.\\nYou can still play, but not save.",
+  "es": ""
+ },
+ {
+  "id": "0x8892C9",
+  "clase": "suelto",
+  "en": "{COLOR 04}“Game play cannot be continued.\\nReturning to the title screen…”",
+  "es": ""
+ },
+ {
+  "id": "0x88930C",
+  "clase": "suelto",
+  "en": "Check completed.\\nAttempting to save again.\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x889344",
+  "clase": "suelto",
+  "en": "Save completed.\\n{COLOR 04}“Game play cannot be continued.\\nReturning to the title screen.”",
+  "es": ""
+ },
+ {
+  "id": "0x889397",
+  "clase": "suelto",
+  "en": "Save completed.\\n{COLOR 04}“Please press the A Button.”",
+  "es": ""
+ },
+ {
+  "id": "0x8893C7",
+  "clase": "suelto",
+  "en": "FERRY",
+  "es": ""
+ },
+ {
+  "id": "0x8893CD",
+  "clase": "suelto",
+  "en": "SECRET BASE",
+  "es": ""
+ },
+ {
+  "id": "0x8893D9",
+  "clase": "suelto",
+  "en": "HIDEOUT",
+  "es": ""
+ },
+ {
+  "id": "0x8893E1",
+  "clase": "suelto",
+  "en": "Reset RTC?\\nA: Confirm, B: Cancel",
+  "es": ""
+ },
+ {
+  "id": "0x889402",
+  "clase": "suelto",
+  "en": "Present time in game",
+  "es": ""
+ },
+ {
+  "id": "0x889417",
+  "clase": "suelto",
+  "en": "Previous time in game",
+  "es": ""
+ },
+ {
+  "id": "0x88942D",
+  "clase": "suelto",
+  "en": "Please reset the time.",
+  "es": ""
+ },
+ {
+  "id": "0x889444",
+  "clase": "suelto",
+  "en": "The clock has been reset.\\nData will be saved. Please wait.",
+  "es": ""
+ },
+ {
+  "id": "0x88947F",
+  "clase": "suelto",
+  "en": "Save completed.",
+  "es": ""
+ },
+ {
+  "id": "0x88948F",
+  "clase": "suelto",
+  "en": "Save failed…",
+  "es": ""
+ },
+ {
+  "id": "0x88949C",
+  "clase": "suelto",
+  "en": "There is no save file, so the time\\ncan’t be set.",
+  "es": ""
+ },
+ {
+  "id": "0x8894CD",
+  "clase": "suelto",
+  "en": "The in-game clock adjustment system\\nis now useable.",
+  "es": ""
+ },
+ {
+  "id": "0x889501",
+  "clase": "suelto",
+  "en": "SLOTS",
+  "es": ""
+ },
+ {
+  "id": "0x889507",
+  "clase": "suelto",
+  "en": "ROULETTE",
+  "es": ""
+ },
+ {
+  "id": "0x889510",
+  "clase": "suelto",
+  "en": "Good",
+  "es": ""
+ },
+ {
+  "id": "0x889515",
+  "clase": "suelto",
+  "en": "Very good",
+  "es": ""
+ },
+ {
+  "id": "0x88951F",
+  "clase": "suelto",
+  "en": "Excellent",
+  "es": ""
+ },
+ {
+  "id": "0x889529",
+  "clase": "suelto",
+  "en": "So-so",
+  "es": ""
+ },
+ {
+  "id": "0x88952F",
+  "clase": "suelto",
+  "en": "Bad",
+  "es": ""
+ },
+ {
+  "id": "0x889533",
+  "clase": "suelto",
+  "en": "The worst",
+  "es": ""
+ },
+ {
+  "id": "0x88953D",
+  "clase": "suelto",
+  "en": "spicy",
+  "es": ""
+ },
+ {
+  "id": "0x889543",
+  "clase": "suelto",
+  "en": "dry",
+  "es": ""
+ },
+ {
+  "id": "0x889547",
+  "clase": "suelto",
+  "en": "sweet",
+  "es": ""
+ },
+ {
+  "id": "0x88954D",
+  "clase": "suelto",
+  "en": "bitter",
+  "es": ""
+ },
+ {
+  "id": "0x889554",
+  "clase": "suelto",
+  "en": "sour",
+  "es": ""
+ },
+ {
+  "id": "0x889559",
+  "clase": "suelto",
+  "en": "SINGLE",
+  "es": ""
+ },
+ {
+  "id": "0x889560",
+  "clase": "suelto",
+  "en": "DOUBLE",
+  "es": ""
+ },
+ {
+  "id": "0x889567",
+  "clase": "suelto",
+  "en": "jackpot",
+  "es": ""
+ },
+ {
+  "id": "0x88956F",
+  "clase": "suelto",
+  "en": "first",
+  "es": ""
+ },
+ {
+  "id": "0x889575",
+  "clase": "suelto",
+  "en": "second",
+  "es": ""
+ },
+ {
+  "id": "0x88957C",
+  "clase": "suelto",
+  "en": "third",
+  "es": ""
+ },
+ {
+  "id": "0x889582",
+  "clase": "tabla",
+  "en": "0 pts",
+  "es": ""
+ },
+ {
+  "id": "0x889588",
+  "clase": "tabla",
+  "en": "10 pts",
+  "es": ""
+ },
+ {
+  "id": "0x88958F",
+  "clase": "tabla",
+  "en": "20 pts",
+  "es": ""
+ },
+ {
+  "id": "0x889596",
+  "clase": "tabla",
+  "en": "30 pts",
+  "es": ""
+ },
+ {
+  "id": "0x88959D",
+  "clase": "tabla",
+  "en": "40 pts",
+  "es": ""
+ },
+ {
+  "id": "0x8895A4",
+  "clase": "tabla",
+  "en": "50 pts",
+  "es": ""
+ },
+ {
+  "id": "0x8895AB",
+  "clase": "tabla",
+  "en": "60 pts",
+  "es": ""
+ },
+ {
+  "id": "0x8895B2",
+  "clase": "tabla",
+  "en": "70 pts",
+  "es": ""
+ },
+ {
+  "id": "0x8895B9",
+  "clase": "tabla",
+  "en": "80 pts",
+  "es": ""
+ },
+ {
+  "id": "0x8895C0",
+  "clase": "tabla",
+  "en": "90 pts",
+  "es": ""
+ },
+ {
+  "id": "0x8895D1",
+  "clase": "tabla",
+  "en": "KISS POSTER{CLEAR_TO 5E}16BP",
+  "es": ""
+ },
+ {
+  "id": "0x8895E4",
+  "clase": "tabla",
+  "en": "KISS CUSHION{CLEAR_TO 5E}32BP",
+  "es": ""
+ },
+ {
+  "id": "0x8895F8",
+  "clase": "tabla",
+  "en": "SMOOCHUM DOLL{CLEAR_TO 5E}32BP",
+  "es": ""
+ },
+ {
+  "id": "0x88960D",
+  "clase": "tabla",
+  "en": "TOGEPI DOLL{CLEAR_TO 5E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889620",
+  "clase": "tabla",
+  "en": "MEOWTH DOLL{CLEAR_TO 5E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889633",
+  "clase": "tabla",
+  "en": "CLEFAIRY DOLL{CLEAR_TO 5E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889648",
+  "clase": "tabla",
+  "en": "DITTO DOLL{CLEAR_TO 5E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x88965A",
+  "clase": "tabla",
+  "en": "CYNDAQUIL DOLL{CLEAR_TO 5E}80BP",
+  "es": ""
+ },
+ {
+  "id": "0x889670",
+  "clase": "tabla",
+  "en": "CHIKORITA DOLL{CLEAR_TO 5E}80BP",
+  "es": ""
+ },
+ {
+  "id": "0x889686",
+  "clase": "tabla",
+  "en": "TOTODILE DOLL{CLEAR_TO 5E}80BP",
+  "es": ""
+ },
+ {
+  "id": "0x88969B",
+  "clase": "suelto",
+  "en": "LAPRAS DOLL{CLEAR_TO 58}128BP",
+  "es": ""
+ },
+ {
+  "id": "0x8896AF",
+  "clase": "suelto",
+  "en": "SNORLAX DOLL{CLEAR_TO 58}128BP",
+  "es": ""
+ },
+ {
+  "id": "0x8896C4",
+  "clase": "suelto",
+  "en": "VENUSAUR DOLL{CLEAR_TO 58}256BP",
+  "es": ""
+ },
+ {
+  "id": "0x8896DA",
+  "clase": "suelto",
+  "en": "CHARIZARD DOLL{CLEAR_TO 58}256BP",
+  "es": ""
+ },
+ {
+  "id": "0x8896F1",
+  "clase": "suelto",
+  "en": "BLASTOISE DOLL{CLEAR_TO 58}256BP",
+  "es": ""
+ },
+ {
+  "id": "0x889708",
+  "clase": "suelto",
+  "en": "PROTEIN{CLEAR_TO 64}1BP",
+  "es": ""
+ },
+ {
+  "id": "0x889716",
+  "clase": "suelto",
+  "en": "CALCIUM{CLEAR_TO 64}1BP",
+  "es": ""
+ },
+ {
+  "id": "0x889724",
+  "clase": "suelto",
+  "en": "IRON{CLEAR_TO 64}1BP",
+  "es": ""
+ },
+ {
+  "id": "0x88972F",
+  "clase": "suelto",
+  "en": "ZINC{CLEAR_TO 64}1BP",
+  "es": ""
+ },
+ {
+  "id": "0x88973A",
+  "clase": "suelto",
+  "en": "CARBOS{CLEAR_TO 64}1BP",
+  "es": ""
+ },
+ {
+  "id": "0x889747",
+  "clase": "suelto",
+  "en": "HP UP{CLEAR_TO 64}1BP",
+  "es": ""
+ },
+ {
+  "id": "0x889753",
+  "clase": "tabla",
+  "en": "LEFTOVERS{CLEAR_TO 5E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889764",
+  "clase": "tabla",
+  "en": "WHITE HERB{CLEAR_TO 5E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889776",
+  "clase": "tabla",
+  "en": "QUICK CLAW{CLEAR_TO 5E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889788",
+  "clase": "tabla",
+  "en": "MENTAL HERB{CLEAR_TO 5E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x88979B",
+  "clase": "tabla",
+  "en": "BRIGHTPOWDER{CLEAR_TO 5E}64BP",
+  "es": ""
+ },
+ {
+  "id": "0x8897AF",
+  "clase": "tabla",
+  "en": "CHOICE BAND{CLEAR_TO 5E}64BP",
+  "es": ""
+ },
+ {
+  "id": "0x8897C2",
+  "clase": "tabla",
+  "en": "KING’S ROCK{CLEAR_TO 5E}64BP",
+  "es": ""
+ },
+ {
+  "id": "0x8897D5",
+  "clase": "tabla",
+  "en": "FOCUS BAND{CLEAR_TO 5E}64BP",
+  "es": ""
+ },
+ {
+  "id": "0x8897E7",
+  "clase": "tabla",
+  "en": "SCOPE LENS{CLEAR_TO 5E}64BP",
+  "es": ""
+ },
+ {
+  "id": "0x8897F9",
+  "clase": "tabla",
+  "en": "SOFTBOILED{CLEAR_TO 4E}16BP",
+  "es": ""
+ },
+ {
+  "id": "0x88980B",
+  "clase": "tabla",
+  "en": "SEISMIC TOSS{CLEAR_TO 4E}24BP",
+  "es": ""
+ },
+ {
+  "id": "0x88981F",
+  "clase": "tabla",
+  "en": "DREAM EATER{CLEAR_TO 4E}24BP",
+  "es": ""
+ },
+ {
+  "id": "0x889832",
+  "clase": "tabla",
+  "en": "MEGA PUNCH{CLEAR_TO 4E}24BP",
+  "es": ""
+ },
+ {
+  "id": "0x889844",
+  "clase": "tabla",
+  "en": "MEGA KICK{CLEAR_TO 4E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889855",
+  "clase": "tabla",
+  "en": "BODY SLAM{CLEAR_TO 4E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889866",
+  "clase": "tabla",
+  "en": "ROCK SLIDE{CLEAR_TO 4E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889878",
+  "clase": "tabla",
+  "en": "COUNTER{CLEAR_TO 4E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x889887",
+  "clase": "tabla",
+  "en": "THUNDER WAVE{CLEAR_TO 4E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x88989B",
+  "clase": "tabla",
+  "en": "SWORDS DANCE{CLEAR_TO 4E}48BP",
+  "es": ""
+ },
+ {
+  "id": "0x8898AF",
+  "clase": "tabla",
+  "en": "DEFENSE CURL{CLEAR_TO 4E}16BP",
+  "es": ""
+ },
+ {
+  "id": "0x8898C3",
+  "clase": "tabla",
+  "en": "SNORE{CLEAR_TO 4E}24BP",
+  "es": ""
+ },
+ {
+  "id": "0x8898D0",
+  "clase": "tabla",
+  "en": "MUD-SLAP{CLEAR_TO 4E}24BP",
+  "es": ""
+ },
+ {
+  "id": "0x8898E0",
+  "clase": "tabla",
+  "en": "SWIFT{CLEAR_TO 4E}24BP",
+  "es": ""
+ },
+ {
+  "id": "0x8898ED",
+  "clase": "tabla",
+  "en": "ICY WIND{CLEAR_TO 4E}24BP",
+  "es": ""
+ }
+]

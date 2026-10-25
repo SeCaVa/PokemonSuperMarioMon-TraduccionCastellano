@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x88B48D",
+  "clase": "tabla",
+  "en": "BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88B494",
+  "clase": "tabla",
+  "en": "GREETINGS",
+  "es": ""
+ },
+ {
+  "id": "0x88B49E",
+  "clase": "tabla",
+  "en": "PEOPLE",
+  "es": ""
+ },
+ {
+  "id": "0x88B4A5",
+  "clase": "tabla",
+  "en": "VOICES",
+  "es": ""
+ },
+ {
+  "id": "0x88B4AC",
+  "clase": "tabla",
+  "en": "SPEECH",
+  "es": ""
+ },
+ {
+  "id": "0x88B4B3",
+  "clase": "tabla",
+  "en": "ENDINGS",
+  "es": ""
+ },
+ {
+  "id": "0x88B4BB",
+  "clase": "tabla",
+  "en": "FEELINGS",
+  "es": ""
+ },
+ {
+  "id": "0x88B4C4",
+  "clase": "tabla",
+  "en": "CONDITIONS",
+  "es": ""
+ },
+ {
+  "id": "0x88B4CF",
+  "clase": "tabla",
+  "en": "ACTIONS",
+  "es": ""
+ },
+ {
+  "id": "0x88B4D7",
+  "clase": "tabla",
+  "en": "LIFESTYLE",
+  "es": ""
+ },
+ {
+  "id": "0x88B4E1",
+  "clase": "tabla",
+  "en": "HOBBIES",
+  "es": ""
+ },
+ {
+  "id": "0x88B4E9",
+  "clase": "tabla",
+  "en": "TIME",
+  "es": ""
+ },
+ {
+  "id": "0x88B4EE",
+  "clase": "tabla",
+  "en": "MISC.",
+  "es": ""
+ },
+ {
+  "id": "0x88B4F4",
+  "clase": "tabla",
+  "en": "ADJECTIVES",
+  "es": ""
+ },
+ {
+  "id": "0x88B4FF",
+  "clase": "tabla",
+  "en": "EVENTS",
+  "es": ""
+ },
+ {
+  "id": "0x88B506",
+  "clase": "tabla",
+  "en": "MOVE 1",
+  "es": ""
+ },
+ {
+  "id": "0x88B50D",
+  "clase": "tabla",
+  "en": "MOVE 2",
+  "es": ""
+ },
+ {
+  "id": "0x88B514",
+  "clase": "tabla",
+  "en": "TRENDY SAYING",
+  "es": ""
+ },
+ {
+  "id": "0x88B522",
+  "clase": "tabla",
+  "en": "POKéMON2",
+  "es": ""
+ },
+ {
+  "id": "0x88B52F",
+  "clase": "suelto",
+  "en": "MAX. HP",
+  "es": ""
+ },
+ {
+  "id": "0x88B537",
+  "clase": "tabla",
+  "en": "ATTACK",
+  "es": ""
+ },
+ {
+  "id": "0x88B53E",
+  "clase": "tabla",
+  "en": "DEFENSE",
+  "es": ""
+ },
+ {
+  "id": "0x88B546",
+  "clase": "tabla",
+  "en": "SPEED",
+  "es": ""
+ },
+ {
+  "id": "0x88B54C",
+  "clase": "tabla",
+  "en": "SP. ATK",
+  "es": ""
+ },
+ {
+  "id": "0x88B554",
+  "clase": "tabla",
+  "en": "SP. DEF",
+  "es": ""
+ },
+ {
+  "id": "0x88B561",
+  "clase": "suelto",
+  "en": "From ",
+  "es": ""
+ },
+ {
+  "id": "0x88B567",
+  "clase": "suelto",
+  "en": "Mixing records…",
+  "es": ""
+ },
+ {
+  "id": "0x88B577",
+  "clase": "suelto",
+  "en": "Record mixing completed.\\nThank you for waiting.",
+  "es": ""
+ },
+ {
+  "id": "0x88B5A7",
+  "clase": "suelto",
+  "en": "YOUR NAME?",
+  "es": ""
+ },
+ {
+  "id": "0x88B5B2",
+  "clase": "suelto",
+  "en": "BOX NAME?",
+  "es": ""
+ },
+ {
+  "id": "0x88B5BC",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s nickname?",
+  "es": ""
+ },
+ {
+  "id": "0x88B5CB",
+  "clase": "suelto",
+  "en": "Tell him the words.",
+  "es": ""
+ },
+ {
+  "id": "0x88B5DF",
+  "clase": "suelto",
+  "en": "{KEY_0C}MOVE  {KEY_00}OK  {KEY_01}BACK",
+  "es": ""
+ },
+ {
+  "id": "0x88B5F4",
+  "clase": "suelto",
+  "en": "A call can’t be made from here.",
+  "es": ""
+ },
+ {
+  "id": "0x88B614",
+  "clase": "tabla",
+  "en": "HANDSOME",
+  "es": ""
+ },
+ {
+  "id": "0x88B61D",
+  "clase": "tabla",
+  "en": "VINNY",
+  "es": ""
+ },
+ {
+  "id": "0x88B623",
+  "clase": "tabla",
+  "en": "MOREME",
+  "es": ""
+ },
+ {
+  "id": "0x88B62A",
+  "clase": "tabla",
+  "en": "IRONHARD",
+  "es": ""
+ },
+ {
+  "id": "0x88B633",
+  "clase": "tabla",
+  "en": "MUSCLE",
+  "es": ""
+ },
+ {
+  "id": "0x88B63A",
+  "clase": "tabla",
+  "en": "coolness",
+  "es": ""
+ },
+ {
+  "id": "0x88B643",
+  "clase": "tabla",
+  "en": "beauty",
+  "es": ""
+ },
+ {
+  "id": "0x88B64A",
+  "clase": "tabla",
+  "en": "cuteness",
+  "es": ""
+ },
+ {
+  "id": "0x88B653",
+  "clase": "tabla",
+  "en": "smartness",
+  "es": ""
+ },
+ {
+  "id": "0x88B65D",
+  "clase": "tabla",
+  "en": "toughness",
+  "es": ""
+ },
+ {
+  "id": "0x88B667",
+  "clase": "suelto",
+  "en": "Lady",
+  "es": ""
+ },
+ {
+  "id": "0x88B66C",
+  "clase": "suelto",
+  "en": "slippery",
+  "es": ""
+ },
+ {
+  "id": "0x88B675",
+  "clase": "suelto",
+  "en": "roundish",
+  "es": ""
+ },
+ {
+  "id": "0x88B67E",
+  "clase": "suelto",
+  "en": "wham-ish",
+  "es": ""
+ },
+ {
+  "id": "0x88B687",
+  "clase": "suelto",
+  "en": "shiny",
+  "es": ""
+ },
+ {
+  "id": "0x88B68D",
+  "clase": "suelto",
+  "en": "sticky",
+  "es": ""
+ },
+ {
+  "id": "0x88B694",
+  "clase": "suelto",
+  "en": "pointy",
+  "es": ""
+ },
+ {
+  "id": "0x88B69B",
+  "clase": "suelto",
+  "en": "RENTAL CAPTURE",
+  "es": ""
+ },
+ {
+  "id": "0x88B6AA",
+  "clase": "suelto",
+  "en": "Select the first CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x88B6C4",
+  "clase": "suelto",
+  "en": "Select the second CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x88B6DF",
+  "clase": "suelto",
+  "en": "Select the third CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x88B6F9",
+  "clase": "suelto",
+  "en": "RENT",
+  "es": ""
+ },
+ {
+  "id": "0x88B6FE",
+  "clase": "suelto",
+  "en": "SUMMARY",
+  "es": ""
+ },
+ {
+  "id": "0x88B706",
+  "clase": "suelto",
+  "en": "OTHERS",
+  "es": ""
+ },
+ {
+  "id": "0x88B70D",
+  "clase": "suelto",
+  "en": "DESELECT",
+  "es": ""
+ },
+ {
+  "id": "0x88B716",
+  "clase": "suelto",
+  "en": "Are these three CAPTURES OK?",
+  "es": ""
+ },
+ {
+  "id": "0x88B733",
+  "clase": "suelto",
+  "en": "YES",
+  "es": ""
+ },
+ {
+  "id": "0x88B737",
+  "clase": "suelto",
+  "en": "NO",
+  "es": ""
+ },
+ {
+  "id": "0x88B73A",
+  "clase": "suelto",
+  "en": "Can’t select same {PK}{MN}.",
+  "es": ""
+ },
+ {
+  "id": "0x88B750",
+  "clase": "suelto",
+  "en": "CAPTURE SWAP",
+  "es": ""
+ },
+ {
+  "id": "0x88B75D",
+  "clase": "suelto",
+  "en": "Select CAPTURE to swap.",
+  "es": ""
+ },
+ {
+  "id": "0x88B775",
+  "clase": "suelto",
+  "en": "Select CAPTURE to accept.",
+  "es": ""
+ },
+ {
+  "id": "0x88B78F",
+  "clase": "suelto",
+  "en": "SWAP",
+  "es": ""
+ },
+ {
+  "id": "0x88B794",
+  "clase": "suelto",
+  "en": "SUMMARY",
+  "es": ""
+ },
+ {
+  "id": "0x88B79C",
+  "clase": "suelto",
+  "en": "RECHOOSE",
+  "es": ""
+ },
+ {
+  "id": "0x88B7A5",
+  "clase": "suelto",
+  "en": "Quit swapping?",
+  "es": ""
+ },
+ {
+  "id": "0x88B7B4",
+  "clase": "suelto",
+  "en": "YES",
+  "es": ""
+ },
+ {
+  "id": "0x88B7B8",
+  "clase": "suelto",
+  "en": "NO",
+  "es": ""
+ },
+ {
+  "id": "0x88B7BB",
+  "clase": "suelto",
+  "en": "{PK}{MN} FOR SWAP",
+  "es": ""
+ },
+ {
+  "id": "0x88B7C7",
+  "clase": "suelto",
+  "en": "CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x88B7DA",
+  "clase": "suelto",
+  "en": "Accept this CAPTURE?",
+  "es": ""
+ },
+ {
+  "id": "0x88B7F4",
+  "clase": "suelto",
+  "en": "Same {PK}{MN} in party already.",
+  "es": ""
+ },
+ {
+  "id": "0x88B817",
+  "clase": "suelto",
+  "en": "PLAYER",
+  "es": ""
+ },
+ {
+  "id": "0x88B81E",
+  "clase": "suelto",
+  "en": "STARS",
+  "es": ""
+ },
+ {
+  "id": "0x88B824",
+  "clase": "suelto",
+  "en": "TATTLEDEX",
+  "es": ""
+ },
+ {
+  "id": "0x88B82E",
+  "clase": "suelto",
+  "en": "TIME",
+  "es": ""
+ },
+ {
+  "id": "0x88B833",
+  "clase": "suelto",
+  "en": "Wireless Communication Status",
+  "es": ""
+ },
+ {
+  "id": "0x88B851",
+  "clase": "suelto",
+  "en": "People trading:",
+  "es": ""
+ },
+ {
+  "id": "0x88B861",
+  "clase": "suelto",
+  "en": "People battling:",
+  "es": ""
+ },
+ {
+  "id": "0x88B872",
+  "clase": "suelto",
+  "en": "People in the UNION ROOM:",
+  "es": ""
+ },
+ {
+  "id": "0x88B88C",
+  "clase": "suelto",
+  "en": "People communicating:",
+  "es": ""
+ },
+ {
+  "id": "0x88B8F0",
+  "clase": "suelto",
+  "en": "WONDER NEWS",
+  "es": ""
+ },
+ {
+  "id": "0x88B8FC",
+  "clase": "suelto",
+  "en": "WIRELESS COMMUNICATION",
+  "es": ""
+ },
+ {
+  "id": "0x88B914",
+  "clase": "suelto",
+  "en": "FRIEND",
+  "es": ""
+ },
+ {
+  "id": "0x88B91C",
+  "clase": "suelto",
+  "en": "EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x88B924",
+  "clase": "tabla",
+  "en": "RECEIVE",
+  "es": ""
+ },
+ {
+  "id": "0x88B92C",
+  "clase": "tabla",
+  "en": "SEND",
+  "es": ""
+ },
+ {
+  "id": "0x88B934",
+  "clase": "tabla",
+  "en": "TOSS",
+  "es": ""
+ },
+ {
+  "id": "0x88B93C",
+  "clase": "suelto",
+  "en": "A variety of events will be imported\\nover Wireless Communication.",
+  "es": ""
+ },
+ {
+  "id": "0x88B980",
+  "clase": "suelto",
+  "en": "Read the WONDER CARDS in your\\npossession.",
+  "es": ""
+ },
+ {
+  "id": "0x88B9AC",
+  "clase": "suelto",
+  "en": "Read the NEWS that arrived.",
+  "es": ""
+ },
+ {
+  "id": "0x88B9C8",
+  "clase": "suelto",
+  "en": "Return to the title screen.",
+  "es": ""
+ },
+ {
+  "id": "0x88B9E4",
+  "clase": "suelto",
+  "en": "You don’t have a WONDER CARD,\\nso a new CARD will be input.",
+  "es": ""
+ },
+ {
+  "id": "0x88BA20",
+  "clase": "suelto",
+  "en": "You don’t have any WONDER NEWS,\\nso new NEWS will be input.",
+  "es": ""
+ },
+ {
+  "id": "0x88BA5C",
+  "clase": "suelto",
+  "en": "Where should the WONDER CARD\\nbe accessed?",
+  "es": ""
+ },
+ {
+  "id": "0x88BA88",
+  "clase": "suelto",
+  "en": "Where should the WONDER NEWS\\nbe accessed?",
+  "es": ""
+ },
+ {
+  "id": "0x88BADC",
+  "clase": "suelto",
+  "en": "Communicating…",
+  "es": ""
+ },
+ {
+  "id": "0x88BAEC",
+  "clase": "suelto",
+  "en": "Communication completed.",
+  "es": ""
+ },
+ {
+  "id": "0x88BB08",
+  "clase": "suelto",
+  "en": "Communication error.",
+  "es": ""
+ },
+ {
+  "id": "0x88BB20",
+  "clase": "suelto",
+  "en": "Communication has been canceled.",
+  "es": ""
+ },
+ {
+  "id": "0x88BB44",
+  "clase": "suelto",
+  "en": "Throw away the WONDER CARD\\nand input a new CARD?",
+  "es": ""
+ },
+ {
+  "id": "0x88BB78",
+  "clase": "suelto",
+  "en": "You haven’t received the CARD’s gift\\nyet. Input a new CARD anyway?",
+  "es": ""
+ },
+ {
+  "id": "0x88BBBC",
+  "clase": "suelto",
+  "en": "A WONDER CARD has been received\\nfrom {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x88BBE8",
+  "clase": "suelto",
+  "en": "A WONDER NEWS item has been\\nreceived from {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x88BC18",
+  "clase": "suelto",
+  "en": "A new WONDER CARD has been\\nreceived.",
+  "es": ""
+ },
+ {
+  "id": "0x88BC40",
+  "clase": "suelto",
+  "en": "A new WONDER NEWS item has been\\nreceived.",
+  "es": ""
+ },
+ {
+  "id": "0x88BC6C",
+  "clase": "suelto",
+  "en": "A new STAMP has been received.",
+  "es": ""
+ },
+ {
+  "id": "0x88BC8C",
+  "clase": "suelto",
+  "en": "A new TRAINER has arrived.",
+  "es": ""
+ },
+ {
+  "id": "0x88BCA8",
+  "clase": "suelto",
+  "en": "You already had that\\nWONDER CARD.",
+  "es": ""
+ },
+ {
+  "id": "0x88BCCC",
+  "clase": "suelto",
+  "en": "You already had that\\nWONDER NEWS item.",
+  "es": ""
+ },
+ {
+  "id": "0x88BCF4",
+  "clase": "suelto",
+  "en": "You already had that\\nSTAMP.",
+  "es": ""
+ },
+ {
+  "id": "0x88BD10",
+  "clase": "suelto",
+  "en": "There’s no more room for adding\\nSTAMPS.",
+  "es": ""
+ },
+ {
+  "id": "0x88BD38",
+  "clase": "suelto",
+  "en": "Your record has been uploaded via\\nWIRELESS COMMUNICATION.",
+  "es": ""
+ },
+ {
+  "id": "0x88BD74",
+  "clase": "suelto",
+  "en": "You can’t accept a WONDER CARD\\nfrom this TRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x88BDA8",
+  "clase": "suelto",
+  "en": "You can’t accept WONDER NEWS\\nfrom this TRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x88BDD8",
+  "clase": "suelto",
+  "en": "Nothing was sent over…",
+  "es": ""
+ },
+ {
+  "id": "0x88BDF0",
+  "clase": "suelto",
+  "en": "What would you like to do\\nwith the WONDER CARDS?",
+  "es": ""
+ },
+ {
+  "id": "0x88BE24",
+  "clase": "suelto",
+  "en": "What would you like to do\\nwith the WONDER NEWS?",
+  "es": ""
+ },
+ {
+  "id": "0x88BE54",
+  "clase": "suelto",
+  "en": "Sending your WONDER CARD…",
+  "es": ""
+ },
+ {
+  "id": "0x88BE70",
+  "clase": "suelto",
+  "en": "Sending your WONDER NEWS item…",
+  "es": ""
+ },
+ {
+  "id": "0x88BE90",
+  "clase": "suelto",
+  "en": "Your WONDER CARD has been sent\\nto {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x88BEB8",
+  "clase": "suelto",
+  "en": "Your WONDER NEWS item has been\\nsent to {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x88BEE4",
+  "clase": "suelto",
+  "en": "A STAMP has been sent to {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x88BF04",
+  "clase": "suelto",
+  "en": "A GIFT has been sent to {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x88BF20",
+  "clase": "suelto",
+  "en": "The other TRAINER has the same\\nWONDER CARD already.",
+  "es": ""
+ },
+ {
+  "id": "0x88BF54",
+  "clase": "suelto",
+  "en": "The other TRAINER has the same\\nWONDER NEWS already.",
+  "es": ""
+ },
+ {
+  "id": "0x88BF88",
+  "clase": "suelto",
+  "en": "The other TRAINER has the same\\nSTAMP already.",
+  "es": ""
+ },
+ {
+  "id": "0x88BFB8",
+  "clase": "suelto",
+  "en": "The other TRAINER canceled\\ncommunication.",
+  "es": ""
+ },
+ {
+  "id": "0x88BFE4",
+  "clase": "suelto",
+  "en": "You can’t send a MYSTERY GIFT to\\nthis TRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x88C014",
+  "clase": "suelto",
+  "en": "If you throw away the CARD,\\nits event won’t happen. Okay?",
+  "es": ""
+ },
+ {
+  "id": "0x88C050",
+  "clase": "suelto",
+  "en": "Is it okay to discard this\\nNEWS item?",
+  "es": ""
+ },
+ {
+  "id": "0x88C078",
+  "clase": "suelto",
+  "en": "You haven’t received the\\nGIFT. Is it okay to discard?",
+  "es": ""
+ },
+ {
+  "id": "0x88C0B0",
+  "clase": "suelto",
+  "en": "Data will be saved.\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x88C0D4",
+  "clase": "suelto",
+  "en": "Save completed.\\nPlease press the A Button.",
+  "es": ""
+ },
+ {
+  "id": "0x88C100",
+  "clase": "suelto",
+  "en": "The WONDER CARD was thrown away.",
+  "es": ""
+ },
+ {
+  "id": "0x88C124",
+  "clase": "suelto",
+  "en": "The WONDER NEWS was thrown away.",
+  "es": ""
+ },
+ {
+  "id": "0x88C148",
+  "clase": "suelto",
+  "en": "MYSTERY GIFT",
+  "es": ""
+ },
+ {
+  "id": "0x88C158",
+  "clase": "suelto",
+  "en": "{KEY_0A}PICK {KEY_00}OK {KEY_01}EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x88C16C",
+  "clase": "suelto",
+  "en": "{KEY_0A}PICK {KEY_00}OK {KEY_01}CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x88C181",
+  "clase": "suelto",
+  "en": "{PLAYER}’s BATTLE RESULTS",
+  "es": ""
+ },
+ {
+  "id": "0x88C195",
+  "clase": "suelto",
+  "en": "TOTAL RECORD W:{STR_VAR_1} L:{STR_VAR_2} D:{STR_VAR_3}",
+  "es": ""
+ },
+ {
+  "id": "0x88C1B1",
+  "clase": "suelto",
+  "en": "{CLEAR_TO 53}WIN{CLEAR_TO 80}LOSE{CLEAR_TO B0}DRAW",
+  "es": ""
+ },
+ {
+  "id": "0x88C1C6",
+  "clase": "suelto",
+  "en": "Communication standby…",
+  "es": ""
+ },
+ {
+  "id": "0x88C1DD",
+  "clase": "suelto",
+  "en": "Quit the game?",
+  "es": ""
+ },
+ {
+  "id": "0x88C1EC",
+  "clase": "suelto",
+  "en": "You’ve got 9,999 COINS.",
+  "es": ""
+ },
+ {
+  "id": "0x88C204",
+  "clase": "suelto",
+  "en": "You’ve run out of COINS.\\nGame over!",
+  "es": ""
+ },
+ {
+  "id": "0x88C228",
+  "clase": "suelto",
+  "en": "You don’t have three COINS.",
+  "es": ""
+ },
+ {
+  "id": "0x88C244",
+  "clase": "suelto",
+  "en": "REEL TIME\\nHere’s your chance to take\\naim and nail marks!\\nReel Time continues for the\\nawarded number of spins.\\nIt all ends on a Big Bonus.",
+  "es": ""
+ },
+ {
+  "id": "0x88C2CE",
+  "clase": "suelto",
+  "en": "The two seem to get along\\nvery well.",
+  "es": ""
+ },
+ {
+  "id": "0x88C2F3",
+  "clase": "suelto",
+  "en": "The two seem to get along.",
+  "es": ""
+ },
+ {
+  "id": "0x88C30E",
+  "clase": "suelto",
+  "en": "The two don’t seem to like\\neach other much.",
+  "es": ""
+ },
+ {
+  "id": "0x88C33A",
+  "clase": "suelto",
+  "en": "The two prefer to play with other\\nCAPTURES than each other.",
+  "es": ""
+ },
+ {
+  "id": "0x88C378",
+  "clase": "suelto",
+  "en": "EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x88C37F",
+  "clase": "suelto",
+  "en": "TIME BOARD",
+  "es": ""
+ },
+ {
+  "id": "0x88C38A",
+  "clase": "suelto",
+  "en": "TIME CLEARED ",
+  "es": ""
+ },
+ {
+  "id": "0x88C398",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} min. {STR_VAR_2}.{STR_VAR_3} sec.",
+  "es": ""
+ },
+ {
+  "id": "0x88C3B7",
+  "clase": "suelto",
+  "en": "Teach which move to {STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x88C3CF",
+  "clase": "suelto",
+  "en": "Teach {STR_VAR_2}?",
+  "es": ""
+ },
+ {
+  "id": "0x88C3D9",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} learned\\n{STR_VAR_2}!",
+  "es": ""
+ },
+ {
+  "id": "0x88C3E8",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} is trying to learn\\n{STR_VAR_2}.\\pBut {STR_VAR_1} can’t learn more\\nthan four moves.\\pDelete an older move to make\\nroom for {STR_VAR_2}?",
+  "es": ""
+ },
+ {
+  "id": "0x88C455",
+  "clase": "suelto",
+  "en": "Stop trying to teach\\n{STR_VAR_2}?",
+  "es": ""
+ },
+ {
+  "id": "0x88C49B",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} forgot {STR_VAR_3}.\\pAnd…\\p{STR_VAR_1} learned {STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x88C4DB",
+  "clase": "suelto",
+  "en": "Give up trying to teach a new\\nmove to {STR_VAR_1}?",
+  "es": ""
+ },
+ {
+  "id": "0x88C505",
+  "clase": "dialogo",
+  "en": "Which move should be\\nforgotten?\\p",
+  "es": ""
+ },
+ {
+  "id": "0x88C526",
+  "clase": "suelto",
+  "en": "BATTLE MOVES",
+  "es": ""
+ },
+ {
+  "id": "0x88C533",
+  "clase": "suelto",
+  "en": "CONTEST MOVES",
+  "es": ""
+ },
+ {
+  "id": "0x88C547",
+  "clase": "suelto",
+  "en": "PP/",
+  "es": ""
+ },
+ {
+  "id": "0x88C54B",
+  "clase": "suelto",
+  "en": "POWER/",
+  "es": ""
+ },
+ {
+  "id": "0x88C552",
+  "clase": "suelto",
+  "en": "ACCURACY/",
+  "es": ""
+ },
+ {
+  "id": "0x88C55C",
+  "clase": "suelto",
+  "en": "APPEAL",
+  "es": ""
+ },
+ {
+  "id": "0x88C563",
+  "clase": "suelto",
+  "en": "JAM",
+  "es": ""
+ },
+ {
+  "id": "0x88C567",
+  "clase": "suelto",
+  "en": "KIRA",
+  "es": ""
+ },
+ {
+  "id": "0x88C56C",
+  "clase": "suelto",
+  "en": "AMY",
+  "es": ""
+ },
+ {
+  "id": "0x88C570",
+  "clase": "suelto",
+  "en": "JOHN",
+  "es": ""
+ },
+ {
+  "id": "0x88C575",
+  "clase": "suelto",
+  "en": "ROY",
+  "es": ""
+ },
+ {
+  "id": "0x88C579",
+  "clase": "suelto",
+  "en": "GABBY",
+  "es": ""
+ },
+ {
+  "id": "0x88C57F",
+  "clase": "tabla",
+  "en": "ANNA",
+  "es": ""
+ },
+ {
+  "id": "0x88C584",
+  "clase": "suelto",
+  "en": "Clear all save data areas?",
+  "es": ""
+ },
+ {
+  "id": "0x88C59F",
+  "clase": "suelto",
+  "en": "Clearing data…\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x88C5BB",
+  "clase": "suelto",
+  "en": "Is this the correct time?",
+  "es": ""
+ },
+ {
+  "id": "0x88C5D5",
+  "clase": "suelto",
+  "en": "CONFIRM",
+  "es": ""
+ },
+ {
+  "id": "0x88C5DD",
+  "clase": "suelto",
+  "en": "CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x88C5E4",
+  "clase": "suelto",
+  "en": "DEVON PRES",
+  "es": ""
+ },
+ {
+  "id": "0x88C5EF",
+  "clase": "tabla",
+  "en": "MR. STONE",
+  "es": ""
+ },
+ {
+  "id": "0x88C5F9",
+  "clase": "suelto",
+  "en": "HARD AS ROCK",
+  "es": ""
+ },
+ {
+  "id": "0x88C606",
+  "clase": "tabla",
+  "en": "STEVEN",
+  "es": ""
+ },
+ {
+  "id": "0x88C60D",
+  "clase": "suelto",
+  "en": "RAD NEIGHBOR",
+  "es": ""
+ },
+ {
+  "id": "0x88C61A",
+  "clase": "suelto",
+  "en": "RELIABLE ONE",
+  "es": ""
+ },
+ {
+  "id": "0x88C627",
+  "clase": "suelto",
+  "en": "CALM & KIND",
+  "es": ""
+ },
+ {
+  "id": "0x88C633",
+  "clase": "suelto",
+  "en": "{PK}{MN} LOVER",
+  "es": ""
+ },
+ {
+  "id": "0x88C63C",
+  "clase": "suelto",
+  "en": "LUIGI",
+  "es": ""
+ },
+ {
+  "id": "0x88C642",
+  "clase": "tabla",
+  "en": "LUIGI",
+  "es": ""
+ },
+ {
+  "id": "0x88C648",
+  "clase": "suelto",
+  "en": "ELUSIVE EYES",
+  "es": ""
+ },
+ {
+  "id": "0x88C655",
+  "clase": "suelto",
+  "en": "SCOTT",
+  "es": ""
+ },
+ {
+  "id": "0x88C65B",
+  "clase": "suelto",
+  "en": "ROCKIN’ WHIZ",
+  "es": ""
+ },
+ {
+  "id": "0x88C668",
+  "clase": "suelto",
+  "en": "THE BIG HIT",
+  "es": ""
+ },
+ {
+  "id": "0x88C674",
+  "clase": "suelto",
+  "en": "SWELL SHOCK",
+  "es": ""
+ },
+ {
+  "id": "0x88C680",
+  "clase": "suelto",
+  "en": "PASSION BURN",
+  "es": ""
+ },
+ {
+  "id": "0x88C68D",
+  "clase": "suelto",
+  "en": "SKY TAMER",
+  "es": ""
+ },
+ {
+  "id": "0x88C697",
+  "clase": "suelto",
+  "en": "MYSTIC DUO",
+  "es": ""
+ },
+ {
+  "id": "0x88C6A2",
+  "clase": "suelto",
+  "en": "DANDY CHARM",
+  "es": ""
+ },
+ {
+  "id": "0x88C6AE",
+  "clase": "suelto",
+  "en": "ELITE FOUR",
+  "es": ""
+ },
+ {
+  "id": "0x88C6B9",
+  "clase": "suelto",
+  "en": "CHAMPION",
+  "es": ""
+ },
+ {
+  "id": "0x88C6C2",
+  "clase": "suelto",
+  "en": "{PK}{MN} PROF.",
+  "es": ""
+ },
+ {
+  "id": "0x88C6CB",
+  "clase": "suelto",
+  "en": "Communication standby…\\nAwaiting another player to choose.",
+  "es": ""
+ },
+ {
+  "id": "0x88C705",
+  "clase": "suelto",
+  "en": "The battle was refused.{PAUSE 3C}",
+  "es": ""
+ },
+ {
+  "id": "0x88C720",
+  "clase": "suelto",
+  "en": "Refused the battle.{PAUSE 3C}",
+  "es": ""
+ },
+ {
+  "id": "0x88C7AE",
+  "clase": "tabla",
+  "en": "DEL. ALL",
+  "es": ""
+ },
+ {
+  "id": "0x88C7B7",
+  "clase": "tabla",
+  "en": "CANCEL",
+  "es": ""
+ },
+ {
+  "id": "0x88C7BE",
+  "clase": "tabla",
+  "en": "OK",
+  "es": ""
+ },
+ {
+  "id": "0x88C7C1",
+  "clase": "tabla",
+  "en": "QUIZ",
+  "es": ""
+ },
+ {
+  "id": "0x88C7C6",
+  "clase": "tabla",
+  "en": "ANSWER",
+  "es": ""
+ },
+ {
+  "id": "0x88C7CD",
+  "clase": "suelto",
+  "en": "CAPS",
+  "es": ""
+ },
+ {
+  "id": "0x88C7D2",
+  "clase": "suelto",
+  "en": "BERRY",
+  "es": ""
+ },
+ {
+  "id": "0x88C7D8",
+  "clase": "suelto",
+  "en": "BERRIES",
+  "es": ""
+ },
+ {
+  "id": "0x88C7E0",
+  "clase": "suelto",
+  "en": "TM CASE",
+  "es": ""
+ },
+ {
+  "id": "0x88C7EE",
+  "clase": "suelto",
+  "en": "The TM CASE will be\\nput away.",
+  "es": ""
+ },
+ {
+  "id": "0x88C81C",
+  "clase": "suelto",
+  "en": "{KEY_00}TOGGLE   {KEY_0A}MOVES",
+  "es": ""
+ },
+ {
+  "id": "0x88C842",
+  "clase": "suelto",
+  "en": "HP",
+  "es": ""
+ },
+ {
+  "id": "0x88C845",
+  "clase": "suelto",
+  "en": "ATK",
+  "es": ""
+ },
+ {
+  "id": "0x88C849",
+  "clase": "suelto",
+  "en": "DEF",
+  "es": ""
+ },
+ {
+  "id": "0x88C84D",
+  "clase": "suelto",
+  "en": "SPE",
+  "es": ""
+ },
+ {
+  "id": "0x88C851",
+  "clase": "suelto",
+  "en": "SP.A",
+  "es": ""
+ },
+ {
+  "id": "0x88C856",
+  "clase": "suelto",
+  "en": "SP.D",
+  "es": ""
+ },
+ {
+  "id": "0x88C877",
+  "clase": "suelto",
+  "en": "LVL",
+  "es": ""
+ },
+ {
+  "id": "0x88C8A7",
+  "clase": "suelto",
+  "en": "CATCH%: ",
+  "es": ""
+ },
+ {
+  "id": "0x88C8B0",
+  "clase": "suelto",
+  "en": "LEGENDARY",
+  "es": ""
+ },
+ {
+  "id": "0x88C8BA",
+  "clase": "suelto",
+  "en": "VERY HARD",
+  "es": ""
+ },
+ {
+  "id": "0x88C8C4",
+  "clase": "suelto",
+  "en": "DIFFICULT",
+  "es": ""
+ },
+ {
+  "id": "0x88C8CE",
+  "clase": "suelto",
+  "en": "MEDIUM",
+  "es": ""
+ },
+ {
+  "id": "0x88C8D5",
+  "clase": "suelto",
+  "en": "RELAXED",
+  "es": ""
+ },
+ {
+  "id": "0x88C8DD",
+  "clase": "suelto",
+  "en": "EASY",
+  "es": ""
+ },
+ {
+  "id": "0x88C8E2",
+  "clase": "suelto",
+  "en": "EXP YIELD: ",
+  "es": ""
+ },
+ {
+  "id": "0x88C8EE",
+  "clase": "suelto",
+  "en": "HATCH STEPS:",
+  "es": ""
+ },
+ {
+  "id": "0x88C908",
+  "clase": "suelto",
+  "en": "GROW: ",
+  "es": ""
+ },
+ {
+  "id": "0x88C90F",
+  "clase": "suelto",
+  "en": "FRIENDSHIP:",
+  "es": ""
+ },
+ {
+  "id": "0x88C927",
+  "clase": "suelto",
+  "en": "MED. FAST",
+  "es": ""
+ },
+ {
+  "id": "0x88C931",
+  "clase": "suelto",
+  "en": "ERRATIC",
+  "es": ""
+ },
+ {
+  "id": "0x88C939",
+  "clase": "suelto",
+  "en": "FLUCTUATING",
+  "es": ""
+ },
+ {
+  "id": "0x88C945",
+  "clase": "suelto",
+  "en": "MED. SLOW",
+  "es": ""
+ },
+ {
+  "id": "0x88C94F",
+  "clase": "suelto",
+  "en": "FAST",
+  "es": ""
+ },
+ {
+  "id": "0x88C954",
+  "clase": "suelto",
+  "en": "SLOW",
+  "es": ""
+ },
+ {
+  "id": "0x88C96B",
+  "clase": "suelto",
+  "en": "MONSTER",
+  "es": ""
+ },
+ {
+  "id": "0x88C97C",
+  "clase": "suelto",
+  "en": "BUG",
+  "es": ""
+ },
+ {
+  "id": "0x88C980",
+  "clase": "suelto",
+  "en": "FLYING",
+  "es": ""
+ },
+ {
+  "id": "0x88C987",
+  "clase": "suelto",
+  "en": "FIELD",
+  "es": ""
+ },
+ {
+  "id": "0x88C98D",
+  "clase": "suelto",
+  "en": "FAIRY",
+  "es": ""
+ },
+ {
+  "id": "0x88C993",
+  "clase": "suelto",
+  "en": "GRASS",
+  "es": ""
+ },
+ {
+  "id": "0x88C999",
+  "clase": "suelto",
+  "en": "HUMANE",
+  "es": ""
+ },
+ {
+  "id": "0x88C9A9",
+  "clase": "suelto",
+  "en": "MINERAL",
+  "es": ""
+ },
+ {
+  "id": "0x88C9B1",
+  "clase": "suelto",
+  "en": "AMORPHOUS",
+  "es": ""
+ },
+ {
+  "id": "0x88C9C4",
+  "clase": "suelto",
+  "en": "DITTO",
+  "es": ""
+ },
+ {
+  "id": "0x88C9CA",
+  "clase": "suelto",
+  "en": "DRAGON",
+  "es": ""
+ },
+ {
+  "id": "0x88C9FE",
+  "clase": "suelto",
+  "en": "{KEY_0A}EVOs  {KEY_00}CHECK  {KEY_04}FORMs",
+  "es": ""
+ },
+ {
+  "id": "0x88CA34",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} evolves from {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88CA47",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} mega evolves with {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88CA5F",
+  "clase": "suelto",
+  "en": "LvlUp, high friendship",
+  "es": ""
+ },
+ {
+  "id": "0x88CA76",
+  "clase": "suelto",
+  "en": "LvlUp, high friendship, day",
+  "es": ""
+ },
+ {
+  "id": "0x88CA92",
+  "clase": "suelto",
+  "en": "Lvlup, high friendship, night",
+  "es": ""
+ },
+ {
+  "id": "0x88CAB0",
+  "clase": "suelto",
+  "en": "LvlUp to {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88CABC",
+  "clase": "suelto",
+  "en": "Trading",
+  "es": ""
+ },
+ {
+  "id": "0x88CAC4",
+  "clase": "suelto",
+  "en": "Trading, holding {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88CAD8",
+  "clase": "tabla",
+  "en": "{STR_VAR_2} is used",
+  "es": ""
+ },
+ {
+  "id": "0x88CAE3",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}, Atk > Def",
+  "es": ""
+ },
+ {
+  "id": "0x88CAFA",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}, Atk = Def",
+  "es": ""
+ },
+ {
+  "id": "0x88CB11",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}, Atk < Def",
+  "es": ""
+ },
+ {
+  "id": "0x88CB28",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}, Silcoon persona",
+  "es": ""
+ },
+ {
+  "id": "0x88CB45",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}, Cascoon persona",
+  "es": ""
+ },
+ {
+  "id": "0x88CB62",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88CB6E",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}, party<6, 1x PlmbCap",
+  "es": ""
+ },
+ {
+  "id": "0x88CB8F",
+  "clase": "tabla",
+  "en": "LvlUp, high beauty",
+  "es": ""
+ },
+ {
+  "id": "0x88CBA2",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}, is female",
+  "es": ""
+ },
+ {
+  "id": "0x88CBB9",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}, is male",
+  "es": ""
+ },
+ {
+  "id": "0x88CBCE",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}, night",
+  "es": ""
+ },
+ {
+  "id": "0x88CBE1",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}, day",
+  "es": ""
+ },
+ {
+  "id": "0x88CBF2",
+  "clase": "tabla",
+  "en": "LvlUp to {STR_VAR_2}, dusk (5-6PM)",
+  "es": ""
+ },
+ {
+  "id": "0x88CC0C",
+  "clase": "suelto",
+  "en": "LvlUp, holds {STR_VAR_2}, day",
+  "es": ""
+ },
+ {
+  "id": "0x88CC21",
+  "clase": "suelto",
+  "en": "LvlUp, holds {STR_VAR_2}, night",
+  "es": ""
+ },
+ {
+  "id": "0x88CC38",
+  "clase": "suelto",
+  "en": "LvlUp, knows {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88CC48",
+  "clase": "suelto",
+  "en": "LvlUp, knows {STR_VAR_2} move",
+  "es": ""
+ },
+ {
+  "id": "0x88CC5D",
+  "clase": "suelto",
+  "en": "LvlUp on {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88CC69",
+  "clase": "suelto",
+  "en": "{STR_VAR_2} used on male",
+  "es": ""
+ },
+ {
+  "id": "0x88CC79",
+  "clase": "suelto",
+  "en": "{STR_VAR_2} used on female",
+  "es": ""
+ },
+ {
+  "id": "0x88CC8B",
+  "clase": "suelto",
+  "en": "LvlUp to {STR_VAR_2} while raining",
+  "es": ""
+ },
+ {
+  "id": "0x88CCA5",
+  "clase": "suelto",
+  "en": "LvlUp with {STR_VAR_2} in party",
+  "es": ""
+ },
+ {
+  "id": "0x88CCBC",
+  "clase": "suelto",
+  "en": "LvlUp with dark type in party",
+  "es": ""
+ },
+ {
+  "id": "0x88CCDA",
+  "clase": "suelto",
+  "en": "Traded for {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88CCE8",
+  "clase": "suelto",
+  "en": "LvlUp on {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x88CCF4",
+  "clase": "suelto",
+  "en": "Method unknown",
+  "es": ""
+ },
+ {
+  "id": "0x88CD03",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} has no evolution.",
+  "es": ""
+ },
+ {
+  "id": "0x88CD18",
+  "clase": "suelto",
+  "en": "{KEY_00}FORM MODE  {KEY_04}EVOs",
+  "es": ""
+ },
+ {
+  "id": "0x88CD33",
+  "clase": "suelto",
+  "en": "{KEY_0C}FORMs {KEY_00}CHECK {KEY_04}EVOs",
+  "es": ""
+ },
+ {
+  "id": "0x88CD51",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} has no alternate forms.",
+  "es": ""
+ },
+ {
+  "id": "0x88CD6C",
+  "clase": "tabla",
+  "en": "You have already used your encounter\\nfor this area!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88CDA2",
+  "clase": "tabla",
+  "en": "You have already caught a CAPTURE\\nin this evolution line!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88CDDE",
+  "clase": "tabla",
+  "en": "You have already caught this CAPTURE!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ }
+]

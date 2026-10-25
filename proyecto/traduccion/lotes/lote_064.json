@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x8E03FD",
+  "clase": "tabla",
+  "en": "2004 REGIONAL TOURNEY",
+  "es": ""
+ },
+ {
+  "id": "0x8E0413",
+  "clase": "tabla",
+  "en": "2004 NATIONAL TOURNEY",
+  "es": ""
+ },
+ {
+  "id": "0x8E0429",
+  "clase": "tabla",
+  "en": "2004 GLOBAL CUP",
+  "es": ""
+ },
+ {
+  "id": "0x8E0439",
+  "clase": "tabla",
+  "en": "2005 REGIONAL TOURNEY",
+  "es": ""
+ },
+ {
+  "id": "0x8E044F",
+  "clase": "tabla",
+  "en": "2005 NATIONAL TOURNEY",
+  "es": ""
+ },
+ {
+  "id": "0x8E0465",
+  "clase": "tabla",
+  "en": "2005 GLOBAL CUP",
+  "es": ""
+ },
+ {
+  "id": "0x8E0475",
+  "clase": "tabla",
+  "en": "POKéMON BATTLE CUP",
+  "es": ""
+ },
+ {
+  "id": "0x8E0488",
+  "clase": "tabla",
+  "en": "Participation RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E049D",
+  "clase": "tabla",
+  "en": "POKéMON LEAGUE",
+  "es": ""
+ },
+ {
+  "id": "0x8E04AC",
+  "clase": "tabla",
+  "en": "ADVANCE CUP",
+  "es": ""
+ },
+ {
+  "id": "0x8E04B8",
+  "clase": "tabla",
+  "en": "POKéMON Tournament",
+  "es": ""
+ },
+ {
+  "id": "0x8E04CB",
+  "clase": "tabla",
+  "en": "Participation RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E04E0",
+  "clase": "tabla",
+  "en": "POKéMON Event",
+  "es": ""
+ },
+ {
+  "id": "0x8E04EE",
+  "clase": "tabla",
+  "en": "POKéMON Festival",
+  "es": ""
+ },
+ {
+  "id": "0x8E04FF",
+  "clase": "tabla",
+  "en": "Difficulty-clearing",
+  "es": ""
+ },
+ {
+  "id": "0x8E0513",
+  "clase": "tabla",
+  "en": "Commemorative RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E0528",
+  "clase": "tabla",
+  "en": "RIBBON awarded for",
+  "es": ""
+ },
+ {
+  "id": "0x8E053B",
+  "clase": "tabla",
+  "en": "clearing all challenges.",
+  "es": ""
+ },
+ {
+  "id": "0x8E0554",
+  "clase": "tabla",
+  "en": "100-straight Win",
+  "es": ""
+ },
+ {
+  "id": "0x8E0565",
+  "clase": "tabla",
+  "en": "DARKNESS TOWER Clear",
+  "es": ""
+ },
+ {
+  "id": "0x8E057A",
+  "clase": "tabla",
+  "en": "RED TOWER Clear",
+  "es": ""
+ },
+ {
+  "id": "0x8E058A",
+  "clase": "tabla",
+  "en": "BLACKIRON TOWER Clear",
+  "es": ""
+ },
+ {
+  "id": "0x8E05A0",
+  "clase": "tabla",
+  "en": "FINAL TOWER Clear",
+  "es": ""
+ },
+ {
+  "id": "0x8E05B2",
+  "clase": "tabla",
+  "en": "Legend-making",
+  "es": ""
+ },
+ {
+  "id": "0x8E05C0",
+  "clase": "tabla",
+  "en": "POKéMON CENTER TOKYO",
+  "es": ""
+ },
+ {
+  "id": "0x8E05D5",
+  "clase": "tabla",
+  "en": "POKéMON CENTER OSAKA",
+  "es": ""
+ },
+ {
+  "id": "0x8E05EA",
+  "clase": "tabla",
+  "en": "POKéMON CENTER NAGOYA",
+  "es": ""
+ },
+ {
+  "id": "0x8E0600",
+  "clase": "tabla",
+  "en": "POKéMON CENTER NY",
+  "es": ""
+ },
+ {
+  "id": "0x8E0612",
+  "clase": "tabla",
+  "en": "Summer Holidays RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E062A",
+  "clase": "tabla",
+  "en": "Winter Holidays RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E0641",
+  "clase": "tabla",
+  "en": "Spring Holidays RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E0658",
+  "clase": "tabla",
+  "en": "Evergreen RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E0669",
+  "clase": "tabla",
+  "en": "Special Holiday RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E0680",
+  "clase": "tabla",
+  "en": "Hard Worker RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E0693",
+  "clase": "tabla",
+  "en": "Lots of Friends RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E06AA",
+  "clase": "tabla",
+  "en": "Full of Energy RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E06C0",
+  "clase": "tabla",
+  "en": "A commemorative RIBBON",
+  "es": ""
+ },
+ {
+  "id": "0x8E06D7",
+  "clase": "suelto",
+  "en": "for a loved POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x8E06EC",
+  "clase": "suelto",
+  "en": "RIBBON that shows",
+  "es": ""
+ },
+ {
+  "id": "0x8E06FE",
+  "clase": "suelto",
+  "en": "love for POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x8E8256",
+  "clase": "suelto",
+  "en": "{CLEAR 0B}G{CLEAR 06}H{CLEAR 06}I{CLEAR 1A}J{CLEAR 06}K{CLEAR 06}L",
+  "es": ""
+ },
+ {
+  "id": "0x8E826F",
+  "clase": "suelto",
+  "en": "{CLEAR 0B}M{CLEAR 06}N{CLEAR 06}O{CLEAR 1A}P{CLEAR 06}Q{CLEAR 06}R{CLEAR 06}S{CLEAR 1A} ",
+  "es": ""
+ },
+ {
+  "id": "0x8E8290",
+  "clase": "suelto",
+  "en": "{CLEAR 0B}T{CLEAR 06}U{CLEAR 06}V{CLEAR 1A}W{CLEAR 06}X{CLEAR 06}Y{CLEAR 06}Z{CLEAR 1A} ",
+  "es": ""
+ },
+ {
+  "id": "0x8E82B1",
+  "clase": "tabla",
+  "en": "{CLEAR 0B}a{CLEAR 06}b{CLEAR 06}c{CLEAR 1A}d{CLEAR 06}e{CLEAR 06}f{CLEAR 06} {CLEAR 1E}.",
+  "es": ""
+ },
+ {
+  "id": "0x8E82D2",
+  "clase": "tabla",
+  "en": "{CLEAR 0B}g{CLEAR 06}h{CLEAR 07}i{CLEAR 1B}j{CLEAR 07}k{CLEAR 07}l{CLEAR 07} {CLEAR 1E},",
+  "es": ""
+ },
+ {
+  "id": "0x8E82F3",
+  "clase": "tabla",
+  "en": "{CLEAR 0B}m{CLEAR 06}n{CLEAR 06}o{CLEAR 1A}p{CLEAR 06}q{CLEAR 07}r{CLEAR 06}s{CLEAR 1B} ",
+  "es": ""
+ },
+ {
+  "id": "0x8E8314",
+  "clase": "tabla",
+  "en": "{CLEAR 0B}t{CLEAR 06}u{CLEAR 06}v{CLEAR 1A}w{CLEAR 06}x{CLEAR 06}y{CLEAR 06}z{CLEAR 1A} ",
+  "es": ""
+ },
+ {
+  "id": "0x8E8335",
+  "clase": "tabla",
+  "en": "{CLEAR 0B}A{CLEAR 06}B{CLEAR 06}C{CLEAR 1A}D{CLEAR 06}E{CLEAR 06}F{CLEAR 06} {CLEAR 1E}.",
+  "es": ""
+ },
+ {
+  "id": "0x8E8356",
+  "clase": "tabla",
+  "en": "{CLEAR 0B}G{CLEAR 06}H{CLEAR 06}I{CLEAR 1A}J{CLEAR 06}K{CLEAR 06}L{CLEAR 06} {CLEAR 1E},",
+  "es": ""
+ },
+ {
+  "id": "0x8E8377",
+  "clase": "tabla",
+  "en": "{CLEAR 0B}M{CLEAR 06}N{CLEAR 06}O{CLEAR 1A}P{CLEAR 06}Q{CLEAR 06}R{CLEAR 06}S{CLEAR 1A} ",
+  "es": ""
+ },
+ {
+  "id": "0x8E8398",
+  "clase": "tabla",
+  "en": "{CLEAR 0B}T{CLEAR 06}U{CLEAR 06}V{CLEAR 1A}W{CLEAR 06}X{CLEAR 06}Y{CLEAR 06}Z{CLEAR 1A} ",
+  "es": ""
+ },
+ {
+  "id": "0x8E841D",
+  "clase": "suelto",
+  "en": "ABCDE",
+  "es": ""
+ },
+ {
+  "id": "0x8E8423",
+  "clase": "suelto",
+  "en": "FGHIJ",
+  "es": ""
+ },
+ {
+  "id": "0x8E8429",
+  "clase": "suelto",
+  "en": "KLMNO",
+  "es": ""
+ },
+ {
+  "id": "0x8E842F",
+  "clase": "suelto",
+  "en": "PQRST",
+  "es": ""
+ },
+ {
+  "id": "0x8E8435",
+  "clase": "suelto",
+  "en": "UVWXY",
+  "es": ""
+ },
+ {
+  "id": "0x8E8459",
+  "clase": "suelto",
+  "en": "abcde",
+  "es": ""
+ },
+ {
+  "id": "0x8E845F",
+  "clase": "suelto",
+  "en": "fghij",
+  "es": ""
+ },
+ {
+  "id": "0x8E8465",
+  "clase": "suelto",
+  "en": "klmno",
+  "es": ""
+ },
+ {
+  "id": "0x8E846B",
+  "clase": "suelto",
+  "en": "pqrst",
+  "es": ""
+ },
+ {
+  "id": "0x8E8471",
+  "clase": "suelto",
+  "en": "uvwxy",
+  "es": ""
+ },
+ {
+  "id": "0x90D210",
+  "clase": "suelto",
+  "en": "E{PH_6F}\\ní",
+  "es": ""
+ },
+ {
+  "id": "0x939508",
+  "clase": "suelto",
+  "en": "Obtained a {STR_VAR_2} BERRY!\\nDad has it at PETALBURG GYM.",
+  "es": ""
+ },
+ {
+  "id": "0x93953A",
+  "clase": "suelto",
+  "en": "The {STR_VAR_1} BERRY transformed into\\none {STR_VAR_2} BERRY.",
+  "es": ""
+ },
+ {
+  "id": "0x939566",
+  "clase": "suelto",
+  "en": "The {STR_VAR_1} BERRY has already been\\nobtained.",
+  "es": ""
+ },
+ {
+  "id": "0x93958E",
+  "clase": "suelto",
+  "en": "A special RIBBON was awarded to\\nyour party POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x9395C2",
+  "clase": "suelto",
+  "en": "The POKéDEX has been upgraded\\nwith the NATIONAL MODE.",
+  "es": ""
+ },
+ {
+  "id": "0x9395F8",
+  "clase": "suelto",
+  "en": "A rare word has been added.",
+  "es": ""
+ },
+ {
+  "id": "0x939614",
+  "clase": "suelto",
+  "en": "{STR_VAR_1} was sent over!",
+  "es": ""
+ },
+ {
+  "id": "0x939626",
+  "clase": "suelto",
+  "en": "Your party is full.\\n{STR_VAR_1} could not be sent over.",
+  "es": ""
+ },
+ {
+  "id": "0x939655",
+  "clase": "suelto",
+  "en": "A new TRAINER has arrived in\\nHOENN.",
+  "es": ""
+ },
+ {
+  "id": "0x9396AA",
+  "clase": "suelto",
+  "en": "This data can’t be used in\\nthis version.",
+  "es": ""
+ },
+ {
+  "id": "0x9399A5",
+  "clase": "dialogo",
+  "en": "TRAINERS to SOOTOPOLIS CITY.\\p…Let me give you a secret\\npassword for a survey:\\p“GIVE ME\\nAWESOME TRAINER”\\pWrite that in on a survey and send\\nit to the WIRELESS\\lCOMMUNICATION SYSTEM.",
+  "es": ""
+ },
+ {
+  "id": "0xA9FF07",
+  "clase": "suelto",
+  "en": "BH{MN}m",
+  "es": ""
+ },
+ {
+  "id": "0xAB2908",
+  "clase": "suelto",
+  "en": "Ujzzz",
+  "es": ""
+ },
+ {
+  "id": "0xBBAA00",
+  "clase": "suelto",
+  "en": "hyhBz",
+  "es": ""
+ },
+ {
+  "id": "0xC4EEFA",
+  "clase": "suelto",
+  "en": "nïÓ",
+  "es": ""
+ },
+ {
+  "id": "0xE9639A",
+  "clase": "tabla",
+  "en": "RANDOMIZER",
+  "es": ""
+ },
+ {
+  "id": "0xE963A5",
+  "clase": "tabla",
+  "en": "STARTER CAPTURES",
+  "es": ""
+ },
+ {
+  "id": "0xE963B6",
+  "clase": "tabla",
+  "en": "WILD CAPTURES",
+  "es": ""
+ },
+ {
+  "id": "0xE963C4",
+  "clase": "tabla",
+  "en": "TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0xE963CC",
+  "clase": "tabla",
+  "en": "STATIC CAPTURES",
+  "es": ""
+ },
+ {
+  "id": "0xE963DC",
+  "clase": "tabla",
+  "en": "BALANCE ON TIERS",
+  "es": ""
+ },
+ {
+  "id": "0xE963ED",
+  "clase": "tabla",
+  "en": "LEGENDARIES",
+  "es": ""
+ },
+ {
+  "id": "0xE96441",
+  "clase": "suelto",
+  "en": "NEXT",
+  "es": ""
+ },
+ {
+  "id": "0xE96446",
+  "clase": "tabla",
+  "en": "SAVE",
+  "es": ""
+ },
+ {
+  "id": "0xE96475",
+  "clase": "suelto",
+  "en": "DUPES CLAUSE",
+  "es": ""
+ },
+ {
+  "id": "0xE96482",
+  "clase": "suelto",
+  "en": "SHINY CLAUSE",
+  "es": ""
+ },
+ {
+  "id": "0xE9648F",
+  "clase": "suelto",
+  "en": "NICKNAMES",
+  "es": ""
+ },
+ {
+  "id": "0xE96499",
+  "clase": "suelto",
+  "en": "FAINTING",
+  "es": ""
+ },
+ {
+  "id": "0xE964DF",
+  "clase": "suelto",
+  "en": "LEVEL CAP",
+  "es": ""
+ },
+ {
+  "id": "0xE964E9",
+  "clase": "suelto",
+  "en": "LEVEL SCALING",
+  "es": ""
+ },
+ {
+  "id": "0xE96506",
+  "clase": "suelto",
+  "en": "PLAYER ITEMS",
+  "es": ""
+ },
+ {
+  "id": "0xE96521",
+  "clase": "suelto",
+  "en": "PLAYER EVs",
+  "es": ""
+ },
+ {
+  "id": "0xE96538",
+  "clase": "suelto",
+  "en": "TRAINER EVs",
+  "es": ""
+ },
+ {
+  "id": "0xE96544",
+  "clase": "suelto",
+  "en": "CAPTURE CENTER",
+  "es": ""
+ },
+ {
+  "id": "0xE96553",
+  "clase": "suelto",
+  "en": "AUTOSAVE",
+  "es": ""
+ },
+ {
+  "id": "0xE9658A",
+  "clase": "suelto",
+  "en": "ONE TYPE ONLY",
+  "es": ""
+ },
+ {
+  "id": "0xE96598",
+  "clase": "suelto",
+  "en": "STAT EQUALIZER",
+  "es": ""
+ },
+ {
+  "id": "0xE965A7",
+  "clase": "suelto",
+  "en": "MIRROR MODE",
+  "es": ""
+ },
+ {
+  "id": "0xE965B3",
+  "clase": "suelto",
+  "en": "MIRROR THIEF",
+  "es": ""
+ },
+ {
+  "id": "0xE965E1",
+  "clase": "tabla",
+  "en": "Save choices and continue...",
+  "es": ""
+ },
+ {
+  "id": "0xE965FE",
+  "clase": "tabla",
+  "en": "Game will not be randomized.",
+  "es": ""
+ },
+ {
+  "id": "0xE9661B",
+  "clase": "tabla",
+  "en": "Play the game randomized.\\nSettings below!",
+  "es": ""
+ },
+ {
+  "id": "0xE96645",
+  "clase": "tabla",
+  "en": "Standard starter CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0xE96660",
+  "clase": "tabla",
+  "en": "Randomize starter CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0xE9667C",
+  "clase": "tabla",
+  "en": "Same wild encounter as in the\\nbase game.",
+  "es": ""
+ },
+ {
+  "id": "0xE966A5",
+  "clase": "tabla",
+  "en": "Randomize wild CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0xE966BE",
+  "clase": "tabla",
+  "en": "Trainer will have their expected\\nparty.",
+  "es": ""
+ },
+ {
+  "id": "0xE966E6",
+  "clase": "tabla",
+  "en": "Randomize enemy trainer parties.",
+  "es": ""
+ },
+ {
+  "id": "0xE96707",
+  "clase": "tabla",
+  "en": "Static encounter will be the same\\nas in the base game.",
+  "es": ""
+ },
+ {
+  "id": "0xE9673E",
+  "clase": "tabla",
+  "en": "Randomize static encounter CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0xE96763",
+  "clase": "tabla",
+  "en": "Distribution of CAPTURES {COLOR 07}{COLOR 08}not balanced{COLOR 01}{COLOR 02}\\naround their strength!",
+  "es": ""
+ },
+ {
+  "id": "0xE967AC",
+  "clase": "tabla",
+  "en": "CAPTURES replaced with similar ones.\\nBased off of BST ranges & evo stage.",
+  "es": ""
+ },
+ {
+  "id": "0xE967F6",
+  "clase": "tabla",
+  "en": "Legendary CAPTURES will not be\\nincluded and randomized.",
+  "es": ""
+ },
+ {
+  "id": "0xE9682E",
+  "clase": "tabla",
+  "en": "Rarely include legendary CAPTURES in\\nrandomization! Ignores balance!",
+  "es": ""
+ },
+ {
+  "id": "0xE96B7E",
+  "clase": "suelto",
+  "en": "Continue to Nuzlocke options.",
+  "es": ""
+ },
+ {
+  "id": "0xE96C27",
+  "clase": "suelto",
+  "en": "One catch per route! Fainted CAPTURES\\ncan’t be used anymore.",
+  "es": ""
+ },
+ {
+  "id": "0xE96C64",
+  "clase": "suelto",
+  "en": "Same rules as NORMAL but also\\n{COLOR 07}{COLOR 08}deletes SAVE on battle loss!",
+  "es": ""
+ },
+ {
+  "id": "0xE96CA5",
+  "clase": "suelto",
+  "en": "The player always has to catch the\\nfirst CAPTURES per route.",
+  "es": ""
+ },
+ {
+  "id": "0xE96CE2",
+  "clase": "suelto",
+  "en": "Only not prior caught CAPTURES count\\nas first encounter. {COLOR 07}{COLOR 08}RECOMMENDED!",
+  "es": ""
+ },
+ {
+  "id": "0xE96D2E",
+  "clase": "suelto",
+  "en": "The player can only catch a shiny\\nCAPTURES if it’s the first encounter.",
+  "es": ""
+ },
+ {
+  "id": "0xE96D76",
+  "clase": "suelto",
+  "en": "The player can always catch shiny\\nCAPTURES. {COLOR 07}{COLOR 08}RECOMMENDED!",
+  "es": ""
+ },
+ {
+  "id": "0xE96DB5",
+  "clase": "suelto",
+  "en": "Nicknames are optional.",
+  "es": ""
+ },
+ {
+  "id": "0xE96DCD",
+  "clase": "suelto",
+  "en": "Forces the player to nickname every\\nCAPTURES. {COLOR 07}{COLOR 08}RECOMMENDED!",
+  "es": ""
+ },
+ {
+  "id": "0xE96E0E",
+  "clase": "suelto",
+  "en": "Fainted CAPTURES are send to the PC\\nafter battle and can’t be retrieved.",
+  "es": ""
+ },
+ {
+  "id": "0xE96E57",
+  "clase": "suelto",
+  "en": "Fainted CAPTURES are {COLOR 07}{COLOR 08}released{COLOR 01}{COLOR 02} after\\nbattle!",
+  "es": ""
+ },
+ {
+  "id": "0xE96E8F",
+  "clase": "suelto",
+  "en": "Continue to randomizer options.",
+  "es": ""
+ },
+ {
+  "id": "0xE96FCF",
+  "clase": "suelto",
+  "en": "No level cap. Overleveling possible.\\n",
+  "es": ""
+ },
+ {
+  "id": "0xE96FF5",
+  "clase": "suelto",
+  "en": "Maximum level is based on the\\nnext gym’s highest CAPTURES level.",
+  "es": ""
+ },
+ {
+  "id": "0xE9707C",
+  "clase": "suelto",
+  "en": "Enemy trainer levels are their default.\\n",
+  "es": ""
+ },
+ {
+  "id": "0xE970A5",
+  "clase": "suelto",
+  "en": "lvl = (highest level - 3) + party slot.\\nCapped at your highest level.",
+  "es": ""
+ },
+ {
+  "id": "0xE9717D",
+  "clase": "suelto",
+  "en": "The player can use battle items.",
+  "es": ""
+ },
+ {
+  "id": "0xE9719E",
+  "clase": "suelto",
+  "en": "The player can {COLOR 07}{COLOR 08}NOT use battle items.\\nHold items are allowed!",
+  "es": ""
+ },
+ {
+  "id": "0xE97233",
+  "clase": "suelto",
+  "en": "The player can visit various locations\\nto heal their party.",
+  "es": ""
+ },
+ {
+  "id": "0xE9726F",
+  "clase": "suelto",
+  "en": "The player {COLOR 07}{COLOR 08}CAN’T visit various\\nlocations to heal their party.",
+  "es": ""
+ },
+ {
+  "id": "0xE972B3",
+  "clase": "suelto",
+  "en": "The players CAPTURES gain effort\\nvalues as expected.",
+  "es": ""
+ },
+ {
+  "id": "0xE972E8",
+  "clase": "suelto",
+  "en": "The players CAPTURES do {COLOR 07}{COLOR 08}NOT{COLOR 01}{COLOR 02} gain\\nany effort values!",
+  "es": ""
+ },
+ {
+  "id": "0xE973B1",
+  "clase": "suelto",
+  "en": "The CAPTURES of enemy Trainers have\\nthe expected EVs.",
+  "es": ""
+ },
+ {
+  "id": "0xE973E7",
+  "clase": "suelto",
+  "en": "The CAPTURES of enemy Trainers have\\nno EVs.",
+  "es": ""
+ },
+ {
+  "id": "0xE9746B",
+  "clase": "suelto",
+  "en": "Continue to Nuzlocke options.",
+  "es": ""
+ },
+ {
+  "id": "0xE97500",
+  "clase": "suelto",
+  "en": "This feature is not supported\\nat this time.",
+  "es": ""
+ },
+ {
+  "id": "0xE9752C",
+  "clase": "suelto",
+  "en": "Will be available in LUIGIMON\\nat a later date!",
+  "es": ""
+ },
+ {
+  "id": "0xE9755B",
+  "clase": "suelto",
+  "en": "Automatically save after important\\nevents. Toggleable in options.",
+  "es": ""
+ },
+ {
+  "id": "0xE9759D",
+  "clase": "suelto",
+  "en": "Don’t Autosave unless required.\\nToggleable in options.",
+  "es": ""
+ },
+ {
+  "id": "0xE97681",
+  "clase": "suelto",
+  "en": "CAPTURES can only evolve into\\ntheir first evolution.",
+  "es": ""
+ },
+ {
+  "id": "0xE976B6",
+  "clase": "suelto",
+  "en": "CAPTURES can {COLOR 07}{COLOR 08}NOT evolve at all!",
+  "es": ""
+ },
+ {
+  "id": "0xE97746",
+  "clase": "suelto",
+  "en": "CAPTURES stats are calculated with\\n100 of each base stat.",
+  "es": ""
+ },
+ {
+  "id": "0xE97780",
+  "clase": "suelto",
+  "en": "CAPTURES stats are calculated with\\n255 of each base stat.",
+  "es": ""
+ },
+ {
+  "id": "0xE977BA",
+  "clase": "suelto",
+  "en": "CAPTURES stats are calculated with\\n500 of each base stat.",
+  "es": ""
+ },
+ {
+  "id": "0xE97815",
+  "clase": "suelto",
+  "en": "In Trainer battles the player gets\\na copy of the enemies party!",
+  "es": ""
+ },
+ {
+  "id": "0xE978CB",
+  "clase": "suelto",
+  "en": "The player keeps the enemies party\\nafter battle!",
+  "es": ""
+ },
+ {
+  "id": "0xE9799F",
+  "clase": "suelto",
+  "en": "Only usable with random starter,\\nTrainer, wild or static CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0xE97AE7",
+  "clase": "suelto",
+  "en": "{KEY_03}NEXT",
+  "es": ""
+ },
+ {
+  "id": "0xE97AEE",
+  "clase": "suelto",
+  "en": "RANDOMIZER",
+  "es": ""
+ },
+ {
+  "id": "0xE97AF9",
+  "clase": "suelto",
+  "en": "NUZLOCKE",
+  "es": ""
+ },
+ {
+  "id": "0xE97B02",
+  "clase": "suelto",
+  "en": "DIFFICULTY",
+  "es": ""
+ },
+ {
+  "id": "0xE97B0D",
+  "clase": "suelto",
+  "en": "CHALLENGES",
+  "es": ""
+ },
+ {
+  "id": "0xE97B43",
+  "clase": "suelto",
+  "en": "ON",
+  "es": ""
+ },
+ {
+  "id": "0xE97B46",
+  "clase": "suelto",
+  "en": "NONE",
+  "es": ""
+ },
+ {
+  "id": "0xE97B4B",
+  "clase": "suelto",
+  "en": "DEFAULT",
+  "es": ""
+ },
+ {
+  "id": "0xE97B53",
+  "clase": "suelto",
+  "en": "RANDOM",
+  "es": ""
+ },
+ {
+  "id": "0xE97B5A",
+  "clase": "suelto",
+  "en": "NORMAL",
+  "es": ""
+ },
+ {
+  "id": "0xE97B61",
+  "clase": "suelto",
+  "en": "HARD",
+  "es": ""
+ },
+ {
+  "id": "0xE97B66",
+  "clase": "suelto",
+  "en": "CEMETERY",
+  "es": ""
+ },
+ {
+  "id": "0xE97B6F",
+  "clase": "suelto",
+  "en": "RELEASE",
+  "es": ""
+ },
+ {
+  "id": "0xE97B77",
+  "clase": "suelto",
+  "en": "YES",
+  "es": ""
+ },
+ {
+  "id": "0xE97B7B",
+  "clase": "suelto",
+  "en": "NO",
+  "es": ""
+ },
+ {
+  "id": "0xE97B7E",
+  "clase": "suelto",
+  "en": "ON",
+  "es": ""
+ },
+ {
+  "id": "0xE97BA6",
+  "clase": "suelto",
+  "en": "NORMAL",
+  "es": ""
+ },
+ {
+  "id": "0xE97BAD",
+  "clase": "suelto",
+  "en": "CLOSED",
+  "es": ""
+ },
+ {
+  "id": "0xE97BB4",
+  "clase": "suelto",
+  "en": "OPEN",
+  "es": ""
+ },
+ {
+  "id": "0xE97BC3",
+  "clase": "suelto",
+  "en": "ON",
+  "es": ""
+ },
+ {
+  "id": "0xE97BF6",
+  "clase": "suelto",
+  "en": "ALL",
+  "es": ""
+ },
+ {
+  "id": "0xE984AD",
+  "clase": "suelto",
+  "en": "All Missions",
+  "es": ""
+ },
+ {
+  "id": "0xE984BA",
+  "clase": "suelto",
+  "en": "Inactive Missions",
+  "es": ""
+ },
+ {
+  "id": "0xE984CC",
+  "clase": "suelto",
+  "en": "Active Missions",
+  "es": ""
+ },
+ {
+  "id": "0xE984DC",
+  "clase": "suelto",
+  "en": "Reward Available",
+  "es": ""
+ },
+ {
+  "id": "0xE984ED",
+  "clase": "suelto",
+  "en": "Completed Missions",
+  "es": ""
+ },
+ {
+  "id": "0xE9850D",
+  "clase": "suelto",
+  "en": "Active",
+  "es": ""
+ },
+ {
+  "id": "0xE98514",
+  "clase": "suelto",
+  "en": "Reward",
+  "es": ""
+ },
+ {
+  "id": "0xE9851B",
+  "clase": "suelto",
+  "en": "Done",
+  "es": ""
+ },
+ {
+  "id": "0xE98520",
+  "clase": "suelto",
+  "en": "Location: {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0xE9852D",
+  "clase": "suelto",
+  "en": "Start for more details.",
+  "es": ""
+ },
+ {
+  "id": "0xE98545",
+  "clase": "suelto",
+  "en": "Return to {STR_VAR_2}\\nto recieve your reward!",
+  "es": ""
+ },
+ {
+  "id": "0xE9856E",
+  "clase": "suelto",
+  "en": "{KEY_03}Type",
+  "es": ""
+ },
+ {
+  "id": "0xE9857C",
+  "clase": "suelto",
+  "en": "Found",
+  "es": ""
+ },
+ {
+  "id": "0xE98587",
+  "clase": "suelto",
+  "en": "Back",
+  "es": ""
+ },
+ {
+  "id": "0xE9858F",
+  "clase": "suelto",
+  "en": "Close",
+  "es": ""
+ },
+ {
+  "id": "0xE9859E",
+  "clase": "suelto",
+  "en": "WARIO",
+  "es": ""
+ },
+ {
+  "id": "0xE985A4",
+  "clase": "suelto",
+  "en": "GONNA",
+  "es": ""
+ },
+ {
+  "id": "0xE985AA",
+  "clase": "suelto",
+  "en": "WIN",
+  "es": ""
+ },
+ {
+  "id": "0xE985AE",
+  "clase": "suelto",
+  "en": "Won",
+  "es": ""
+ },
+ {
+  "id": "0xE9866A",
+  "clase": "suelto",
+  "en": "Battle!",
+  "es": ""
+ },
+ {
+  "id": "0xEF9B09",
+  "clase": "suelto",
+  "en": "DÍ",
+  "es": ""
+ },
+ {
+  "id": "0x1082345",
+  "clase": "suelto",
+  "en": "t{MN}á",
+  "es": ""
+ },
+ {
+  "id": "0x118C900",
+  "clase": "dialogo",
+  "en": "                :EA",
+  "es": ""
+ },
+ {
+  "id": "0x118C901",
+  "clase": "dialogo",
+  "en": "               :EA",
+  "es": ""
+ },
+ {
+  "id": "0x118C902",
+  "clase": "dialogo",
+  "en": "              :EA",
+  "es": ""
+ },
+ {
+  "id": "0x118C903",
+  "clase": "dialogo",
+  "en": "             :EA",
+  "es": ""
+ },
+ {
+  "id": "0x1191D37",
+  "clase": "suelto",
+  "en": "E\\nE",
+  "es": ""
+ },
+ {
+  "id": "0x121C068",
+  "clase": "suelto",
+  "en": "Ó z",
+  "es": ""
+ },
+ {
+  "id": "0x13337C4",
+  "clase": "suelto",
+  "en": "Œ Á  í{ZWS}",
+  "es": ""
+ },
+ {
+  "id": "0x1382CD0",
+  "clase": "dialogo",
+  "en": "v w x y z ▶ \\l \\p {NAME_END}{PH_00}\\n ",
+  "es": ""
+ },
+ {
+  "id": "0x13FAF05",
+  "clase": "suelto",
+  "en": "♂ É Ó",
+  "es": ""
+ },
+ {
+  "id": "0x140EE95",
+  "clase": "suelto",
+  "en": "FALSE",
+  "es": ""
+ },
+ {
+  "id": "0x140EEB1",
+  "clase": "tabla",
+  "en": "Continue…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140EEBF",
+  "clase": "tabla",
+  "en": "Utilities…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140EECE",
+  "clase": "tabla",
+  "en": "Scripts…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140EEDB",
+  "clase": "tabla",
+  "en": "Flags & Vars…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140EEFD",
+  "clase": "tabla",
+  "en": "Give X…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140EF09",
+  "clase": "tabla",
+  "en": "Fill PC/Pockets…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140EF1E",
+  "clase": "tabla",
+  "en": "Sound…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140EF29",
+  "clase": "tabla",
+  "en": "Access PC…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140EF38",
+  "clase": "tabla",
+  "en": "Cancel",
+  "es": ""
+ },
+ {
+  "id": "0x140EF3F",
+  "clase": "tabla",
+  "en": "Reload Map",
+  "es": ""
+ },
+ {
+  "id": "0x140EF4A",
+  "clase": "tabla",
+  "en": "Captain Toad",
+  "es": ""
+ },
+ {
+  "id": "0x140EF57",
+  "clase": "tabla",
+  "en": "Disable Randomizer",
+  "es": ""
+ },
+ {
+  "id": "0x140EF6A",
+  "clase": "tabla",
+  "en": "Destroy Follower",
+  "es": ""
+ },
+ {
+  "id": "0x140EF7B",
+  "clase": "tabla",
+  "en": "Increment Level Cap",
+  "es": ""
+ },
+ {
+  "id": "0x140EF8F",
+  "clase": "tabla",
+  "en": "Decrement Level Cap",
+  "es": ""
+ },
+ {
+  "id": "0x140EFA3",
+  "clase": "tabla",
+  "en": "Start Credits",
+  "es": ""
+ },
+ {
+  "id": "0x140EFB1",
+  "clase": "tabla",
+  "en": "Toggle Nuzlocke",
+  "es": ""
+ },
+ {
+  "id": "0x140EFC1",
+  "clase": "tabla",
+  "en": "Heal Party",
+  "es": ""
+ },
+ {
+  "id": "0x140EFCC",
+  "clase": "tabla",
+  "en": "Fly to map…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140EFDC",
+  "clase": "tabla",
+  "en": "Warp to map warp…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140EFF2",
+  "clase": "suelto",
+  "en": "Group: {STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n\\n{STR_VAR_3}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F00A",
+  "clase": "suelto",
+  "en": "Map: {STR_VAR_1}{CLEAR_TO 5A}\\nMapSec:{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}\\n{STR_VAR_3}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F02C",
+  "clase": "suelto",
+  "en": "Warp:{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_3}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F04D",
+  "clase": "tabla",
+  "en": "Poison all mons",
+  "es": ""
+ },
+ {
+  "id": "0x140F05D",
+  "clase": "tabla",
+  "en": "SaveBlock Space…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F072",
+  "clase": "tabla",
+  "en": "ROM space…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F081",
+  "clase": "tabla",
+  "en": "Set weather…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F092",
+  "clase": "suelto",
+  "en": "Weather Id: {STR_VAR_3}\\n{STR_VAR_1}\\n{STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x140F0A7",
+  "clase": "tabla",
+  "en": "Check Wall Clock…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F0BD",
+  "clase": "tabla",
+  "en": "Set Wall Clock…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F0D1",
+  "clase": "tabla",
+  "en": "Watch Credits…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F0E4",
+  "clase": "tabla",
+  "en": "Trainer name",
+  "es": ""
+ },
+ {
+  "id": "0x140F0F1",
+  "clase": "tabla",
+  "en": "Toggle T. Gender",
+  "es": ""
+ },
+ {
+  "id": "0x140F102",
+  "clase": "tabla",
+  "en": "New Trainer Id",
+  "es": ""
+ },
+ {
+  "id": "0x140F111",
+  "clase": "tabla",
+  "en": "Clear Storage Boxes",
+  "es": ""
+ },
+ {
+  "id": "0x140F125",
+  "clase": "tabla",
+  "en": "CHEAT Start",
+  "es": ""
+ },
+ {
+  "id": "0x140F131",
+  "clase": "tabla",
+  "en": "Hatch an Egg",
+  "es": ""
+ },
+ {
+  "id": "0x140F13E",
+  "clase": "tabla",
+  "en": "Set Flag XYZ…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F150",
+  "clase": "suelto",
+  "en": "Flag: {STR_VAR_1}{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}\\n{STR_VAR_3}",
+  "es": ""
+ },
+ {
+  "id": "0x140F173",
+  "clase": "tabla",
+  "en": "Set Var XYZ…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F192",
+  "clase": "suelto",
+  "en": "Var: {STR_VAR_1}{CLEAR_TO 5A}\\nVal: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x140F1AB",
+  "clase": "suelto",
+  "en": "Var: {STR_VAR_1}{CLEAR_TO 5A}\\nVal: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x140F1C4",
+  "clase": "tabla",
+  "en": "Pokédex Flags All",
+  "es": ""
+ },
+ {
+  "id": "0x140F1D6",
+  "clase": "tabla",
+  "en": "Pokédex Flags Reset",
+  "es": ""
+ },
+ {
+  "id": "0x140F1EA",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Pokédex",
+  "es": ""
+ },
+ {
+  "id": "0x140F1FB",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}NatDex",
+  "es": ""
+ },
+ {
+  "id": "0x140F20B",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}PokéNav",
+  "es": ""
+ },
+ {
+  "id": "0x140F21C",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Running Shoes",
+  "es": ""
+ },
+ {
+  "id": "0x140F233",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Fly Flags",
+  "es": ""
+ },
+ {
+  "id": "0x140F246",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}All badges",
+  "es": ""
+ },
+ {
+  "id": "0x140F25A",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Frontier Pass",
+  "es": ""
+ },
+ {
+  "id": "0x140F271",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Collision OFF",
+  "es": ""
+ },
+ {
+  "id": "0x140F288",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Encounter OFF",
+  "es": ""
+ },
+ {
+  "id": "0x140F29F",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}TrainerSee OFF",
+  "es": ""
+ },
+ {
+  "id": "0x140F2B7",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}BagUse OFF",
+  "es": ""
+ },
+ {
+  "id": "0x140F2CB",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Catching OFF",
+  "es": ""
+ },
+ {
+  "id": "0x140F2E1",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Jumping OFF",
+  "es": ""
+ },
+ {
+  "id": "0x140F2F6",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Level Scaling OFF",
+  "es": ""
+ },
+ {
+  "id": "0x140F311",
+  "clase": "tabla",
+  "en": "Wild…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F31B",
+  "clase": "tabla",
+  "en": "Wild Double…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F32C",
+  "clase": "tabla",
+  "en": "Single…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F338",
+  "clase": "tabla",
+  "en": "Double…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F344",
+  "clase": "tabla",
+  "en": "Multi…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F34F",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Check bad move",
+  "es": ""
+ },
+ {
+  "id": "0x140F360",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Try to faint",
+  "es": ""
+ },
+ {
+  "id": "0x140F36F",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Check viability",
+  "es": ""
+ },
+ {
+  "id": "0x140F381",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Setup first turn",
+  "es": ""
+ },
+ {
+  "id": "0x140F394",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Risky",
+  "es": ""
+ },
+ {
+  "id": "0x140F39C",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Prefer strongest move",
+  "es": ""
+ },
+ {
+  "id": "0x140F3B4",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Prefer baton pass",
+  "es": ""
+ },
+ {
+  "id": "0x140F3C8",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Double battle",
+  "es": ""
+ },
+ {
+  "id": "0x140F3D8",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Hp aware",
+  "es": ""
+ },
+ {
+  "id": "0x140F3E3",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Negate unaware",
+  "es": ""
+ },
+ {
+  "id": "0x140F3F4",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Will suicide",
+  "es": ""
+ },
+ {
+  "id": "0x140F403",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Help partner",
+  "es": ""
+ },
+ {
+  "id": "0x140F412",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Prefer status moves",
+  "es": ""
+ },
+ {
+  "id": "0x140F428",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Stall",
+  "es": ""
+ },
+ {
+  "id": "0x140F430",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Screener",
+  "es": ""
+ },
+ {
+  "id": "0x140F43B",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Smart switching",
+  "es": ""
+ },
+ {
+  "id": "0x140F44D",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Ace pokemon",
+  "es": ""
+ },
+ {
+  "id": "0x140F45B",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Omniscient",
+  "es": ""
+ },
+ {
+  "id": "0x140F468",
+  "clase": "tabla",
+  "en": "Grass…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F473",
+  "clase": "tabla",
+  "en": "Long grass…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F483",
+  "clase": "tabla",
+  "en": "Sand…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F48D",
+  "clase": "tabla",
+  "en": "Underwater…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F49D",
+  "clase": "tabla",
+  "en": "Water…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F4A8",
+  "clase": "tabla",
+  "en": "Pond…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F4B2",
+  "clase": "tabla",
+  "en": "Mountain…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F4C0",
+  "clase": "tabla",
+  "en": "Cave…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F4CA",
+  "clase": "tabla",
+  "en": "Building…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F4D8",
+  "clase": "tabla",
+  "en": "Plain…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F4E3",
+  "clase": "tabla",
+  "en": "Give item XYZ…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F4F6",
+  "clase": "suelto",
+  "en": "Quantity:{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n\\n{STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x140F50D",
+  "clase": "suelto",
+  "en": "Item Id: {STR_VAR_3}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n\\n{STR_VAR_2}",
+  "es": ""
+ }
+]

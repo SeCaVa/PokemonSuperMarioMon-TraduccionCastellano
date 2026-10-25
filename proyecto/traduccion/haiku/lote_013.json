@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "0x35B392",
+  "clase": "dialogo",
+  "en": "MARIO!\\pThank you again for coming out to my\\nshow. It takes a lot for me to write all\\lmy material and perform it in front of\\leveryone.\\pNOT!\\pAll this comes natural, isn’t that wild!\\nJust like…WILD BATTLES!\\pBAHAHAHAHAHA I told you it comes\\nnatural!\\pHere’s a little something for you."
+ },
+ {
+  "id": "0x35B4AB",
+  "clase": "dialogo",
+  "en": "What? Were you expecting another\\nflier?\\pIf that’s your wish, you’re gonna have\\nto take it from my…MONKEY’s PAW! OH I AM\\lGOOD!"
+ },
+ {
+  "id": "0x35B529",
+  "clase": "dialogo",
+  "en": "Come back anytime. I perform literally\\nevery day!"
+ },
+ {
+  "id": "0x35B55B",
+  "clase": "dialogo",
+  "en": "This is MY seat!\\pI’m always here 12 hours before a show\\nstarts.\\pDon’t challenge me."
+ },
+ {
+  "id": "0x35B5AF",
+  "clase": "dialogo",
+  "en": "I’ve always pitched for a slam poetry\\nnight, but it keeps getting rejected\\lwhen I tell them it’s not about slamming\\lKONGs to the ground."
+ },
+ {
+  "id": "0x35B6B4",
+  "clase": "dialogo",
+  "en": "My boy has a really tough time putting\\ndown that device and doing anything,\\llike taking a shower.\\pI thought I bought him a new game that\\nwould teach him how to take a shower,\\lbut apparently you can’t play a disc on\\la cartridge device.\\pNone of it makes sense to me, so I hope\\nit’s more useful to you than him."
+ },
+ {
+  "id": "0x35B8D9",
+  "clase": "dialogo",
+  "en": "Monkeese? I’ll learn that easy! Listen!\\pE aaa O!"
+ },
+ {
+  "id": "0x35B92B",
+  "clase": "dialogo",
+  "en": "I’m not going to translate that."
+ },
+ {
+  "id": "0x35BA52",
+  "clase": "dialogo",
+  "en": "It’s customary to gift a KONG their\\nfirst kart once they learn how to crawl.\\pWhy learn how to walk when you can\\ndrive!"
+ },
+ {
+  "id": "0x35BAC9",
+  "clase": "dialogo",
+  "en": "Aaaeee. Eee A A!\\p(It’s customary to gift a KONG their\\nfirst kart once they learn how to crawl.\\pWhy learn how to walk when you can\\ndrive!)"
+ },
+ {
+  "id": "0x35BB53",
+  "clase": "dialogo",
+  "en": "A? Eee a oo."
+ },
+ {
+  "id": "0x35BB60",
+  "clase": "dialogo",
+  "en": "Road work ahead? Yeah, I sure hope it\\ndoes."
+ },
+ {
+  "id": "0x35BB8C",
+  "clase": "dialogo",
+  "en": "A? Eee a oo.\\p(Road work ahead? Yeah, I sure hope it\\ndoes.)"
+ },
+ {
+  "id": "0x35BCA1",
+  "clase": "dialogo",
+  "en": "I.\\pLOVE.\\pSUPER.\\pMARIO.\\pBROS.\\p3."
+ },
+ {
+  "id": "0x35BD8F",
+  "clase": "dialogo",
+  "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?"
+ },
+ {
+  "id": "0x35BE6F",
+  "clase": "dialogo",
+  "en": "Your photo in JUNGLE KINGDOM should be\\nposted now!\\pJust go to my account\\nfottocap.bsky.social!"
+ },
+ {
+  "id": "0x35BECE",
+  "clase": "dialogo",
+  "en": "Hey, MARIO! It’s me, FOTTO!\\pWant a picture taken for your time in\\nJUNGLE KINGDOM?"
+ },
+ {
+  "id": "0x35C59C",
+  "clase": "dialogo",
+  "en": "MARIO! You’re back! DONKEY KONG is\\nwaiting."
+ },
+ {
+  "id": "0x35C5C8",
+  "clase": "dialogo",
+  "en": "Here we are. Good luck, MARIO."
+ },
+ {
+  "id": "0x35C5E7",
+  "clase": "suelto",
+  "en": "CRANKY KONG"
+ },
+ {
+  "id": "0x35C5F3",
+  "clase": "dialogo",
+  "en": "MARIO! It’s great to see you again. I’ve\\nbeen coming up with new material and\\lI’ve been dying to tell you."
+ },
+ {
+  "id": "0x35C65E",
+  "clase": "dialogo",
+  "en": "Where does a KONG go to train their\\nCAPTURES?"
+ },
+ {
+  "id": "0x35C68C",
+  "clase": "dialogo",
+  "en": "What do you call KONGs that are best\\nfriends?"
+ },
+ {
+  "id": "0x35C6BA",
+  "clase": "dialogo",
+  "en": "THE JUNGLE GYM!"
+ },
+ {
+  "id": "0x35C6CA",
+  "clase": "dialogo",
+  "en": "PrimAPES!"
+ },
+ {
+  "id": "0x35C6D4",
+  "clase": "dialogo",
+  "en": "I bet you want another flyer, MARIO!\\nTake one, I insist!"
+ },
+ {
+  "id": "0x35C70D",
+  "clase": "dialogo",
+  "en": "CRANKY KONG gives you another flier for\\nhis comedy night."
+ },
+ {
+  "id": "0x35C747",
+  "clase": "dialogo",
+  "en": "Anyway!"
+ },
+ {
+  "id": "0x35C74F",
+  "clase": "dialogo",
+  "en": "Ahem!"
+ },
+ {
+  "id": "0x35C755",
+  "clase": "dialogo",
+  "en": "He’s the leader of the bunch! You know\\nhim well!"
+ },
+ {
+  "id": "0x35C78A",
+  "clase": "dialogo",
+  "en": "D! K!\\pDONKEY! KONG!"
+ },
+ {
+  "id": "0x35C79E",
+  "clase": "dialogo",
+  "en": "Ooo…"
+ },
+ {
+  "id": "0x35C7A3",
+  "clase": "dialogo",
+  "en": "D! K!\\pDONKEY KONG HAS LOST!"
+ },
+ {
+  "id": "0x35C7BF",
+  "clase": "dialogo",
+  "en": "Well, that’s a shame, but I’m not\\nsurprised."
+ },
+ {
+  "id": "0x35C7EC",
+  "clase": "dialogo",
+  "en": "DK, why don’t you make like a banana and\\nsplit."
+ },
+ {
+  "id": "0x35C81C",
+  "clase": "dialogo",
+  "en": "I believe this belongs to you."
+ },
+ {
+  "id": "0x35C842",
+  "clase": "dialogo",
+  "en": "Come by J-Apes to see my show!"
+ },
+ {
+  "id": "0x35C861",
+  "clase": "dialogo",
+  "en": "OOO!"
+ },
+ {
+  "id": "0x35C866",
+  "clase": "dialogo",
+  "en": "Greetings. You must be MARIO, no?\\pAre you ready to face DONKEY KONG in a\\nWILD BATTLE?"
+ },
+ {
+  "id": "0x35C8BC",
+  "clase": "dialogo",
+  "en": "Then I suggest you turn back and\\nprepare yourself."
+ },
+ {
+  "id": "0x35C8EF",
+  "clase": "dialogo",
+  "en": "Very well. Please follow me."
+ },
+ {
+  "id": "0x35C90C",
+  "clase": "dialogo",
+  "en": "MARIO! What a surprise to see you SWING\\nby!"
+ },
+ {
+  "id": "0x35C938",
+  "clase": "dialogo",
+  "en": "No? Like swinging on vines and tree\\nbranches?\\pYou’re right, I’m just trying to be…"
+ },
+ {
+  "id": "0x35C98B",
+  "clase": "dialogo",
+  "en": "U-CHEEKY!"
+ },
+ {
+  "id": "0x35C995",
+  "clase": "dialogo",
+  "en": "{FONT 00}I knew you all were going to love that-I\\nhad that planned for a while-and using\\lit with a bait and switch-that’s\\lgreat-I’m hilarious-here’s a flier."
+ },
+ {
+  "id": "0x35CA2D",
+  "clase": "dialogo",
+  "en": "Now, DONKEY KONG. What did I tell you\\nabout throwing yourself into battle?"
+ },
+ {
+  "id": "0x35CA78",
+  "clase": "dialogo",
+  "en": "That’s right, only losers do that."
+ },
+ {
+  "id": "0x35CA9B",
+  "clase": "dialogo",
+  "en": "Well as much as I hate to admit it,\\nDONKEY KONG, and by extension, the\\lKONGS, have lost to both the MARIO\\lbrothers."
+ },
+ {
+  "id": "0x35CB0F",
+  "clase": "dialogo",
+  "en": "MARIO received the JUNGLE KINGDOM\\nPOWER STAR!"
+ },
+ {
+  "id": "0x35CB3D",
+  "clase": "dialogo",
+  "en": "And don’t forget this!"
+ },
+ {
+  "id": "0x35CB54",
+  "clase": "dialogo",
+  "en": "Wait, that gave me an idea…\\pWhat do you call a plumber struggling on\\na clogged toilet?"
+ },
+ {
+  "id": "0x35CBAB",
+  "clase": "dialogo",
+  "en": "HEAVY DOODY!"
+ },
+ {
+  "id": "0x35D6E8",
+  "clase": "dialogo",
+  "en": "Sorry, LADY PAULINE has restricted\\nentrance to the SEWERS.\\pYou’re gonna need official permission if\\nya wanna enter."
+ },
+ {
+  "id": "0x35D75C",
+  "clase": "dialogo",
+  "en": "Oh! You have permission from LADY\\nPAULINE? Go right ahead."
+ },
+ {
+  "id": "0x35D797",
+  "clase": "dialogo",
+  "en": "Great job in the sewers! Now we can\\nfinally get back to our everyday lives."
+ },
+ {
+  "id": "0x35D7E3",
+  "clase": "dialogo",
+  "en": "Good luck down there, pal. Word is\\nBOWSER’s minions have been seen going\\linto the sewers."
+ },
+ {
+  "id": "0x35D83D",
+  "clase": "dialogo",
+  "en": "Skibidi Toadlet"
+ },
+ {
+  "id": "0x35D84D",
+  "clase": "dialogo",
+  "en": "NEW DONK CITY is where dreams are made!\\pWhat’s my dream? I’m going to become a\\nplumber, just like you!"
+ },
+ {
+  "id": "0x35D8B4",
+  "clase": "dialogo",
+  "en": "MAYOR PAULINE does so much for the\\ncity. She manages, battles, sings,\\lraces. Ah…what I’d do to go on a date\\lwith her.\\pAsk her out? But I don’t have anything\\nto give her!\\pWait, MARIO! Do you have a HEART SCALE?"
+ },
+ {
+  "id": "0x35D986",
+  "clase": "dialogo",
+  "en": "You do? Can I please have it?\\nPleeeeeaaaase?"
+ },
+ {
+  "id": "0x35D9B3",
+  "clase": "dialogo",
+  "en": "THANK YOU MARIO!\\pYOU WON’T REGRET THIS!"
+ },
+ {
+  "id": "0x35D9DB",
+  "clase": "dialogo",
+  "en": "Oh, that’s ok…"
+ },
+ {
+  "id": "0x35D9EA",
+  "clase": "dialogo",
+  "en": "Oh, it doesn’t look like you do…"
+ },
+ {
+  "id": "0x35DA0B",
+  "clase": "dialogo",
+  "en": "My big bro and I love coming to the\\nMETRO KINGDOM when we have enough\\lsaved up.\\pHe’s autistic, so sometimes he gets a\\nlittle overwhelmed with all the lights\\land noise. We always like to visit a\\lpark, and he’ll wear his headphones to\\lrelax.\\pHe really likes watching these GOOMBAs\\nplay."
+ },
+ {
+  "id": "0x35DB2A",
+  "clase": "dialogo",
+  "en": "My stack and I are playing tag! Don’t\\nget in our way!"
+ },
+ {
+  "id": "0x35DB60",
+  "clase": "dialogo",
+  "en": "I had a friend tell me that I’m not going\\nto get my wings unless I take a leap of\\lfaith.\\pI told them, ’No thank you, I’d rather\\nstay on the ground’."
+ },
+ {
+  "id": "0x35DBF5",
+  "clase": "dialogo",
+  "en": "Considering all the big places you can\\ngo to, NEW DONK CITY is probably the\\lmost tame.\\pIt’s nothing like scam-CITY or\\ncrypto-KINGDOM."
+ },
+ {
+  "id": "0x35DC7B",
+  "clase": "suelto",
+  "en": "TOURIST"
+ },
+ {
+  "id": "0x35DC83",
+  "clase": "dialogo",
+  "en": "Hey! I’m walkin’ here!"
+ },
+ {
+  "id": "0x35DC9A",
+  "clase": "dialogo",
+  "en": "What to do, what to do…"
+ },
+ {
+  "id": "0x35DCB2",
+  "clase": "dialogo",
+  "en": "Welcome! Is this your first time in NEW\\nDONK CITY?\\pHead to the CITY HALL, there’s usually\\nsomething fun happening there!"
+ },
+ {
+  "id": "0x35DD2B",
+  "clase": "dialogo",
+  "en": "Rise and grind, gaymers."
+ },
+ {
+  "id": "0x35DD44",
+  "clase": "suelto",
+  "en": "WORKER"
+ },
+ {
+  "id": "0x35DD4B",
+  "clase": "dialogo",
+  "en": "Yup."
+ },
+ {
+  "id": "0x35DD50",
+  "clase": "dialogo",
+  "en": "Mhm."
+ },
+ {
+  "id": "0x35DD55",
+  "clase": "suelto",
+  "en": "FOTTO"
+ },
+ {
+  "id": "0x35DD5B",
+  "clase": "dialogo",
+  "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?"
+ },
+ {
+  "id": "0x35DE3B",
+  "clase": "dialogo",
+  "en": "Your photo in NEW DONK CITY should be\\nposted now!\\pJust go to my account\\nfottocap.bsky.social!"
+ },
+ {
+  "id": "0x35DE99",
+  "clase": "dialogo",
+  "en": "Hey, MARIO! It’s me, FOTTO!\\pWant another picture taken for your\\ntime in NEW DONK CITY?"
+ },
+ {
+  "id": "0x35DEF0",
+  "clase": "dialogo",
+  "en": "I can’t believe we’re out of the desert!\\pFinally, I can enjoy some famous NEW\\nDONK spaghetti!"
+ },
+ {
+  "id": "0x35DF59",
+  "clase": "dialogo",
+  "en": "No more sandy desert! HELLO CONCRETE\\nJUNGLE!"
+ },
+ {
+  "id": "0x35DF86",
+  "clase": "dialogo",
+  "en": "Great, why don’t you stand over there."
+ },
+ {
+  "id": "0x35DFAD",
+  "clase": "dialogo",
+  "en": "Perfect, now how about a SUPER MARIO\\nSUPER JUMP for the camera!"
+ },
+ {
+  "id": "0x35DFED",
+  "clase": "dialogo",
+  "en": "Your photo is uploading, check it out\\nlater!\\pJust go to my account\\nfottocap.bsky.social!"
+ },
+ {
+  "id": "0x35E046",
+  "clase": "dialogo",
+  "en": "The street lamp is broken."
+ },
+ {
+  "id": "0x35E061",
+  "clase": "dialogo",
+  "en": "Banana."
+ },
+ {
+  "id": "0x35E069",
+  "clase": "dialogo",
+  "en": "Botoqueta."
+ },
+ {
+  "id": "0x35E074",
+  "clase": "dialogo",
+  "en": "Bwaaaaa?"
+ },
+ {
+  "id": "0x35E07D",
+  "clase": "dialogo",
+  "en": "Awabanas."
+ },
+ {
+  "id": "0x35E087",
+  "clase": "dialogo",
+  "en": "Pettolo."
+ },
+ {
+  "id": "0x35E090",
+  "clase": "dialogo",
+  "en": "Fwuur."
+ },
+ {
+  "id": "0x35E097",
+  "clase": "dialogo",
+  "en": "You got it boss."
+ },
+ {
+  "id": "0x35E0A8",
+  "clase": "dialogo",
+  "en": "Hehehehe."
+ },
+ {
+  "id": "0x35E0B2",
+  "clase": "dialogo",
+  "en": "Squebaba."
+ },
+ {
+  "id": "0x35E0C5",
+  "clase": "dialogo",
+  "en": "Man in red and blue, you made it back\\nwith the LONG THINGY-THING, the SHORT\\lGIZMO-GADGET, and the SECRET\\lINGREDIENT!\\pYour help is starting to make me think\\nyou want to be a minion for the great\\lFELONIUS.\\pSo, I will give you something I give to\\nall of my MINIONS."
+ },
+ {
+  "id": "0x35E1CC",
+  "clase": "dialogo",
+  "en": "I do not know when I will see you again,\\nman in red and blue, but I hope it is\\lwhen I have stolen-I MEAN-landed on\\lthe moon! Goodbye!"
+ },
+ {
+  "id": "0x35E252",
+  "clase": "dialogo",
+  "en": "Missing all together."
+ },
+ {
+  "id": "0x35E268",
+  "clase": "dialogo",
+  "en": "Man in red and blue, it is so good to see\\nyou again.\\pThe MINION you traded me has been a\\nfantastic minion, and I have been able\\lto grow my work force exponentially.\\lThere is one teensy tiny problem.\\pMy MINIONs hate water, and they refuse\\nto go into the sewer to retrieve the\\lparts I need for my master plan to\\lsteal-I MEAN-go to the moon!\\pIf you find my 3 parts, I can reward you\\nwith something.\\pOk, so I need a LONG THINGY-THING, a\\nSHORT GIZMO-GADGET, and a SECRET\\lINGREDIENT. Simple!"
+ },
+ {
+  "id": "0x35E45A",
+  "clase": "dialogo",
+  "en": "{FONT 00}Keke. Want to go to my secret spot?"
+ },
+ {
+  "id": "0x35E481",
+  "clase": "dialogo",
+  "en": "{FONT 00}Keke. Want to go back to the street?"
+ },
+ {
+  "id": "0x35E4A9",
+  "clase": "suelto",
+  "en": "KAMEK"
+ },
+ {
+  "id": "0x35E4AF",
+  "clase": "dialogo",
+  "en": "LORD BOWSER PLEASE SAVE ME!"
+ },
+ {
+  "id": "0x35E4CB",
+  "clase": "dialogo",
+  "en": "WE’RE NOT DONE WITH YOU!"
+ },
+ {
+  "id": "0x35E4E4",
+  "clase": "dialogo",
+  "en": "GUYS I FOUND A BLUE SHELL!"
+ },
+ {
+  "id": "0x35E4FF",
+  "clase": "dialogo",
+  "en": "{FONT 00}oooooow…"
+ },
+ {
+  "id": "0x35E50B",
+  "clase": "dialogo",
+  "en": "Hey there. Thanks again for earlier, I\\nreally appreciate it."
+ },
+ {
+  "id": "0x35E548",
+  "clase": "dialogo",
+  "en": "Hey man, what’s up?\\pMe? I’m just… vibing I guess.\\pWanna join me?"
+ },
+ {
+  "id": "0x35E589",
+  "clase": "dialogo",
+  "en": "Cool. Make yourself comfortable."
+ },
+ {
+  "id": "0x35E5AA",
+  "clase": "dialogo",
+  "en": "Sometimes, it’s nice to just take a\\nbreather and take in the sights, ya\\lknow?\\pEveryone around us is so busy, always in\\na rush… Don’t you think they should\\lslow it down?\\pThat’s what I’m trying to do, at least.\\pRecently, I’ve been so overwhelmed with\\ntrying to finish an important project\\lof mine. It means everything to me, and\\lI wanna see it to fruition no matter\\lwhat.\\pBut in that pursuit, I’ve burned myself\\nout pretty badly. That’s when I decided\\lto get up.\\pI got up, walked out of my house, and\\ncame here.\\pAnd here I’ve remained. Just. Taking it\\nall in.\\pIt’s nice."
+ },
+ {
+  "id": "0x35E7E3",
+  "clase": "dialogo",
+  "en": "Sorry about that. Rambling, I mean.\\pThanks though… I appreciate it. Here, I\\nwant you to have this."
+ },
+ {
+  "id": "0x35E846",
+  "clase": "dialogo",
+  "en": "Never forget to cherish your time. It’s\\nimportant.\\pGo on, I won’t keep you any longer."
+ },
+ {
+  "id": "0x35E89D",
+  "clase": "dialogo",
+  "en": "Fair enough."
+ },
+ {
+  "id": "0x35E8AA",
+  "clase": "dialogo",
+  "en": "I hope you put that rod to good use."
+ },
+ {
+  "id": "0x35E8CF",
+  "clase": "dialogo",
+  "en": "Nothing’s biting… Maybe I just don’t\\ngot it anymore.\\pHey, take my rod."
+ },
+ {
+  "id": "0x35E916",
+  "clase": "dialogo",
+  "en": "Don’t ask."
+ },
+ {
+  "id": "0x35E921",
+  "clase": "dialogo",
+  "en": "JUMP UP\\nSUPER STAR"
+ },
+ {
+  "id": "0x35F5F7",
+  "clase": "suelto",
+  "en": "ÑÑÑ \\nLooks like LUIGI is battling PAULINE.\\nDo you want to join the crowd?"
+ },
+ {
+  "id": "0x35F5FC",
+  "clase": "dialogo",
+  "en": "Looks like LUIGI is battling PAULINE.\\nDo you want to join the crowd?"
+ },
+ {
+  "id": "0x35F641",
+  "clase": "dialogo",
+  "en": "Better make sure you’re ready for this\\ncommitment."
+ },
+ {
+  "id": "0x35F674",
+  "clase": "suelto",
+  "en": "LUIGI"
+ },
+ {
+  "id": "0x35F67A",
+  "clase": "dialogo",
+  "en": "Take that PAULINE!\\nPrivate! Use RAZOR SHELL!"
+ },
+ {
+  "id": "0x35F6A7",
+  "clase": "dialogo",
+  "en": "LUIGI is the victor!"
+ },
+ {
+  "id": "0x35F6C2",
+  "clase": "dialogo",
+  "en": "LU-I-GI! LU-I-GI! LU-I-GI!"
+ },
+ {
+  "id": "0x35F6DD",
+  "clase": "dialogo",
+  "en": "Aww, you’re all so kind, and you make\\nthis so much fun!"
+ },
+ {
+  "id": "0x35F715",
+  "clase": "suelto",
+  "en": "PAULINE"
+ },
+ {
+  "id": "0x35F71D",
+  "clase": "dialogo",
+  "en": "Great idea to battle outside, LUIGI! I\\nneed to return to some mayoral duties,\\lso I’ll be seeing you around."
+ },
+ {
+  "id": "0x35F789",
+  "clase": "dialogo",
+  "en": "MARIO! You finally made it to NEW DONK\\nCITY! I was wondering when you’d get\\lhere.\\pI would have waited for you to watch me\\nbattle PAULINE, but she’s on a strict\\lschedule. So I had to take my chance.\\pHey, it feels like forever ago since we\\nhad a good battle! Let’s have one right\\lnow!"
+ },
+ {
+  "id": "0x35F8A4",
+  "clase": "dialogo",
+  "en": "Are we actually gonna watch the MARIO\\nBROS. battle each other?!"
+ },
+ {
+  "id": "0x35F8E4",
+  "clase": "dialogo",
+  "en": "What’s MARIO’s team be?! I mean, they\\nboth have at least 5 POWER STARs!"
+ },
+ {
+  "id": "0x35F92C",
+  "clase": "dialogo",
+  "en": "Let me heal your party up before we do\\nthis."
+ },
+ {
+  "id": "0x35F959",
+  "clase": "dialogo",
+  "en": "Let’s-a-go!"
+ },
+ {
+  "id": "0x35F965",
+  "clase": "dialogo",
+  "en": "Bro!\\nThere’s no way you lose to PAULINE!"
+ },
+ {
+  "id": "0x35F98E",
+  "clase": "dialogo",
+  "en": "Wow bro, you sure are strong! MISS\\nPAULINE is going to be no match for\\lyou!\\pSay, have you seen BOWSER around? I\\ngot to NEW DONK CITY and haven’t seen\\lhim anywhere, but I’m sure he’s not up to\\lany trouble.\\pI’ve been teaching him the power of\\nfriendship!\\pLiterally, I taught him the move RETURN!\\pAnyway, NEW DONK CITY is really big, so\\nI’m going to explore a bit before moving\\lon to WORLD 7. Later bro!"
+ },
+ {
+  "id": "0x35FB1F",
+  "clase": "dialogo",
+  "en": "Excuse me, I have to take this."
+ },
+ {
+  "id": "0x35FB3F",
+  "clase": "dialogo",
+  "en": "{FONT 00}The lime has been picked by the apple…\\p…\\p…no it’s not dumb, it makes sense…\\p…\\p…the SEWERS?…"
+ },
+ {
+  "id": "0x35FB9E",
+  "clase": "dialogo",
+  "en": "I MEAN UH…I’m having…toilet\\ntroubles…{FONT 00}I’ll be in the SEWERS\\limmediately!"
+ },
+ {
+  "id": "0x35FBE9",
+  "clase": "dialogo",
+  "en": "YEAH! BEAT THE SNOT OUT OF HER, LUIGI!"
+ },
+ {
+  "id": "0x35FC10",
+  "clase": "dialogo",
+  "en": "Oh man… Is LUIGI gonna win?"
+ },
+ {
+  "id": "0x35FC2C",
+  "clase": "dialogo",
+  "en": "What a battle! LUIGI is really good at\\nthe C.A.P. CHALLENGE, isn’t he?"
+ },
+ {
+  "id": "0x35FC73",
+  "clase": "dialogo",
+  "en": "Hmph. LUIGI has come a long ways, it\\nseems. I should’ve read the data better\\land bet on him instead of PAULINE."
+ },
+ {
+  "id": "0x35FCE3",
+  "clase": "dialogo",
+  "en": "I’m gonna have to reevaluate my C.A.P.\\ntrainers-to-watch list online after\\lthat one…\\pYou’ll stay consistent, won’t you\\nMARIO?"
+ },
+ {
+  "id": "0x35FD61",
+  "clase": "dialogo",
+  "en": "LADY PAULINE! You can do it!"
+ },
+ {
+  "id": "0x35FD7E",
+  "clase": "dialogo",
+  "en": "Dangit! PAULINE went and lost to your\\nbrother of all people!"
+ },
+ {
+  "id": "0x35FDBB",
+  "clase": "dialogo",
+  "en": "These C.A.P. battles are so exciting!"
+ },
+ {
+  "id": "0x35FDE1",
+  "clase": "dialogo",
+  "en": "I say, maybe I should sign up to\\nparticipate in the C.A.P. CHALLENGE!"
+ },
+ {
+  "id": "0x35FE27",
+  "clase": "dialogo",
+  "en": "So this is why everyone has been trying\\nto get to METRO KINGDOM!"
+ },
+ {
+  "id": "0x35FE68",
+  "clase": "dialogo",
+  "en": "I traveled to the METRO KINGDOM from\\nTOSTARENA in order to complain about\\lthe pipe issues, but now I don’t want to\\lleave!"
+ },
+ {
+  "id": "0x35FEEF",
+  "clase": "dialogo",
+  "en": "MARIO! It’s me! CAPTAIN TOAD! Fancy\\nmeeting you here of all places, huh?\\lHere, have a little something from me to\\lyou."
+ },
+ {
+  "id": "0x35FF66",
+  "clase": "dialogo",
+  "en": "That handy little charm will help you\\nrecruit new CAPTURES to your party!\\lPretty great, am I right?\\pWell then, I’ll be continuing on with my\\njourney. Maybe I’ll see you again\\lsometime!"
+ },
+ {
+  "id": "0x36001F",
+  "clase": "dialogo",
+  "en": "Wow, great battle, bro! Now there’s only\\n2 POWER STARS left.\\pWe’ve sure gone a long way from TOAD\\nTOWN, so we can’t stop now!\\pCome on, onto WORLD 7!"
+ },
+ {
+  "id": "0x3600B8",
+  "clase": "dialogo",
+  "en": "Oh, about that."
+ },
+ {
+  "id": "0x3600C8",
+  "clase": "dialogo",
+  "en": "I heard that the WORLD 7 WARP PIPE is\\nout of service."
+ },
+ {
+  "id": "0x3600FE",
+  "clase": "dialogo",
+  "en": "Another one? What’s going on at the\\nWARP ZONE?"
+ },
+ {
+  "id": "0x36012D",
+  "clase": "dialogo",
+  "en": "I think I can call in a favor. Come with\\nme."
+ },
+ {
+  "id": "0x36015A",
+  "clase": "dialogo",
+  "en": "Just a moment, I gotta make a call real\\nquick."
+ },
+ {
+  "id": "0x360189",
+  "clase": "dialogo",
+  "en": "Hello?\\pYeah, I’ve got a couple of PLUMBERS\\nlooking to make their way up to space.\\lCan you help us out?\\pYeah? Mhm. Of course. You too."
+ },
+ {
+  "id": "0x36020F",
+  "clase": "dialogo",
+  "en": "What, no RAINBOW? Guess she ran out of\\nbudget or something…"
+ },
+ {
+  "id": "0x36024B",
+  "clase": "dialogo",
+  "en": "Anyways, this road should take you all\\nthe way up to the COMET OBSERVATORY.\\lDon’t worry about the edge of the road,\\lyou should fly up before you fall off."
+ },
+ {
+  "id": "0x3602E6",
+  "clase": "dialogo",
+  "en": "But MISS PAULINE, we don’t have our\\nKARTs! They’re in the auto shop for\\lde-banana-peeling."
+ },
+ {
+  "id": "0x360341",
+  "clase": "dialogo",
+  "en": "Hmm, I might have some extra KARTs in\\nthe garage. Let me check!"
+ },
+ {
+  "id": "0x360381",
+  "clase": "dialogo",
+  "en": "Hey! Do Standard Models work? I don’t\\nsee any B Dashers or Mach 8s."
+ },
+ {
+  "id": "0x3603C5",
+  "clase": "dialogo",
+  "en": "MISS PAULINE, you’re too kind! Whatever\\nworks for you!"
+ },
+ {
+  "id": "0x3603FC",
+  "clase": "dialogo",
+  "en": "Isn’t this exciting bro? New KARTs!"
+ },
+ {
+  "id": "0x360420",
+  "clase": "dialogo",
+  "en": "Here you two are! Be safe on the road!"
+ },
+ {
+  "id": "0x360447",
+  "clase": "dialogo",
+  "en": "You ready to leave NEW DONK CITY, bro?"
+ },
+ {
+  "id": "0x36046E",
+  "clase": "dialogo",
+  "en": "Good luck, you two!"
+ },
+ {
+  "id": "0x360482",
+  "clase": "dialogo",
+  "en": "Last one to the COMET OBSERVATORY\\nmakes spaghetti!"
+ },
+ {
+  "id": "0x3604BE",
+  "clase": "dialogo",
+  "en": "GO!"
+ },
+ {
+  "id": "0x3604C2",
+  "clase": "suelto",
+  "en": "BOTH"
+ },
+ {
+  "id": "0x3604C7",
+  "clase": "dialogo",
+  "en": "WAHOO!"
+ },
+ {
+  "id": "0x3604CE",
+  "clase": "dialogo",
+  "en": "I’ll be here waiting, but not too long!\\nI’m itching to race!"
+ },
+ {
+  "id": "0x36050B",
+  "clase": "dialogo",
+  "en": "I’ll be here waiting, but not too long!"
+ },
+ {
+  "id": "0x360533",
+  "clase": "dialogo",
+  "en": "What is it, MARIO? Who was I on the\\nphone with?\\pYou’ll find out soon enough, don’t worry\\nabout it."
+ },
+ {
+  "id": "0x360596",
+  "clase": "dialogo",
+  "en": "MARIO! Make sure you’re ready before\\nheading to space."
+ },
+ {
+  "id": "0x3605CD",
+  "clase": "dialogo",
+  "en": "Do you want to go to the COMET\\nOBSERVATORY?"
+ },
+ {
+  "id": "0x3605F9",
+  "clase": "dialogo",
+  "en": "I’m sorry, but the NEW DONK CITY BATTLE\\nTOWER is currently under construction.\\lCome back another time."
+ },
+ {
+  "id": "0x360660",
+  "clase": "dialogo",
+  "en": "Going somewhere, chum?"
+ },
+ {
+  "id": "0x360677",
+  "clase": "dialogo",
+  "en": "Oh no ya don’t. You’re comin’ with us."
+ },
+ {
+  "id": "0x36069E",
+  "clase": "dialogo",
+  "en": "Now then, you should know what we wants\\nfrom you."
+ },
+ {
+  "id": "0x3606D0",
+  "clase": "dialogo",
+  "en": "Das right! Pay back your PURPLE debt!\\n5000 PURPLE, now!"
+ },
+ {
+  "id": "0x360708",
+  "clase": "dialogo",
+  "en": "You lost 5,000 PURPLE COINS."
+ },
+ {
+  "id": "0x360725",
+  "clase": "dialogo",
+  "en": "Not enough PURPLE, eh? Then your GOLD\\nis ours."
+ },
+ {
+  "id": "0x360754",
+  "clase": "dialogo",
+  "en": "Lost 15,000 COINS!"
+ },
+ {
+  "id": "0x360767",
+  "clase": "dialogo",
+  "en": "Wise choice, pal. We’ll be back sooner\\nthan you expect, and youse better be\\lprepared then.\\pAnd remember: we’ll be watching you, pal."
+ },
+ {
+  "id": "0x3607EC",
+  "clase": "dialogo",
+  "en": "Not very smart of ya, pal. Now we gotta\\nteach youse a lesson!"
+ },
+ {
+  "id": "0x36082A",
+  "clase": "suelto",
+  "en": "Youse stupid plumber!"
+ },
+ {
+  "id": "0x360853",
+  "clase": "dialogo",
+  "en": "I bet youse think youse so smart,\\nplumber.\\pAll you do is delay the inevitable. And\\nremember: we’ll be watching you, pal."
+ },
+ {
+  "id": "0x3608CC",
+  "clase": "dialogo",
+  "en": "A lot of people move to NEW DONK CITY\\nthinking they’ll make it big.\\pSooner or later they’re realize that\\nthere’s no such thing as making it big,\\land it’s instead replaced with finding\\lyour place."
+ },
+ {
+  "id": "0x360990",
+  "clase": "dialogo",
+  "en": "MAYOR PAULINE’s STEEL-type CAPTURES\\nare scary! Make sure to bring some FIRE\\ltypes to melt them down!"
+ },
+ {
+  "id": "0x3609F5",
+  "clase": "suelto",
+  "en": "TOURIST"
+ },
+ {
+  "id": "0x3609FD",
+  "clase": "dialogo",
+  "en": "A lot of movies are set in NEW DONK\\nCITY! I’m hoping I can be an extra in\\lone someday!"
+ },
+ {
+  "id": "0x360A54",
+  "clase": "suelto",
+  "en": "THIS IS THE BEST DAY OF MY LIFE!"
+ },
+ {
+  "id": "0x360B3A",
+  "clase": "dialogo",
+  "en": "Ignore what that other guy says. I\\nheard FIRE types can’t melt STEEL\\lbeams."
+ },
+ {
+  "id": "0x360F37",
+  "clase": "dialogo",
+  "en": "Now then…"
+ },
+ {
+  "id": "0x360F41",
+  "clase": "dialogo",
+  "en": "I am the GUARDIAN of the GOLDEN\\nBANANA, and keeper of the ways of the\\lWILD BATTLE.\\pWould you like me to teach your\\nCAPTURES a special move?"
+ },
+ {
+  "id": "0x36108B",
+  "clase": "dialogo",
+  "en": "You’d like to stop? Come back later if\\nyou change your mind, then."
+ },
+ {
+  "id": "0x3610CE",
+  "clase": "dialogo",
+  "en": "You’d like me to teach the move\\n{STR_VAR_1}?"
+ },
+ {
+  "id": "0x3610F2",
+  "clase": "dialogo",
+  "en": "There we go. Make sure to use it wisely."
+ },
+ {
+  "id": "0x36111B",
+  "clase": "dialogo",
+  "en": "Oh, you’ve changed your mind?\\pOr would you like to select a different\\nmove?"
+ },
+ {
+  "id": "0x36149B",
+  "clase": "suelto",
+  "en": "KAMEK"
+ },
+ {
+  "id": "0x3614A1",
+  "clase": "dialogo",
+  "en": "Your plottiness, MARIO will not be\\ngetting to the METRO KINGDOM any time\\lsoon!"
+ },
+ {
+  "id": "0x3614F0",
+  "clase": "dialogo",
+  "en": "EEEEEK! MARIO! You got here quickly!"
+ },
+ {
+  "id": "0x361515",
+  "clase": "dialogo",
+  "en": "No time for games! Your defeat\\nwill be swift!"
+ },
+ {
+  "id": "0x361543",
+  "clase": "dialogo",
+  "en": "His plottiness will be most displeased…"
+ },
+ {
+  "id": "0x36156B",
+  "clase": "dialogo",
+  "en": "MARIO…still as strong as ever.\\pBeating me doesn’t mean I’ll melt the\\nice though!"
+ },
+ {
+  "id": "0x3615C0",
+  "clase": "dialogo",
+  "en": "THERE HE IS! GET HIM!"
+ },
+ {
+  "id": "0x3615D6",
+  "clase": "dialogo",
+  "en": "I GOT HIS WAND!"
+ },
+ {
+  "id": "0x3615E6",
+  "clase": "dialogo",
+  "en": "Now, how does this thing work?"
+ },
+ {
+  "id": "0x361605",
+  "clase": "dialogo",
+  "en": "No, you’re doing it wrong. You have it\\nset to ’I’ for Ice, when it should be set\\lto ’I’ for Incinerate!"
+ },
+ {
+  "id": "0x36166D",
+  "clase": "dialogo",
+  "en": "Are you serious?"
+ },
+ {
+  "id": "0x36167E",
+  "clase": "dialogo",
+  "en": "Is this the face of someone who’s\\nserious?"
+ },
+ {
+  "id": "0x3616A9",
+  "clase": "dialogo",
+  "en": "Oh wait, it’s right here! Let’s go,\\neveryone!"
+ },
+ {
+  "id": "0x3616D7",
+  "clase": "dialogo",
+  "en": "MARIO… You’ll pay for this…"
+ },
+ {
+  "id": "0x361A2B",
+  "clase": "dialogo",
+  "en": "You shut off the pipe!"
+ },
+ {
+  "id": "0x361A42",
+  "clase": "dialogo",
+  "en": "Seems you’ve got the hang of things.\\nDon’t need my help no more."
+ },
+ {
+  "id": "0x361A83",
+  "clase": "dialogo",
+  "en": "Are you the plumber LADY PAULINE\\ncontracted? It’s about time someone\\lshowed up.\\pNow listen up."
+ },
+ {
+  "id": "0x361AE2",
+  "clase": "dialogo",
+  "en": "Right now, there’s no water coming out\\nof the pipes."
+ },
+ {
+  "id": "0x361B17",
+  "clase": "dialogo",
+  "en": "These valves make the water flow out of\\nthe pipes."
+ },
+ {
+  "id": "0x361B4A",
+  "clase": "dialogo",
+  "en": "Simple, right? Sadly, it’s not that easy.\\pMembers of the KOOPA TROOP are here\\nblocking access to the valves. That’s\\lwhere you come in.\\pNow get out there and don’t disappoint\\nLADY PAULINE!"
+ },
+ {
+  "id": "0x361C06",
+  "clase": "dialogo",
+  "en": "Getting around these sewers sure is a\\npain, right? Need to make sure I turn\\lthe proper valves…"
+ },
+ {
+  "id": "0x361C65",
+  "clase": "dialogo",
+  "en": "You come through that pipe? Shame."
+ },
+ {
+  "id": "0x361C88",
+  "clase": "dialogo",
+  "en": "MARIO? How’d you get down here?"
+ },
+ {
+  "id": "0x361CA8",
+  "clase": "dialogo",
+  "en": "A plumber… in the sewers… ohhhhhh."
+ },
+ {
+  "id": "0x361CCB",
+  "clase": "dialogo",
+  "en": "What are we doing here? None of your\\nbusiness!"
+ },
+ {
+  "id": "0x361CFA",
+  "clase": "dialogo",
+  "en": "Thinking of fixing the pipes, eh? Not on\\nmy watch!"
+ },
+ {
+  "id": "0x361D2D",
+  "clase": "dialogo",
+  "en": "All clogged up…"
+ },
+ {
+  "id": "0x361D3D",
+  "clase": "dialogo",
+  "en": "Whatever, man. I’m not paid enough for\\nthis."
+ },
+ {
+  "id": "0x361D6A",
+  "clase": "dialogo",
+  "en": "Kehehehe, going somewhere?"
+ },
+ {
+  "id": "0x361D85",
+  "clase": "dialogo",
+  "en": "Kehehehe!?"
+ },
+ {
+  "id": "0x361D90",
+  "clase": "dialogo",
+  "en": "Kehehehe… Sorry…"
+ },
+ {
+  "id": "0x361DA1",
+  "clase": "dialogo",
+  "en": "Enemy spotted while on patrol! Engaging\\nnow!"
+ },
+ {
+  "id": "0x361DCE",
+  "clase": "dialogo",
+  "en": "Mission failed, mission failed!"
+ },
+ {
+  "id": "0x361DEE",
+  "clase": "dialogo",
+  "en": "Why do I talk like this? Because it’s\\nthe only fun I can make of working this\\ljob…"
+ },
+ {
+  "id": "0x361E41",
+  "clase": "dialogo",
+  "en": "Stop! Lord Bowser has restricted\\naccess to this pipe."
+ },
+ {
+  "id": "0x361E77",
+  "clase": "dialogo",
+  "en": "Ah, well, um…"
+ },
+ {
+  "id": "0x361E85",
+  "clase": "dialogo",
+  "en": "He’s… restricted access for everyone\\nthat isn’t you! Go right on ahead!"
+ },
+ {
+  "id": "0x361ECD",
+  "clase": "dialogo",
+  "en": "MARIO found the LONG-THINGY THING for\\nFELONIUS!"
+ },
+ {
+  "id": "0x36221F",
+  "clase": "dialogo",
+  "en": "Man, I am SO lost. Guess I’m missing\\ndinner tonight."
+ },
+ {
+  "id": "0x362254",
+  "clase": "dialogo",
+  "en": "Isn’t exploring fun? Little places like\\nthis make it all worth it."
+ },
+ {
+  "id": "0x362297",
+  "clase": "dialogo",
+  "en": "MARIO, right? PAULINE just gave me a\\ncall saying you’d be around.\\pWell… Good luck. I don’t know anything\\nabout pipes, so it’s all on you."
+ },
+ {
+  "id": "0x362321",
+  "clase": "dialogo",
+  "en": "Hah! Bet you didn’t see me behind those\\npipes!"
+ },
+ {
+  "id": "0x362350",
+  "clase": "dialogo",
+  "en": "My surprise attack, worthless…"
+ },
+ {
+  "id": "0x36236F",
+  "clase": "dialogo",
+  "en": "I’m just. Gonna go back behind those\\npipes I think."
+ },
+ {
+  "id": "0x3623A3",
+  "clase": "dialogo",
+  "en": "Oh no, MARIO actually got here?"
+ },
+ {
+  "id": "0x3623C3",
+  "clase": "dialogo",
+  "en": "I’m not built for these sorts of\\nencounters."
+ },
+ {
+  "id": "0x3623F0",
+  "clase": "dialogo",
+  "en": "Why did LORD BOWSER even station me\\nhere. I’ve had such rotten luck lately…"
+ },
+ {
+  "id": "0x36243C",
+  "clase": "dialogo",
+  "en": "MARIO?! Y-You can’t go any further!\\nLORD BOWSER is in the middle of an\\limportant recital!"
+ },
+ {
+  "id": "0x362496",
+  "clase": "dialogo",
+  "en": "LORD BOWSER isn’t gonna like this."
+ },
+ {
+  "id": "0x3624B9",
+  "clase": "dialogo",
+  "en": "Welp. I’m screwed."
+ },
+ {
+  "id": "0x3624CC",
+  "clase": "dialogo",
+  "en": "MARIO found the SHORT GIZMO-GADGET\\nfor FELONIUS!"
+ }
+]

@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x140F523",
+  "clase": "tabla",
+  "en": "Give all TMs",
+  "es": ""
+ },
+ {
+  "id": "0x140F530",
+  "clase": "tabla",
+  "en": "Pkm (lvl)…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F53F",
+  "clase": "tabla",
+  "en": "Pkm (l,s,n,a,IV,mov)…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F559",
+  "clase": "suelto",
+  "en": "Species: {STR_VAR_3}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F572",
+  "clase": "suelto",
+  "en": "Level:{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F58C",
+  "clase": "suelto",
+  "en": "Shiny:{CLEAR_TO 5A}\\n   {STR_VAR_2}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F5A7",
+  "clase": "suelto",
+  "en": "NatureId: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F5C7",
+  "clase": "suelto",
+  "en": "AbilityNum: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F609",
+  "clase": "suelto",
+  "en": "IV HP:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F627",
+  "clase": "suelto",
+  "en": "IV Attack:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F649",
+  "clase": "suelto",
+  "en": "IV Defense:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F66C",
+  "clase": "suelto",
+  "en": "IV Speed:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F68D",
+  "clase": "suelto",
+  "en": "IV Sp. Attack:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F6B3",
+  "clase": "suelto",
+  "en": "IV Sp. Defense:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F6DA",
+  "clase": "suelto",
+  "en": "Move 0: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F6F8",
+  "clase": "suelto",
+  "en": "Move 1: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F716",
+  "clase": "suelto",
+  "en": "Move 2: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F734",
+  "clase": "suelto",
+  "en": "Move 3: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": ""
+ },
+ {
+  "id": "0x140F752",
+  "clase": "tabla",
+  "en": "Max Money",
+  "es": ""
+ },
+ {
+  "id": "0x140F75C",
+  "clase": "tabla",
+  "en": "Max Coins",
+  "es": ""
+ },
+ {
+  "id": "0x140F766",
+  "clase": "tabla",
+  "en": "Max Battle Points",
+  "es": ""
+ },
+ {
+  "id": "0x140F778",
+  "clase": "tabla",
+  "en": "Daycare Egg",
+  "es": ""
+ },
+ {
+  "id": "0x140F784",
+  "clase": "tabla",
+  "en": "Fill PCBoxes Fast",
+  "es": ""
+ },
+ {
+  "id": "0x140F796",
+  "clase": "tabla",
+  "en": "Fill PCBoxes Slow (LAG!)",
+  "es": ""
+ },
+ {
+  "id": "0x140F7AF",
+  "clase": "tabla",
+  "en": "Fill PCItems",
+  "es": ""
+ },
+ {
+  "id": "0x140F7BC",
+  "clase": "tabla",
+  "en": "Fill Pocket Items",
+  "es": ""
+ },
+ {
+  "id": "0x140F7CE",
+  "clase": "tabla",
+  "en": "Fill Pocket PokeBalls",
+  "es": ""
+ },
+ {
+  "id": "0x140F7E4",
+  "clase": "tabla",
+  "en": "Fill Pocket TMHM",
+  "es": ""
+ },
+ {
+  "id": "0x140F7F5",
+  "clase": "tabla",
+  "en": "Fill Pocket Berries",
+  "es": ""
+ },
+ {
+  "id": "0x140F809",
+  "clase": "tabla",
+  "en": "Fill Pocket KeyItems",
+  "es": ""
+ },
+ {
+  "id": "0x140F81E",
+  "clase": "tabla",
+  "en": "Effects…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F82B",
+  "clase": "suelto",
+  "en": "Sound Id: {STR_VAR_3}\\n{STR_VAR_1}    \\n{STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x140F842",
+  "clase": "tabla",
+  "en": "Music…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x140F84D",
+  "clase": "suelto",
+  "en": "Music Id: {STR_VAR_3}\\n{STR_VAR_1}    \\n{STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x140FE94",
+  "clase": "suelto",
+  "en": "NONE",
+  "es": ""
+ },
+ {
+  "id": "0x14100A4",
+  "clase": "suelto",
+  "en": "NOT DEFINED!!!",
+  "es": ""
+ },
+ {
+  "id": "0x14100ED",
+  "clase": "tabla",
+  "en": "MUS-GSC-ROUTE38",
+  "es": ""
+ },
+ {
+  "id": "0x14100FD",
+  "clase": "tabla",
+  "en": "MUS-CAUGHT",
+  "es": ""
+ },
+ {
+  "id": "0x1410108",
+  "clase": "tabla",
+  "en": "MUS-VICTORY-WILD",
+  "es": ""
+ },
+ {
+  "id": "0x1410119",
+  "clase": "tabla",
+  "en": "MUS-VICTORY-GYM-LEADER",
+  "es": ""
+ },
+ {
+  "id": "0x1410130",
+  "clase": "tabla",
+  "en": "MUS-VICTORY-LEAGUE",
+  "es": ""
+ },
+ {
+  "id": "0x1410143",
+  "clase": "tabla",
+  "en": "MUS-C-COMM-CENTER",
+  "es": ""
+ },
+ {
+  "id": "0x1410155",
+  "clase": "tabla",
+  "en": "MUS-GSC-PEWTER",
+  "es": ""
+ },
+ {
+  "id": "0x1410164",
+  "clase": "tabla",
+  "en": "MUS-C-VS-LEGEND-BEAST",
+  "es": ""
+ },
+ {
+  "id": "0x141017A",
+  "clase": "tabla",
+  "en": "MUS-ROUTE101",
+  "es": ""
+ },
+ {
+  "id": "0x1410187",
+  "clase": "tabla",
+  "en": "MUS-ROUTE110",
+  "es": ""
+ },
+ {
+  "id": "0x1410194",
+  "clase": "tabla",
+  "en": "MUS-ROUTE120",
+  "es": ""
+ },
+ {
+  "id": "0x14101A1",
+  "clase": "tabla",
+  "en": "MUS-PETALBURG",
+  "es": ""
+ },
+ {
+  "id": "0x14101AF",
+  "clase": "tabla",
+  "en": "MUS-OLDALE",
+  "es": ""
+ },
+ {
+  "id": "0x14101BA",
+  "clase": "tabla",
+  "en": "MUS-GYM",
+  "es": ""
+ },
+ {
+  "id": "0x14101C2",
+  "clase": "tabla",
+  "en": "MUS-SURF",
+  "es": ""
+ },
+ {
+  "id": "0x14101CB",
+  "clase": "tabla",
+  "en": "MUS-PETALBURG-WOODS",
+  "es": ""
+ },
+ {
+  "id": "0x14101DF",
+  "clase": "tabla",
+  "en": "MUS-LEVEL-UP",
+  "es": ""
+ },
+ {
+  "id": "0x14101EC",
+  "clase": "tabla",
+  "en": "MUS-HEAL",
+  "es": ""
+ },
+ {
+  "id": "0x14101F5",
+  "clase": "tabla",
+  "en": "MUS-OBTAIN-BADGE",
+  "es": ""
+ },
+ {
+  "id": "0x1410206",
+  "clase": "tabla",
+  "en": "MUS-OBTAIN-ITEM",
+  "es": ""
+ },
+ {
+  "id": "0x1410216",
+  "clase": "tabla",
+  "en": "MUS-EVOLVED",
+  "es": ""
+ },
+ {
+  "id": "0x1410222",
+  "clase": "tabla",
+  "en": "MUS-OBTAIN-TMHM",
+  "es": ""
+ },
+ {
+  "id": "0x1410232",
+  "clase": "tabla",
+  "en": "MUS-LILYCOVE-MUSEUM",
+  "es": ""
+ },
+ {
+  "id": "0x1410246",
+  "clase": "tabla",
+  "en": "MUS-ROUTE122",
+  "es": ""
+ },
+ {
+  "id": "0x1410253",
+  "clase": "tabla",
+  "en": "MUS-OCEANIC-MUSEUM",
+  "es": ""
+ },
+ {
+  "id": "0x1410266",
+  "clase": "tabla",
+  "en": "MUS-EVOLUTION-INTRO",
+  "es": ""
+ },
+ {
+  "id": "0x141027A",
+  "clase": "tabla",
+  "en": "MUS-EVOLUTION",
+  "es": ""
+ },
+ {
+  "id": "0x1410288",
+  "clase": "tabla",
+  "en": "MUS-MOVE-DELETED",
+  "es": ""
+ },
+ {
+  "id": "0x1410299",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-GIRL",
+  "es": ""
+ },
+ {
+  "id": "0x14102AC",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-MALE",
+  "es": ""
+ },
+ {
+  "id": "0x14102BF",
+  "clase": "tabla",
+  "en": "MUS-ABANDONED-SHIP",
+  "es": ""
+ },
+ {
+  "id": "0x14102D2",
+  "clase": "tabla",
+  "en": "MUS-FORTREE",
+  "es": ""
+ },
+ {
+  "id": "0x14102DE",
+  "clase": "tabla",
+  "en": "MUS-BIRCH-LAB",
+  "es": ""
+ },
+ {
+  "id": "0x14102EC",
+  "clase": "tabla",
+  "en": "MUS-B-TOWER-RS",
+  "es": ""
+ },
+ {
+  "id": "0x14102FB",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-SWIMMER",
+  "es": ""
+ },
+ {
+  "id": "0x1410311",
+  "clase": "tabla",
+  "en": "MUS-CAVE-OF-ORIGIN",
+  "es": ""
+ },
+ {
+  "id": "0x1410324",
+  "clase": "tabla",
+  "en": "MUS-OBTAIN-BERRY",
+  "es": ""
+ },
+ {
+  "id": "0x1410335",
+  "clase": "tabla",
+  "en": "MUS-AWAKEN-LEGEND",
+  "es": ""
+ },
+ {
+  "id": "0x1410347",
+  "clase": "tabla",
+  "en": "MUS-SLOTS-JACKPOT",
+  "es": ""
+ },
+ {
+  "id": "0x1410359",
+  "clase": "tabla",
+  "en": "MUS-SLOTS-WIN",
+  "es": ""
+ },
+ {
+  "id": "0x1410367",
+  "clase": "tabla",
+  "en": "MUS-TOO-BAD",
+  "es": ""
+ },
+ {
+  "id": "0x1410373",
+  "clase": "tabla",
+  "en": "MUS-ROULETTE",
+  "es": ""
+ },
+ {
+  "id": "0x1410380",
+  "clase": "tabla",
+  "en": "MUS-LINK-CONTEST-P1",
+  "es": ""
+ },
+ {
+  "id": "0x1410394",
+  "clase": "tabla",
+  "en": "MUS-LINK-CONTEST-P2",
+  "es": ""
+ },
+ {
+  "id": "0x14103A8",
+  "clase": "tabla",
+  "en": "MUS-LINK-CONTEST-P3",
+  "es": ""
+ },
+ {
+  "id": "0x14103BC",
+  "clase": "tabla",
+  "en": "MUS-LINK-CONTEST-P4",
+  "es": ""
+ },
+ {
+  "id": "0x14103D0",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-RICH",
+  "es": ""
+ },
+ {
+  "id": "0x14103E3",
+  "clase": "tabla",
+  "en": "MUS-VERDANTURF",
+  "es": ""
+ },
+ {
+  "id": "0x14103F2",
+  "clase": "tabla",
+  "en": "MUS-RUSTBORO",
+  "es": ""
+ },
+ {
+  "id": "0x14103FF",
+  "clase": "tabla",
+  "en": "MUS-POKE-CENTER",
+  "es": ""
+ },
+ {
+  "id": "0x141040F",
+  "clase": "tabla",
+  "en": "MUS-ROUTE104",
+  "es": ""
+ },
+ {
+  "id": "0x141041C",
+  "clase": "tabla",
+  "en": "MUS-ROUTE119",
+  "es": ""
+ },
+ {
+  "id": "0x1410429",
+  "clase": "tabla",
+  "en": "MUS-CYCLING",
+  "es": ""
+ },
+ {
+  "id": "0x1410435",
+  "clase": "tabla",
+  "en": "MUS-POKE-MART",
+  "es": ""
+ },
+ {
+  "id": "0x1410443",
+  "clase": "tabla",
+  "en": "MUS-LITTLEROOT",
+  "es": ""
+ },
+ {
+  "id": "0x1410452",
+  "clase": "tabla",
+  "en": "MUS-MT-CHIMNEY",
+  "es": ""
+ },
+ {
+  "id": "0x1410461",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-FEMALE",
+  "es": ""
+ },
+ {
+  "id": "0x1410476",
+  "clase": "tabla",
+  "en": "MUS-LILYCOVE",
+  "es": ""
+ },
+ {
+  "id": "0x1410483",
+  "clase": "tabla",
+  "en": "MUS-ROUTE111",
+  "es": ""
+ },
+ {
+  "id": "0x1410490",
+  "clase": "tabla",
+  "en": "MUS-HELP",
+  "es": ""
+ },
+ {
+  "id": "0x1410499",
+  "clase": "tabla",
+  "en": "MUS-UNDERWATER",
+  "es": ""
+ },
+ {
+  "id": "0x14104A8",
+  "clase": "tabla",
+  "en": "MUS-VICTORY-TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x14104BC",
+  "clase": "tabla",
+  "en": "MUS-TITLE",
+  "es": ""
+ },
+ {
+  "id": "0x14104C6",
+  "clase": "tabla",
+  "en": "MUS-INTRO",
+  "es": ""
+ },
+ {
+  "id": "0x14104D0",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-MAY",
+  "es": ""
+ },
+ {
+  "id": "0x14104E2",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-INTENSE",
+  "es": ""
+ },
+ {
+  "id": "0x14104F8",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-COOL",
+  "es": ""
+ },
+ {
+  "id": "0x141050B",
+  "clase": "tabla",
+  "en": "MUS-ROUTE113",
+  "es": ""
+ },
+ {
+  "id": "0x1410518",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-AQUA",
+  "es": ""
+ },
+ {
+  "id": "0x141052B",
+  "clase": "tabla",
+  "en": "MUS-FOLLOW-ME",
+  "es": ""
+ },
+ {
+  "id": "0x1410539",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-BRENDAN",
+  "es": ""
+ },
+ {
+  "id": "0x141054F",
+  "clase": "tabla",
+  "en": "MUS-EVER-GRANDE",
+  "es": ""
+ },
+ {
+  "id": "0x141055F",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-SUSPICIOUS",
+  "es": ""
+ },
+ {
+  "id": "0x1410578",
+  "clase": "tabla",
+  "en": "MUS-VICTORY-AQUA-MAGMA",
+  "es": ""
+ },
+ {
+  "id": "0x141058F",
+  "clase": "tabla",
+  "en": "MUS-CABLE-CAR",
+  "es": ""
+ },
+ {
+  "id": "0x141059D",
+  "clase": "tabla",
+  "en": "MUS-GAME-CORNER",
+  "es": ""
+ },
+ {
+  "id": "0x14105AD",
+  "clase": "tabla",
+  "en": "MUS-DEWFORD",
+  "es": ""
+ },
+ {
+  "id": "0x14105B9",
+  "clase": "tabla",
+  "en": "MUS-SAFARI-ZONE",
+  "es": ""
+ },
+ {
+  "id": "0x14105C9",
+  "clase": "tabla",
+  "en": "MUS-VICTORY-ROAD",
+  "es": ""
+ },
+ {
+  "id": "0x14105DA",
+  "clase": "tabla",
+  "en": "MUS-AQUA-MAGMA-HIDEOUT",
+  "es": ""
+ },
+ {
+  "id": "0x14105F1",
+  "clase": "tabla",
+  "en": "MUS-SAILING",
+  "es": ""
+ },
+ {
+  "id": "0x14105FD",
+  "clase": "tabla",
+  "en": "MUS-MT-PYRE",
+  "es": ""
+ },
+ {
+  "id": "0x1410609",
+  "clase": "tabla",
+  "en": "MUS-SLATEPORT",
+  "es": ""
+ },
+ {
+  "id": "0x1410617",
+  "clase": "tabla",
+  "en": "MUS-MT-PYRE-EXTERIOR",
+  "es": ""
+ },
+ {
+  "id": "0x141062C",
+  "clase": "tabla",
+  "en": "MUS-SCHOOL",
+  "es": ""
+ },
+ {
+  "id": "0x1410637",
+  "clase": "tabla",
+  "en": "MUS-HALL-OF-FAME",
+  "es": ""
+ },
+ {
+  "id": "0x1410648",
+  "clase": "tabla",
+  "en": "MUS-FALLARBOR",
+  "es": ""
+ },
+ {
+  "id": "0x1410656",
+  "clase": "tabla",
+  "en": "MUS-SEALED-CHAMBER",
+  "es": ""
+ },
+ {
+  "id": "0x1410669",
+  "clase": "tabla",
+  "en": "MUS-CONTEST-WINNER",
+  "es": ""
+ },
+ {
+  "id": "0x141067C",
+  "clase": "tabla",
+  "en": "MUS-CONTEST",
+  "es": ""
+ },
+ {
+  "id": "0x1410688",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-MAGMA",
+  "es": ""
+ },
+ {
+  "id": "0x141069C",
+  "clase": "tabla",
+  "en": "MUS-INTRO-BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x14106AD",
+  "clase": "tabla",
+  "en": "MUS-WEATHER-KYOGRE",
+  "es": ""
+ },
+ {
+  "id": "0x14106C0",
+  "clase": "tabla",
+  "en": "MUS-WEATHER-GROUDON",
+  "es": ""
+ },
+ {
+  "id": "0x14106D4",
+  "clase": "tabla",
+  "en": "MUS-SOOTOPOLIS",
+  "es": ""
+ },
+ {
+  "id": "0x14106E3",
+  "clase": "tabla",
+  "en": "MUS-CONTEST-RESULTS",
+  "es": ""
+ },
+ {
+  "id": "0x14106F7",
+  "clase": "tabla",
+  "en": "MUS-HALL-OF-FAME-ROOM",
+  "es": ""
+ },
+ {
+  "id": "0x141070D",
+  "clase": "tabla",
+  "en": "MUS-TRICK-HOUSE",
+  "es": ""
+ },
+ {
+  "id": "0x141071D",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-TWINS",
+  "es": ""
+ },
+ {
+  "id": "0x1410731",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-ELITE-FOUR",
+  "es": ""
+ },
+ {
+  "id": "0x141074A",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-HIKER",
+  "es": ""
+ },
+ {
+  "id": "0x141075E",
+  "clase": "tabla",
+  "en": "MUS-CONTEST-LOBBY",
+  "es": ""
+ },
+ {
+  "id": "0x1410770",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-INTERVIEWER",
+  "es": ""
+ },
+ {
+  "id": "0x141078A",
+  "clase": "tabla",
+  "en": "MUS-ENCOUNTER-CHAMPION",
+  "es": ""
+ },
+ {
+  "id": "0x14107A1",
+  "clase": "tabla",
+  "en": "MUS-CREDITS",
+  "es": ""
+ },
+ {
+  "id": "0x14107AD",
+  "clase": "tabla",
+  "en": "MUS-END",
+  "es": ""
+ },
+ {
+  "id": "0x14107B5",
+  "clase": "tabla",
+  "en": "MUS-B-FRONTIER",
+  "es": ""
+ },
+ {
+  "id": "0x14107C4",
+  "clase": "tabla",
+  "en": "MUS-B-ARENA",
+  "es": ""
+ },
+ {
+  "id": "0x14107D0",
+  "clase": "tabla",
+  "en": "MUS-OBTAIN-B-POINTS",
+  "es": ""
+ },
+ {
+  "id": "0x14107E4",
+  "clase": "tabla",
+  "en": "MUS-REGISTER-MATCH-CALL",
+  "es": ""
+ },
+ {
+  "id": "0x14107FC",
+  "clase": "tabla",
+  "en": "MUS-B-PYRAMID",
+  "es": ""
+ },
+ {
+  "id": "0x141080A",
+  "clase": "tabla",
+  "en": "MUS-B-PYRAMID-TOP",
+  "es": ""
+ },
+ {
+  "id": "0x141081C",
+  "clase": "tabla",
+  "en": "MUS-B-PALACE",
+  "es": ""
+ },
+ {
+  "id": "0x1410829",
+  "clase": "tabla",
+  "en": "MUS-RAYQUAZA-APPEARS",
+  "es": ""
+ },
+ {
+  "id": "0x141083E",
+  "clase": "tabla",
+  "en": "MUS-B-TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x141084A",
+  "clase": "tabla",
+  "en": "MUS-OBTAIN-SYMBOL",
+  "es": ""
+ },
+ {
+  "id": "0x141085C",
+  "clase": "tabla",
+  "en": "MUS-B-DOME",
+  "es": ""
+ },
+ {
+  "id": "0x1410867",
+  "clase": "tabla",
+  "en": "MUS-B-PIKE",
+  "es": ""
+ },
+ {
+  "id": "0x1410872",
+  "clase": "tabla",
+  "en": "MUS-B-FACTORY",
+  "es": ""
+ },
+ {
+  "id": "0x1410880",
+  "clase": "tabla",
+  "en": "MUS-VS-RAYQUAZA",
+  "es": ""
+ },
+ {
+  "id": "0x1410890",
+  "clase": "tabla",
+  "en": "MUS-VS-FRONTIER-BRAIN",
+  "es": ""
+ },
+ {
+  "id": "0x14108A6",
+  "clase": "tabla",
+  "en": "MUS-VS-MEW",
+  "es": ""
+ },
+ {
+  "id": "0x14108B1",
+  "clase": "tabla",
+  "en": "MUS-B-DOME-LOBBY",
+  "es": ""
+ },
+ {
+  "id": "0x14108C2",
+  "clase": "tabla",
+  "en": "MUS-VS-WILD",
+  "es": ""
+ },
+ {
+  "id": "0x14108CE",
+  "clase": "tabla",
+  "en": "MUS-VS-AQUA-MAGMA",
+  "es": ""
+ },
+ {
+  "id": "0x14108E0",
+  "clase": "tabla",
+  "en": "MUS-VS-TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x14108EF",
+  "clase": "tabla",
+  "en": "MUS-VS-GYM-LEADER",
+  "es": ""
+ },
+ {
+  "id": "0x1410901",
+  "clase": "tabla",
+  "en": "MUS-VS-CHAMPION",
+  "es": ""
+ },
+ {
+  "id": "0x1410911",
+  "clase": "tabla",
+  "en": "MUS-VS-REGI",
+  "es": ""
+ },
+ {
+  "id": "0x141091D",
+  "clase": "tabla",
+  "en": "MUS-VS-KYOGRE-GROUDON",
+  "es": ""
+ },
+ {
+  "id": "0x1410933",
+  "clase": "tabla",
+  "en": "MUS-VS-RIVAL",
+  "es": ""
+ },
+ {
+  "id": "0x1410940",
+  "clase": "tabla",
+  "en": "MUS-VS-ELITE-FOUR-OLD",
+  "es": ""
+ },
+ {
+  "id": "0x1410956",
+  "clase": "tabla",
+  "en": "MUS-VS-AQUA-MAGMA-LEADER",
+  "es": ""
+ },
+ {
+  "id": "0x141096F",
+  "clase": "tabla",
+  "en": "MUS-RG-FOLLOW-ME",
+  "es": ""
+ },
+ {
+  "id": "0x1410980",
+  "clase": "tabla",
+  "en": "MUS-RG-GAME-CORNER",
+  "es": ""
+ },
+ {
+  "id": "0x1410993",
+  "clase": "tabla",
+  "en": "MUS-RG-ROCKET-HIDEOUT",
+  "es": ""
+ },
+ {
+  "id": "0x14109A9",
+  "clase": "tabla",
+  "en": "MUS-RG-GYM",
+  "es": ""
+ },
+ {
+  "id": "0x14109B4",
+  "clase": "tabla",
+  "en": "MUS-RG-JIGGLYPUFF",
+  "es": ""
+ },
+ {
+  "id": "0x14109C6",
+  "clase": "tabla",
+  "en": "MUS-RG-INTRO-FIGHT",
+  "es": ""
+ },
+ {
+  "id": "0x14109D9",
+  "clase": "tabla",
+  "en": "MUS-RG-TITLE",
+  "es": ""
+ },
+ {
+  "id": "0x14109E6",
+  "clase": "tabla",
+  "en": "MUS-RG-CINNABAR",
+  "es": ""
+ },
+ {
+  "id": "0x14109F6",
+  "clase": "tabla",
+  "en": "MUS-RG-LAVENDER",
+  "es": ""
+ },
+ {
+  "id": "0x1410A06",
+  "clase": "tabla",
+  "en": "MUS-RG-HEAL",
+  "es": ""
+ },
+ {
+  "id": "0x1410A12",
+  "clase": "tabla",
+  "en": "MUS-RG-CYCLING",
+  "es": ""
+ },
+ {
+  "id": "0x1410A21",
+  "clase": "tabla",
+  "en": "MUS-RG-ENCOUNTER-ROCKET",
+  "es": ""
+ },
+ {
+  "id": "0x1410A39",
+  "clase": "tabla",
+  "en": "MUS-RG-ENCOUNTER-GIRL",
+  "es": ""
+ },
+ {
+  "id": "0x1410A4F",
+  "clase": "tabla",
+  "en": "MUS-RG-ENCOUNTER-BOY",
+  "es": ""
+ },
+ {
+  "id": "0x1410A64",
+  "clase": "tabla",
+  "en": "MUS-RG-HALL-OF-FAME",
+  "es": ""
+ },
+ {
+  "id": "0x1410A78",
+  "clase": "tabla",
+  "en": "MUS-RG-VIRIDIAN-FOREST",
+  "es": ""
+ },
+ {
+  "id": "0x1410A8F",
+  "clase": "tabla",
+  "en": "MUS-RG-MT-MOON",
+  "es": ""
+ },
+ {
+  "id": "0x1410A9E",
+  "clase": "tabla",
+  "en": "MUS-RG-POKE-MANSION",
+  "es": ""
+ },
+ {
+  "id": "0x1410AB2",
+  "clase": "tabla",
+  "en": "MUS-RG-CREDITS",
+  "es": ""
+ },
+ {
+  "id": "0x1410AC1",
+  "clase": "tabla",
+  "en": "MUS-RG-ROUTE1",
+  "es": ""
+ },
+ {
+  "id": "0x1410ACF",
+  "clase": "tabla",
+  "en": "MUS-RG-ROUTE24",
+  "es": ""
+ },
+ {
+  "id": "0x1410ADE",
+  "clase": "tabla",
+  "en": "MUS-RG-ROUTE3",
+  "es": ""
+ },
+ {
+  "id": "0x1410AEC",
+  "clase": "tabla",
+  "en": "MUS-RG-ROUTE11",
+  "es": ""
+ },
+ {
+  "id": "0x1410AFB",
+  "clase": "tabla",
+  "en": "MUS-RG-VICTORY-ROAD",
+  "es": ""
+ },
+ {
+  "id": "0x1410B0F",
+  "clase": "tabla",
+  "en": "MUS-RG-VS-GYM-LEADER",
+  "es": ""
+ },
+ {
+  "id": "0x1410B24",
+  "clase": "tabla",
+  "en": "MUS-RG-VS-TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x1410B36",
+  "clase": "tabla",
+  "en": "MUS-RG-VS-WILD",
+  "es": ""
+ },
+ {
+  "id": "0x1410B45",
+  "clase": "tabla",
+  "en": "MUS-RG-VS-CHAMPION",
+  "es": ""
+ },
+ {
+  "id": "0x1410B58",
+  "clase": "tabla",
+  "en": "MUS-RG-PALLET",
+  "es": ""
+ },
+ {
+  "id": "0x1410B66",
+  "clase": "tabla",
+  "en": "MUS-RG-OAK-LAB",
+  "es": ""
+ },
+ {
+  "id": "0x1410B75",
+  "clase": "tabla",
+  "en": "MUS-RG-OAK",
+  "es": ""
+ },
+ {
+  "id": "0x1410B80",
+  "clase": "tabla",
+  "en": "MUS-RG-POKE-CENTER",
+  "es": ""
+ },
+ {
+  "id": "0x1410B93",
+  "clase": "tabla",
+  "en": "MUS-RG-SS-ANNE",
+  "es": ""
+ },
+ {
+  "id": "0x1410BA2",
+  "clase": "tabla",
+  "en": "MUS-RG-SURF",
+  "es": ""
+ },
+ {
+  "id": "0x1410BAE",
+  "clase": "tabla",
+  "en": "MUS-RG-POKE-TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x1410BC0",
+  "clase": "tabla",
+  "en": "MUS-RG-SILPH",
+  "es": ""
+ },
+ {
+  "id": "0x1410BCD",
+  "clase": "tabla",
+  "en": "MUS-RG-FUCHSIA",
+  "es": ""
+ },
+ {
+  "id": "0x1410BDC",
+  "clase": "tabla",
+  "en": "MUS-RG-CELADON",
+  "es": ""
+ },
+ {
+  "id": "0x1410BEB",
+  "clase": "tabla",
+  "en": "MUS-RG-VICTORY-TRAINER",
+  "es": ""
+ },
+ {
+  "id": "0x1410C02",
+  "clase": "tabla",
+  "en": "MUS-RG-VICTORY-WILD",
+  "es": ""
+ },
+ {
+  "id": "0x1410C16",
+  "clase": "tabla",
+  "en": "MUS-RG-VICTORY-GYM-LEADER",
+  "es": ""
+ },
+ {
+  "id": "0x1410C30",
+  "clase": "tabla",
+  "en": "MUS-RG-VERMILLION",
+  "es": ""
+ },
+ {
+  "id": "0x1410C42",
+  "clase": "tabla",
+  "en": "MUS-RG-PEWTER",
+  "es": ""
+ },
+ {
+  "id": "0x1410C50",
+  "clase": "tabla",
+  "en": "MUS-RG-ENCOUNTER-RIVAL",
+  "es": ""
+ },
+ {
+  "id": "0x1410C67",
+  "clase": "tabla",
+  "en": "MUS-RG-RIVAL-EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x1410C79",
+  "clase": "tabla",
+  "en": "MUS-RG-DEX-RATING",
+  "es": ""
+ },
+ {
+  "id": "0x1410C8B",
+  "clase": "tabla",
+  "en": "MUS-RG-OBTAIN-KEY-ITEM",
+  "es": ""
+ },
+ {
+  "id": "0x1410CA2",
+  "clase": "tabla",
+  "en": "MUS-RG-CAUGHT-INTRO",
+  "es": ""
+ },
+ {
+  "id": "0x1410CB6",
+  "clase": "tabla",
+  "en": "MUS-RG-PHOTO",
+  "es": ""
+ },
+ {
+  "id": "0x1410CC3",
+  "clase": "tabla",
+  "en": "MUS-RG-GAME-FREAK",
+  "es": ""
+ },
+ {
+  "id": "0x1410CD5",
+  "clase": "tabla",
+  "en": "MUS-RG-CAUGHT",
+  "es": ""
+ },
+ {
+  "id": "0x1410CE3",
+  "clase": "tabla",
+  "en": "MUS-RG-NEW-GAME-INSTRUCT",
+  "es": ""
+ },
+ {
+  "id": "0x1410CFC",
+  "clase": "tabla",
+  "en": "MUS-RG-NEW-GAME-INTRO",
+  "es": ""
+ },
+ {
+  "id": "0x1410D12",
+  "clase": "tabla",
+  "en": "MUS-RG-NEW-GAME-EXIT",
+  "es": ""
+ },
+ {
+  "id": "0x1410D27",
+  "clase": "tabla",
+  "en": "MUS-RG-POKE-JUMP",
+  "es": ""
+ },
+ {
+  "id": "0x1410D38",
+  "clase": "tabla",
+  "en": "MUS-RG-UNION-ROOM",
+  "es": ""
+ },
+ {
+  "id": "0x1410D4A",
+  "clase": "tabla",
+  "en": "MUS-RG-NET-CENTER",
+  "es": ""
+ },
+ {
+  "id": "0x1410D5C",
+  "clase": "tabla",
+  "en": "MUS-RG-MYSTERY-GIFT",
+  "es": ""
+ },
+ {
+  "id": "0x1410D70",
+  "clase": "tabla",
+  "en": "MUS-RG-BERRY-PICK",
+  "es": ""
+ },
+ {
+  "id": "0x1410D82",
+  "clase": "tabla",
+  "en": "MUS-RG-SEVII-CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x1410D94",
+  "clase": "tabla",
+  "en": "MUS-RG-TEACHY-TV-SHOW",
+  "es": ""
+ },
+ {
+  "id": "0x1410DAA",
+  "clase": "tabla",
+  "en": "MUS-RG-SEVII-ROUTE",
+  "es": ""
+ },
+ {
+  "id": "0x1410DBD",
+  "clase": "tabla",
+  "en": "MUS-RG-SEVII-DUNGEON",
+  "es": ""
+ },
+ {
+  "id": "0x1410DD2",
+  "clase": "tabla",
+  "en": "MUS-RG-SEVII-123",
+  "es": ""
+ },
+ {
+  "id": "0x1410DE3",
+  "clase": "tabla",
+  "en": "MUS-RG-SEVII-45",
+  "es": ""
+ },
+ {
+  "id": "0x1410DF3",
+  "clase": "tabla",
+  "en": "MUS-RG-SEVII-67",
+  "es": ""
+ },
+ {
+  "id": "0x1410E03",
+  "clase": "tabla",
+  "en": "MUS-RG-POKE-FLUTE",
+  "es": ""
+ },
+ {
+  "id": "0x1410E15",
+  "clase": "tabla",
+  "en": "MUS-RG-VS-DEOXYS",
+  "es": ""
+ },
+ {
+  "id": "0x1410E26",
+  "clase": "tabla",
+  "en": "MUS-RG-VS-MEWTWO",
+  "es": ""
+ },
+ {
+  "id": "0x1410E37",
+  "clase": "tabla",
+  "en": "MUS-RG-VS-LEGEND",
+  "es": ""
+ },
+ {
+  "id": "0x1410E48",
+  "clase": "tabla",
+  "en": "MUS-RG-ENCOUNTER-GYM-LEADER",
+  "es": ""
+ },
+ {
+  "id": "0x1410E64",
+  "clase": "tabla",
+  "en": "MUS-RG-ENCOUNTER-DEOXYS",
+  "es": ""
+ },
+ {
+  "id": "0x1410E7C",
+  "clase": "tabla",
+  "en": "MUS-RG-TRAINER-TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x1410E91",
+  "clase": "tabla",
+  "en": "MUS-RG-SLOW-PALLET",
+  "es": ""
+ },
+ {
+  "id": "0x1410EA4",
+  "clase": "tabla",
+  "en": "MUS-RG-TEACHY-TV-MENU",
+  "es": ""
+ },
+ {
+  "id": "0x1410EBA",
+  "clase": "tabla",
+  "en": "PH-TRAP-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1410EC8",
+  "clase": "tabla",
+  "en": "PH-TRAP-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x1410ED5",
+  "clase": "tabla",
+  "en": "PH-TRAP-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x1410EE2",
+  "clase": "tabla",
+  "en": "PH-FACE-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1410EF0",
+  "clase": "tabla",
+  "en": "PH-FACE-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x1410EFD",
+  "clase": "tabla",
+  "en": "PH-FACE-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x1410F0A",
+  "clase": "tabla",
+  "en": "PH-CLOTH-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1410F19",
+  "clase": "tabla",
+  "en": "PH-CLOTH-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x1410F27",
+  "clase": "tabla",
+  "en": "PH-CLOTH-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x1410F35",
+  "clase": "tabla",
+  "en": "PH-DRESS-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1410F44",
+  "clase": "tabla",
+  "en": "PH-DRESS-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x1410F52",
+  "clase": "tabla",
+  "en": "PH-DRESS-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x1410F60",
+  "clase": "tabla",
+  "en": "PH-FLEECE-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1410F70",
+  "clase": "tabla",
+  "en": "PH-FLEECE-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x1410F7F",
+  "clase": "tabla",
+  "en": "PH-FLEECE-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x1410F8E",
+  "clase": "tabla",
+  "en": "PH-KIT-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1410F9B",
+  "clase": "tabla",
+  "en": "PH-KIT-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x1410FA7",
+  "clase": "tabla",
+  "en": "PH-KIT-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x1410FB3",
+  "clase": "tabla",
+  "en": "PH-PRICE-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1410FC2",
+  "clase": "tabla",
+  "en": "PH-PRICE-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x1410FD0",
+  "clase": "tabla",
+  "en": "PH-PRICE-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x1410FDE",
+  "clase": "tabla",
+  "en": "PH-LOT-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1410FEB",
+  "clase": "tabla",
+  "en": "PH-LOT-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x1410FF7",
+  "clase": "tabla",
+  "en": "PH-LOT-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x1411003",
+  "clase": "tabla",
+  "en": "PH-GOAT-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1411011",
+  "clase": "tabla",
+  "en": "PH-GOAT-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x141101E",
+  "clase": "tabla",
+  "en": "PH-GOAT-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x141102B",
+  "clase": "tabla",
+  "en": "PH-THOUGHT-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x141103C",
+  "clase": "tabla",
+  "en": "PH-THOUGHT-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x141104C",
+  "clase": "tabla",
+  "en": "PH-THOUGHT-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x141105C",
+  "clase": "tabla",
+  "en": "PH-CHOICE-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x141106C",
+  "clase": "tabla",
+  "en": "PH-CHOICE-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x141107B",
+  "clase": "tabla",
+  "en": "PH-CHOICE-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x141108A",
+  "clase": "tabla",
+  "en": "PH-MOUTH-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1411099",
+  "clase": "tabla",
+  "en": "PH-MOUTH-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x14110A7",
+  "clase": "tabla",
+  "en": "PH-MOUTH-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x14110B5",
+  "clase": "tabla",
+  "en": "PH-FOOT-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x14110C3",
+  "clase": "tabla",
+  "en": "PH-FOOT-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x14110D0",
+  "clase": "tabla",
+  "en": "PH-FOOT-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x14110DD",
+  "clase": "tabla",
+  "en": "PH-GOOSE-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x14110EC",
+  "clase": "tabla",
+  "en": "PH-GOOSE-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x14110FA",
+  "clase": "tabla",
+  "en": "PH-GOOSE-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x1411108",
+  "clase": "tabla",
+  "en": "PH-STRUT-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1411117",
+  "clase": "tabla",
+  "en": "PH-STRUT-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x1411125",
+  "clase": "tabla",
+  "en": "PH-STRUT-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x1411133",
+  "clase": "tabla",
+  "en": "PH-CURE-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x1411141",
+  "clase": "tabla",
+  "en": "PH-CURE-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x141114E",
+  "clase": "tabla",
+  "en": "PH-CURE-SOLO",
+  "es": ""
+ },
+ {
+  "id": "0x141115B",
+  "clase": "tabla",
+  "en": "PH-NURSE-BLEND",
+  "es": ""
+ },
+ {
+  "id": "0x141116A",
+  "clase": "tabla",
+  "en": "PH-NURSE-HELD",
+  "es": ""
+ },
+ {
+  "id": "0x1411178",
+  "clase": "tabla",
+  "en": "DUMMY",
+  "es": ""
+ },
+ {
+  "id": "0x141117E",
+  "clase": "tabla",
+  "en": "MUS-OPEN-YOUR-HEART",
+  "es": ""
+ },
+ {
+  "id": "0x1411192",
+  "clase": "tabla",
+  "en": "MUS-LIVE-AND-LEARN",
+  "es": ""
+ },
+ {
+  "id": "0x14111A5",
+  "clase": "tabla",
+  "en": "MUS-THE-GRAND-FINALE",
+  "es": ""
+ },
+ {
+  "id": "0x14111BA",
+  "clase": "tabla",
+  "en": "MUS-BOWSER-BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x14111CC",
+  "clase": "tabla",
+  "en": "MUS-GOOD-EGG",
+  "es": ""
+ }
+]

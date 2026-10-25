@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x8D1705",
+  "clase": "tabla",
+  "en": "Lays roots that restore HP.\\nThe user can’t switch out.",
+  "es": ""
+ },
+ {
+  "id": "0x8D173C",
+  "clase": "tabla",
+  "en": "Boosts strength sharply,\\nbut lowers abilities.",
+  "es": ""
+ },
+ {
+  "id": "0x8D176B",
+  "clase": "tabla",
+  "en": "Reflects special effects\\nback to the attacker.",
+  "es": ""
+ },
+ {
+  "id": "0x8D179A",
+  "clase": "tabla",
+  "en": "Recycles a used item for\\none more use.",
+  "es": ""
+ },
+ {
+  "id": "0x8D17C1",
+  "clase": "tabla",
+  "en": "An attack that gains power\\nif injured by the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D17F3",
+  "clase": "tabla",
+  "en": "Destroys barriers such as\\nREFLECT and causes damage.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1828",
+  "clase": "tabla",
+  "en": "Lulls the foe into yawning,\\nthen sleeping next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D185D",
+  "clase": "tabla",
+  "en": "Knocks down the foe’s held\\nitem to prevent its use.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1891",
+  "clase": "tabla",
+  "en": "Gains power if the user’s HP\\nis lower than the foe’s HP.",
+  "es": ""
+ },
+ {
+  "id": "0x8D18CA",
+  "clase": "tabla",
+  "en": "The higher the user’s HP,\\nthe more damage caused.",
+  "es": ""
+ },
+ {
+  "id": "0x8D18FC",
+  "clase": "tabla",
+  "en": "The user swaps special\\nabilities with the target.",
+  "es": ""
+ },
+ {
+  "id": "0x8D192E",
+  "clase": "tabla",
+  "en": "Prevents foes from using\\nmoves known by the user.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1960",
+  "clase": "tabla",
+  "en": "Heals poisoning, paralysis,\\nor a burn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1987",
+  "clase": "tabla",
+  "en": "If the user faints, deletes\\nall PP of foe’s last move.",
+  "es": ""
+ },
+ {
+  "id": "0x8D19BE",
+  "clase": "tabla",
+  "en": "Steals the effects of the\\nmove the target uses next.",
+  "es": ""
+ },
+ {
+  "id": "0x8D19F3",
+  "clase": "tabla",
+  "en": "An attack with effects\\nthat vary by location.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1A21",
+  "clase": "tabla",
+  "en": "Dives underwater the first\\nturn and strikes next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1A58",
+  "clase": "tabla",
+  "en": "Straight-arm punches that\\nstrike the foe 2 to 5 times.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1A8F",
+  "clase": "tabla",
+  "en": "Alters the CAPTURE’s type\\ndepending on the location.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1AC4",
+  "clase": "tabla",
+  "en": "Flashes a light that sharply\\nraises Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1AF1",
+  "clase": "tabla",
+  "en": "Attacks with a burst of\\nlight. May lower Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1B23",
+  "clase": "tabla",
+  "en": "Attacks with a flurry of\\ndown. May lower Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1B55",
+  "clase": "tabla",
+  "en": "Envelops the foe with down\\nto sharply reduce Attack.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1B8A",
+  "clase": "tabla",
+  "en": "Confuses all CAPTURES on\\nthe scene.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1BAE",
+  "clase": "tabla",
+  "en": "A kick with a high critical-\\nhit ratio. May cause a burn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1BE8",
+  "clase": "tabla",
+  "en": "Covers the user in mud to\\nraise electrical resistance.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1C1F",
+  "clase": "tabla",
+  "en": "A 5-turn attack that gains\\npower on successive hits.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1C54",
+  "clase": "tabla",
+  "en": "Attacks with thorny arms.\\nMay cause flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1C83",
+  "clase": "tabla",
+  "en": "Slacks off and restores\\nhalf the maximum HP.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1CB0",
+  "clase": "tabla",
+  "en": "A loud attack that uses\\nsound waves to injure.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1CDF",
+  "clase": "tabla",
+  "en": "A sharp-fanged attack.\\nMay badly poison the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1D10",
+  "clase": "tabla",
+  "en": "Tears at the foe with sharp\\nclaws. May lower Defense.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1D46",
+  "clase": "tabla",
+  "en": "Powerful, but leaves the\\nuser immobile the next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1D7C",
+  "clase": "tabla",
+  "en": "Powerful, but leaves the\\nuser immobile the next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1DB2",
+  "clase": "tabla",
+  "en": "Fires a meteor-like punch.\\nMay raise Attack.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1DDF",
+  "clase": "tabla",
+  "en": "An attack that may shock\\nthe foe into flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1E10",
+  "clase": "tabla",
+  "en": "The move’s type and power\\nchange with the weather.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1E43",
+  "clase": "tabla",
+  "en": "Heals all status problems\\nwith a soothing scent.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1E74",
+  "clase": "tabla",
+  "en": "Feigns crying to sharply\\nlower the foe’s Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1EA6",
+  "clase": "tabla",
+  "en": "Hacks with razorlike wind.\\nHigh critical-hit ratio.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1EDA",
+  "clase": "tabla",
+  "en": "Allows a full-power attack,\\nbut sharply lowers Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1F12",
+  "clase": "tabla",
+  "en": "Negates the foe’s efforts\\nto heighten evasiveness.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1F45",
+  "clase": "tabla",
+  "en": "Stops the foe from moving\\nwith rocks and cuts Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1F7A",
+  "clase": "tabla",
+  "en": "A powdery attack that may\\nraise abilities.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1FA5",
+  "clase": "tabla",
+  "en": "Emits a horrible screech\\nthat sharply lowers Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x8D1FDB",
+  "clase": "tabla",
+  "en": "Lulls the foe into sleep\\nwith a pleasant melody.",
+  "es": ""
+ },
+ {
+  "id": "0x8D200C",
+  "clase": "tabla",
+  "en": "Makes the foe laugh to\\nlower Attack and Defense.",
+  "es": ""
+ },
+ {
+  "id": "0x8D203D",
+  "clase": "tabla",
+  "en": "Raises Defense and Sp. Def\\nwith a mystic power.",
+  "es": ""
+ },
+ {
+  "id": "0x8D206D",
+  "clase": "tabla",
+  "en": "Inflicts more damage if the\\nuser’s HP is high.",
+  "es": ""
+ },
+ {
+  "id": "0x8D209C",
+  "clase": "tabla",
+  "en": "A strange beam attack that\\nmay confuse the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D20CC",
+  "clase": "tabla",
+  "en": "An unavoidable punch that\\nis thrown from shadows.",
+  "es": ""
+ },
+ {
+  "id": "0x8D20FE",
+  "clase": "tabla",
+  "en": "Attacks with a peculiar\\npower. May cause flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2132",
+  "clase": "tabla",
+  "en": "An uppercut thrown as if\\nleaping into the sky.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2161",
+  "clase": "tabla",
+  "en": "Traps and hurts the foe in\\nquicksand for 4 or 5 turns.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2198",
+  "clase": "tabla",
+  "en": "A chilling attack that\\ncauses fainting if it hits.",
+  "es": ""
+ },
+ {
+  "id": "0x8D21CB",
+  "clase": "tabla",
+  "en": "Attacks with muddy water.\\nMay lower accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x8D21F9",
+  "clase": "tabla",
+  "en": "Shoots 2 to 5 seeds in a row\\nto strike the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2229",
+  "clase": "tabla",
+  "en": "An extremely speedy and\\nunavoidable attack.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2255",
+  "clase": "tabla",
+  "en": "Attacks the foe by firing\\n2 to 5 icicles in a row.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2288",
+  "clase": "tabla",
+  "en": "Hardens the body’s surface\\nto sharply raise Defense.",
+  "es": ""
+ },
+ {
+  "id": "0x8D22BD",
+  "clase": "tabla",
+  "en": "Blocks the foe’s way to\\nprevent escape.",
+  "es": ""
+ },
+ {
+  "id": "0x8D22E5",
+  "clase": "tabla",
+  "en": "Howls to raise the spirit\\nand boosts Attack.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2312",
+  "clase": "tabla",
+  "en": "Slashes the foe with sharp\\nclaws.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2334",
+  "clase": "tabla",
+  "en": "Powerful, but leaves the\\nuser immobile the next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D236A",
+  "clase": "tabla",
+  "en": "Bulks up the body to boost\\nboth Attack and Defense.",
+  "es": ""
+ },
+ {
+  "id": "0x8D239E",
+  "clase": "tabla",
+  "en": "Bounces up, then down the\\nnext turn. May paralyze.",
+  "es": ""
+ },
+ {
+  "id": "0x8D23D1",
+  "clase": "tabla",
+  "en": "Hurls mud at the foe and\\nreduces Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D23F9",
+  "clase": "tabla",
+  "en": "Has a high critical-hit\\nratio. May also poison.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2429",
+  "clase": "tabla",
+  "en": "Cutely begs to obtain an\\nitem held by the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2458",
+  "clase": "tabla",
+  "en": "A life-risking tackle that\\nslightly hurts the user.",
+  "es": ""
+ },
+ {
+  "id": "0x8D248C",
+  "clase": "tabla",
+  "en": "Attacks with a strange leaf\\nthat cannot be evaded.",
+  "es": ""
+ },
+ {
+  "id": "0x8D24BF",
+  "clase": "tabla",
+  "en": "The user becomes soaked to\\nraise resistance to fire.",
+  "es": ""
+ },
+ {
+  "id": "0x8D24F4",
+  "clase": "tabla",
+  "en": "Raises Sp. Atk and Sp. Def\\nby focusing the mind.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2525",
+  "clase": "tabla",
+  "en": "Slashes with a sharp leaf.\\nHigh critical-hit ratio.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2559",
+  "clase": "tabla",
+  "en": "A mystical dance that ups\\nAttack and Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2585",
+  "clase": "tabla",
+  "en": "Hurls boulders at the foe\\n2 to 5 times in a row.",
+  "es": ""
+ },
+ {
+  "id": "0x8D25B6",
+  "clase": "tabla",
+  "en": "A fast and unavoidable\\nelectric attack.",
+  "es": ""
+ },
+ {
+  "id": "0x8D25DE",
+  "clase": "tabla",
+  "en": "Attacks with ultrasonic\\nwaves. May confuse the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2612",
+  "clase": "tabla",
+  "en": "Summons strong sunlight to\\nattack 2 turns later.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2643",
+  "clase": "tabla",
+  "en": "Allows a full-power attack,\\nbut sharply lowers Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D267B",
+  "clase": "tabla",
+  "en": "Restores the user’s HP by\\nhalf of its max HP.",
+  "es": ""
+ },
+ {
+  "id": "0x8D26A9",
+  "clase": "tabla",
+  "en": "Gravity is intensified\\nnegating levitation.",
+  "es": ""
+ },
+ {
+  "id": "0x8D26D5",
+  "clase": "tabla",
+  "en": "Negate evasiveness and\\nDark-type’s immunities.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2704",
+  "clase": "tabla",
+  "en": "Powerful against sleeping\\nfoes, but also heals them.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2739",
+  "clase": "tabla",
+  "en": "A swinging fist attack\\nthat also lowers Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2768",
+  "clase": "tabla",
+  "en": "A high-speed spin that does\\nmore damage to faster foes.",
+  "es": ""
+ },
+ {
+  "id": "0x8D27A0",
+  "clase": "tabla",
+  "en": "The user faints to heal up\\nthe recipient.",
+  "es": ""
+ },
+ {
+  "id": "0x8D27CA",
+  "clase": "tabla",
+  "en": "Does double damage to foes\\nwith half HP.",
+  "es": ""
+ },
+ {
+  "id": "0x8D27F3",
+  "clase": "tabla",
+  "en": "The effectiveness varies\\nwith the held Berry.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2821",
+  "clase": "tabla",
+  "en": "An attack that hits foes\\nusing moves like Protect.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2854",
+  "clase": "tabla",
+  "en": "Eats the foe’s held Berry\\ngaining its effect.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2882",
+  "clase": "tabla",
+  "en": "Whips up a turbulent breeze\\nthat raises Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D28B1",
+  "clase": "tabla",
+  "en": "The user sharply raises\\none of its stats.",
+  "es": ""
+ },
+ {
+  "id": "0x8D28DB",
+  "clase": "tabla",
+  "en": "Retaliates any hit with\\ngreater power.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2902",
+  "clase": "tabla",
+  "en": "Does damage then switches\\nout the user.",
+  "es": ""
+ },
+ {
+  "id": "0x8D292A",
+  "clase": "tabla",
+  "en": "A strong attack but lowers\\nthe defensive stats.",
+  "es": ""
+ },
+ {
+  "id": "0x8D295A",
+  "clase": "tabla",
+  "en": "An attack that gains power\\nif the user moves last.",
+  "es": ""
+ },
+ {
+  "id": "0x8D298D",
+  "clase": "tabla",
+  "en": "An attack that gains power\\nif the foe has been hurt.",
+  "es": ""
+ },
+ {
+  "id": "0x8D29C2",
+  "clase": "tabla",
+  "en": "Prevents the foe from\\nusing any items.",
+  "es": ""
+ },
+ {
+  "id": "0x8D29E9",
+  "clase": "tabla",
+  "en": "The effectiveness varies\\nwith the held item.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2A16",
+  "clase": "tabla",
+  "en": "Transfers status problems\\nto the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2A3C",
+  "clase": "tabla",
+  "en": "The less PP the move has\\nthe more damage it does.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2A6E",
+  "clase": "tabla",
+  "en": "Prevents the foe from\\nrecovering any HP.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2A97",
+  "clase": "tabla",
+  "en": "The higher the foe’s HP\\nthe more damage caused.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2AC7",
+  "clase": "tabla",
+  "en": "The user swaps its Attack\\nand Defense stats.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2AF4",
+  "clase": "tabla",
+  "en": "Stomach acid suppresses\\nthe foe’s ability.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2B1F",
+  "clase": "tabla",
+  "en": "Prevents the foe from\\nlanding critical hits.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2B4C",
+  "clase": "tabla",
+  "en": "Executes the foe’s attack\\nwith greater power.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2B7A",
+  "clase": "tabla",
+  "en": "The user mimics the last\\nmove used by a foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2BA7",
+  "clase": "tabla",
+  "en": "Swaps changes to Attack\\nand Sp. Atk with the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2BD9",
+  "clase": "tabla",
+  "en": "Swaps changes to Defense\\nand Sp. Def with the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2C0C",
+  "clase": "tabla",
+  "en": "Does more damage if the\\nfoe has powered up.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2C38",
+  "clase": "tabla",
+  "en": "Can only be used if every\\nother move has been used.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2C6C",
+  "clase": "tabla",
+  "en": "Plants a seed on the foe\\ngiving it Insomnia.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2C99",
+  "clase": "tabla",
+  "en": "Strikes first if the foe\\nis preparing an attack.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2CCA",
+  "clase": "tabla",
+  "en": "Sets spikes that poison a\\nfoe switching in.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2CF6",
+  "clase": "tabla",
+  "en": "Swaps any stat changes\\nwith the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2D1B",
+  "clase": "tabla",
+  "en": "Forms a veil of water\\nthat restores HP.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2D43",
+  "clase": "tabla",
+  "en": "The user levitates with\\nelectromagnetism.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2D6D",
+  "clase": "tabla",
+  "en": "A charge that may burn the\\nfoe. Also hurts the user.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2DA2",
+  "clase": "tabla",
+  "en": "A shock wave attack that\\nmay paralyze the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2DD1",
+  "clase": "tabla",
+  "en": "Attacks with an aura blast\\nthat cannot be evaded.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2E03",
+  "clase": "tabla",
+  "en": "Polishes the body to\\nsharply raise Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2E2D",
+  "clase": "tabla",
+  "en": "A stabbing attack that\\nmay poison the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2E58",
+  "clase": "tabla",
+  "en": "Attacks with a horrible\\naura. May cause flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2E8B",
+  "clase": "tabla",
+  "en": "Hits as soon as possible.\\nHigh critical-hit ratio.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2EBE",
+  "clase": "tabla",
+  "en": "The user swings its tail\\nlike a wave to attack.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2EEE",
+  "clase": "tabla",
+  "en": "A barrage of hard seeds\\nis fired at the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2F1B",
+  "clase": "tabla",
+  "en": "Attacks with a blade of\\nair. May cause flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2F4D",
+  "clase": "tabla",
+  "en": "Slashes the foe with crossed\\nscythes, claws, etc.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2F7F",
+  "clase": "tabla",
+  "en": "A damaging sound wave that\\nmay lower Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2FAD",
+  "clase": "tabla",
+  "en": "Generates a shock wave to\\ndamage the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D2FD7",
+  "clase": "tabla",
+  "en": "Tackles the foe with menace.\\nMay cause flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3009",
+  "clase": "tabla",
+  "en": "Attacks with rays of light\\nthat sparkle like diamonds.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3040",
+  "clase": "tabla",
+  "en": "Whirls its fists to send\\na wave that strikes first.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3074",
+  "clase": "tabla",
+  "en": "Attacks at full power.\\nMay lower Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x8D309E",
+  "clase": "tabla",
+  "en": "Draws power from nature to\\nattack. May lower Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x8D30D4",
+  "clase": "tabla",
+  "en": "A low altitude charge that\\nalso hurts the user.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3104",
+  "clase": "tabla",
+  "en": "Makes the ground erupt with\\npower. May lower Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x8D313A",
+  "clase": "tabla",
+  "en": "Swaps items with the foe\\nfaster than the eye can see.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3170",
+  "clase": "tabla",
+  "en": "Thinks bad thoughts to\\nsharply boost Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D319E",
+  "clase": "tabla",
+  "en": "Punches as fast as a bul-\\nlet. It always hits first.",
+  "es": ""
+ },
+ {
+  "id": "0x8D31D3",
+  "clase": "tabla",
+  "en": "Hurls a chunk of ice that\\nalways strike first.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3202",
+  "clase": "tabla",
+  "en": "Strikes with a shadow claw.\\nHigh critical-hit ratio.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3237",
+  "clase": "tabla",
+  "en": "May cause flinching or\\nleave the foe paralyzed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3267",
+  "clase": "tabla",
+  "en": "May cause flinching or\\nleave the foe frozen.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3294",
+  "clase": "tabla",
+  "en": "May cause flinching or\\nleave the foe with a burn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D32C6",
+  "clase": "tabla",
+  "en": "Extends the user’s shadow\\nto strike first.",
+  "es": ""
+ },
+ {
+  "id": "0x8D32F1",
+  "clase": "tabla",
+  "en": "Throws a blob of mud to\\ndamage and cut accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3322",
+  "clase": "tabla",
+  "en": "Tears with psychic blades.\\nHigh critical-hit ratio.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3356",
+  "clase": "tabla",
+  "en": "Hits with a strong head-\\nbutt. May cause flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x8D338A",
+  "clase": "tabla",
+  "en": "Emits a flash of energy to\\ndamage and cut accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x8D33BE",
+  "clase": "tabla",
+  "en": "Releases a blast of light\\nthat may lower Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x8D33F0",
+  "clase": "tabla",
+  "en": "A charging attack that may\\nconfuse the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D341C",
+  "clase": "tabla",
+  "en": "Removes obstacles and\\nlowers evasion.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3442",
+  "clase": "tabla",
+  "en": "Slower CAPTURES get to move\\nfirst for 5 turns.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3471",
+  "clase": "tabla",
+  "en": "Casts comets onto the foe.\\nHarshly lowers the Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D34A8",
+  "clase": "tabla",
+  "en": "Zaps the foes with electri-\\ncity. May paralyze them.",
+  "es": ""
+ },
+ {
+  "id": "0x8D34DD",
+  "clase": "tabla",
+  "en": "Violently lashes the foe\\nwith vines or tentacles.",
+  "es": ""
+ },
+ {
+  "id": "0x8D350F",
+  "clase": "tabla",
+  "en": "A slash that may poison a\\nfoe and do critical damage.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3545",
+  "clase": "tabla",
+  "en": "Shoots filthy garbage at\\nthe foe. May also poison.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3578",
+  "clase": "tabla",
+  "en": "Slams the foe with a hard\\nhead. May cause flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x8D35AD",
+  "clase": "tabla",
+  "en": "Launches a magnet that\\nstrikes without fail.",
+  "es": ""
+ },
+ {
+  "id": "0x8D35DA",
+  "clase": "tabla",
+  "en": "Stabs the foe with stones.\\nHigh critical-hit ratio.",
+  "es": ""
+ },
+ {
+  "id": "0x8D360E",
+  "clase": "tabla",
+  "en": "Makes the opposite gender\\nsharply reduce its Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3644",
+  "clase": "tabla",
+  "en": "Sets floating stones that\\nhurt a foe switching in.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3677",
+  "clase": "tabla",
+  "en": "A snare attack that does\\nmore damage to heavier foes.",
+  "es": ""
+ },
+ {
+  "id": "0x8D36AD",
+  "clase": "tabla",
+  "en": "Attacks with a sound wave\\nthat causes confusion.",
+  "es": ""
+ },
+ {
+  "id": "0x8D36DE",
+  "clase": "tabla",
+  "en": "The type varies with the\\nkind of Plate held.",
+  "es": ""
+ },
+ {
+  "id": "0x8D370B",
+  "clase": "tabla",
+  "en": "Fires a beam of electricity.\\nMay raise Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D373B",
+  "clase": "tabla",
+  "en": "Slams the body into a foe.\\nThe user gets hurt too.",
+  "es": ""
+ },
+ {
+  "id": "0x8D376E",
+  "clase": "tabla",
+  "en": "Strikes first by dashing\\nat the foe at a high speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D37A3",
+  "clase": "tabla",
+  "en": "Underlings pummel the foe.\\nHigh critical-hit ratio.",
+  "es": ""
+ },
+ {
+  "id": "0x8D37D7",
+  "clase": "tabla",
+  "en": "Raises Defense and Sp. Def\\nwith a living shield.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3808",
+  "clase": "tabla",
+  "en": "The user’s underlings show\\nup to heal half its max HP.",
+  "es": ""
+ },
+ {
+  "id": "0x8D383F",
+  "clase": "tabla",
+  "en": "A life-risking headbutt that\\nseriously hurts the user.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3876",
+  "clase": "tabla",
+  "en": "Slams the foe with a tail\\netc. Strikes twice.",
+  "es": ""
+ },
+ {
+  "id": "0x8D38A4",
+  "clase": "tabla",
+  "en": "Powerful, but leaves the\\nuser immobile the next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D38DA",
+  "clase": "tabla",
+  "en": "Tears the foe, and space.\\nHigh critical-hit ratio.",
+  "es": ""
+ },
+ {
+  "id": "0x8D390D",
+  "clase": "tabla",
+  "en": "Traps the foe in a vortex\\nof fire for 4 or 5 turns.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3941",
+  "clase": "tabla",
+  "en": "Drags the foe into total\\ndarkness, inducing Sleep.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3974",
+  "clase": "tabla",
+  "en": "Generates a shock wave that\\nsharply reduces Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x8D39A9",
+  "clase": "tabla",
+  "en": "A repulsive attack that may\\nraise all stats.",
+  "es": ""
+ },
+ {
+  "id": "0x8D39D6",
+  "clase": "tabla",
+  "en": "Vanishes on the first turn\\nthen strikes the next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3A0D",
+  "clase": "tabla",
+  "en": "Sharpens its claws to raise\\nAttack and Accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3A3E",
+  "clase": "tabla",
+  "en": "Evades wide-ranging attacks\\nfor one turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3A68",
+  "clase": "tabla",
+  "en": "Averages changes to Defense\\nand Sp. Def with the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3A9E",
+  "clase": "tabla",
+  "en": "Averages changes to Attack\\nand Sp. Atk with the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3AD3",
+  "clase": "tabla",
+  "en": "Defense and Sp. Def stats\\nare swapped for 5 turns.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3B06",
+  "clase": "tabla",
+  "en": "Attacks with a psychic wave\\nthat does physical damage.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3B3D",
+  "clase": "tabla",
+  "en": "Strikes the foe with its\\ntail 2 to 5 times.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3B69",
+  "clase": "tabla",
+  "en": "Does double damage if the\\nfoe is poisoned.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3B94",
+  "clase": "tabla",
+  "en": "Sheds additional weight to\\nsharply boost Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3BC4",
+  "clase": "tabla",
+  "en": "Scatters powder to make\\nfoes attack only the user.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3BF7",
+  "clase": "tabla",
+  "en": "Makes the foe float. It is\\neasier to hit for 3 turns.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3C2D",
+  "clase": "tabla",
+  "en": "Hold items lose their\\neffects for 5 turns.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3C58",
+  "clase": "tabla",
+  "en": "Throws a rock to knock the\\nfoe down to the ground.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3C8B",
+  "clase": "tabla",
+  "en": "This attack always results\\nin a critical hit.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3CB9",
+  "clase": "tabla",
+  "en": "A bursting flame that does\\ndamage to all foes.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3CE8",
+  "clase": "tabla",
+  "en": "Swamps the foe with a wave\\nof sludge. May also poison.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3D1F",
+  "clase": "tabla",
+  "en": "Dances to raise Sp. Atk\\nSp. Def and Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3D4A",
+  "clase": "tabla",
+  "en": "Does more damage if the\\nuser outweighs the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3D7A",
+  "clase": "tabla",
+  "en": "An odd shock wave that only\\ndamages same-type foes.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3DAE",
+  "clase": "tabla",
+  "en": "Hurls an orb that does more\\ndamage to slower foes.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3DE1",
+  "clase": "tabla",
+  "en": "Sprays water at the foe\\nmaking it Water-type.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3E0F",
+  "clase": "tabla",
+  "en": "Attacks in a cloak of\\nflames. Raises Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3E3B",
+  "clase": "tabla",
+  "en": "Coils up to raise Attack\\nDefense and Accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3E6A",
+  "clase": "tabla",
+  "en": "Attacks the foe’s legs\\nlowering its Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3E95",
+  "clase": "tabla",
+  "en": "Sprays a hide-melting acid.\\nSharply reduces Sp. Def.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3ECA",
+  "clase": "tabla",
+  "en": "The higher the foe’s Attack\\nthe more damage caused.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3EFE",
+  "clase": "tabla",
+  "en": "A beam that changes the\\nfoe’s ability to Simple.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3F2F",
+  "clase": "tabla",
+  "en": "Makes the foe mimic the\\nuser, gaining its ability.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3F62",
+  "clase": "tabla",
+  "en": "Helps out the foe, letting\\nit move next.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3F8B",
+  "clase": "tabla",
+  "en": "A song that inflicts damage.\\nOthers can join in too.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3FC0",
+  "clase": "tabla",
+  "en": "Does more damage every turn\\nit is used.",
+  "es": ""
+ },
+ {
+  "id": "0x8D3FE8",
+  "clase": "tabla",
+  "en": "Strikes through the foe’s\\nstat changes.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4010",
+  "clase": "tabla",
+  "en": "Attacks with white haze that\\neliminates all stat changes.",
+  "es": ""
+ },
+ {
+  "id": "0x8D404A",
+  "clase": "tabla",
+  "en": "The higher the user’s stats\\nthe more damage caused.",
+  "es": ""
+ },
+ {
+  "id": "0x8D407E",
+  "clase": "tabla",
+  "en": "Evades priority attacks\\nfor one turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D40A4",
+  "clase": "tabla",
+  "en": "The user switches places\\nwith its partner.",
+  "es": ""
+ },
+ {
+  "id": "0x8D40CF",
+  "clase": "tabla",
+  "en": "Shoots boiling water at the\\nfoe. May inflict a burn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4104",
+  "clase": "tabla",
+  "en": "Raises offensive stats, but\\nlowers defensive stats.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4138",
+  "clase": "tabla",
+  "en": "Recovers up to half the\\ntarget’s maximum HP.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4165",
+  "clase": "tabla",
+  "en": "Does double damage if the\\nfoe has a status problem.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4199",
+  "clase": "tabla",
+  "en": "Takes the foe into the sky\\nthen drops it the next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D41D1",
+  "clase": "tabla",
+  "en": "Rotates its gears to raise\\nAttack and Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D41FE",
+  "clase": "tabla",
+  "en": "Knocks the foe away to end\\nthe battle.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4225",
+  "clase": "tabla",
+  "en": "Burns up Berries and Gems\\npreventing their use.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4255",
+  "clase": "tabla",
+  "en": "Suppresses the foe, making\\nit move last.",
+  "es": ""
+ },
+ {
+  "id": "0x8D427E",
+  "clase": "tabla",
+  "en": "Does double damage if the\\nuser has no item.",
+  "es": ""
+ },
+ {
+  "id": "0x8D42AA",
+  "clase": "tabla",
+  "en": "The user reflects the foe’s\\ntype, copying it.",
+  "es": ""
+ },
+ {
+  "id": "0x8D42D8",
+  "clase": "tabla",
+  "en": "An attack that does more\\ndamage if an ally fainted.",
+  "es": ""
+ },
+ {
+  "id": "0x8D430C",
+  "clase": "tabla",
+  "en": "The user faints to damage\\nthe foe equal to its HP.",
+  "es": ""
+ },
+ {
+  "id": "0x8D433F",
+  "clase": "tabla",
+  "en": "The user gives its held\\nitem to the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4368",
+  "clase": "tabla",
+  "en": "Powerful and sure to inflict\\na burn, but inaccurate.",
+  "es": ""
+ },
+ {
+  "id": "0x8D439D",
+  "clase": "tabla",
+  "en": "Attacks with a column of\\nwater. May make a rainbow.",
+  "es": ""
+ },
+ {
+  "id": "0x8D43D1",
+  "clase": "tabla",
+  "en": "Attacks with a column of\\nfire. May burn the grass.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4404",
+  "clase": "tabla",
+  "en": "Attacks with a column of\\ngrass. May create a swamp.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4438",
+  "clase": "tabla",
+  "en": "Resisting, the user attacks\\nthe foe. Lowers Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D446D",
+  "clase": "tabla",
+  "en": "Stomps down on the ground.\\nLowers Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4496",
+  "clase": "tabla",
+  "en": "The user is roused.\\nUps Attack and Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D44C2",
+  "clase": "tabla",
+  "en": "Snares the foe with an\\nelectric net. Lowers Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D44F5",
+  "clase": "tabla",
+  "en": "An electrical tackle that\\nalso hurts the user.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4524",
+  "clase": "tabla",
+  "en": "Spins its body like a drill.\\nHigh critical-hit ratio.",
+  "es": ""
+ },
+ {
+  "id": "0x8D455A",
+  "clase": "tabla",
+  "en": "Attacks with brutal hits\\nthat strike twice.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4586",
+  "clase": "tabla",
+  "en": "A sudden blow after a cute\\nact. May cause flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x8D45BB",
+  "clase": "tabla",
+  "en": "Tears at the foe with sharp\\nshells. May lower Defense.",
+  "es": ""
+ },
+ {
+  "id": "0x8D45F2",
+  "clase": "tabla",
+  "en": "Circles the foe with leaves\\nto damage and cut accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x8D462A",
+  "clase": "tabla",
+  "en": "Crushes the foe with its\\nbody. May cause flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x8D465E",
+  "clase": "tabla",
+  "en": "Wraps its body in cotton.\\nDrastically raises Defense.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4694",
+  "clase": "tabla",
+  "en": "Looses a pitch-black shock\\nwave. May lower accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x8D46C9",
+  "clase": "tabla",
+  "en": "Traps the foe in a fierce\\nwind. May cause confusion.",
+  "es": ""
+ },
+ {
+  "id": "0x8D46FE",
+  "clase": "tabla",
+  "en": "A charge using guard hair.\\nIt hurts the user a little.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4735",
+  "clase": "tabla",
+  "en": "Throws two steel gears\\nthat strike twice.",
+  "es": ""
+ },
+ {
+  "id": "0x8D475F",
+  "clase": "tabla",
+  "en": "The type varies with the\\nkind of Drive held.",
+  "es": ""
+ },
+ {
+  "id": "0x8D478C",
+  "clase": "tabla",
+  "en": "Attacks with an ancient\\nsong. May induce sleep.",
+  "es": ""
+ },
+ {
+  "id": "0x8D47BC",
+  "clase": "tabla",
+  "en": "Cuts with a long horn that\\ndoes physical damage.",
+  "es": ""
+ },
+ {
+  "id": "0x8D47ED",
+  "clase": "tabla",
+  "en": "Blows very cold air at the\\nfoe. It lowers their Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4824",
+  "clase": "tabla",
+  "en": "Strikes with a great amount\\nof lightning. May paralyze.",
+  "es": ""
+ },
+ {
+  "id": "0x8D485C",
+  "clase": "tabla",
+  "en": "Engulfs the foe in a blue\\nflame. May inflict a burn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4891",
+  "clase": "tabla",
+  "en": "Dances cloaked in flames.\\nMay raise Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D48BE",
+  "clase": "tabla",
+  "en": "A powerful 2-turn move that\\nmay paralyze the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D48F0",
+  "clase": "tabla",
+  "en": "A powerful 2-turn move that\\nmay inflict a burn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4920",
+  "clase": "tabla",
+  "en": "Yells and rants at the foe\\nlowering its Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4951",
+  "clase": "tabla",
+  "en": "Drops large icicles on the\\nfoe. May cause flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4986",
+  "clase": "tabla",
+  "en": "Very powerful, but lowers\\nDefense, Sp. Def and Speed.",
+  "es": ""
+ },
+ {
+  "id": "0x8D49BC",
+  "clase": "tabla",
+  "en": "Summons a fireball. Works\\nwell with a thunderbolt.",
+  "es": ""
+ },
+ {
+  "id": "0x8D49EF",
+  "clase": "tabla",
+  "en": "Summons a thunderbolt.\\nWorks well with a fireball.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4A22",
+  "clase": "tabla",
+  "en": "This attack does Fighting\\nand Flying-type damage.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4A54",
+  "clase": "tabla",
+  "en": "Evades damaging moves\\nfor one turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4A78",
+  "clase": "tabla",
+  "en": "Lets out a loud belch.\\nMust eat a Berry to use it.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4AAB",
+  "clase": "tabla",
+  "en": "Ups the Attack and Sp. Atk\\nof Grass-type CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4ADE",
+  "clase": "tabla",
+  "en": "Weaves a sticky net that\\nslows foes switching in.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4B10",
+  "clase": "tabla",
+  "en": "If it knocks out a foe\\nthe Attack stat is raised.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4B42",
+  "clase": "tabla",
+  "en": "Goes trick-or-treating\\nmaking the foe Ghost-type.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4B74",
+  "clase": "tabla",
+  "en": "Intimidates the foe, to cut\\nAttack and Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4BA4",
+  "clase": "tabla",
+  "en": "Electrifies Normal-type\\nmoves with charged atoms.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4BD6",
+  "clase": "tabla",
+  "en": "Damages adjacent CAPTURES and\\nheals up by half of it.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4C0C",
+  "clase": "tabla",
+  "en": "Puts a curse on the foe\\nmaking the foe Grass-type.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4C3F",
+  "clase": "tabla",
+  "en": "Stirs up a violent storm\\nof petals to attack.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4C6D",
+  "clase": "tabla",
+  "en": "Super effective on Water-\\ntypes. May cause freezing.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4CA2",
+  "clase": "tabla",
+  "en": "Lets out a charming cry\\nthat cannot be evaded.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4CD1",
+  "clase": "tabla",
+  "en": "Lowers the foe’s Attack and\\nSp. Atk, then switches out.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4D09",
+  "clase": "tabla",
+  "en": "Swaps all stat changes that\\naffect the target.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4D38",
+  "clase": "tabla",
+  "en": "An attack that absorbs over\\nhalf the damage inflicted.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4D6F",
+  "clase": "tabla",
+  "en": "Evades status moves for\\none turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4D91",
+  "clase": "tabla",
+  "en": "Raises the Defense of\\nGrass-type CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4DBC",
+  "clase": "tabla",
+  "en": "The ground turns to grass\\nfor 5 turns. Restores HP.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4DF0",
+  "clase": "tabla",
+  "en": "Covers the ground with mist\\nfor 5 turns. Blocks status.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4E28",
+  "clase": "tabla",
+  "en": "Electrifies the foe, making\\nits next move Electric-type.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4E61",
+  "clase": "tabla",
+  "en": "Plays rough with the foe.\\nMay lower Attack.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4E8D",
+  "clase": "tabla",
+  "en": "Stirs up a fairy wind to\\nstrike the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4EB6",
+  "clase": "tabla",
+  "en": "Attacks with the power of\\nthe moon. May lower Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4EED",
+  "clase": "tabla",
+  "en": "Attacks everything with a\\ndestructive sound wave.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4F1F",
+  "clase": "tabla",
+  "en": "Locks down the battlefield\\npreventing escape next turn.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4F57",
+  "clase": "tabla",
+  "en": "Evades damage, and sharply\\nreduces Attack if struck.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4F8C",
+  "clase": "tabla",
+  "en": "Befriend the foe, lowering\\nits Attack without fail.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4FC0",
+  "clase": "tabla",
+  "en": "Shares a secret with the\\nfoe, lowering Sp. Atk.",
+  "es": ""
+ },
+ {
+  "id": "0x8D4FF0",
+  "clase": "tabla",
+  "en": "Whips up a storm of\\ndiamonds. May up Defense.",
+  "es": ""
+ },
+ {
+  "id": "0x8D501E",
+  "clase": "tabla",
+  "en": "Immerses the foe in heated\\nsteam. May inflict a burn.",
+  "es": ""
+ }
+]

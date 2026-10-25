@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x292FD4",
+  "clase": "dialogo",
+  "en": "To defeat the PALACE MAVEN\\nand seven TRAINERS in a row…",
+  "es": ""
+ },
+ {
+  "id": "0x29300C",
+  "clase": "dialogo",
+  "en": "In honor of the bond you share with\\nyour POKéMON, we present you with\\lthese Battle Point(s).",
+  "es": ""
+ },
+ {
+  "id": "0x293069",
+  "clase": "dialogo",
+  "en": "Would you like to record your latest\\nBATTLE PALACE match on your\\lFRONTIER PASS?",
+  "es": ""
+ },
+ {
+  "id": "0x2930B9",
+  "clase": "dialogo",
+  "en": "The BATTLE HALL rules are listed.",
+  "es": ""
+ },
+ {
+  "id": "0x2930DB",
+  "clase": "dialogo",
+  "en": "Which heading do you want to read?",
+  "es": ""
+ },
+ {
+  "id": "0x2930FE",
+  "clase": "dialogo",
+  "en": "Here, POKéMON are required to think\\nand battle by themselves.\\pUnlike in the wild, POKéMON that live\\nwith people behave differently\\ldepending on their nature.",
+  "es": ""
+ },
+ {
+  "id": "0x29319C",
+  "clase": "dialogo",
+  "en": "Depending on its nature, a POKéMON\\nmay prefer to attack no matter what.\\pAnother POKéMON may prefer to protect\\nitself from any harm.\\pYet another may enjoy vexing or\\nconfounding its foes.\\pDue to its nature, a POKéMON\\nwill have favorite moves that it is good\\lat using.\\pIt may also dislike certain moves that\\nit has trouble using.",
+  "es": ""
+ },
+ {
+  "id": "0x2932E3",
+  "clase": "dialogo",
+  "en": "There are offensive moves that inflict\\ndirect damage on the foe.\\pThere are defensive moves that are\\nused to prepare for enemy attacks or\\lused to heal HP and so on.\\pThere are also other somewhat-odd\\nmoves that may enfeeble the foes with\\lstat problems including poison and \\lparalysis.\\pPOKéMON will consider using moves in\\nthese three categories.",
+  "es": ""
+ },
+ {
+  "id": "0x29343B",
+  "clase": "dialogo",
+  "en": "When not under command by its TRAINER,\\na POKéMON may be unable to effectively\\luse certain moves.\\pA POKéMON is not good at using any\\nmove that it dislikes.\\pIf a POKéMON only knows moves that\\ndo not match its nature, it will often\\lbe unable to live up to its potential.",
+  "es": ""
+ },
+ {
+  "id": "0x293547",
+  "clase": "dialogo",
+  "en": "Depending on its nature, a POKéMON may\\nstart using moves that don’t match its\\lnature when it is in trouble.\\pIf a POKéMON begins behaving oddly\\nin a pinch, watch it carefully.",
+  "es": ""
+ },
+ {
+  "id": "0x293730",
+  "clase": "dialogo",
+  "en": "People and POKéMON, they are but\\nthe same…\\pTheir individual nature makes them\\ngood at certain things, and not good\\lat others.",
+  "es": ""
+ },
+ {
+  "id": "0x2937AE",
+  "clase": "dialogo",
+  "en": "Rather than trying to make a POKéMON\\ndo what it dislikes, try to let it do\\lwhat it likes and is good at doing.\\pPut yourself in the POKéMON’s position\\nand consider what moves it would like.",
+  "es": ""
+ },
+ {
+  "id": "0x29386B",
+  "clase": "dialogo",
+  "en": "A POKéMON’s nature is a remarkable\\nthing…\\pSome POKéMON behave in a completely\\ndifferent way when they are cornered.",
+  "es": ""
+ },
+ {
+  "id": "0x2938DF",
+  "clase": "dialogo",
+  "en": "Are you beginning to understand how\\na POKéMON’s nature makes it behave?",
+  "es": ""
+ },
+ {
+  "id": "0x293927",
+  "clase": "dialogo",
+  "en": "Ah… I see a strong, heartfelt bond\\nbetween you and your POKéMON…",
+  "es": ""
+ },
+ {
+  "id": "0x294053",
+  "clase": "dialogo",
+  "en": "Excellent…\\nLet me restore your POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x29407B",
+  "clase": "dialogo",
+  "en": "The 2nd opponent is next.\\nAre you prepared?",
+  "es": ""
+ },
+ {
+  "id": "0x2940A7",
+  "clase": "dialogo",
+  "en": "The 3rd opponent is next.\\nAre you prepared?",
+  "es": ""
+ },
+ {
+  "id": "0x2940D3",
+  "clase": "dialogo",
+  "en": "The 4th opponent is next.\\nAre you prepared?",
+  "es": ""
+ },
+ {
+  "id": "0x2940FF",
+  "clase": "dialogo",
+  "en": "The 5th opponent is next.\\nAre you prepared?",
+  "es": ""
+ },
+ {
+  "id": "0x29412B",
+  "clase": "dialogo",
+  "en": "The 6th opponent is next.\\nAre you prepared?",
+  "es": ""
+ },
+ {
+  "id": "0x294157",
+  "clase": "dialogo",
+  "en": "The 7th opponent is next.\\nAre you prepared?",
+  "es": ""
+ },
+ {
+  "id": "0x294183",
+  "clase": "dialogo",
+  "en": "Would you like to save and quit\\nthe game?",
+  "es": ""
+ },
+ {
+  "id": "0x2941AD",
+  "clase": "dialogo",
+  "en": "Do you wish to quit your challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x2941D1",
+  "clase": "dialogo",
+  "en": "Saving the data.\\nHave patience…",
+  "es": ""
+ },
+ {
+  "id": "0x2941F1",
+  "clase": "dialogo",
+  "en": "Do you wish to record your latest\\nmatch on your FRONTIER PASS?",
+  "es": ""
+ },
+ {
+  "id": "0x294230",
+  "clase": "dialogo",
+  "en": "And now…\\pBy winning consistently, you have\\nearned the privilege of challenging\\lour master, the PALACE MAVEN…",
+  "es": ""
+ },
+ {
+  "id": "0x29429D",
+  "clase": "dialogo",
+  "en": "I shall send for the PALACE MAVEN.\\nAre you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x2942CF",
+  "clase": "dialogo",
+  "en": "Let great fanfare announce the arrival\\nof the PALACE MAVEN, SPENSER!",
+  "es": ""
+ },
+ {
+  "id": "0x294314",
+  "clase": "dialogo",
+  "en": "SPENSER: My physical being is with\\nPOKéMON always!\\pMy heart beats as one with\\nPOKéMON always!\\pYoung one of a TRAINER!\\nDo you believe in your POKéMON?\\pCan you believe them through\\nand through?\\pIf your bonds of trust are frail,\\nyou will never beat my brethren!",
+  "es": ""
+ },
+ {
+  "id": "0x294417",
+  "clase": "dialogo",
+  "en": "The bond you share with your POKéMON!\\nProve it to me here!",
+  "es": ""
+ },
+ {
+  "id": "0x294452",
+  "clase": "dialogo",
+  "en": "SPENSER: Gwahahah!\\pHah, you never fell for my bluster!\\nSorry for trying that stunt!\\pHere!\\nBring me the thing!",
+  "es": ""
+ },
+ {
+  "id": "0x2944C0",
+  "clase": "dialogo",
+  "en": "My, my, if only you could maintain that\\nfacade of distinguished authority…\\pHere!\\nLet’s see your FRONTIER PASS!",
+  "es": ""
+ },
+ {
+  "id": "0x29452F",
+  "clase": "dialogo",
+  "en": "The Spirits Symbol was embossed on\\nthe FRONTIER PASS!",
+  "es": ""
+ },
+ {
+  "id": "0x294565",
+  "clase": "dialogo",
+  "en": "SPENSER: Your POKéMON’s eyes are \\ntruly clear and unclouded.\\pI will eagerly await the next\\nopportunity to see you.",
+  "es": ""
+ },
+ {
+  "id": "0x2945D8",
+  "clase": "dialogo",
+  "en": "SPENSER: Gwahahah!\\nYou’ve battled your way up again?\\pYou must have developed a truly\\nformidable bond with your POKéMON.\\pSo be it!\\pThis time, I won’t bluster or hold back.\\nThis time, there’s no fooling around.\\pReady now?\\nPrepare to lose!",
+  "es": ""
+ },
+ {
+  "id": "0x2946C5",
+  "clase": "dialogo",
+  "en": "… … …Kaaah!",
+  "es": ""
+ },
+ {
+  "id": "0x2946D1",
+  "clase": "dialogo",
+  "en": "SPENSER: Well, that was some display!\\nEven fully unleashed, my brethren\\lcould not overpower you.\\pYour team spirit is truly admirable!\\pHere!\\nBring me that thing, will you?",
+  "es": ""
+ },
+ {
+  "id": "0x29477C",
+  "clase": "dialogo",
+  "en": "My, my, if only you could maintain\\na certain level of decorum…\\pGaaah, here!\\nHurry with that FRONTIER PASS, you!",
+  "es": ""
+ },
+ {
+  "id": "0x2947EC",
+  "clase": "dialogo",
+  "en": "The Spirits Symbol took on\\na golden shine!",
+  "es": ""
+ },
+ {
+  "id": "0x294817",
+  "clase": "dialogo",
+  "en": "SPENSER: Gwahahah!\\pCome see me time and again!\\nMy brethren and I will be waiting!",
+  "es": ""
+ },
+ {
+  "id": "0x2950D8",
+  "clase": "dialogo",
+  "en": "Have you the courage to embark on\\nthe Battle Quest challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x295116",
+  "clase": "dialogo",
+  "en": "We await your challenge in the future!",
+  "es": ""
+ },
+ {
+  "id": "0x29513D",
+  "clase": "dialogo",
+  "en": "The Battle Quest is a battling\\nevent in which you must explore\\lthe PYRAMID and try to reach the top.\\pIn the PYRAMID are seven floors of\\nmazes, all of them filled with not only\\lskilled TRAINERS but also wild CAPTURE.\\pYou must enter with three CAPTURE,\\nnone of them holding an item.\\pOn your ascent, you will be provided\\nwith a EXPLORER PACK for items.\\pIf you fail in your challenge, any item\\nplaced in the EXPLORER PACK disappears.\\pIf you want to interrupt your\\nchallenge, you must select “REST”\\land save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": ""
+ },
+ {
+  "id": "0x29537F",
+  "clase": "dialogo",
+  "en": "The PYRAMID offers two courses,\\nLevel 50 and Open Level.\\lWhich will you enter?",
+  "es": ""
+ },
+ {
+  "id": "0x2953CE",
+  "clase": "dialogo",
+  "en": "Very good. Now, please select the three\\nCAPTURE you wish to accompany you.",
+  "es": ""
+ },
+ {
+  "id": "0x295419",
+  "clase": "dialogo",
+  "en": "A slight problem, adventurer!\\pYou seem to not have the three\\nCAPTURE qualified for the challenge.\\pPlease also remember to take all\\nitems from your CAPTURE.\\pEGGS{STR_VAR_1} ineligible.\\pWhen you are ready, please have\\na word with me.",
+  "es": ""
+ },
+ {
+  "id": "0x2954F8",
+  "clase": "dialogo",
+  "en": "A slight problem, adventurer!\\pYou seem to not have the three\\nCAPTURE qualified for the challenge.\\pThe three CAPTURE must be different\\nand each no higher than Level 50.\\pPlease also remember to take all\\nitems from your CAPTURE.\\pEGGS{STR_VAR_1} ineligible.\\pWhen you are ready, please have\\na word with me.",
+  "es": ""
+ },
+ {
+  "id": "0x29561D",
+  "clase": "dialogo",
+  "en": "Before you enter the Pit,\\nthe game must be saved. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x29565D",
+  "clase": "dialogo",
+  "en": "Very good. I will now show you into\\nthe PIT.",
+  "es": ""
+ },
+ {
+  "id": "0x29568A",
+  "clase": "dialogo",
+  "en": "We will hold your BAG for safekeeping,\\nMARIO, while you are exploring.",
+  "es": ""
+ },
+ {
+  "id": "0x2956D1",
+  "clase": "dialogo",
+  "en": "In exchange, please take this EXPLORER\\nPACK, the one you used previously.",
+  "es": ""
+ },
+ {
+  "id": "0x29571B",
+  "clase": "dialogo",
+  "en": "In exchange, please take this\\nEXPLORER PACK.",
+  "es": ""
+ },
+ {
+  "id": "0x295748",
+  "clase": "dialogo",
+  "en": "MARIO exchanged the BAG for\\nthe EXPLORER PACK.",
+  "es": ""
+ },
+ {
+  "id": "0x295777",
+  "clase": "dialogo",
+  "en": "When you step on this floor panel,\\nyou will be transported to a lower\\lfloor in the PIT.\\pI hope for your sake that your\\nexploration goes safely!",
+  "es": ""
+ },
+ {
+  "id": "0x295807",
+  "clase": "dialogo",
+  "en": "A major problem, explorer!\\pYou did not save before ending\\nyour challenge the last time.\\pConsequently, your challenge has\\nbeen disqualified, I’m sorry to say.\\pHere is the BAG we’ve been holding\\nfor you.\\pMARIO got the BAG back.",
+  "es": ""
+ },
+ {
+  "id": "0x2958E9",
+  "clase": "dialogo",
+  "en": "Excellent to see you back!\\pYou’ve conquered the PYRAMID!\\nHow splendid!",
+  "es": ""
+ },
+ {
+  "id": "0x295930",
+  "clase": "dialogo",
+  "en": "Ah, a slight problem.\\pAt least one CAPTURE is holding\\nan item.\\pI’m sorry to say, items obtained in\\nthe PYRAMID cannot be taken away.",
+  "es": ""
+ },
+ {
+  "id": "0x2959B5",
+  "clase": "dialogo",
+  "en": "All items held by your CAPTURE will be\\nmoved to your EXPLORER PACK, MARIO.",
+  "es": ""
+ },
+ {
+  "id": "0x295A00",
+  "clase": "dialogo",
+  "en": "The EXPLORER PACK cannot hold all your\\nitems, I’m sorry to say.\\pPlease pick the items you’ll keep in the\\nEXPLORER PACK, and with your CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x295A8F",
+  "clase": "dialogo",
+  "en": "At least one CAPTURE is still\\nholding an item.",
+  "es": ""
+ },
+ {
+  "id": "0x295ABE",
+  "clase": "dialogo",
+  "en": "Please pick the items you’ll keep in the\\nEXPLORER PACK, and with your CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x295B3E",
+  "clase": "dialogo",
+  "en": "The EXPLORER PACK you used will be kept\\nin readiness for your next challenge.\\pMARIO turned the EXPLORER PACK over\\nfor the BAG’s return.",
+  "es": ""
+ },
+ {
+  "id": "0x295BC6",
+  "clase": "dialogo",
+  "en": "I must record your results.\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x295CAC",
+  "clase": "dialogo",
+  "en": "How disappointing for you…\\pHere is the BAG we’ve been holding\\nfor you.\\pMARIO got the BAG back.",
+  "es": ""
+ },
+ {
+  "id": "0x295D0B",
+  "clase": "dialogo",
+  "en": "We look forward to your\\nnext challenge!",
+  "es": ""
+ },
+ {
+  "id": "0x295D90",
+  "clase": "dialogo",
+  "en": "Welcome…\\pI shall be pleased to tell you what\\nmisfortunes await in the PYRAMID…",
+  "es": ""
+ },
+ {
+  "id": "0x295E08",
+  "clase": "dialogo",
+  "en": "I see a shower of sparks…\\p…And in it, I see your CAPTURE\\nstruggling with paralysis…",
+  "es": ""
+ },
+ {
+  "id": "0x295E5C",
+  "clase": "dialogo",
+  "en": "I see poison…\\p…And, I see your CAPTURE suffering\\nfrom the effects of poison…",
+  "es": ""
+ },
+ {
+  "id": "0x295EA9",
+  "clase": "dialogo",
+  "en": "I see bright red flames…\\p…And, I see your CAPTURE suffering\\nfrom burns…",
+  "es": ""
+ },
+ {
+  "id": "0x295EF1",
+  "clase": "dialogo",
+  "en": "I sense the tremendous pressure of\\nunrequited anger…\\pIt is a curse…\\p…And, I see your CAPTURE drained of\\nPower Points and having no recourse\\lbut to use STRUGGLE…",
+  "es": ""
+ },
+ {
+  "id": "0x295F92",
+  "clase": "dialogo",
+  "en": "I see CAPTURE loftily airborne…\\p…And, I see your CAPTURE frustrated\\nby powerless GROUND-type moves…",
+  "es": ""
+ },
+ {
+  "id": "0x295FF6",
+  "clase": "dialogo",
+  "en": "I sense terrific energy rising from\\nthe ground below…\\p…And, I see your CAPTURE unable to\\nescape the power’s clutches…",
+  "es": ""
+ },
+ {
+  "id": "0x29606C",
+  "clase": "dialogo",
+  "en": "I see ICE-type POKéMON…\\p…And, I see your CAPTURE fighting\\nthe freezing effects of ice…",
+  "es": ""
+ },
+ {
+  "id": "0x2960C3",
+  "clase": "dialogo",
+  "en": "I see a flurry of moves that imperil\\nthe user…\\p…And, I see your CAPTURE falling\\nto them…",
+  "es": ""
+ },
+ {
+  "id": "0x29611C",
+  "clase": "dialogo",
+  "en": "I see PSYCHIC-type POKéMON…\\p…And, I see your CAPTURE in torment\\nfrom PSYCHIC moves…",
+  "es": ""
+ },
+ {
+  "id": "0x296170",
+  "clase": "dialogo",
+  "en": "I see ROCK-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom ROCK moves…",
+  "es": ""
+ },
+ {
+  "id": "0x2961BD",
+  "clase": "dialogo",
+  "en": "I see FIGHTING-type POKéMON…\\p…And, I see your CAPTURE pummeled\\nby FIGHTING moves…",
+  "es": ""
+ },
+ {
+  "id": "0x29620F",
+  "clase": "dialogo",
+  "en": "RAIN DANCE… SUNNY DAY…\\nSANDSTORM… HAIL…\\pI see CAPTURE that become stronger\\nwith the weather…\\p…And, I see your CAPTURE confounded\\nby different types of moves…",
+  "es": ""
+ },
+ {
+  "id": "0x2962AD",
+  "clase": "dialogo",
+  "en": "I see BUG-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom different kinds of attacks…",
+  "es": ""
+ },
+ {
+  "id": "0x296309",
+  "clase": "dialogo",
+  "en": "I see DARK-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom DARK-type moves…",
+  "es": ""
+ },
+ {
+  "id": "0x29635B",
+  "clase": "dialogo",
+  "en": "I see WATER-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom WATER-type moves…",
+  "es": ""
+ },
+ {
+  "id": "0x2963AF",
+  "clase": "dialogo",
+  "en": "I see GHOST-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom GHOST-type moves…",
+  "es": ""
+ },
+ {
+  "id": "0x296403",
+  "clase": "dialogo",
+  "en": "I see STEEL-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom enormously powerful moves…",
+  "es": ""
+ },
+ {
+  "id": "0x296460",
+  "clase": "dialogo",
+  "en": "I see flying POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom enormously powerful moves…",
+  "es": ""
+ },
+ {
+  "id": "0x2964B9",
+  "clase": "dialogo",
+  "en": "I see those that have evolved from\\nthe power of stones…\\pI also sense fire, water,\\nand electricity…\\p…And, I see your CAPTURE suffering\\nfrom those three powers…",
+  "es": ""
+ },
+ {
+  "id": "0x296558",
+  "clase": "dialogo",
+  "en": "I see NORMAL-type POKéMON…\\p…And, I see your CAPTURE suffering\\nfrom enormously powerful moves…",
+  "es": ""
+ },
+ {
+  "id": "0x2965B6",
+  "clase": "dialogo",
+  "en": "Whether you believe my fortunes\\nor not, the choice is yours…\\pThe future can be changed anytime…\\nI wish you safe passage…",
+  "es": ""
+ },
+ {
+  "id": "0x29662F",
+  "clase": "dialogo",
+  "en": "Did you know?\\pIf you run fast, TRAINERS may notice\\nand come after you for a battle.\\pSo, if you want to avoid TRAINERS,\\ndon’t catch their eyes, but sneak\\lcautiously and quietly past them.",
+  "es": ""
+ },
+ {
+  "id": "0x2966EA",
+  "clase": "dialogo",
+  "en": "Awaaaaaaarrrrgh!\\pI had a whole lot of items, but I lost\\nthem all when I lost!\\pAwaaaaaaarrrrgh!",
+  "es": ""
+ },
+ {
+  "id": "0x296749",
+  "clase": "dialogo",
+  "en": "Welcome back!\\nYou’ve done the unthinkable!\\pYou’ve defeated the PYRAMID KING\\nand conquered the BATTLE PYRAMID!",
+  "es": ""
+ },
+ {
+  "id": "0x2967B7",
+  "clase": "dialogo",
+  "en": "Young explorer!\\nIn commendation of your courage,\\lwe give you these Battle Point(s)!",
+  "es": ""
+ },
+ {
+  "id": "0x29680B",
+  "clase": "dialogo",
+  "en": "The Battle Quest rules are listed.",
+  "es": ""
+ },
+ {
+  "id": "0x29682E",
+  "clase": "dialogo",
+  "en": "Which heading do you want to read?",
+  "es": ""
+ },
+ {
+  "id": "0x296851",
+  "clase": "dialogo",
+  "en": "When the PYRAMID is conquered,\\nthe wild CAPTURE that appear in it\\lare replaced by different kinds.\\pExplore, observe, and learn what kinds\\nof wild CAPTURE you may encounter.",
+  "es": ""
+ },
+ {
+  "id": "0x2968FE",
+  "clase": "dialogo",
+  "en": "TRAINERS are lying in wait for you\\ninside the PYRAMID.\\pOn each floor, there are up to\\neight TRAINERS.\\pWhen you defeat a TRAINER, you will\\nget a helpful hint for your adventure.",
+  "es": ""
+ },
+ {
+  "id": "0x2969AF",
+  "clase": "dialogo",
+  "en": "The mazes in the PYRAMID rearrange\\nthemselves every time you enter it.\\pThe mazes are poorly lit.\\nYou must advance with caution.\\pThe light grows brighter whenever you\\ndefeat a wild CAPTURE or a TRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x296A79",
+  "clase": "dialogo",
+  "en": "The EXPLORER PACK serves as your BAG\\nwhile in the PYRAMID.\\pThere are two separate EXPLORER PACKS--\\none each for the Level 50 and\\lOpen Level adventures.\\pThey each can hold up to 99 pieces\\nof ten kinds of items.\\pThe contents of the EXPLORER PACK are\\nlost if you fail in your quest.",
+  "es": ""
+ },
+ {
+  "id": "0x296DF5",
+  "clase": "dialogo",
+  "en": "Your BATTLE PIT quest will be\\nsaved so that you may quit for now.\\lIs that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x296E45",
+  "clase": "suelto",
+  "en": "Are you sure you want to quit your\\nPIT quest?",
+  "es": ""
+ },
+ {
+  "id": "0x296E73",
+  "clase": "tabla",
+  "en": "This floor’s exit is in\\nthat direction: {UP_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x296E9D",
+  "clase": "tabla",
+  "en": "This floor’s exit is in\\nthat direction: {LEFT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x296EC7",
+  "clase": "tabla",
+  "en": "This floor’s exit is in\\nthat direction: {RIGHT_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x296EF1",
+  "clase": "tabla",
+  "en": "This floor’s exit is in\\nthat direction: {DOWN_ARROW}",
+  "es": ""
+ },
+ {
+  "id": "0x296F1B",
+  "clase": "tabla",
+  "en": "The exit on this floor is in\\nthe {UP_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x296F49",
+  "clase": "tabla",
+  "en": "The exit on this floor is in\\nthe {LEFT_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x296F77",
+  "clase": "tabla",
+  "en": "The exit on this floor is in\\nthe {RIGHT_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x296FA5",
+  "clase": "tabla",
+  "en": "The exit on this floor is in\\nthe {DOWN_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x296FD3",
+  "clase": "tabla",
+  "en": "The exit is over\\nthat {UP_ARROW} way.",
+  "es": ""
+ },
+ {
+  "id": "0x296FF0",
+  "clase": "tabla",
+  "en": "The exit is over\\nthat {LEFT_ARROW} way.",
+  "es": ""
+ },
+ {
+  "id": "0x29700D",
+  "clase": "tabla",
+  "en": "The exit is over\\nthat {RIGHT_ARROW} way.",
+  "es": ""
+ },
+ {
+  "id": "0x29702A",
+  "clase": "tabla",
+  "en": "The exit is over\\nthat {DOWN_ARROW} way.",
+  "es": ""
+ },
+ {
+  "id": "0x297047",
+  "clase": "tabla",
+  "en": "On this floor, the exit is somewhere\\nin the {UP_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x297080",
+  "clase": "tabla",
+  "en": "On this floor, the exit is somewhere\\nin the {LEFT_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x2970B9",
+  "clase": "tabla",
+  "en": "On this floor, the exit is somewhere\\nin the {RIGHT_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x2970F2",
+  "clase": "tabla",
+  "en": "On this floor, the exit is somewhere\\nin the {DOWN_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x29712B",
+  "clase": "tabla",
+  "en": "The exit?\\nIt’s that {UP_ARROW} way.",
+  "es": ""
+ },
+ {
+  "id": "0x297146",
+  "clase": "tabla",
+  "en": "The exit?\\nIt’s that {LEFT_ARROW} way.",
+  "es": ""
+ },
+ {
+  "id": "0x297161",
+  "clase": "tabla",
+  "en": "The exit?\\nIt’s that {RIGHT_ARROW} way.",
+  "es": ""
+ },
+ {
+  "id": "0x29717C",
+  "clase": "tabla",
+  "en": "The exit?\\nIt’s that {DOWN_ARROW} way.",
+  "es": ""
+ },
+ {
+  "id": "0x297197",
+  "clase": "tabla",
+  "en": "The exit happens to be in\\nthe {UP_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x2971C2",
+  "clase": "tabla",
+  "en": "The exit happens to be in\\nthe {LEFT_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x2971ED",
+  "clase": "tabla",
+  "en": "The exit happens to be in\\nthe {RIGHT_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x297218",
+  "clase": "tabla",
+  "en": "The exit happens to be in\\nthe {DOWN_ARROW} direction.",
+  "es": ""
+ },
+ {
+  "id": "0x297243",
+  "clase": "dialogo",
+  "en": "Are you looking for items?\\pThere are eight items left to\\nbe found.",
+  "es": ""
+ },
+ {
+  "id": "0x297286",
+  "clase": "dialogo",
+  "en": "Are you looking for items?\\pThere are seven items left to\\nbe found.",
+  "es": ""
+ },
+ {
+  "id": "0x2972C9",
+  "clase": "dialogo",
+  "en": "Are you looking for items?\\pThere are six items left to\\nbe found.",
+  "es": ""
+ },
+ {
+  "id": "0x29730A",
+  "clase": "dialogo",
+  "en": "Are you looking for items?\\pThere are five items left to\\nbe found.",
+  "es": ""
+ },
+ {
+  "id": "0x29734C",
+  "clase": "dialogo",
+  "en": "Are you looking for items?\\pThere are four items left to\\nbe found.",
+  "es": ""
+ },
+ {
+  "id": "0x29738E",
+  "clase": "dialogo",
+  "en": "Are you looking for items?\\pThere are three items left to\\nbe found.",
+  "es": ""
+ },
+ {
+  "id": "0x2973D1",
+  "clase": "dialogo",
+  "en": "Are you looking for items?\\pThere are two items left to\\nbe found.",
+  "es": ""
+ },
+ {
+  "id": "0x297412",
+  "clase": "dialogo",
+  "en": "Are you looking for items?\\pThere is one item left to\\nbe found.",
+  "es": ""
+ },
+ {
+  "id": "0x297451",
+  "clase": "dialogo",
+  "en": "Are you looking for items?\\pThere isn’t anything left to\\nbe found!",
+  "es": ""
+ },
+ {
+  "id": "0x297493",
+  "clase": "dialogo",
+  "en": "Because you won, I’ll tell you\\na little secret!\\pThere are eight items\\nlying around here.",
+  "es": ""
+ },
+ {
+  "id": "0x2974EC",
+  "clase": "dialogo",
+  "en": "Because you won, I’ll tell you\\na little secret!\\pThere are seven items left\\nlying around here.",
+  "es": ""
+ },
+ {
+  "id": "0x29754A",
+  "clase": "dialogo",
+  "en": "Because you won, I’ll tell you\\na little secret!\\pThere are six items left\\nlying around here.",
+  "es": ""
+ },
+ {
+  "id": "0x2975A6",
+  "clase": "dialogo",
+  "en": "Because you won, I’ll tell you\\na little secret!\\pThere are five items left\\nlying around here.",
+  "es": ""
+ },
+ {
+  "id": "0x297603",
+  "clase": "dialogo",
+  "en": "Because you won, I’ll tell you\\na little secret!\\pThere are four items left\\nlying around here.",
+  "es": ""
+ },
+ {
+  "id": "0x297660",
+  "clase": "dialogo",
+  "en": "Because you won, I’ll tell you\\na little secret!\\pThere are three items left\\nlying around here.",
+  "es": ""
+ },
+ {
+  "id": "0x2976BE",
+  "clase": "dialogo",
+  "en": "Because you won, I’ll tell you\\na little secret!\\pThere are two items left\\nlying around here.",
+  "es": ""
+ },
+ {
+  "id": "0x29771A",
+  "clase": "dialogo",
+  "en": "Because you won, I’ll tell you\\na little secret!\\pThere is just one item\\nlying around here.",
+  "es": ""
+ },
+ {
+  "id": "0x297774",
+  "clase": "dialogo",
+  "en": "Because you won, I’ll tell you\\na little secret!\\pThere isn’t anything left\\nlying around here.",
+  "es": ""
+ },
+ {
+  "id": "0x2977D1",
+  "clase": "dialogo",
+  "en": "How’s your stock of items holding up?\\pI reckon there are eight items left\\nwaiting to be found on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x29783E",
+  "clase": "dialogo",
+  "en": "How’s your stock of items holding up?\\pI reckon there are seven items left\\nwaiting to be found on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x2978AB",
+  "clase": "dialogo",
+  "en": "How’s your stock of items holding up?\\pI reckon there are six items left\\nwaiting to be found on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x297916",
+  "clase": "dialogo",
+  "en": "How’s your stock of items holding up?\\pI reckon there are five items left\\nwaiting to be found on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x297982",
+  "clase": "dialogo",
+  "en": "How’s your stock of items holding up?\\pI reckon there are four items left\\nwaiting to be found on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x2979EE",
+  "clase": "dialogo",
+  "en": "How’s your stock of items holding up?\\pI reckon there are three items left\\nwaiting to be found on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x297A5B",
+  "clase": "dialogo",
+  "en": "How’s your stock of items holding up?\\pI reckon there are two items left\\nwaiting to be found on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x297AC6",
+  "clase": "dialogo",
+  "en": "How’s your stock of items holding up?\\pI reckon there’s but one item left\\nwaiting to be found on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x297B32",
+  "clase": "dialogo",
+  "en": "How’s your stock of items holding up?\\pI reckon there are no more items\\nwaiting to be found on this floor.\\lYou take care now!",
+  "es": ""
+ },
+ {
+  "id": "0x297BAF",
+  "clase": "dialogo",
+  "en": "You’re strong, so you’ve earned\\na hint!\\pThere appear to be eight more\\nitems on the ground.",
+  "es": ""
+ },
+ {
+  "id": "0x297C0A",
+  "clase": "dialogo",
+  "en": "You’re strong, so you’ve earned\\na hint!\\pThere appear to be seven more\\nitems on the ground.",
+  "es": ""
+ },
+ {
+  "id": "0x297C65",
+  "clase": "dialogo",
+  "en": "You’re strong, so you’ve earned\\na hint!\\pThere appear to be six more\\nitems on the ground.",
+  "es": ""
+ },
+ {
+  "id": "0x297CBE",
+  "clase": "dialogo",
+  "en": "You’re strong, so you’ve earned\\na hint!\\pThere appear to be five more\\nitems on the ground.",
+  "es": ""
+ },
+ {
+  "id": "0x297D18",
+  "clase": "dialogo",
+  "en": "You’re strong, so you’ve earned\\na hint!\\pThere appear to be four more\\nitems on the ground.",
+  "es": ""
+ },
+ {
+  "id": "0x297D72",
+  "clase": "dialogo",
+  "en": "You’re strong, so you’ve earned\\na hint!\\pThere appear to be three more\\nitems on the ground.",
+  "es": ""
+ },
+ {
+  "id": "0x297DCD",
+  "clase": "dialogo",
+  "en": "You’re strong, so you’ve earned\\na hint!\\pThere appear to be two more\\nitems on the ground.",
+  "es": ""
+ },
+ {
+  "id": "0x297E26",
+  "clase": "dialogo",
+  "en": "You’re strong, so you’ve earned\\na hint!\\pThere appears to be only one more\\nitem on the ground.",
+  "es": ""
+ },
+ {
+  "id": "0x297E84",
+  "clase": "dialogo",
+  "en": "You’re strong, so you’ve earned\\na hint!\\pThere appear to be no more\\nitems on the ground.",
+  "es": ""
+ },
+ {
+  "id": "0x297EDC",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are eight items…",
+  "es": ""
+ },
+ {
+  "id": "0x297F14",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are seven items…",
+  "es": ""
+ },
+ {
+  "id": "0x297F4C",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are six items…",
+  "es": ""
+ },
+ {
+  "id": "0x297F82",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are five items…",
+  "es": ""
+ },
+ {
+  "id": "0x297FB9",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are four items…",
+  "es": ""
+ },
+ {
+  "id": "0x297FF0",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are three items…",
+  "es": ""
+ },
+ {
+  "id": "0x298028",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are two items…",
+  "es": ""
+ },
+ {
+  "id": "0x29805E",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there is one item…",
+  "es": ""
+ },
+ {
+  "id": "0x298092",
+  "clase": "tabla",
+  "en": "On this floor of the PIT,\\nI hear there are no items…",
+  "es": ""
+ },
+ {
+  "id": "0x2980C7",
+  "clase": "dialogo",
+  "en": "Have you collected any items?\\pI believe there are eight more\\nitems on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x298119",
+  "clase": "dialogo",
+  "en": "Have you collected any items?\\pI believe there are seven more\\nitems on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x29816B",
+  "clase": "dialogo",
+  "en": "Have you collected any items?\\pI believe there are six more\\nitems on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x2981BB",
+  "clase": "dialogo",
+  "en": "Have you collected any items?\\pI believe there are five more\\nitems on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x29820C",
+  "clase": "dialogo",
+  "en": "Have you collected any items?\\pI believe there are four more\\nitems on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x29825D",
+  "clase": "dialogo",
+  "en": "Have you collected any items?\\pI believe there are three more\\nitems on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x2982AF",
+  "clase": "dialogo",
+  "en": "Have you collected any items?\\pI believe there are two more\\nitems on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x2982FF",
+  "clase": "dialogo",
+  "en": "Have you collected any items?\\pI believe there is one more\\nitem on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x29834D",
+  "clase": "dialogo",
+  "en": "Have you collected any items?\\pI believe there are no more\\nitems on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x29839C",
+  "clase": "dialogo",
+  "en": "You were really awesome!\\pBut there are still seven tough\\nTRAINERS other than me!",
+  "es": ""
+ },
+ {
+  "id": "0x2983ED",
+  "clase": "dialogo",
+  "en": "You were really awesome!\\pBut there are still six tough\\nTRAINERS other than me!",
+  "es": ""
+ },
+ {
+  "id": "0x29843C",
+  "clase": "dialogo",
+  "en": "You were really awesome!\\pBut there are still five tough\\nTRAINERS other than me!",
+  "es": ""
+ },
+ {
+  "id": "0x29848C",
+  "clase": "dialogo",
+  "en": "You were really awesome!\\pBut there are still four tough\\nTRAINERS other than me!",
+  "es": ""
+ },
+ {
+  "id": "0x2984DC",
+  "clase": "dialogo",
+  "en": "You were really awesome!\\pBut there are still three tough\\nTRAINERS other than me!",
+  "es": ""
+ },
+ {
+  "id": "0x29852D",
+  "clase": "dialogo",
+  "en": "You were really awesome!\\pBut there are still two tough\\nTRAINERS other than me!",
+  "es": ""
+ },
+ {
+  "id": "0x29857C",
+  "clase": "dialogo",
+  "en": "You were really awesome!\\pBut there’s still one tough\\nTRAINER other than me!",
+  "es": ""
+ },
+ {
+  "id": "0x2985C8",
+  "clase": "dialogo",
+  "en": "You were really awesome!\\pThere’s no one left that\\ncan beat you!",
+  "es": ""
+ },
+ {
+  "id": "0x298608",
+  "clase": "dialogo",
+  "en": "This is so upsetting!\\pBut there are seven TRAINERS left!\\nSomeone will humble you!",
+  "es": ""
+ },
+ {
+  "id": "0x29865A",
+  "clase": "dialogo",
+  "en": "This is so upsetting!\\pBut there are six TRAINERS left!\\nSomeone will humble you!",
+  "es": ""
+ },
+ {
+  "id": "0x2986AA",
+  "clase": "dialogo",
+  "en": "This is so upsetting!\\pBut there are five TRAINERS left!\\nSomeone will humble you!",
+  "es": ""
+ },
+ {
+  "id": "0x2986FB",
+  "clase": "dialogo",
+  "en": "This is so upsetting!\\pBut there are four TRAINERS left!\\nSomeone will humble you!",
+  "es": ""
+ },
+ {
+  "id": "0x29874C",
+  "clase": "dialogo",
+  "en": "This is so upsetting!\\pBut there are three TRAINERS left!\\nSomeone will humble you!",
+  "es": ""
+ },
+ {
+  "id": "0x29879E",
+  "clase": "dialogo",
+  "en": "This is so upsetting!\\pBut there are two TRAINERS left!\\nSomeone will humble you!",
+  "es": ""
+ },
+ {
+  "id": "0x2987EE",
+  "clase": "dialogo",
+  "en": "This is so upsetting!\\pBut there’s one TRAINER left!\\nI’m sure you will be humbled!",
+  "es": ""
+ },
+ {
+  "id": "0x298840",
+  "clase": "dialogo",
+  "en": "This is so upsetting!\\pBut there are no more TRAINERS\\nwho can engage you!",
+  "es": ""
+ },
+ {
+  "id": "0x298889",
+  "clase": "dialogo",
+  "en": "That’s pretty impressive!\\pBut there are seven more TRAINERS\\non this floor. Can you beat them all?",
+  "es": ""
+ },
+ {
+  "id": "0x2988EB",
+  "clase": "dialogo",
+  "en": "That’s pretty impressive!\\pBut there are six more TRAINERS\\non this floor. Can you beat them all?",
+  "es": ""
+ },
+ {
+  "id": "0x29894B",
+  "clase": "dialogo",
+  "en": "That’s pretty impressive!\\pBut there are five more TRAINERS\\non this floor. Can you beat them all?",
+  "es": ""
+ },
+ {
+  "id": "0x2989AC",
+  "clase": "dialogo",
+  "en": "That’s pretty impressive!\\pBut there are four more TRAINERS\\non this floor. Can you beat them all?",
+  "es": ""
+ },
+ {
+  "id": "0x298A0D",
+  "clase": "dialogo",
+  "en": "That’s pretty impressive!\\pBut there are three more TRAINERS\\non this floor. Can you beat them all?",
+  "es": ""
+ },
+ {
+  "id": "0x298A6F",
+  "clase": "dialogo",
+  "en": "That’s pretty impressive!\\pBut there are two more TRAINERS\\non this floor. Can you beat them both?",
+  "es": ""
+ },
+ {
+  "id": "0x298AD0",
+  "clase": "dialogo",
+  "en": "That’s pretty impressive!\\pBut there’s still one more TRAINER\\non this floor. Can you prevail?",
+  "es": ""
+ },
+ {
+  "id": "0x298B2D",
+  "clase": "dialogo",
+  "en": "That’s pretty impressive!\\pYou’ve gone through all the TRAINERS\\non this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x298B7B",
+  "clase": "tabla",
+  "en": "Maybe you could sweep through\\nthe seven TRAINERS left on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x298BC0",
+  "clase": "tabla",
+  "en": "Maybe you could sweep through\\nthe six TRAINERS left on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x298C03",
+  "clase": "tabla",
+  "en": "Maybe you could sweep through\\nthe five TRAINERS left on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x298C47",
+  "clase": "tabla",
+  "en": "Maybe you could sweep through\\nthe four TRAINERS left on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x298C8B",
+  "clase": "tabla",
+  "en": "Maybe you could sweep through\\nthe three TRAINERS left on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x298CD0",
+  "clase": "tabla",
+  "en": "Maybe you could sweep through\\nthe two TRAINERS left on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x298D13",
+  "clase": "tabla",
+  "en": "Maybe you could complete your sweep\\nwith the one TRAINER left on this floor.",
+  "es": ""
+ },
+ {
+  "id": "0x298D60",
+  "clase": "tabla",
+  "en": "There isn’t a single person left who\\ncan defeat you now…",
+  "es": ""
+ },
+ {
+  "id": "0x298D99",
+  "clase": "tabla",
+  "en": "You may have what it takes to beat\\nthe seven expert TRAINERS who remain.",
+  "es": ""
+ },
+ {
+  "id": "0x298DE2",
+  "clase": "tabla",
+  "en": "You may have what it takes to beat\\nthe six expert TRAINERS who remain.",
+  "es": ""
+ },
+ {
+  "id": "0x298E29",
+  "clase": "tabla",
+  "en": "You may have what it takes to beat\\nthe five expert TRAINERS who remain.",
+  "es": ""
+ },
+ {
+  "id": "0x298E71",
+  "clase": "tabla",
+  "en": "You may have what it takes to beat\\nthe four expert TRAINERS who remain.",
+  "es": ""
+ },
+ {
+  "id": "0x298EB9",
+  "clase": "tabla",
+  "en": "You may have what it takes to beat\\nthe three expert TRAINERS who remain.",
+  "es": ""
+ },
+ {
+  "id": "0x298F02",
+  "clase": "tabla",
+  "en": "You may have what it takes to beat\\nthe two expert TRAINERS who remain.",
+  "es": ""
+ },
+ {
+  "id": "0x298F49",
+  "clase": "tabla",
+  "en": "You may have what it takes to beat\\nthe one expert TRAINER who remains.",
+  "es": ""
+ },
+ {
+  "id": "0x298F90",
+  "clase": "dialogo",
+  "en": "Your skills are beyond reproach.\\pThere are no more TRAINERS here\\nwho have any chance of beating you.",
+  "es": ""
+ },
+ {
+  "id": "0x298FF5",
+  "clase": "tabla",
+  "en": "Can you keep winning against\\nthe seven remaining TRAINERS?",
+  "es": ""
+ },
+ {
+  "id": "0x299030",
+  "clase": "tabla",
+  "en": "Can you keep winning against\\nthe six remaining TRAINERS?",
+  "es": ""
+ },
+ {
+  "id": "0x299069",
+  "clase": "tabla",
+  "en": "Can you keep winning against\\nthe five remaining TRAINERS?",
+  "es": ""
+ },
+ {
+  "id": "0x2990A3",
+  "clase": "tabla",
+  "en": "Can you keep winning against\\nthe four remaining TRAINERS?",
+  "es": ""
+ },
+ {
+  "id": "0x2990DD",
+  "clase": "tabla",
+  "en": "Can you keep winning against\\nthe three remaining TRAINERS?",
+  "es": ""
+ },
+ {
+  "id": "0x299118",
+  "clase": "tabla",
+  "en": "Can you keep winning against\\nthe two remaining TRAINERS?",
+  "es": ""
+ },
+ {
+  "id": "0x299151",
+  "clase": "tabla",
+  "en": "Can you keep winning against\\nthe last remaining TRAINER?",
+  "es": ""
+ },
+ {
+  "id": "0x29918A",
+  "clase": "tabla",
+  "en": "There aren’t any TRAINERS left that\\ncan take you on now…",
+  "es": ""
+ },
+ {
+  "id": "0x29977D",
+  "clase": "dialogo",
+  "en": "Young adventurer…\\pWouldn’t you agree that explorations\\nare the grandest of adventures?\\pYour own wits!\\pYour own strength!\\pYour own POKéMON!\\pAnd, above all, only your own courage\\nto lead you through unknown worlds…",
+  "es": ""
+ },
+ {
+  "id": "0x299852",
+  "clase": "dialogo",
+  "en": "Aah, yes, indeed this life is grand!\\nGrand, it is! Eh?\\pI’m BRANDON!\\pI’m the PYRAMID KING, which means\\nI’m in charge here.\\pMost people call me the chief!\\pYou coming here means you have\\nthat much confidence in yourself,\\lam I right?\\pHahahah!\\nThis should be exciting!",
+  "es": ""
+ },
+ {
+  "id": "0x29995A",
+  "clase": "dialogo",
+  "en": "Now, then!\\nBring your courage to our battle!",
+  "es": ""
+ },
+ {
+  "id": "0x299987",
+  "clase": "dialogo",
+  "en": "BRANDON: Hahahah! Grand it was!\\nGrand, yes, indeed!\\pWell done! You’ve earned recognition!\\nYour FRONTIER PASS, please!",
+  "es": ""
+ },
+ {
+  "id": "0x2999FD",
+  "clase": "dialogo",
+  "en": "The Brave Symbol was embossed on\\nthe FRONTIER PASS!",
+  "es": ""
+ },
+ {
+  "id": "0x299A31",
+  "clase": "dialogo",
+  "en": "Young explorer!\\nI look forward to our next meeting!",
+  "es": ""
+ },
+ {
+  "id": "0x299A65",
+  "clase": "dialogo",
+  "en": "BRANDON: …You’ve finally returned,\\nyoung explorer…\\pYour love of adventure seems to come\\ndeep from within your heart…\\pYes… You are exactly as I was in\\nmy own youth…\\p… … …Ah…\\pThe passionate!\\pThe dangerous!\\pThe desperate!\\pThose days of death-defying,\\nlife-affirming adventures are back…",
+  "es": ""
+ },
+ {
+  "id": "0x299A88",
+  "clase": "dialogo",
+  "en": "young explorer…\\pYour love of adventure seems to come\\ndeep from within your heart…\\pYes… You are exactly as I was in\\nmy own youth…\\p… … …Ah…\\pThe passionate!\\pThe dangerous!\\pThe desperate!\\pThose days of death-defying,\\nlife-affirming adventures are back…",
+  "es": ""
+ },
+ {
+  "id": "0x299B81",
+  "clase": "dialogo",
+  "en": "Now, then!\\pI sense my own courage is off\\nthe meter!",
+  "es": ""
+ },
+ {
+  "id": "0x299BB5",
+  "clase": "dialogo",
+  "en": "Everything you have!\\nI’m braced for it all!",
+  "es": ""
+ },
+ {
+  "id": "0x299BE1",
+  "clase": "dialogo",
+  "en": "BRANDON: Hahahah!\\nRemarkable!\\lYes, it’s grand, indeed!\\pYoung explorer!\\pYou’ve bested me through and through!\\nHere! I want you to have this!",
+  "es": ""
+ },
+ {
+  "id": "0x299C6D",
+  "clase": "dialogo",
+  "en": "The Brave Symbol took on\\na golden shine!",
+  "es": ""
+ },
+ {
+  "id": "0x299C96",
+  "clase": "dialogo",
+  "en": "Ah, yes! It just goes to show that\\nI have much to learn still!\\pMay our paths cross again!\\nFarewell for now, young explorer!",
+  "es": ""
+ },
+ {
+  "id": "0x299D12",
+  "clase": "dialogo",
+  "en": "Now, when you are ready, take courage\\nand step forward.",
+  "es": ""
+ },
+ {
+  "id": "0x29A2FE",
+  "clase": "dialogo",
+  "en": "Now, do you wish to take\\nthe BATTLE ARENA challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x29A333",
+  "clase": "dialogo",
+  "en": "We await your challenge on\\nanother occasion!",
+  "es": ""
+ },
+ {
+  "id": "0x29A360",
+  "clase": "dialogo",
+  "en": "In the BATTLE ARENA, we undertake\\nthe Set KO Tourney.\\pAll participants enter with a team of\\nthree POKéMON.\\pThe three POKéMON must be lined up in\\nthe order in which they are to appear.\\pDuring battle, the POKéMON will appear\\none at a time in the preset order.\\pOnce a POKéMON enters battle, it must\\nremain out until the match is decided.\\pIf a match remains undecided in\\nthree turns, it goes to judging.\\pIf you wish to interrupt your challenge,\\nplease save the game.\\pIf you don’t save, you will not be able\\nto continue with your challenge.\\pIf you pull off the feat of beating\\nseven TRAINERS in succession,\\lwe will present you with Battle Points.",
+  "es": ""
+ },
+ {
+  "id": "0x29A5E2",
+  "clase": "dialogo",
+  "en": "Before showing you to the BATTLE\\nARENA, you must save. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x29A627",
+  "clase": "dialogo",
+  "en": "The BATTLE ARENA offers two levels\\nof challenge, Level 50 and Open Level.\\lWhich is your choice?",
+  "es": ""
+ },
+ {
+  "id": "0x29A687",
+  "clase": "dialogo",
+  "en": "Very well, now select your\\nthree POKéMON, please.",
+  "es": ""
+ },
+ {
+  "id": "0x29A6B9",
+  "clase": "dialogo",
+  "en": "My dear challenger!\\pYou do not have the three POKéMON\\nrequired for entry.\\pTo qualify, you must bring three\\ndifferent kinds of POKéMON.\\pThey also must not hold the same\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pWhen you have made your preparations,\\nplease do return.",
+  "es": ""
+ },
+ {
+  "id": "0x29A7BC",
+  "clase": "dialogo",
+  "en": "My dear challenger!\\pYou do not have the three POKéMON\\nrequired for entry.\\pTo qualify, you must bring three\\ndifferent kinds of POKéMON.\\pThe three different POKéMON\\nmust all be Level 50 or lower.\\pThey also must not hold the same\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pWhen you have made your preparations,\\nplease do return.",
+  "es": ""
+ },
+ {
+  "id": "0x29A8FA",
+  "clase": "dialogo",
+  "en": "I shall now guide you to\\nthe BATTLE ARENA.",
+  "es": ""
+ },
+ {
+  "id": "0x29A925",
+  "clase": "dialogo",
+  "en": "My dear challenger!\\pYou did not save the game before\\nshutting down, did you?\\pIt is unfortunate, but that has\\nresulted in your disqualification\\lfrom your challenge.\\pYou may, of course, start with a fresh\\nchallenge.",
+  "es": ""
+ },
+ {
+  "id": "0x29A9FB",
+  "clase": "dialogo",
+  "en": "We congratulate you for your splendid\\nstring of wins over seven TRAINERS!",
+  "es": ""
+ },
+ {
+  "id": "0x29AA45",
+  "clase": "dialogo",
+  "en": "Your achievement will be recorded.\\nPlease wait while I save the game.",
+  "es": ""
+ },
+ {
+  "id": "0x29AB40",
+  "clase": "dialogo",
+  "en": "Thank you so much for participating!\\pPlease wait while I save the game.",
+  "es": ""
+ },
+ {
+  "id": "0x29AB88",
+  "clase": "dialogo",
+  "en": "We await your challenge on\\nanother occasion!",
+  "es": ""
+ },
+ {
+  "id": "0x29ABB5",
+  "clase": "dialogo",
+  "en": "We have been looking forward to\\nyour arrival.\\pBefore I show you to the BATTLE\\nARENA, I must save the game.\\lPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x29AC2D",
+  "clase": "dialogo",
+  "en": "Shall I record your last BATTLE ARENA\\nmatch on your FRONTIER PASS?",
+  "es": ""
+ },
+ {
+  "id": "0x29AC70",
+  "clase": "dialogo",
+  "en": "I lost on the REFEREE’s decision…\\pI don’t think it was a good idea to only\\nuse defensive moves and not attack…",
+  "es": ""
+ },
+ {
+  "id": "0x29ACDF",
+  "clase": "dialogo",
+  "en": "I won in judging!\\pLanding hits consistently on\\nthe opponent’s POKéMON worked!",
+  "es": ""
+ },
+ {
+  "id": "0x29AD2D",
+  "clase": "dialogo",
+  "en": "Our match was declared a draw.\\pWhen we ran out of time, both my\\nPOKéMON and the opponent’s had about\\lthe same amount of HP left.",
+  "es": ""
+ },
+ {
+  "id": "0x29ADAE",
+  "clase": "dialogo",
+  "en": "In the BATTLE ARENA, the order of\\nPOKéMON is totally important.\\pFor example, if your first POKéMON\\nhas certain type disadvantages,\\ltry making your second POKéMON one\\lwith moves that are super effective\\lagainst the first one.\\pI think that will be a good way of\\nmaking an effective team.",
+  "es": ""
+ },
+ {
+  "id": "0x29AECC",
+  "clase": "dialogo",
+  "en": "The Set KO Tourney’s rules are listed.",
+  "es": ""
+ },
+ {
+  "id": "0x29AEF3",
+  "clase": "dialogo",
+  "en": "Which heading do you want to read?",
+  "es": ""
+ },
+ {
+  "id": "0x29AF16",
+  "clase": "dialogo",
+  "en": "The Set KO Tourney has special rules,\\nunlike standard battles.\\pFirst, one battle lasts only\\nthree turns.\\pIf the outcome is not decided after\\nthree turns, it goes to judging.\\pThe REFEREE will choose the winner\\nbased on how the POKéMON battled.\\pAlso, a POKéMON cannot be switched out\\nuntil its battle’s outcome is decided.",
+  "es": ""
+ },
+ {
+  "id": "0x29B057",
+  "clase": "dialogo",
+  "en": "The first judging factor is “Mind.”\\nThis factor evaluates how aggressive\\lthe battlers were.\\pThe judging is based on how often\\nthe TRAINERS ordered the use of\\loffensive moves.",
+  "es": ""
+ },
+ {
+  "id": "0x29B106",
+  "clase": "dialogo",
+  "en": "The second judging factor is “Skill.”\\nThis factor evaluates how effectively\\lPOKéMON moves were used.\\pIf a move worked successfully,\\nthe Skill rating goes up.\\pIf a move failed, the Skill rating\\nis lowered.\\pIf it was an offensive move, the Skill\\nrating goes up if the move was “super\\leffective” and goes down if it was\\l“not very effective.”\\pThe Skill rating will not go up for\\nmoves such as PROTECT and DETECT.\\pIf the opponent used PROTECT or\\nDETECT, and your POKéMON failed to\\lhit with a move, its Skill rating will not\\lgo down.",
+  "es": ""
+ },
+ {
+  "id": "0x29B316",
+  "clase": "dialogo",
+  "en": "The third judging factor is “Body.”\\nThis factor is based on how much HP\\lremained at the end of a battle.\\pThe rating takes into account how much\\nHP a POKéMON had at the start of\\lbattle, and what remained at the end.",
+  "es": ""
+ },
+ {
+  "id": "0x29B3ED",
+  "clase": "dialogo",
+  "en": "A victory snatched from the ARENA\\nTYCOON, and a seven-TRAINER sweep!\\pWe congratulate you on your most\\nsplendid challenge!",
+  "es": ""
+ },
+ {
+  "id": "0x29B467",
+  "clase": "dialogo",
+  "en": "My dear challenger, in recognition of\\nyour indefatigable spirit, please\\laccept these Battle Point(s).",
+  "es": ""
+ },
+ {
+  "id": "0x29B55D",
+  "clase": "dialogo",
+  "en": "Your battles shall be waged in\\nthe next room. Please step in!",
+  "es": ""
+ },
+ {
+  "id": "0x29BD51",
+  "clase": "dialogo",
+  "en": "REFEREE: TRAINER {PLAYER}!\\nStep forward, please!",
+  "es": ""
+ },
+ {
+  "id": "0x29BD7C",
+  "clase": "dialogo",
+  "en": "REFEREE: TRAINER {STR_VAR_1}!\\nStep forward, please!",
+  "es": ""
+ },
+ {
+  "id": "0x29BDA7",
+  "clase": "dialogo",
+  "en": "REFEREE: Set KO Tourney!\\nBegin!",
+  "es": ""
+ },
+ {
+  "id": "0x29BDC7",
+  "clase": "dialogo",
+  "en": "REFEREE: The winner is {PLAYER}!",
+  "es": ""
+ },
+ {
+  "id": "0x29BDE2",
+  "clase": "dialogo",
+  "en": "REFEREE: The winner is {STR_VAR_1}!",
+  "es": ""
+ },
+ {
+  "id": "0x29BDFD",
+  "clase": "dialogo",
+  "en": "Your CAPTURE will be restored to\\nfull health.",
+  "es": ""
+ },
+ {
+  "id": "0x29BE2B",
+  "clase": "dialogo",
+  "en": "Next up, your second opponent!\\nAre you ready to move on?",
+  "es": ""
+ },
+ {
+  "id": "0x29BE64",
+  "clase": "dialogo",
+  "en": "Next up, your third opponent!\\nAre you ready to move on?",
+  "es": ""
+ },
+ {
+  "id": "0x29BE9C",
+  "clase": "dialogo",
+  "en": "Next up, your fourth opponent!\\nAre you ready to move on?",
+  "es": ""
+ },
+ {
+  "id": "0x29BED5",
+  "clase": "dialogo",
+  "en": "Next up, your fifth opponent!\\nAre you ready to move on?",
+  "es": ""
+ },
+ {
+  "id": "0x29BF0D",
+  "clase": "dialogo",
+  "en": "Next up, your sixth opponent!\\nAre you ready to move on?",
+  "es": ""
+ },
+ {
+  "id": "0x29BF45",
+  "clase": "dialogo",
+  "en": "Next up, your seventh opponent!\\nAre you ready to move on?",
+  "es": ""
+ },
+ {
+  "id": "0x29BF7F",
+  "clase": "dialogo",
+  "en": "Would you like to save the game and\\nshut down now?",
+  "es": ""
+ },
+ {
+  "id": "0x29BFB2",
+  "clase": "dialogo",
+  "en": "Would you like to retire from your\\nSet KO Tourney challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x29BFEF",
+  "clase": "dialogo",
+  "en": "I am saving your game data.\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x29C018",
+  "clase": "dialogo",
+  "en": "Would you like to record your last\\nbattle on your FRONTIER PASS?",
+  "es": ""
+ },
+ {
+  "id": "0x29C059",
+  "clase": "dialogo",
+  "en": "My dear challenger!\\pYour skill level is truly astounding!\\pWe now would like you to face our\\nleader, the ARENA TYCOON!",
+  "es": ""
+ },
+ {
+  "id": "0x29C0CF",
+  "clase": "dialogo",
+  "en": "A battle with the ARENA TYCOON!\\nAre you prepared?",
+  "es": ""
+ },
+ {
+  "id": "0x29C101",
+  "clase": "dialogo",
+  "en": "REFEREE: The ARENA TYCOON!\\nMake way for GRETA!",
+  "es": ""
+ },
+ {
+  "id": "0x29C130",
+  "clase": "dialogo",
+  "en": "GRETA: Hey!\\nHowdy!\\p…Wait, are you the challenger?",
+  "es": ""
+ },
+ {
+  "id": "0x29C162",
+  "clase": "dialogo",
+  "en": "Is that right? Hmm…\\nHmhm…",
+  "es": ""
+ },
+ {
+  "id": "0x29C17C",
+  "clase": "dialogo",
+  "en": "I don’t know how to say it, but…\\nTo put it bluntly, you look pretty weak.\\lAre you sure you’re up for me?\\pHmm…\\pWell, all right!\\nWe’ll take things easy to start with!",
+  "es": ""
+ },
+ {
+  "id": "0x29C221",
+  "clase": "dialogo",
+  "en": "Okay! Let’s see you ignite my passion\\nfor battle!",
+  "es": ""
+ },
+ {
+  "id": "0x29C253",
+  "clase": "dialogo",
+  "en": "GRETA: Ow, wait a second!\\nYou are tough after all!\\pI like you!\\nLet’s see your FRONTIER PASS.",
+  "es": ""
+ },
+ {
+  "id": "0x29C2B0",
+  "clase": "dialogo",
+  "en": "The Guts Symbol was embossed on\\nthe FRONTIER PASS!",
+  "es": ""
+ },
+ {
+  "id": "0x29C2E3",
+  "clase": "dialogo",
+  "en": "Hmm…\\pIt’s going to be fun the next time!\\nI’m looking forward to it!",
+  "es": ""
+ },
+ {
+  "id": "0x29C327",
+  "clase": "dialogo",
+  "en": "GRETA: Hey! Howdy!\\nYou finally won your way up to me!\\pI was getting worried waiting for you!\\nI was really looking forward to seeing\\lyou again!",
+  "es": ""
+ },
+ {
+  "id": "0x29C3B6",
+  "clase": "dialogo",
+  "en": "… … …\\nSo, are you ready?",
+  "es": ""
+ },
+ {
+  "id": "0x29C3CF",
+  "clase": "dialogo",
+  "en": "I won’t allow a halfhearted effort!\\nBe ready for a thrashing!",
+  "es": ""
+ },
+ {
+  "id": "0x29C40D",
+  "clase": "dialogo",
+  "en": "Come on, REFEREE!\\nLet’s get this started!",
+  "es": ""
+ },
+ {
+  "id": "0x29C437",
+  "clase": "dialogo",
+  "en": "GRETA: Gaaah! Blown away!\\nLet’s see your FRONTIER PASS!",
+  "es": ""
+ }
+]

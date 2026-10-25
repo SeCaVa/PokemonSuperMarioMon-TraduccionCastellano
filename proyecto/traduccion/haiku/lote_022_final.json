@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "0x805E40",
+  "clase": "tabla",
+  "en": "A fertilizer that\\nups the dry speed\\nof soft soil.",
+  "es": "Un abono que acelera\\nel secado de la\\ntierra blanda."
+ },
+ {
+  "id": "0x805E72",
+  "clase": "tabla",
+  "en": "A fertilizer Rich\\nSurprising and\\nBoosting as well.",
+  "es": "Un abono rico,\\nsorprendente y\\nmuy potenciador."
+ },
+ {
+  "id": "0x805EA5",
+  "clase": "tabla",
+  "en": "A red apricorn.\\nIt assails your\\nnostrils.",
+  "es": "Un bonguri rojo.\\nAsalta tus\\nfosas nasales."
+ },
+ {
+  "id": "0x805ECF",
+  "clase": "tabla",
+  "en": "A blue apricorn.\\nIt smells a bit\\nlike grass.",
+  "es": "Un bonguri azul.\\nHuele un poco\\na hierba."
+ },
+ {
+  "id": "0x805EFC",
+  "clase": "tabla",
+  "en": "A yellow apricorn.\\nIt has an invigor-\\nating scent.",
+  "es": "Un bonguri amarillo.\\nTiene un aroma\\nvigorizante."
+ },
+ {
+  "id": "0x805F2F",
+  "clase": "tabla",
+  "en": "A green apricorn.\\nIt has a strange,\\naromatic scent.",
+  "es": "Un bonguri verde.\\nTiene un aroma raro\\ny aromático."
+ },
+ {
+  "id": "0x805F63",
+  "clase": "tabla",
+  "en": "A pink apricorn.\\nIt has a nice,\\nsweet scent.",
+  "es": "Un bonguri rosa.\\nTiene un aroma\\nagradable y dulce."
+ },
+ {
+  "id": "0x805F90",
+  "clase": "tabla",
+  "en": "A white apricorn.\\nIt doesn’t smell\\nlike anything.",
+  "es": "Un bonguri blanco.\\nNo huele a\\nnada."
+ },
+ {
+  "id": "0x805FC2",
+  "clase": "tabla",
+  "en": "A black apricorn.\\nIt has an inde-\\nscribable scent.",
+  "es": "Un bonguri negro.\\nTiene un aroma\\nindescriptible."
+ },
+ {
+  "id": "0x805FF5",
+  "clase": "tabla",
+  "en": "Throw into a\\n{PK}{MN} Den to attract\\nDynamax Pokémon.",
+  "es": "Lánzalo a una\\n{PK}{MN} DEN para\\natraer DINAMAX."
+ },
+ {
+  "id": "0x806025",
+  "clase": "tabla",
+  "en": "A twig from a tree\\nin Galar called\\nGalarica.",
+  "es": "Una rama de árbol\\nde GALAR llamado\\ngalanuez."
+ },
+ {
+  "id": "0x806052",
+  "clase": "tabla",
+  "en": "A rare ore. Can be\\nfound in the Isle\\nof Armor at Galar.",
+  "es": "Mineral raro. Se\\nencuentra en ISLE\\nOF ARMOR, en GALAR."
+ },
+ {
+  "id": "0x80608A",
+  "clase": "tabla",
+  "en": "A mysterious ore.\\nIt can be found in\\nGalar’s Max Lair.",
+  "es": "Mineral misterioso.\\nSe encuentra en\\nMAX LAIR de GALAR."
+ },
+ {
+  "id": "0x8060C1",
+  "clase": "tabla",
+  "en": "A Zigzagoon-print\\nMail to be held by\\na Pokémon.",
+  "es": "Carta estampada\\ncon ZIGZAGOON, para\\nllevar un POKéMON."
+ },
+ {
+  "id": "0x8060F1",
+  "clase": "tabla",
+  "en": "A Wingull-print\\nMail to be held by\\na Pokémon.",
+  "es": "Carta estampada\\ncon WINGULL, para\\nllevar un POKéMON."
+ },
+ {
+  "id": "0x80611F",
+  "clase": "tabla",
+  "en": "A Pikachu-print\\nMail to be held by\\na Pokémon.",
+  "es": "Carta estampada\\ncon PIKACHU, para\\nllevar un POKéMON."
+ },
+ {
+  "id": "0x80614D",
+  "clase": "tabla",
+  "en": "A Magnemite-print\\nMail to be held by\\na Pokémon.",
+  "es": "Carta estampada\\ncon MAGNEMITE, para\\nllevar un POKéMON."
+ },
+ {
+  "id": "0x80617D",
+  "clase": "tabla",
+  "en": "A Slakoth-print\\nMail to be held by\\na Pokémon.",
+  "es": "Carta estampada\\ncon SLAKOTH, para\\nllevar un POKéMON."
+ },
+ {
+  "id": "0x8061AB",
+  "clase": "tabla",
+  "en": "A Wailmer-print\\nMail to be held by\\na Pokémon.",
+  "es": "Carta estampada\\ncon WAILMER, para\\nllevar un POKéMON."
+ },
+ {
+  "id": "0x8061D9",
+  "clase": "tabla",
+  "en": "Mail featuring a\\nsketch of the\\nholding Pokémon.",
+  "es": "Carta con un dibujo\\ndel POKéMON que\\nla lleva."
+ },
+ {
+  "id": "0x806209",
+  "clase": "tabla",
+  "en": "A Duskull-print\\nMail to be held by\\na Pokémon.",
+  "es": "Carta estampada\\ncon DUSKULL, para\\nllevar un POKéMON."
+ },
+ {
+  "id": "0x806237",
+  "clase": "tabla",
+  "en": "A Bellossom-print\\nMail to be held by\\na Pokémon.",
+  "es": "Carta estampada\\ncon BELLOSSOM, para\\nllevar un POKéMON."
+ },
+ {
+  "id": "0x806267",
+  "clase": "tabla",
+  "en": "Mail featuring a\\nsketch of the\\nholding Pokémon.",
+  "es": "Carta con un dibujo\\ndel POKéMON que\\nla lleva."
+ },
+ {
+  "id": "0x806297",
+  "clase": "tabla",
+  "en": "A gorgeous-print\\nMail to be held\\nby a Pokémon.",
+  "es": "Carta estampada\\nespléndida para\\nllevar un POKéMON."
+ },
+ {
+  "id": "0x8062C6",
+  "clase": "tabla",
+  "en": "Mail featuring the\\ndrawings of three\\nPokémon.",
+  "es": "Carta con los\\ndibujos de tres\\nPOKéMON."
+ },
+ {
+  "id": "0x8062F4",
+  "clase": "tabla",
+  "en": "Makes certain\\nspecies of CAPTURE\\nevolve.",
+  "es": "Hace evolucionar a\\nciertas especies de\\nCAPTURA."
+ },
+ {
+  "id": "0x80631D",
+  "clase": "tabla",
+  "en": "Makes certain\\nspecies of CAPTURE\\nevolve.",
+  "es": "Hace evolucionar a\\nciertas especies de\\nCAPTURA."
+ },
+ {
+  "id": "0x806346",
+  "clase": "tabla",
+  "en": "Makes certain\\nspecies of CAPTURE\\nevolve.",
+  "es": "Hace evolucionar a\\nciertas especies de\\nCAPTURA."
+ },
+ {
+  "id": "0x80636F",
+  "clase": "tabla",
+  "en": "Makes certain\\nspecies of CAPTURE\\nevolve.",
+  "es": "Hace evolucionar a\\nciertas especies de\\nCAPTURA."
+ },
+ {
+  "id": "0x806398",
+  "clase": "tabla",
+  "en": "Makes certain\\nspecies of Pokémon\\nevolve.",
+  "es": "Hace evolucionar a\\nciertas especies de\\nPOKéMON."
+ },
+ {
+  "id": "0x8063C1",
+  "clase": "tabla",
+  "en": "Makes certain\\nspecies of Pokémon\\nevolve.",
+  "es": "Hace evolucionar a\\nciertas especies de\\nPOKéMON."
+ },
+ {
+  "id": "0x8063EA",
+  "clase": "tabla",
+  "en": "Makes certain\\nspecies of Pokémon\\nevolve.",
+  "es": "Hace evolucionar a\\nciertas especies de\\nPOKéMON."
+ },
+ {
+  "id": "0x806413",
+  "clase": "tabla",
+  "en": "Makes certain\\nspecies of Pokémon\\nevolve.",
+  "es": "Hace evolucionar a\\nciertas especies de\\nPOKéMON."
+ },
+ {
+  "id": "0x80643C",
+  "clase": "tabla",
+  "en": "Makes certain\\nspecies of Pokémon\\nevolve.",
+  "es": "Hace evolucionar a\\nciertas especies de\\nPOKéMON."
+ },
+ {
+  "id": "0x806465",
+  "clase": "tabla",
+  "en": "Makes certain\\nspecies of Pokémon\\nevolve.",
+  "es": "Hace evolucionar a\\nciertas especies de\\nPOKéMON."
+ },
+ {
+  "id": "0x80648E",
+  "clase": "tabla",
+  "en": "A very sweet apple\\nthat makes certain\\nPokémon evolve.",
+  "es": "Manzana muy dulce\\nque hace evolucionar\\na ciertos POKéMON."
+ },
+ {
+  "id": "0x8064C4",
+  "clase": "tabla",
+  "en": "A very tart apple\\nthat makes certain\\nPokémon evolve.",
+  "es": "Manzana muy ácida\\nque hace evolucionar\\na ciertos POKéMON."
+ },
+ {
+  "id": "0x8064F9",
+  "clase": "tabla",
+  "en": "A cracked teapot\\nthat makes certain\\nPokémon evolve.",
+  "es": "Tetera agrietada\\nque hace evolucionar\\na ciertos POKéMON."
+ },
+ {
+  "id": "0x80652D",
+  "clase": "tabla",
+  "en": "A chipped teapot\\nthat makes certain\\nPokémon evolve.",
+  "es": "Tetera rota\\nque hace evolucionar\\na ciertos POKéMON."
+ },
+ {
+  "id": "0x806561",
+  "clase": "tabla",
+  "en": "A cuff from Galar\\nthat makes certain\\nPokémon evolve.",
+  "es": "Brazal de GALAR\\nque hace evolucionar\\na ciertos POKéMON."
+ },
+ {
+  "id": "0x806596",
+  "clase": "tabla",
+  "en": "A wreath made in\\nGalar. Makes some\\nPokémon evolve.",
+  "es": "Corona de GALAR.\\nHace evolucionar a\\nalgunos POKéMON."
+ },
+ {
+  "id": "0x8065C9",
+  "clase": "tabla",
+  "en": "A strange scale\\nheld by Dragon-\\ntype Pokémon.",
+  "es": "Escama extraña que\\nlleva un POKéMON\\nde tipo Dragón."
+ },
+ {
+  "id": "0x8065F7",
+  "clase": "tabla",
+  "en": "A peculiar box made\\nby Silph Co.",
+  "es": "Caja peculiar hecha\\npor SILPH S.A."
+ },
+ {
+  "id": "0x806618",
+  "clase": "tabla",
+  "en": "Loved by a certain\\nPokémon. It’s stiff\\nand heavy.",
+  "es": "Lo adora cierto\\nPOKéMON. Es rígido\\ny pesado."
+ },
+ {
+  "id": "0x80664A",
+  "clase": "tabla",
+  "en": "Loved by a certain\\nPokémon. It’s full\\nof electric energy.",
+  "es": "Lo adora cierto\\nPOKéMON. Lleno de\\nenergía eléctrica."
+ },
+ {
+  "id": "0x806684",
+  "clase": "tabla",
+  "en": "Loved by a certain\\nPokémon. It’s full\\nof magma energy.",
+  "es": "Lo adora cierto\\nPOKéMON. Lleno de\\nenergía de magma."
+ },
+ {
+  "id": "0x8066BB",
+  "clase": "tabla",
+  "en": "A transparent device\\noverflowing with\\ndubious data.",
+  "es": "Un dispositivo\\ntransparente lleno\\nde datos dudosos."
+ },
+ {
+  "id": "0x8066EF",
+  "clase": "tabla",
+  "en": "Loved by a certain\\nPokémon. Imbued with\\nspiritual energy.",
+  "es": "Lo adora cierto\\nPOKéMON. Lleno de\\nenergía espiritual."
+ },
+ {
+  "id": "0x806729",
+  "clase": "tabla",
+  "en": "A mysterious scale\\nthat evolves certain\\nPokémon. It shines.",
+  "es": "Escama misteriosa\\nque hace evolucionar\\na POKéMON. Brilla."
+ },
+ {
+  "id": "0x806765",
+  "clase": "tabla",
+  "en": "A soft and sweet\\ntreat loved by\\na certain Pokémon.",
+  "es": "Golosina suave y\\ndulce, querida por\\ncierto POKéMON."
+ },
+ {
+  "id": "0x806798",
+  "clase": "tabla",
+  "en": "A sachet filled with\\nperfumes loved by\\na certain Pokémon.",
+  "es": "Saquito lleno de\\nperfumes que adora\\ncierto POKéMON."
+ },
+ {
+  "id": "0x8067D2",
+  "clase": "tabla",
+  "en": "Makes a certain\\nPokémon evolve. It’s\\nshaped like an egg.",
+  "es": "Hace evolucionar\\na cierto POKéMON.\\nCon forma de huevo."
+ },
+ {
+  "id": "0x80680B",
+  "clase": "tabla",
+  "en": "Strawberry-shaped\\nsweet loved by\\nMilcery.",
+  "es": "Confite con forma\\nde fresa que\\nadora a MILCERY."
+ },
+ {
+  "id": "0x806835",
+  "clase": "tabla",
+  "en": "A heart-shaped\\nsweet loved by\\nMilcery.",
+  "es": "Confite con forma\\nde corazón que\\nadora a MILCERY."
+ },
+ {
+  "id": "0x80685C",
+  "clase": "tabla",
+  "en": "A berry-shaped\\nsweet loved by\\nMilcery.",
+  "es": "Confite con forma\\nde baya que\\nadora a MILCERY."
+ },
+ {
+  "id": "0x806883",
+  "clase": "tabla",
+  "en": "A clover-shaped\\nsweet loved by\\nMilcery.",
+  "es": "Confite con forma\\nde trébol que\\nadora a MILCERY."
+ },
+ {
+  "id": "0x8068AB",
+  "clase": "tabla",
+  "en": "A flower-shaped\\nsweet loved by\\nMilcery.",
+  "es": "Confite con forma\\nde flor que\\nadora a MILCERY."
+ },
+ {
+  "id": "0x8068D3",
+  "clase": "tabla",
+  "en": "A star-shaped\\nsweet loved by\\nMilcery.",
+  "es": "Confite con forma\\nde estrella que\\nadora a MILCERY."
+ },
+ {
+  "id": "0x8068F9",
+  "clase": "tabla",
+  "en": "A ribbon-shaped\\nsweet loved by\\nMilcery.",
+  "es": "Confite con forma\\nde lazo que\\nadora a MILCERY."
+ },
+ {
+  "id": "0x80694F",
+  "clase": "tabla",
+  "en": "A black stone that\\nmakes some Pokémon\\nevolve.",
+  "es": "Piedra negra que\\nhace evolucionar a\\nalgunos POKéMON."
+ },
+ {
+  "id": "0x80697D",
+  "clase": "tabla",
+  "en": "A mysterious string\\nthat makes some\\nPokémon evolve.",
+  "es": "Sarta misteriosa\\nque causa evolución\\na algunos POKéMON."
+ },
+ {
+  "id": "0x8069B1",
+  "clase": "tabla",
+  "en": "A block of material\\nthat makes some\\nPokémon evolve.",
+  "es": "Bloque de material\\nque causa evolución\\na algunos POKéMON."
+ },
+ {
+  "id": "0x8069E5",
+  "clase": "tabla",
+  "en": "Flower nectar that\\nchanges the form\\nof certain Pokémon.",
+  "es": "Néctar de flor que\\ncambia la forma de\\nciertos POKéMON."
+ },
+ {
+  "id": "0x806A1D",
+  "clase": "tabla",
+  "en": "Flower nectar that\\nchanges the form\\nof certain Pokémon.",
+  "es": "Néctar de flor que\\ncambia la forma de\\nciertos POKéMON."
+ },
+ {
+  "id": "0x806A55",
+  "clase": "tabla",
+  "en": "Flower nectar that\\nchanges the form\\nof certain Pokémon.",
+  "es": "Néctar de flor que\\ncambia la forma de\\nciertos POKéMON."
+ },
+ {
+  "id": "0x806A8D",
+  "clase": "tabla",
+  "en": "Flower nectar that\\nchanges the form\\nof certain Pokémon.",
+  "es": "Néctar de flor que\\ncambia la forma de\\nciertos POKéMON."
+ },
+ {
+  "id": "0x806AC5",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nFire-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Fuego."
+ },
+ {
+  "id": "0x806AF5",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nWater-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Agua."
+ },
+ {
+  "id": "0x806B26",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of Elec-\\ntric-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Eléctrico."
+ },
+ {
+  "id": "0x806B5C",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nGrass-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Planta."
+ },
+ {
+  "id": "0x806B8D",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nIce-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Hielo."
+ },
+ {
+  "id": "0x806BBC",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of Fight-\\ning-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Lucha."
+ },
+ {
+  "id": "0x806BF2",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nPoison-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Veneno."
+ },
+ {
+  "id": "0x806C24",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nGround-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Tierra."
+ },
+ {
+  "id": "0x806C56",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nFlying-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Volador."
+ },
+ {
+  "id": "0x806C88",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of Psy\\nchic-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Psíquico."
+ },
+ {
+  "id": "0x806CBC",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nBug-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Bicho."
+ },
+ {
+  "id": "0x806CEB",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nRock-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Roca."
+ },
+ {
+  "id": "0x806D1B",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nGhost-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Fantasma."
+ },
+ {
+  "id": "0x806D4C",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nDragon-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Dragón."
+ },
+ {
+  "id": "0x806D7E",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nDark-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Siniestro."
+ },
+ {
+  "id": "0x806DAE",
+  "clase": "tabla",
+  "en": "A tablet that ups\\nthe power of\\nSteel-type moves.",
+  "es": "Tabla que potencia\\nlos movimientos de\\ntipo Acero."
+ },
+ {
+  "id": "0x806DDF",
+  "clase": "tabla",
+  "en": "A stone tablet that\\nboosts the power of\\nFairy-type moves.",
+  "es": "Tabla pétrea que\\npotencia movimientos\\nde tipo Hada."
+ },
+ {
+  "id": "0x806E07",
+  "clase": "suelto",
+  "en": "Fairy-type moves.",
+  "es": "Movimientos Hada."
+ },
+ {
+  "id": "0x806E19",
+  "clase": "tabla",
+  "en": "Changes Genesect’s\\nTechno Blast to\\nWater-type.",
+  "es": "Cambia TECNO SHOCK\\nde GENESECT a\\ntipo Agua."
+ },
+ {
+  "id": "0x806E48",
+  "clase": "tabla",
+  "en": "Changes Genesect’s\\nTechno Blast to\\nElectric-type.",
+  "es": "Cambia TECNO SHOCK\\nde GENESECT a\\ntipo Eléctrico."
+ },
+ {
+  "id": "0x806E7A",
+  "clase": "tabla",
+  "en": "Changes Genesect’s\\nTechno Blast to\\nFire-type.",
+  "es": "Cambia TECNO SHOCK\\nde GENESECT a\\ntipo Fuego."
+ },
+ {
+  "id": "0x806EA8",
+  "clase": "tabla",
+  "en": "Changes Genesect’s\\nTechno Blast to\\nIce-type.",
+  "es": "Cambia TECNO SHOCK\\nde GENESECT a\\ntipo Hielo."
+ },
+ {
+  "id": "0x806ED5",
+  "clase": "tabla",
+  "en": "A disc with Fire\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Fuego. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x806F0B",
+  "clase": "tabla",
+  "en": "A disc with Water\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Agua. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x806F42",
+  "clase": "tabla",
+  "en": "A disc with Electric\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco de tipo\\nEléctrico. Cambia el\\ntipo de SILVALLY."
+ },
+ {
+  "id": "0x806F7C",
+  "clase": "tabla",
+  "en": "A disc with Grass\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Planta. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x806FB3",
+  "clase": "tabla",
+  "en": "A disc with Ice\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Hielo. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x806FE8",
+  "clase": "tabla",
+  "en": "A disc with Fighting\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Lucha. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x807022",
+  "clase": "tabla",
+  "en": "A disc with Poison\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Veneno. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x80705A",
+  "clase": "tabla",
+  "en": "A disc with Ground\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Tierra. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x807092",
+  "clase": "tabla",
+  "en": "A disc with Flying\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Volador. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x8070CA",
+  "clase": "tabla",
+  "en": "A disc with Psychic\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Psíquico. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x807103",
+  "clase": "tabla",
+  "en": "A disc with Bug\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Bicho. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x807138",
+  "clase": "tabla",
+  "en": "A disc with Rock\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Roca. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x80716E",
+  "clase": "tabla",
+  "en": "A disc with Ghost\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco de tipo\\nFantasma. Cambia el\\ntipo de SILVALLY."
+ },
+ {
+  "id": "0x8071A5",
+  "clase": "tabla",
+  "en": "A disc with Dragon\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Dragón. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x8071DD",
+  "clase": "tabla",
+  "en": "A disc with Dark\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco de tipo\\nSiniestro. Cambia el\\ntipo de SILVALLY."
+ },
+ {
+  "id": "0x807213",
+  "clase": "tabla",
+  "en": "A disc with Steel\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Acero. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x80724A",
+  "clase": "tabla",
+  "en": "A disc with Fairy\\ntype data. It swaps\\nSilvally’s type.",
+  "es": "Disco con datos de\\ntipo Hada. Cambia\\nel tipo de SILVALLY."
+ },
+ {
+  "id": "0x807281",
+  "clase": "tabla",
+  "en": "A rusty sword. A\\nhero used it to\\nhalt a disaster.",
+  "es": "Espada oxidada. Un\\nhéroe la usó para\\nfrenar un desastre."
+ },
+ {
+  "id": "0x8072B3",
+  "clase": "tabla",
+  "en": "A rusty shield. A\\nhero used it to\\nhalt a disaster.",
+  "es": "Escudo oxidado. Un\\nhéroe lo usó para\\nfrenar un desastre."
+ },
+ {
+  "id": "0x807351",
+  "clase": "tabla",
+  "en": "This stone enables\\nVenusaur to Mega\\nEvolve in battle.",
+  "es": "Permite que VENUSAUR\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807387",
+  "clase": "tabla",
+  "en": "This stone enables\\nCharizard to Mega\\nEvolve in battle.",
+  "es": "Megaevoluciona a\\nCHARIZARD en\\ncombate."
+ },
+ {
+  "id": "0x8073BE",
+  "clase": "tabla",
+  "en": "This stone enables\\nBlastoise to Mega\\nEvolve in battle.",
+  "es": "Megaevoluciona a\\nBLASTOISE en\\ncombate."
+ },
+ {
+  "id": "0x8073F5",
+  "clase": "tabla",
+  "en": "This stone enables\\nBeedrill to Mega\\nEvolve in battle.",
+  "es": "Permite que BEEDRILL\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x80742B",
+  "clase": "tabla",
+  "en": "This stone enables\\nPidgeot to Mega\\nEvolve in battle.",
+  "es": "Permite que PIDGEOT\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807460",
+  "clase": "tabla",
+  "en": "This stone enables\\nAlakazam to Mega\\nEvolve in battle.",
+  "es": "Permite que ALAKAZAM\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807496",
+  "clase": "tabla",
+  "en": "This stone enables\\nSlowbro to Mega\\nEvolve in battle.",
+  "es": "Permite que SLOWBRO\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x8074CB",
+  "clase": "tabla",
+  "en": "This stone enables\\nGengar to Mega\\nEvolve in battle.",
+  "es": "Permite que GENGAR\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x8074FF",
+  "clase": "tabla",
+  "en": "This stone enables\\nKangaskhan to Mega\\nEvolve in battle.",
+  "es": "Megaevoluciona a\\nKANGASKHAN en\\ncombate."
+ },
+ {
+  "id": "0x807537",
+  "clase": "tabla",
+  "en": "This stone enables\\nPinsir to Mega\\nEvolve in battle.",
+  "es": "Permite que PINSIR\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x80756B",
+  "clase": "tabla",
+  "en": "This stone enables\\nGyarados to Mega\\nEvolve in battle.",
+  "es": "Permite que GYARADOS\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x8075A1",
+  "clase": "tabla",
+  "en": "This stone enables\\nAerodactyl to Mega\\nEvolve in battle.",
+  "es": "Megaevoluciona a\\nAERODACTYL en\\ncombate."
+ },
+ {
+  "id": "0x8075D9",
+  "clase": "tabla",
+  "en": "This stone enables\\nMewtwo to Mega\\nEvolve in battle.",
+  "es": "Permite que MEWTWO\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x80760D",
+  "clase": "tabla",
+  "en": "This stone enables\\nAmpharos to Mega\\nEvolve in battle.",
+  "es": "Permite que AMPHAROS\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807643",
+  "clase": "tabla",
+  "en": "This stone enables\\nSteelix to Mega\\nEvolve in battle.",
+  "es": "Permite que STEELIX\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807678",
+  "clase": "tabla",
+  "en": "This stone enables\\nScizor to Mega\\nEvolve in battle.",
+  "es": "Permite que SCIZOR\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x8076AC",
+  "clase": "tabla",
+  "en": "This stone enables\\nHeracross to Mega\\nEvolve in battle.",
+  "es": "Megaevoluciona a\\nHERACROSS en\\ncombate."
+ },
+ {
+  "id": "0x8076E3",
+  "clase": "tabla",
+  "en": "This stone enables\\nHoundoom to Mega\\nEvolve in battle.",
+  "es": "Permite que HOUNDOOM\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807719",
+  "clase": "tabla",
+  "en": "This stone enables\\nTyranitar to Mega\\nEvolve in battle.",
+  "es": "Megaevoluciona a\\nTYRANITAR en\\ncombate."
+ },
+ {
+  "id": "0x807750",
+  "clase": "tabla",
+  "en": "This stone enables\\nSceptile to Mega\\nEvolve in battle.",
+  "es": "Permite que SCEPTILE\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807786",
+  "clase": "tabla",
+  "en": "This stone enables\\nBlaziken to Mega\\nEvolve in battle.",
+  "es": "Permite que BLAZIKEN\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x8077BC",
+  "clase": "tabla",
+  "en": "This stone enables\\nSwampert to Mega\\nEvolve in battle.",
+  "es": "Permite que SWAMPERT\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x8077F2",
+  "clase": "tabla",
+  "en": "This stone enables\\nGardevoir to Mega\\nEvolve in battle.",
+  "es": "Megaevoluciona a\\nGARDEVOIR en\\ncombate."
+ },
+ {
+  "id": "0x807829",
+  "clase": "tabla",
+  "en": "This stone enables\\nSableye to Mega\\nEvolve in battle.",
+  "es": "Permite que SABLEYE\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x80785E",
+  "clase": "tabla",
+  "en": "This stone enables\\nMawile to Mega\\nEvolve in battle.",
+  "es": "Permite que MAWILE\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807892",
+  "clase": "tabla",
+  "en": "This stone enables\\nAggron to Mega\\nEvolve in battle.",
+  "es": "Permite que AGGRON\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x8078C6",
+  "clase": "tabla",
+  "en": "This stone enables\\nMedicham to Mega\\nEvolve in battle.",
+  "es": "Permite que MEDICHAM\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x8078FC",
+  "clase": "tabla",
+  "en": "This stone enables\\nManectric to Mega\\nEvolve in battle.",
+  "es": "Megaevoluciona a\\nMANECTRIC en\\ncombate."
+ },
+ {
+  "id": "0x807933",
+  "clase": "tabla",
+  "en": "This stone enables\\nSharpedo to Mega\\nEvolve in battle.",
+  "es": "Permite que SHARPEDO\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807969",
+  "clase": "tabla",
+  "en": "This stone enables\\nCamerupt to Mega\\nEvolve in battle.",
+  "es": "Permite que CAMERUPT\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x80799F",
+  "clase": "tabla",
+  "en": "This stone enables\\nAltaria to Mega\\nEvolve in battle.",
+  "es": "Permite que ALTARIA\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x8079D4",
+  "clase": "tabla",
+  "en": "This stone enables\\nBanette to Mega\\nEvolve in battle.",
+  "es": "Permite que BANETTE\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807A09",
+  "clase": "tabla",
+  "en": "This stone enables\\nAbsol to Mega\\nEvolve in battle.",
+  "es": "Permite que ABSOL\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807A3C",
+  "clase": "tabla",
+  "en": "This stone enables\\nGlalie to Mega\\nEvolve in battle.",
+  "es": "Permite que GLALIE\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807A70",
+  "clase": "tabla",
+  "en": "This stone enables\\nSalamence to Mega\\nEvolve in battle.",
+  "es": "Megaevoluciona a\\nSALAMENCE en\\ncombate."
+ },
+ {
+  "id": "0x807AA7",
+  "clase": "tabla",
+  "en": "This stone enables\\nMetagross to Mega\\nEvolve in battle.",
+  "es": "Megaevoluciona a\\nMETAGROSS en\\ncombate."
+ },
+ {
+  "id": "0x807ADE",
+  "clase": "tabla",
+  "en": "This stone enables\\nLatias to Mega\\nEvolve in battle.",
+  "es": "Permite que LATIAS\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807B12",
+  "clase": "tabla",
+  "en": "This stone enables\\nLatios to Mega\\nEvolve in battle.",
+  "es": "Permite que LATIOS\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807B46",
+  "clase": "tabla",
+  "en": "This stone enables\\nLopunny to Mega\\nEvolve in battle.",
+  "es": "Permite que LOPUNNY\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807B7B",
+  "clase": "tabla",
+  "en": "This stone enables\\nGarchomp to Mega\\nEvolve in battle.",
+  "es": "Permite que GARCHOMP\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807BB1",
+  "clase": "tabla",
+  "en": "This stone enables\\nLucario to Mega\\nEvolve in battle.",
+  "es": "Permite que LUCARIO\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807BE6",
+  "clase": "tabla",
+  "en": "This stone enables\\nAbomasnow to Mega\\nEvolve in battle.",
+  "es": "Megaevoluciona a\\nABOMASNOW en\\ncombate."
+ },
+ {
+  "id": "0x807C1D",
+  "clase": "tabla",
+  "en": "This stone enables\\nGallade to Mega\\nEvolve in battle.",
+  "es": "Permite que GALLADE\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807C52",
+  "clase": "tabla",
+  "en": "This stone enables\\nAudino to Mega\\nEvolve in battle.",
+  "es": "Permite que AUDINO\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807C86",
+  "clase": "tabla",
+  "en": "This stone enables\\nDiancie to Mega\\nEvolve in battle.",
+  "es": "Permite que DIANCIE\\nmegaevolucione\\nen combate."
+ },
+ {
+  "id": "0x807CBB",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Normal\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Normal."
+ },
+ {
+  "id": "0x807CE5",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Fire\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Fuego."
+ },
+ {
+  "id": "0x807D0D",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Water\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Agua."
+ },
+ {
+  "id": "0x807D36",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Electric\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Eléctrico."
+ },
+ {
+  "id": "0x807D62",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Grass\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Planta."
+ },
+ {
+  "id": "0x807D8B",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Ice\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Hielo."
+ },
+ {
+  "id": "0x807DB2",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Fighting\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Lucha."
+ },
+ {
+  "id": "0x807DDE",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Poison\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Veneno."
+ },
+ {
+  "id": "0x807E08",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Ground\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Tierra."
+ },
+ {
+  "id": "0x807E32",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Flying\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Volador."
+ },
+ {
+  "id": "0x807E5C",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Psychic\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Psíquico."
+ },
+ {
+  "id": "0x807E87",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Bug\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Bicho."
+ },
+ {
+  "id": "0x807EAE",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Rock\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Roca."
+ },
+ {
+  "id": "0x807ED6",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Ghost\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Fantasma."
+ },
+ {
+  "id": "0x807EFF",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Dragon\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Dragón."
+ },
+ {
+  "id": "0x807F29",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Dark\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Siniestro."
+ },
+ {
+  "id": "0x807F51",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Steel\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Acero."
+ },
+ {
+  "id": "0x807F7A",
+  "clase": "tabla",
+  "en": "Increases the\\npower of Fairy\\nType moves.",
+  "es": "Potencia los\\nmovimientos de\\ntipo Hada."
+ },
+ {
+  "id": "0x807FA3",
+  "clase": "tabla",
+  "en": "Upgrade Normal-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nNormal."
+ },
+ {
+  "id": "0x807FCC",
+  "clase": "tabla",
+  "en": "Upgrade Fire-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nFuego."
+ },
+ {
+  "id": "0x807FF3",
+  "clase": "tabla",
+  "en": "Upgrade Water-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nAgua."
+ },
+ {
+  "id": "0x80801B",
+  "clase": "tabla",
+  "en": "Upgrade Electric-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nEléctrico."
+ },
+ {
+  "id": "0x808046",
+  "clase": "tabla",
+  "en": "Upgrade Grass-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nPlanta."
+ },
+ {
+  "id": "0x80806E",
+  "clase": "tabla",
+  "en": "Upgrade Ice-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nHielo."
+ },
+ {
+  "id": "0x808094",
+  "clase": "tabla",
+  "en": "Upgrade Fighting-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nLucha."
+ },
+ {
+  "id": "0x8080BF",
+  "clase": "tabla",
+  "en": "Upgrade Poison-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nVeneno."
+ },
+ {
+  "id": "0x8080E8",
+  "clase": "tabla",
+  "en": "Upgrade Ground-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nTierra."
+ },
+ {
+  "id": "0x808111",
+  "clase": "tabla",
+  "en": "Upgrade Flying-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nVolador."
+ },
+ {
+  "id": "0x80813A",
+  "clase": "tabla",
+  "en": "Upgrade Psychic-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nPsíquico."
+ },
+ {
+  "id": "0x808164",
+  "clase": "tabla",
+  "en": "Upgrade Bug-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nBicho."
+ },
+ {
+  "id": "0x80818A",
+  "clase": "tabla",
+  "en": "Upgrade Rock-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nRoca."
+ },
+ {
+  "id": "0x8081B1",
+  "clase": "tabla",
+  "en": "Upgrade Ghost-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nFantasma."
+ },
+ {
+  "id": "0x8081D9",
+  "clase": "tabla",
+  "en": "Upgrade Dragon-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nDragón."
+ },
+ {
+  "id": "0x808202",
+  "clase": "tabla",
+  "en": "Upgrade Dark-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nSiniestro."
+ },
+ {
+  "id": "0x808229",
+  "clase": "tabla",
+  "en": "Upgrade Steel-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nAcero."
+ },
+ {
+  "id": "0x808251",
+  "clase": "tabla",
+  "en": "Upgrade Fairy-\\ntype moves into\\nZ-Moves.",
+  "es": "Mejora a Z los\\nmovimientos de tipo\\nHada."
+ },
+ {
+  "id": "0x808279",
+  "clase": "tabla",
+  "en": "Upgrade Pikachu’s\\nVolt Tackle\\ninto a Z-Move.",
+  "es": "Mejora PLACAJE\\nELÉCTRICO de\\nPIKACHU a Z."
+ },
+ {
+  "id": "0x8082A6",
+  "clase": "tabla",
+  "en": "Upgrade Eevee’s\\nLast Resort\\ninto a Z-Move.",
+  "es": "Mejora ÚLTIMA BAZA\\nde EEVEE a\\nmovimiento Z."
+ },
+ {
+  "id": "0x8082D1",
+  "clase": "tabla",
+  "en": "Upgrade Snorlax’s\\nGiga Impact\\ninto a Z-Move.",
+  "es": "Mejora GIGAIMPACTO\\nde SNORLAX a\\nmovimiento Z."
+ },
+ {
+  "id": "0x8082FE",
+  "clase": "tabla",
+  "en": "Upgrade Mew’s\\nPsychic into\\na Z-Move.",
+  "es": "Mejora el PSÍQUICO\\nde MEW a\\nmovimiento Z."
+ },
+ {
+  "id": "0x808323",
+  "clase": "tabla",
+  "en": "Upgrade Decidu-\\neye’s Spirit Sha-\\nckle into a Z-Move.",
+  "es": "Mejora PUNTADA\\nSOMBRÍA de\\nDECIDUEYE a Z."
+ },
+ {
+  "id": "0x808359",
+  "clase": "tabla",
+  "en": "Upgrade Incine-\\nroar’s Darkest La-\\nriat into a Z-Move.",
+  "es": "Mejora LARIAT\\nOSCURO de\\nINCINEROAR a Z."
+ },
+ {
+  "id": "0x808390",
+  "clase": "tabla",
+  "en": "Upgrade Primarina’s\\nSparkling Aria\\ninto a Z-Move.",
+  "es": "Mejora ARIA BURBUJA\\nde PRIMARINA a\\nmovimiento Z."
+ },
+ {
+  "id": "0x8083C2",
+  "clase": "tabla",
+  "en": "Upgrade Lycanroc’s\\nStone Edge\\ninto a Z-Move.",
+  "es": "Mejora ROCA AFILADA\\nde LYCANROC a\\nmovimiento Z."
+ },
+ {
+  "id": "0x8083EF",
+  "clase": "tabla",
+  "en": "Upgrade Mimikyu’s\\nPlay Rough\\ninto a Z-Move.",
+  "es": "Mejora CARANTOÑA\\nde MIMIKYU a\\nmovimiento Z."
+ },
+ {
+  "id": "0x80841B",
+  "clase": "tabla",
+  "en": "Upgrade Kommo-o’s\\nClanging Scales\\ninto a Z-Move.",
+  "es": "Mejora FRAGOR\\nESCAMAS de\\nKOMMO-O a Z."
+ },
+ {
+  "id": "0x80844C",
+  "clase": "tabla",
+  "en": "Upgrade the tapu’s\\nNature’s Madness\\ninto a Z-Move.",
+  "es": "Mejora FURIA\\nNATURAL de los\\nTAPU a movimiento Z."
+ },
+ {
+  "id": "0x80847F",
+  "clase": "tabla",
+  "en": "Upgrade Solgaleo’s\\nSunsteel Strike\\ninto a Z-Move.",
+  "es": "Mejora METEOIMPACTO\\nde SOLGALEO a\\nmovimiento Z."
+ },
+ {
+  "id": "0x8084B1",
+  "clase": "tabla",
+  "en": "Upgrade Lunala’s\\nMoongeist Beam\\ninto a Z-Move.",
+  "es": "Mejora RAYO UMBRÍO\\nde LUNALA a\\nmovimiento Z."
+ },
+ {
+  "id": "0x8084E0",
+  "clase": "tabla",
+  "en": "Upgrade Marsha-\\ndow’s Spectral Thi-\\nef into a Z-Move.",
+  "es": "Mejora ROBASOMBRA\\nde MARSHADOW a\\nmovimiento Z."
+ },
+ {
+  "id": "0x808516",
+  "clase": "tabla",
+  "en": "Upgrade Alolan\\nRaichu’s Thunder-\\nbolt into a Z-Move.",
+  "es": "Mejora RAYO de\\nALOLAN RAICHU a\\nmovimiento Z."
+ },
+ {
+  "id": "0x80854B",
+  "clase": "tabla",
+  "en": "Upgrade Pikachu w/\\na cap’s Thunderbolt\\ninto a Z-Move.",
+  "es": "Mejora RAYO de\\nPIKACHU con GORRA\\na movimiento Z."
+ },
+ {
+  "id": "0x808581",
+  "clase": "tabla",
+  "en": "A crystal to turn\\nfused Necrozma\\ninto a new form.",
+  "es": "Cristal que cambia a\\nNECROZMA fusionado\\nen otra forma."
+ },
+ {
+  "id": "0x8085B3",
+  "clase": "tabla",
+  "en": "A hold item that\\nparalyzes the\\ntarget if flung at.",
+  "es": "Objeto equipable que\\nparaliza al objetivo\\nsi se le lanza."
+ },
+ {
+  "id": "0x8085E6",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Farfetch’d’s\\ncritical-hit ratio.",
+  "es": "Objeto equipable que\\nsube el crítico de\\nFARFETCH’D."
+ },
+ {
+  "id": "0x80861F",
+  "clase": "tabla",
+  "en": "A hold item that \\nraises Cubone or\\nMarowak’s Attack.",
+  "es": "Objeto equipable que\\naumenta el ATAQUE de\\nCUBONE o MAROWAK."
+ },
+ {
+  "id": "0x808654",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Chansey’s\\ncritical-hit rate.",
+  "es": "Objeto equipable que\\naumenta la tasa de\\ncrítico de CHANSEY."
+ },
+ {
+  "id": "0x808689",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises all KOOPA’s\\nDefense.",
+  "es": "Equipable: aumenta\\nla DEFENSA de\\ntodos los KOOPA."
+ },
+ {
+  "id": "0x8086B6",
+  "clase": "tabla",
+  "en": "An item to be held\\nby GOOMBAs. These\\nboots boost Speed.",
+  "es": "Objeto equipable\\npara GOOMBAs. Botas\\nque suben la Vel."
+ },
+ {
+  "id": "0x8086EE",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the Sp. Def\\nof Clamperl.",
+  "es": "Objeto equipable que\\naumenta la DEFENSA\\nESP. de CLAMPERL."
+ },
+ {
+  "id": "0x80871F",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the Sp. Atk\\nof Clamperl.",
+  "es": "Objeto equipable que\\naumenta el ATAQUE\\nESP. de CLAMPERL."
+ },
+ {
+  "id": "0x808750",
+  "clase": "tabla",
+  "en": "Powers up Latios’ &\\nLatias’ Psychic and\\nDragon-type moves.",
+  "es": "Potencia movimientos\\nPsíquico y Dragón de\\nLATIOS y LATIAS."
+ },
+ {
+  "id": "0x80878B",
+  "clase": "tabla",
+  "en": "Boosts the power of\\nDialga’s Dragon and\\nSteel-type moves.",
+  "es": "Potencia movimientos\\nDragón y Acero de\\nDIALGA."
+ },
+ {
+  "id": "0x8087C5",
+  "clase": "tabla",
+  "en": "Boosts the power of\\nPalkia’s Dragon and\\nWater-type moves.",
+  "es": "Potencia movimientos\\nDragón y Agua de\\nPALKIA."
+ },
+ {
+  "id": "0x8087FF",
+  "clase": "tabla",
+  "en": "Powers up Giratina’s\\nDragon and Ghost-\\ntype moves.",
+  "es": "Potencia movimientos\\nDragón y Fantasma de\\nGIRATINA."
+ },
+ {
+  "id": "0x808832",
+  "clase": "tabla",
+  "en": "A hold item that\\nslightly boosts\\nWater-type moves.",
+  "es": "Objeto equipable que\\npotencia un poco\\nlos de tipo Agua."
+ },
+ {
+  "id": "0x80889A",
+  "clase": "tabla",
+  "en": "A hold item that\\nboosts Psychic-\\ntype moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Psíquico."
+ },
+ {
+  "id": "0x8088C7",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nRock-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Roca."
+ },
+ {
+  "id": "0x8088FD",
+  "clase": "tabla",
+  "en": "A held item that\\nmakes the holder\\nmove slower.",
+  "es": "Objeto equipable que\\nhace al portador\\nmoverse más lento."
+ },
+ {
+  "id": "0x80892C",
+  "clase": "tabla",
+  "en": "A hold item that\\nslightly boosts\\nWater-type moves.",
+  "es": "Objeto equipable que\\npotencia un poco\\nlos de tipo Agua."
+ },
+ {
+  "id": "0x80895F",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nGrass-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Planta."
+ },
+ {
+  "id": "0x8089C8",
+  "clase": "tabla",
+  "en": "A hold item that\\nhelps repel wild\\nCAPTURES.",
+  "es": "Objeto equipable que\\nayuda a repeler\\nCAPTURAS salvajes."
+ },
+ {
+  "id": "0x8089F4",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Cool in\\nContests.",
+  "es": "Objeto equipable que\\naumenta CARISMA en\\nlos CONCURSOS."
+ },
+ {
+  "id": "0x808A1E",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Beauty in\\nContests.",
+  "es": "Objeto equipable que\\naumenta BELLEZA en\\nlos CONCURSOS."
+ },
+ {
+  "id": "0x808A4A",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Cute in\\nContests.",
+  "es": "Objeto equipable que\\naumenta DULZURA en\\nlos CONCURSOS."
+ },
+ {
+  "id": "0x808A74",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Smart in\\nContests.",
+  "es": "Objeto equipable que\\naumenta INGENIO en\\nlos CONCURSOS."
+ },
+ {
+  "id": "0x808A9F",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises Tough in\\nContests.",
+  "es": "Objeto equipable que\\naumenta DUREZA en\\nlos CONCURSOS."
+ },
+ {
+  "id": "0x808ACA",
+  "clase": "tabla",
+  "en": "A hold item that\\npromotes growth,\\nbut reduces Speed.",
+  "es": "Objeto equipable que\\nfavorece crecer,\\npero baja la Vel."
+ },
+ {
+  "id": "0x808AFF",
+  "clase": "tabla",
+  "en": "A hold item that\\npromotes HP gain,\\nbut reduces Speed.",
+  "es": "Objeto equipable que\\nfavorece ganar PS,\\npero baja VELOCIDAD."
+ },
+ {
+  "id": "0x808B35",
+  "clase": "tabla",
+  "en": "A hold item that\\npromotes Atk gain,\\nbut reduces Speed.",
+  "es": "Objeto equipable que\\nfavorece el Atq.,\\npero baja la Vel."
+ },
+ {
+  "id": "0x808B6C",
+  "clase": "tabla",
+  "en": "A hold item that\\npromotes Def gain,\\nbut reduces Speed.",
+  "es": "Objeto equipable que\\nfavorece la Def.,\\npero baja la Vel."
+ },
+ {
+  "id": "0x808BA3",
+  "clase": "tabla",
+  "en": "Hold item that pro-\\nmotes Sp. Atk gain,\\nbut reduces Speed.",
+  "es": "Objeto equipable que\\nsube el Atq. Esp.,\\npero baja la Vel."
+ },
+ {
+  "id": "0x808BDE",
+  "clase": "tabla",
+  "en": "Hold item that pro-\\nmotes Sp. Def gain,\\nbut reduces Speed.",
+  "es": "Objeto equipable que\\nsube la Def. Esp.,\\npero baja la Vel."
+ },
+ {
+  "id": "0x808C19",
+  "clase": "tabla",
+  "en": "A hold item that\\npromotes Spd gain,\\nbut reduces Speed.",
+  "es": "Objeto equipable que\\nsube la Vel.,\\npero la baja."
+ },
+ {
+  "id": "0x808C50",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nNormal-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Normal."
+ },
+ {
+  "id": "0x808C88",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nFire-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Fuego."
+ },
+ {
+  "id": "0x808CBE",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nWater-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Agua."
+ },
+ {
+  "id": "0x808CF5",
+  "clase": "tabla",
+  "en": "A hold item that\\nboosts Electric-\\ntype moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Eléctrico."
+ },
+ {
+  "id": "0x808D23",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nGrass-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Planta."
+ },
+ {
+  "id": "0x808D5A",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nIce-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Hielo."
+ },
+ {
+  "id": "0x808D8F",
+  "clase": "tabla",
+  "en": "A hold item that\\nboosts Fighting-\\ntype moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Lucha."
+ },
+ {
+  "id": "0x808DBD",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nPoison-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Veneno."
+ },
+ {
+  "id": "0x808DF5",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nGround-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Tierra."
+ },
+ {
+  "id": "0x808E2D",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nFlying-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Volador."
+ },
+ {
+  "id": "0x808E65",
+  "clase": "tabla",
+  "en": "A hold item that\\nboosts Psychic-\\ntype moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Psíquico."
+ },
+ {
+  "id": "0x808E92",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nBug-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Bicho."
+ },
+ {
+  "id": "0x808EC7",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nRock-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Roca."
+ },
+ {
+  "id": "0x808EFD",
+  "clase": "tabla",
+  "en": "A hold item that\\nraises the power of\\nGhost-type moves.",
+  "es": "Objeto equipable que\\npotencia movimientos\\nde tipo Fantasma."
+ }
+]

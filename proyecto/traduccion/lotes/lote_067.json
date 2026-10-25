@@ -1,0 +1,326 @@
+[
+ {
+  "id": "0x14127C2",
+  "clase": "tabla",
+  "en": "SE-M-TEETER-DANCE",
+  "es": ""
+ },
+ {
+  "id": "0x14127D4",
+  "clase": "tabla",
+  "en": "SE-M-STAT-DECREASE",
+  "es": ""
+ },
+ {
+  "id": "0x14127E7",
+  "clase": "tabla",
+  "en": "SE-M-HAZE",
+  "es": ""
+ },
+ {
+  "id": "0x14127F1",
+  "clase": "tabla",
+  "en": "SE-M-HYPER-BEAM2",
+  "es": ""
+ },
+ {
+  "id": "0x1412802",
+  "clase": "tabla",
+  "en": "SE-RG-DOOR",
+  "es": ""
+ },
+ {
+  "id": "0x141280D",
+  "clase": "tabla",
+  "en": "SE-RG-CARD-FLIP",
+  "es": ""
+ },
+ {
+  "id": "0x141281D",
+  "clase": "tabla",
+  "en": "SE-RG-CARD-FLIPPING",
+  "es": ""
+ },
+ {
+  "id": "0x1412831",
+  "clase": "tabla",
+  "en": "SE-RG-CARD-OPEN",
+  "es": ""
+ },
+ {
+  "id": "0x1412841",
+  "clase": "tabla",
+  "en": "SE-RG-BAG-CURSOR",
+  "es": ""
+ },
+ {
+  "id": "0x1412852",
+  "clase": "tabla",
+  "en": "SE-RG-BAG-POCKET",
+  "es": ""
+ },
+ {
+  "id": "0x1412863",
+  "clase": "tabla",
+  "en": "SE-RG-BALL-CLICK",
+  "es": ""
+ },
+ {
+  "id": "0x1412874",
+  "clase": "tabla",
+  "en": "SE-RG-SHOP",
+  "es": ""
+ },
+ {
+  "id": "0x141287F",
+  "clase": "tabla",
+  "en": "SE-RG-SS-ANNE-HORN",
+  "es": ""
+ },
+ {
+  "id": "0x1412892",
+  "clase": "tabla",
+  "en": "SE-RG-HELP-OPEN",
+  "es": ""
+ },
+ {
+  "id": "0x14128A2",
+  "clase": "tabla",
+  "en": "SE-RG-HELP-CLOSE",
+  "es": ""
+ },
+ {
+  "id": "0x14128B3",
+  "clase": "tabla",
+  "en": "SE-RG-HELP-ERROR",
+  "es": ""
+ },
+ {
+  "id": "0x14128C4",
+  "clase": "tabla",
+  "en": "SE-RG-DEOXYS-MOVE",
+  "es": ""
+ },
+ {
+  "id": "0x14128D6",
+  "clase": "tabla",
+  "en": "SE-RG-POKE-JUMP-SUCCESS",
+  "es": ""
+ },
+ {
+  "id": "0x14128EE",
+  "clase": "tabla",
+  "en": "SE-RG-POKE-JUMP-FAILURE",
+  "es": ""
+ },
+ {
+  "id": "0x1412906",
+  "clase": "tabla",
+  "en": "SE-PHONE-CALL",
+  "es": ""
+ },
+ {
+  "id": "0x1412914",
+  "clase": "tabla",
+  "en": "SE-PHONE-CLICK",
+  "es": ""
+ },
+ {
+  "id": "0x1412923",
+  "clase": "tabla",
+  "en": "SE-ARENA-TIMEUP1",
+  "es": ""
+ },
+ {
+  "id": "0x1412934",
+  "clase": "tabla",
+  "en": "SE-ARENA-TIMEUP2",
+  "es": ""
+ },
+ {
+  "id": "0x1412945",
+  "clase": "tabla",
+  "en": "SE-PIKE-CURTAIN-CLOSE",
+  "es": ""
+ },
+ {
+  "id": "0x141295B",
+  "clase": "tabla",
+  "en": "SE-PIKE-CURTAIN-OPEN",
+  "es": ""
+ },
+ {
+  "id": "0x1412970",
+  "clase": "tabla",
+  "en": "SE-SUDOWOODO-SHAKE",
+  "es": ""
+ },
+ {
+  "id": "0x1414244",
+  "clase": "tabla",
+  "en": "BATTLE SPEED",
+  "es": ""
+ },
+ {
+  "id": "0x1414265",
+  "clase": "tabla",
+  "en": "NEXT PAGE",
+  "es": ""
+ },
+ {
+  "id": "0x141426F",
+  "clase": "tabla",
+  "en": "PREVIOUS PAGE",
+  "es": ""
+ },
+ {
+  "id": "0x14142C1",
+  "clase": "suelto",
+  "en": "Save your settings.",
+  "es": ""
+ },
+ {
+  "id": "0x14142D5",
+  "clase": "suelto",
+  "en": "Choose one of the four text-display\\nspeeds.",
+  "es": ""
+ },
+ {
+  "id": "0x1414301",
+  "clase": "suelto",
+  "en": "Show the CAPTURE battle animations.",
+  "es": ""
+ },
+ {
+  "id": "0x1414325",
+  "clase": "suelto",
+  "en": "Skip the CAPTURE battle animations.",
+  "es": ""
+ },
+ {
+  "id": "0x1414349",
+  "clase": "suelto",
+  "en": "Get the option to switch your\\nCAPTURE after the enemies faints.",
+  "es": ""
+ },
+ {
+  "id": "0x1414389",
+  "clase": "suelto",
+  "en": "No free switch after fainting the\\nenemies CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x14143BC",
+  "clase": "suelto",
+  "en": "Sound is the same in all speakers.\\nRecommended for original hardware.",
+  "es": ""
+ },
+ {
+  "id": "0x1414402",
+  "clase": "suelto",
+  "en": "Play the left and right audio channel\\nseperatly. Great with headphones.",
+  "es": ""
+ },
+ {
+  "id": "0x141444A",
+  "clase": "suelto",
+  "en": "All buttons work as normal.",
+  "es": ""
+ },
+ {
+  "id": "0x1414466",
+  "clase": "suelto",
+  "en": "On some screens the L and R buttons\\nact as left and right.",
+  "es": ""
+ },
+ {
+  "id": "0x14144A1",
+  "clase": "suelto",
+  "en": "The L button acts as another A\\nbutton for one-handed play.",
+  "es": ""
+ },
+ {
+  "id": "0x141455F",
+  "clase": "suelto",
+  "en": "Choose the frame surrounding the\\nwindows.",
+  "es": ""
+ },
+ {
+  "id": "0x1414589",
+  "clase": "suelto",
+  "en": "Choose whether holding {KEY_00}/{KEY_01} & {KEY_07} DOWN\\nwill fast-forward through text boxes.",
+  "es": ""
+ },
+ {
+  "id": "0x14145D6",
+  "clase": "suelto",
+  "en": "Automatically save the game after\\nimportant events.",
+  "es": ""
+ },
+ {
+  "id": "0x141460A",
+  "clase": "suelto",
+  "en": "Never automatically save the game\\nunless required.",
+  "es": ""
+ },
+ {
+  "id": "0x141463D",
+  "clase": "suelto",
+  "en": "View the next page of options.",
+  "es": ""
+ },
+ {
+  "id": "0x1414801",
+  "clase": "suelto",
+  "en": "Choose the font design.",
+  "es": ""
+ },
+ {
+  "id": "0x1414896",
+  "clase": "suelto",
+  "en": "Choose if the TATTLEDEX will show\\nwhat CAPTURES evolve into.",
+  "es": ""
+ },
+ {
+  "id": "0x14148D3",
+  "clase": "suelto",
+  "en": "Choose not to be prompted to teach\\nCAPTURES new moves on level up.",
+  "es": ""
+ },
+ {
+  "id": "0x1414916",
+  "clase": "suelto",
+  "en": "View the previous page of options.",
+  "es": ""
+ },
+ {
+  "id": "0x14149DC",
+  "clase": "suelto",
+  "en": "{KEY_03}NEXT PAGE",
+  "es": ""
+ },
+ {
+  "id": "0x14149E8",
+  "clase": "suelto",
+  "en": "CUSTOM",
+  "es": ""
+ },
+ {
+  "id": "0x14149EF",
+  "clase": "suelto",
+  "en": "{KEY_02}PREVIOUS PAGE",
+  "es": ""
+ },
+ {
+  "id": "0x1414A54",
+  "clase": "suelto",
+  "en": "SPEED",
+  "es": ""
+ },
+ {
+  "id": "0x1414A72",
+  "clase": "suelto",
+  "en": "MAX",
+  "es": ""
+ }
+]

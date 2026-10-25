@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x88CE06",
+  "clase": "tabla",
+  "en": "One Type Challenge active, capture blocked!{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88CE5D",
+  "clase": "suelto",
+  "en": "The Exp. Share has been turned on.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88CE82",
+  "clase": "suelto",
+  "en": "The Exp. Share has been turned off.{PAUSE_UNTIL_PRESS}",
+  "es": ""
+ },
+ {
+  "id": "0x88CEA8",
+  "clase": "dialogo",
+  "en": "The quest ’{STR_VAR_1}’\\nis now {STR_VAR_2}.",
+  "es": ""
+ },
+ {
+  "id": "0x88CEC2",
+  "clase": "suelto",
+  "en": "complete",
+  "es": ""
+ },
+ {
+  "id": "0x88CECB",
+  "clase": "suelto",
+  "en": "active",
+  "es": ""
+ },
+ {
+  "id": "0x88CED2",
+  "clase": "suelto",
+  "en": "TOADETTE’s Battle School",
+  "es": ""
+ },
+ {
+  "id": "0x88CEEB",
+  "clase": "suelto",
+  "en": "TOADETTE’s Challenge Battles",
+  "es": ""
+ },
+ {
+  "id": "0x88CF08",
+  "clase": "suelto",
+  "en": "Lost in the Pipes",
+  "es": ""
+ },
+ {
+  "id": "0x88CF1A",
+  "clase": "suelto",
+  "en": "Secret of the Tower",
+  "es": ""
+ },
+ {
+  "id": "0x88CF2E",
+  "clase": "suelto",
+  "en": "Parasol Predicament",
+  "es": ""
+ },
+ {
+  "id": "0x88CF42",
+  "clase": "suelto",
+  "en": "WarioWare Inc.",
+  "es": ""
+ },
+ {
+  "id": "0x88CF51",
+  "clase": "suelto",
+  "en": "Yoshi Lover",
+  "es": ""
+ },
+ {
+  "id": "0x88CF5D",
+  "clase": "suelto",
+  "en": "Toadsworth’s Lessons",
+  "es": ""
+ },
+ {
+  "id": "0x88CF72",
+  "clase": "suelto",
+  "en": "PYORO the CAPTURE",
+  "es": ""
+ },
+ {
+  "id": "0x88CF84",
+  "clase": "suelto",
+  "en": "Trouble at SMILE SQUARE",
+  "es": ""
+ },
+ {
+  "id": "0x88CF9C",
+  "clase": "suelto",
+  "en": "Nightmares",
+  "es": ""
+ },
+ {
+  "id": "0x88CFA7",
+  "clase": "suelto",
+  "en": "A Small Loan",
+  "es": ""
+ },
+ {
+  "id": "0x88CFB4",
+  "clase": "suelto",
+  "en": "Lost in the Clouds",
+  "es": ""
+ },
+ {
+  "id": "0x88CFC7",
+  "clase": "suelto",
+  "en": "Monkeying Around",
+  "es": ""
+ },
+ {
+  "id": "0x88CFD8",
+  "clase": "suelto",
+  "en": "Tourists Trapped",
+  "es": ""
+ },
+ {
+  "id": "0x88CFE9",
+  "clase": "suelto",
+  "en": "Silver Stars Galaxy",
+  "es": ""
+ },
+ {
+  "id": "0x88CFFD",
+  "clase": "suelto",
+  "en": "Bowser’s Castle",
+  "es": ""
+ },
+ {
+  "id": "0x88D00D",
+  "clase": "suelto",
+  "en": "SUPER MARIO Plumber",
+  "es": ""
+ },
+ {
+  "id": "0x88D021",
+  "clase": "suelto",
+  "en": "E. GADD’s Trial.",
+  "es": ""
+ },
+ {
+  "id": "0x88D032",
+  "clase": "suelto",
+  "en": "Lava Fishing",
+  "es": ""
+ },
+ {
+  "id": "0x88D03F",
+  "clase": "suelto",
+  "en": "SHINY GALAXY",
+  "es": ""
+ },
+ {
+  "id": "0x88D04C",
+  "clase": "suelto",
+  "en": "MINIONS!",
+  "es": ""
+ },
+ {
+  "id": "0x88D055",
+  "clase": "suelto",
+  "en": "Final Nightmare",
+  "es": ""
+ },
+ {
+  "id": "0x88D065",
+  "clase": "suelto",
+  "en": "POWER STAR Holder Rematches!",
+  "es": ""
+ },
+ {
+  "id": "0x88D082",
+  "clase": "suelto",
+  "en": "ELITE FOUR Rematches!",
+  "es": ""
+ },
+ {
+  "id": "0x88D098",
+  "clase": "suelto",
+  "en": "Catchy Phrases",
+  "es": ""
+ },
+ {
+  "id": "0x88D0A7",
+  "clase": "suelto",
+  "en": "Gotta recruit ’em all!",
+  "es": ""
+ },
+ {
+  "id": "0x88D0BE",
+  "clase": "suelto",
+  "en": "MUSHROOM KINGDOM Dragons",
+  "es": ""
+ },
+ {
+  "id": "0x88D0D7",
+  "clase": "suelto",
+  "en": "SMITHY GANG Boss",
+  "es": ""
+ },
+ {
+  "id": "0x88D0E8",
+  "clase": "suelto",
+  "en": "The Blue Blur",
+  "es": ""
+ },
+ {
+  "id": "0x88D0F6",
+  "clase": "suelto",
+  "en": "It seems TOADETTE is running a battle\\nschool in TOAD TOWN meant to test you\\non your C.A.P. battling skills!",
+  "es": ""
+ },
+ {
+  "id": "0x88D162",
+  "clase": "suelto",
+  "en": "TOADETTE offers tough battle challenges\\nthat can be taken on whenever you want.\\nDo you have what it takes to win?",
+  "es": ""
+ },
+ {
+  "id": "0x88D1D4",
+  "clase": "suelto",
+  "en": "It seems a Toad has gotten lost\\nsomewhere in 1-2. Better go make\\nsure he’s alright!",
+  "es": ""
+ },
+ {
+  "id": "0x88D228",
+  "clase": "suelto",
+  "en": "A strange tower in Tostarena seems\\nto have no way to the top, though\\nthere are strange clues on the rocks.",
+  "es": ""
+ },
+ {
+  "id": "0x88D293",
+  "clase": "suelto",
+  "en": "You’ve been asked by a citizen of\\nTostarena to help find their Umbrella.\\nWhy would you need one in this weather?",
+  "es": ""
+ },
+ {
+  "id": "0x88D304",
+  "clase": "suelto",
+  "en": "It seems a passcode is needed to\\nenter WARIOWARE INC. Seems you’ll\\nhave to search DIAMOND CITY for it.",
+  "es": ""
+ },
+ {
+  "id": "0x88D36B",
+  "clase": "suelto",
+  "en": "A TOAD who’s a fan of YOSHIs has\\nasked you to bring him one to see.\\nThere’s a reward promised if you do!",
+  "es": ""
+ },
+ {
+  "id": "0x88D3D4",
+  "clase": "suelto",
+  "en": "TOADSWORTH has taken up a teaching\\nposition at DIAMOND ACADEMY, and\\nneeds your help to teach his class!",
+  "es": ""
+ },
+ {
+  "id": "0x88D43C",
+  "clase": "suelto",
+  "en": "DIAMOND ACADEMY has changed their\\ncourses to be on CAPTURE battles, but\\na teacher needs a PYORO for his lesson!",
+  "es": ""
+ },
+ {
+  "id": "0x88D4AC",
+  "clase": "suelto",
+  "en": "It seems a Goomba and Koopa Troopa\\nare causing an issue over at SMILE\\nSQUARE. What’s their problem?",
+  "es": ""
+ },
+ {
+  "id": "0x88D510",
+  "clase": "suelto",
+  "en": "A toad from MAIN STREET has come\\ndown with some serious nightmares.\\nGLITTERING CAVE seems suspicious!",
+  "es": ""
+ },
+ {
+  "id": "0x88D576",
+  "clase": "suelto",
+  "en": "You got 5,000 PURPLE COINS from a\\nnice gentleman in MAIN STREET! Surely\\nnothing bad will come from this.",
+  "es": ""
+ },
+ {
+  "id": "0x88D5DF",
+  "clase": "suelto",
+  "en": "A toad calling themselves CAPTAIN\\nTOAD is stuck in CLOUD CAP! Maybe a\\nLAKITU or an airship can help?",
+  "es": ""
+ },
+ {
+  "id": "0x88D644",
+  "clase": "suelto",
+  "en": "Go to CRANKY KONG’s COMEDY CLUB.\\nI know you want to.",
+  "es": ""
+ },
+ {
+  "id": "0x88D679",
+  "clase": "suelto",
+  "en": "TOADSWORTH and a group of TOADs\\nwere heading to METRO KINGDOM, but got\\nstuck in TOSTARENA! Help them out!",
+  "es": ""
+ },
+ {
+  "id": "0x88D6E3",
+  "clase": "suelto",
+  "en": "ROSALINA has tasked you with\\nfinding 5 SILVER STARS in order to form\\nher POWER STAR! Get looking!",
+  "es": ""
+ },
+ {
+  "id": "0x88D745",
+  "clase": "suelto",
+  "en": "BOWSER is holed up in his throne room!\\nFind the 3 keys hidden throughout his\\ncastle to get to and defeat him!",
+  "es": ""
+ },
+ {
+  "id": "0x88D7B3",
+  "clase": "suelto",
+  "en": "Seems PAULINE won’t fight without her\\nMICROPHONE. It’s lost in the sewers\\nwhich are on the west side of town.",
+  "es": ""
+ },
+ {
+  "id": "0x88D821",
+  "clase": "suelto",
+  "en": "Now that you’ve finished the\\nTATTLEDEX, the PROFESSOR wants a\\nbattle with you!",
+  "es": ""
+ },
+ {
+  "id": "0x88D870",
+  "clase": "suelto",
+  "en": "A TOAD in BOWSER’s CASTLE has\\nasked you to fish up a LAVA DROP!\\nBetter cast your rod in the lava!",
+  "es": ""
+ },
+ {
+  "id": "0x88D8D2",
+  "clase": "suelto",
+  "en": "LUIGI told you about a secret\\nthird galaxy at the OBSERVATORY.\\nGo check it out!",
+  "es": ""
+ },
+ {
+  "id": "0x88D922",
+  "clase": "suelto",
+  "en": "An eccentric PIANTA needs to\\ngrow an army of MINIONS for a\\ndespicable scheme. Help him out!",
+  "es": ""
+ },
+ {
+  "id": "0x88D97E",
+  "clase": "suelto",
+  "en": "A red LUMA told you about\\nsomeone strong in SHINY GALAXY\\nVOLCANO! Go and find them!",
+  "es": ""
+ },
+ {
+  "id": "0x88D9D2",
+  "clase": "suelto",
+  "en": "All of the MUSHROOM KINGDOM’s POWER\\nSTAR holders are itching for rematches!\\nHead to their worlds to fight them!",
+  "es": ""
+ },
+ {
+  "id": "0x88DA42",
+  "clase": "suelto",
+  "en": "LUIGI wants a rematch! You should get\\nto MUSHROOM HILL and show him that\\nyou’re the CHAMPION for a reason!",
+  "es": ""
+ },
+ {
+  "id": "0x88DAAD",
+  "clase": "suelto",
+  "en": "The QUESTIONNAIRE form holds a lot of\\nsecrets. Can you uncover all 13\\nphrases like ’IT’S A ME MARIO’?",
+  "es": ""
+ },
+ {
+  "id": "0x88DB13",
+  "clase": "suelto",
+  "en": "PROFESSOR E. GADD wants you to\\ncomplete his TATTLEDEX! Get out\\nthere and recruit ’em all!",
+  "es": ""
+ },
+ {
+  "id": "0x88DB6D",
+  "clase": "suelto",
+  "en": "There’s dragons around!\\nCatch them all to show them who’s boss!",
+  "es": ""
+ },
+ {
+  "id": "0x88DBAD",
+  "clase": "suelto",
+  "en": "A red LUMA told you about\\nsomeone strong in SHINY GALAXY!\\nGo try and find them!",
+  "es": ""
+ },
+ {
+  "id": "0x88DBFD",
+  "clase": "suelto",
+  "en": "You saw a weird blue hedgehog(?)\\noutside your house! It ran off to\\n1-1, go see what’s going on!",
+  "es": ""
+ },
+ {
+  "id": "0x88DC5D",
+  "clase": "suelto",
+  "en": "TOADETTE proved to be quite a\\nchallenge, maybe you should come\\nback and take her on again?",
+  "es": ""
+ },
+ {
+  "id": "0x88DCB8",
+  "clase": "suelto",
+  "en": "You’ve completed all of TOADETTE’s\\nchallenges!",
+  "es": ""
+ },
+ {
+  "id": "0x88DCE7",
+  "clase": "suelto",
+  "en": "You found the Toad through a specific\\npipe on 1-2.",
+  "es": ""
+ },
+ {
+  "id": "0x88DD1A",
+  "clase": "suelto",
+  "en": "After solving a brief puzzle, the way\\nup the tower has opened! What\\nmysteries await at the top?",
+  "es": ""
+ },
+ {
+  "id": "0x88DD7A",
+  "clase": "suelto",
+  "en": "Turns out the umbrella was a UTILITY\\nUMBRELLA! And they’ve given you one\\nas a reward as well!",
+  "es": ""
+ },
+ {
+  "id": "0x88DDD8",
+  "clase": "suelto",
+  "en": "After finally finding out the passcode\\nto WARIO WARE INC., you’ve managed\\nto defeat WARIO!",
+  "es": ""
+ },
+ {
+  "id": "0x88DE33",
+  "clase": "suelto",
+  "en": "The TOAD gave you a magical YOSHI\\nWHISTLE! It lets you summon a\\nYOSHI no matter where you are!",
+  "es": ""
+ },
+ {
+  "id": "0x88DE92",
+  "clase": "suelto",
+  "en": "TOADSWORTH has been hired to work\\nat MUSHROOM HILL. Perhaps you’ll\\nfight him there?",
+  "es": ""
+ },
+ {
+  "id": "0x88DEE6",
+  "clase": "suelto",
+  "en": "After finding a PYORO in DIAMOND\\nCITY and trading it with a professor,\\nthe students should be in good hands.",
+  "es": ""
+ },
+ {
+  "id": "0x88DF53",
+  "clase": "suelto",
+  "en": "You’ve dealt with the dispute between\\nCORPORAL PARAPLONK and PRIVATE GOOMP!\\nSMILE SQUARE should be safe now.",
+  "es": ""
+ },
+ {
+  "id": "0x88DFC0",
+  "clase": "suelto",
+  "en": "Turns out ANTASMA was behind the\\nnightmares in MAIN STREET. Hopefully\\nthat’s the last you see of him.",
+  "es": ""
+ },
+ {
+  "id": "0x88E026",
+  "clase": "suelto",
+  "en": "Well that was scary.",
+  "es": ""
+ },
+ {
+  "id": "0x88E03B",
+  "clase": "suelto",
+  "en": "You saved CAPTAIN TOAD from\\nbeing stuck in the clouds forever!\\nMaybe you’ll meet again in WORLD 5?",
+  "es": ""
+ },
+ {
+  "id": "0x88E09E",
+  "clase": "suelto",
+  "en": "See? I knew you wanted to.",
+  "es": ""
+ },
+ {
+  "id": "0x88E0B9",
+  "clase": "suelto",
+  "en": "You helped TOADSWORTH rescue his\\ntour group from the harsh desert.\\nHe’s as grateful as ever to you.",
+  "es": ""
+ },
+ {
+  "id": "0x88E11D",
+  "clase": "suelto",
+  "en": "Completed Quest 16",
+  "es": ""
+ },
+ {
+  "id": "0x88E130",
+  "clase": "suelto",
+  "en": "You rescued LUIGI from BOWSER’s\\nclutches and got your final POWER STAR!\\nTime to head to MUSHROOM HILL!",
+  "es": ""
+ },
+ {
+  "id": "0x88E197",
+  "clase": "suelto",
+  "en": "You’ve obtained your sixth POWER STAR!\\nBetter head on out and see how you\\ncan get your seventh!",
+  "es": ""
+ },
+ {
+  "id": "0x88E1F7",
+  "clase": "suelto",
+  "en": "The PROFESSOR was one of your\\ntoughest opponents yet, but you\\nmanaged to get a win!",
+  "es": ""
+ },
+ {
+  "id": "0x88E24B",
+  "clase": "suelto",
+  "en": "You now know how to properly\\nfish in lava!",
+  "es": ""
+ },
+ {
+  "id": "0x88E276",
+  "clase": "suelto",
+  "en": "A green LUMA took you to the\\nSHINY GALAXY! Explore and jump\\nto your heart’s content!",
+  "es": ""
+ },
+ {
+  "id": "0x88E2CB",
+  "clase": "suelto",
+  "en": "FELONIUS’s plans to take the moon\\nmay have been halted, but soon\\nhe’ll steal it with his MINIONS!",
+  "es": ""
+ },
+ {
+  "id": "0x88E32D",
+  "clase": "suelto",
+  "en": "ANTASMA was hiding out in SHINY\\nGALAXY VOLCANO, but you\\nmanaged to catch him.",
+  "es": ""
+ },
+ {
+  "id": "0x88E37B",
+  "clase": "suelto",
+  "en": "You’ve defeated each WORLD’s\\nPOWER STAR HOLDERs again! Wonder\\nwhat’s left to do now?",
+  "es": ""
+ },
+ {
+  "id": "0x88E3D0",
+  "clase": "suelto",
+  "en": "You’ve triumphed over the\\nELITE FOUR at MUSHROOM HILL again!",
+  "es": ""
+ },
+ {
+  "id": "0x88E40D",
+  "clase": "suelto",
+  "en": "What a super sleuth!\\nLet’s see if those items are\\nuseful in new playthroughs!",
+  "es": ""
+ },
+ {
+  "id": "0x88E45B",
+  "clase": "suelto",
+  "en": "You’ve caught all 150 CAPTURES!\\nBut...Could there be one more out there?",
+  "es": ""
+ },
+ {
+  "id": "0x88E4A4",
+  "clase": "suelto",
+  "en": "You’ve caught all of the\\ndragons of the MUSHROOM KINGDOM!\\nYou should go tell the PROFESSOR!",
+  "es": ""
+ },
+ {
+  "id": "0x88E500",
+  "clase": "suelto",
+  "en": "EXOR was waiting for you\\nin SHINY GALAXY, and you\\ncaught him!",
+  "es": ""
+ },
+ {
+  "id": "0x88E53E",
+  "clase": "suelto",
+  "en": "SONIC THE HEDGEHOG?!",
+  "es": ""
+ },
+ {
+  "id": "0x88E553",
+  "clase": "suelto",
+  "en": "TOAD TOWN BATTLE SCHOOL",
+  "es": ""
+ },
+ {
+  "id": "0x88E56B",
+  "clase": "suelto",
+  "en": "TOAD TOWN BATTLE SCHOOL",
+  "es": ""
+ },
+ {
+  "id": "0x88E583",
+  "clase": "suelto",
+  "en": "WORLD 1-1",
+  "es": ""
+ },
+ {
+  "id": "0x88E58D",
+  "clase": "suelto",
+  "en": "TOSTARENA TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x88E59D",
+  "clase": "suelto",
+  "en": "TOSTARENA",
+  "es": ""
+ },
+ {
+  "id": "0x88E5A7",
+  "clase": "suelto",
+  "en": "DIAMOND CITY",
+  "es": ""
+ },
+ {
+  "id": "0x88E5B4",
+  "clase": "suelto",
+  "en": "TOAD TOWN",
+  "es": ""
+ },
+ {
+  "id": "0x88E5BE",
+  "clase": "suelto",
+  "en": "DIAMOND ACADEMY",
+  "es": ""
+ },
+ {
+  "id": "0x88E5CE",
+  "clase": "suelto",
+  "en": "DIAMOND CITY",
+  "es": ""
+ },
+ {
+  "id": "0x88E5DB",
+  "clase": "suelto",
+  "en": "WORLD 4-1",
+  "es": ""
+ },
+ {
+  "id": "0x88E5E5",
+  "clase": "suelto",
+  "en": "MAIN STREET",
+  "es": ""
+ },
+ {
+  "id": "0x88E5F1",
+  "clase": "suelto",
+  "en": "EVERYWHERE",
+  "es": ""
+ },
+ {
+  "id": "0x88E5FC",
+  "clase": "suelto",
+  "en": "CLOUD CAP",
+  "es": ""
+ },
+ {
+  "id": "0x88E606",
+  "clase": "suelto",
+  "en": "KONG KAPITAL",
+  "es": ""
+ },
+ {
+  "id": "0x88E613",
+  "clase": "suelto",
+  "en": "TOSTARENA",
+  "es": ""
+ },
+ {
+  "id": "0x88E61D",
+  "clase": "suelto",
+  "en": "SPACE",
+  "es": ""
+ },
+ {
+  "id": "0x88E623",
+  "clase": "suelto",
+  "en": "BOWSER’S CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88E633",
+  "clase": "suelto",
+  "en": "NEW DONK CITY HALL",
+  "es": ""
+ },
+ {
+  "id": "0x88E646",
+  "clase": "suelto",
+  "en": "E. GADD’s LAB",
+  "es": ""
+ },
+ {
+  "id": "0x88E654",
+  "clase": "suelto",
+  "en": "BOWSER’S CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88E664",
+  "clase": "suelto",
+  "en": "COMET OBSERVATORY",
+  "es": ""
+ },
+ {
+  "id": "0x88E676",
+  "clase": "suelto",
+  "en": "DIAMOND CITY",
+  "es": ""
+ },
+ {
+  "id": "0x88E683",
+  "clase": "suelto",
+  "en": "SHINY GALAXY VOLCANO",
+  "es": ""
+ },
+ {
+  "id": "0x88E698",
+  "clase": "suelto",
+  "en": "MUSHROOM KINGDOM",
+  "es": ""
+ },
+ {
+  "id": "0x88E6A9",
+  "clase": "suelto",
+  "en": "MUSHROOM HILL",
+  "es": ""
+ },
+ {
+  "id": "0x88E6B7",
+  "clase": "suelto",
+  "en": "TOAD TOWN MART",
+  "es": ""
+ },
+ {
+  "id": "0x88E6C6",
+  "clase": "suelto",
+  "en": "E. GADD’s LAB",
+  "es": ""
+ },
+ {
+  "id": "0x88E6D4",
+  "clase": "suelto",
+  "en": "E. GADD’s LAB",
+  "es": ""
+ },
+ {
+  "id": "0x88E6E2",
+  "clase": "suelto",
+  "en": "SHINY GALAXY",
+  "es": ""
+ },
+ {
+  "id": "0x88E7A2",
+  "clase": "suelto",
+  "en": "A Letter From the PRINCESS",
+  "es": ""
+ },
+ {
+  "id": "0x88E7BD",
+  "clase": "suelto",
+  "en": "The PRINCESS’s letter said to meet\\nthe PROFESSOR on 1-1 so you can\\nlearn about her party!",
+  "es": ""
+ },
+ {
+  "id": "0x88E817",
+  "clase": "suelto",
+  "en": "MARIO’s PAD",
+  "es": ""
+ },
+ {
+  "id": "0x88E823",
+  "clase": "suelto",
+  "en": "Your First Partner",
+  "es": ""
+ },
+ {
+  "id": "0x88E836",
+  "clase": "suelto",
+  "en": "PROFESSOR E.GADD taught you and\\nLUIGI about the C.A.P. CHALLENGE!\\nNext up, PEACH’s CASTLE!",
+  "es": ""
+ },
+ {
+  "id": "0x88E891",
+  "clase": "suelto",
+  "en": "WORLD 1-1",
+  "es": ""
+ },
+ {
+  "id": "0x88E89B",
+  "clase": "suelto",
+  "en": "POWER STAR Challenge!",
+  "es": ""
+ },
+ {
+  "id": "0x88E8B1",
+  "clase": "suelto",
+  "en": "The PRINCESS has tasked you with defeating\\ntwo of her Guards before you can challenge\\nher for her POWER STAR! Good luck!",
+  "es": ""
+ },
+ {
+  "id": "0x88E92A",
+  "clase": "suelto",
+  "en": "PEACH’s CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88E939",
+  "clase": "suelto",
+  "en": "Royal Guard",
+  "es": ""
+ },
+ {
+  "id": "0x88E945",
+  "clase": "suelto",
+  "en": "You managed to defeat the PRINCESS’s Guards.\\nSeems like TOADSWORTH is waiting to give you\\none more challenge though!",
+  "es": ""
+ },
+ {
+  "id": "0x88E9BA",
+  "clase": "suelto",
+  "en": "PEACH’s CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88E9C9",
+  "clase": "suelto",
+  "en": "Master Toadsworth",
+  "es": ""
+ },
+ {
+  "id": "0x88E9DB",
+  "clase": "suelto",
+  "en": "Toadsworth implemented some tricky tactics,\\nbut they were no match for you. The\\nPRINCESS is waiting!",
+  "es": ""
+ },
+ {
+  "id": "0x88EA40",
+  "clase": "suelto",
+  "en": "PEACH’s CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88EA4F",
+  "clase": "suelto",
+  "en": "First POWER STAR",
+  "es": ""
+ },
+ {
+  "id": "0x88EA60",
+  "clase": "suelto",
+  "en": "After defeating BOWSER, PRINCESS PEACH was\\nall that was left before getting the\\nfirst POWER STAR! Better go to WORLD 2!",
+  "es": ""
+ },
+ {
+  "id": "0x88EAD8",
+  "clase": "suelto",
+  "en": "PEACH’s CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88EAE7",
+  "clase": "suelto",
+  "en": "Beginner 3v3",
+  "es": ""
+ },
+ {
+  "id": "0x88EAF4",
+  "clase": "suelto",
+  "en": "Beginner VGC",
+  "es": ""
+ },
+ {
+  "id": "0x88EB01",
+  "clase": "suelto",
+  "en": "Intermediate 6v6",
+  "es": ""
+ },
+ {
+  "id": "0x88EB12",
+  "clase": "suelto",
+  "en": "WILD BATTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88EB1E",
+  "clase": "suelto",
+  "en": "Difficult 3v3",
+  "es": ""
+ },
+ {
+  "id": "0x88EB2C",
+  "clase": "suelto",
+  "en": "Difficult VGC",
+  "es": ""
+ },
+ {
+  "id": "0x88EB3A",
+  "clase": "suelto",
+  "en": "Difficult 6v6",
+  "es": ""
+ },
+ {
+  "id": "0x88EBD5",
+  "clase": "suelto",
+  "en": "JIMMY T.",
+  "es": ""
+ },
+ {
+  "id": "0x88EBDE",
+  "clase": "suelto",
+  "en": "PENNY",
+  "es": ""
+ },
+ {
+  "id": "0x88EBE4",
+  "clase": "suelto",
+  "en": "ASHLEY",
+  "es": ""
+ },
+ {
+  "id": "0x88EBEB",
+  "clase": "suelto",
+  "en": "WARIO",
+  "es": ""
+ },
+ {
+  "id": "0x88EBF1",
+  "clase": "suelto",
+  "en": "First Lesson",
+  "es": ""
+ },
+ {
+  "id": "0x88EBFE",
+  "clase": "suelto",
+  "en": "TOADSWORTH asked you to assist him\\nwith a lesson at DIAMOND ACADEMY,\\nwhich was on hidden abilities.",
+  "es": ""
+ },
+ {
+  "id": "0x88EC62",
+  "clase": "suelto",
+  "en": "DIAMOND ACADEMY",
+  "es": ""
+ },
+ {
+  "id": "0x88EC72",
+  "clase": "suelto",
+  "en": "Second Lesson",
+  "es": ""
+ },
+ {
+  "id": "0x88EC80",
+  "clase": "suelto",
+  "en": "TOADSWORTH asked you to assist him\\nwith a lesson at DIAMOND ACADEMY,\\nwhich was on WILD BATTLES.",
+  "es": ""
+ },
+ {
+  "id": "0x88ECE0",
+  "clase": "suelto",
+  "en": "DIAMOND ACADEMY",
+  "es": ""
+ },
+ {
+  "id": "0x88ECF0",
+  "clase": "suelto",
+  "en": "Third Lesson",
+  "es": ""
+ },
+ {
+  "id": "0x88ECFD",
+  "clase": "suelto",
+  "en": "TOADSWORTH asked you to assist him\\nwith a lesson at DIAMOND ACADEMY,\\nwhich was the toughest one yet.",
+  "es": ""
+ },
+ {
+  "id": "0x88ED62",
+  "clase": "suelto",
+  "en": "DIAMOND ACADEMY",
+  "es": ""
+ },
+ {
+  "id": "0x88EDD2",
+  "clase": "suelto",
+  "en": "Green Toad",
+  "es": ""
+ },
+ {
+  "id": "0x88EDDD",
+  "clase": "suelto",
+  "en": "You rescued a green toad from\\nthe quicksand.",
+  "es": ""
+ },
+ {
+  "id": "0x88EE0A",
+  "clase": "suelto",
+  "en": "TOSTARENA SAND PIT",
+  "es": ""
+ },
+ {
+  "id": "0x88EE1D",
+  "clase": "suelto",
+  "en": "Blue Toad",
+  "es": ""
+ },
+ {
+  "id": "0x88EE27",
+  "clase": "suelto",
+  "en": "You rescued a blue toad out in 5-2.",
+  "es": ""
+ },
+ {
+  "id": "0x88EE4B",
+  "clase": "suelto",
+  "en": "WORLD 6-2",
+  "es": ""
+ },
+ {
+  "id": "0x88EE55",
+  "clase": "suelto",
+  "en": "Yellow Toad",
+  "es": ""
+ },
+ {
+  "id": "0x88EE61",
+  "clase": "suelto",
+  "en": "You rescued a yellow toad from\\nthe chilly TOSTARENA TOWER.",
+  "es": ""
+ },
+ {
+  "id": "0x88EE9C",
+  "clase": "suelto",
+  "en": "TOSTARENA TOWER",
+  "es": ""
+ },
+ {
+  "id": "0x88EEAC",
+  "clase": "suelto",
+  "en": "Silver Star 1",
+  "es": ""
+ },
+ {
+  "id": "0x88EEBA",
+  "clase": "suelto",
+  "en": "Green Luma.",
+  "es": ""
+ },
+ {
+  "id": "0x88EEC6",
+  "clase": "suelto",
+  "en": "GALAXY 7-1",
+  "es": ""
+ },
+ {
+  "id": "0x88EED1",
+  "clase": "suelto",
+  "en": "Silver Star 2",
+  "es": ""
+ },
+ {
+  "id": "0x88EEDF",
+  "clase": "suelto",
+  "en": "Green Luma.",
+  "es": ""
+ },
+ {
+  "id": "0x88EEEB",
+  "clase": "suelto",
+  "en": "GALAXY 7-1",
+  "es": ""
+ },
+ {
+  "id": "0x88EEF6",
+  "clase": "suelto",
+  "en": "Silver Star 3",
+  "es": ""
+ },
+ {
+  "id": "0x88EF04",
+  "clase": "suelto",
+  "en": "Green Luma.",
+  "es": ""
+ },
+ {
+  "id": "0x88EF10",
+  "clase": "suelto",
+  "en": "GALAXY 7-2",
+  "es": ""
+ },
+ {
+  "id": "0x88EF1B",
+  "clase": "suelto",
+  "en": "Silver Star 4",
+  "es": ""
+ },
+ {
+  "id": "0x88EF29",
+  "clase": "suelto",
+  "en": "Green Luma.",
+  "es": ""
+ },
+ {
+  "id": "0x88EF35",
+  "clase": "suelto",
+  "en": "GALAXY 7-2",
+  "es": ""
+ },
+ {
+  "id": "0x88EF40",
+  "clase": "suelto",
+  "en": "Silver Star 5",
+  "es": ""
+ },
+ {
+  "id": "0x88EF4E",
+  "clase": "suelto",
+  "en": "Green Luma.",
+  "es": ""
+ },
+ {
+  "id": "0x88EF5A",
+  "clase": "suelto",
+  "en": "GALAXY 7-2",
+  "es": ""
+ },
+ {
+  "id": "0x88EF65",
+  "clase": "suelto",
+  "en": "Hooktail",
+  "es": ""
+ },
+ {
+  "id": "0x88EF6E",
+  "clase": "suelto",
+  "en": "In the depths of GLITTERING CAVE, you\\nfound and caught HOOKTAIL!",
+  "es": ""
+ },
+ {
+  "id": "0x88EFAF",
+  "clase": "suelto",
+  "en": "GLITTERING CAVE",
+  "es": ""
+ },
+ {
+  "id": "0x88EFBF",
+  "clase": "suelto",
+  "en": "Gloomtail",
+  "es": ""
+ },
+ {
+  "id": "0x88EFC9",
+  "clase": "suelto",
+  "en": "In TOAD TOWN’s secret SEWER SYSTEM,\\nyou found GLOOMTAIL!",
+  "es": ""
+ },
+ {
+  "id": "0x88F002",
+  "clase": "suelto",
+  "en": "TOAD TOWN",
+  "es": ""
+ },
+ {
+  "id": "0x88F00C",
+  "clase": "suelto",
+  "en": "Bonetail",
+  "es": ""
+ },
+ {
+  "id": "0x88F015",
+  "clase": "suelto",
+  "en": "At the deepest level of the PIT,\\nyou found BONETAIL!",
+  "es": ""
+ },
+ {
+  "id": "0x88F04A",
+  "clase": "suelto",
+  "en": "THE PIT",
+  "es": ""
+ },
+ {
+  "id": "0x88F052",
+  "clase": "suelto",
+  "en": "BULLET KEY",
+  "es": ""
+ },
+ {
+  "id": "0x88F05D",
+  "clase": "suelto",
+  "en": "CORPORAL PARAPLONK was guarding the\\nBULLET KEY. Isn’t there a door with this\\nkeyhole somewhere in 1F?",
+  "es": ""
+ },
+ {
+  "id": "0x88F0C3",
+  "clase": "suelto",
+  "en": "BOWSER’S CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88F0D3",
+  "clase": "suelto",
+  "en": "BUBBLE KEY",
+  "es": ""
+ },
+ {
+  "id": "0x88F0DE",
+  "clase": "suelto",
+  "en": "PRIVATE GOOMP was guarding the\\nBUBBLE KEY. Isn’t there a door with this\\nkeyhole somewhere in 2F?",
+  "es": ""
+ },
+ {
+  "id": "0x88F13F",
+  "clase": "suelto",
+  "en": "BOWSER’S CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88F14F",
+  "clase": "suelto",
+  "en": "BOWSER KEY",
+  "es": ""
+ },
+ {
+  "id": "0x88F15A",
+  "clase": "suelto",
+  "en": "SERGEANT GUY was guarding the\\nBOWSER KEY. This is it! Take the key\\nback to the start and defeat BOWSER!",
+  "es": ""
+ },
+ {
+  "id": "0x88F1C2",
+  "clase": "suelto",
+  "en": "BOWSER’S CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88F1D2",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD’s Battle",
+  "es": ""
+ },
+ {
+  "id": "0x88F1E8",
+  "clase": "suelto",
+  "en": "PRINCESS PEACH is busy as an ELITE\\nFOUR member at MUSHROOM HILL, so\\nCAPTAIN TOAD fought you instead!",
+  "es": ""
+ },
+ {
+  "id": "0x88F24D",
+  "clase": "suelto",
+  "en": "PEACH’S CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88F25C",
+  "clase": "suelto",
+  "en": "DAISY Rematch",
+  "es": ""
+ },
+ {
+  "id": "0x88F26A",
+  "clase": "suelto",
+  "en": "PRINCESS DAISY wanted a rematch!\\nHer team was much stronger than before,\\nbut you still won!",
+  "es": ""
+ },
+ {
+  "id": "0x88F2C6",
+  "clase": "suelto",
+  "en": "DAISY’S CRUISER",
+  "es": ""
+ },
+ {
+  "id": "0x88F2D6",
+  "clase": "suelto",
+  "en": "WARIO Rematch",
+  "es": ""
+ },
+ {
+  "id": "0x88F2E4",
+  "clase": "suelto",
+  "en": "WARIO wanted a rematch!\\nHis team was much stronger than before,\\nbut you still won!",
+  "es": ""
+ },
+ {
+  "id": "0x88F337",
+  "clase": "suelto",
+  "en": "DIAMOND CITY",
+  "es": ""
+ },
+ {
+  "id": "0x88F344",
+  "clase": "suelto",
+  "en": "WALUIGI Rematch",
+  "es": ""
+ },
+ {
+  "id": "0x88F354",
+  "clase": "suelto",
+  "en": "WALUIGI wanted a rematch!\\nHis team was much stronger than before,\\nbut you still won!",
+  "es": ""
+ },
+ {
+  "id": "0x88F3A9",
+  "clase": "suelto",
+  "en": "MAIN STREET",
+  "es": ""
+ },
+ {
+  "id": "0x88F3B5",
+  "clase": "suelto",
+  "en": "DONKEY KONG Rematch",
+  "es": ""
+ },
+ {
+  "id": "0x88F3C9",
+  "clase": "suelto",
+  "en": "DONKEY KONG wanted a rematch!\\nHis team was much stronger than before,\\nbut you still won!",
+  "es": ""
+ },
+ {
+  "id": "0x88F422",
+  "clase": "suelto",
+  "en": "JUNGLE CITY",
+  "es": ""
+ },
+ {
+  "id": "0x88F42E",
+  "clase": "suelto",
+  "en": "PAULINE Rematch",
+  "es": ""
+ },
+ {
+  "id": "0x88F43E",
+  "clase": "suelto",
+  "en": "PAULINE wanted a rematch!\\nHer team was much stronger than before,\\nbut you still won!",
+  "es": ""
+ },
+ {
+  "id": "0x88F493",
+  "clase": "suelto",
+  "en": "NEW DONK CITY",
+  "es": ""
+ },
+ {
+  "id": "0x88F4A1",
+  "clase": "suelto",
+  "en": "ROSALINA Rematch",
+  "es": ""
+ },
+ {
+  "id": "0x88F4B2",
+  "clase": "suelto",
+  "en": "PRINCESS ROSALINA wanted a rematch!\\nHer team was much stronger than before,\\nbut you still won!",
+  "es": ""
+ },
+ {
+  "id": "0x88F511",
+  "clase": "suelto",
+  "en": "COMET OBSERVATORY",
+  "es": ""
+ },
+ {
+  "id": "0x88F523",
+  "clase": "suelto",
+  "en": "BOWSER JUNIOR’s Battle",
+  "es": ""
+ },
+ {
+  "id": "0x88F53A",
+  "clase": "suelto",
+  "en": "Turns out BOWSER is still upset about\\nlosing to you, so his son JUNIOR\\nfought you instead!",
+  "es": ""
+ },
+ {
+  "id": "0x88F595",
+  "clase": "suelto",
+  "en": "BOWSER’S CASTLE",
+  "es": ""
+ },
+ {
+  "id": "0x88F5A5",
+  "clase": "suelto",
+  "en": "Step 1: Recruitment",
+  "es": ""
+ },
+ {
+  "id": "0x88F5B9",
+  "clase": "suelto",
+  "en": "FELONIUS only needs 1 MINION\\nto put his evil plan in motion.\\nWhat will become of them now?",
+  "es": ""
+ },
+ {
+  "id": "0x88F614",
+  "clase": "suelto",
+  "en": "DIAMOND CITY",
+  "es": ""
+ },
+ {
+  "id": "0x88F621",
+  "clase": "suelto",
+  "en": "Step 2: Materials",
+  "es": ""
+ },
+ {
+  "id": "0x88F633",
+  "clase": "suelto",
+  "en": "FELONIUS is back and needs your help!\\nHe needs you to find 3 special\\nitems from the NEW DONK SEWERS!",
+  "es": ""
+ },
+ {
+  "id": "0x88F698",
+  "clase": "suelto",
+  "en": "NEW DONK CITY",
+  "es": ""
+ },
+ {
+  "id": "0x88F6A6",
+  "clase": "suelto",
+  "en": "A Long Thingy-Thing",
+  "es": ""
+ },
+ {
+  "id": "0x88F6BA",
+  "clase": "suelto",
+  "en": "This is sure to be what FELONIUS\\nneeds, right?\\nWhat exactly is he planning?",
+  "es": ""
+ },
+ {
+  "id": "0x88F706",
+  "clase": "suelto",
+  "en": "NEW DONK SEWERS",
+  "es": ""
+ },
+ {
+  "id": "0x88F716",
+  "clase": "suelto",
+  "en": "A Short Gizmo-Gadget",
+  "es": ""
+ },
+ {
+  "id": "0x88F72B",
+  "clase": "suelto",
+  "en": "This is sure to be what FELONIUS\\nneeds, right?\\nWhat exactly is he planning?",
+  "es": ""
+ },
+ {
+  "id": "0x88F777",
+  "clase": "suelto",
+  "en": "NEW DONK SEWERS",
+  "es": ""
+ },
+ {
+  "id": "0x88F787",
+  "clase": "suelto",
+  "en": "A Secret Ingredient",
+  "es": ""
+ },
+ {
+  "id": "0x88F79B",
+  "clase": "suelto",
+  "en": "This is sure to be what FELONIUS\\nneeds, right?\\nWhat exactly is he planning?",
+  "es": ""
+ },
+ {
+  "id": "0x88F7E7",
+  "clase": "suelto",
+  "en": "NEW DONK SEWERS",
+  "es": ""
+ },
+ {
+  "id": "0x88F803",
+  "clase": "suelto",
+  "en": "FELONIUS has run off with his MINIONS\\nonce again. Now with all 3 parts,\\nwill he be found in space?",
+  "es": ""
+ },
+ {
+  "id": "0x88F86A",
+  "clase": "suelto",
+  "en": "TOADETTE’s first challenge was a tough\\n3v3 singles battle. What could she\\npossibly have for her next challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x88F8DA",
+  "clase": "suelto",
+  "en": "TOADETTE’s second challenge was a\\n4v4 doubles battle. I wonder what VGC\\nstands for?",
+  "es": ""
+ },
+ {
+  "id": "0x88F92E",
+  "clase": "suelto",
+  "en": "TOADETTE’s third challenge was a tough\\n6v6 singles battle. What could be\\nharder than fighting a full team?",
+  "es": ""
+ },
+ {
+  "id": "0x88F999",
+  "clase": "suelto",
+  "en": "TOADETTE’s fourth challenge was about\\nWILD BATTLES. I thought it was\\nsupposed to be called VGC?",
+  "es": ""
+ },
+ {
+  "id": "0x88F9F9",
+  "clase": "suelto",
+  "en": "TOADETTE’s fifth challenge was her\\nOVER USED team? Though she only fought\\nwith 3 CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x88FA54",
+  "clase": "suelto",
+  "en": "TOADETTE’s sixth challenge was a\\nvery difficult VGC battle. What\\nhappened to WILD BATTLES?",
+  "es": ""
+ },
+ {
+  "id": "0x88FAAF",
+  "clase": "suelto",
+  "en": "TOADETTE’s final challenge was an\\nall-out 6v6 battle! She was no match\\nfor you, though!",
+  "es": ""
+ },
+ {
+  "id": "0x88FC65",
+  "clase": "suelto",
+  "en": "After defeating JIMMY T. both on and\\noff the dance floor, he told you the\\nfirst word of the passcode: WARIO",
+  "es": ""
+ },
+ {
+  "id": "0x88FCD1",
+  "clase": "suelto",
+  "en": "PENNY has turned DIAMOND CITY ACADEMY\\ninto a center for unique battles!\\nShe also gave you this word: GONNA",
+  "es": ""
+ },
+ {
+  "id": "0x88FD3C",
+  "clase": "suelto",
+  "en": "ASHLEY wasn’t too keen on being\\ninvolved in your affairs. After a quick\\nbattle, she gave you this word: WIN",
+  "es": ""
+ },
+ {
+  "id": "0x88FDA8",
+  "clase": "suelto",
+  "en": "You defeated WARIO! Time to\\nmove onto the next world.",
+  "es": ""
+ },
+ {
+  "id": "0x88FDDE",
+  "clase": "suelto",
+  "en": "CLUB SUGAR",
+  "es": ""
+ },
+ {
+  "id": "0x88FDE9",
+  "clase": "suelto",
+  "en": "DIAMOND ACADEMY",
+  "es": ""
+ },
+ {
+  "id": "0x88FDF9",
+  "clase": "suelto",
+  "en": "ASHLEY’S HOUSE",
+  "es": ""
+ },
+ {
+  "id": "0x88FE08",
+  "clase": "suelto",
+  "en": "WARIO WARE",
+  "es": ""
+ },
+ {
+  "id": "0x88FE13",
+  "clase": "tabla",
+  "en": "RELEARN",
+  "es": ""
+ },
+ {
+  "id": "0x88FE1B",
+  "clase": "tabla",
+  "en": "NICKNAME",
+  "es": ""
+ },
+ {
+  "id": "0x88FE24",
+  "clase": "suelto",
+  "en": "This TM contains\\n{STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x88FE39",
+  "clase": "tabla",
+  "en": "Red Pill",
+  "es": ""
+ },
+ {
+  "id": "0x88FE42",
+  "clase": "tabla",
+  "en": "Yellow Pill",
+  "es": ""
+ },
+ {
+  "id": "0x88FE4E",
+  "clase": "tabla",
+  "en": "Blue Pill",
+  "es": ""
+ },
+ {
+  "id": "0x88FE76",
+  "clase": "tabla",
+  "en": "Who am I",
+  "es": ""
+ },
+ {
+  "id": "0x88FE7F",
+  "clase": "tabla",
+  "en": "Development",
+  "es": ""
+ },
+ {
+  "id": "0x88FE8B",
+  "clase": "tabla",
+  "en": "Fun Fact",
+  "es": ""
+ },
+ {
+  "id": "0x88FE94",
+  "clase": "tabla",
+  "en": "Rematch",
+  "es": ""
+ },
+ {
+  "id": "0x88FE9C",
+  "clase": "tabla",
+  "en": "Diploma",
+  "es": ""
+ },
+ {
+  "id": "0x88FEA4",
+  "clase": "tabla",
+  "en": "1 Space Vertical",
+  "es": ""
+ },
+ {
+  "id": "0x88FEB5",
+  "clase": "tabla",
+  "en": "1 Space Diagonal",
+  "es": ""
+ },
+ {
+  "id": "0x88FEDC",
+  "clase": "suelto",
+  "en": "Would you like to view your last\\nrecorded battle?",
+  "es": ""
+ },
+ {
+  "id": "0x88FF80",
+  "clase": "suelto",
+  "en": "Program Leader\\n\\nPlanning Leaders\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x88FFF8",
+  "clase": "suelto",
+  "en": "Programmers\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x89002C",
+  "clase": "suelto",
+  "en": "System Programmers\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890070",
+  "clase": "suelto",
+  "en": "Sprite Artists\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x8900B8",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890158",
+  "clase": "suelto",
+  "en": "Midi Sources taken from vgmusic.com.\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890224",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x8902C4",
+  "clase": "suelto",
+  "en": "Script Designers\\n\\n\\nMap Designers\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x89035C",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x8903F8",
+  "clase": "suelto",
+  "en": "CAPTURE Designers\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890438",
+  "clase": "suelto",
+  "en": "CAPTURE Designers\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x8904A4",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890508",
+  "clase": "suelto",
+  "en": "Supporting Programmers\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x89057C",
+  "clase": "suelto",
+  "en": "Playtesters\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x8905BC",
+  "clase": "suelto",
+  "en": "Playtesters\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x8905FC",
+  "clase": "suelto",
+  "en": "Playtesters\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890638",
+  "clase": "suelto",
+  "en": "Playtesters\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890688",
+  "clase": "suelto",
+  "en": "Playtesters\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x8906D0",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890730",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x8908E0",
+  "clase": "suelto",
+  "en": "Programmers\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890994",
+  "clase": "suelto",
+  "en": "Special Thanks - Sprite Art References\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x8909DC",
+  "clase": "suelto",
+  "en": "Braille Code Check\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890AB8",
+  "clase": "suelto",
+  "en": "Special Thanks\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890B24",
+  "clase": "suelto",
+  "en": "Special Thanks\\n\\n\\n\\n\\n\\n",
+  "es": ""
+ },
+ {
+  "id": "0x890C11",
+  "clase": "suelto",
+  "en": "SUPER MARIOMON",
+  "es": ""
+ }
+]

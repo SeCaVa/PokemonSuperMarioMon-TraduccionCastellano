@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x31C141",
+  "clase": "dialogo",
+  "en": "I have lost…",
+  "es": ""
+ },
+ {
+  "id": "0x31C14E",
+  "clase": "dialogo",
+  "en": "MT. PYRE…\\nThere is a mysterious power\\lat work there…",
+  "es": ""
+ },
+ {
+  "id": "0x31C183",
+  "clase": "dialogo",
+  "en": "KATE: Together, we’re fearless!\\nWe’ll demonstrate how tough we are!",
+  "es": ""
+ },
+ {
+  "id": "0x31C1C7",
+  "clase": "dialogo",
+  "en": "KATE: I blew it in front of my junior\\nstudent partner…",
+  "es": ""
+ },
+ {
+  "id": "0x31C1FE",
+  "clase": "dialogo",
+  "en": "KATE: When someone’s relying on me,\\nI get this urge to look cool in front\\lof them…",
+  "es": ""
+ },
+ {
+  "id": "0x31C251",
+  "clase": "dialogo",
+  "en": "KATE: If you’ve only got one POKéMON,\\nwe can’t battle with you.\\pThat would be bullying.",
+  "es": ""
+ },
+ {
+  "id": "0x31C2A9",
+  "clase": "dialogo",
+  "en": "JOY: Together, we’re fearless!\\nWe’ll demonstrate how tough we are!",
+  "es": ""
+ },
+ {
+  "id": "0x31C2EC",
+  "clase": "dialogo",
+  "en": "JOY: Please forgive me, KATE!",
+  "es": ""
+ },
+ {
+  "id": "0x31C356",
+  "clase": "dialogo",
+  "en": "JOY: You need at least two POKéMON\\nif you’re going to challenge us!",
+  "es": ""
+ },
+ {
+  "id": "0x31C39A",
+  "clase": "dialogo",
+  "en": "Stop! Have a good look at my precious\\nPOKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x31C3C9",
+  "clase": "dialogo",
+  "en": "Oh, how dare you!\\nDon’t take it so seriously!",
+  "es": ""
+ },
+ {
+  "id": "0x31C3F7",
+  "clase": "dialogo",
+  "en": "Maybe I’ll go catch more POKéMON at\\nthe SAFARI.",
+  "es": ""
+ },
+ {
+  "id": "0x31C427",
+  "clase": "dialogo",
+  "en": "I took it easy on you this time!\\nIt won’t be that way the next time!",
+  "es": ""
+ },
+ {
+  "id": "0x31C46C",
+  "clase": "dialogo",
+  "en": "My precious POKéMON grew!\\nHave a good look!",
+  "es": ""
+ },
+ {
+  "id": "0x31C498",
+  "clase": "dialogo",
+  "en": "Oh, how dare you!\\nYou still won’t take it easy!",
+  "es": ""
+ },
+ {
+  "id": "0x31C4C8",
+  "clase": "dialogo",
+  "en": "Maybe I’ll go catch more POKéMON at\\nthe SAFARI.",
+  "es": ""
+ },
+ {
+  "id": "0x31C4F8",
+  "clase": "dialogo",
+  "en": "I have this routine.\\nDefeat five TRAINERS a day.\\lGuess what? You’re number five!",
+  "es": ""
+ },
+ {
+  "id": "0x31C549",
+  "clase": "dialogo",
+  "en": "No!\\nYou’re horrid!",
+  "es": ""
+ },
+ {
+  "id": "0x31C55C",
+  "clase": "dialogo",
+  "en": "I didn’t expect to lose this easily…\\nI’ll win next time!",
+  "es": ""
+ },
+ {
+  "id": "0x31C595",
+  "clase": "dialogo",
+  "en": "That was total humiliation!\\nI won’t forget you…\\lHand over your POKéNAV!",
+  "es": ""
+ },
+ {
+  "id": "0x31C5DD",
+  "clase": "dialogo",
+  "en": "I have this new routine.\\nDefeat ten TRAINERS a day.\\lGuess what? You’re number ten!",
+  "es": ""
+ },
+ {
+  "id": "0x31C630",
+  "clase": "dialogo",
+  "en": "Wait! That’s nasty!\\nI demand a rematch!",
+  "es": ""
+ },
+ {
+  "id": "0x31C658",
+  "clase": "dialogo",
+  "en": "An opponent I just can’t beat…\\nSnivel…\\lI can’t believe this is happening…",
+  "es": ""
+ },
+ {
+  "id": "0x31C6A2",
+  "clase": "dialogo",
+  "en": "Can’t you see that I have all this\\nstuff with me?\\pDespite that, you still insist that\\nwe battle?",
+  "es": ""
+ },
+ {
+  "id": "0x31C703",
+  "clase": "dialogo",
+  "en": "Of course I lost!\\nI’m holding stuff in both hands!",
+  "es": ""
+ },
+ {
+  "id": "0x31C736",
+  "clase": "dialogo",
+  "en": "I bought too much stuff at\\nthe LILYCOVE DEPT. STORE.\\pIt’s up the road from here.\\nI wish I had a BAG like yours.",
+  "es": ""
+ },
+ {
+  "id": "0x31C7A6",
+  "clase": "dialogo",
+  "en": "There’s nothing I love more than\\nchecking out other people’s POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x31C7EC",
+  "clase": "dialogo",
+  "en": "Super awesome!",
+  "es": ""
+ },
+ {
+  "id": "0x31C7FB",
+  "clase": "dialogo",
+  "en": "They’re great, your POKéMON!\\nHow do you raise them?",
+  "es": ""
+ },
+ {
+  "id": "0x31C82F",
+  "clase": "dialogo",
+  "en": "I want everybody to see the POKéMON\\nI’ve raised!",
+  "es": ""
+ },
+ {
+  "id": "0x31C860",
+  "clase": "dialogo",
+  "en": "Wow!\\nSpectacular!",
+  "es": ""
+ },
+ {
+  "id": "0x31C872",
+  "clase": "dialogo",
+  "en": "I raise every POKéMON with the same\\nlove and care--I don’t pick favorites.",
+  "es": ""
+ },
+ {
+  "id": "0x31C8BD",
+  "clase": "dialogo",
+  "en": "My POKéMON have never tasted defeat!\\nOn their next win, I’m entering them\\lin CONTESTS.",
+  "es": ""
+ },
+ {
+  "id": "0x31C914",
+  "clase": "dialogo",
+  "en": "Oh, now what happened here?",
+  "es": ""
+ },
+ {
+  "id": "0x31C930",
+  "clase": "dialogo",
+  "en": "I may have to train my gang some more\\nbefore entering any CONTEST.",
+  "es": ""
+ },
+ {
+  "id": "0x31C973",
+  "clase": "dialogo",
+  "en": "Want to determine how strong you are?\\nI’ll be the test!",
+  "es": ""
+ },
+ {
+  "id": "0x31C9AB",
+  "clase": "dialogo",
+  "en": "You passed with flying colors!",
+  "es": ""
+ },
+ {
+  "id": "0x31C9CA",
+  "clase": "dialogo",
+  "en": "To best even me…\\nYour strength is marvelous!",
+  "es": ""
+ },
+ {
+  "id": "0x31C9F7",
+  "clase": "dialogo",
+  "en": "You seem to have a big collection\\nof GYM BADGES.\\pLet me see if you’re actually worthy of\\nthose BADGES!",
+  "es": ""
+ },
+ {
+  "id": "0x31CA5E",
+  "clase": "dialogo",
+  "en": "Oh, you’re worthy, all right!",
+  "es": ""
+ },
+ {
+  "id": "0x31CA7C",
+  "clase": "dialogo",
+  "en": "You did your BADGES proud in that\\nmatch!",
+  "es": ""
+ },
+ {
+  "id": "0x31CAA5",
+  "clase": "dialogo",
+  "en": "They say that good times are filled\\nwith good aromas.",
+  "es": ""
+ },
+ {
+  "id": "0x31CADB",
+  "clase": "dialogo",
+  "en": "Oh…\\nI smell the bitter scent of misery…",
+  "es": ""
+ },
+ {
+  "id": "0x31CB03",
+  "clase": "dialogo",
+  "en": "The BERRY MASTER’s garden is filled\\nwith uplifting fragrances.",
+  "es": ""
+ },
+ {
+  "id": "0x31CB42",
+  "clase": "dialogo",
+  "en": "Being a psychic is about willpower.\\pI’ve willed myself not to lose to\\nanyone. That makes me strong!",
+  "es": ""
+ },
+ {
+  "id": "0x31CBA6",
+  "clase": "dialogo",
+  "en": "I feel sad…",
+  "es": ""
+ },
+ {
+  "id": "0x31CBB2",
+  "clase": "dialogo",
+  "en": "Being a psychic is about willpower.\\nI thought I wouldn’t lose to you…",
+  "es": ""
+ },
+ {
+  "id": "0x31CBF8",
+  "clase": "dialogo",
+  "en": "I sense it!\\nYou and I shall battle again!\\lI can’t tell if I’ll win, though…\\pLet’s see your POKéNAV.",
+  "es": ""
+ },
+ {
+  "id": "0x31CC5C",
+  "clase": "dialogo",
+  "en": "I’ve convinced myself that I won’t\\nlose anymore. That makes me strong!",
+  "es": ""
+ },
+ {
+  "id": "0x31CCA3",
+  "clase": "dialogo",
+  "en": "I feel sad…",
+  "es": ""
+ },
+ {
+  "id": "0x31CCAF",
+  "clase": "dialogo",
+  "en": "I should train at MT. PYRE…\\nI’ll never beat you this way…",
+  "es": ""
+ },
+ {
+  "id": "0x31CCE9",
+  "clase": "dialogo",
+  "en": "Don’t be too happy if your POKéMON\\ndevelop psychic powers.\\pYou need to refine those powers to\\nmake them really useful.",
+  "es": ""
+ },
+ {
+  "id": "0x31CD60",
+  "clase": "dialogo",
+  "en": "Overwhelmed!",
+  "es": ""
+ },
+ {
+  "id": "0x31CD6D",
+  "clase": "dialogo",
+  "en": "We all have psychic powers.\\nWe’ve just forgotten how to use them.",
+  "es": ""
+ },
+ {
+  "id": "0x31CDAF",
+  "clase": "dialogo",
+  "en": "I would like to face you again.\\nIs that okay with you?",
+  "es": ""
+ },
+ {
+  "id": "0x31CDE6",
+  "clase": "dialogo",
+  "en": "Have you awoken the psychic powers\\nwithin you?",
+  "es": ""
+ },
+ {
+  "id": "0x31CE15",
+  "clase": "dialogo",
+  "en": "Astounding!",
+  "es": ""
+ },
+ {
+  "id": "0x31CE21",
+  "clase": "dialogo",
+  "en": "Your power with POKéMON…\\nThat could be a psychic power, too.",
+  "es": ""
+ },
+ {
+  "id": "0x31CE5E",
+  "clase": "dialogo",
+  "en": "MIU: Hello, TRAINER. I hope your\\nPOKéMON won’t cry when they lose.",
+  "es": ""
+ },
+ {
+  "id": "0x31CEA1",
+  "clase": "dialogo",
+  "en": "MIU: Uh-oh, we lost.",
+  "es": ""
+ },
+ {
+  "id": "0x31CEB6",
+  "clase": "dialogo",
+  "en": "MIU: TRAINER, your POKéMON are\\nstrong because you are friends.",
+  "es": ""
+ },
+ {
+  "id": "0x31CEF5",
+  "clase": "dialogo",
+  "en": "MIU: It’s no fun to battle if you\\ndon’t have two POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x31CF2F",
+  "clase": "dialogo",
+  "en": "YUKI: Okay!\\nWe’re beating the TRAINER’s POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x31CF60",
+  "clase": "dialogo",
+  "en": "YUKI: Uh-oh, we lost.",
+  "es": ""
+ },
+ {
+  "id": "0x31CF76",
+  "clase": "dialogo",
+  "en": "YUKI: Why are you so strong?\\nWe’ve never lost before.",
+  "es": ""
+ },
+ {
+  "id": "0x31CFAC",
+  "clase": "dialogo",
+  "en": "YUKI: It’s no fun to battle if you\\ndon’t have two POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x31CFE7",
+  "clase": "dialogo",
+  "en": "MT. PYRE…\\nWhere the spirits of POKéMON sleep…\\lWill your POKéMON sleep?",
+  "es": ""
+ },
+ {
+  "id": "0x31D02E",
+  "clase": "dialogo",
+  "en": "Overflowing with vitality…",
+  "es": ""
+ },
+ {
+  "id": "0x31D049",
+  "clase": "dialogo",
+  "en": "MT. PYRE…\\nWhere the spirits of POKéMON sleep…\\pIt must overflow with a power that\\nsoothes spirits…",
+  "es": ""
+ },
+ {
+  "id": "0x31D0AB",
+  "clase": "dialogo",
+  "en": "I’ll turn your lights out while\\nI rip through this tune!",
+  "es": ""
+ },
+ {
+  "id": "0x31D0E4",
+  "clase": "dialogo",
+  "en": "Hey, hold it!\\nI was still playing the intro!",
+  "es": ""
+ },
+ {
+  "id": "0x31D111",
+  "clase": "dialogo",
+  "en": "You’re rock steady.\\nI’d like to write a tune about you.",
+  "es": ""
+ },
+ {
+  "id": "0x31D149",
+  "clase": "dialogo",
+  "en": "The next time, lend your ears to\\nthe full tune, will you?",
+  "es": ""
+ },
+ {
+  "id": "0x31D183",
+  "clase": "dialogo",
+  "en": "Today’s the day I’m going to do it!\\nI’ll turn out your lights before\\lI finish singing my song!",
+  "es": ""
+ },
+ {
+  "id": "0x31D1E2",
+  "clase": "dialogo",
+  "en": "Hey, hold it!\\nI haven’t even hit the chorus!",
+  "es": ""
+ },
+ {
+  "id": "0x31D20F",
+  "clase": "dialogo",
+  "en": "I thought you’d be so enthralled\\nby my tune, you’d lose.",
+  "es": ""
+ },
+ {
+  "id": "0x31D248",
+  "clase": "dialogo",
+  "en": "This is my awesome BUG POKéMON!\\nMy big brother got it for me.",
+  "es": ""
+ },
+ {
+  "id": "0x31D286",
+  "clase": "dialogo",
+  "en": "Waaaah!\\nYou meanie!",
+  "es": ""
+ },
+ {
+  "id": "0x31D29A",
+  "clase": "dialogo",
+  "en": "Don’t tell my brother I lost.\\nYou have to keep it a secret!",
+  "es": ""
+ },
+ {
+  "id": "0x31D2D6",
+  "clase": "dialogo",
+  "en": "My confidence will get a boost by\\nbeating someone obviously strong!",
+  "es": ""
+ },
+ {
+  "id": "0x31D31A",
+  "clase": "dialogo",
+  "en": "There goes my confidence…",
+  "es": ""
+ },
+ {
+  "id": "0x31D334",
+  "clase": "dialogo",
+  "en": "They say that you can’t judge a person\\nby their appearance.\\pBut often, their looks don’t lie…",
+  "es": ""
+ },
+ {
+  "id": "0x31D392",
+  "clase": "dialogo",
+  "en": "Hello, child!\\nCan you spare some time?",
+  "es": ""
+ },
+ {
+  "id": "0x31D3B9",
+  "clase": "dialogo",
+  "en": "Ah, a mighty capable child!\\nLet me contribute to your allowance.",
+  "es": ""
+ },
+ {
+  "id": "0x31D3FA",
+  "clase": "dialogo",
+  "en": "Contribute to your allowance?\\nWasn’t the prize money enough?",
+  "es": ""
+ },
+ {
+  "id": "0x31D437",
+  "clase": "dialogo",
+  "en": "I have to tell you, BIRD POKéMON\\nare my obsession!\\pBirds are cool!\\nThey’re the best!",
+  "es": ""
+ },
+ {
+  "id": "0x31D48C",
+  "clase": "dialogo",
+  "en": "Even in defeat, BIRD POKéMON are cool!",
+  "es": ""
+ },
+ {
+  "id": "0x31D4B3",
+  "clase": "dialogo",
+  "en": "I gather BIRD POKéMON feathers that\\nscatter during battles.\\pI’m going to make a hat with\\nBIRD POKéMON feathers.",
+  "es": ""
+ },
+ {
+  "id": "0x31D523",
+  "clase": "dialogo",
+  "en": "When there are no TRAINERS around,\\nI let my POKéMON battle each other.\\lI watch them.",
+  "es": ""
+ },
+ {
+  "id": "0x31D578",
+  "clase": "dialogo",
+  "en": "I kind of like your POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x31D595",
+  "clase": "dialogo",
+  "en": "Hehe, I’m swiping your battling ideas!\\nI think they’ll make me better.",
+  "es": ""
+ },
+ {
+  "id": "0x31D5DC",
+  "clase": "dialogo",
+  "en": "I lay in ambush, and a TRAINER has\\nlanded in my trap!",
+  "es": ""
+ },
+ {
+  "id": "0x31D612",
+  "clase": "dialogo",
+  "en": "If you don’t lose, how am I supposed\\nto have fun playing ninja?",
+  "es": ""
+ },
+ {
+  "id": "0x31D652",
+  "clase": "dialogo",
+  "en": "I’m going to ambush a weaker-looking\\nTRAINER next time.",
+  "es": ""
+ },
+ {
+  "id": "0x31D68A",
+  "clase": "dialogo",
+  "en": "I just bought this parasol.\\nMy cuteness should be up by a third!",
+  "es": ""
+ },
+ {
+  "id": "0x31D6CB",
+  "clase": "dialogo",
+  "en": "You’re better than me by about\\nfive times!",
+  "es": ""
+ },
+ {
+  "id": "0x31D6F6",
+  "clase": "dialogo",
+  "en": "Using accessories effectively is\\nthe secret behind fashion appeal.",
+  "es": ""
+ },
+ {
+  "id": "0x31D739",
+  "clase": "dialogo",
+  "en": "Hey, are you lost at sea?\\pIf you can beat my POKéMON,\\nI can serve as your pilot.",
+  "es": ""
+ },
+ {
+  "id": "0x31D78A",
+  "clase": "dialogo",
+  "en": "I lost my bearings in battle!",
+  "es": ""
+ },
+ {
+  "id": "0x31D7A8",
+  "clase": "dialogo",
+  "en": "Many people lose their bearings at sea.\\pIf you’re that sort, you should refer\\nto the POKéNAV’s MAP.",
+  "es": ""
+ },
+ {
+  "id": "0x31D80C",
+  "clase": "dialogo",
+  "en": "Hm! You’re riding a POKéMON instead\\nof swimming yourself…\\pI am envious!",
+  "es": ""
+ },
+ {
+  "id": "0x31D854",
+  "clase": "dialogo",
+  "en": "Oh!\\nI can’t…",
+  "es": ""
+ },
+ {
+  "id": "0x31D861",
+  "clase": "dialogo",
+  "en": "I’m getting chilled…\\nI’ve been in the water too long…\\pI wish I could ride a POKéMON like you…",
+  "es": ""
+ },
+ {
+  "id": "0x31D8BF",
+  "clase": "dialogo",
+  "en": "If you just float in the sea like\\nthis, POKéMON come around to play.",
+  "es": ""
+ },
+ {
+  "id": "0x31D904",
+  "clase": "dialogo",
+  "en": "Oh, darn.\\nI’ve gone and lost.",
+  "es": ""
+ },
+ {
+  "id": "0x31D922",
+  "clase": "dialogo",
+  "en": "While swimming, I noticed that some\\nPOKéMON attack, and some just watch.\\pI guess POKéMON have personalities\\nof their own.",
+  "es": ""
+ },
+ {
+  "id": "0x31D99C",
+  "clase": "dialogo",
+  "en": "It’s only on a whim, but maybe I’ll get\\nyou to register me in your POKéNAV.",
+  "es": ""
+ },
+ {
+  "id": "0x31D9E8",
+  "clase": "dialogo",
+  "en": "If you just float in the sea like this,\\nTRAINERS challenge you!",
+  "es": ""
+ },
+ {
+  "id": "0x31DA28",
+  "clase": "dialogo",
+  "en": "That’s strange…\\nI lost again…",
+  "es": ""
+ },
+ {
+  "id": "0x31DA46",
+  "clase": "dialogo",
+  "en": "This has nothing to do with anything,\\nbut maybe I’ll visit the TRICK HOUSE.",
+  "es": ""
+ },
+ {
+  "id": "0x31DA92",
+  "clase": "dialogo",
+  "en": "I’m growing bored of swimming…\\nHow about a battle?",
+  "es": ""
+ },
+ {
+  "id": "0x31DAC5",
+  "clase": "dialogo",
+  "en": "I had no idea that you were\\nthis strong!",
+  "es": ""
+ },
+ {
+  "id": "0x31DAEE",
+  "clase": "dialogo",
+  "en": "All the effort you put in must have\\nmade you this strong.",
+  "es": ""
+ },
+ {
+  "id": "0x31DB28",
+  "clase": "dialogo",
+  "en": "Fufufufu… I dive deep underwater\\nto go deep under cover.\\lPlumbing the depths is where I excel!",
+  "es": ""
+ },
+ {
+  "id": "0x31DB87",
+  "clase": "dialogo",
+  "en": "Glub, glub, glub…\\nI’m sinking…",
+  "es": ""
+ },
+ {
+  "id": "0x31DBA6",
+  "clase": "dialogo",
+  "en": "I have it on good authority that\\nthere’s a DIVE spot around here.\\pIt gives me the urge to go deep\\nagain…",
+  "es": ""
+ },
+ {
+  "id": "0x31DC0F",
+  "clase": "dialogo",
+  "en": "LILA: Sigh…\\pHere I am in the sea, but who’s with me?\\nMy little brother!\\pLet’s battle so I won’t have to dwell\\non that!",
+  "es": ""
+ },
+ {
+  "id": "0x31DC86",
+  "clase": "dialogo",
+  "en": "LILA: ROY! It’s your fault we lost!\\nYou’re in for it later!",
+  "es": ""
+ },
+ {
+  "id": "0x31DCC2",
+  "clase": "dialogo",
+  "en": "LILA: Sigh…\\pIf only it wasn’t my little brother\\nnext to me, but a nice boyfriend…",
+  "es": ""
+ },
+ {
+  "id": "0x31DD14",
+  "clase": "dialogo",
+  "en": "LILA: You’re planning to battle us?\\nNot unless you have two POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x31DD59",
+  "clase": "dialogo",
+  "en": "ROY: My big sister is tough at POKéMON!\\pDon’t cry when you lose!",
+  "es": ""
+ },
+ {
+  "id": "0x31DD9A",
+  "clase": "dialogo",
+  "en": "ROY: Uh-oh…\\nMy big sister will chew me out…",
+  "es": ""
+ },
+ {
+  "id": "0x31DDC6",
+  "clase": "dialogo",
+  "en": "ROY: My big sister is really scary\\nwhen she gets angry.\\pThat’s why she doesn’t have a\\nboyfriend.",
+  "es": ""
+ },
+ {
+  "id": "0x31DE27",
+  "clase": "dialogo",
+  "en": "ROY: Will you battle with us again?\\nBut take it easy next time, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x31DE6D",
+  "clase": "dialogo",
+  "en": "ROY: Did you want to battle us?\\nBring two POKéMON, then.",
+  "es": ""
+ },
+ {
+  "id": "0x31DEA6",
+  "clase": "dialogo",
+  "en": "LILA: Sigh…\\pHere I am in the sea, but who’s with me?\\nMy little brother!\\pOh, hi, it’s been a while. Let’s battle\\nso I won’t have to dwell on things!",
+  "es": ""
+ },
+ {
+  "id": "0x31DF3A",
+  "clase": "dialogo",
+  "en": "LILA: ROY!\\nIt’s your fault we lost again!\\pWe’re having a training session later!",
+  "es": ""
+ },
+ {
+  "id": "0x31DF8B",
+  "clase": "dialogo",
+  "en": "LILA: Sigh…\\pIf I had a nice boyfriend, we’d beat\\nanyone with lovely combinations…",
+  "es": ""
+ },
+ {
+  "id": "0x31DFDD",
+  "clase": "dialogo",
+  "en": "LILA: You’re planning to battle us?\\nNot unless you have two POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x31E022",
+  "clase": "dialogo",
+  "en": "ROY: If we lose, I’ll catch heck.\\nI’m going to go totally all out!",
+  "es": ""
+ },
+ {
+  "id": "0x31E065",
+  "clase": "dialogo",
+  "en": "ROY: Uh-oh…\\nMy big sister will chew me out again.",
+  "es": ""
+ },
+ {
+  "id": "0x31E097",
+  "clase": "dialogo",
+  "en": "ROY: My big sister is really scary\\nwhen she gets angry.\\pShe’s going to make me train really\\nhard with POKéMON later…",
+  "es": ""
+ },
+ {
+  "id": "0x31E10C",
+  "clase": "dialogo",
+  "en": "ROY: Did you want to battle us?\\nBring two POKéMON, then.",
+  "es": ""
+ },
+ {
+  "id": "0x31E145",
+  "clase": "dialogo",
+  "en": "Here I am swimming by my lonesome\\non this wide, beautiful sea.\\pThere’s no other word for it.\\nThis is pathetic!",
+  "es": ""
+ },
+ {
+  "id": "0x31E1B4",
+  "clase": "dialogo",
+  "en": "I’m feeling blue.\\nBlue as the sky…",
+  "es": ""
+ },
+ {
+  "id": "0x31E1D7",
+  "clase": "dialogo",
+  "en": "I should chat up lady SWIMMERS\\nand invite them on a long swim.",
+  "es": ""
+ },
+ {
+  "id": "0x31E216",
+  "clase": "dialogo",
+  "en": "I’m not going to lose to some\\nsurfer TRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x31E244",
+  "clase": "dialogo",
+  "en": "I’ve only got sweat in my eyes!\\nI am not crying!",
+  "es": ""
+ },
+ {
+  "id": "0x31E275",
+  "clase": "dialogo",
+  "en": "You can find pretty colored shards\\nof things around here.",
+  "es": ""
+ },
+ {
+  "id": "0x31E2AF",
+  "clase": "dialogo",
+  "en": "I heard you approaching, so I hung\\naround for you!",
+  "es": ""
+ },
+ {
+  "id": "0x31E2E2",
+  "clase": "dialogo",
+  "en": "I surrender!",
+  "es": ""
+ },
+ {
+  "id": "0x31E2EF",
+  "clase": "dialogo",
+  "en": "Sound travels faster in water than\\nit does through air.",
+  "es": ""
+ },
+ {
+  "id": "0x31E327",
+  "clase": "dialogo",
+  "en": "Hey, there!\\nCheck out my sweet POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x31E34F",
+  "clase": "dialogo",
+  "en": "I floundered…",
+  "es": ""
+ },
+ {
+  "id": "0x31E35D",
+  "clase": "dialogo",
+  "en": "I was blown away by HORSEA’s charm,\\nso I started swimming, too.",
+  "es": ""
+ },
+ {
+  "id": "0x31E39D",
+  "clase": "dialogo",
+  "en": "I’m tired of swimming.\\nAre you up for a battle with me?",
+  "es": ""
+ },
+ {
+  "id": "0x31E3D5",
+  "clase": "dialogo",
+  "en": "You’re too much!",
+  "es": ""
+ },
+ {
+  "id": "0x31E3E6",
+  "clase": "dialogo",
+  "en": "Whew…\\nWhich way is it to MOSSDEEP CITY?",
+  "es": ""
+ },
+ {
+  "id": "0x31E40E",
+  "clase": "dialogo",
+  "en": "How would you like to take on the\\nWATER-type POKéMON I raised?",
+  "es": ""
+ },
+ {
+  "id": "0x31E44D",
+  "clase": "dialogo",
+  "en": "Lost it…",
+  "es": ""
+ },
+ {
+  "id": "0x31E456",
+  "clase": "dialogo",
+  "en": "Your power… You’re the real deal.\\nI’m amazed!",
+  "es": ""
+ },
+ {
+  "id": "0x31E484",
+  "clase": "dialogo",
+  "en": "Ahoy! I’m a buff, tough SAILOR!\\nI’ve braved the world’s seas!",
+  "es": ""
+ },
+ {
+  "id": "0x31E4C2",
+  "clase": "dialogo",
+  "en": "Gwrroooar!\\nI couldn’t win!",
+  "es": ""
+ },
+ {
+  "id": "0x31E4DD",
+  "clase": "dialogo",
+  "en": "The tide ebbs and flows inside the\\nSHOAL CAVE.\\pBy the way, it’s about six hours from\\nhigh tide to low tide. Did you know?",
+  "es": ""
+ },
+ {
+  "id": "0x31E557",
+  "clase": "dialogo",
+  "en": "Register me in your POKéNAV,\\nand I’ll tell you something good.",
+  "es": ""
+ },
+ {
+  "id": "0x31E596",
+  "clase": "dialogo",
+  "en": "It’s high time I get my payback\\nfrom you! Come on, we’re battling!",
+  "es": ""
+ },
+ {
+  "id": "0x31E5D9",
+  "clase": "dialogo",
+  "en": "I couldn’t win!\\nI flat out couldn’t win!",
+  "es": ""
+ },
+ {
+  "id": "0x31E602",
+  "clase": "dialogo",
+  "en": "The SHOAL CAVE…\\pThere are places you can and can’t\\nget to depending on the rise and fall\\lof the tide.\\pBy the way, it’s about six hours from\\nhigh tide to low tide. Don’t forget!",
+  "es": ""
+ },
+ {
+  "id": "0x31E6B3",
+  "clase": "dialogo",
+  "en": "KIM: A funny old man lives in the\\nSHOAL CAVE. Someone told me.\\lAre you going to see him, too?",
+  "es": ""
+ },
+ {
+  "id": "0x31E711",
+  "clase": "dialogo",
+  "en": "KIM: I thought we would win.",
+  "es": ""
+ },
+ {
+  "id": "0x31E72E",
+  "clase": "dialogo",
+  "en": "KIM: A funny old man lives in the\\nSHOAL CAVE, doesn’t he?\\pLet’s go see him, IRIS!",
+  "es": ""
+ },
+ {
+  "id": "0x31E780",
+  "clase": "dialogo",
+  "en": "KIM: No, no, no! You need two POKéMON,\\nor it’s just no good!",
+  "es": ""
+ },
+ {
+  "id": "0x31E7BD",
+  "clase": "dialogo",
+  "en": "IRIS: KIM, can you tell me what we’re\\nlooking for out here?",
+  "es": ""
+ },
+ {
+  "id": "0x31E7F9",
+  "clase": "dialogo",
+  "en": "IRIS: Oh, we came sort of close.",
+  "es": ""
+ },
+ {
+  "id": "0x31E81A",
+  "clase": "dialogo",
+  "en": "IRIS: KIM, are we really going into\\nthe SHOAL CAVE?\\lWe’ll get all wet.",
+  "es": ""
+ },
+ {
+  "id": "0x31E861",
+  "clase": "dialogo",
+  "en": "IRIS: Oh, we could never, ever do\\nanything like a 2-on-1 battle.",
+  "es": ""
+ },
+ {
+  "id": "0x31E8A2",
+  "clase": "dialogo",
+  "en": "Why would a BIRDKEEPER like me\\ncome out to the sea?",
+  "es": ""
+ },
+ {
+  "id": "0x31E8D6",
+  "clase": "dialogo",
+  "en": "Okay.\\nI’ll tell you why I’m here.",
+  "es": ""
+ },
+ {
+  "id": "0x31E8F8",
+  "clase": "dialogo",
+  "en": "I put a message in a bottle and put\\nit out to sea.\\pI’m sure that a girl SWIMMER will\\nfind it!",
+  "es": ""
+ },
+ {
+  "id": "0x31E956",
+  "clase": "dialogo",
+  "en": "Hey! Was it you throwing garbage\\ninto the sea?",
+  "es": ""
+ },
+ {
+  "id": "0x31E985",
+  "clase": "dialogo",
+  "en": "Oh, you weren’t throwing trash into\\nthe sea.",
+  "es": ""
+ },
+ {
+  "id": "0x31E9B2",
+  "clase": "dialogo",
+  "en": "I found an unsightly bottle bobbing\\nin the waves earlier.\\pIt angers me that someone would\\npollute the sea!",
+  "es": ""
+ },
+ {
+  "id": "0x31EA1D",
+  "clase": "dialogo",
+  "en": "Swimming is a full-body workout!\\nYou will get fit!",
+  "es": ""
+ },
+ {
+  "id": "0x31EA50",
+  "clase": "dialogo",
+  "en": "I admit it!\\nYou win!",
+  "es": ""
+ },
+ {
+  "id": "0x31EA65",
+  "clase": "dialogo",
+  "en": "Thanks to my daily swimming routine…\\nLook! Feast your eyes on this physique!",
+  "es": ""
+ },
+ {
+  "id": "0x31EAB2",
+  "clase": "dialogo",
+  "en": "This towering white mountain of rock\\nis SOOTOPOLIS CITY.",
+  "es": ""
+ },
+ {
+  "id": "0x31EAEB",
+  "clase": "dialogo",
+  "en": "I was done in?",
+  "es": ""
+ },
+ {
+  "id": "0x31EAFA",
+  "clase": "dialogo",
+  "en": "I can’t find the entrance to\\nSOOTOPOLIS. Where could it be?",
+  "es": ""
+ },
+ {
+  "id": "0x31EB36",
+  "clase": "dialogo",
+  "en": "Ufufufufu!\\nI’m a mermaid!",
+  "es": ""
+ },
+ {
+  "id": "0x31EB50",
+  "clase": "dialogo",
+  "en": "My fantasy burst as if it were a bubble!\\nBlub, blub, blub…",
+  "es": ""
+ },
+ {
+  "id": "0x31EB8B",
+  "clase": "dialogo",
+  "en": "You thrashed me… I want to\\ndisappear in a wave of despair…",
+  "es": ""
+ },
+ {
+  "id": "0x31EBC6",
+  "clase": "dialogo",
+  "en": "Hello, kiddo!\\nWant a battle with me?",
+  "es": ""
+ },
+ {
+  "id": "0x31EBEB",
+  "clase": "dialogo",
+  "en": "Oh, noooooh!",
+  "es": ""
+ },
+ {
+  "id": "0x31EBF8",
+  "clase": "dialogo",
+  "en": "I love frolicking with POKéMON in\\nthe sea like this!",
+  "es": ""
+ },
+ {
+  "id": "0x31EC2D",
+  "clase": "dialogo",
+  "en": "Check out this sculpted body!\\nI’m more cut than a BLACK BELT!",
+  "es": ""
+ },
+ {
+  "id": "0x31EC6B",
+  "clase": "dialogo",
+  "en": "Whoops! Too strong!\\nNot bad! Not bad at all!",
+  "es": ""
+ },
+ {
+  "id": "0x31EC98",
+  "clase": "dialogo",
+  "en": "Losing to you stimulated my senses!\\nI’ll train myself and POKéMON harder!",
+  "es": ""
+ },
+ {
+  "id": "0x31ECE2",
+  "clase": "dialogo",
+  "en": "Yep, you’re not bad at all!\\nI’d like to get to know you more!",
+  "es": ""
+ },
+ {
+  "id": "0x31ED20",
+  "clase": "dialogo",
+  "en": "Check out this beautiful body!\\nI’m more shapely than a SWIMMER!",
+  "es": ""
+ },
+ {
+  "id": "0x31ED60",
+  "clase": "dialogo",
+  "en": "Whoops! Really too strong!\\nNot bad! Not bad at all!",
+  "es": ""
+ },
+ {
+  "id": "0x31ED94",
+  "clase": "dialogo",
+  "en": "I’m going to train even harder!\\nYou’re a great motivator!\\lYou have to come back again!",
+  "es": ""
+ },
+ {
+  "id": "0x31EDEB",
+  "clase": "dialogo",
+  "en": "I couldn’t even swim last year,\\nbut now I’m a decent SWIMMER.\\pI think I’m capable of anything now.",
+  "es": ""
+ },
+ {
+  "id": "0x31EE4E",
+  "clase": "dialogo",
+  "en": "Sheesh, getting greedy didn’t do\\na thing for me.",
+  "es": ""
+ },
+ {
+  "id": "0x31EE7F",
+  "clase": "dialogo",
+  "en": "If you practice at something,\\nyou will get better at it.\\pYou’re young--don’t be afraid to\\ntry all sorts of things!",
+  "es": ""
+ },
+ {
+  "id": "0x31EEF2",
+  "clase": "dialogo",
+  "en": "If seawater gets up your nose,\\ndoesn’t it feel terrible?",
+  "es": ""
+ },
+ {
+  "id": "0x31EF2B",
+  "clase": "dialogo",
+  "en": "Ack! Why, you…\\nGlub!",
+  "es": ""
+ },
+ {
+  "id": "0x31EF40",
+  "clase": "dialogo",
+  "en": "Ooh, I choked on some water!\\nIt’s bitter! It’s salty!!",
+  "es": ""
+ },
+ {
+  "id": "0x31EF77",
+  "clase": "dialogo",
+  "en": "I’m throwing my whole heart\\ninto this!",
+  "es": ""
+ },
+ {
+  "id": "0x31EF9E",
+  "clase": "dialogo",
+  "en": "You had more heart!",
+  "es": ""
+ },
+ {
+  "id": "0x31EFB2",
+  "clase": "dialogo",
+  "en": "I need to cool down now…\\nI think I’ll go for a dive.",
+  "es": ""
+ },
+ {
+  "id": "0x31EFE7",
+  "clase": "dialogo",
+  "en": "I can see it in your face.\\nYou want to challenge me.",
+  "es": ""
+ },
+ {
+  "id": "0x31F01C",
+  "clase": "dialogo",
+  "en": "Awawawawawa…",
+  "es": ""
+ },
+ {
+  "id": "0x31F029",
+  "clase": "dialogo",
+  "en": "A well-played match leaves me feeling\\nrefreshed and serene.",
+  "es": ""
+ },
+ {
+  "id": "0x31F065",
+  "clase": "dialogo",
+  "en": "Do you have a rival whom you just\\nhate to lose against?",
+  "es": ""
+ },
+ {
+  "id": "0x31F09D",
+  "clase": "dialogo",
+  "en": "Arrrgh!\\nI hate losing!",
+  "es": ""
+ },
+ {
+  "id": "0x31F0B4",
+  "clase": "dialogo",
+  "en": "If you have a rival, don’t you get the\\nfeeling that you have to keep getting\\lbetter?",
+  "es": ""
+ },
+ {
+  "id": "0x31F109",
+  "clase": "dialogo",
+  "en": "Through fishing, I have attained a\\nstate of becalmed serenity…\\pPlease, allow me to demonstrate…",
+  "es": ""
+ },
+ {
+  "id": "0x31F169",
+  "clase": "dialogo",
+  "en": "Though I have lost, my heart remains\\ncalm…",
+  "es": ""
+ },
+ {
+  "id": "0x31F194",
+  "clase": "dialogo",
+  "en": "It matters not that I catch nothing.\\nThe line remains in the water…",
+  "es": ""
+ },
+ {
+  "id": "0x31F1D8",
+  "clase": "dialogo",
+  "en": "Whoops! Don’t tell me I snagged\\na SURFING POKéMON?",
+  "es": ""
+ },
+ {
+  "id": "0x31F20B",
+  "clase": "dialogo",
+  "en": "I can’t keep up!",
+  "es": ""
+ },
+ {
+  "id": "0x31F21C",
+  "clase": "dialogo",
+  "en": "It’d be a handful if I hooked\\nyour tough POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x31F24E",
+  "clase": "dialogo",
+  "en": "Well, hey! This is a match between\\na POKéMON fan and a fishing buff!",
+  "es": ""
+ },
+ {
+  "id": "0x31F293",
+  "clase": "dialogo",
+  "en": "No! My line’s all tangled!\\nThe party’s over!",
+  "es": ""
+ },
+ {
+  "id": "0x31F2C0",
+  "clase": "dialogo",
+  "en": "My fishing line’s doing a dance!\\nThe tangle tango! Hahaha, snarl!",
+  "es": ""
+ },
+ {
+  "id": "0x31F302",
+  "clase": "dialogo",
+  "en": "BIRD POKéMON have excellent vision.\\nThey spot prey from great heights.",
+  "es": ""
+ },
+ {
+  "id": "0x31F349",
+  "clase": "dialogo",
+  "en": "Whew… I give up.",
+  "es": ""
+ },
+ {
+  "id": "0x31F35A",
+  "clase": "dialogo",
+  "en": "There’re lots of diving spots in\\nthe sea around here.\\pYou can spot them easily from the sky\\nbecause of their darker color.",
+  "es": ""
+ },
+ {
+  "id": "0x31F3D5",
+  "clase": "dialogo",
+  "en": "Run in your bare feet.\\nThat will toughen up your soles!",
+  "es": ""
+ },
+ {
+  "id": "0x31F40D",
+  "clase": "dialogo",
+  "en": "Yowch!\\nI got a pebble under a toenail!",
+  "es": ""
+ },
+ {
+  "id": "0x31F434",
+  "clase": "dialogo",
+  "en": "Going barefoot feels great.\\nBut your RUNNING SHOES are cool, too.",
+  "es": ""
+ },
+ {
+  "id": "0x31F476",
+  "clase": "dialogo",
+  "en": "This is what I do to people who beat me!\\nI hope we can do this again.",
+  "es": ""
+ },
+ {
+  "id": "0x31F4BC",
+  "clase": "dialogo",
+  "en": "I still run in my bare feet daily.\\nMy soles are tough!",
+  "es": ""
+ },
+ {
+  "id": "0x31F4F3",
+  "clase": "dialogo",
+  "en": "Yowch!\\nPebbles dug into my arches!",
+  "es": ""
+ },
+ {
+  "id": "0x31F516",
+  "clase": "dialogo",
+  "en": "Want to go barefoot for a while?\\nSo I can try your RUNNING SHOES?",
+  "es": ""
+ },
+ {
+  "id": "0x31F558",
+  "clase": "dialogo",
+  "en": "We should have a slow and methodical\\nmatch.",
+  "es": ""
+ },
+ {
+  "id": "0x31F584",
+  "clase": "dialogo",
+  "en": "You didn’t give me the chance to\\ndo any strategizing.",
+  "es": ""
+ },
+ {
+  "id": "0x31F5BA",
+  "clase": "dialogo",
+  "en": "When I’m surrounded by the blue sea\\nand sky, it feels as if time slows down.",
+  "es": ""
+ },
+ {
+  "id": "0x31F607",
+  "clase": "dialogo",
+  "en": "EVER GRANDE CITY is still a long ways\\naway…",
+  "es": ""
+ },
+ {
+  "id": "0x31F633",
+  "clase": "dialogo",
+  "en": "My first victory seems to be far\\naway, too…",
+  "es": ""
+ },
+ {
+  "id": "0x31F65F",
+  "clase": "dialogo",
+  "en": "My whole life has been about losing,\\nbut I will never give up!",
+  "es": ""
+ },
+ {
+  "id": "0x31F69E",
+  "clase": "dialogo",
+  "en": "I know I’m not good now, but I think\\nI can win eventually.\\pPlease register me in your POKéNAV.",
+  "es": ""
+ },
+ {
+  "id": "0x31F6FD",
+  "clase": "dialogo",
+  "en": "I’m still feeling good. I’ll keep on\\nswimming to EVER GRANDE CITY.",
+  "es": ""
+ },
+ {
+  "id": "0x31F740",
+  "clase": "dialogo",
+  "en": "I’ve yet to taste my first victory…",
+  "es": ""
+ },
+ {
+  "id": "0x31F764",
+  "clase": "dialogo",
+  "en": "I’ll eventually reach EVER GRANDE CITY\\nwhere I can eventually win…",
+  "es": ""
+ },
+ {
+  "id": "0x31F7A7",
+  "clase": "dialogo",
+  "en": "You have to swim, cycle, and then run\\na marathon in a triathlon.\\pIt’s a grueling race that consists\\nof three events.",
+  "es": ""
+ },
+ {
+  "id": "0x31F81C",
+  "clase": "dialogo",
+  "en": "A POKéMON battle is grueling, too…",
+  "es": ""
+ },
+ {
+  "id": "0x31F83F",
+  "clase": "dialogo",
+  "en": "I have to ride a BIKE next, but…\\nI’m about to throw in the towel…",
+  "es": ""
+ },
+ {
+  "id": "0x31F881",
+  "clase": "dialogo",
+  "en": "Well, I may as well make the best\\nof this. I’d like a rematch sometime.",
+  "es": ""
+ },
+ {
+  "id": "0x31F8C9",
+  "clase": "dialogo",
+  "en": "A triathlon is long. But I guess the\\nroad to become the POKéMON CHAMPION\\lis also a long and grueling one.",
+  "es": ""
+ },
+ {
+  "id": "0x31F933",
+  "clase": "dialogo",
+  "en": "A POKéMON battle really is harsh\\nand unforgiving…",
+  "es": ""
+ },
+ {
+  "id": "0x31F965",
+  "clase": "dialogo",
+  "en": "You should give serious thought to\\nchallenges on VICTORY ROAD.",
+  "es": ""
+ },
+ {
+  "id": "0x31F9A4",
+  "clase": "dialogo",
+  "en": "We’ve been working so hard to mount\\na POKéMON LEAGUE challenge…\\pWe can’t afford to lose now!",
+  "es": ""
+ },
+ {
+  "id": "0x31FA01",
+  "clase": "dialogo",
+  "en": "Oh!\\nHow could this happen?!",
+  "es": ""
+ },
+ {
+  "id": "0x31FA1D",
+  "clase": "dialogo",
+  "en": "After all I’ve done to get here,\\nI won’t give up after one setback.",
+  "es": ""
+ },
+ {
+  "id": "0x31FA61",
+  "clase": "dialogo",
+  "en": "There is no stronger TRAINER than I!",
+  "es": ""
+ },
+ {
+  "id": "0x31FA86",
+  "clase": "dialogo",
+  "en": "This can’t be!",
+  "es": ""
+ },
+ {
+  "id": "0x31FA95",
+  "clase": "dialogo",
+  "en": "There probably is no stronger TRAINER\\nthan you!",
+  "es": ""
+ },
+ {
+  "id": "0x31FAC5",
+  "clase": "dialogo",
+  "en": "I want to visit EVER GRANDE, so I\\ncaught myself a POKéMON that knows\\lthe move WATERFALL to crest the falls.",
+  "es": ""
+ },
+ {
+  "id": "0x31FB31",
+  "clase": "dialogo",
+  "en": "I’m crestfallen!",
+  "es": ""
+ },
+ {
+  "id": "0x31FB42",
+  "clase": "dialogo",
+  "en": "Awww, phooey!\\pMy POKéMON knows WATERFALL, but\\nI don’t have the SOOTOPOLIS GYM BADGE!",
+  "es": ""
+ },
+ {
+  "id": "0x31FB97",
+  "clase": "dialogo",
+  "en": "You’re looking awfully tough.\\nI wonder if I can win?",
+  "es": ""
+ },
+ {
+  "id": "0x31FBCC",
+  "clase": "dialogo",
+  "en": "Ouch!\\nI guess it was impossible to win.",
+  "es": ""
+ },
+ {
+  "id": "0x31FBF4",
+  "clase": "dialogo",
+  "en": "There are tough TRAINERS galore\\naround EVER GRANDE.\\pDo you think I may be out\\nof my league?",
+  "es": ""
+ },
+ {
+  "id": "0x31FC50",
+  "clase": "dialogo",
+  "en": "The sunlight seems to be more harsh\\nin this area.",
+  "es": ""
+ },
+ {
+  "id": "0x31FC82",
+  "clase": "dialogo",
+  "en": "I couldn’t see very well because of\\nthe sun’s glare.",
+  "es": ""
+ },
+ {
+  "id": "0x31FCB7",
+  "clase": "dialogo",
+  "en": "I should go back soon.\\nI need to reapply my sunscreen.",
+  "es": ""
+ },
+ {
+  "id": "0x31FCEE",
+  "clase": "dialogo",
+  "en": "This is my first triathlon.\\nI’m all tense and nervous!",
+  "es": ""
+ },
+ {
+  "id": "0x31FD25",
+  "clase": "dialogo",
+  "en": "Wroooaaar!\\nI failed to win!",
+  "es": ""
+ },
+ {
+  "id": "0x31FD41",
+  "clase": "dialogo",
+  "en": "If I’m all tensed up, I won’t be able to\\ngive it my all.",
+  "es": ""
+ },
+ {
+  "id": "0x31FD7A",
+  "clase": "dialogo",
+  "en": "I’m in the middle of a triathlon,\\nbut, sure, why don’t we battle?",
+  "es": ""
+ },
+ {
+  "id": "0x31FDBC",
+  "clase": "dialogo",
+  "en": "I was sure I’d win!",
+  "es": ""
+ },
+ {
+  "id": "0x31FDD0",
+  "clase": "dialogo",
+  "en": "Do you know what’s the greatest thing\\nabout triathlons?\\pTesting the limits of your own\\nstrength and endurance against\\lMother Nature!",
+  "es": ""
+ },
+ {
+  "id": "0x31FE55",
+  "clase": "dialogo",
+  "en": "Say hey, hey!\\nLet’s get on with it!",
+  "es": ""
+ },
+ {
+  "id": "0x31FE79",
+  "clase": "dialogo",
+  "en": "Beat, I’m beaten.\\nThat’s it, done!",
+  "es": ""
+ },
+ {
+  "id": "0x31FE9C",
+  "clase": "dialogo",
+  "en": "There’s nothing for a loser.\\nTime for me to beat it home.",
+  "es": ""
+ },
+ {
+  "id": "0x31FED6",
+  "clase": "dialogo",
+  "en": "What’s the hurry?\\nLet’s take it slow and easy.",
+  "es": ""
+ },
+ {
+  "id": "0x31FF05",
+  "clase": "dialogo",
+  "en": "Oh, my.\\nI wanted to relax a little more…",
+  "es": ""
+ },
+ {
+  "id": "0x31FF2E",
+  "clase": "dialogo",
+  "en": "Don’t you hate making mistakes when\\nyou’re in a rush?\\pThat’s why I try to take things\\nslowly.",
+  "es": ""
+ },
+ {
+  "id": "0x31FF8C",
+  "clase": "dialogo",
+  "en": "Surfing isn’t as easy as it seems,\\nisn’t that right?",
+  "es": ""
+ },
+ {
+  "id": "0x31FFC1",
+  "clase": "dialogo",
+  "en": "Winning sure isn’t easy.",
+  "es": ""
+ },
+ {
+  "id": "0x31FFDA",
+  "clase": "dialogo",
+  "en": "You have your sights on the POKéMON\\nLEAGUE? Keep at it!",
+  "es": ""
+ },
+ {
+  "id": "0x320012",
+  "clase": "dialogo",
+  "en": "What a surprise! I didn’t expect to\\nsee a TRAINER out in the sea.\\pI think we should battle!",
+  "es": ""
+ },
+ {
+  "id": "0x32006E",
+  "clase": "dialogo",
+  "en": "This kid’s awfully tough…",
+  "es": ""
+ },
+ {
+  "id": "0x320088",
+  "clase": "dialogo",
+  "en": "Your eyes have that look of someone\\nwho’s experienced harsh challenges\\land won. It suits you well!",
+  "es": ""
+ },
+ {
+  "id": "0x3200EB",
+  "clase": "dialogo",
+  "en": "In the deep blue sea,\\nmy shattered blue heart finds\\lcomfort among waves.",
+  "es": ""
+ },
+ {
+  "id": "0x320134",
+  "clase": "dialogo",
+  "en": "Like the vast blue sea,\\nthe world of POKéMON spans\\ldepths beyond belief.",
+  "es": ""
+ },
+ {
+  "id": "0x32017D",
+  "clase": "dialogo",
+  "en": "The world’s children dream\\nof one day becoming\\lthe POKéMON CHAMPION.",
+  "es": ""
+ },
+ {
+  "id": "0x3201C2",
+  "clase": "dialogo",
+  "en": "Floating on the open sea like this…\\nIt’s peaceful.",
+  "es": ""
+ },
+ {
+  "id": "0x3201F5",
+  "clase": "dialogo",
+  "en": "I needed to be a little less peaceful!",
+  "es": ""
+ },
+ {
+  "id": "0x32021C",
+  "clase": "dialogo",
+  "en": "Swimming and battling like this…\\nI’m one happy guy…",
+  "es": ""
+ },
+ {
+  "id": "0x320250",
+  "clase": "dialogo",
+  "en": "The sea is teeming with POKéMON.\\nIt’s not easy swimming, I tell you.",
+  "es": ""
+ },
+ {
+  "id": "0x320295",
+  "clase": "dialogo",
+  "en": "POKéMON raised by TRAINERS are\\nseriously tough…",
+  "es": ""
+ },
+ {
+  "id": "0x3202C5",
+  "clase": "dialogo",
+  "en": "Gasp… Gasp…\\nI’m wiped out…\\pThe going’s easy. It’s the leaving\\nthat’s the hard part.\\pWill I have any energy left to make\\nthe return trip?",
+  "es": ""
+ },
+ {
+  "id": "0x32034E",
+  "clase": "dialogo",
+  "en": "The sea… The sea… The sea…\\nThe sea as far as these eyes can see!\\lI’m sick and tired of the sea!",
+  "es": ""
+ },
+ {
+  "id": "0x3203AE",
+  "clase": "dialogo",
+  "en": "Bleah!",
+  "es": ""
+ },
+ {
+  "id": "0x3203B5",
+  "clase": "dialogo",
+  "en": "Bored I am by the sea, but swim I must.\\pI’m a born swimmer!\\nThat’s what I am.",
+  "es": ""
+ },
+ {
+  "id": "0x320403",
+  "clase": "dialogo",
+  "en": "Hi, sweetie, wait!\\nWe should battle, you and I!",
+  "es": ""
+ },
+ {
+  "id": "0x320433",
+  "clase": "dialogo",
+  "en": "You’re tough in spite of the way\\nyou look!",
+  "es": ""
+ },
+ {
+  "id": "0x32045E",
+  "clase": "dialogo",
+  "en": "Did you see a guy over there who whines\\nthat he’s bored of the sea?\\pThat’s all talk.\\nHe’s hopelessly in love with the sea!",
+  "es": ""
+ },
+ {
+  "id": "0x3204D9",
+  "clase": "dialogo",
+  "en": "Why do men love bathing suits so much?\\pThey all ogle me!",
+  "es": ""
+ },
+ {
+  "id": "0x320512",
+  "clase": "dialogo",
+  "en": "I’m out of my depth!",
+  "es": ""
+ },
+ {
+  "id": "0x320527",
+  "clase": "dialogo",
+  "en": "Maybe it’s not my bathing suit that\\nmakes men look. It must be my beauty!",
+  "es": ""
+ },
+ {
+  "id": "0x320571",
+  "clase": "dialogo",
+  "en": "RELI: We’ll work together as siblings\\nto take you on!",
+  "es": ""
+ },
+ {
+  "id": "0x3205A7",
+  "clase": "dialogo",
+  "en": "RELI: We couldn’t win even though we\\nworked together…",
+  "es": ""
+ },
+ {
+  "id": "0x3205DD",
+  "clase": "dialogo",
+  "en": "RELI: The people of PACIFIDLOG are\\ntogether with the sea and POKéMON from\\lthe time they are born.",
+  "es": ""
+ },
+ {
+  "id": "0x32063F",
+  "clase": "dialogo",
+  "en": "RELI: You don’t have two POKéMON?\\nWe can’t enjoy a battle, then.",
+  "es": ""
+ },
+ {
+  "id": "0x320680",
+  "clase": "dialogo",
+  "en": "IAN: I’m doing my best together with\\nmy sis!",
+  "es": ""
+ },
+ {
+  "id": "0x3206AD",
+  "clase": "dialogo",
+  "en": "IAN: I did my best with my sis,\\nbut we still couldn’t win…",
+  "es": ""
+ },
+ {
+  "id": "0x3206E8",
+  "clase": "dialogo",
+  "en": "IAN: You know how PACIFIDLOG is\\na floating town?\\pSo, wherever there is the sea,\\nthat’s a part of PACIFIDLOG!",
+  "es": ""
+ }
+]

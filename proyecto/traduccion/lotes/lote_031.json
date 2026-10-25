@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x3400FE",
+  "clase": "tabla",
+  "en": "A sure-finalist team.",
+  "es": ""
+ },
+ {
+  "id": "0x340114",
+  "clase": "tabla",
+  "en": "A likely top-three finisher.",
+  "es": ""
+ },
+ {
+  "id": "0x340131",
+  "clase": "tabla",
+  "en": "A candidate to finish first.",
+  "es": ""
+ },
+ {
+  "id": "0x34014E",
+  "clase": "tabla",
+  "en": "A team with top-class potential.",
+  "es": ""
+ },
+ {
+  "id": "0x34016F",
+  "clase": "tabla",
+  "en": "The dark horse team this tournament.",
+  "es": ""
+ },
+ {
+  "id": "0x340194",
+  "clase": "tabla",
+  "en": "A better-than-average team.",
+  "es": ""
+ },
+ {
+  "id": "0x3401B0",
+  "clase": "tabla",
+  "en": "This tournament’s average team.",
+  "es": ""
+ },
+ {
+  "id": "0x3401D0",
+  "clase": "tabla",
+  "en": "A team with average potential.",
+  "es": ""
+ },
+ {
+  "id": "0x3401EF",
+  "clase": "tabla",
+  "en": "A weaker-than-average team.",
+  "es": ""
+ },
+ {
+  "id": "0x34020B",
+  "clase": "tabla",
+  "en": "A team looking for its first win.",
+  "es": ""
+ },
+ {
+  "id": "0x34022D",
+  "clase": "tabla",
+  "en": "One win will make this team proud.",
+  "es": ""
+ },
+ {
+  "id": "0x340250",
+  "clase": "tabla",
+  "en": "Overall, a weak team.",
+  "es": ""
+ },
+ {
+  "id": "0x340266",
+  "clase": "tabla",
+  "en": "A team with very low potential.",
+  "es": ""
+ },
+ {
+  "id": "0x340286",
+  "clase": "tabla",
+  "en": "A team unlikely to win the tournament.",
+  "es": ""
+ },
+ {
+  "id": "0x3402AD",
+  "clase": "tabla",
+  "en": "The team most unlikely to win.",
+  "es": ""
+ },
+ {
+  "id": "0x3402CC",
+  "clase": "tabla",
+  "en": "The perfect, invincible superstar!",
+  "es": ""
+ },
+ {
+  "id": "0x3402EF",
+  "clase": "tabla",
+  "en": "Willing to risk total disaster at times.",
+  "es": ""
+ },
+ {
+  "id": "0x340318",
+  "clase": "tabla",
+  "en": "Skilled at enduring long battles.",
+  "es": ""
+ },
+ {
+  "id": "0x34033A",
+  "clase": "tabla",
+  "en": "Varies tactics to suit the opponent.",
+  "es": ""
+ },
+ {
+  "id": "0x34035F",
+  "clase": "tabla",
+  "en": "Has a tough winning pattern.",
+  "es": ""
+ },
+ {
+  "id": "0x34037C",
+  "clase": "tabla",
+  "en": "Occasionally uses a very rare move.",
+  "es": ""
+ },
+ {
+  "id": "0x3403A0",
+  "clase": "tabla",
+  "en": "Uses startling and disruptive moves.",
+  "es": ""
+ },
+ {
+  "id": "0x3403C5",
+  "clase": "tabla",
+  "en": "Constantly watches HP in battle.",
+  "es": ""
+ },
+ {
+  "id": "0x3403E6",
+  "clase": "tabla",
+  "en": "Good at storing then loosing power.",
+  "es": ""
+ },
+ {
+  "id": "0x34040A",
+  "clase": "tabla",
+  "en": "Skilled at enfeebling foes.",
+  "es": ""
+ },
+ {
+  "id": "0x340426",
+  "clase": "tabla",
+  "en": "Prefers tactics that rely on luck.",
+  "es": ""
+ },
+ {
+  "id": "0x340449",
+  "clase": "tabla",
+  "en": "Attacks with a regal atmosphere.",
+  "es": ""
+ },
+ {
+  "id": "0x34046A",
+  "clase": "tabla",
+  "en": "Attacks with powerful, low-PP moves.",
+  "es": ""
+ },
+ {
+  "id": "0x34048F",
+  "clase": "tabla",
+  "en": "Skilled at enfeebling, then attacking.",
+  "es": ""
+ },
+ {
+  "id": "0x3404B6",
+  "clase": "tabla",
+  "en": "Battles while enduring all attacks.",
+  "es": ""
+ },
+ {
+  "id": "0x3404DA",
+  "clase": "tabla",
+  "en": "Skilled at upsetting foes emotionally.",
+  "es": ""
+ },
+ {
+  "id": "0x340501",
+  "clase": "tabla",
+  "en": "Uses strong and straightforward moves.",
+  "es": ""
+ },
+ {
+  "id": "0x340528",
+  "clase": "tabla",
+  "en": "Aggressively uses strong moves.",
+  "es": ""
+ },
+ {
+  "id": "0x340548",
+  "clase": "tabla",
+  "en": "Battles while cleverly dodging attacks.",
+  "es": ""
+ },
+ {
+  "id": "0x340570",
+  "clase": "tabla",
+  "en": "Skilled at using upsetting attacks.",
+  "es": ""
+ },
+ {
+  "id": "0x340594",
+  "clase": "tabla",
+  "en": "Uses many popular moves.",
+  "es": ""
+ },
+ {
+  "id": "0x3405AD",
+  "clase": "tabla",
+  "en": "Has moves for powerful combinations.",
+  "es": ""
+ },
+ {
+  "id": "0x3405D2",
+  "clase": "tabla",
+  "en": "Uses high-probability attacks.",
+  "es": ""
+ },
+ {
+  "id": "0x3405F1",
+  "clase": "tabla",
+  "en": "Aggressively uses spectacular moves.",
+  "es": ""
+ },
+ {
+  "id": "0x340616",
+  "clase": "tabla",
+  "en": "Emphasizes offense over defense.",
+  "es": ""
+ },
+ {
+  "id": "0x340637",
+  "clase": "tabla",
+  "en": "Emphasizes defense over offense.",
+  "es": ""
+ },
+ {
+  "id": "0x340658",
+  "clase": "tabla",
+  "en": "Attacks quickly with strong moves.",
+  "es": ""
+ },
+ {
+  "id": "0x34067B",
+  "clase": "tabla",
+  "en": "Often uses moves with added effects.",
+  "es": ""
+ },
+ {
+  "id": "0x3406A0",
+  "clase": "tabla",
+  "en": "Uses a well-balanced mix of moves.",
+  "es": ""
+ },
+ {
+  "id": "0x3406C3",
+  "clase": "tabla",
+  "en": "This is sample message 1.",
+  "es": ""
+ },
+ {
+  "id": "0x3406DD",
+  "clase": "tabla",
+  "en": "This is sample message 2.",
+  "es": ""
+ },
+ {
+  "id": "0x3406F7",
+  "clase": "tabla",
+  "en": "This is sample message 3.",
+  "es": ""
+ },
+ {
+  "id": "0x340711",
+  "clase": "tabla",
+  "en": "This is sample message 4.",
+  "es": ""
+ },
+ {
+  "id": "0x34072B",
+  "clase": "tabla",
+  "en": "Emphasizes HP and ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340745",
+  "clase": "tabla",
+  "en": "Emphasizes HP and DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x340760",
+  "clase": "tabla",
+  "en": "Emphasizes HP and SPEED.",
+  "es": ""
+ },
+ {
+  "id": "0x340779",
+  "clase": "tabla",
+  "en": "Emphasizes HP and SP. ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340797",
+  "clase": "tabla",
+  "en": "Emphasizes HP and SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x3407B6",
+  "clase": "tabla",
+  "en": "Emphasizes ATTACK and DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x3407D5",
+  "clase": "tabla",
+  "en": "Emphasizes ATTACK and SPEED.",
+  "es": ""
+ },
+ {
+  "id": "0x3407F2",
+  "clase": "tabla",
+  "en": "Emphasizes ATTACK and SP. ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340814",
+  "clase": "tabla",
+  "en": "Emphasizes ATTACK and SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x340837",
+  "clase": "tabla",
+  "en": "Emphasizes DEFENSE and SPEED.",
+  "es": ""
+ },
+ {
+  "id": "0x340855",
+  "clase": "tabla",
+  "en": "Emphasizes DEFENSE and SP. ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340878",
+  "clase": "tabla",
+  "en": "Emphasizes DEFENSE and SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x34089C",
+  "clase": "tabla",
+  "en": "Emphasizes SPEED and SP. ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x3408BD",
+  "clase": "tabla",
+  "en": "Emphasizes SPEED and SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x3408DF",
+  "clase": "tabla",
+  "en": "Emphasizes SP. ATTACK and SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x340906",
+  "clase": "tabla",
+  "en": "Emphasizes HP.",
+  "es": ""
+ },
+ {
+  "id": "0x340915",
+  "clase": "tabla",
+  "en": "Emphasizes ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340928",
+  "clase": "tabla",
+  "en": "Emphasizes DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x34093C",
+  "clase": "tabla",
+  "en": "Emphasizes SPEED.",
+  "es": ""
+ },
+ {
+  "id": "0x34094E",
+  "clase": "tabla",
+  "en": "Emphasizes SP. ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340965",
+  "clase": "tabla",
+  "en": "Emphasizes SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x34097D",
+  "clase": "tabla",
+  "en": "Neglects HP and ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340995",
+  "clase": "tabla",
+  "en": "Neglects HP and DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x3409AE",
+  "clase": "tabla",
+  "en": "Neglects HP and SPEED.",
+  "es": ""
+ },
+ {
+  "id": "0x3409C5",
+  "clase": "tabla",
+  "en": "Neglects HP and SP. ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x3409E1",
+  "clase": "tabla",
+  "en": "Neglects HP and SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x3409FE",
+  "clase": "tabla",
+  "en": "Neglects ATTACK and DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x340A1B",
+  "clase": "tabla",
+  "en": "Neglects ATTACK and SPEED.",
+  "es": ""
+ },
+ {
+  "id": "0x340A36",
+  "clase": "tabla",
+  "en": "Neglects ATTACK and SP. ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340A56",
+  "clase": "tabla",
+  "en": "Neglects ATTACK and SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x340A77",
+  "clase": "tabla",
+  "en": "Neglects DEFENSE and SPEED.",
+  "es": ""
+ },
+ {
+  "id": "0x340A93",
+  "clase": "tabla",
+  "en": "Neglects DEFENSE and SP. ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340AB4",
+  "clase": "tabla",
+  "en": "Neglects DEFENSE and SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x340AD6",
+  "clase": "tabla",
+  "en": "Neglects SPEED and SP. ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340AF5",
+  "clase": "tabla",
+  "en": "Neglects SPEED and SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x340B15",
+  "clase": "tabla",
+  "en": "Neglects SP. ATTACK and SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x340B3A",
+  "clase": "tabla",
+  "en": "Neglects HP.",
+  "es": ""
+ },
+ {
+  "id": "0x340B47",
+  "clase": "tabla",
+  "en": "Neglects ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340B58",
+  "clase": "tabla",
+  "en": "Neglects DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x340B6A",
+  "clase": "tabla",
+  "en": "Neglects SPEED.",
+  "es": ""
+ },
+ {
+  "id": "0x340B7A",
+  "clase": "tabla",
+  "en": "Neglects SP. ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x340B8F",
+  "clase": "tabla",
+  "en": "Neglects SP. DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x340BA5",
+  "clase": "tabla",
+  "en": "Raises POKéMON in a well-balanced way.",
+  "es": ""
+ },
+ {
+  "id": "0x340BCC",
+  "clase": "tabla",
+  "en": "Let the battle begin!",
+  "es": ""
+ },
+ {
+  "id": "0x340BE2",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} won using {STR_VAR_2}!",
+  "es": ""
+ },
+ {
+  "id": "0x340BF3",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} became the champ!",
+  "es": ""
+ },
+ {
+  "id": "0x340C08",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} won by default!",
+  "es": ""
+ },
+ {
+  "id": "0x340C1B",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} won outright by default!",
+  "es": ""
+ },
+ {
+  "id": "0x340C37",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} won without using a move!",
+  "es": ""
+ },
+ {
+  "id": "0x340C54",
+  "clase": "tabla",
+  "en": "{STR_VAR_1} won outright with no moves!",
+  "es": ""
+ },
+ {
+  "id": "0x340C73",
+  "clase": "tabla",
+  "en": "Round 1, Match 1",
+  "es": ""
+ },
+ {
+  "id": "0x340C84",
+  "clase": "tabla",
+  "en": "Round 1, Match 2",
+  "es": ""
+ },
+ {
+  "id": "0x340C95",
+  "clase": "tabla",
+  "en": "Round 1, Match 3",
+  "es": ""
+ },
+ {
+  "id": "0x340CA6",
+  "clase": "tabla",
+  "en": "Round 1, Match 4",
+  "es": ""
+ },
+ {
+  "id": "0x340CB7",
+  "clase": "tabla",
+  "en": "Round 1, Match 5",
+  "es": ""
+ },
+ {
+  "id": "0x340CC8",
+  "clase": "tabla",
+  "en": "Round 1, Match 6",
+  "es": ""
+ },
+ {
+  "id": "0x340CD9",
+  "clase": "tabla",
+  "en": "Round 1, Match 7",
+  "es": ""
+ },
+ {
+  "id": "0x340CEA",
+  "clase": "tabla",
+  "en": "Round 1, Match 8",
+  "es": ""
+ },
+ {
+  "id": "0x340CFB",
+  "clase": "tabla",
+  "en": "Round 2, Match 1",
+  "es": ""
+ },
+ {
+  "id": "0x340D0C",
+  "clase": "tabla",
+  "en": "Round 2, Match 2",
+  "es": ""
+ },
+ {
+  "id": "0x340D1D",
+  "clase": "tabla",
+  "en": "Round 2, Match 3",
+  "es": ""
+ },
+ {
+  "id": "0x340D2E",
+  "clase": "tabla",
+  "en": "Round 2, Match 4",
+  "es": ""
+ },
+ {
+  "id": "0x340D3F",
+  "clase": "tabla",
+  "en": "Semifinal Match 1",
+  "es": ""
+ },
+ {
+  "id": "0x340D51",
+  "clase": "tabla",
+  "en": "Semifinal Match 2",
+  "es": ""
+ },
+ {
+  "id": "0x340D63",
+  "clase": "tabla",
+  "en": "Final Match",
+  "es": ""
+ },
+ {
+  "id": "0x3411D0",
+  "clase": "dialogo",
+  "en": "BLEND MASTER: Indeed I am!\\nThe BLEND MASTER am I!\\pBlend with me, and you shall witness\\nthe mastery I bring to blending!",
+  "es": ""
+ },
+ {
+  "id": "0x341248",
+  "clase": "dialogo",
+  "en": "BLEND MASTER: Hmmm! So, you wish to\\nsee my mastery in action?",
+  "es": ""
+ },
+ {
+  "id": "0x341286",
+  "clase": "dialogo",
+  "en": "Hmmm!\\pSo, you are too busy now, I see!\\pBut fear not!\\nI shall be here all day!\\lHurry back from your errand!",
+  "es": ""
+ },
+ {
+  "id": "0x3412F1",
+  "clase": "dialogo",
+  "en": "Hmmm!\\pYou haven’t got a single BERRY!\\pI shall be here all day!\\nHurry back with some BERRIES!",
+  "es": ""
+ },
+ {
+  "id": "0x34134E",
+  "clase": "dialogo",
+  "en": "Of course!\\nOf course!\\pIncidentally…\\nYou do know how to blend {PO}{KE}{BL}{OC}{K}S\\lfrom BERRIES?",
+  "es": ""
+ },
+ {
+  "id": "0x3413A0",
+  "clase": "dialogo",
+  "en": "Hmmm!\\pAh, but it is a simple process!\\pWhen the BLENDER’s arrow comes to\\nyour marker, just press the A Button.\\pThat’s all you have to do.\\pWhen you see how precisely I press\\nthe A Button, you will understand.",
+  "es": ""
+ },
+ {
+  "id": "0x34146F",
+  "clase": "dialogo",
+  "en": "Fine!\\pLet’s get started, then!\\pAll together with the BLEND MASTER,\\nlet’s BERRY BLENDER!",
+  "es": ""
+ },
+ {
+  "id": "0x3414C7",
+  "clase": "dialogo",
+  "en": "Hmmm!\\pYou don’t appear to have gotten\\nthe {PO}{KE}{BL}{OC}{K} CASE!\\pI shall be here all day!\\nObtain the {PO}{KE}{BL}{OC}{K} CASE and hurry back!",
+  "es": ""
+ },
+ {
+  "id": "0x34153C",
+  "clase": "dialogo",
+  "en": "Hmmm!\\pYour {PO}{KE}{BL}{OC}{K} CASE appears to be full!\\pI shall be here all day!\\nUse some {PO}{KE}{BL}{OC}{K}S and hurry back!",
+  "es": ""
+ },
+ {
+  "id": "0x34159F",
+  "clase": "dialogo",
+  "en": "Whoa!\\nAwesome!",
+  "es": ""
+ },
+ {
+  "id": "0x3415AE",
+  "clase": "dialogo",
+  "en": "Wickedly fast!",
+  "es": ""
+ },
+ {
+  "id": "0x3415BD",
+  "clase": "dialogo",
+  "en": "What an expert!",
+  "es": ""
+ },
+ {
+  "id": "0x3415CD",
+  "clase": "dialogo",
+  "en": "When I blended with the MASTER,\\nwe made amazing {PO}{KE}{BL}{OC}{K}S!",
+  "es": ""
+ },
+ {
+  "id": "0x341605",
+  "clase": "dialogo",
+  "en": "Eyes that track the arrow with\\nmachinelike intensity…\\pA hand that taps the A Button\\nwith clockwork-like precision…\\pPossessing these qualities makes\\nthe BLEND MASTER truly great.",
+  "es": ""
+ },
+ {
+  "id": "0x3416B7",
+  "clase": "dialogo",
+  "en": "The BLEND MASTER’s supposed to work\\non his skills deep in the mountains.\\pSometimes, he comes to LILYCOVE\\nto blend BERRIES all day long.",
+  "es": ""
+ },
+ {
+  "id": "0x34173F",
+  "clase": "dialogo",
+  "en": "I welcome you to the BATTLE TENT\\nFALLARBOR SITE!\\pI am your guide to the Set KO Tourney!",
+  "es": ""
+ },
+ {
+  "id": "0x341797",
+  "clase": "dialogo",
+  "en": "Now, do you wish to take the challenge\\nof a Set KO Tourney?",
+  "es": ""
+ },
+ {
+  "id": "0x3417D3",
+  "clase": "dialogo",
+  "en": "We await your challenge on\\nanother occasion!",
+  "es": ""
+ },
+ {
+  "id": "0x341800",
+  "clase": "dialogo",
+  "en": "In the FALLARBOR BATTLE TENT,\\nwe undertake the Set KO Tourney.\\pAll participants enter with a team of\\nthree POKéMON.\\pThe three POKéMON must be lined up\\nin the order that they are to appear in.\\pDuring battle, the POKéMON will appear\\none at a time in the preset order.\\pOnce a POKéMON enters battle, it must\\nremain out until the match is decided.\\pIf a match remains undecided in\\nthree turns, it goes to judging.\\pIf you wish to interrupt your challenge,\\nplease save the game.\\pIf you don’t save, you will not be able\\nto continue with your challenge.\\pIf you pull off the feat of beating\\nthree TRAINERS in succession,\\lwe will present you with a fine prize.",
+  "es": ""
+ },
+ {
+  "id": "0x341A89",
+  "clase": "dialogo",
+  "en": "Before showing you to the BATTLE\\nTENT, I must save. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x341B1C",
+  "clase": "dialogo",
+  "en": "Very well, now select your\\nthree POKéMON, please.",
+  "es": ""
+ },
+ {
+  "id": "0x341B4E",
+  "clase": "dialogo",
+  "en": "My dear challenger!\\pYou do not have the three POKéMON\\nrequired for entry.\\pThey also must not hold the same\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pWhen you have made your preparations,\\nplease do return.",
+  "es": ""
+ },
+ {
+  "id": "0x341C14",
+  "clase": "dialogo",
+  "en": "My dear challenger!\\pYou do not have the three POKéMON\\nrequired for entry.\\pTo qualify, you must bring three\\ndifferent kinds of POKéMON.\\pThey also must not hold the same\\nkinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pWhen you have made your preparations,\\nplease do return.",
+  "es": ""
+ },
+ {
+  "id": "0x341D17",
+  "clase": "dialogo",
+  "en": "I shall now guide you to\\nthe BATTLE TENT.",
+  "es": ""
+ },
+ {
+  "id": "0x341D41",
+  "clase": "dialogo",
+  "en": "My dear challenger!\\pYou did not save the game before\\nshutting down, did you?\\pIt is unfortunate, but that has\\nresulted in your disqualification\\lfrom your challenge.\\pYou may, of course, start with a fresh\\nchallenge.",
+  "es": ""
+ },
+ {
+  "id": "0x341E17",
+  "clase": "dialogo",
+  "en": "How splendid! You have beaten\\nthree TRAINERS in succession!",
+  "es": ""
+ },
+ {
+  "id": "0x341E53",
+  "clase": "dialogo",
+  "en": "Please wait while I save the game.",
+  "es": ""
+ },
+ {
+  "id": "0x341E76",
+  "clase": "dialogo",
+  "en": "In commemoration of your 3-win streak,\\nwe present you with this prize.",
+  "es": ""
+ },
+ {
+  "id": "0x341EBD",
+  "clase": "dialogo",
+  "en": "{PLAYER} received the prize\\n{STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x341ED7",
+  "clase": "dialogo",
+  "en": "Oh?\\nYour BAG seems to be full.\\pI urge you to clear space and\\nreturn for your prize.",
+  "es": ""
+ },
+ {
+  "id": "0x341F2B",
+  "clase": "dialogo",
+  "en": "Thank you so much for participating!\\pPlease wait while I save the game.",
+  "es": ""
+ },
+ {
+  "id": "0x341F73",
+  "clase": "dialogo",
+  "en": "We await your challenge on\\nanother occasion!",
+  "es": ""
+ },
+ {
+  "id": "0x341FA0",
+  "clase": "dialogo",
+  "en": "We have been looking forward to\\nyour arrival.\\pBefore I show you to the BATTLE TENT,\\nI must save the game. Please wait.",
+  "es": ""
+ },
+ {
+  "id": "0x342017",
+  "clase": "dialogo",
+  "en": "I welcome you to the BATTLE TENT\\nVERDANTURF SITE!\\pHere, the TRAINER’s trust toward\\nPOKéMON is tested.",
+  "es": ""
+ },
+ {
+  "id": "0x34207D",
+  "clase": "dialogo",
+  "en": "Do you wish to take the VERDANTURF\\nBATTLE TENT challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x3420B7",
+  "clase": "dialogo",
+  "en": "In the VERDANTURF BATTLE TENT,\\nthere is one crucial rule that must\\lbe obeyed.\\pTRAINERS are permitted only to switch\\ntheir POKéMON in and out.\\pTRAINERS are otherwise forbidden to\\ncommand their POKéMON.\\pThe POKéMON are to behave according\\nto their nature and battle on their own.\\pYou must put your trust in your\\nPOKéMON and watch over them.\\pIf you achieve the honor of beating\\nthree TRAINERS in succession,\\lwe will present you with a prize.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": ""
+ },
+ {
+  "id": "0x3422EE",
+  "clase": "dialogo",
+  "en": "When you have fortified your heart\\nand POKéMON, you must return.",
+  "es": ""
+ },
+ {
+  "id": "0x342391",
+  "clase": "dialogo",
+  "en": "Sigh…\\pYou do not have the three POKéMON\\nrequired for the challenge.\\pTo enter, you must provide three\\ndifferent kinds of POKéMON.\\pThey also must not be holding\\nthe same kinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pCome back when you have made\\nyour preparations.",
+  "es": ""
+ },
+ {
+  "id": "0x34248C",
+  "clase": "dialogo",
+  "en": "Sigh…\\pYou do not have the three POKéMON\\nrequired for the challenge.\\pTo enter, you must provide three\\ndifferent kinds of POKéMON.\\pThey also must not be holding\\nthe same kinds of items.\\pEGGS{STR_VAR_1} ineligible.\\pCome back when you have made\\nyour preparations.",
+  "es": ""
+ },
+ {
+  "id": "0x342587",
+  "clase": "dialogo",
+  "en": "Good. Now, you must select your\\nthree POKéMON.",
+  "es": ""
+ },
+ {
+  "id": "0x3425B6",
+  "clase": "dialogo",
+  "en": "I must save before I show you to\\nthe BATTLE TENT. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x3425F6",
+  "clase": "dialogo",
+  "en": "Good.\\nNow, follow me.",
+  "es": ""
+ },
+ {
+  "id": "0x34260C",
+  "clase": "dialogo",
+  "en": "I feel privileged for having seen\\nyour POKéMON’s exploits.\\pThe results will be recorded.\\nI must ask you to briefly wait.",
+  "es": ""
+ },
+ {
+  "id": "0x342685",
+  "clase": "dialogo",
+  "en": "To achieve a 3-win streak…\\pThe bonds that bind your heart with\\nyour POKéMON seem firm and true.",
+  "es": ""
+ },
+ {
+  "id": "0x3426E5",
+  "clase": "dialogo",
+  "en": "Your feat will be recorded.\\nI must ask you to briefly wait.",
+  "es": ""
+ },
+ {
+  "id": "0x342721",
+  "clase": "dialogo",
+  "en": "For the feat of your 3-win streak,\\nwe present you with this prize.",
+  "es": ""
+ },
+ {
+  "id": "0x342764",
+  "clase": "dialogo",
+  "en": "Welcome to the DIAMOND CITY\\nRENTAL FACILITY!\\pI am your guide to the Battle Swap\\nTournament.",
+  "es": ""
+ },
+ {
+  "id": "0x3427C0",
+  "clase": "dialogo",
+  "en": "Would you like to take the Battle\\nSwap challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x3427F2",
+  "clase": "dialogo",
+  "en": "Here at the RENTAL FACILITY,\\nwe hold Battle Swap events\\lusing HOLO-CAPTURES.\\pFirst, you will be loaned three\\nCAPTURES specifically for this event.\\pUsing the supplied rental CAPTURES,\\nyou must conduct a SINGLE BATTLE.\\pIf you win, you are permitted to trade\\none of your rental CAPTURES.\\pRepeat this cycle of battling and\\ntrading--if you win three times in\\la row, you will earn a fine prize.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
+  "es": ""
+ },
+ {
+  "id": "0x3429F7",
+  "clase": "dialogo",
+  "en": "We look forward to your next visit.",
+  "es": ""
+ },
+ {
+  "id": "0x342A58",
+  "clase": "dialogo",
+  "en": "Before you begin your challenge,\\nI need to save data. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x342ADF",
+  "clase": "dialogo",
+  "en": "Please step this way.",
+  "es": ""
+ },
+ {
+  "id": "0x342AF5",
+  "clase": "dialogo",
+  "en": "Thank you for participating!\\pI will return your CAPTURES in exchange\\nfor our rental CAPTURES.\\pI must also save your event results.\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x342BC6",
+  "clase": "dialogo",
+  "en": "Congratulations!\\nYou’ve won three straight matches!\\pI will return your CAPTURES in exchange\\nfor our rental CAPTURES.\\pI must also save your event results.\\nPlease wait.",
+  "es": ""
+ },
+ {
+  "id": "0x342C6D",
+  "clase": "dialogo",
+  "en": "In recognition of your 3-win streak,\\nwe award you this prize.",
+  "es": ""
+ },
+ {
+  "id": "0x342CAB",
+  "clase": "dialogo",
+  "en": "Oh?\\nYou seem to have no room for this.\\pPlease make room in your BAG and\\nlet me know.",
+  "es": ""
+ },
+ {
+  "id": "0x342D00",
+  "clase": "dialogo",
+  "en": "We’ve been waiting for you!\\pBefore we resume your challenge,\\nI must save the game.",
+  "es": ""
+ },
+ {
+  "id": "0x342D53",
+  "clase": "dialogo",
+  "en": "I’m sorry to say this, but you didn’t\\nsave before you quit playing last time.\\pAs a result, you have been disqualified\\nfrom your challenge.",
+  "es": ""
+ },
+ {
+  "id": "0x342E62",
+  "clase": "dialogo",
+  "en": "In a Battle Swap event, you may use\\nonly three CAPTURES.\\pWhether you are renting or swapping,\\nyour team may not have two or more\\lof the same CAPTURES.",
+  "es": ""
+ },
+ {
+  "id": "0x342EF9",
+  "clase": "dialogo",
+  "en": "You may swap CAPTURES only with\\nthe TRAINER you have just defeated.\\pYou may swap for only those CAPTURES\\nused by the beaten TRAINER.",
+  "es": ""
+ },
+ {
+  "id": "0x342F7E",
+  "clase": "dialogo",
+  "en": "After every battle you win, you may\\nswap for one of your defeated\\lopponent’s CAPTURES.\\pYou will not be able to swap CAPTURES\\nwith the third TRAINER in the event.",
+  "es": ""
+ },
+ {
+  "id": "0x343020",
+  "clase": "dialogo",
+  "en": "There are two key points to be aware\\nof when swapping CAPTURES.\\pFirst, when swapping, you can’t check\\nthe stats of the CAPTURES you are\\labout to receive.\\pSecond, the CAPTURES on your team\\nare lined up in sequence, depending on\\lthe order in which you rented them.\\pThis sequence remains unchanged\\neven when swaps are made.",
+  "es": ""
+ },
+ {
+  "id": "0x343161",
+  "clase": "dialogo",
+  "en": "The CAPTURES of the RENTAL\\nFACILITY are all rentals.\\pAll rental CAPTURES are kept at\\nLevel 30.",
+  "es": ""
+ },
+ {
+  "id": "0x343314",
+  "clase": "dialogo",
+  "en": "Another POKéMON may prefer to protect\\nitself from any harm.\\pYet another may enjoy vexing or\\nconfounding its foes.\\pDepending on its nature, a POKéMON\\nwill have favorite moves that it is good\\lat using.\\pIt may also dislike certain moves that\\nit has trouble using.",
+  "es": ""
+ },
+ {
+  "id": "0x34372C",
+  "clase": "dialogo",
+  "en": "At this BATTLE TENT, the levels of\\nyour opponents will be adjusted to\\lmatch the levels of your POKéMON.\\pHowever, no TRAINER you face will\\nhave any POKéMON below Level 30.",
+  "es": ""
+ },
+ {
+  "id": "0x3437D7",
+  "clase": "dialogo",
+  "en": "The VERDANTURF BATTLE TENT\\nrules are listed.",
+  "es": ""
+ },
+ {
+  "id": "0x343804",
+  "clase": "dialogo",
+  "en": "What’s up, youngster?\\pWhat, it’s you who’s supposed to have\\na tattered old map?\\pLet’s have a look.\\n… … … … … …\\pBoy, this is quite a ways away.\\nI’m afraid I can’t help you…",
+  "es": ""
+ },
+ {
+  "id": "0x3438B0",
+  "clase": "dialogo",
+  "en": "BRINEY: Hold on a second!\\pWhat’s the idea of turning down\\nsomeone that I owe so much to?",
+  "es": ""
+ },
+ {
+  "id": "0x343909",
+  "clase": "dialogo",
+  "en": "{PLAYER}{KUN}, I’m terribly sorry.\\pYou came to me seeking my help,\\nand we almost turned you away.\\pWell, let me make things right.\\pWe’ll sail right away, of course!\\pLet’s find this island on\\nthis OLD SEA MAP!",
+  "es": ""
+ },
+ {
+  "id": "0x3439D0",
+  "clase": "dialogo",
+  "en": "Is it you who brought that odd\\nticket?\\pWhere you’re trying to go is an island\\nthat’s far, far away.\\pNo one knows what awaits there…\\pThe very thought excites my blood\\nas a sailing man!\\pGet on board, youngster!",
+  "es": ""
+ },
+ {
+  "id": "0x343AA1",
+  "clase": "dialogo",
+  "en": "CAPT. BRINEY can be so maddeningly\\nfickle…\\pDo you want to return to LILYCOVE?",
+  "es": ""
+ },
+ {
+  "id": "0x343AEF",
+  "clase": "dialogo",
+  "en": "What an oddly shaped island, eh?\\nDo you want to return to LILYCOVE?",
+  "es": ""
+ },
+ {
+  "id": "0x343B33",
+  "clase": "dialogo",
+  "en": "Is it you who brought those\\nodd tickets?\\p… … …Hm.\\pThese tickets will get you to islands\\nthat are far, far away.\\pNo one knows what awaits there,\\nor what may happen there.\\pThe very thought excites my blood\\nas a sailing man!\\pGet on board, youngster!\\nWhere shall we sail first?",
+  "es": ""
+ },
+ {
+  "id": "0x343C45",
+  "clase": "dialogo",
+  "en": "Did… Did you hear that?\\nThat low growling from deep in there.\\pAre you sure it’s safe?\\nDo you think we should leave?",
+  "es": ""
+ },
+ {
+  "id": "0x343CB9",
+  "clase": "dialogo",
+  "en": "The writing is fading as if it was\\nwritten a long time ago…\\p“…ber, 6th day\\nIf any human…sets foot here…\\lagain…et it be a kindhearted pers…\\l…ith that hope, I depar…”",
+  "es": ""
+ },
+ {
+  "id": "0x343D5E",
+  "clase": "dialogo",
+  "en": "Myuu…",
+  "es": ""
+ },
+ {
+  "id": "0x343D64",
+  "clase": "dialogo",
+  "en": "This move can be learned only\\nonce. Is that okay?",
+  "es": ""
+ },
+ {
+  "id": "0x343D96",
+  "clase": "dialogo",
+  "en": "Heh! My POKéMON totally rules!\\nIt’s cooler than any POKéMON!\\pI was lipping off with a swagger in\\nmy step like that when the CHAIRMAN\\lchewed me out.\\pThat took the swagger out of my step.\\pIf you’d like, I’ll teach the move\\nSWAGGER to a POKéMON of yours.",
+  "es": ""
+ },
+ {
+  "id": "0x343E92",
+  "clase": "dialogo",
+  "en": "What, no? Can’t you get into\\nthe spirit of things?",
+  "es": ""
+ },
+ {
+  "id": "0x343EC5",
+  "clase": "dialogo",
+  "en": "All right, which POKéMON wants to\\nlearn how to SWAGGER?",
+  "es": ""
+ },
+ {
+  "id": "0x343EFD",
+  "clase": "dialogo",
+  "en": "I’ll just praise my POKéMON from now\\non without the swagger.",
+  "es": ""
+ },
+ {
+  "id": "0x343F3A",
+  "clase": "dialogo",
+  "en": "Did you know that you can go from\\nhere a long way in that direction\\lwithout changing direction?\\pI might even be able to roll\\nthat way.\\pDo you think your POKéMON will\\nwant to roll, too?\\pI can teach one the move ROLLOUT\\nif you’d like.",
+  "es": ""
+ },
+ {
+  "id": "0x344023",
+  "clase": "dialogo",
+  "en": "You don’t need to be shy about it.\\nLet’s roll!",
+  "es": ""
+ },
+ {
+  "id": "0x344052",
+  "clase": "dialogo",
+  "en": "Ehehe, sure thing! It’d be great if\\nthe POKéMON looked like me.",
+  "es": ""
+ },
+ {
+  "id": "0x344092",
+  "clase": "dialogo",
+  "en": "Rolling around in the grass makes me\\nhappy. Come on, let’s roll!",
+  "es": ""
+ },
+ {
+  "id": "0x3440D3",
+  "clase": "dialogo",
+  "en": "There’s a move that gets stronger\\nwhen you keep using it in a row.\\pIt’s a BUG-type move, and it is\\nwickedly cool.\\pIt’s called FURY CUTTER.\\nWant me to teach it to a POKéMON?",
+  "es": ""
+ },
+ {
+  "id": "0x344180",
+  "clase": "dialogo",
+  "en": "We’re not on the same wavelength.",
+  "es": ""
+ },
+ {
+  "id": "0x3441A2",
+  "clase": "dialogo",
+  "en": "Yay!\\nShow me which POKéMON I should teach.",
+  "es": ""
+ },
+ {
+  "id": "0x3441CD",
+  "clase": "dialogo",
+  "en": "I get a thrill watching to see if\\nthe move keeps hitting in succession!",
+  "es": ""
+ },
+ {
+  "id": "0x344215",
+  "clase": "dialogo",
+  "en": "Ah, young one!\\pI am also a young one, but I mimic\\nthe styles and speech of the elderly\\lfolks of this town.\\pWhat do you say, young one?\\nWould you agree to it if I were to\\loffer to teach the move MIMIC?",
+  "es": ""
+ },
+ {
+  "id": "0x3442DE",
+  "clase": "dialogo",
+  "en": "Oh, boo! I wanted to teach MIMIC\\nto your POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x344310",
+  "clase": "dialogo",
+  "en": "Fwofwo! And so I shall!\\nLet me see the POKéMON\\lyou wish me to teach.",
+  "es": ""
+ },
+ {
+  "id": "0x344355",
+  "clase": "dialogo",
+  "en": "MIMIC is a move of great depth.\\pCould you execute it to perfection\\nas well as me…?",
+  "es": ""
+ },
+ {
+  "id": "0x3443A8",
+  "clase": "dialogo",
+  "en": "I want all sorts of things!\\nBut I used up my allowance…\\pWouldn’t it be nice if there were\\na spell that made money appear when\\lyou waggle a finger?\\pIf you want, I can teach your POKéMON\\nthe move METRONOME.\\pMoney won’t appear, but your POKéMON\\nwill waggle a finger. Yes?",
+  "es": ""
+ },
+ {
+  "id": "0x3444B5",
+  "clase": "dialogo",
+  "en": "Okay. I’ll be here if you change\\nyour mind.",
+  "es": ""
+ },
+ {
+  "id": "0x3444E1",
+  "clase": "dialogo",
+  "en": "Okay! I’ll teach it!\\nWhich POKéMON should I teach?",
+  "es": ""
+ },
+ {
+  "id": "0x344514",
+  "clase": "dialogo",
+  "en": "When a POKéMON waggles its finger\\nlike a METRONOME, all sorts of nice\\lthings happen.\\pWouldn’t it be nice if we could\\nuse it, too?",
+  "es": ""
+ },
+ {
+  "id": "0x344596",
+  "clase": "dialogo",
+  "en": "Humph! My wife relies on HIDDEN\\nPOWER to stay awake.\\pShe should just take a nap like I do,\\nand SLEEP TALK.\\pI can teach your POKéMON how to\\nSLEEP TALK instead. Interested?",
+  "es": ""
+ },
+ {
+  "id": "0x344641",
+  "clase": "dialogo",
+  "en": "Oh, fine, fine. You want to stay awake\\nwith HIDDEN POWER, too…",
+  "es": ""
+ },
+ {
+  "id": "0x344680",
+  "clase": "dialogo",
+  "en": "Ah, an appreciative child!\\nWhich POKéMON should I teach?",
+  "es": ""
+ },
+ {
+  "id": "0x3446B9",
+  "clase": "dialogo",
+  "en": "I’ve never once gotten my wife’s\\ncoin trick right.\\pI would be happy if I got it right\\neven as I SLEEP TALK…",
+  "es": ""
+ },
+ {
+  "id": "0x344725",
+  "clase": "dialogo",
+  "en": "When I see the wide world from up\\nhere on the roof…\\pI think about how nice it would be\\nif there were more than just one me\\lso I could enjoy all sorts of lives.\\pOf course it’s not possible.\\nGiggle…\\pI know! Would you be interested in\\nhaving a POKéMON learn SUBSTITUTE?",
+  "es": ""
+ },
+ {
+  "id": "0x344830",
+  "clase": "dialogo",
+  "en": "Oh, no?\\pA POKéMON can make a copy of\\nitself using it, you know.",
+  "es": ""
+ },
+ {
+  "id": "0x344870",
+  "clase": "dialogo",
+  "en": "Giggle…\\nWhich POKéMON do you want me to\\lteach SUBSTITUTE?",
+  "es": ""
+ },
+ {
+  "id": "0x3448AA",
+  "clase": "dialogo",
+  "en": "We human beings should enjoy our\\nown lives to the utmost!\\pI hope you’ll get that way, too!",
+  "es": ""
+ },
+ {
+  "id": "0x344905",
+  "clase": "dialogo",
+  "en": "I can’t do this anymore!\\pIt’s utterly hopeless!\\pI’m a FIGHTING-type TRAINER,\\nso I can’t win at the MOSSDEEP GYM\\lno matter how hard I try!\\pArgh! Punch! Punch! Punch!\\nPunch! Punch! Punch!\\pWhat, don’t look at me that way!\\nI’m only hitting the ground!\\pOr do you want me to teach your\\nPOKéMON DYNAMICPUNCH?",
+  "es": ""
+ },
+ {
+  "id": "0x344A33",
+  "clase": "dialogo",
+  "en": "Darn! You’re even making fun of me?\\nPunch! Punch! Punch!",
+  "es": ""
+ },
+ {
+  "id": "0x344A6C",
+  "clase": "dialogo",
+  "en": "What? You do? You’re a good person!\\nWhich POKéMON should I teach?",
+  "es": ""
+ },
+ {
+  "id": "0x344AAE",
+  "clase": "dialogo",
+  "en": "I want you to win at the MOSSDEEP GYM\\nusing that DYNAMICPUNCH!",
+  "es": ""
+ },
+ {
+  "id": "0x344AED",
+  "clase": "dialogo",
+  "en": "Sigh…\\pSOOTOPOLIS’s GYM LEADER is really\\nlovably admirable.\\pBut that also means I have many\\nrivals for his attention.\\pHe’s got appeal with a DOUBLE-EDGE.\\nI couldn’t even catch his eye.\\pPlease, let me teach your POKéMON\\nthe move DOUBLE-EDGE!",
+  "es": ""
+ },
+ {
+  "id": "0x344BDD",
+  "clase": "dialogo",
+  "en": "Oh…\\nEven you rejected me…",
+  "es": ""
+ },
+ {
+  "id": "0x344BF7",
+  "clase": "dialogo",
+  "en": "Okay, which POKéMON should I teach\\nDOUBLE-EDGE?",
+  "es": ""
+ },
+ {
+  "id": "0x344C27",
+  "clase": "dialogo",
+  "en": "I won’t live for love anymore!\\nI’ll become tough!",
+  "es": ""
+ },
+ {
+  "id": "0x344C59",
+  "clase": "dialogo",
+  "en": "I don’t intend to be going nowhere\\nfast in the sticks like this forever.\\pYou watch me, I’ll get out to the city\\nand become a huge hit.\\pSeriously, I’m going to cause\\na huge EXPLOSION of popularity!\\pIf you overheard that, I’ll happily\\nteach EXPLOSION to your POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x344D63",
+  "clase": "dialogo",
+  "en": "Gaah! You’re turning me down because\\nI live in the country?",
+  "es": ""
+ },
+ {
+  "id": "0x344D9F",
+  "clase": "dialogo",
+  "en": "Fine! An EXPLOSION it is!\\nWhich POKéMON wants to blow up?",
+  "es": ""
+ },
+ {
+  "id": "0x344DD9",
+  "clase": "dialogo",
+  "en": "For a long time, I’ve taught POKéMON\\nhow to use EXPLOSION, but I’ve yet\\lto ignite my own EXPLOSION…\\pMaybe it’s because deep down,\\nI would rather stay here…",
+  "es": ""
+ },
+ {
+  "id": "0x3453CA",
+  "clase": "tabla",
+  "en": "Rawk out, Great GONZALES!",
+  "es": ""
+ },
+ {
+  "id": "0x3453E4",
+  "clase": "dialogo",
+  "en": "RAAAAAAAAAAAAWK!\\nListen to me, Gonzales!\\lAnybody who’s beat me\\nis not ALLOWED to lose!!!",
+  "es": ""
+ },
+ {
+  "id": "0x345465",
+  "clase": "tabla",
+  "en": "Ahahaha! Aren’t you embarrassed?\\nEveryone’s watching!",
+  "es": ""
+ },
+ {
+  "id": "0x34549B",
+  "clase": "tabla",
+  "en": "Grr…\\nWhat the…",
+  "es": ""
+ },
+ {
+  "id": "0x3454AA",
+  "clase": "tabla",
+  "en": "My DOME ACE title isn’t just for show!",
+  "es": ""
+ },
+ {
+  "id": "0x3454D1",
+  "clase": "suelto",
+  "en": "Ahahaha!\\nYou’re inspiring!",
+  "es": ""
+ },
+ {
+  "id": "0x3454EC",
+  "clase": "tabla",
+  "en": "Experiment complete!\\nThat was a good lesson, eh?",
+  "es": ""
+ },
+ {
+  "id": "0x34551D",
+  "clase": "tabla",
+  "en": "Experiment complete!\\nYou know what you’re doing!",
+  "es": ""
+ },
+ {
+  "id": "0x34554E",
+  "clase": "tabla",
+  "en": "Experiment complete!\\nI think you need more tinkering!",
+  "es": ""
+ },
+ {
+  "id": "0x345584",
+  "clase": "suelto",
+  "en": "Experiment complete!\\nThis was not projected!",
+  "es": ""
+ },
+ {
+  "id": "0x3455B1",
+  "clase": "tabla",
+  "en": "Humph…",
+  "es": ""
+ },
+ {
+  "id": "0x3455B8",
+  "clase": "tabla",
+  "en": "Urk…",
+  "es": ""
+ },
+ {
+  "id": "0x3455BD",
+  "clase": "tabla",
+  "en": "Hah!",
+  "es": ""
+ },
+ {
+  "id": "0x3455C2",
+  "clase": "suelto",
+  "en": "Darn!",
+  "es": ""
+ },
+ {
+  "id": "0x3455C8",
+  "clase": "tabla",
+  "en": "Oh, come on!\\nYou have to try harder than that!",
+  "es": ""
+ },
+ {
+  "id": "0x3455F7",
+  "clase": "tabla",
+  "en": "No way!\\nGood job!",
+  "es": ""
+ },
+ {
+  "id": "0x345609",
+  "clase": "tabla",
+  "en": "Heheh!\\nWhat did you expect?",
+  "es": ""
+ },
+ {
+  "id": "0x345625",
+  "clase": "suelto",
+  "en": "Huh?\\nAre you serious?!",
+  "es": ""
+ },
+ {
+  "id": "0x34563C",
+  "clase": "tabla",
+  "en": "Your POKéMON are wimpy because\\nyou’re wimpy as a TRAINER!",
+  "es": ""
+ },
+ {
+  "id": "0x345676",
+  "clase": "tabla",
+  "en": "Ah…\\nNow this is something else…",
+  "es": ""
+ },
+ {
+  "id": "0x345696",
+  "clase": "tabla",
+  "en": "Gwahahaha!\\nMy brethren, we have nothing to fear!",
+  "es": ""
+ },
+ {
+  "id": "0x3456C7",
+  "clase": "suelto",
+  "en": "Gwah!\\nHahahaha!",
+  "es": ""
+ },
+ {
+  "id": "0x3456D7",
+  "clase": "tabla",
+  "en": "Hey! What’s wrong with you!\\nLet’s see some effort! Get up!",
+  "es": ""
+ },
+ {
+  "id": "0x345712",
+  "clase": "tabla",
+  "en": "That’s it! You’ve done great!\\nYou’ve worked hard for this!",
+  "es": ""
+ },
+ {
+  "id": "0x34574D",
+  "clase": "tabla",
+  "en": "Hey! Don’t you give up now!\\nGet up! Don’t lose faith in yourself!",
+  "es": ""
+ },
+ {
+  "id": "0x34578F",
+  "clase": "suelto",
+  "en": "That’s it! You’ve done it!\\nYou kept working for this!",
+  "es": ""
+ },
+ {
+  "id": "0x3457C8",
+  "clase": "suelto",
+  "en": "Would you like to save the game?",
+  "es": ""
+ },
+ {
+  "id": "0x3457E9",
+  "clase": "suelto",
+  "en": "There is already a saved file.\\nIs it okay to overwrite it?",
+  "es": ""
+ },
+ {
+  "id": "0x345824",
+  "clase": "suelto",
+  "en": "SAVING…\\nDON’T TURN OFF THE POWER.",
+  "es": ""
+ },
+ {
+  "id": "0x345846",
+  "clase": "suelto",
+  "en": "{PLAYER} saved the game.",
+  "es": ""
+ },
+ {
+  "id": "0x345859",
+  "clase": "dialogo",
+  "en": "WARNING!\\pThere is a different game file that\\nis already saved.\\pIf you save now, the other file’s\\nadventure, including items and\\lCAPTURES, will be entirely lost.\\pAre you sure you want to save now\\nand overwrite the other save file?",
+  "es": ""
+ },
+ {
+  "id": "0x34593F",
+  "clase": "dialogo",
+  "en": "Save error.\\pPlease exchange the\\nbackup memory.",
+  "es": ""
+ },
+ {
+  "id": "0x34596E",
+  "clase": "suelto",
+  "en": "SAVING…\\nDON’T TURN OFF THE POWER.",
+  "es": ""
+ },
+ {
+  "id": "0x345C31",
+  "clase": "suelto",
+  "en": "So it’s {PLAYER}{KUN}?",
+  "es": ""
+ },
+ {
+  "id": "0x345FEB",
+  "clase": "dialogo",
+  "en": "It’s full of cardboard boxes with\\nvarious pills in them.\\pOh?\\pVIRUS would like to investigate the\\npills in the boxes...\\lIs that OK?",
+  "es": ""
+ },
+ {
+  "id": "0x34609C",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} reluctantly gave up on\\nentering a pill…",
+  "es": ""
+ },
+ {
+  "id": "0x3460C7",
+  "clase": "dialogo",
+  "en": "Which VIRUS will you allow to enter\\na pill?",
+  "es": ""
+ },
+ {
+  "id": "0x3460F3",
+  "clase": "dialogo",
+  "en": "That Pokémon can’t enter a pill.",
+  "es": ""
+ },
+ {
+  "id": "0x346114",
+  "clase": "dialogo",
+  "en": "An Egg can’t enter a pill.",
+  "es": ""
+ },
+ {
+  "id": "0x34612F",
+  "clase": "dialogo",
+  "en": "Which pills will you\\nallow {STR_VAR_1} to enter?",
+  "es": ""
+ },
+ {
+  "id": "0x346157",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} entered the pill.",
+  "es": ""
+ },
+ {
+  "id": "0x34616C",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} is trying to learn\\n{STR_VAR_2}.\\pBut {STR_VAR_1} can’t learn more\\nthan four moves.\\pDelete an older move to make\\nroom for {STR_VAR_2}?",
+  "es": ""
+ },
+ {
+  "id": "0x3461D9",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} has already entered that\\npill.",
+  "es": ""
+ },
+ {
+  "id": "0x3461FB",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} emerged from the pill.",
+  "es": ""
+ },
+ {
+  "id": "0x346215",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} hasn’t entered a pill.",
+  "es": ""
+ },
+ {
+  "id": "0x34622F",
+  "clase": "dialogo",
+  "en": "{PAUSE 20}1, {PAUSE 0F}2, and {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 15 00}Poof!\\p{STR_VAR_1} forgot how to use\\n{STR_VAR_2}.\\pAnd…",
+  "es": ""
+ },
+ {
+  "id": "0x346279",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} learned {STR_VAR_2}!{WAIT_SE}",
+  "es": ""
+ },
+ {
+  "id": "0x34628A",
+  "clase": "dialogo",
+  "en": "Which move should be forgotten?",
+  "es": ""
+ },
+ {
+  "id": "0x346377",
+  "clase": "dialogo",
+  "en": "Ahoy, MASTER MARIO! I trust the cannon\\nride wasn’t too terrifying, eh? Either\\lway, allow me to be the first to welcome\\lyou to WORLD 2!",
+  "es": ""
+ },
+ {
+  "id": "0x3463FE",
+  "clase": "dialogo",
+  "en": "…Why am I here, you ask? The princess\\nasked me to meet you up here in order to\\lexplain the location of the next POWER\\lSTAR. You see, Princess DAISY has it\\laboard her airship! You’ll have to\\ltraverse the very clouds in front of\\lyou to reach her! But do not worry, the\\lclouds are quite solid, I assure you.\\lNow get going, MASTER MARIO!",
+  "es": ""
+ },
+ {
+  "id": "0x34654C",
+  "clase": "dialogo",
+  "en": "Reload?",
+  "es": ""
+ },
+ {
+  "id": "0x346554",
+  "clase": "dialogo",
+  "en": "Alright!",
+  "es": ""
+ },
+ {
+  "id": "0x34655D",
+  "clase": "dialogo",
+  "en": "Oh, okay then.",
+  "es": ""
+ },
+ {
+  "id": "0x346DA2",
+  "clase": "dialogo",
+  "en": "Feeling tired? Rest up here!\\nNOTE: All patients are subject to\\lexperimental treatment.",
+  "es": ""
+ },
+ {
+  "id": "0x346DF9",
+  "clase": "dialogo",
+  "en": "The doctor here is a little… eccentric.\\nDon’t get me wrong, he’ll heal you with\\lno issues. Just. Don’t let him creep you\\lout.",
+  "es": ""
+ },
+ {
+  "id": "0x346E77",
+  "clase": "dialogo",
+  "en": "Hey! Do you want to know how these\\nBULLET BILL LAUNCHERS work?",
+  "es": ""
+ },
+ {
+  "id": "0x346EB6",
+  "clase": "dialogo",
+  "en": "No sweat, I’ll help ya out.",
+  "es": ""
+ },
+ {
+  "id": "0x346ED2",
+  "clase": "dialogo",
+  "en": "All ya gotta do is go up to them and\\ninteract with them, like this.",
+  "es": ""
+ },
+ {
+  "id": "0x346F16",
+  "clase": "dialogo",
+  "en": "And boom! It’s now facing directly at\\nyou!",
+  "es": ""
+ },
+ {
+  "id": "0x346F41",
+  "clase": "dialogo",
+  "en": "Careful not to stay in front when it’s\\nfiring though, you’ll have a nasty\\lencounter with a BULLET BILL!",
+  "es": ""
+ },
+ {
+  "id": "0x346FA9",
+  "clase": "dialogo",
+  "en": "Nice! Good luck with the ON/OFF puzzles\\nthen!",
+  "es": ""
+ },
+ {
+  "id": "0x346FD7",
+  "clase": "dialogo",
+  "en": "Wow! We’re so high up! I better be\\ncareful to not fall off so I don’t cause\\lany trouble for the LAKITUs…",
+  "es": ""
+ },
+ {
+  "id": "0x347040",
+  "clase": "dialogo",
+  "en": "Do you know what this switch here does?",
+  "es": ""
+ },
+ {
+  "id": "0x347068",
+  "clase": "dialogo",
+  "en": "My defeat has been activated!",
+  "es": ""
+ },
+ {
+  "id": "0x347086",
+  "clase": "dialogo",
+  "en": "This here is an ON/OFF switch! It’ll\\nswitch which blocks are raised and\\llowered based on the color it currently\\lis. Go ahead and give it a whack and\\lyou’ll see what I mean.",
+  "es": ""
+ },
+ {
+  "id": "0x347133",
+  "clase": "dialogo",
+  "en": "Careful! Hitting this switch will launch\\na BULLET BILL right out of that cannon\\lover there! You definitely don’t wanna\\lbe in the line of fire when that\\lhappens, trust me.",
+  "es": ""
+ },
+ {
+  "id": "0x3471DE",
+  "clase": "dialogo",
+  "en": "Excuse me! Do you know how to get to\\nTOSTARENA desert from here?",
+  "es": ""
+ },
+ {
+  "id": "0x34721F",
+  "clase": "dialogo",
+  "en": "Stupid clouds got in the way!",
+  "es": ""
+ },
+ {
+  "id": "0x34723D",
+  "clase": "dialogo",
+  "en": "I could’ve sworn that WARP PIPE would\\ntake me to the TOSTARENA TUNNELS, but\\linstead I ended up here! I’m never going\\lto get home at this rate…",
+  "es": ""
+ },
+ {
+  "id": "0x3472CC",
+  "clase": "dialogo",
+  "en": "Check out what I managed to get a hold\\nof!",
+  "es": ""
+ }
+]

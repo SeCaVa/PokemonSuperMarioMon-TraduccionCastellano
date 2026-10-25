@@ -1,0 +1,1521 @@
+[
+ {
+  "id": "0x82EDE9",
+  "clase": "tabla",
+  "en": "OI",
+  "es": "¡BIENVENIDA!"
+ },
+ {
+  "id": "0x82EEA0",
+  "clase": "tabla",
+  "en": "NO",
+  "es": "¡VETE!"
+ },
+ {
+  "id": "0x82EEA3",
+  "clase": "tabla",
+  "en": "HI",
+  "es": "¡TE DEJO!"
+ },
+ {
+  "id": "0x82EEE4",
+  "clase": "tabla",
+  "en": "YO",
+  "es": "¡PÍRATE!"
+ },
+ {
+  "id": "0x82F175",
+  "clase": "tabla",
+  "en": "ME",
+  "es": "NINGUNA"
+ },
+ {
+  "id": "0x82F191",
+  "clase": "tabla",
+  "en": "HE",
+  "es": "ÉL"
+ },
+ {
+  "id": "0x82F1A7",
+  "clase": "tabla",
+  "en": "HE’S",
+  "es": "ENTRENADORES"
+ },
+ {
+  "id": "0x82F1C9",
+  "clase": "tabla",
+  "en": "MR.",
+  "es": "SR."
+ },
+ {
+  "id": "0x82F1DF",
+  "clase": "tabla",
+  "en": "TO ME",
+  "es": "NIETO"
+ },
+ {
+  "id": "0x82F1E5",
+  "clase": "tabla",
+  "en": "MY",
+  "es": "NIETA"
+ },
+ {
+  "id": "0x82F1E8",
+  "clase": "tabla",
+  "en": "I AM",
+  "es": "COLEGAS"
+ },
+ {
+  "id": "0x82F1ED",
+  "clase": "tabla",
+  "en": "I’VE",
+  "es": "POKéFAN"
+ },
+ {
+  "id": "0x82F21B",
+  "clase": "tabla",
+  "en": "IT’S",
+  "es": "COMPAÑERA"
+ },
+ {
+  "id": "0x82F26A",
+  "clase": "tabla",
+  "en": "WE",
+  "es": "NOSOTROS"
+ },
+ {
+  "id": "0x82F272",
+  "clase": "tabla",
+  "en": "TO US",
+  "es": "VOSOTRAS"
+ },
+ {
+  "id": "0x82F27C",
+  "clase": "tabla",
+  "en": "WE’RE",
+  "es": "MAESTRA"
+ },
+ {
+  "id": "0x82F282",
+  "clase": "tabla",
+  "en": "RIVAL",
+  "es": "RIVAL"
+ },
+ {
+  "id": "0x82F288",
+  "clase": "tabla",
+  "en": "WE’VE",
+  "es": "COLEGIAL"
+ },
+ {
+  "id": "0x82F654",
+  "clase": "tabla",
+  "en": "UH-OH",
+  "es": "¡VAYA LÍO!"
+ },
+ {
+  "id": "0x82F666",
+  "clase": "tabla",
+  "en": "OH?",
+  "es": "¿EH?"
+ },
+ {
+  "id": "0x82F6B1",
+  "clase": "tabla",
+  "en": "EH?",
+  "es": "¡VAMOS!"
+ },
+ {
+  "id": "0x82F6BF",
+  "clase": "tabla",
+  "en": "OI, OI, OI",
+  "es": "¡AY, AY, AY!"
+ },
+ {
+  "id": "0x82F6D3",
+  "clase": "tabla",
+  "en": "OH",
+  "es": "¡OH!"
+ },
+ {
+  "id": "0x82F760",
+  "clase": "tabla",
+  "en": "OwO",
+  "es": "OwO"
+ },
+ {
+  "id": "0x82FB29",
+  "clase": "tabla",
+  "en": "IF",
+  "es": "SI"
+ },
+ {
+  "id": "0x82FBE1",
+  "clase": "tabla",
+  "en": "AS IF",
+  "es": "ESA"
+ },
+ {
+  "id": "0x82FF0E",
+  "clase": "tabla",
+  "en": "OR",
+  "es": "VOY"
+ },
+ {
+  "id": "0x82FF1E",
+  "clase": "tabla",
+  "en": "IS IT?",
+  "es": "DEVORA"
+ },
+ {
+  "id": "0x82FF25",
+  "clase": "tabla",
+  "en": "BE",
+  "es": "SER"
+ },
+ {
+  "id": "0x82FF44",
+  "clase": "tabla",
+  "en": "IS",
+  "es": "ES"
+ },
+ {
+  "id": "0x82FF8C",
+  "clase": "tabla",
+  "en": "DO",
+  "es": "HAZ"
+ },
+ {
+  "id": "0x82FFBD",
+  "clase": "tabla",
+  "en": "AN",
+  "es": "TENER"
+ },
+ {
+  "id": "0x82FFCA",
+  "clase": "tabla",
+  "en": "OK?",
+  "es": "CREO"
+ },
+ {
+  "id": "0x82FFCE",
+  "clase": "tabla",
+  "en": "SO",
+  "es": "CORRIDO"
+ },
+ {
+  "id": "0x82FFE2",
+  "clase": "tabla",
+  "en": "IT",
+  "es": "GUSTAN"
+ },
+ {
+  "id": "0x82FFED",
+  "clase": "tabla",
+  "en": "ON",
+  "es": "DEBERÍA"
+ },
+ {
+  "id": "0x82FFF4",
+  "clase": "tabla",
+  "en": "AS",
+  "es": "PODRÍAS"
+ },
+ {
+  "id": "0x82FFF7",
+  "clase": "tabla",
+  "en": "TO",
+  "es": "UTILIZA"
+ },
+ {
+  "id": "0x830011",
+  "clase": "tabla",
+  "en": "OF",
+  "es": "HACERME"
+ },
+ {
+  "id": "0x83001F",
+  "clase": "tabla",
+  "en": "AT",
+  "es": "CREAS"
+ },
+ {
+  "id": "0x830022",
+  "clase": "tabla",
+  "en": "IN",
+  "es": "ESCUCHA"
+ },
+ {
+  "id": "0x8304F9",
+  "clase": "tabla",
+  "en": "TERRIBLE",
+  "es": "TERRIBLE"
+ },
+ {
+  "id": "0x830FF5",
+  "clase": "tabla",
+  "en": "JUMP",
+  "es": "SALTAR"
+ },
+ {
+  "id": "0x831000",
+  "clase": "tabla",
+  "en": "STAR",
+  "es": "ESTRELLA"
+ },
+ {
+  "id": "0x831005",
+  "clase": "tabla",
+  "en": "PLAYING",
+  "es": "JUGANDO"
+ },
+ {
+  "id": "0x83151D",
+  "clase": "tabla",
+  "en": "RADIO",
+  "es": "RADIO"
+ },
+ {
+  "id": "0x831856",
+  "clase": "tabla",
+  "en": "PC",
+  "es": "PC"
+ },
+ {
+  "id": "0x831C04",
+  "clase": "tabla",
+  "en": "FINAL",
+  "es": "FINAL"
+ },
+ {
+  "id": "0x831EAB",
+  "clase": "tabla",
+  "en": "UM",
+  "es": "BASTA"
+ },
+ {
+  "id": "0x831F43",
+  "clase": "tabla",
+  "en": "AM",
+  "es": "PARTES"
+ },
+ {
+  "id": "0x831F55",
+  "clase": "tabla",
+  "en": "UP",
+  "es": "SÍ"
+ },
+ {
+  "id": "0x8324AD",
+  "clase": "tabla",
+  "en": "MC",
+  "es": "PRESENTADOR"
+ },
+ {
+  "id": "0x8324DA",
+  "clase": "tabla",
+  "en": "STAR LEADERS",
+  "es": "LÍDERES ESTR."
+ },
+ {
+  "id": "0x83250C",
+  "clase": "tabla",
+  "en": "CAPS",
+  "es": "GORRAS"
+ },
+ {
+  "id": "0x836758",
+  "clase": "tabla",
+  "en": "PEACH’S CASTLE",
+  "es": "CASTILLO de PEACH"
+ },
+ {
+  "id": "0x836767",
+  "clase": "tabla",
+  "en": "CLOUD CAP",
+  "es": "CLOUD CAP"
+ },
+ {
+  "id": "0x836780",
+  "clase": "tabla",
+  "en": "TOSTARENA",
+  "es": "SOLTITLÁN"
+ },
+ {
+  "id": "0x83678A",
+  "clase": "tabla",
+  "en": "KONG KAPITAL",
+  "es": "KONG KAPITAL"
+ },
+ {
+  "id": "0x8367A7",
+  "clase": "tabla",
+  "en": "DAISY’S CRUISER",
+  "es": "CRUCERO de DAISY"
+ },
+ {
+  "id": "0x8367C6",
+  "clase": "tabla",
+  "en": "MAIN STREET",
+  "es": "MAIN STREET"
+ },
+ {
+  "id": "0x8367E0",
+  "clase": "tabla",
+  "en": "JUNGLE VILLAGE",
+  "es": "JUNGLE VILLAGE"
+ },
+ {
+  "id": "0x8367FD",
+  "clase": "tabla",
+  "en": "COMET OBSERVATORY",
+  "es": "PLANETARIO COMETA",
+  "fija": true
+ },
+ {
+  "id": "0x83680F",
+  "clase": "tabla",
+  "en": "BOWSER’S CASTLE",
+  "es": "CAST. BOWSER",
+  "fija": true
+ },
+ {
+  "id": "0x83681F",
+  "clase": "tabla",
+  "en": "MUSHROOM HILL",
+  "es": "COLINA CHAMPIÑÓN",
+  "fija": true
+ },
+ {
+  "id": "0x836837",
+  "clase": "tabla",
+  "en": "WORLD 1-2",
+  "es": "MUNDO 1-2"
+ },
+ {
+  "id": "0x836841",
+  "clase": "tabla",
+  "en": "CASTLE GARDENS",
+  "es": "JARDINES CASTILLO",
+  "fija": true
+ },
+ {
+  "id": "0x83686E",
+  "clase": "tabla",
+  "en": "WORLD 7-2",
+  "es": "MUNDO 7-2"
+ },
+ {
+  "id": "0x836878",
+  "clase": "tabla",
+  "en": "B. CASTLE 1F",
+  "es": "B. CASTILLO 1P"
+ },
+ {
+  "id": "0x836885",
+  "clase": "tabla",
+  "en": "B. CASTLE 2F",
+  "es": "B. CASTILLO 2P"
+ },
+ {
+  "id": "0x836892",
+  "clase": "tabla",
+  "en": "WORLD 5-2",
+  "es": "MUNDO 5-2"
+ },
+ {
+  "id": "0x83689C",
+  "clase": "tabla",
+  "en": "CASTLE REST AREA",
+  "es": "DESCANSO CASTILLO",
+  "fija": true
+ },
+ {
+  "id": "0x8368E9",
+  "clase": "tabla",
+  "en": "NATURE RESERVE",
+  "es": "NATURE RESERVE"
+ },
+ {
+  "id": "0x83696E",
+  "clase": "tabla",
+  "en": "NEW DONK CITY",
+  "es": "NUEVA DONK"
+ },
+ {
+  "id": "0x8369F3",
+  "clase": "tabla",
+  "en": "RAINBOW ROAD",
+  "es": "SENDA ARCO IRIS"
+ },
+ {
+  "id": "0x836A44",
+  "clase": "tabla",
+  "en": "TOAD TOWN SEWER",
+  "es": "CLOACA VILLA TOAD",
+  "fija": true
+ },
+ {
+  "id": "0x836A6E",
+  "clase": "tabla",
+  "en": "WORLD 6-1",
+  "es": "MUNDO 6-1"
+ },
+ {
+  "id": "0x836AAD",
+  "clase": "tabla",
+  "en": "MARIO’s PAD",
+  "es": "CASA de MARIO"
+ },
+ {
+  "id": "0x836AE1",
+  "clase": "tabla",
+  "en": "ASHLEY’S HOUSE",
+  "es": "CASA de ASHLEY"
+ },
+ {
+  "id": "0x836AFF",
+  "clase": "tabla",
+  "en": "DIAMOND CITY",
+  "es": "CIUDAD DIAMANTE"
+ },
+ {
+  "id": "0x836B0C",
+  "clase": "tabla",
+  "en": "RAINBOW ROAD PEAK",
+  "es": "CIMA ARCO IRIS",
+  "fija": true
+ },
+ {
+  "id": "0x836B5B",
+  "clase": "tabla",
+  "en": "WORLD 1-1",
+  "es": "MUNDO 1-1"
+ },
+ {
+  "id": "0x836B65",
+  "clase": "tabla",
+  "en": "WORLD 6-2",
+  "es": "MUNDO 6-2"
+ },
+ {
+  "id": "0x836B6F",
+  "clase": "tabla",
+  "en": "WORLD 3-1",
+  "es": "MUNDO 3-1"
+ },
+ {
+  "id": "0x836B79",
+  "clase": "tabla",
+  "en": "WORLD 4-1",
+  "es": "MUNDO 4-1"
+ },
+ {
+  "id": "0x836B83",
+  "clase": "tabla",
+  "en": "WORLD 5-1",
+  "es": "MUNDO 5-1"
+ },
+ {
+  "id": "0x836B95",
+  "clase": "tabla",
+  "en": "WORLD 7-1",
+  "es": "MUNDO 7-1"
+ },
+ {
+  "id": "0x836BCA",
+  "clase": "tabla",
+  "en": "WORLD 4-2",
+  "es": "MUNDO 4-2"
+ },
+ {
+  "id": "0x836BE6",
+  "clase": "tabla",
+  "en": "SHINY GALAXY",
+  "es": "SHINY GALAXY"
+ },
+ {
+  "id": "0x836C0E",
+  "clase": "tabla",
+  "en": "WORLD 2-1",
+  "es": "MUNDO 2-1"
+ },
+ {
+  "id": "0x836C18",
+  "clase": "tabla",
+  "en": "WORLD 2-2",
+  "es": "MUNDO 2-2"
+ },
+ {
+  "id": "0x836C4D",
+  "clase": "tabla",
+  "en": "W. 1 UNDERGROUND",
+  "es": "M. 1 UNDERGROUND"
+ },
+ {
+  "id": "0x836C95",
+  "clase": "tabla",
+  "en": "NEW DONK SEWERS",
+  "es": "CLOACA NUEVA DONK",
+  "fija": true
+ },
+ {
+  "id": "0x836CAF",
+  "clase": "tabla",
+  "en": "BANANA TEMPLE",
+  "es": "BANANA TEMPLE"
+ },
+ {
+  "id": "0x836CCC",
+  "clase": "tabla",
+  "en": "GLITTERING CAVE",
+  "es": "GLITTERING CAVE"
+ },
+ {
+  "id": "0x836CFA",
+  "clase": "tabla",
+  "en": "GREEN HILL ZONE",
+  "es": "GREEN HILL ZONE"
+ },
+ {
+  "id": "0x836E51",
+  "clase": "tabla",
+  "en": "GLITZ PIT",
+  "es": "ARENA DOJO"
+ },
+ {
+  "id": "0x836FF1",
+  "clase": "tabla",
+  "en": "TOSTARENA APEX",
+  "es": "CIMA de SOLTITLÁN"
+ },
+ {
+  "id": "0x837033",
+  "clase": "tabla",
+  "en": "TOSTARENA TOWER",
+  "es": "TORRE SOLTITLÁN",
+  "fija": true
+ },
+ {
+  "id": "0x848120",
+  "clase": "suelto",
+  "en": "Ñ Ñ     Ñ Ñ  Ô  ",
+  "es": "Ñ Ñ     Ñ Ñ  Ô  "
+ },
+ {
+  "id": "0x84EEE2",
+  "clase": "tabla",
+  "en": "DESERT",
+  "es": "DESIERTO"
+ },
+ {
+  "id": "0x85F0B4",
+  "clase": "suelto",
+  "en": "Á rÀ",
+  "es": "Á rÀ"
+ },
+ {
+  "id": "0x85F0CC",
+  "clase": "suelto",
+  "en": "Á ôÁ\\n",
+  "es": "Á ôÁ\\n"
+ },
+ {
+  "id": "0x85F100",
+  "clase": "suelto",
+  "en": "Á q ",
+  "es": "Á q "
+ },
+ {
+  "id": "0x8600C7",
+  "clase": "tabla",
+  "en": "Use next CAPTURE?",
+  "es": "¿Usar otra CAPTURA?"
+ },
+ {
+  "id": "0x860188",
+  "clase": "dialogo",
+  "en": "MARIO got ¥{PH_00}\\nfor winning!\\p",
+  "es": "¡MARIO ha conseguido ¥{PH_00} por ganar!\\p"
+ },
+ {
+  "id": "0x8601A4",
+  "clase": "combate",
+  "en": "MARIO is out of\\nusable CAPTURES!\\pMARIO lost against\\n{PH_1C} {PH_1D}!{PAUSE_UNTIL_PRESS}",
+  "es": "¡MARIO se ha quedado sin CAPTURAS utilizables!\\p¡MARIO ha perdido contra {PH_1C} {PH_1D}!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8601E1",
+  "clase": "dialogo",
+  "en": "MARIO paid ¥{PH_00} as the prize\\nmoney…\\p… … … …\\pMARIO whited out!{PAUSE_UNTIL_PRESS}",
+  "es": "MARIO ha pagado ¥{PH_00} en concepto de premio…\\p… … … …\\p¡MARIO se ha desmayado!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x860220",
+  "clase": "combate",
+  "en": "CAPTAIN TOAD is out of\\nusable CAPTURES!\\pCAPTAIN TOAD lost against\\n{PH_1C} {PH_1D}!{PAUSE_UNTIL_PRESS}",
+  "es": "¡CAPITÁN TOAD se ha quedado sin CAPTURAS utilizables!\\p¡CAPITÁN TOAD ha perdido contra {PH_1C} {PH_1D}!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x86026B",
+  "clase": "dialogo",
+  "en": "CAPTAIN TOAD paid ¥{PH_00} as the prize\\nmoney…\\p… … … …\\nCAPTAIN TOAD whited out!{PAUSE_UNTIL_PRESS}",
+  "es": "CAPITÁN TOAD ha pagado ¥{PH_00} en concepto de premio…\\p… … … …\\n¡CAPITÁN TOAD se ha desmayado!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8602B8",
+  "clase": "dialogo",
+  "en": "MARIO is out of\\nusable CAPTURES!\\p",
+  "es": "¡MARIO se ha quedado sin CAPTURAS utilizables!\\p"
+ },
+ {
+  "id": "0x8602DA",
+  "clase": "dialogo",
+  "en": "MARIO panicked and lost ¥{PH_00}…\\p… … … …\\pMARIO whited out!{PAUSE_UNTIL_PRESS}",
+  "es": "MARIO se ha asustado y ha perdido ¥{PH_00}…\\p… … … …\\p¡MARIO se ha desmayado!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x860313",
+  "clase": "tabla",
+  "en": "MARIO lost the battle!{PAUSE_UNTIL_PRESS}",
+  "es": "¡MARIO ha perdido el combate!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8603F1",
+  "clase": "combate",
+  "en": "{PH_11} was poisoned by\\n{PH_13}’s {PH_00}!",
+  "es": "¡{PH_11} ha sido envenenado por {PH_00} de {PH_13}!"
+ },
+ {
+  "id": "0x86047B",
+  "clase": "combate",
+  "en": "{PH_11} got frostbite!",
+  "es": "¡{PH_11} ha sufrido congelación!"
+ },
+ {
+  "id": "0x8604B8",
+  "clase": "combate",
+  "en": "{PH_0F} is hurt\\nby its frostbite!",
+  "es": "¡{PH_0F} sufre daño por su congelación!"
+ },
+ {
+  "id": "0x860569",
+  "clase": "combate",
+  "en": "{PH_10}’s\\nfrostbite was healed!",
+  "es": "¡Se ha curado la congelación de {PH_10}!"
+ },
+ {
+  "id": "0x860584",
+  "clase": "combate",
+  "en": "{PH_0F}’s\\nfrostbite was healed!",
+  "es": "¡Se ha curado la congelación de {PH_0F}!"
+ },
+ {
+  "id": "0x86059F",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_14}\\nhealed its frostbite!",
+  "es": "¡{PH_14} de {PH_0F} ha curado su congelación!"
+ },
+ {
+  "id": "0x8607F4",
+  "clase": "combate",
+  "en": "{PH_2A}’s {PH_14}\\nraised SP. DEF!",
+  "es": "¡{PH_14} de {PH_2A} subió la DEF. ESP.!"
+ },
+ {
+  "id": "0x86080C",
+  "clase": "combate",
+  "en": "{PH_2A}’s {PH_14}\\nraised SP. DEF a little!",
+  "es": "¡{PH_14} de {PH_2A} subió algo la DEF. ESP.!"
+ },
+ {
+  "id": "0x86082D",
+  "clase": "combate",
+  "en": "{PH_2A}’s {PH_14}\\nraised DEFENSE!",
+  "es": "¡{PH_14} de {PH_2A} subió la DEFENSA!"
+ },
+ {
+  "id": "0x860845",
+  "clase": "combate",
+  "en": "{PH_2A}’s {PH_14}\\nraised DEFENSE a little!",
+  "es": "¡{PH_14} de {PH_2A} subió algo la DEFENSA!"
+ },
+ {
+  "id": "0x860887",
+  "clase": "combate",
+  "en": "{PH_10}’s party is protected\\nby Safeguard!",
+  "es": "¡El equipo de {PH_10} está protegido por VELO SAGRADO!"
+ },
+ {
+  "id": "0x8608AD",
+  "clase": "combate",
+  "en": "{PH_2C}’s party is no longer\\nprotected by Safeguard!",
+  "es": "¡El equipo de {PH_2C} ya no está protegido por VELO SAGRADO!"
+ },
+ {
+  "id": "0x8609A1",
+  "clase": "combate",
+  "en": "{PH_10} was squeezed by\\n{PH_0F}’s BIND!",
+  "es": "¡ATADURA de {PH_0F}\\noprime a {PH_10}!"
+ },
+ {
+  "id": "0x8609BF",
+  "clase": "combate",
+  "en": "{PH_10} got trapped\\nby a snap trap!",
+  "es": "¡{PH_10} ha quedado atrapado en un CEPO!"
+ },
+ {
+  "id": "0x860AB6",
+  "clase": "combate",
+  "en": "{PH_10} is getting\\npumped!",
+  "es": "¡{PH_10} está concentrándose!"
+ },
+ {
+  "id": "0x860B2F",
+  "clase": "combate",
+  "en": "{PH_28}’s {PH_00}\\nwore off!",
+  "es": "¡{PH_00} de {PH_28} se agotó!"
+ },
+ {
+  "id": "0x860C41",
+  "clase": "combate",
+  "en": "{PH_0F} stockpiled\\n{PH_00}!",
+  "es": "¡{PH_0F} ha acumulado RESERVA {PH_00}!"
+ },
+ {
+  "id": "0x860C53",
+  "clase": "combate",
+  "en": "{PH_0F} can’t\\nstockpile any more!",
+  "es": "¡{PH_0F} no puede acumular más RESERVA!"
+ },
+ {
+  "id": "0x860F5D",
+  "clase": "combate",
+  "en": "Spikes were scattered all around\\n{PH_3B} team!",
+  "es": "¡Se han esparcido PÚAS alrededor del equipo {PH_3B}!"
+ },
+ {
+  "id": "0x860F87",
+  "clase": "combate",
+  "en": "{PH_13} is hurt\\nby spikes!",
+  "es": "¡{PH_13} sufre daño por las PÚAS!"
+ },
+ {
+  "id": "0x861072",
+  "clase": "combate",
+  "en": "{PH_0F} blew away\\nspikes!",
+  "es": "¡{PH_0F} ha eliminado las PÚAS!"
+ },
+ {
+  "id": "0x8610F2",
+  "clase": "combate",
+  "en": "{PH_10} became the\\ncenter of attention!",
+  "es": "¡{PH_10} se ha convertido en el centro de atención!"
+ },
+ {
+  "id": "0x86116B",
+  "clase": "combate",
+  "en": "{PH_10} was subjected\\nto torment!",
+  "es": "¡{PH_10} ha sido sometido a TORMENTO!"
+ },
+ {
+  "id": "0x8611A4",
+  "clase": "combate",
+  "en": "{PH_10} fell for\\nthe Taunt!",
+  "es": "¡{PH_10} ha caído en la MOFA!"
+ },
+ {
+  "id": "0x86136C",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_00} lost\\nall its PP due to the GRUDGE!",
+  "es": "¡La RABIA hizo que {PH_00} de\\n{PH_0F} se quedara sin PP!"
+ },
+ {
+  "id": "0x8613B1",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_14}\\nwas bounced back by MAGIC COAT!",
+  "es": "¡CAPA MÁGICA hizo rebotar\\n{PH_14} de {PH_0F}!"
+ },
+ {
+  "id": "0x861536",
+  "clase": "combate",
+  "en": "{PH_0F} has no\\nmoves left!\\p",
+  "es": "¡{PH_0F} no tiene más movimientos!\\p"
+ },
+ {
+  "id": "0x86154D",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_14}\\nis disabled!\\p",
+  "es": "¡{PH_14} de {PH_0F} queda anulado!\\p"
+ },
+ {
+  "id": "0x861563",
+  "clase": "combate",
+  "en": "{PH_0F} can’t use the same\\nmove in a row due to the Torment!\\p",
+  "es": "¡{PH_0F} no puede usar el mismo movimiento seguido por culpa del TORMENTO!\\p"
+ },
+ {
+  "id": "0x86159C",
+  "clase": "combate",
+  "en": "{PH_0F} can’t use\\n{PH_14} after the Taunt!\\p",
+  "es": "¡{PH_0F} no puede usar {PH_14} tras la MOFA!\\p"
+ },
+ {
+  "id": "0x8615BE",
+  "clase": "combate",
+  "en": "{PH_0F} can’t use the\\nsealed {PH_14}!\\p",
+  "es": "¡{PH_0F} no puede usar {PH_14} sellado!\\p"
+ },
+ {
+  "id": "0x8615DB",
+  "clase": "combate",
+  "en": "{PH_0F} can’t use\\n{PH_14} due to Throat Chop!\\p",
+  "es": "¡{PH_0F} no puede usar {PH_14} por GOLPE MORDAZA!\\p"
+ },
+ {
+  "id": "0x861616",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nraised its SPEED!",
+  "es": "¡{PH_1A} de {PH_13}\\nsubió su VELOCIDAD!"
+ },
+ {
+  "id": "0x86172C",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19}\\nraised its FIRE power!",
+  "es": "¡{PH_19} de {PH_10}\\nreforzó sus ataques de FUEGO!"
+ },
+ {
+  "id": "0x861766",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\ncuts {PH_10}’s attack!",
+  "es": "¡{PH_1A} de {PH_13} reduce el ATAQUE de {PH_10}!"
+ },
+ {
+  "id": "0x86179C",
+  "clase": "combate",
+  "en": "{PH_0F} was hurt by\\n{PH_10}’s {PH_00}!",
+  "es": "¡{PH_0F} ha sufrido daño por {PH_00} de {PH_10}!"
+ },
+ {
+  "id": "0x8619C3",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_1A}\\nprevents {PH_10}’s\\l{PH_19} from working!",
+  "es": "¡{PH_1A} de {PH_13} impide que {PH_19} de {PH_10} funcione!"
+ },
+ {
+  "id": "0x861B17",
+  "clase": "dialogo",
+  "en": "And…\\p",
+  "es": "Y…\\p"
+ },
+ {
+  "id": "0x861C4A",
+  "clase": "combate",
+  "en": "Player battled to a draw against\\n{PH_20} and {PH_21}!",
+  "es": "¡{PH_21} y {PH_20} han\\nempatado contigo!"
+ },
+ {
+  "id": "0x861D43",
+  "clase": "tabla",
+  "en": "The Mirror Move failed!",
+  "es": "¡El MOV. ESPEJO ha fallado!"
+ },
+ {
+  "id": "0x861E89",
+  "clase": "tabla",
+  "en": "It started to snow!",
+  "es": "¡Ha empezado a nevar!"
+ },
+ {
+  "id": "0x861E9D",
+  "clase": "tabla",
+  "en": "Snow continues to fall.",
+  "es": "La nieve sigue cayendo."
+ },
+ {
+  "id": "0x861EB5",
+  "clase": "tabla",
+  "en": "The snow stopped.",
+  "es": "Ha dejado de nevar."
+ },
+ {
+  "id": "0x861EC7",
+  "clase": "tabla",
+  "en": "But it failed to spit up\\na thing!",
+  "es": "¡Pero no ha logrado ESCUPIR nada!"
+ },
+ {
+  "id": "0x861EE9",
+  "clase": "tabla",
+  "en": "But it failed to swallow\\na thing!",
+  "es": "¡Pero no ha logrado TRAGAR nada!"
+ },
+ {
+  "id": "0x861FC0",
+  "clase": "tabla",
+  "en": "All affected CAPTURES will\\nfaint in three turns!",
+  "es": "¡Todas las CAPTURAS afectadas\\nse debilitarán en tres turnos!",
+  "fija": true
+ },
+ {
+  "id": "0x8620D0",
+  "clase": "combate",
+  "en": "{PH_1C} {PH_1D} is\\nabout to use {PLAYER}.\\pWill MARIO change\\nCAPTURES?",
+  "es": "{PH_1C} {PH_1D} está a punto de usar a {PLAYER}.\\p¿Va MARIO a cambiar de CAPTURA?"
+ },
+ {
+  "id": "0x862241",
+  "clase": "dialogo",
+  "en": "{RIVAL} appeared!\\p",
+  "es": "¡{RIVAL} ha aparecido!\\p"
+ },
+ {
+  "id": "0x8622F6",
+  "clase": "combate",
+  "en": "{PH_1C} {PH_1D} sent\\nout {PH_00}!",
+  "es": "¡{PH_1C} {PH_1D} ha sacado a {PH_00}!"
+ },
+ {
+  "id": "0x86238F",
+  "clase": "suelto",
+  "en": "Do it! {PH_00}!",
+  "es": "¡Vamos, {PH_00}!"
+ },
+ {
+  "id": "0x862467",
+  "clase": "suelto",
+  "en": "Wild ",
+  "es": "Salvaje "
+ },
+ {
+  "id": "0x86246D",
+  "clase": "suelto",
+  "en": "Foe ",
+  "es": "Enemigo "
+ },
+ {
+  "id": "0x862473",
+  "clase": "suelto",
+  "en": "Foe",
+  "es": "Enemigo"
+ },
+ {
+  "id": "0x862477",
+  "clase": "suelto",
+  "en": "Ally",
+  "es": "Aliado"
+ },
+ {
+  "id": "0x86247C",
+  "clase": "suelto",
+  "en": "Foe",
+  "es": "Enemigo"
+ },
+ {
+  "id": "0x862480",
+  "clase": "suelto",
+  "en": "Ally",
+  "es": "Aliado"
+ },
+ {
+  "id": "0x862485",
+  "clase": "suelto",
+  "en": "Foe",
+  "es": "Enemigo"
+ },
+ {
+  "id": "0x862489",
+  "clase": "suelto",
+  "en": "Ally",
+  "es": "Aliado"
+ },
+ {
+  "id": "0x86248E",
+  "clase": "combate",
+  "en": "{PH_0F} used\\n{PH_34}!",
+  "es": "¡{PH_0F} ha usado {PH_34}!"
+ },
+ {
+  "id": "0x8624A4",
+  "clase": "tabla",
+  "en": "HP",
+  "es": "PS"
+ },
+ {
+  "id": "0x8624A7",
+  "clase": "tabla",
+  "en": "Attack",
+  "es": "ATAQUE"
+ },
+ {
+  "id": "0x8624AE",
+  "clase": "tabla",
+  "en": "Defense",
+  "es": "DEFENSA"
+ },
+ {
+  "id": "0x8624B6",
+  "clase": "tabla",
+  "en": "Speed",
+  "es": "VELOCIDAD"
+ },
+ {
+  "id": "0x8624BC",
+  "clase": "tabla",
+  "en": "Sp. Atk",
+  "es": "ATQ. ESP."
+ },
+ {
+  "id": "0x8624C4",
+  "clase": "tabla",
+  "en": "Sp. Def",
+  "es": "DEF. ESP."
+ },
+ {
+  "id": "0x862580",
+  "clase": "combate",
+  "en": "{PH_36} {PH_35}\\nused {PH_16}!",
+  "es": "¡{PH_36} {PH_35} ha usado {PH_16}!"
+ },
+ {
+  "id": "0x86258F",
+  "clase": "tabla",
+  "en": "The TRAINER blocked the CAP!",
+  "es": "¡El ENTRENADOR bloqueó la GORRA!",
+  "fija": true
+ },
+ {
+  "id": "0x8625BE",
+  "clase": "tabla",
+  "en": "It dodged the thrown CAP!\\nThis CAPTURE can’t be caught!",
+  "es": "¡Ha esquivado la GORRA lanzada!\\n¡Imposible atrapar esta CAPTURA!",
+  "fija": true
+ },
+ {
+  "id": "0x8625F6",
+  "clase": "tabla",
+  "en": "You missed the CAPTURE!",
+  "es": "¡Has fallado la CAPTURA!"
+ },
+ {
+  "id": "0x86260E",
+  "clase": "tabla",
+  "en": "Oh, no!\\nThe CAPTURE broke free!",
+  "es": "¡Oh, no!\\n¡La CAPTURA se ha liberado!"
+ },
+ {
+  "id": "0x862680",
+  "clase": "combate",
+  "en": "Gotcha!\\n{PH_39} was caught!{WAIT_SE}{PLAY_BGM 60 01}\\p",
+  "es": "¡Lo tengo!\\n¡{PH_39} ha sido capturado!{WAIT_SE}{PLAY_BGM 60 01}\\p"
+ },
+ {
+  "id": "0x86269E",
+  "clase": "combate",
+  "en": "Gotcha!\\n{PH_39} was caught!{WAIT_SE}{PLAY_BGM 60 01}{PAUSE 7F}",
+  "es": "¡Lo tengo!\\n¡{PH_39} ha sido capturado!{WAIT_SE}{PLAY_BGM 60 01}{PAUSE 7F}"
+ },
+ {
+  "id": "0x8626BE",
+  "clase": "combate",
+  "en": "Give a nickname to the\\ncaptured {PH_39}?",
+  "es": "¿Quieres ponerle mote a {PH_39} capturado?"
+ },
+ {
+  "id": "0x8626E2",
+  "clase": "combate",
+  "en": "{PH_39} was sent to\\n{PH_27} PC.",
+  "es": "{PH_39} ha sido enviado al PC de {PH_27}."
+ },
+ {
+  "id": "0x8626F8",
+  "clase": "suelto",
+  "en": "someone’s",
+  "es": "alguien"
+ },
+ {
+  "id": "0x862702",
+  "clase": "suelto",
+  "en": "E. GADD’s",
+  "es": "PROFESOR FESOR"
+ },
+ {
+  "id": "0x86270C",
+  "clase": "combate",
+  "en": "{PH_39}’s data was\\nadded to the TATTLEDEX.\\p",
+  "es": "Los datos de {PH_39} se han añadido a la TATTLEDEX.\\p"
+ },
+ {
+  "id": "0x8627E1",
+  "clase": "combate",
+  "en": "{PH_13}’s {PH_16}\\nhealed its frostbite!",
+  "es": "¡{PH_16} de {PH_13} ha curado su congelación!"
+ },
+ {
+  "id": "0x862973",
+  "clase": "dialogo",
+  "en": "SONIC endured\\nthe hit through sheer will!\\pSONIC is weakened, now’s your chance!\\nThrow CAPs!{PAUSE 40}",
+  "es": "¡SONIC ha aguantado el golpe a base de pura voluntad!\\p¡SONIC está debilitado, es tu oportunidad!\\n¡Lanza GORRAS!{PAUSE 40}"
+ },
+ {
+  "id": "0x8629D2",
+  "clase": "combate",
+  "en": "{PH_10} endured\\nthe hit using {PH_19}!",
+  "es": "¡{PH_10} ha aguantado el golpe usando {PH_19}!"
+ },
+ {
+  "id": "0x8629EF",
+  "clase": "combate",
+  "en": "{PH_0F} became fully charged\\ndue to its {PH_16}!",
+  "es": "¡{PH_0F} se ha cargado por completo gracias a {PH_16}!"
+ },
+ {
+  "id": "0x862A16",
+  "clase": "combate",
+  "en": "{PH_0F} was hurt\\nby its {PH_16}!",
+  "es": "¡{PH_0F} ha sufrido daño por {PH_16}!"
+ },
+ {
+  "id": "0x862A2D",
+  "clase": "combate",
+  "en": "{PH_11} was badly\\npoisoned by the {PH_16}!",
+  "es": "¡{PH_11} ha sido gravemente envenenado por {PH_16}!"
+ },
+ {
+  "id": "0x862A4E",
+  "clase": "combate",
+  "en": "{PH_11} was burned\\nby the {PH_16}!",
+  "es": "¡{PH_11} ha sido quemado por {PH_16}!"
+ },
+ {
+  "id": "0x862A67",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_19} activates!",
+  "es": "¡{PH_19} de {PH_10} se activa!"
+ },
+ {
+  "id": "0x862A7A",
+  "clase": "tabla",
+  "en": "Gravity intensified!",
+  "es": "¡La GRAVEDAD se ha intensificado!"
+ },
+ {
+  "id": "0x862A8F",
+  "clase": "combate",
+  "en": "{PH_10} was\\nidentified!",
+  "es": "¡{PH_10} ha sido identificado!"
+ },
+ {
+  "id": "0x862AA2",
+  "clase": "combate",
+  "en": "{PH_10} woke up!",
+  "es": "¡{PH_10} se ha despertado!"
+ },
+ {
+  "id": "0x862AAE",
+  "clase": "combate",
+  "en": "{PH_0F} stole and\\nate {PH_10}’s {PH_16}!",
+  "es": "¡{PH_0F} ha robado y se ha comido {PH_16} de {PH_10}!"
+ },
+ {
+  "id": "0x862AC8",
+  "clase": "combate",
+  "en": "The tailwind blew from\\nbehind {PH_38} team!",
+  "es": "¡VIENTO AFÍN sopla a favor del equipo {PH_38}!"
+ },
+ {
+  "id": "0x862AEF",
+  "clase": "combate",
+  "en": "{PH_0F} went back\\nto {PH_36} {PH_35}!",
+  "es": "¡{PH_0F} ha vuelto con {PH_36} {PH_35}!"
+ },
+ {
+  "id": "0x862B06",
+  "clase": "combate",
+  "en": "{PH_10} can’t use\\nitems anymore!",
+  "es": "¡{PH_10} ya no puede usar objetos!"
+ },
+ {
+  "id": "0x862B22",
+  "clase": "combate",
+  "en": "{PH_0F} flung its\\n{PH_16}!",
+  "es": "¡{PH_0F} ha lanzado su {PH_16}!"
+ },
+ {
+  "id": "0x862B33",
+  "clase": "combate",
+  "en": "{PH_10} was prevented\\nfrom healing!",
+  "es": "¡{PH_10} no puede curarse!"
+ },
+ {
+  "id": "0x862B52",
+  "clase": "combate",
+  "en": "{PH_0F} switched its\\nAttack and Defense!",
+  "es": "¡{PH_0F} ha intercambiado su ATAQUE y su DEFENSA!"
+ },
+ {
+  "id": "0x862B76",
+  "clase": "combate",
+  "en": "{PH_10}’s ability\\nwas suppressed!",
+  "es": "¡La habilidad de {PH_10} ha sido anulada!"
+ },
+ {
+  "id": "0x862B93",
+  "clase": "combate",
+  "en": "The {PH_14} shielded {PH_38}\\nteam from critical hits!",
+  "es": "¡{PH_14} protege al equipo {PH_38} de los golpes críticos!"
+ },
+ {
+  "id": "0x862BBF",
+  "clase": "combate",
+  "en": "{PH_0F} switched all its\\nchanges to its Attack and\\pSp. Atk with the target!",
+  "es": "¡{PH_0F} ha cambiado todas sus variaciones de ATAQUE!\\p¡Y las de ATQ. ESP. con el objetivo!"
+ },
+ {
+  "id": "0x862C06",
+  "clase": "combate",
+  "en": "{PH_0F} switched all its\\nchanges to its Defense and\\pSp. Def with the target!",
+  "es": "¡{PH_0F} ha cambiado todas sus variaciones de DEFENSA!\\p¡Y las de DEF. ESP. con el objetivo!"
+ },
+ {
+  "id": "0x862C4E",
+  "clase": "combate",
+  "en": "{PH_10} acquired\\n{PH_19}!",
+  "es": "¡{PH_10} ha adquirido {PH_19}!"
+ },
+ {
+  "id": "0x862C5E",
+  "clase": "tabla",
+  "en": "Poison Spikes were scattered all\\naround the opposing team’s feet!",
+  "es": "¡Se han esparcido PÚAS TÓXICAS\\na los pies del equipo rival!",
+  "fija": true
+ },
+ {
+  "id": "0x862CA0",
+  "clase": "combate",
+  "en": "{PH_0F} switched stat changes\\nwith the target!",
+  "es": "¡{PH_0F} ha intercambiado las variaciones de estadísticas con el objetivo!"
+ },
+ {
+  "id": "0x862CCA",
+  "clase": "combate",
+  "en": "{PH_0F} surrounded itself\\nwith a veil of water!",
+  "es": "¡{PH_0F} se ha envuelto en un velo de agua!"
+ },
+ {
+  "id": "0x862CF5",
+  "clase": "combate",
+  "en": "{PH_0F} levitated on\\nelectromagnetism!",
+  "es": "¡{PH_0F} ha levitado por electromagnetismo!"
+ },
+ {
+  "id": "0x862D17",
+  "clase": "combate",
+  "en": "{PH_0F} twisted\\nthe dimensions!",
+  "es": "¡{PH_0F} ha retorcido las dimensiones!"
+ },
+ {
+  "id": "0x862D32",
+  "clase": "combate",
+  "en": "Pointed stones float in the air\\naround {PH_3B} team!",
+  "es": "¡Piedras puntiagudas flotan en el aire alrededor del equipo {PH_3B}!"
+ },
+ {
+  "id": "0x862D62",
+  "clase": "tabla",
+  "en": "It became cloaked in mystical\\nmoonlight!",
+  "es": "¡Se ha envuelto en la mística\\nluz de la luna!",
+  "fija": true
+ },
+ {
+  "id": "0x862D8B",
+  "clase": "combate",
+  "en": "{PH_10} became\\ntrapped by swirling magma!",
+  "es": "¡{PH_10} ha quedado atrapado por un remolino de magma!"
+ },
+ {
+  "id": "0x862DB0",
+  "clase": "combate",
+  "en": "{PH_0F} vanished\\ninstantly!",
+  "es": "¡{PH_0F} ha desaparecido al instante!"
+ },
+ {
+  "id": "0x862DC7",
+  "clase": "combate",
+  "en": "{PH_14} protected\\n{PH_38} team!",
+  "es": "¡{PH_14} ha protegido al equipo {PH_38}!"
+ },
+ {
+  "id": "0x862DDD",
+  "clase": "combate",
+  "en": "{PH_0F} shared its\\nguard with the target!",
+  "es": "¡{PH_0F} ha compartido su guardia con el objetivo!"
+ },
+ {
+  "id": "0x862E02",
+  "clase": "combate",
+  "en": "{PH_0F} shared its\\npower with the target!",
+  "es": "¡{PH_0F} ha compartido su poder con el objetivo!"
+ },
+ {
+  "id": "0x862E27",
+  "clase": "tabla",
+  "en": "It created a bizarre area in which the\\nDefense and Sp. Def stats are swapped!",
+  "es": "¡Se ha creado una zona extraña donde\\nse intercambian DEFENSA y DEF. ESP.!",
+  "fija": true
+ },
+ {
+  "id": "0x862E75",
+  "clase": "combate",
+  "en": "{PH_0F} became nimble!",
+  "es": "¡{PH_0F} se ha vuelto ágil!"
+ },
+ {
+  "id": "0x862E87",
+  "clase": "combate",
+  "en": "{PH_10} was hurled\\ninto the air!",
+  "es": "¡{PH_10} ha sido lanzado al aire!"
+ },
+ {
+  "id": "0x862EA3",
+  "clase": "tabla",
+  "en": "It created a bizarre area in which\\nPokémon’s held items lose their effects!",
+  "es": "¡Se ha creado una zona extraña donde\\nlos objetos equipados pierden efecto!",
+  "fija": true
+ },
+ {
+  "id": "0x862EEF",
+  "clase": "combate",
+  "en": "{PH_10} fell\\nstraight down!",
+  "es": "¡{PH_10} ha caído en picado!"
+ },
+ {
+  "id": "0x862F06",
+  "clase": "combate",
+  "en": "{PH_10} transformed\\ninto the {PH_00} type!",
+  "es": "¡{PH_10} se ha transformado en tipo {PH_00}!"
+ },
+ {
+  "id": "0x862F27",
+  "clase": "combate",
+  "en": "{PH_10} acquired\\nSimple!",
+  "es": "¡{PH_10} ha adquirido Simple!"
+ },
+ {
+  "id": "0x862F3B",
+  "clase": "combate",
+  "en": "{PH_10}\\ntook the kind offer!",
+  "es": "¡{PH_10} ha aceptado la amable oferta!"
+ },
+ {
+  "id": "0x862F53",
+  "clase": "combate",
+  "en": "{PH_10}’s stat changes\\nwere removed!",
+  "es": "¡Se han eliminado las variaciones de estadísticas de {PH_10}!"
+ },
+ {
+  "id": "0x862F73",
+  "clase": "combate",
+  "en": "{PH_0F} and\\n{PH_13} switched places!",
+  "es": "¡{PH_0F} y {PH_13} han intercambiado sus posiciones!"
+ },
+ {
+  "id": "0x862F8E",
+  "clase": "combate",
+  "en": "{PH_10}’s HP was restored!",
+  "es": "¡Los PS de {PH_10} se han restaurado!"
+ },
+ {
+  "id": "0x862FA4",
+  "clase": "combate",
+  "en": "{PH_0F} took\\n{PH_10} into the sky!",
+  "es": "¡{PH_0F} se ha llevado a {PH_10} al cielo!"
+ },
+ {
+  "id": "0x862FBD",
+  "clase": "combate",
+  "en": "{PH_10} was freed\\nfrom the Sky Drop!",
+  "es": "¡{PH_10} se ha liberado de CAÍDA LIBRE!"
+ },
+ {
+  "id": "0x862FDD",
+  "clase": "combate",
+  "en": "{PH_10}’s move\\nwas postponed!",
+  "es": "¡El movimiento de {PH_10} se ha aplazado!"
+ },
+ {
+  "id": "0x862FF6",
+  "clase": "combate",
+  "en": "{PH_0F}’s type\\nchanged to match the {PH_10}’s!",
+  "es": "¡El tipo de {PH_0F} ha cambiado para igualar al de {PH_10}!"
+ },
+ {
+  "id": "0x86301B",
+  "clase": "combate",
+  "en": "{PH_10} received {PH_16}\\nfrom {PH_0F}",
+  "es": "{PH_10} ha recibido {PH_16} de {PH_0F}"
+ },
+ {
+  "id": "0x863032",
+  "clase": "combate",
+  "en": "{PH_0F} can\\nuse items again!",
+  "es": "¡{PH_0F} puede volver a usar objetos!"
+ },
+ {
+  "id": "0x86304A",
+  "clase": "tabla",
+  "en": "electromagnetism",
+  "es": "electromagnetismo"
+ },
+ {
+  "id": "0x86305B",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_00}\\nwore off!",
+  "es": "¡{PH_00} de {PH_0F} se ha agotado!"
+ },
+ {
+  "id": "0x86306D",
+  "clase": "combate",
+  "en": "{PH_0F} can\\nuse sound-based moves again!",
+  "es": "¡{PH_0F} puede volver a usar movimientos de sonido!"
+ },
+ {
+  "id": "0x863091",
+  "clase": "combate",
+  "en": "{PH_0F} was freed\\nfrom the telekinesis!",
+  "es": "¡{PH_0F} se ha liberado de la TELEQUINESIS!"
+ },
+ {
+  "id": "0x8630B4",
+  "clase": "combate",
+  "en": "{PH_37} team’s tailwind\\npetered out!",
+  "es": "¡El VIENTO AFÍN del equipo {PH_37} se ha agotado!"
+ },
+ {
+  "id": "0x8630D4",
+  "clase": "combate",
+  "en": "{PH_37} team’s Lucky Chant\\nwore off!",
+  "es": "¡El CONJURO del equipo {PH_37} se ha agotado!"
+ },
+ {
+  "id": "0x8630F4",
+  "clase": "tabla",
+  "en": "The twisted dimensions returned to\\nnormal!",
+  "es": "¡Las dimensiones retorcidas han\\nvuelto a la normalidad!",
+  "fija": true
+ },
+ {
+  "id": "0x86311F",
+  "clase": "tabla",
+  "en": "Wonder Room wore off, and Defense\\nand Sp. Def stats returned to normal!",
+  "es": "¡La ZONA EXTRAÑA se ha agotado y\\nDEFENSA y DEF. ESP. han vuelto a la normalidad!",
+  "fija": true
+ },
+ {
+  "id": "0x863167",
+  "clase": "tabla",
+  "en": "Magic Room wore off, and held items’\\neffects returned to normal!",
+  "es": "¡La ZONA MÁGICA se ha agotado y los\\nobjetos equipados recuperan su efecto!",
+  "fija": true
+ }
+]

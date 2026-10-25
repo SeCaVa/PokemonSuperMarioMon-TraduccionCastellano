@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "0x42BF00",
+  "clase": "tabla",
+  "en": "Ignores stat changes.",
+  "es": "Ignora cambios de stats."
+ },
+ {
+  "id": "0x42BF16",
+  "clase": "tabla",
+  "en": "Ups “not very effective”.",
+  "es": "Sube “no es muy eficaz”."
+ },
+ {
+  "id": "0x42BF30",
+  "clase": "tabla",
+  "en": "Weakens “supereffective”.",
+  "es": "Debilita “muy eficaz”."
+ },
+ {
+  "id": "0x42BF4A",
+  "clase": "tabla",
+  "en": "Takes a while to get going.",
+  "es": "Tarda en arrancar."
+ },
+ {
+  "id": "0x42BF66",
+  "clase": "tabla",
+  "en": "Hits Ghost-type CAPTURE.",
+  "es": "Golpea a CAPTURAS Fantasma."
+ },
+ {
+  "id": "0x42BF7F",
+  "clase": "tabla",
+  "en": "Draws in Water moves.",
+  "es": "Atrae movimientos Agua."
+ },
+ {
+  "id": "0x42BF95",
+  "clase": "tabla",
+  "en": "HP recovery in Hail or Snow.",
+  "es": "Cura PS con granizo/nieve."
+ },
+ {
+  "id": "0x42BFB2",
+  "clase": "tabla",
+  "en": "Summons a Snowstorm.",
+  "es": "Invoca una ventisca."
+ },
+ {
+  "id": "0x42BFC7",
+  "clase": "tabla",
+  "en": "May gather Honey.",
+  "es": "Puede recoger miel."
+ },
+ {
+  "id": "0x42BFD9",
+  "clase": "tabla",
+  "en": "Checks a foe’s item.",
+  "es": "Ve el objeto del rival."
+ },
+ {
+  "id": "0x42BFEE",
+  "clase": "tabla",
+  "en": "Boosts moves with recoil.",
+  "es": "Aumenta movs. de retroceso."
+ },
+ {
+  "id": "0x42C008",
+  "clase": "tabla",
+  "en": "Changes type to its Plate.",
+  "es": "Cambia al tipo de su Tabla."
+ },
+ {
+  "id": "0x42C023",
+  "clase": "tabla",
+  "en": "Allies power up in sunshine.",
+  "es": "Aliados más fuertes con sol."
+ },
+ {
+  "id": "0x42C040",
+  "clase": "tabla",
+  "en": "Damages sleeping CAPTURE.",
+  "es": "Daña a CAPTURAS dormidas."
+ },
+ {
+  "id": "0x42C05A",
+  "clase": "tabla",
+  "en": "Steals the foe’s held item.",
+  "es": "Roba el objeto del rival."
+ },
+ {
+  "id": "0x42C076",
+  "clase": "tabla",
+  "en": "Trades effects for power.",
+  "es": "Cambia efecto por potencia."
+ },
+ {
+  "id": "0x42C090",
+  "clase": "tabla",
+  "en": "Inverts stat changes.",
+  "es": "Invierte cambios de stats."
+ },
+ {
+  "id": "0x42C0A6",
+  "clase": "tabla",
+  "en": "Foes can’t eat Berries.",
+  "es": "Rivales no comen bayas."
+ },
+ {
+  "id": "0x42C0BE",
+  "clase": "tabla",
+  "en": "Lowered stats up Attack.",
+  "es": "Sube Ataque si baja algo."
+ },
+ {
+  "id": "0x42C0D7",
+  "clase": "tabla",
+  "en": "Gives up at half HP.",
+  "es": "Se rinde a mitad de PS."
+ },
+ {
+  "id": "0x42C0EC",
+  "clase": "tabla",
+  "en": "Disables moves on contact.",
+  "es": "Bloquea movs. de contacto."
+ },
+ {
+  "id": "0x42C107",
+  "clase": "tabla",
+  "en": "Heals partner CAPTURE.",
+  "es": "Cura a la CAPTURA aliada."
+ },
+ {
+  "id": "0x42C11E",
+  "clase": "tabla",
+  "en": "Lowers damage to partner.",
+  "es": "Reduce el daño al aliado."
+ },
+ {
+  "id": "0x42C138",
+  "clase": "tabla",
+  "en": "Its stats change when hit.",
+  "es": "Cambia stats al golpear."
+ },
+ {
+  "id": "0x42C153",
+  "clase": "tabla",
+  "en": "Doubles weight.",
+  "es": "Duplica el peso."
+ },
+ {
+  "id": "0x42C163",
+  "clase": "tabla",
+  "en": "Halves weight.",
+  "es": "Reduce el peso a la mitad."
+ },
+ {
+  "id": "0x42C172",
+  "clase": "tabla",
+  "en": "Halves damage at full HP.",
+  "es": "Mitad de daño con PS llenos."
+ },
+ {
+  "id": "0x42C18C",
+  "clase": "tabla",
+  "en": "Ups Attack if poisoned.",
+  "es": "Sube Ataque si envenenado."
+ },
+ {
+  "id": "0x42C1A4",
+  "clase": "tabla",
+  "en": "Ups Sp. Atk if burned.",
+  "es": "Sube Atq. Esp. si quemado."
+ },
+ {
+  "id": "0x42C1BB",
+  "clase": "tabla",
+  "en": "May recycle a used Berry.",
+  "es": "Puede reciclar una baya."
+ },
+ {
+  "id": "0x42C1D5",
+  "clase": "tabla",
+  "en": "Can’t be damaged by an ally.",
+  "es": "No le puede dañar un aliado."
+ },
+ {
+  "id": "0x42C1F2",
+  "clase": "tabla",
+  "en": "Stats change gradually.",
+  "es": "Cambios de stats graduales."
+ },
+ {
+  "id": "0x42C20A",
+  "clase": "tabla",
+  "en": "Blocks weather and powder.",
+  "es": "Bloquea clima y polvos."
+ },
+ {
+  "id": "0x42C225",
+  "clase": "tabla",
+  "en": "Prevents Defense loss.",
+  "es": "Evita la pérdida de Defensa."
+ },
+ {
+  "id": "0x42C23C",
+  "clase": "tabla",
+  "en": "Ups Speed in a sandstorm.",
+  "es": "Sube Vel. con arena."
+ },
+ {
+  "id": "0x42C256",
+  "clase": "tabla",
+  "en": "May avoid status problems.",
+  "es": "Puede evitar estados."
+ },
+ {
+  "id": "0x42C271",
+  "clase": "tabla",
+  "en": "Moving last boosts power.",
+  "es": "Actuar último da potencia."
+ },
+ {
+  "id": "0x42C28B",
+  "clase": "tabla",
+  "en": "Appears as a partner.",
+  "es": "Aparece como aliado."
+ },
+ {
+  "id": "0x42C2A1",
+  "clase": "tabla",
+  "en": "Transforms into the foe.",
+  "es": "Se transforma en el rival."
+ },
+ {
+  "id": "0x42C2BA",
+  "clase": "tabla",
+  "en": "Passes through barriers.",
+  "es": "Atraviesa barreras."
+ },
+ {
+  "id": "0x42C2D3",
+  "clase": "tabla",
+  "en": "Spreads with contact.",
+  "es": "Se propaga por contacto."
+ },
+ {
+  "id": "0x42C2E9",
+  "clase": "tabla",
+  "en": "KOs raise Attack.",
+  "es": "Los KO suben Ataque."
+ },
+ {
+  "id": "0x42C2FB",
+  "clase": "tabla",
+  "en": "Dark hits raise Attack.",
+  "es": "Golpes Siniestros: sube Atq."
+ },
+ {
+  "id": "0x42C313",
+  "clase": "tabla",
+  "en": "Raises Speed when scared.",
+  "es": "Sube Vel. al asustarse."
+ },
+ {
+  "id": "0x42C32D",
+  "clase": "tabla",
+  "en": "Reflects status moves.",
+  "es": "Refleja ataques de estado."
+ },
+ {
+  "id": "0x42C344",
+  "clase": "tabla",
+  "en": "Grass increases Attack.",
+  "es": "Planta sube Ataque."
+ },
+ {
+  "id": "0x42C35C",
+  "clase": "tabla",
+  "en": "Status moves go first.",
+  "es": "Movs. de estado van primero."
+ },
+ {
+  "id": "0x42C373",
+  "clase": "tabla",
+  "en": "Powers up in a sandstorm.",
+  "es": "Potencia con arena."
+ },
+ {
+  "id": "0x42C38D",
+  "clase": "tabla",
+  "en": "Transforms at half HP.",
+  "es": "Se transforma a mitad de PS."
+ },
+ {
+  "id": "0x42C3A4",
+  "clase": "tabla",
+  "en": "Raises party accuracy.",
+  "es": "Sube la precisión del equipo."
+ },
+ {
+  "id": "0x42C3BB",
+  "clase": "tabla",
+  "en": "Prevents limiting of moves.",
+  "es": "Evita limitar movimientos."
+ },
+ {
+  "id": "0x42C3D7",
+  "clase": "tabla",
+  "en": "Protects Grass-types.",
+  "es": "Protege tipos Planta."
+ },
+ {
+  "id": "0x42C3ED",
+  "clase": "tabla",
+  "en": "Eating Berries restores HP.",
+  "es": "Comer bayas restaura PS."
+ },
+ {
+  "id": "0x42C409",
+  "clase": "tabla",
+  "en": "Changes type to used move.",
+  "es": "Cambia al tipo del ataque."
+ },
+ {
+  "id": "0x42C424",
+  "clase": "tabla",
+  "en": "Raises Defense.",
+  "es": "Sube Defensa."
+ },
+ {
+  "id": "0x42C434",
+  "clase": "tabla",
+  "en": "Avoids some projectiles.",
+  "es": "Evita algunos proyectiles."
+ },
+ {
+  "id": "0x42C44D",
+  "clase": "tabla",
+  "en": "Lowered stats up Sp. Atk.",
+  "es": "Sube Atq. Esp. si baja algo."
+ },
+ {
+  "id": "0x42C467",
+  "clase": "tabla",
+  "en": "Boosts biting moves.",
+  "es": "Potencia movs. de mordisco."
+ },
+ {
+  "id": "0x42C47C",
+  "clase": "tabla",
+  "en": "Normal moves become Ice.",
+  "es": "Normal pasa a Hielo."
+ },
+ {
+  "id": "0x42C495",
+  "clase": "tabla",
+  "en": "Prevents party from sleep.",
+  "es": "Equipo no se duerme."
+ },
+ {
+  "id": "0x42C4B0",
+  "clase": "tabla",
+  "en": "Transforms as it battles.",
+  "es": "Se transforma en combate."
+ },
+ {
+  "id": "0x42C4CA",
+  "clase": "tabla",
+  "en": "Flying moves go first.",
+  "es": "Movs. Volador van primero."
+ },
+ {
+  "id": "0x42C4E1",
+  "clase": "tabla",
+  "en": "Boosts pulse moves.",
+  "es": "Potencia ataques de pulso."
+ },
+ {
+  "id": "0x42C4F5",
+  "clase": "tabla",
+  "en": "Ups Defense in grass.",
+  "es": "Sube Defensa en hierba."
+ },
+ {
+  "id": "0x42C50B",
+  "clase": "tabla",
+  "en": "Passes its item to an ally.",
+  "es": "Pasa su objeto a un aliado."
+ },
+ {
+  "id": "0x42C527",
+  "clase": "tabla",
+  "en": "Boosts contact moves.",
+  "es": "Potencia movs. de contacto."
+ },
+ {
+  "id": "0x42C53D",
+  "clase": "tabla",
+  "en": "Normal moves become Fairy.",
+  "es": "Normal se vuelve Hada."
+ },
+ {
+  "id": "0x42C558",
+  "clase": "tabla",
+  "en": "Lowers Speed on contact.",
+  "es": "Baja Velocidad al contacto."
+ },
+ {
+  "id": "0x42C571",
+  "clase": "tabla",
+  "en": "Normal moves become Flying.",
+  "es": "Normal pasa a Volador."
+ },
+ {
+  "id": "0x42C58D",
+  "clase": "suelto",
+  "en": "Normal moves become Psychic.",
+  "es": "Los movimientos Normal se vuelven Psíquico."
+ },
+ {
+  "id": "0x42C5AA",
+  "clase": "tabla",
+  "en": "Moves hit twice.",
+  "es": "Ataques golpean dos veces."
+ },
+ {
+  "id": "0x42C5BB",
+  "clase": "tabla",
+  "en": "Boosts Dark moves.",
+  "es": "Potencia movs. Siniestros."
+ },
+ {
+  "id": "0x42C5CE",
+  "clase": "tabla",
+  "en": "Boosts Fairy moves.",
+  "es": "Potencia movimientos Hada."
+ },
+ {
+  "id": "0x42C5E2",
+  "clase": "tabla",
+  "en": "Reverse aura abilities.",
+  "es": "Invierte hab. de aura."
+ },
+ {
+  "id": "0x42C5FA",
+  "clase": "tabla",
+  "en": "Summons heavy rain.",
+  "es": "Invoca lluvia intensa."
+ },
+ {
+  "id": "0x42C60E",
+  "clase": "tabla",
+  "en": "Summons intense sunlight.",
+  "es": "Invoca sol intenso."
+ },
+ {
+  "id": "0x42C628",
+  "clase": "tabla",
+  "en": "Summons strong winds.",
+  "es": "Invoca vientos fuertes."
+ },
+ {
+  "id": "0x42C63E",
+  "clase": "tabla",
+  "en": "Boosts Defense when hit.",
+  "es": "Sube Defensa si lo golpean."
+ },
+ {
+  "id": "0x42C657",
+  "clase": "tabla",
+  "en": "Flees at half HP.",
+  "es": "Huye con mitad de PS."
+ },
+ {
+  "id": "0x42C669",
+  "clase": "tabla",
+  "en": "Water boosts Defense.",
+  "es": "El agua sube Defensa."
+ },
+ {
+  "id": "0x42C67F",
+  "clase": "tabla",
+  "en": "Criticals poisoned foes.",
+  "es": "Crítico a rival envenenado."
+ },
+ {
+  "id": "0x42C698",
+  "clase": "tabla",
+  "en": "Shell breaks at half HP.",
+  "es": "Rompe concha a mitad de PS."
+ },
+ {
+  "id": "0x42C6B1",
+  "clase": "tabla",
+  "en": "Stronger as foes switch in.",
+  "es": "Más fuerte al entrar rival."
+ },
+ {
+  "id": "0x42C6CD",
+  "clase": "tabla",
+  "en": "Guards from fire and burns.",
+  "es": "Evita fuego y quemaduras."
+ },
+ {
+  "id": "0x42C6E9",
+  "clase": "tabla",
+  "en": "Powers up Steel moves.",
+  "es": "Potencia ataques de Acero."
+ },
+ {
+  "id": "0x42C700",
+  "clase": "tabla",
+  "en": "Boosts Sp. Atk at low HP.",
+  "es": "Sube Atq. Esp. con poco PS."
+ },
+ {
+  "id": "0x42C71A",
+  "clase": "tabla",
+  "en": "Raises Speed in Hail or Snow.",
+  "es": "Sube Vel. con granizo/nieve."
+ },
+ {
+  "id": "0x42C738",
+  "clase": "tabla",
+  "en": "Never makes contact.",
+  "es": "Nunca hace contacto."
+ },
+ {
+  "id": "0x42C74D",
+  "clase": "tabla",
+  "en": "Makes sound moves Water.",
+  "es": "Ataques de sonido son Agua."
+ },
+ {
+  "id": "0x42C766",
+  "clase": "tabla",
+  "en": "Healing moves go first.",
+  "es": "Movs. curativos van primero."
+ },
+ {
+  "id": "0x42C77E",
+  "clase": "tabla",
+  "en": "Normal moves turn Electric.",
+  "es": "Normal pasa a Eléctrico."
+ },
+ {
+  "id": "0x42C79A",
+  "clase": "tabla",
+  "en": "Faster on electricity.",
+  "es": "Más rápido con electricidad."
+ },
+ {
+  "id": "0x42C7B1",
+  "clase": "tabla",
+  "en": "Forms a school when strong.",
+  "es": "Forma banco si está fuerte."
+ },
+ {
+  "id": "0x42C7CD",
+  "clase": "tabla",
+  "en": "Decoy protects it once.",
+  "es": "Señuelo lo protege una vez."
+ },
+ {
+  "id": "0x42C7E5",
+  "clase": "tabla",
+  "en": "Changes form after a KO.",
+  "es": "Cambia de forma tras un KO."
+ },
+ {
+  "id": "0x42C7FE",
+  "clase": "tabla",
+  "en": "Chaos Emeralds in a pinch.",
+  "es": "Chaos Emeralds en apuros."
+ },
+ {
+  "id": "0x42C819",
+  "clase": "tabla",
+  "en": "Poisons any type.",
+  "es": "Envenena a cualquier tipo."
+ },
+ {
+  "id": "0x42C82B",
+  "clase": "tabla",
+  "en": "Always drowsing.",
+  "es": "Siempre adormilado."
+ },
+ {
+  "id": "0x42C83C",
+  "clase": "tabla",
+  "en": "Protects from priority.",
+  "es": "Protege de prioridad."
+ },
+ {
+  "id": "0x42C854",
+  "clase": "tabla",
+  "en": "Hurts foe when defeated.",
+  "es": "Daña al rival al caer."
+ },
+ {
+  "id": "0x42C86D",
+  "clase": "tabla",
+  "en": "Dances along with others.",
+  "es": "Baila junto a los demás."
+ },
+ {
+  "id": "0x42C887",
+  "clase": "tabla",
+  "en": "Boosts ally’s Sp. Atk.",
+  "es": "Potencia Atq. Esp. aliado."
+ },
+ {
+  "id": "0x42C89E",
+  "clase": "tabla",
+  "en": "Tougher but flammable.",
+  "es": "Más duro pero inflamable."
+ },
+ {
+  "id": "0x42C8B5",
+  "clase": "tabla",
+  "en": "KOs raise Sp. Atk.",
+  "es": "Los KO suben Ataque Esp."
+ },
+ {
+  "id": "0x42C8DE",
+  "clase": "tabla",
+  "en": "Copies ally’s ability.",
+  "es": "Copia habilidad del aliado."
+ },
+ {
+  "id": "0x42C8F5",
+  "clase": "tabla",
+  "en": "KOs boost best stat.",
+  "es": "KO suben su mejor stat."
+ },
+ {
+  "id": "0x42C90A",
+  "clase": "tabla",
+  "en": "Memories change its type.",
+  "es": "Los discos cambian su tipo."
+ },
+ {
+  "id": "0x42C924",
+  "clase": "tabla",
+  "en": "Field becomes Electric.",
+  "es": "Crea Campo Eléctrico."
+ },
+ {
+  "id": "0x42C93C",
+  "clase": "tabla",
+  "en": "Field becomes weird.",
+  "es": "El campo se vuelve extraño."
+ },
+ {
+  "id": "0x42C951",
+  "clase": "tabla",
+  "en": "Field becomes misty.",
+  "es": "Crea Campo de Niebla."
+ },
+ {
+  "id": "0x42C966",
+  "clase": "tabla",
+  "en": "Field becomes grassy.",
+  "es": "Crea Campo de Hierba."
+ },
+ {
+  "id": "0x42C97C",
+  "clase": "tabla",
+  "en": "Prevents stat reduction.",
+  "es": "Evita bajadas de stats."
+ },
+ {
+  "id": "0x42C995",
+  "clase": "tabla",
+  "en": "Ups “supereffective”.",
+  "es": "Sube “muy eficaz”."
+ },
+ {
+  "id": "0x42C9AB",
+  "clase": "tabla",
+  "en": "Ups Attack on entry.",
+  "es": "Sube Ataque al entrar."
+ },
+ {
+  "id": "0x42C9C0",
+  "clase": "tabla",
+  "en": "Ups Defense on entry.",
+  "es": "Sube Defensa al entrar."
+ },
+ {
+  "id": "0x42C9D6",
+  "clase": "tabla",
+  "en": "Changes type to move’s.",
+  "es": "Cambia al tipo del ataque."
+ },
+ {
+  "id": "0x42C9EE",
+  "clase": "tabla",
+  "en": "Fetches failed Poké Ball.",
+  "es": "Recupera Poké Ball fallida."
+ },
+ {
+  "id": "0x42CA08",
+  "clase": "tabla",
+  "en": "Lower Speed of all when hit.",
+  "es": "Baja Vel. a todos al golpear."
+ },
+ {
+  "id": "0x42CA25",
+  "clase": "tabla",
+  "en": "Ignores foe’s redirection.",
+  "es": "Ignora desvíos del rival."
+ },
+ {
+  "id": "0x42CA40",
+  "clase": "tabla",
+  "en": "Reflect stat decreases.",
+  "es": "Refleja bajadas de stats."
+ },
+ {
+  "id": "0x42CA58",
+  "clase": "tabla",
+  "en": "If hit, spits prey from sea.",
+  "es": "Escupe presas si lo golpean."
+ },
+ {
+  "id": "0x42CA75",
+  "clase": "tabla",
+  "en": "Ignores foe’s redirection.",
+  "es": "Ignora desvíos del rival."
+ },
+ {
+  "id": "0x42CA90",
+  "clase": "tabla",
+  "en": "Fire or Water hits up Speed.",
+  "es": "Fuego o Agua suben Vel."
+ },
+ {
+  "id": "0x42CAAD",
+  "clase": "tabla",
+  "en": "Ups and resists sound.",
+  "es": "Potencia y resiste sonido."
+ },
+ {
+  "id": "0x42CAC4",
+  "clase": "tabla",
+  "en": "Creates a sandstorm if hit.",
+  "es": "Crea tormenta si lo golpean."
+ },
+ {
+  "id": "0x42CAE0",
+  "clase": "tabla",
+  "en": "Halves special damage.",
+  "es": "Mitad de daño especial."
+ },
+ {
+  "id": "0x42CAF7",
+  "clase": "tabla",
+  "en": "Doubles effect of Berries.",
+  "es": "Duplica efecto de bayas."
+ },
+ {
+  "id": "0x42CB12",
+  "clase": "tabla",
+  "en": "Hail or Snow renew free hit.",
+  "es": "Granizo/nieve: otro disfraz."
+ },
+ {
+  "id": "0x42CB2F",
+  "clase": "tabla",
+  "en": "Powers up ally moves.",
+  "es": "Potencia ataques aliados."
+ },
+ {
+  "id": "0x42CB45",
+  "clase": "tabla",
+  "en": "Changes type on terrain.",
+  "es": "Cambia tipo según terreno."
+ },
+ {
+  "id": "0x42CB5E",
+  "clase": "tabla",
+  "en": "Removes walls of light.",
+  "es": "Elimina las barreras de luz."
+ },
+ {
+  "id": "0x42CB76",
+  "clase": "tabla",
+  "en": "Boosts ally’s Steel moves.",
+  "es": "Potencia Acero aliados."
+ },
+ {
+  "id": "0x42CB91",
+  "clase": "tabla",
+  "en": "Foe faints in 3 turns if hit.",
+  "es": "Quien toque cae en 3 turnos."
+ },
+ {
+  "id": "0x42CBAF",
+  "clase": "tabla",
+  "en": "Trade abilities on contact.",
+  "es": "Trueca habilidades al tocar."
+ },
+ {
+  "id": "0x42CBCB",
+  "clase": "tabla",
+  "en": "Ups Attack and locks move.",
+  "es": "Sube Atq. y fija el ataque."
+ },
+ {
+  "id": "0x42CBE6",
+  "clase": "tabla",
+  "en": "All Abilities are nullified.",
+  "es": "Anula todas las habilidades."
+ },
+ {
+  "id": "0x42CC03",
+  "clase": "tabla",
+  "en": "Protects team from poison.",
+  "es": "Protege equipo del veneno."
+ },
+ {
+  "id": "0x42CC1E",
+  "clase": "tabla",
+  "en": "Changes form each turn.",
+  "es": "Cambia de forma cada turno."
+ },
+ {
+  "id": "0x42CC36",
+  "clase": "tabla",
+  "en": "Moves first occasionally.",
+  "es": "Actúa primero a veces."
+ },
+ {
+  "id": "0x42CC50",
+  "clase": "tabla",
+  "en": "Contact evades protection.",
+  "es": "Contacto evita protección."
+ },
+ {
+  "id": "0x42CC6B",
+  "clase": "tabla",
+  "en": "Remove ally’s stat changes.",
+  "es": "Quita cambios aliados."
+ },
+ {
+  "id": "0x42CC87",
+  "clase": "tabla",
+  "en": "Ups Electric-type moves.",
+  "es": "Sube ataques Eléctricos."
+ },
+ {
+  "id": "0x42CCA0",
+  "clase": "tabla",
+  "en": "Ups Dragon-type moves.",
+  "es": "Sube movimientos Dragón."
+ },
+ {
+  "id": "0x42CCB7",
+  "clase": "tabla",
+  "en": "KOs boost Attack stat.",
+  "es": "Los KO suben Ataque."
+ },
+ {
+  "id": "0x42CCCE",
+  "clase": "tabla",
+  "en": "KOs boost Sp. Atk stat.",
+  "es": "Los KO suben Ataque Esp."
+ },
+ {
+  "id": "0x42CCE6",
+  "clase": "tabla",
+  "en": "Unnerve and Chilling Neigh.",
+  "es": "Nerviosismo y Rel. Blanco."
+ },
+ {
+  "id": "0x42CD02",
+  "clase": "tabla",
+  "en": "Unnerve and Grim Neigh.",
+  "es": "Nerviosismo y Rel. Negro."
+ },
+ {
+  "id": "0x42CD1A",
+  "clase": "tabla",
+  "en": "Spreads with contact.",
+  "es": "Se propaga por contacto."
+ },
+ {
+  "id": "0x42CD30",
+  "clase": "tabla",
+  "en": "Affects terrain when hit.",
+  "es": "Cambia terreno al golpear."
+ },
+ {
+  "id": "0x42CD4A",
+  "clase": "tabla",
+  "en": "Fire hits up Attack.",
+  "es": "El fuego sube Ataque."
+ },
+ {
+  "id": "0x42CD5F",
+  "clase": "tabla",
+  "en": "Gets angry at half HP.",
+  "es": "Se enfada con mitad de PS."
+ },
+ {
+  "id": "0x42CD76",
+  "clase": "tabla",
+  "en": "Protected by pure salts.",
+  "es": "Protegido por sales puras."
+ },
+ {
+  "id": "0x42CD8F",
+  "clase": "tabla",
+  "en": "Strengthened by Fire.",
+  "es": "Fortalecido por Fuego."
+ },
+ {
+  "id": "0x42CDA5",
+  "clase": "tabla",
+  "en": "Ups Attack if hit by wind.",
+  "es": "Sube Atq. con viento."
+ },
+ {
+  "id": "0x42CDC0",
+  "clase": "tabla",
+  "en": "Cannot be intimidated.",
+  "es": "No puede ser intimidado."
+ },
+ {
+  "id": "0x42CDD7",
+  "clase": "tabla",
+  "en": "Powers up Rock moves.",
+  "es": "Potencia ataques de Roca."
+ },
+ {
+  "id": "0x42CDED",
+  "clase": "tabla",
+  "en": "Gets charged by wind.",
+  "es": "Se carga con el viento."
+ },
+ {
+  "id": "0x42CE03",
+  "clase": "tabla",
+  "en": "Changes form on switch out.",
+  "es": "Cambia de forma al cambiar."
+ },
+ {
+  "id": "0x42CE1F",
+  "clase": "tabla",
+  "en": "Commands from Dondozo.",
+  "es": "Órdenes de Dondozo."
+ },
+ {
+  "id": "0x42CE36",
+  "clase": "tabla",
+  "en": "Gets Charged on contact.",
+  "es": "Se carga al contacto."
+ },
+ {
+  "id": "0x42CE4F",
+  "clase": "tabla",
+  "en": "Sun boosts best stat.",
+  "es": "Sol sube su mejor stat."
+ },
+ {
+  "id": "0x42CE65",
+  "clase": "tabla",
+  "en": "Elec. field ups best stat.",
+  "es": "Campo Eléc. sube mejor stat."
+ },
+ {
+  "id": "0x42CE80",
+  "clase": "tabla",
+  "en": "Avoids status problems.",
+  "es": "Evita problemas de estado."
+ },
+ {
+  "id": "0x42CE98",
+  "clase": "tabla",
+  "en": "Lowers foes’ sp. damage.",
+  "es": "Reduce daño Esp. de rivales."
+ },
+ {
+  "id": "0x42CEB1",
+  "clase": "tabla",
+  "en": "Lowers foes’ defense.",
+  "es": "Reduce Defensa de rivales."
+ },
+ {
+  "id": "0x42CEC7",
+  "clase": "tabla",
+  "en": "Lowers foes’ damage.",
+  "es": "Reduce el daño rival."
+ },
+ {
+  "id": "0x42CEDC",
+  "clase": "tabla",
+  "en": "Lowers foes’ sp. defense.",
+  "es": "Reduce Def. Esp. de rivales."
+ },
+ {
+  "id": "0x42CF12",
+  "clase": "tabla",
+  "en": "Field becomes Electric.",
+  "es": "Crea Campo Eléctrico."
+ },
+ {
+  "id": "0x42CF2A",
+  "clase": "tabla",
+  "en": "Copies foe’s stat change.",
+  "es": "Copia cambios rivales."
+ },
+ {
+  "id": "0x42CF44",
+  "clase": "tabla",
+  "en": "Eats a used berry again.",
+  "es": "Come otra vez bayas usadas."
+ },
+ {
+  "id": "0x42CF5D",
+  "clase": "tabla",
+  "en": "Strengthens cutting moves.",
+  "es": "Potencia ataques de corte."
+ },
+ {
+  "id": "0x42CF78",
+  "clase": "tabla",
+  "en": "Inherits fallen’s strength.",
+  "es": "Hereda la fuerza del caído."
+ },
+ {
+  "id": "0x42CF94",
+  "clase": "tabla",
+  "en": "Copies ally’s stat changes.",
+  "es": "Copia cambios aliados."
+ },
+ {
+  "id": "0x42CFB0",
+  "clase": "tabla",
+  "en": "Throws poison spikes if hit.",
+  "es": "Púas tóxicas si lo golpean."
+ },
+ {
+  "id": "0x42CFCD",
+  "clase": "tabla",
+  "en": "Protects from priority.",
+  "es": "Protege de prioridad."
+ },
+ {
+  "id": "0x42CFE5",
+  "clase": "tabla",
+  "en": "Eats ground to heal HP.",
+  "es": "Come tierra para curar PS."
+ },
+ {
+  "id": "0x42CFFD",
+  "clase": "tabla",
+  "en": "Status moves never fail.",
+  "es": "Movs. de estado no fallan."
+ },
+ {
+  "id": "0x42F774",
+  "clase": "suelto",
+  "en": "+ All Stats",
+  "es": "+ Todas las estadísticas"
+ },
+ {
+  "id": "0x42F780",
+  "clase": "suelto",
+  "en": "++ All Stats",
+  "es": "++ Todas las estadísticas"
+ },
+ {
+  "id": "0x42F78D",
+  "clase": "suelto",
+  "en": "+ Critical Hit Chance",
+  "es": "+ Probabilidad de crítico"
+ },
+ {
+  "id": "0x42F7A3",
+  "clase": "suelto",
+  "en": "Follow Me",
+  "es": "Señuelo"
+ },
+ {
+  "id": "0x42F7AD",
+  "clase": "suelto",
+  "en": "Recover HP",
+  "es": "Recupera PS"
+ },
+ {
+  "id": "0x42F7B8",
+  "clase": "suelto",
+  "en": "Heal Replacement HP",
+  "es": "Cura PS del relevo"
+ },
+ {
+  "id": "0x42F7CC",
+  "clase": "suelto",
+  "en": "Power: ",
+  "es": "Potencia: "
+ },
+ {
+  "id": "0x430AD0",
+  "clase": "tabla",
+  "en": "Ability",
+  "es": "Habilidad"
+ },
+ {
+  "id": "0x430AD8",
+  "clase": "tabla",
+  "en": "Moves",
+  "es": "Movimientos"
+ },
+ {
+  "id": "0x430ADE",
+  "clase": "tabla",
+  "en": "Stats",
+  "es": "Estadísticas"
+ },
+ {
+  "id": "0x430AE4",
+  "clase": "tabla",
+  "en": "Stat Stages",
+  "es": "Modificadores"
+ },
+ {
+  "id": "0x430AF0",
+  "clase": "tabla",
+  "en": "Status1",
+  "es": "Status1"
+ },
+ {
+  "id": "0x430AF8",
+  "clase": "tabla",
+  "en": "Status2",
+  "es": "Status2"
+ },
+ {
+  "id": "0x430B00",
+  "clase": "tabla",
+  "en": "Status3",
+  "es": "Status3"
+ },
+ {
+  "id": "0x430B08",
+  "clase": "tabla",
+  "en": "Status4",
+  "es": "Status4"
+ },
+ {
+  "id": "0x430B10",
+  "clase": "tabla",
+  "en": "Held Item",
+  "es": "Objeto llevado"
+ },
+ {
+  "id": "0x430B1A",
+  "clase": "tabla",
+  "en": "Side Status",
+  "es": "Estado bando"
+ },
+ {
+  "id": "0x430B26",
+  "clase": "tabla",
+  "en": "HP Max",
+  "es": "PS máx."
+ },
+ {
+  "id": "0x430B2D",
+  "clase": "tabla",
+  "en": "HP Current",
+  "es": "PS actuales"
+ },
+ {
+  "id": "0x430B38",
+  "clase": "tabla",
+  "en": "Freeze",
+  "es": "Congelado"
+ },
+ {
+  "id": "0x430B3F",
+  "clase": "tabla",
+  "en": "Frostbite",
+  "es": "Congelación"
+ },
+ {
+  "id": "0x430B49",
+  "clase": "tabla",
+  "en": "Toxic Poison",
+  "es": "Veneno grave"
+ },
+ {
+  "id": "0x430B56",
+  "clase": "tabla",
+  "en": "Toxic Counter",
+  "es": "Cont. tóxico"
+ },
+ {
+  "id": "0x430B64",
+  "clase": "tabla",
+  "en": "Flinch",
+  "es": "Retroceso"
+ },
+ {
+  "id": "0x430B6B",
+  "clase": "tabla",
+  "en": "Uproar",
+  "es": "Alboroto"
+ },
+ {
+  "id": "0x430B72",
+  "clase": "tabla",
+  "en": "Bide",
+  "es": "Venganza"
+ },
+ {
+  "id": "0x430B77",
+  "clase": "tabla",
+  "en": "Lock Confuse",
+  "es": "Bloqueo"
+ },
+ {
+  "id": "0x430B84",
+  "clase": "tabla",
+  "en": "MultipleTurns",
+  "es": "Varios turnos"
+ },
+ {
+  "id": "0x430B92",
+  "clase": "tabla",
+  "en": "Focus Energy",
+  "es": "Foco Energía"
+ },
+ {
+  "id": "0x430BAB",
+  "clase": "tabla",
+  "en": "Recharge",
+  "es": "Recarga"
+ },
+ {
+  "id": "0x430BB4",
+  "clase": "tabla",
+  "en": "Rage",
+  "es": "Furia"
+ },
+ {
+  "id": "0x430BB9",
+  "clase": "tabla",
+  "en": "Substitute",
+  "es": "Sustituto"
+ },
+ {
+  "id": "0x430BC4",
+  "clase": "tabla",
+  "en": "Substitute HP",
+  "es": "PS sustituto"
+ },
+ {
+  "id": "0x430BD2",
+  "clase": "tabla",
+  "en": "Destiny Bond",
+  "es": "Mismo Destino"
+ },
+ {
+  "id": "0x430BDF",
+  "clase": "tabla",
+  "en": "Cant Escape",
+  "es": "No puede huir"
+ },
+ {
+  "id": "0x430BEB",
+  "clase": "tabla",
+  "en": "Nightmare",
+  "es": "Pesadilla"
+ },
+ {
+  "id": "0x430BF5",
+  "clase": "tabla",
+  "en": "Cursed",
+  "es": "Maldito"
+ },
+ {
+  "id": "0x430BFC",
+  "clase": "tabla",
+  "en": "Foresighted",
+  "es": "Profecía"
+ },
+ {
+  "id": "0x430C08",
+  "clase": "tabla",
+  "en": "Def Curled",
+  "es": "Rizo Defensa"
+ },
+ {
+  "id": "0x430C13",
+  "clase": "tabla",
+  "en": "Tormented",
+  "es": "Tormento"
+ },
+ {
+  "id": "0x430C1D",
+  "clase": "tabla",
+  "en": "Sure Hit",
+  "es": "Acierto seguro"
+ },
+ {
+  "id": "0x430C26",
+  "clase": "tabla",
+  "en": "Charged Up",
+  "es": "Cargado"
+ },
+ {
+  "id": "0x430C31",
+  "clase": "tabla",
+  "en": "Rooted",
+  "es": "Arraigado"
+ },
+ {
+  "id": "0x430C38",
+  "clase": "tabla",
+  "en": "Yawned",
+  "es": "Bostezo"
+ },
+ {
+  "id": "0x430C3F",
+  "clase": "tabla",
+  "en": "Minimized",
+  "es": "Reducido"
+ },
+ {
+  "id": "0x430C49",
+  "clase": "tabla",
+  "en": "No Crit",
+  "es": "Sin crítico"
+ },
+ {
+  "id": "0x430C51",
+  "clase": "tabla",
+  "en": "Imprison",
+  "es": "Sellado"
+ },
+ {
+  "id": "0x430C5A",
+  "clase": "tabla",
+  "en": "Reflect",
+  "es": "Reflejo"
+ },
+ {
+  "id": "0x430C62",
+  "clase": "tabla",
+  "en": "Light Screen",
+  "es": "Pantalla de Luz"
+ },
+ {
+  "id": "0x430C6F",
+  "clase": "tabla",
+  "en": "Spikes",
+  "es": "Púas"
+ },
+ {
+  "id": "0x430C76",
+  "clase": "tabla",
+  "en": "Safeguard",
+  "es": "Velo Sagrado"
+ },
+ {
+  "id": "0x430C80",
+  "clase": "tabla",
+  "en": "Mist",
+  "es": "Neblina"
+ },
+ {
+  "id": "0x430C91",
+  "clase": "tabla",
+  "en": "Types",
+  "es": "Tipos"
+ },
+ {
+  "id": "0x430C97",
+  "clase": "tabla",
+  "en": "Gastro Acid",
+  "es": "Bilis"
+ },
+ {
+  "id": "0x430CA3",
+  "clase": "tabla",
+  "en": "Smacked Down",
+  "es": "Derribado"
+ },
+ {
+  "id": "0x430CB0",
+  "clase": "tabla",
+  "en": "Miracle Eye",
+  "es": "Gran Ojo"
+ },
+ {
+  "id": "0x430CBC",
+  "clase": "tabla",
+  "en": "Aqua Ring",
+  "es": "Acua Aro"
+ },
+ {
+  "id": "0x430CC6",
+  "clase": "tabla",
+  "en": "Laser Focused",
+  "es": "Aguzado"
+ },
+ {
+  "id": "0x430CD4",
+  "clase": "tabla",
+  "en": "Electrified",
+  "es": "Electrificado"
+ },
+ {
+  "id": "0x430CE0",
+  "clase": "tabla",
+  "en": "Aurora Veil",
+  "es": "Velo Aurora"
+ },
+ {
+  "id": "0x430CEC",
+  "clase": "tabla",
+  "en": "Lucky Chant",
+  "es": "Conjuro"
+ },
+ {
+  "id": "0x430CF8",
+  "clase": "tabla",
+  "en": "Tailwind",
+  "es": "Viento Afín"
+ },
+ {
+  "id": "0x430D01",
+  "clase": "tabla",
+  "en": "PP",
+  "es": "PP"
+ },
+ {
+  "id": "0x430D04",
+  "clase": "tabla",
+  "en": "Stealth Rock",
+  "es": "Trampa Rocas"
+ },
+ {
+  "id": "0x430D11",
+  "clase": "tabla",
+  "en": "Toxic Spikes",
+  "es": "Púas Tóxicas"
+ },
+ {
+  "id": "0x430D1E",
+  "clase": "tabla",
+  "en": "Sticky Web",
+  "es": "Red Viscosa"
+ },
+ {
+  "id": "0x430D29",
+  "clase": "tabla",
+  "en": "AI",
+  "es": "IA"
+ },
+ {
+  "id": "0x430D2C",
+  "clase": "tabla",
+  "en": "No Bad Moves",
+  "es": "Sin movs. malos"
+ },
+ {
+  "id": "0x430D39",
+  "clase": "tabla",
+  "en": "Viability",
+  "es": "Viabilidad"
+ },
+ {
+  "id": "0x430D43",
+  "clase": "tabla",
+  "en": "Try Faint",
+  "es": "Buscar KO"
+ },
+ {
+  "id": "0x430D4D",
+  "clase": "tabla",
+  "en": "Setup 1 turn",
+  "es": "Prep. 1 turno"
+ },
+ {
+  "id": "0x430D5A",
+  "clase": "tabla",
+  "en": "Risky",
+  "es": "Arriesgado"
+ },
+ {
+  "id": "0x430D60",
+  "clase": "tabla",
+  "en": "Most dmg move",
+  "es": "Más daño"
+ }
+]

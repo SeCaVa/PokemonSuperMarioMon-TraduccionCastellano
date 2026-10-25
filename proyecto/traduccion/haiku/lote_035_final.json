@@ -1,0 +1,776 @@
+[
+ {
+  "id": "0x140EE95",
+  "clase": "suelto",
+  "en": "FALSE",
+  "es": "FALSO"
+ },
+ {
+  "id": "0x140EEB1",
+  "clase": "tabla",
+  "en": "Continue…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Continuar…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140EEBF",
+  "clase": "tabla",
+  "en": "Utilities…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Utilidades…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140EECE",
+  "clase": "tabla",
+  "en": "Scripts…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Scripts…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140EEDB",
+  "clase": "tabla",
+  "en": "Flags & Vars…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Flags y Vars…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140EEFD",
+  "clase": "tabla",
+  "en": "Give X…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Dar X…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140EF09",
+  "clase": "tabla",
+  "en": "Fill PC/Pockets…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Llenar PC/bolsas…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140EF1E",
+  "clase": "tabla",
+  "en": "Sound…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Sonido…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140EF29",
+  "clase": "tabla",
+  "en": "Access PC…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Abrir PC…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140EF38",
+  "clase": "tabla",
+  "en": "Cancel",
+  "es": "Cancelar"
+ },
+ {
+  "id": "0x140EF3F",
+  "clase": "tabla",
+  "en": "Reload Map",
+  "es": "Recargar mapa"
+ },
+ {
+  "id": "0x140EF4A",
+  "clase": "tabla",
+  "en": "Captain Toad",
+  "es": "CAPITÁN TOAD"
+ },
+ {
+  "id": "0x140EF57",
+  "clase": "tabla",
+  "en": "Disable Randomizer",
+  "es": "Desactivar RANDOMIZER"
+ },
+ {
+  "id": "0x140EF6A",
+  "clase": "tabla",
+  "en": "Destroy Follower",
+  "es": "Eliminar seguidor"
+ },
+ {
+  "id": "0x140EF7B",
+  "clase": "tabla",
+  "en": "Increment Level Cap",
+  "es": "Subir tope de nivel"
+ },
+ {
+  "id": "0x140EF8F",
+  "clase": "tabla",
+  "en": "Decrement Level Cap",
+  "es": "Bajar tope de nivel"
+ },
+ {
+  "id": "0x140EFA3",
+  "clase": "tabla",
+  "en": "Start Credits",
+  "es": "Iniciar créditos"
+ },
+ {
+  "id": "0x140EFB1",
+  "clase": "tabla",
+  "en": "Toggle Nuzlocke",
+  "es": "Alternar Nuzlocke"
+ },
+ {
+  "id": "0x140EFC1",
+  "clase": "tabla",
+  "en": "Heal Party",
+  "es": "Curar equipo"
+ },
+ {
+  "id": "0x140EFCC",
+  "clase": "tabla",
+  "en": "Fly to map…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Volar a mapa…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140EFDC",
+  "clase": "tabla",
+  "en": "Warp to map warp…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Teletransporte…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140EFF2",
+  "clase": "suelto",
+  "en": "Group: {STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n\\n{STR_VAR_3}{CLEAR_TO 5A}",
+  "es": "Grupo: {STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n\\n{STR_VAR_3}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F00A",
+  "clase": "suelto",
+  "en": "Map: {STR_VAR_1}{CLEAR_TO 5A}\\nMapSec:{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}\\n{STR_VAR_3}{CLEAR_TO 5A}",
+  "es": "Mapa: {STR_VAR_1}{CLEAR_TO 5A}\\nMapSec:{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}\\n{STR_VAR_3}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F02C",
+  "clase": "suelto",
+  "en": "Warp:{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_3}{CLEAR_TO 5A}",
+  "es": "Warp:{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_3}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F04D",
+  "clase": "tabla",
+  "en": "Poison all mons",
+  "es": "Envenenar CAPTURAS"
+ },
+ {
+  "id": "0x140F05D",
+  "clase": "tabla",
+  "en": "SaveBlock Space…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Espacio SaveBlock…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F072",
+  "clase": "tabla",
+  "en": "ROM space…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Espacio ROM…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F081",
+  "clase": "tabla",
+  "en": "Set weather…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Fijar clima…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F092",
+  "clase": "suelto",
+  "en": "Weather Id: {STR_VAR_3}\\n{STR_VAR_1}\\n{STR_VAR_2}",
+  "es": "Id de clima: {STR_VAR_3}\\n{STR_VAR_1}\\n{STR_VAR_2}"
+ },
+ {
+  "id": "0x140F0A7",
+  "clase": "tabla",
+  "en": "Check Wall Clock…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Ver reloj…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F0BD",
+  "clase": "tabla",
+  "en": "Set Wall Clock…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Fijar reloj…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F0D1",
+  "clase": "tabla",
+  "en": "Watch Credits…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Ver créditos…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F0E4",
+  "clase": "tabla",
+  "en": "Trainer name",
+  "es": "Nombre ENTRENADOR"
+ },
+ {
+  "id": "0x140F0F1",
+  "clase": "tabla",
+  "en": "Toggle T. Gender",
+  "es": "Cambiar género"
+ },
+ {
+  "id": "0x140F102",
+  "clase": "tabla",
+  "en": "New Trainer Id",
+  "es": "Nuevo ID EO"
+ },
+ {
+  "id": "0x140F111",
+  "clase": "tabla",
+  "en": "Clear Storage Boxes",
+  "es": "Vaciar cajas"
+ },
+ {
+  "id": "0x140F125",
+  "clase": "tabla",
+  "en": "CHEAT Start",
+  "es": "Iniciar TRAMPA"
+ },
+ {
+  "id": "0x140F131",
+  "clase": "tabla",
+  "en": "Hatch an Egg",
+  "es": "Eclosionar huevo"
+ },
+ {
+  "id": "0x140F13E",
+  "clase": "tabla",
+  "en": "Set Flag XYZ…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Fijar Flag XYZ…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F150",
+  "clase": "suelto",
+  "en": "Flag: {STR_VAR_1}{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}\\n{STR_VAR_3}",
+  "es": "Flag: {STR_VAR_1}{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}\\n{STR_VAR_3}"
+ },
+ {
+  "id": "0x140F173",
+  "clase": "tabla",
+  "en": "Set Var XYZ…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Fijar Var XYZ…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F192",
+  "clase": "suelto",
+  "en": "Var: {STR_VAR_1}{CLEAR_TO 5A}\\nVal: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_2}",
+  "es": "Var: {STR_VAR_1}{CLEAR_TO 5A}\\nValor: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_2}"
+ },
+ {
+  "id": "0x140F1AB",
+  "clase": "suelto",
+  "en": "Var: {STR_VAR_1}{CLEAR_TO 5A}\\nVal: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_2}",
+  "es": "Var: {STR_VAR_1}{CLEAR_TO 5A}\\nValor: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_2}"
+ },
+ {
+  "id": "0x140F1C4",
+  "clase": "tabla",
+  "en": "Pokédex Flags All",
+  "es": "Flags Pokédex: todas"
+ },
+ {
+  "id": "0x140F1D6",
+  "clase": "tabla",
+  "en": "Pokédex Flags Reset",
+  "es": "Flags Pokédex: reiniciar"
+ },
+ {
+  "id": "0x140F1EA",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Pokédex",
+  "es": "Alternar {STR_VAR_1}Pokédex"
+ },
+ {
+  "id": "0x140F1FB",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}NatDex",
+  "es": "Alternar {STR_VAR_1}NatDex"
+ },
+ {
+  "id": "0x140F20B",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}PokéNav",
+  "es": "Alternar {STR_VAR_1}PokéNav"
+ },
+ {
+  "id": "0x140F21C",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Running Shoes",
+  "es": "Alternar {STR_VAR_1}DEPORTIVAS"
+ },
+ {
+  "id": "0x140F233",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Fly Flags",
+  "es": "Alternar {STR_VAR_1}Flags VUELO"
+ },
+ {
+  "id": "0x140F246",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}All badges",
+  "es": "Alternar {STR_VAR_1}todas MEDALLAS"
+ },
+ {
+  "id": "0x140F25A",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Frontier Pass",
+  "es": "Alt. {STR_VAR_1}PASE del FRENTE"
+ },
+ {
+  "id": "0x140F271",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Collision OFF",
+  "es": "Alternar {STR_VAR_1}Colisión OFF"
+ },
+ {
+  "id": "0x140F288",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Encounter OFF",
+  "es": "Alternar {STR_VAR_1}Encuentros OFF"
+ },
+ {
+  "id": "0x140F29F",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}TrainerSee OFF",
+  "es": "Alternar {STR_VAR_1}Visión ENT. OFF"
+ },
+ {
+  "id": "0x140F2B7",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}BagUse OFF",
+  "es": "Alt. {STR_VAR_1}Usar objetos OFF"
+ },
+ {
+  "id": "0x140F2CB",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Catching OFF",
+  "es": "Alternar {STR_VAR_1}Capturar OFF"
+ },
+ {
+  "id": "0x140F2E1",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Jumping OFF",
+  "es": "Alternar {STR_VAR_1}Saltos OFF"
+ },
+ {
+  "id": "0x140F2F6",
+  "clase": "tabla",
+  "en": "Toggle {STR_VAR_1}Level Scaling OFF",
+  "es": "Alternar {STR_VAR_1}Escalado OFF"
+ },
+ {
+  "id": "0x140F311",
+  "clase": "tabla",
+  "en": "Wild…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Salvaje…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F31B",
+  "clase": "tabla",
+  "en": "Wild Double…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Salvaje doble…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F32C",
+  "clase": "tabla",
+  "en": "Single…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Sencillo…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F338",
+  "clase": "tabla",
+  "en": "Double…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Doble…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F344",
+  "clase": "tabla",
+  "en": "Multi…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Multi…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F34F",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Check bad move",
+  "es": "{STR_VAR_1}Revisar mov. malo"
+ },
+ {
+  "id": "0x140F360",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Try to faint",
+  "es": "{STR_VAR_1}Intentar KO"
+ },
+ {
+  "id": "0x140F36F",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Check viability",
+  "es": "{STR_VAR_1}Ver viabilidad"
+ },
+ {
+  "id": "0x140F381",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Setup first turn",
+  "es": "{STR_VAR_1}Preparar turno 1"
+ },
+ {
+  "id": "0x140F394",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Risky",
+  "es": "{STR_VAR_1}Audaz"
+ },
+ {
+  "id": "0x140F39C",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Prefer strongest move",
+  "es": "{STR_VAR_1}Prefiere mov. fuerte"
+ },
+ {
+  "id": "0x140F3B4",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Prefer baton pass",
+  "es": "{STR_VAR_1}Prefiere RELEVO"
+ },
+ {
+  "id": "0x140F3C8",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Double battle",
+  "es": "{STR_VAR_1}Combate doble"
+ },
+ {
+  "id": "0x140F3D8",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Hp aware",
+  "es": "{STR_VAR_1}Atento PS"
+ },
+ {
+  "id": "0x140F3E3",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Negate unaware",
+  "es": "{STR_VAR_1}Anula Ignorante"
+ },
+ {
+  "id": "0x140F3F4",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Will suicide",
+  "es": "{STR_VAR_1}Se sacrifica"
+ },
+ {
+  "id": "0x140F403",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Help partner",
+  "es": "{STR_VAR_1}Ayuda aliado"
+ },
+ {
+  "id": "0x140F412",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Prefer status moves",
+  "es": "{STR_VAR_1}Prefiere mov. estado"
+ },
+ {
+  "id": "0x140F428",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Stall",
+  "es": "{STR_VAR_1}Rezagado"
+ },
+ {
+  "id": "0x140F430",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Screener",
+  "es": "{STR_VAR_1}Pantallas"
+ },
+ {
+  "id": "0x140F43B",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Smart switching",
+  "es": "{STR_VAR_1}Cambio listo"
+ },
+ {
+  "id": "0x140F44D",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Ace pokemon",
+  "es": "{STR_VAR_1}Captura clave"
+ },
+ {
+  "id": "0x140F45B",
+  "clase": "tabla",
+  "en": "{STR_VAR_1}Omniscient",
+  "es": "{STR_VAR_1}Omnisciente"
+ },
+ {
+  "id": "0x140F468",
+  "clase": "tabla",
+  "en": "Grass…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Hierba…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F473",
+  "clase": "tabla",
+  "en": "Long grass…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Hierba alta…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F483",
+  "clase": "tabla",
+  "en": "Sand…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Arena…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F48D",
+  "clase": "tabla",
+  "en": "Underwater…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Bajo agua…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F49D",
+  "clase": "tabla",
+  "en": "Water…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Agua…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F4A8",
+  "clase": "tabla",
+  "en": "Pond…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Charca…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F4B2",
+  "clase": "tabla",
+  "en": "Mountain…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Montaña…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F4C0",
+  "clase": "tabla",
+  "en": "Cave…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Cueva…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F4CA",
+  "clase": "tabla",
+  "en": "Building…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Edificio…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F4D8",
+  "clase": "tabla",
+  "en": "Plain…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Llanura…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F4E3",
+  "clase": "tabla",
+  "en": "Give item XYZ…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Dar objeto XYZ…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F4F6",
+  "clase": "suelto",
+  "en": "Quantity:{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n\\n{STR_VAR_2}",
+  "es": "Cantidad:{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n\\n{STR_VAR_2}"
+ },
+ {
+  "id": "0x140F50D",
+  "clase": "suelto",
+  "en": "Item Id: {STR_VAR_3}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n\\n{STR_VAR_2}",
+  "es": "Id objeto: {STR_VAR_3}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n\\n{STR_VAR_2}"
+ },
+ {
+  "id": "0x140F523",
+  "clase": "tabla",
+  "en": "Give all TMs",
+  "es": "Dar todas las MT"
+ },
+ {
+  "id": "0x140F530",
+  "clase": "tabla",
+  "en": "Pkm (lvl)…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Captura (Nv)…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F53F",
+  "clase": "tabla",
+  "en": "Pkm (l,s,n,a,IV,mov)…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Capt. (Nv,e,n,h,IV,m)…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F559",
+  "clase": "suelto",
+  "en": "Species: {STR_VAR_3}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "Especie: {STR_VAR_3}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F572",
+  "clase": "suelto",
+  "en": "Level:{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "Nivel:{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F58C",
+  "clase": "suelto",
+  "en": "Shiny:{CLEAR_TO 5A}\\n   {STR_VAR_2}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{CLEAR_TO 5A}",
+  "es": "Variocolor:{CLEAR_TO 5A}\\n   {STR_VAR_2}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F5A7",
+  "clase": "suelto",
+  "en": "NatureId: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "Id natur.: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F5C7",
+  "clase": "suelto",
+  "en": "AbilityNum: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "Nº hab.: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F609",
+  "clase": "suelto",
+  "en": "IV HP:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "IV PS:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F627",
+  "clase": "suelto",
+  "en": "IV Attack:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "IV Ataque:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F649",
+  "clase": "suelto",
+  "en": "IV Defense:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "IV Defensa:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F66C",
+  "clase": "suelto",
+  "en": "IV Speed:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "IV Veloc.:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F68D",
+  "clase": "suelto",
+  "en": "IV Sp. Attack:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "IV Ataque esp.:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F6B3",
+  "clase": "suelto",
+  "en": "IV Sp. Defense:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "IV Defensa esp.:{CLEAR_TO 5A}\\n    {STR_VAR_3}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F6DA",
+  "clase": "suelto",
+  "en": "Move 0: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "Mov. 0: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F6F8",
+  "clase": "suelto",
+  "en": "Move 1: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "Mov. 1: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F716",
+  "clase": "suelto",
+  "en": "Move 2: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "Mov. 2: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F734",
+  "clase": "suelto",
+  "en": "Move 3: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "Mov. 3: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}"
+ },
+ {
+  "id": "0x140F752",
+  "clase": "tabla",
+  "en": "Max Money",
+  "es": "Máx. dinero"
+ },
+ {
+  "id": "0x140F75C",
+  "clase": "tabla",
+  "en": "Max Coins",
+  "es": "Máx. MONEDAS"
+ },
+ {
+  "id": "0x140F766",
+  "clase": "tabla",
+  "en": "Max Battle Points",
+  "es": "Máx. Battle Points"
+ },
+ {
+  "id": "0x140F778",
+  "clase": "tabla",
+  "en": "Daycare Egg",
+  "es": "Huevo Daycare"
+ },
+ {
+  "id": "0x140F784",
+  "clase": "tabla",
+  "en": "Fill PCBoxes Fast",
+  "es": "Llenar cajas rápido"
+ },
+ {
+  "id": "0x140F796",
+  "clase": "tabla",
+  "en": "Fill PCBoxes Slow (LAG!)",
+  "es": "Llenar cajas lento (¡LAG!)"
+ },
+ {
+  "id": "0x140F7AF",
+  "clase": "tabla",
+  "en": "Fill PCItems",
+  "es": "Llenar objetos PC"
+ },
+ {
+  "id": "0x140F7BC",
+  "clase": "tabla",
+  "en": "Fill Pocket Items",
+  "es": "Llenar OBJETOS"
+ },
+ {
+  "id": "0x140F7CE",
+  "clase": "tabla",
+  "en": "Fill Pocket PokeBalls",
+  "es": "Llenar POKé BALLS"
+ },
+ {
+  "id": "0x140F7E4",
+  "clase": "tabla",
+  "en": "Fill Pocket TMHM",
+  "es": "Llenar MT y MO"
+ },
+ {
+  "id": "0x140F7F5",
+  "clase": "tabla",
+  "en": "Fill Pocket Berries",
+  "es": "Llenar BAYAS"
+ },
+ {
+  "id": "0x140F809",
+  "clase": "tabla",
+  "en": "Fill Pocket KeyItems",
+  "es": "Llenar OBJETOS CLAVE"
+ },
+ {
+  "id": "0x140F81E",
+  "clase": "tabla",
+  "en": "Effects…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Efectos…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F82B",
+  "clase": "suelto",
+  "en": "Sound Id: {STR_VAR_3}\\n{STR_VAR_1}    \\n{STR_VAR_2}",
+  "es": "Id sonido: {STR_VAR_3}\\n{STR_VAR_1}    \\n{STR_VAR_2}"
+ },
+ {
+  "id": "0x140F842",
+  "clase": "tabla",
+  "en": "Music…{CLEAR_TO 6E}{RIGHT_ARROW}",
+  "es": "Música…{CLEAR_TO 6E}{RIGHT_ARROW}"
+ },
+ {
+  "id": "0x140F84D",
+  "clase": "suelto",
+  "en": "Music Id: {STR_VAR_3}\\n{STR_VAR_1}    \\n{STR_VAR_2}",
+  "es": "Id música: {STR_VAR_3}\\n{STR_VAR_1}    \\n{STR_VAR_2}"
+ }
+]

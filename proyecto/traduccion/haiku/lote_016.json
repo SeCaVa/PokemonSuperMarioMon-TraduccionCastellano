@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "0x371BED",
+  "clase": "dialogo",
+  "en": "CAPTURE CRUSHING-"
+ },
+ {
+  "id": "0x371BFF",
+  "clase": "dialogo",
+  "en": "BRICK BREAKING-"
+ },
+ {
+  "id": "0x371C0F",
+  "clase": "dialogo",
+  "en": "SOULMATE STEALING-"
+ },
+ {
+  "id": "0x371C22",
+  "clase": "dialogo",
+  "en": "BARGAIN BIN HERO RUIN MY PLANS AGAIN!"
+ },
+ {
+  "id": "0x371C48",
+  "clase": "dialogo",
+  "en": "KAMEK, have you assembled…the TEAM?"
+ },
+ {
+  "id": "0x371C6C",
+  "clase": "dialogo",
+  "en": "Yes, my C.A.P. CHAMPION!"
+ },
+ {
+  "id": "0x371C85",
+  "clase": "dialogo",
+  "en": "BWAHAHAHAHAHA!\\pKAMEK has crafted the strongest party\\never!\\pTHIS BATTLE WILL MARK YOUR END, MARIO!\\nAND I WILL FINALLY HAVE MY WISH!"
+ },
+ {
+  "id": "0x371D08",
+  "clase": "dialogo",
+  "en": "KAMEK YOU BETTER NOT BE LAUGHING\\nBECAUSE I’M NOT!"
+ },
+ {
+  "id": "0x371D3A",
+  "clase": "dialogo",
+  "en": "NOOOOOOOOOOO!"
+ },
+ {
+  "id": "0x371D48",
+  "clase": "dialogo",
+  "en": "PAPA…?"
+ },
+ {
+  "id": "0x371D4F",
+  "clase": "dialogo",
+  "en": "Give PAPA some space."
+ },
+ {
+  "id": "0x371D65",
+  "clase": "dialogo",
+  "en": "Huff…puff…\\pIt’s clear that I can’t beat you, not\\neven with the strongest team KAMEK\\lcould make.\\pWhy is that?\\pAm I really that weak?\\pAm I not a great COMMANDER and LEADER?"
+ },
+ {
+  "id": "0x371E10",
+  "clase": "dialogo",
+  "en": "BOWSER…you are stronger than you\\nthink."
+ },
+ {
+  "id": "0x371E38",
+  "clase": "dialogo",
+  "en": "I think I speak for all of us when I say\\nwe are terrified of your power.\\pYou may not be great at this game, but\\nthat doesn’t mean you’re weak.\\pI’ve supported you through your\\njourney since the JUNGLE KINGDOM, and\\lI hope I helped you become stronger."
+ },
+ {
+  "id": "0x371F32",
+  "clase": "dialogo",
+  "en": "LUIGI…"
+ },
+ {
+  "id": "0x371F39",
+  "clase": "dialogo",
+  "en": "Erm-I MEAN GREEN ’STACHE!\\nAhem.\\pThat might be the smartest thing you\\nhave ever said!\\pHow could I be so stupid!"
+ },
+ {
+  "id": "0x371FA8",
+  "clase": "dialogo",
+  "en": "I was so blinded by competition that I\\ndidn’t realize I could have my own wish.\\pThank you for reminding me that I HAVE\\nEIGHT POWER STARS AND YOU DON’T!"
+ },
+ {
+  "id": "0x372040",
+  "clase": "dialogo",
+  "en": "WHO CARES ABOUT A WISH FROM PEACHES!\\pMY WISH RIGHT NOW IS TO DESTROY YOU!\\pRIGHT HERE!\\pRIGHT NOW!"
+ },
+ {
+  "id": "0x3720A1",
+  "clase": "suelto",
+  "en": "GIGA BOWSER"
+ },
+ {
+  "id": "0x3720AD",
+  "clase": "dialogo",
+  "en": "I AM GOING TO TURN YOU INTO A FINE RED\\nMIST!"
+ },
+ {
+  "id": "0x3720DA",
+  "clase": "dialogo",
+  "en": "Not unless you can turn me into a fine\\ngreen mist!"
+ },
+ {
+  "id": "0x37210D",
+  "clase": "dialogo",
+  "en": "I’m not letting you fight BOWSER by\\nyourself! This is my fight too!"
+ },
+ {
+  "id": "0x372151",
+  "clase": "dialogo",
+  "en": "BWAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHA!"
+ },
+ {
+  "id": "0x372176",
+  "clase": "dialogo",
+  "en": "I WILL END THE MARIO BROTHERS!"
+ },
+ {
+  "id": "0x372195",
+  "clase": "dialogo",
+  "en": "LET’S-A GO, BRO!"
+ },
+ {
+  "id": "0x3721A6",
+  "clase": "dialogo",
+  "en": "I know BOWSER is scary, bro, but we\\ncan’t run from this one! We have to\\lfight!"
+ },
+ {
+  "id": "0x3721F5",
+  "clase": "dialogo",
+  "en": "No…"
+ },
+ {
+  "id": "0x3721F9",
+  "clase": "dialogo",
+  "en": "BWAHAHAHA! THE MARIO BROS ARE NO MATCH\\nFOR ME!"
+ },
+ {
+  "id": "0x372228",
+  "clase": "dialogo",
+  "en": "Come on bro, we’re not giving up!"
+ },
+ {
+  "id": "0x37224A",
+  "clase": "dialogo",
+  "en": "NO! THIS! ISN’T! HAPPENING!"
+ },
+ {
+  "id": "0x372266",
+  "clase": "dialogo",
+  "en": "You know what is happening?\\pME kicking your BUTT!"
+ },
+ {
+  "id": "0x372298",
+  "clase": "dialogo",
+  "en": "This is for stealing my POWER STARs!"
+ },
+ {
+  "id": "0x3722BD",
+  "clase": "dialogo",
+  "en": "This is for bullying my brother!"
+ },
+ {
+  "id": "0x3722DE",
+  "clase": "dialogo",
+  "en": "And this is for breaking my heart!"
+ },
+ {
+  "id": "0x372301",
+  "clase": "dialogo",
+  "en": "PAPA!"
+ },
+ {
+  "id": "0x372307",
+  "clase": "dialogo",
+  "en": "Heeeeeey LUIGI!\\nMy friend!\\nPartner!\\pLet’s say we forget about all this and\\ngo back to playing in the C.A.P.\\lCHALLENGE!\\pTogether!\\pCome on, just me and you!"
+ },
+ {
+  "id": "0x3723A2",
+  "clase": "dialogo",
+  "en": "I think I’m ready to break up our\\npartnership."
+ },
+ {
+  "id": "0x3723D1",
+  "clase": "dialogo",
+  "en": "You with me, bro?"
+ },
+ {
+  "id": "0x3723E3",
+  "clase": "dialogo",
+  "en": "THIS ISN’T THE END!!!!!!!"
+ },
+ {
+  "id": "0x3723FD",
+  "clase": "dialogo",
+  "en": "Whew, we did it, bro…"
+ },
+ {
+  "id": "0x372413",
+  "clase": "dialogo",
+  "en": "I got my POWER STARs back, and BOWSER\\nJR. dropped the ones for the MOLTEN\\lKINGDOM!\\pHere, this one is yours."
+ },
+ {
+  "id": "0x37247F",
+  "clase": "dialogo",
+  "en": "MARIO received the MOLTEN KINGDOM\\nPOWER STAR!"
+ },
+ {
+  "id": "0x3724AD",
+  "clase": "dialogo",
+  "en": "Look, bro. There’s something I need to\\nget off my chest…\\pI’m…"
+ },
+ {
+  "id": "0x3724EB",
+  "clase": "dialogo",
+  "en": "…happy I spent time with BOWSER.\\pEven though he said he wanted me for my\\nPOWER STARs, I don’t think that’s all\\ltrue.\\pI really believe we were having fun\\ntogether with the C.A.P. CHALLENGE, and\\lthat we were becoming friends."
+ },
+ {
+  "id": "0x3725CB",
+  "clase": "dialogo",
+  "en": "But I am sorry that I was ignorant to\\neverything and that I caused you so\\lmuch trouble.\\pI really believe I became stronger as a\\nperson through this game, and I’m ready\\lto prove that to you."
+ },
+ {
+  "id": "0x372689",
+  "clase": "dialogo",
+  "en": "What’s that sound? The POWER STARs,\\nthey’re-"
+ },
+ {
+  "id": "0x3726B6",
+  "clase": "dialogo",
+  "en": "A voice rings out from nowhere…\\pBearer of all eight POWER STARs…\\pReturn to TOAD TOWN at once, and board\\nthe ship in the west of town.\\pFrom there, go to MUSHROOM HILL, where\\nyour final challenge awaits…"
+ },
+ {
+  "id": "0x372780",
+  "clase": "dialogo",
+  "en": "Our final challenge! We have to head to\\nTOAD TOWN quickly!\\pNow don’t keep me waiting, bro! Let’s\\nsee who can get their wish first!"
+ },
+ {
+  "id": "0x372803",
+  "clase": "dialogo",
+  "en": "Bowser start"
+ },
+ {
+  "id": "0x372810",
+  "clase": "dialogo",
+  "en": "Bowser dead"
+ },
+ {
+  "id": "0x37281C",
+  "clase": "dialogo",
+  "en": "Now go back to the TOAD TOWN docks to\\ntake the ship to the ELITE FOUR. Do it."
+ },
+ {
+  "id": "0x37286A",
+  "clase": "dialogo",
+  "en": "NO NO NO NO NO!"
+ },
+ {
+  "id": "0x37287A",
+  "clase": "dialogo",
+  "en": "It’s not FAIR!"
+ },
+ {
+  "id": "0x372889",
+  "clase": "dialogo",
+  "en": "How come you and PAPA get to have all\\nthe fun?!"
+ },
+ {
+  "id": "0x3728B9",
+  "clase": "dialogo",
+  "en": "Now, now. Your father simply wants\\nwhat’s best for you-"
+ },
+ {
+  "id": "0x3728F1",
+  "clase": "dialogo",
+  "en": "I don’t CARE what PAPA wants! I WANT to\\nfight! I want to prove myself! I wanna I\\lwanna I wanna!"
+ },
+ {
+  "id": "0x372951",
+  "clase": "dialogo",
+  "en": "I know what you want, young LORD, but\\nyou really must understand. We’ve lost!\\lThere’s nobody left to fight!"
+ },
+ {
+  "id": "0x3729BD",
+  "clase": "dialogo",
+  "en": "Nobody to fight?! Come on KAMEK, let’s\\njump MARIO!"
+ },
+ {
+  "id": "0x3729F0",
+  "clase": "dialogo",
+  "en": "KAMEK?"
+ },
+ {
+  "id": "0x3729F7",
+  "clase": "dialogo",
+  "en": "KAMEK! Don’t you dare-"
+ },
+ {
+  "id": "0x372A0E",
+  "clase": "dialogo",
+  "en": "Whatever! I don’t need him to pulverize\\nyou, MARIO!\\pFor PAPA!"
+ },
+ {
+  "id": "0x372A4C",
+  "clase": "dialogo",
+  "en": "WAAAAH!!! NOOOO!!!"
+ },
+ {
+  "id": "0x372A5F",
+  "clase": "dialogo",
+  "en": "WAAAAAH! YOU’RE ALWAYS SO MEAN, MARIO!\\nPAPAAAAAAA!"
+ },
+ {
+  "id": "0x372A92",
+  "clase": "dialogo",
+  "en": "BOWSER JR. dropped something on his way\\nout…"
+ },
+ {
+  "id": "0x372ABF",
+  "clase": "dialogo",
+  "en": "MARIO?! Why do you keep invading our\\nthrone room?!\\pOh well, this time I’ll prove myself to\\nPAPA by defeating you!"
+ },
+ {
+  "id": "0x372B31",
+  "clase": "dialogo",
+  "en": "WAAAAAAAH!"
+ },
+ {
+  "id": "0x372BD1",
+  "clase": "dialogo",
+  "en": "Honestly, fishing in the SEWERS is kind\\nof a stupid idea. But that’s okay. I\\lthink it’s funny."
+ },
+ {
+  "id": "0x372C30",
+  "clase": "dialogo",
+  "en": "These rocks! Full of treasures! It\\nrocks!"
+ },
+ {
+  "id": "0x372F81",
+  "clase": "dialogo",
+  "en": "I’m sorry, but there’s no entry beyond\\nthis-\\pMARIO! Forgive me, I didn’t know it was\\nyou. You can go on ahead, but please be\\lcareful."
+ },
+ {
+  "id": "0x3732CB",
+  "clase": "dialogo",
+  "en": "You stand once more on the precipice of\\ngreatness. I do not ask you to take it\\lin this time, but to do it justice in our\\lbattle."
+ },
+ {
+  "id": "0x37334C",
+  "clase": "dialogo",
+  "en": "Such greatness…"
+ },
+ {
+  "id": "0x37335C",
+  "clase": "dialogo",
+  "en": "Splendid. Truly, that was a battle\\nbefitting the C.A.P. CHAMPION.\\pHere, I have a gift for you that is\\nbefitting such a performance."
+ },
+ {
+  "id": "0x3733E0",
+  "clase": "dialogo",
+  "en": "ROSALINA gave you 5 STAR PIECES and 3\\nCOMET SHARDs."
+ },
+ {
+  "id": "0x373414",
+  "clase": "dialogo",
+  "en": "I know these items are perhaps not as\\npowerful as what the others are giving\\lyou, but I hope they will help you all\\lthe same.\\pPlease, return anytime you like and\\nbattle me again if you wish to obtain\\lmore."
+ },
+ {
+  "id": "0x3734E2",
+  "clase": "dialogo",
+  "en": "You stand on the precipice of\\ngreatness. I ask you to take it in, but\\lalso understand that haste is of\\limportance to your quest. Let’s begin…"
+ },
+ {
+  "id": "0x373570",
+  "clase": "dialogo",
+  "en": "Incredible…"
+ },
+ {
+  "id": "0x37357C",
+  "clase": "dialogo",
+  "en": "MARIO, you are a formidable battler, and\\na stellar person. Please take this\\lPOWER STAR…"
+ },
+ {
+  "id": "0x3735D4",
+  "clase": "dialogo",
+  "en": "MARIO received the COMET OBSERVATORY\\nPOWER STAR!"
+ },
+ {
+  "id": "0x37360E",
+  "clase": "dialogo",
+  "en": "And here, take this TM. It contains the\\nmove PSYCHO CUT."
+ },
+ {
+  "id": "0x373647",
+  "clase": "dialogo",
+  "en": "Your 7th POWER STAR…\\pThe last one you are left to collect is\\nin the MOLTEN KINGDOM. Your brother\\ldefeated me earlier and must be there\\lnow. If you are to catch up and beat\\lhim, you need to be quick.\\pI have prepared a method of sending\\nyou right to the entrance of BOWSER’s\\lCASTLE."
+ },
+ {
+  "id": "0x373760",
+  "clase": "dialogo",
+  "en": "Simply talk to my LUMA, and they will\\nsend you on your way."
+ },
+ {
+  "id": "0x37379C",
+  "clase": "dialogo",
+  "en": "This isn’t your only way there. The WARP\\nZONE will also have a WARP PIPE\\lprepared for you, so I only offer an\\lexpedited route.\\pMy LUMAs still offer healing and\\nsupplies for your party. Feel free to\\lcome back up whenever you’re ready."
+ },
+ {
+  "id": "0x374347",
+  "clase": "suelto",
+  "en": "E. GADD"
+ },
+ {
+  "id": "0x37434F",
+  "clase": "dialogo",
+  "en": "MARIO! I see you’ve finally reached my\\nlab! Wonderfully done, yes yes…\\pHere, let me give you a little something\\nas a reward for making it this far."
+ },
+ {
+  "id": "0x3743E3",
+  "clase": "dialogo",
+  "en": "That training module contains the move\\nFALSE SWIPE. It should help you\\limmensely when filling out the rest of\\lyour TATTLEDEX!\\pSpeaking of, you have been doing that,\\nhaven’t you? There’s a great reward in\\lit for you if you can fill it out\\lcompletely!"
+ },
+ {
+  "id": "0x3744DD",
+  "clase": "dialogo",
+  "en": "Ah, MARIO! Glad you could make it. Since\\nbecoming C.A.P. CHAMPION with your\\lbrother, I’ve been doing a lot of work\\lhere in my lab. The main thing I need\\lfrom you is to keep filling out your\\lTATTLEDEX! Consider it an official\\ltask!"
+ },
+ {
+  "id": "0x3745C4",
+  "clase": "dialogo",
+  "en": "And to help you in this endeavor, you’re\\ngonna need this."
+ },
+ {
+  "id": "0x3745FE",
+  "clase": "dialogo",
+  "en": "Never got this, did you? Good on you for\\nhoofing it out old school style, but\\lthat there candy will help you level up\\lany CAPTURES you want to get them on\\lpar with the rest of your team.\\pOh, and here you’ll want this as well."
+ },
+ {
+  "id": "0x3746E0",
+  "clase": "dialogo",
+  "en": "PROFESSOR E. GADD gave you a\\n{STR_VAR_1}!"
+ },
+ {
+  "id": "0x374701",
+  "clase": "dialogo",
+  "en": "Would you like to give a nickname to\\n{STR_VAR_1}?"
+ },
+ {
+  "id": "0x37472A",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} was sent to the PC."
+ },
+ {
+  "id": "0x374741",
+  "clase": "dialogo",
+  "en": "Recognize that {STR_VAR_1}? It’s\\nthe one neither you nor LUIGI choose\\lback at 1-1! Well, their child, to be\\lprecise. Go ahead and take it, let it\\lhelp you on your journey!\\pNow then, I really must be returning to\\nmy research. Come back once you’ve\\lobtained all 151 CAPTURES of the\\lMUSHROOM KINGDOM!"
+ },
+ {
+  "id": "0x374862",
+  "clase": "dialogo",
+  "en": "MARIO! Do my eyes deceive me?! You’ve\\ncaught all three dragons of the\\lMUSHROOM KINGDOM!\\pSuch a wonderful feat deserves a\\nwonderful reward!"
+ },
+ {
+  "id": "0x3748ED",
+  "clase": "dialogo",
+  "en": "That CAP will catch anything without\\nfail! It may seem a little redundant,\\lseeing as you already have all three\\ldragons, but you’re going to need it! I\\lcan feel it in my bones!"
+ },
+ {
+  "id": "0x37499E",
+  "clase": "dialogo",
+  "en": "Well, MARIO? Are you ready for your\\nbattle with me?"
+ },
+ {
+  "id": "0x3749D2",
+  "clase": "dialogo",
+  "en": "Great! Don’t hold back just because I’m\\nthe PROFESSOR!"
+ },
+ {
+  "id": "0x374A09",
+  "clase": "dialogo",
+  "en": "Egads!"
+ },
+ {
+  "id": "0x374A10",
+  "clase": "dialogo",
+  "en": "Ohohoho! Another fun battle! Thank\\nyou, MARIO. I’m afraid I don’t have any\\lgrand inventions to offer like last\\ltime, but I can give you this."
+ },
+ {
+  "id": "0x374A9E",
+  "clase": "dialogo",
+  "en": "E. GADD gave you 10 COMET SHARDS!"
+ },
+ {
+  "id": "0x374AC0",
+  "clase": "dialogo",
+  "en": "Hope that helps in what’s left of your\\nadventures!"
+ },
+ {
+  "id": "0x374AF3",
+  "clase": "dialogo",
+  "en": "Wonderfully done, MARIO! Your battle\\nskills are the real deal, although we\\lalready knew that.\\pAs thanks for indulging me in this\\nbattle, I’d like for you to have this."
+ },
+ {
+  "id": "0x374B9B",
+  "clase": "dialogo",
+  "en": "That SHINY CHARM will make it more\\nlikely for CAPTURES of alternate colors\\lto appear.\\pOhoho! It’s yet another brilliant\\ninvention of mine!"
+ },
+ {
+  "id": "0x374C26",
+  "clase": "dialogo",
+  "en": "Heh! Scared of an old man, eh?"
+ },
+ {
+  "id": "0x374C45",
+  "clase": "dialogo",
+  "en": "Ah, MARIO! Are you here to show me your\\nprogress on your TATTLEDEX?"
+ },
+ {
+  "id": "0x374C89",
+  "clase": "dialogo",
+  "en": "You’ve seen {STR_VAR_1} CAPTURES,\\nand you’ve caught {STR_VAR_2}\\lCAPTURES…"
+ },
+ {
+  "id": "0x374CC1",
+  "clase": "dialogo",
+  "en": "Well done, lad! You’ve really outdone\\nyourself!"
+ },
+ {
+  "id": "0x374CF1",
+  "clase": "dialogo",
+  "en": "I am truly grateful for your\\ncontributions to my research, MARIO.\\pHowever, I do hope you haven’t thought\\nme to be lazy in my endeavors either!\\pYou may have bested me in the ELITE\\nFOUR, but this time I’ll be coming at you\\lwith everything I got! Just come back\\lwhenever you’re ready!"
+ },
+ {
+  "id": "0x374E0B",
+  "clase": "suelto",
+  "en": "ALAINA"
+ },
+ {
+  "id": "0x374E12",
+  "clase": "dialogo",
+  "en": "Oh! It looks like you beat CANNONS and I\\nbefore patch 1.4! Here’s a very special\\lgift you should have gotten as a\\lreward!"
+ },
+ {
+  "id": "0x374E8C",
+  "clase": "dialogo",
+  "en": "Hi again! I don’t have a long speech like\\nCANNONS does, so I’ll just say thank you\\lfrom the bottom of my heart for playing\\lSUPER MARIOMON this far! It means a lot\\lto both CANNONS and myself. I’d write\\lmore but it’s literally March 10th right\\lnow and the game is set to debut in like\\l15 hours so that’s all you’re getting\\lfrom me.\\pUnless you wanna battle again?"
+ },
+ {
+  "id": "0x374FF5",
+  "clase": "dialogo",
+  "en": "Alright! Give it everything you’ve got!"
+ },
+ {
+  "id": "0x37501D",
+  "clase": "dialogo",
+  "en": "Wonderful!"
+ },
+ {
+  "id": "0x375028",
+  "clase": "dialogo",
+  "en": "Still as strong as ever, I see! Well, by\\nthis point you’re like overleveled\\lanyways.\\pCome back if you ever want to challenge\\nme again!"
+ },
+ {
+  "id": "0x3750AF",
+  "clase": "dialogo",
+  "en": "Hey there! I’m ALAINA, one of the lead\\ndevelopers for SUPER MARIOMON! I’m\\lcurrently hard at work on the game as\\lof writing this, and a little busy\\lbecause of that.\\pWhy don’t you come back here once\\nyou’ve become the CHAMPION and have a\\lbattle with me?"
+ },
+ {
+  "id": "0x3751AB",
+  "clase": "dialogo",
+  "en": "I see you’ve defeated CANNONS as well\\nas myself! You’re really quite skilled,\\lyou know that?\\pAnd I thought we were really good at\\nour game…\\pHey! What do you say to a tag battle?\\nMe and CANNONS against you!"
+ },
+ {
+  "id": "0x375279",
+  "clase": "dialogo",
+  "en": "Great! Let’s make sure we win, CANNONS!"
+ },
+ {
+  "id": "0x375309",
+  "clase": "dialogo",
+  "en": "Man, I really thought we’d be able to\\npull that off!\\pGuess we owe you a reward, huh? Here,\\ntake this."
+ },
+ {
+  "id": "0x37536F",
+  "clase": "dialogo",
+  "en": "I think those are the last charms we\\nhave left over, and that MUSIC PLAYER\\lwill let you listen to the various songs\\lyou’ve heard while playing SUPER\\lMARIOMON. Including the unused or\\lscrapepd ones!\\pI don’t really have much else to say, I\\npulled a bit of a college moment on this\\ldialog and it’s March 10th 13 hours\\lbefore the stream. So just come back\\lwhenever for another battle!"
+ },
+ {
+  "id": "0x3754EC",
+  "clase": "dialogo",
+  "en": "That’s alright, I’d be intimidated too!"
+ },
+ {
+  "id": "0x375514",
+  "clase": "dialogo",
+  "en": "Seems you’ve managed to master\\nMARIOMONs in battle! Single battles, at\\lthe very least.\\pIf you want an even greater challenge,\\ncome back after you’ve also battled\\lCANNONS. We’ll make it worth your while,\\lI promise!"
+ },
+ {
+  "id": "0x3755EA",
+  "clase": "dialogo",
+  "en": "Hey there! I’m ALAINA, one of the lead\\ndevelopers for SUPER MARIOMON! What’s\\lthat? You’re the CHAMPION! Incredible!\\lBut I think I could beat you in a battle,\\lwhat do you say?"
+ },
+ {
+  "id": "0x375699",
+  "clase": "dialogo",
+  "en": "Wow! You’re a real master at MARIOMON\\nbattles, aren’t you? Well, in single\\lbattles at least. Come back once you’ve\\lcompleted the TATTLEDEX and defeated\\lCANNONS and we’ll see how good you are\\lat a different type of battle!"
+ },
+ {
+  "id": "0x375777",
+  "clase": "suelto",
+  "en": "CANNONS"
+ },
+ {
+  "id": "0x37577F",
+  "clase": "dialogo",
+  "en": "’Sup! I’m CANNONS, one of the lead\\ndevelopers for SUPER MARIOMON!\\pYou beat the game? That’s awesome! But\\nit doesn’t seem like you’ve done\\leverything we have to offer!\\pHow about this, chat with me again\\nafter you’ve recorded all 151 CAPTURES\\lin the TATTLEDEX."
+ },
+ {
+  "id": "0x375882",
+  "clase": "dialogo",
+  "en": "Is that?!\\nDo my pixels deceive me?!\\pYou’ve recorded all 151 CAPTURES in the\\nTATTLEDEX!"
+ },
+ {
+  "id": "0x3758D9",
+  "clase": "dialogo",
+  "en": "You want a prize? Sure, here’s a piece\\nof paper! Haha!\\pWe make a lot of jokes here, so with the\\nutmost sincerity, thank you for\\lcompleting our MARIO themed POKéDEX,\\land overall, playing the game.\\pWe’ve spent countless hours working on\\nthis game, and to say this project isn’t\\limportant is a catastrophic\\lunderstatement.\\pI’d love to talk more, but I can only\\nretain your attention for so long. So,\\lhow about another challenge?\\pDefeat me and I’ll talk more about my\\ninvolvement in the project.\\pDeal? Deal!\\nCome back when you’re ready!\\pOh stars, I never even showed you your\\ndiploma! Here you go!"
+ },
+ {
+  "id": "0x375B2B",
+  "clase": "dialogo",
+  "en": "Woah, you look like you’re ready for a\\nbattle!\\pI should warn you, I designed the boss\\nfights for POKéMON: TOO MANY TYPES.\\pAlaina has since revoked my team\\nbuilding privileges for SUPER MARIOMON,\\lso a battle with me means the straight\\ljacket is coming off.\\pDo you think you’re ready?"
+ },
+ {
+  "id": "0x375C46",
+  "clase": "dialogo",
+  "en": "HAHAH! I hope you’re ready, because I’m\\nhere to take notes!"
+ },
+ {
+  "id": "0x375C82",
+  "clase": "dialogo",
+  "en": "Feel free to email me your answers\\nto lux(at)CannonsCreative.dev."
+ },
+ {
+  "id": "0x375CC4",
+  "clase": "dialogo",
+  "en": "Aight, but you’re just giving me more\\ntime to come up with wittier insults!"
+ },
+ {
+  "id": "0x375D10",
+  "clase": "dialogo",
+  "en": "’Sup! I’m CANNONS, one of the lead\\ndevelopers for SUPER MARIOMON! I\\lworked on game design and narrative!\\pWhat can I do for you?\\nResponses may be long."
+ },
+ {
+  "id": "0x375DA7",
+  "clase": "dialogo",
+  "en": "My name is Lux Thornton, better known\\nonline as CannonsCreative or Cannons.\\pYou call it a full dox, I call it branding.\\nWe are not the same.\\pI’ve been working with Jacob Alpharad\\nsince January 2022, making mods for\\lvideos and streams like Too Many Types,\\lToo Many Mods, and Draftlockes with\\lAlaina and Pez.\\pI’m a full-time game developer, and\\ncurrently running a small studio with my\\lfriends.\\pI love to draw, write, and voice act, and\\nI wish to pursue that more with my\\lpersonal studio after finishing SUPER\\lMARIOMON.\\pBut now that the game is finished,\\nthat’s what I’ll be doing!\\pIf you wish to learn more about me, go\\nto {COLOR 08}cannonscreative.dev{COLOR 02}.\\pOh, and if you’d like me to respond to\\nyour playtest questions email, make\\lsure to write at the end ’Hope to hear\\lfrom you again!’ I read every email I\\lget!"
+ },
+ {
+  "id": "0x3760CD",
+  "clase": "dialogo",
+  "en": "While Alaina, Haxxi, and Pez take care of\\nthe more technical stuff, I focus\\lmainly on designing gameplay.\\pFor SUPER MARIOMON, I was in charge of\\nwriting a story, creating maps, and\\ldesigning new and interesting gameplay\\lmechanics!\\pI would draft out the cutscenes, player\\nscenarios, routes, dungeons, you name\\lit.\\pAll would be written out in\\ndocumentation before sending it to the\\lteam to build out, and sometimes when\\lthey were too busy, I’d do it myself.\\pWORLD 5 is probably my favorite part of\\nthe whole game, with 30 pages of\\lnarrative writing and gameplay ideas\\lthat Alaina, Haxxi, and Pez wizard the\\lstars out of.\\pSome other things I did was create\\nconcept art for some COMMANDER and\\lCAPTURE sprites early in development,\\lscripting, like this, and a lot of\\lplaytesting."
+ },
+ {
+  "id": "0x3763D4",
+  "clase": "dialogo",
+  "en": "Fun Fact Number 1!\\pThe first documentation of SUPER\\nMARIOMON was a Google Doc of all the\\lCAPTURES in the POKéDEX, as well as the\\lGYM LEADERS!\\pThe only two cut CAPTURES were NOKI\\nand PIANTA who later became NPCs.\\pWe ended up adding STROLLIN STU and\\nCHINCHO in their place, as well as\\ladding a couple of new ones like\\lANTASMA and MAW-MAW!\\pThe reason we replace PIANTA and NOKI\\nwas because we felt those two were a\\llittle too close to characters than\\lmonsters, but proceeded to ignore that\\lrule because fighting BOWSER is too\\lfunny.\\pAnd yes, BOWSER and GIGA BOWSER do\\nhave back sprites and shiny palettes!\\lGood luck trying to see it!\\pIf you want to know more fun facts, ask\\nme again!"
+ },
+ {
+  "id": "0x37667D",
+  "clase": "dialogo",
+  "en": "Fun Fact 0"
+ },
+ {
+  "id": "0x376688",
+  "clase": "dialogo",
+  "en": "Fun Fact Number 2!\\pDaisy was initially designed to be\\nresiding in SARASALAND.\\pThe maps were later reused for\\nTOSTARENA, with the tower and\\lquicksand mechanics being slightly\\lupdated.\\pSo the WORLDs in order of when their\\nmaps were made goes as follows:\\p1, 6(TOSTARENA), 3, 4, 2, 5,\\n6(NEW DONK), 7, 8, RAINBOW ROAD.\\pSpeaking of old maps, HOENN has been\\nmainly untouched!\\pTheoretically, you could play EMERALD\\nfrom the beginning, but with all the\\ltileset, flag, and vars edits, it might\\lbe a bit difficult."
+ },
+ {
+  "id": "0x376880",
+  "clase": "dialogo",
+  "en": "Fun Fact Number 3!\\pWe had a leak scare halfway into\\ndevelopment!\\pMuno, one of the artists who did very\\nearly spritework for us, posted the\\lCHAIN-CHOMP sprite on his portfolio\\lwebsite, which was then stolen for a\\lrandom YouTube thumbnail.\\pWe thought one of the playtesters\\nleaked the game and was making\\lcontent, but instead, someone just\\lwanted really good pixel art for clicks."
+ },
+ {
+  "id": "0x3769FB",
+  "clase": "dialogo",
+  "en": "Fun Fact Number 4!\\pSome shiny sprites have references or\\nsecret details!\\pOh, do you expect me to say what they\\nare? That takes away the fun of it\\pDon’t believe me? You get a shiny\\nMINION after finishing a certain\\lDespicable sidequest.\\pGood Luck :)"
+ },
+ {
+  "id": "0x376AF3",
+  "clase": "dialogo",
+  "en": "Fun Fact Number 5!\\pThe last 4 months of development, from\\nDecember 2024 to March 2025 saw a lot\\lof changes and updates we didn’t think\\lwe’d have time for, like a custom region\\lmap, SUPER MARIO BROS. musical tracks,\\lRAINBOW ROAD, FireRed/LeafGreen style\\lsprites for all CAPTUREs and the new\\lCAPTURE, MAW-MAW.\\pThe team really put their whole heart in\\nthe final stage of this game, and we\\lcan’t be grateful enough to have the\\lopportunity."
+ },
+ {
+  "id": "0x376CA7",
+  "clase": "dialogo",
+  "en": "Fun Fact Number 6!\\pMy favorite CAPTURE is HEAVE-HO (my\\nbeloved) and my favorite POKéMON is\\lGRAFAIAI (my child)."
+ },
+ {
+  "id": "0x376D17",
+  "clase": "dialogo",
+  "en": "Fun Fact Number 7!\\pAbout a week before the first SUPER\\nMARIOMON stream, we found out a bunch\\lof people were making their own MARIO\\lthemed POKéMON rom hack.\\pWe understand that a project of this\\ncaliber might dissuade them or others\\lfrom continuing their own similar\\lprojects, but we’re not trying to make\\lthe POKéMON x MARIO rom hack to end\\lthem all.\\pIf anything, we actively encourage\\nmaking your own!\\pPut your personal spin on it! Create\\nsome mechanics and ideas that we didn’t\\ldo in SUPER MARIOMON!\\pAnd don’t focus on making it perfect.\\nFocus on making it yours. Focus on\\lmaking it a learning experience. Focus\\lon making it fun! Not just for your\\lplayers, but for you.\\pThat’s what rom hacking and modding is\\nall about.\\pJust because someone made a cake\\nbefore you, doesn’t mean people aren’t\\lgoing to eat your cake later! It’s cake!\\lAnd if you don’t like cake, substitute\\lit with some other food so the analogy\\lbetter fits you.\\pJust keep making! Your best is always\\nenough!"
+ },
+ {
+  "id": "0x3770E6",
+  "clase": "dialogo",
+  "en": "Fun Fact Number 8!\\pI wasn’t kidding about emailing me your\\nanswers to those playtesting\\lquestions from our battle!\\pEven though SUPER MARIOMON is done\\nwith development, I would still love to\\lhear your own thoughts and opinions on\\lit, and it doesn’t have to be exclusive\\lto email.\\pComment on videos! Chat about it in\\nDiscord servers! I love reading it all\\land I expect a lot of my free time after\\lthis game releases to be doing that!\\pBecause even though I probably won’t\\nbe working on this game anymore, I’m\\lalways looking to improve my skills."
+ },
+ {
+  "id": "0x377305",
+  "clase": "dialogo",
+  "en": "Fun Fact Number 9!\\pcode: m94TIai-9G\\pThat’s it for my fun facts!\\pThis script will now loop back to Fun\\nFact Number 1!"
+ },
+ {
+  "id": "0x37737A",
+  "clase": "dialogo",
+  "en": "I hope you enabled text skip, cause I’ll\\nkeep asking my playtest questions!"
+ },
+ {
+  "id": "0x3773C6",
+  "clase": "dialogo",
+  "en": "Crazy? Duh, that comes\\nwith the profession."
+ },
+ {
+  "id": "0x3773F2",
+  "clase": "dialogo",
+  "en": "I wonder if you’re rematching because\\nyou like the battle, or it’s the easiest\\lway to grind money.\\pCome back anytime, I’m not going\\nanywhere!"
+ },
+ {
+  "id": "0x377480",
+  "clase": "dialogo",
+  "en": "’Sup! I’m CANNONS, one of the lead\\ndevelopers for SUPER MARIOMON!\\pI’m locked in right now, so I can’t talk\\ntoo much.\\pYou want to know what happens next in\\nthe story?\\pIf I told you then it wouldn’t be a\\nsurprise, and toooootally not because\\lI’ve been making up the story as I go!\\pHow about this, chat with me again\\nafter you’ve recorded all 151 CAPTURES\\lin the TATTLEDEX. I hope you’ve been\\lreading them, I wrote a good amount!"
+ },
+ {
+  "id": "0x37762B",
+  "clase": "dialogo",
+  "en": "Got a little passionate there, whoops!\\pYou seriously know your stuff! That or\\nyou overleveled your team like crazy. I\\lwouldn’t know!\\p{FONT 00}Actually, I could probably. There’s\\ndefinitely a way.\\p{FONT 01}I think we did an amazing job at pushing\\nthis game to be what it is, and I could\\ltalk so much about it.\\pHey, I got a fantastic idea! Come talk\\nto me whenever you want to learn a\\llittle more about the project and my\\linvolvement with it! I’ll also accept\\lrematches!"
+ },
+ {
+  "id": "0x3777F4",
+  "clase": "dialogo",
+  "en": "Here to see the PROFESSOR? Or that\\nquirky group of game developers in the\\lcorner across the room?"
+ },
+ {
+  "id": "0x37785A",
+  "clase": "dialogo",
+  "en": "I’m Pez. I did the first drafts of some\\nsprites and levels.\\pThis project was my first chance to\\nmake a video game, which had always\\lbeen a dream of mine.\\pI’m off doing other things now, but\\nthanks for letting me live that dream\\lfor a little bit.\\pHere, let me heal your party."
+ },
+ {
+  "id": "0x37796E",
+  "clase": "dialogo",
+  "en": "Good luck with the Developer Battles!"
+ },
+ {
+  "id": "0x377994",
+  "clase": "dialogo",
+  "en": "Honestly, I don’t even know why they\\nhired me to keep watch at this place.\\lThat game developer back there could\\lwipe the floor with anyone in the world\\lwith that team of theirs. Wonder why\\lthey didn’t compete in the C.A.P.\\lCHALLENGE…"
+ },
+ {
+  "id": "0x377A7E",
+  "clase": "dialogo",
+  "en": "PROFESSOR E. GADD really puts us\\nthrough the works! At least the work is\\lfulfilling though."
+ },
+ {
+  "id": "0x377ADA",
+  "clase": "dialogo",
+  "en": "What’s that? What’s an old TOAD like\\nmyself doing at work in a laboratory?\\pI’ll have you know ELVIN and I go way\\nback! I’m here to help my old friend\\lwhenever he has need of me!"
+ },
+ {
+  "id": "0x377B8C",
+  "clase": "dialogo",
+  "en": "Me and that TOAD guard over there are\\nold buddies, despite appearances. We’ve\\lprotected some high-profile targets in\\lour day, but PROFESSOR E. GADD hardly\\leven needs it! He’s strong, I tell you!"
+ },
+ {
+  "id": "0x377C4F",
+  "clase": "dialogo",
+  "en": "We here at GADD SCIENCE are\\nresearching the science of C.A.P.\\lbattles. As a result, the PROFESSOR has\\lbecome quite the expert, along with\\lthat blonde girl that works near him.\\lThey’re really scary to go up against!"
+ },
+ {
+  "id": "0x377D26",
+  "clase": "dialogo",
+  "en": "Whew… Being an intern for the\\nPROFESSOR sure is hard work!"
+ },
+ {
+  "id": "0x377D6A",
+  "clase": "dialogo",
+  "en": "Hi, I’m Jacob Alpharad. Thank you so\\nmuch for playing my game. Would you like\\lto battle?"
+ },
+ {
+  "id": "0x377DC3",
+  "clase": "dialogo",
+  "en": "And just like that, you won…"
+ },
+ {
+  "id": "0x377DE0",
+  "clase": "dialogo",
+  "en": "Hi, I’m Jacob Alpharad. Thank you so\\nmuch for playing my game.\\pHow about we battle once you become\\nthe champion, yeah?"
+ },
+ {
+  "id": "0x377E64",
+  "clase": "dialogo",
+  "en": "Mario?"
+ },
+ {
+  "id": "0x377E6B",
+  "clase": "dialogo",
+  "en": "MARRRIOOOOOO!!!"
+ },
+ {
+  "id": "0x377E7B",
+  "clase": "dialogo",
+  "en": "WAHOO!"
+ },
+ {
+  "id": "0x377E82",
+  "clase": "dialogo",
+  "en": "Mario…"
+ },
+ {
+  "id": "0x377E89",
+  "clase": "dialogo",
+  "en": "Mario."
+ },
+ {
+  "id": "0x377E90",
+  "clase": "suelto",
+  "en": "JORDANOS"
+ },
+ {
+  "id": "0x377E99",
+  "clase": "dialogo",
+  "en": "Oh, you’re probably wondering about\\nthis pink fella here next to me.\\pHis name is Bingly, he’s not from around\\nhere but the others let me keep him\\laround.\\p…\\pOh, are you here for another battle?"
+ },
+ {
+  "id": "0x377F5A",
+  "clase": "dialogo",
+  "en": "Still as strong as ever! Here’s another\\ncookie for ya!"
+ },
+ {
+  "id": "0x377F91",
+  "clase": "dialogo",
+  "en": "Alrighty, I’ll be here if you change your\\nmind!\\pYou probably would’ve gotten smoked\\nanyway…"
+ },
+ {
+  "id": "0x377FED",
+  "clase": "dialogo",
+  "en": "Oh, hey {PLAYER}. I’m one of the\\nspriters for SUPER MARIOMON!\\pThank you so much for checking out our\\ngame.\\pWe put a lot of hard work into it and\\nit’s been a blast doing so.\\pAll of the CAPTURE sprites were drawn\\nby me, amongst a lot of other things\\llike the character you’re playing as\\lright now!\\p…\\pAnyway, do you want to battle or no?"
+ },
+ {
+  "id": "0x378136",
+  "clase": "dialogo",
+  "en": "Sweet! Let’s do this!"
+ },
+ {
+  "id": "0x37814C",
+  "clase": "dialogo",
+  "en": "No way! I got smoked!"
+ },
+ {
+  "id": "0x378162",
+  "clase": "dialogo",
+  "en": "Oof! Your team is really strong, no\\nwonder you got this far…\\pHere you can have this as a reward!"
+ },
+ {
+  "id": "0x3781C3",
+  "clase": "dialogo",
+  "en": "Don’t tell the others, but I snuck that\\nitem in from another universe. You\\lbetter cherish it!\\pOh, and if you haven’t battled the\\nothers yet, you should definitely do so!"
+ },
+ {
+  "id": "0x37826D",
+  "clase": "dialogo",
+  "en": "Oh, hey {PLAYER}. I’m one of the\\nspriters for SUPER MARIOMON!\\pThank you so much for checking out our\\ngame.\\pWe put a lot of hard work into it and\\nit’s been a blast doing so.\\pAll of the CAPTURE sprites were drawn\\nby me, amongst a lot of other things\\llike the character you’re playing as\\lright now!\\pCome back after you’ve become the\\nCHAMPION to battle me!"
+ },
+ {
+  "id": "0x3783C8",
+  "clase": "suelto",
+  "en": "BINGLY"
+ },
+ {
+  "id": "0x3783CF",
+  "clase": "dialogo",
+  "en": "Bing-bing!"
+ },
+ {
+  "id": "0x3783DA",
+  "clase": "dialogo",
+  "en": "There seems to be blueprints on the\\ncomputer for a machine called ’TIPTRON’."
+ },
+ {
+  "id": "0x378427",
+  "clase": "dialogo",
+  "en": "MARIO! Interested in the blueprints on\\nmy PC? Well you’re in luck, because I’ve\\ljust applied the finishing touches to\\lthe TIPTRON!\\pHere, I made her for you, so take good\\ncare of her."
+ },
+ {
+  "id": "0x3784DE",
+  "clase": "dialogo",
+  "en": "PROFESSOR E. GADD gave you\\n{STR_VAR_1}!"
+ },
+ {
+  "id": "0x3784FD",
+  "clase": "dialogo",
+  "en": "I was only able to finish development\\non TIPTRON because of your diligent\\lwork filling out the TATTLEDEX, you\\lknow.\\pIf you didn’t capture them all, there’s\\nno way I would’ve finished work on her!"
+ },
+ {
+  "id": "0x3787ED",
+  "clase": "dialogo",
+  "en": "Welcome to the WARP ZONE!\\nUnfortunately, we’re currently\\lundergoing maintenance.\\pIf you’d like to go to PEACH’S CASTLE,\\nplease exit the town using the east\\lexit."
+ },
+ {
+  "id": "0x37888F",
+  "clase": "dialogo",
+  "en": "The WARP ZONE was an ingenious idea\\nplanned by PROFESSOR E. GADD with the\\lhelp from PRINCESS PEACH.\\pIt makes it much easier for everyone to\\nget to all 8 WORLDS!"
+ },
+ {
+  "id": "0x378930",
+  "clase": "dialogo",
+  "en": "Do I go to WORLD 3 or WORLD 4 first? I\\ncan’t decide!"
+ },
+ {
+  "id": "0x379883",
+  "clase": "dialogo",
+  "en": "MARIO!"
+ },
+ {
+  "id": "0x37988A",
+  "clase": "dialogo",
+  "en": "Before you go, I should let you know\\nthat the WARP PIPE isn’t working\\lproperly.\\pInstead of going to the METRO KINGDOM,\\nit’s currently going to the SAND\\lKINGDOM. I have some other plumbers\\lcoming over to fix it because I know\\lyou’re busy with the C.A.P. CHALLENGE.\\pYou can still get to the METRO KINGDOM\\nby passing through SAND KINGDOM, but\\lyou’ll have to cross the desert first.\\pGood luck!"
+ },
+ {
+  "id": "0x379A20",
+  "clase": "dialogo",
+  "en": "MARIO! Boy, am I glad to see you! I’ve\\njust about finished up here. You should\\lbe able to go to {STR_VAR_1} in just\\la moment."
+ },
+ {
+  "id": "0x379A95",
+  "clase": "dialogo",
+  "en": "Hey MARIO. We’re trying to get the warp\\nto {STR_VAR_2} fixed, but it may\\ltake a while… Why don’t you go explore\\lthe other world and we’ll hopefully be\\ldone when you get back."
+ },
+ {
+  "id": "0x379B3F",
+  "clase": "dialogo",
+  "en": "WAIT JUST A MINUTE!!!"
+ },
+ {
+  "id": "0x379B55",
+  "clase": "suelto",
+  "en": "KAMEK"
+ },
+ {
+  "id": "0x379B5B",
+  "clase": "dialogo",
+  "en": "Huff… puff…"
+ },
+ {
+  "id": "0x379B67",
+  "clase": "dialogo",
+  "en": "I, KAMEK, can’t allow you to do that!\\nLORD BOWSER has tasked me with\\lensuring you don’t repair this warp\\lpipe, and I won’t let HIS BURLINESS\\ldown!"
+ },
+ {
+  "id": "0x379BFA",
+  "clase": "dialogo",
+  "en": "LORD BOWSER…"
+ },
+ {
+  "id": "0x379C07",
+  "clase": "dialogo",
+  "en": "No way… LORD BOWSER is going to kill me…"
+ },
+ {
+  "id": "0x379C30",
+  "clase": "dialogo",
+  "en": "Don’t think this is over, MARIO! I’ll let\\nyou go this time, as I need to think up\\lof an excuse to tell LORD BOWSER so I\\ldon’t get into trouble!"
+ },
+ {
+  "id": "0x379CC0",
+  "clase": "dialogo",
+  "en": "Well that was… weird."
+ },
+ {
+  "id": "0x379CD6",
+  "clase": "dialogo",
+  "en": "Let me just get this warp pipe all fixed\\nup then."
+ },
+ {
+  "id": "0x379D08",
+  "clase": "dialogo",
+  "en": "There you go, MARIO! That warp pipe\\nshould be all fixed up. Good luck out\\lthere!"
+ },
+ {
+  "id": "0x379D59",
+  "clase": "suelto",
+  "en": "BOWSER"
+ },
+ {
+  "id": "0x379D60",
+  "clase": "dialogo",
+  "en": "So MARIO thinks he can beat us by going\\nto {STR_VAR_2} first? HA! He doesn’t\\lknow that {STR_VAR_3} is quicker to\\lgo through! He’s going to be mighty\\lsurprised when he returns! KAMEK!"
+ },
+ {
+  "id": "0x379E05",
+  "clase": "dialogo",
+  "en": "Yes, your ugliness?"
+ },
+ {
+  "id": "0x379E19",
+  "clase": "dialogo",
+  "en": "Destroy this warp pipe!"
+ },
+ {
+  "id": "0x379E31",
+  "clase": "dialogo",
+  "en": "With gusto, my liege!"
+ },
+ {
+  "id": "0x379E4C",
+  "clase": "dialogo",
+  "en": "BAHAHAHAHA!"
+ },
+ {
+  "id": "0x379E58",
+  "clase": "dialogo",
+  "en": "KAMEK! Onwards to {STR_VAR_3}!"
+ },
+ {
+  "id": "0x379E6E",
+  "clase": "dialogo",
+  "en": "…KAMEK?"
+ },
+ {
+  "id": "0x379E76",
+  "clase": "dialogo",
+  "en": "Yes, my horridness?"
+ },
+ {
+  "id": "0x379E8A",
+  "clase": "dialogo",
+  "en": "Prepare the airship for\\n{STR_VAR_3}…"
+ },
+ {
+  "id": "0x379EEA",
+  "clase": "dialogo",
+  "en": "This is a temporary WARP to CLOUD CAP.\\nUse it as you please."
+ },
+ {
+  "id": "0x379F27",
+  "clase": "dialogo",
+  "en": "Sorry, this WARP is currently\\nunavailable. It leads to CLOUD CAP, town\\lin the skies."
+ },
+ {
+  "id": "0x379F7C",
+  "clase": "dialogo",
+  "en": "Hey, MARIO. Interested in going to\\nworlds 5 or 6? Then you’re in the right\\lplace."
+ },
+ {
+  "id": "0x379FD4",
+  "clase": "dialogo",
+  "en": "WAHAHAHA! What an easy job! I couldn’t\\nhave done it without you!"
+ },
+ {
+  "id": "0x37A015",
+  "clase": "suelto",
+  "en": "WALUIGI"
+ },
+ {
+  "id": "0x37A01D",
+  "clase": "dialogo",
+  "en": "Nothing is impossible when we work\\ntogether! Plus…"
+ },
+ {
+  "id": "0x37A050",
+  "clase": "dialogo",
+  "en": "This place had plenty of spare parts!"
+ },
+ {
+  "id": "0x37A076",
+  "clase": "dialogo",
+  "en": "I should have known better, that’s on\\nme."
+ },
+ {
+  "id": "0x37A0A0",
+  "clase": "dialogo",
+  "en": "Hold it right there, pal."
+ },
+ {
+  "id": "0x37A0BA",
+  "clase": "dialogo",
+  "en": "Youse da plumber that’s been giving da\\nboss trouble with your PURPLE COIN\\lloan? It’s time to pay up."
+ },
+ {
+  "id": "0x37A11F",
+  "clase": "dialogo",
+  "en": "Yeah! 1000 PURPLE COINS! Or if you\\ndon’t have da PURPLE, we’ll take da\\lGOLD! 10,000 of ’em!"
+ },
+ {
+  "id": "0x37A17B",
+  "clase": "dialogo",
+  "en": "Hand ’em over, pal."
+ },
+ {
+  "id": "0x37A18F",
+  "clase": "dialogo",
+  "en": "Wise choice, pal."
+ },
+ {
+  "id": "0x37A1A1",
+  "clase": "dialogo",
+  "en": "You lost 1,000 PURPLE COINS!"
+ },
+ {
+  "id": "0x37A1BE",
+  "clase": "dialogo",
+  "en": "You didn’t have enough PURPLE COINS\\nand lost 10,000 COINS instead!"
+ },
+ {
+  "id": "0x37A201",
+  "clase": "dialogo",
+  "en": "Then it seems we’se gonna have to do\\nthis da hard way!"
+ },
+ {
+  "id": "0x37A238",
+  "clase": "suelto",
+  "en": "Da boss ain’t gonna like this."
+ },
+ {
+  "id": "0x37A25E",
+  "clase": "dialogo",
+  "en": "Uhhhh, what do we do now?"
+ },
+ {
+  "id": "0x37A278",
+  "clase": "dialogo",
+  "en": "You dolt! We bail! Never tell da boss any\\nof this!"
+ },
+ {
+  "id": "0x37A2AB",
+  "clase": "dialogo",
+  "en": "Youse made the right choice, friend.\\nWe’ll be back for more later. Be nice\\luntil then, eh friend?"
+ },
+ {
+  "id": "0x37A396",
+  "clase": "dialogo",
+  "en": "G-Great! This won’t hurt a bit!\\n{FONT 00}Probably…"
+ },
+ {
+  "id": "0x37A3C3",
+  "clase": "dialogo",
+  "en": "Keh, a success! Come back anytime!"
+ },
+ {
+  "id": "0x37A3E6",
+  "clase": "dialogo",
+  "en": "A-Ah. I see. You’re another one who\\ncan’t understand my research."
+ },
+ {
+  "id": "0x37A428",
+  "clase": "dialogo",
+  "en": "A visitor! Please, go see the doctor!\\nHe’ll help you out however he can, trust\\lme!"
+ },
+ {
+  "id": "0x37A6BE",
+  "clase": "dialogo",
+  "en": "What’s that? Sorry, can’t talk right\\nnow, gotta be here when the phone\\lrings! Got an email that a TOSTARENAN\\lprince needs MY help to hide his gold!\\lCan you believe it?"
+ },
+ {
+  "id": "0x37A766",
+  "clase": "dialogo",
+  "en": "Me and my sis are just kinda chilling\\nright now, you know? Big city life is too\\ltough for us."
+ },
+ {
+  "id": "0x37A7C4",
+  "clase": "dialogo",
+  "en": "Yeah, we’ll get a job and stuff\\neventually. For now we’re just crashing\\lon the couch. Ain’t bothering anyone or\\lnothing, I promise."
+ },
+ {
+  "id": "0x37A848",
+  "clase": "dialogo",
+  "en": "This is ridiculous… The owner here\\nwants us to work so badly that my desk\\lis on the first floor! He doesn’t even\\lconsider working conditions!"
+ },
+ {
+  "id": "0x37A8D6",
+  "clase": "dialogo",
+  "en": "Ohoho! I’m the owner of this here\\nbuilding. We use it as an office space,\\lmainly.\\pAnd I must say, we are very profitable\\nas of late! I knew putting in even more\\ldesks and cramping the employees\\lcloser together would help build team\\lsynergy!\\p… Why are you looking at me like that?"
+ },
+ {
+  "id": "0x37A9EE",
+  "clase": "dialogo",
+  "en": "Hey there, on your break? Better head\\nupstairs ASAP then so you can make the\\lmost of your time. Don’t let the boss\\lsee you on the way up."
+ },
+ {
+  "id": "0x37AA78",
+  "clase": "dialogo",
+  "en": "A sticky note is attached to the\\nreceiver-"
+ },
+ {
+  "id": "0x37AAA3",
+  "clase": "dialogo",
+  "en": "The phone suddenly started ringing!\\nAnswer it?"
+ },
+ {
+  "id": "0x37AAD2",
+  "clase": "dialogo",
+  "en": "… … … … … Beep!\\p\\n{FONT 00}’snicker’ oh man this is gonna be great.\\nDude! Somebody picked up! Oh sh-\\p\\l{FONT 01}1981 just called, they said… uhhhhh… your PRINCESS is in another castle?!\\p\\l{FONT 00}Bro you butchered it! Hang up the phone!\\p\\l… … … … … …\\n… … … … … … Click!"
+ },
+ {
+  "id": "0x37ABCB",
+  "clase": "dialogo",
+  "en": "… … … … … Beep!\\pHow many GOOMBAs are considered a\\nstack?\\pEnough to stack a lightbulb!"
+ },
+ {
+  "id": "0x37AC21",
+  "clase": "dialogo",
+  "en": "WHAT ARE YOU SAYING ABOUT GOOMBAs,\\nPARAPLONK?!"
+ },
+ {
+  "id": "0x37AC50",
+  "clase": "dialogo",
+  "en": "Wait, PRIVATE GOOMP, it’s just a- CLICK!"
+ },
+ {
+  "id": "0x37B2E2",
+  "clase": "dialogo",
+  "en": "It seems the phone went to voicemail…"
+ },
+ {
+  "id": "0x37B308",
+  "clase": "dialogo",
+  "en": "You let the phone ring until it stops."
+ },
+ {
+  "id": "0x37B32F",
+  "clase": "dialogo",
+  "en": "A sticky note is attached to the\\nreceiver… IN EVENT PHONE RINGS, ANSWER\\lCAUTIOUSLY!\\pNote: Phone may ring at different\\nintervals, please check back often."
+ },
+ {
+  "id": "0x37B59D",
+  "clase": "dialogo",
+  "en": "Whew. Finally, a peaceful respite from\\nthat blathering boss of mine."
+ },
+ {
+  "id": "0x37B5E2",
+  "clase": "dialogo",
+  "en": "You see those two twins downstairs? I\\nhear they’re related to the owner in\\lsome way.\\pBecause of that, they’re allowed to\\nstay here while they’re in between jobs.\\lMeanwhile, us salary workers gotta put\\lup with them while going about our job.\\lHonestly, I’m really starting to get\\lsick of them."
+ },
+ {
+  "id": "0x37B706",
+  "clase": "dialogo",
+  "en": "The owner of this building hired me to\\npredict the future of his company.\\lQuite honestly, it’s not looking good,\\lbut I didn’t tell him that.\\pHe doesn’t deserve my services, ALAS\\nand all that. What’s that mean?\\p… All landlords are shrooms, but you\\ndidn’t hear that from me."
+ }
+]

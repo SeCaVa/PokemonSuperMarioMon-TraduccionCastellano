@@ -1,0 +1,1502 @@
+[
+  {
+    "lote": "028",
+    "id": "0x88759B",
+    "en": "Withdraw how many\\n{STR_VAR_1}(s)?",
+    "es": "¿Cuántas unidades de\\n{STR_VAR_1} quieres sacar?",
+    "es_nuevo": "¿Cuántas unidades de\\n{STR_VAR_1} sacar?",
+    "max_px": 119,
+    "max_lineas": 2,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "027",
+    "id": "0x8855FC",
+    "en": "Toss out how many\\n{STR_VAR_1}(s)?",
+    "es": "¿Cuántas unidades de\\n{STR_VAR_1}(s) quieres tirar?",
+    "es_nuevo": "¿Cuántas unidades de\\n{STR_VAR_1} tirar?",
+    "max_px": 119,
+    "max_lineas": 2,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "028",
+    "id": "0x886D3C",
+    "en": "CAPTURE SKILLS",
+    "es": "HABILIDADES CAPTURA",
+    "es_nuevo": "HAB. CAPTURA",
+    "max_px": 81,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "028",
+    "id": "0x886CC9",
+    "en": "RENTAL CAPTURE",
+    "es": "CAPTURA ALQUILADA",
+    "es_nuevo": "CAPTURA ALQ.",
+    "max_px": 81,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "029",
+    "id": "0x88B69B",
+    "en": "RENTAL CAPTURE",
+    "es": "CAPTURA ALQUILADA",
+    "es_nuevo": "CAPTURA ALQ.",
+    "max_px": 81,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "017",
+    "id": "0x3847C5",
+    "en": "PSYCHIC FANGS",
+    "es": "PSICOCOLMILLO",
+    "es_nuevo": "PSI. COLMILLO",
+    "max_px": 75,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "024",
+    "id": "0x81AA30",
+    "en": "PSYCHIC FANGS",
+    "es": "PSICOCOLMILLO",
+    "es_nuevo": "PSI. COLMILLO",
+    "max_px": 75,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "018",
+    "id": "0x384803",
+    "en": "TEMPER FLARE",
+    "es": "CÓLERA ARDIENTE",
+    "es_nuevo": "CÓLERA ARD.",
+    "max_px": 75,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "024",
+    "id": "0x81AA6E",
+    "en": "TEMPER FLARE",
+    "es": "CÓLERA ARDIENTE",
+    "es_nuevo": "CÓLERA ARD.",
+    "max_px": 75,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BA74",
+    "en": "Ups Attack if suffering.",
+    "es": "Sube Ataque si sufre estados.",
+    "es_nuevo": "Sube Atq. si sufre estado.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BA8D",
+    "en": "Ups Defense if suffering.",
+    "es": "Sube Defensa si sufre estados.",
+    "es_nuevo": "Sube Def. si sufre estado.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BBDC",
+    "en": "Ups evasion if confused.",
+    "es": "Sube evasión si está confuso.",
+    "es_nuevo": "Sube evasión si confundido.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BC41",
+    "en": "Ups evasion in Hail or Snow.",
+    "es": "Sube evasión con granizo o nieve.",
+    "es_nuevo": "Evasión +: granizo/nieve.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BCAB",
+    "en": "Heat and burn protection.",
+    "es": "Protege de calor y quemaduras.",
+    "es_nuevo": "Protege calor y quemaduras.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BCC5",
+    "en": "Prone to wild stat changes.",
+    "es": "Propenso a cambios salvajes.",
+    "es_nuevo": "Propenso a cambios bruscos.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BD14",
+    "en": "Boosts punching moves.",
+    "es": "Potencia movimientos de puño.",
+    "es_nuevo": "Potencia ataques de puño.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BD2B",
+    "en": "Restores HP if poisoned.",
+    "es": "Recupera PS si está envenenado.",
+    "es_nuevo": "Recupera PS si envenenado.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BD44",
+    "en": "Boosts same type attacks.",
+    "es": "Potencia ataques del mismo tipo.",
+    "es_nuevo": "Potencia movs. de su tipo.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BD5E",
+    "en": "Multi-hit moves hit 5 times.",
+    "es": "Multigolpe siempre da 5 golpes.",
+    "es_nuevo": "Multigolpes siempre dan 5.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BDA8",
+    "en": "Ups Speed if suffering.",
+    "es": "Sube Velocidad si sufre estado.",
+    "es_nuevo": "Sube Vel. si sufre estado.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BE09",
+    "en": "Ensures that all moves hit.",
+    "es": "Todos los movimientos aciertan.",
+    "es_nuevo": "Todos los ataques aciertan.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "018",
+    "id": "0x42BE7E",
+    "en": "Moves hit through abilities.",
+    "es": "Movimientos ignoran habilidades.",
+    "es_nuevo": "Movs. ignoran habilidades.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42BF00",
+    "en": "Ignores stat changes.",
+    "es": "Ignora los cambios de estadísticas.",
+    "es_nuevo": "Ignora cambios de stats.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42BF95",
+    "en": "HP recovery in Hail or Snow.",
+    "es": "Recupera PS con granizo o nieve.",
+    "es_nuevo": "Cura PS con granizo/nieve.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42BFEE",
+    "en": "Boosts moves with recoil.",
+    "es": "Potencia movimientos de retroceso.",
+    "es_nuevo": "Aumenta movs. de retroceso.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C076",
+    "en": "Trades effects for power.",
+    "es": "Cambia efectos por potencia.",
+    "es_nuevo": "Cambia efecto por potencia.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C090",
+    "en": "Inverts stat changes.",
+    "es": "Invierte los cambios de estadísticas.",
+    "es_nuevo": "Invierte cambios de stats.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C0A6",
+    "en": "Foes can’t eat Berries.",
+    "es": "Los rivales no pueden comer bayas.",
+    "es_nuevo": "Rivales no comen bayas.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C0EC",
+    "en": "Disables moves on contact.",
+    "es": "Bloquea ataques de contacto.",
+    "es_nuevo": "Bloquea movs. de contacto.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C138",
+    "en": "Its stats change when hit.",
+    "es": "Cambia sus estadísticas si lo golpean.",
+    "es_nuevo": "Cambia stats al golpear.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C172",
+    "en": "Halves damage at full HP.",
+    "es": "Mitad de daño con PS máximos.",
+    "es_nuevo": "Mitad de daño con PS llenos.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C18C",
+    "en": "Ups Attack if poisoned.",
+    "es": "Sube Ataque si está envenenado.",
+    "es_nuevo": "Sube Ataque si envenenado.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C1A4",
+    "en": "Ups Sp. Atk if burned.",
+    "es": "Sube Ataque Esp. si está quemado.",
+    "es_nuevo": "Sube Atq. Esp. si quemado.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C1BB",
+    "en": "May recycle a used Berry.",
+    "es": "Puede reciclar una baya usada.",
+    "es_nuevo": "Puede reciclar una baya.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C1F2",
+    "en": "Stats change gradually.",
+    "es": "Los cambios de estadísticas son graduales.",
+    "es_nuevo": "Cambios de stats graduales.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C20A",
+    "en": "Blocks weather and powder.",
+    "es": "Bloquea el clima y los polvos.",
+    "es_nuevo": "Bloquea clima y polvos.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C23C",
+    "en": "Ups Speed in a sandstorm.",
+    "es": "Sube Velocidad en tormenta de arena.",
+    "es_nuevo": "Sube Vel. con arena.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C256",
+    "en": "May avoid status problems.",
+    "es": "Puede evitar problemas de estado.",
+    "es_nuevo": "Puede evitar estados.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C271",
+    "en": "Moving last boosts power.",
+    "es": "Actuar el último da más potencia.",
+    "es_nuevo": "Actuar último da potencia.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C2FB",
+    "en": "Dark hits raise Attack.",
+    "es": "Los golpes Siniestros suben Ataque.",
+    "es_nuevo": "Golpes Siniestros: sube Atq.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C313",
+    "en": "Raises Speed when scared.",
+    "es": "Sube Velocidad al asustarse.",
+    "es_nuevo": "Sube Vel. al asustarse.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C32D",
+    "en": "Reflects status moves.",
+    "es": "Refleja movimientos de estado.",
+    "es_nuevo": "Refleja ataques de estado.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C35C",
+    "en": "Status moves go first.",
+    "es": "Los movimientos de estado van primero.",
+    "es_nuevo": "Movs. de estado van primero.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C373",
+    "en": "Powers up in a sandstorm.",
+    "es": "Potencia en tormenta de arena.",
+    "es_nuevo": "Potencia con arena.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C38D",
+    "en": "Transforms at half HP.",
+    "es": "Se transforma con mitad de PS.",
+    "es_nuevo": "Se transforma a mitad de PS.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C3BB",
+    "en": "Prevents limiting of moves.",
+    "es": "Evita la limitación de movimientos.",
+    "es_nuevo": "Evita limitar movimientos.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C3D7",
+    "en": "Protects Grass-types.",
+    "es": "Protege a los de tipo Planta.",
+    "es_nuevo": "Protege tipos Planta.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C409",
+    "en": "Changes type to used move.",
+    "es": "Cambia al tipo del movimiento usado.",
+    "es_nuevo": "Cambia al tipo del ataque.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C44D",
+    "en": "Lowered stats up Sp. Atk.",
+    "es": "Sube Ataque Esp. si baja algo.",
+    "es_nuevo": "Sube Atq. Esp. si baja algo.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C467",
+    "en": "Boosts biting moves.",
+    "es": "Potencia movimientos de mordisco.",
+    "es_nuevo": "Potencia movs. de mordisco.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C47C",
+    "en": "Normal moves become Ice.",
+    "es": "Los movimientos Normal se vuelven Hielo.",
+    "es_nuevo": "Normal pasa a Hielo.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C495",
+    "en": "Prevents party from sleep.",
+    "es": "Evita que el equipo se duerma.",
+    "es_nuevo": "Equipo no se duerme.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C4B0",
+    "en": "Transforms as it battles.",
+    "es": "Se transforma durante el combate.",
+    "es_nuevo": "Se transforma en combate.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C4CA",
+    "en": "Flying moves go first.",
+    "es": "Los movimientos Volador van primero.",
+    "es_nuevo": "Movs. Volador van primero.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C4E1",
+    "en": "Boosts pulse moves.",
+    "es": "Potencia movimientos de pulso.",
+    "es_nuevo": "Potencia ataques de pulso.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C527",
+    "en": "Boosts contact moves.",
+    "es": "Potencia movimientos de contacto.",
+    "es_nuevo": "Potencia movs. de contacto.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C53D",
+    "en": "Normal moves become Fairy.",
+    "es": "Los movimientos Normal se vuelven Hada.",
+    "es_nuevo": "Normal se vuelve Hada.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C571",
+    "en": "Normal moves become Flying.",
+    "es": "Los movimientos Normal se vuelven Volador.",
+    "es_nuevo": "Normal pasa a Volador.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C5AA",
+    "en": "Moves hit twice.",
+    "es": "Los movimientos golpean dos veces.",
+    "es_nuevo": "Ataques golpean dos veces.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C5BB",
+    "en": "Boosts Dark moves.",
+    "es": "Potencia movimientos Siniestros.",
+    "es_nuevo": "Potencia movs. Siniestros.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C5E2",
+    "en": "Reverse aura abilities.",
+    "es": "Invierte las habilidades de aura.",
+    "es_nuevo": "Invierte hab. de aura.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C63E",
+    "en": "Boosts Defense when hit.",
+    "es": "Sube Defensa al recibir golpe.",
+    "es_nuevo": "Sube Defensa si lo golpean.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C67F",
+    "en": "Criticals poisoned foes.",
+    "es": "Crítico a rivales envenenados.",
+    "es_nuevo": "Crítico a rival envenenado.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C698",
+    "en": "Shell breaks at half HP.",
+    "es": "Se rompe la concha con mitad de PS.",
+    "es_nuevo": "Rompe concha a mitad de PS.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C6B1",
+    "en": "Stronger as foes switch in.",
+    "es": "Más fuerte cuando entran rivales.",
+    "es_nuevo": "Más fuerte al entrar rival.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C6CD",
+    "en": "Guards from fire and burns.",
+    "es": "Protege del fuego y las quemaduras.",
+    "es_nuevo": "Evita fuego y quemaduras.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C6E9",
+    "en": "Powers up Steel moves.",
+    "es": "Potencia movimientos de Acero.",
+    "es_nuevo": "Potencia ataques de Acero.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C700",
+    "en": "Boosts Sp. Atk at low HP.",
+    "es": "Sube Ataque Esp. con poco PS.",
+    "es_nuevo": "Sube Atq. Esp. con poco PS.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C71A",
+    "en": "Raises Speed in Hail or Snow.",
+    "es": "Sube Velocidad con granizo o nieve.",
+    "es_nuevo": "Sube Vel. con granizo/nieve.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C74D",
+    "en": "Makes sound moves Water.",
+    "es": "Los movimientos de sonido son Agua.",
+    "es_nuevo": "Ataques de sonido son Agua.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C766",
+    "en": "Healing moves go first.",
+    "es": "Los movimientos curativos van primero.",
+    "es_nuevo": "Movs. curativos van primero.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C77E",
+    "en": "Normal moves turn Electric.",
+    "es": "Los movimientos Normal se vuelven Eléctrico.",
+    "es_nuevo": "Normal pasa a Eléctrico.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C7B1",
+    "en": "Forms a school when strong.",
+    "es": "Forma un banco si está fuerte.",
+    "es_nuevo": "Forma banco si está fuerte.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C7CD",
+    "en": "Decoy protects it once.",
+    "es": "El señuelo lo protege una vez.",
+    "es_nuevo": "Señuelo lo protege una vez.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C854",
+    "en": "Hurts foe when defeated.",
+    "es": "Daña al rival al ser derrotado.",
+    "es_nuevo": "Daña al rival al caer.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C887",
+    "en": "Boosts ally’s Sp. Atk.",
+    "es": "Potencia Ataque Esp. del aliado.",
+    "es_nuevo": "Potencia Atq. Esp. aliado.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C8DE",
+    "en": "Copies ally’s ability.",
+    "es": "Copia la habilidad del aliado.",
+    "es_nuevo": "Copia habilidad del aliado.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C8F5",
+    "en": "KOs boost best stat.",
+    "es": "Los KO suben la mejor estadística.",
+    "es_nuevo": "KO suben su mejor stat.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C97C",
+    "en": "Prevents stat reduction.",
+    "es": "Evita la reducción de estadísticas.",
+    "es_nuevo": "Evita bajadas de stats.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C9D6",
+    "en": "Changes type to move’s.",
+    "es": "Cambia al tipo del movimiento.",
+    "es_nuevo": "Cambia al tipo del ataque.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42C9EE",
+    "en": "Fetches failed Poké Ball.",
+    "es": "Recupera las Poké Ball fallidas.",
+    "es_nuevo": "Recupera Poké Ball fallida.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CA08",
+    "en": "Lower Speed of all when hit.",
+    "es": "Baja Velocidad de todos al golpear.",
+    "es_nuevo": "Baja Vel. a todos al golpear.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CA25",
+    "en": "Ignores foe’s redirection.",
+    "es": "Ignora la redirección del rival.",
+    "es_nuevo": "Ignora desvíos del rival.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CA75",
+    "en": "Ignores foe’s redirection.",
+    "es": "Ignora la redirección del rival.",
+    "es_nuevo": "Ignora desvíos del rival.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CA40",
+    "en": "Reflect stat decreases.",
+    "es": "Refleja las bajadas de estadísticas.",
+    "es_nuevo": "Refleja bajadas de stats.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CA58",
+    "en": "If hit, spits prey from sea.",
+    "es": "Si lo golpean, escupe presas del mar.",
+    "es_nuevo": "Escupe presas si lo golpean.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CA90",
+    "en": "Fire or Water hits up Speed.",
+    "es": "Fuego o Agua suben Velocidad.",
+    "es_nuevo": "Fuego o Agua suben Vel.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CAAD",
+    "en": "Ups and resists sound.",
+    "es": "Potencia y resiste el sonido.",
+    "es_nuevo": "Potencia y resiste sonido.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CAC4",
+    "en": "Creates a sandstorm if hit.",
+    "es": "Crea tormenta de arena al ser golpeado.",
+    "es_nuevo": "Crea tormenta si lo golpean.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CAF7",
+    "en": "Doubles effect of Berries.",
+    "es": "Duplica el efecto de las bayas.",
+    "es_nuevo": "Duplica efecto de bayas.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CB12",
+    "en": "Hail or Snow renew free hit.",
+    "es": "Granizo o nieve restauran su disfraz.",
+    "es_nuevo": "Granizo/nieve: otro disfraz.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CB2F",
+    "en": "Powers up ally moves.",
+    "es": "Potencia movimientos aliados.",
+    "es_nuevo": "Potencia ataques aliados.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CB45",
+    "en": "Changes type on terrain.",
+    "es": "Cambia de tipo según el terreno.",
+    "es_nuevo": "Cambia tipo según terreno.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CB76",
+    "en": "Boosts ally’s Steel moves.",
+    "es": "Potencia movimientos de Acero aliados.",
+    "es_nuevo": "Potencia Acero aliados.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CB91",
+    "en": "Foe faints in 3 turns if hit.",
+    "es": "El rival cae en 3 turnos si lo golpean.",
+    "es_nuevo": "Quien toque cae en 3 turnos.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CBAF",
+    "en": "Trade abilities on contact.",
+    "es": "Intercambia habilidades al contacto.",
+    "es_nuevo": "Trueca habilidades al tocar.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CBCB",
+    "en": "Ups Attack and locks move.",
+    "es": "Sube Ataque y bloquea el movimiento.",
+    "es_nuevo": "Sube Atq. y fija el ataque.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CC03",
+    "en": "Protects team from poison.",
+    "es": "Protege al equipo del veneno.",
+    "es_nuevo": "Protege equipo del veneno.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CC50",
+    "en": "Contact evades protection.",
+    "es": "El contacto evita protecciones.",
+    "es_nuevo": "Contacto evita protección.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CC6B",
+    "en": "Remove ally’s stat changes.",
+    "es": "Quita los cambios de estadísticas del aliado.",
+    "es_nuevo": "Quita cambios aliados.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CC87",
+    "en": "Ups Electric-type moves.",
+    "es": "Sube movimientos Eléctricos.",
+    "es_nuevo": "Sube ataques Eléctricos.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CCE6",
+    "en": "Unnerve and Chilling Neigh.",
+    "es": "Nerviosismo y Relincho Blanco.",
+    "es_nuevo": "Nerviosismo y Rel. Blanco.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CD02",
+    "en": "Unnerve and Grim Neigh.",
+    "es": "Nerviosismo y Relincho Negro.",
+    "es_nuevo": "Nerviosismo y Rel. Negro.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CD30",
+    "en": "Affects terrain when hit.",
+    "es": "Afecta al terreno si lo golpean.",
+    "es_nuevo": "Cambia terreno al golpear.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CDA5",
+    "en": "Ups Attack if hit by wind.",
+    "es": "Sube Ataque si le golpea el viento.",
+    "es_nuevo": "Sube Atq. con viento.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CDD7",
+    "en": "Powers up Rock moves.",
+    "es": "Potencia movimientos de Roca.",
+    "es_nuevo": "Potencia ataques de Roca.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CE4F",
+    "en": "Sun boosts best stat.",
+    "es": "El sol sube la mejor estadística.",
+    "es_nuevo": "Sol sube su mejor stat.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CE65",
+    "en": "Elec. field ups best stat.",
+    "es": "Campo Eléctrico sube la mejor estadística.",
+    "es_nuevo": "Campo Eléc. sube mejor stat.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CE98",
+    "en": "Lowers foes’ sp. damage.",
+    "es": "Reduce el daño especial de rivales.",
+    "es_nuevo": "Reduce daño Esp. de rivales.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CEB1",
+    "en": "Lowers foes’ defense.",
+    "es": "Reduce la Defensa de los rivales.",
+    "es_nuevo": "Reduce Defensa de rivales.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CEC7",
+    "en": "Lowers foes’ damage.",
+    "es": "Reduce el daño de los rivales.",
+    "es_nuevo": "Reduce el daño rival.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CEDC",
+    "en": "Lowers foes’ sp. defense.",
+    "es": "Reduce la Defensa Esp. de rivales.",
+    "es_nuevo": "Reduce Def. Esp. de rivales.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CF2A",
+    "en": "Copies foe’s stat change.",
+    "es": "Copia el cambio de estadística rival.",
+    "es_nuevo": "Copia cambios rivales.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CF44",
+    "en": "Eats a used berry again.",
+    "es": "Vuelve a comer una baya usada.",
+    "es_nuevo": "Come otra vez bayas usadas.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CF5D",
+    "en": "Strengthens cutting moves.",
+    "es": "Potencia movimientos de corte.",
+    "es_nuevo": "Potencia ataques de corte.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CF94",
+    "en": "Copies ally’s stat changes.",
+    "es": "Copia cambios de estadísticas aliados.",
+    "es_nuevo": "Copia cambios aliados.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CFB0",
+    "en": "Throws poison spikes if hit.",
+    "es": "Lanza púas tóxicas si lo golpean.",
+    "es_nuevo": "Púas tóxicas si lo golpean.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x42CFFD",
+    "en": "Status moves never fail.",
+    "es": "Los movimientos de estado nunca fallan.",
+    "es_nuevo": "Movs. de estado no fallan.",
+    "max_px": 147,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "019",
+    "id": "0x430B10",
+    "en": "Held Item",
+    "es": "Objeto equipado",
+    "es_nuevo": "Objeto llevado",
+    "max_px": 80,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x430B1A",
+    "en": "Side Status",
+    "es": "Estado de bando",
+    "es_nuevo": "Estado bando",
+    "max_px": 80,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x430BC4",
+    "en": "Substitute HP",
+    "es": "PS del sustituto",
+    "es_nuevo": "PS sustituto",
+    "max_px": 80,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x430D2C",
+    "en": "No Bad Moves",
+    "es": "Evita malos movs.",
+    "es_nuevo": "Sin movs. malos",
+    "max_px": 80,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x430D4D",
+    "en": "Setup 1 turn",
+    "es": "Preparar 1 turno",
+    "es_nuevo": "Prep. 1 turno",
+    "max_px": 80,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "020",
+    "id": "0x430D94",
+    "en": "HP aware",
+    "es": "Consciente de PS",
+    "es_nuevo": "Atento a PS",
+    "max_px": 80,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "020",
+    "id": "0x430D9D",
+    "en": "Negate Unaware",
+    "es": "Anular Ignorante",
+    "es_nuevo": "Anti Ignorante",
+    "max_px": 80,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "020",
+    "id": "0x430DB4",
+    "en": "Help Partner",
+    "es": "Ayuda al compañero",
+    "es_nuevo": "Ayuda al aliado",
+    "max_px": 80,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "020",
+    "id": "0x430DDD",
+    "en": "Smart Switch",
+    "es": "Cambio inteligente",
+    "es_nuevo": "Cambio astuto",
+    "max_px": 80,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x430B49",
+    "en": "Toxic Poison",
+    "es": "Envenenado grave",
+    "es_nuevo": "Veneno grave",
+    "max_px": 80,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "019",
+    "id": "0x430B56",
+    "en": "Toxic Counter",
+    "es": "Contador tóxico",
+    "es_nuevo": "Cont. tóxico",
+    "max_px": 80,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "020",
+    "id": "0x4312AF",
+    "en": "Cure Par",
+    "es": "Antiparalizador",
+    "es_nuevo": "Antiparal.",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "020",
+    "id": "0x431302",
+    "en": "Confuse Spicy",
+    "es": "Confunde (Picante)",
+    "es_nuevo": "Conf. (Picante)",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x431310",
+    "en": "Confuse Dry",
+    "es": "Confunde (Seco)",
+    "es_nuevo": "Conf. (Seco)",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x43131C",
+    "en": "Confuse Sweet",
+    "es": "Confunde (Dulce)",
+    "es_nuevo": "Conf. (Dulce)",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x43132A",
+    "en": "Confuse Bitter",
+    "es": "Confunde (Amargo)",
+    "es_nuevo": "Conf. (Amargo)",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x431339",
+    "en": "Confuse Sour",
+    "es": "Confunde (Ácido)",
+    "es_nuevo": "Conf. (Ácido)",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x431364",
+    "en": "Sp Attack Up",
+    "es": "Ataque Especial X",
+    "es_nuevo": "Ataque Esp. X",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x431371",
+    "en": "Sp Defense Up",
+    "es": "Defensa Especial X",
+    "es_nuevo": "Defensa Esp. X",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x43138B",
+    "en": "Random Stat Up",
+    "es": "Stat aleatorio +",
+    "es_nuevo": "Stat aleat. +",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x4313A5",
+    "en": "Restore Stats",
+    "es": "Restaura stats",
+    "es_nuevo": "Restaura stat",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "AVISO"
+  },
+  {
+    "lote": "020",
+    "id": "0x4313BF",
+    "en": "Exp Share",
+    "es": "Repartir Experiencia",
+    "es_nuevo": "Repartir Exp.",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x431445",
+    "en": "Can Always Run",
+    "es": "Siempre puede huir",
+    "es_nuevo": "Huye siempre",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x431454",
+    "en": "Prevent Evolve",
+    "es": "Impide evolucionar",
+    "es_nuevo": "Impide evol.",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x431499",
+    "en": "Dragon Scale",
+    "es": "Escama de Dragón",
+    "es_nuevo": "Escama Dragón",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x431575",
+    "en": "Shell Bell",
+    "es": "Cascabel Concha",
+    "es_nuevo": "Camp. Concha",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x4315A9",
+    "en": "Choice Scarf",
+    "es": "Pañuelo Elección",
+    "es_nuevo": "Pañuelo Elec.",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x431615",
+    "en": "Expert Belt",
+    "es": "Cinturón de experto",
+    "es_nuevo": "Cint. experto",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x43164A",
+    "en": "Wise Glasses",
+    "es": "Gafas especiales",
+    "es_nuevo": "Gafas esp.",
+    "max_px": 78,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x431785",
+    "en": "Eviolite",
+    "es": "Mineral evolutivo",
+    "es_nuevo": "Mineral evol.",
+    "max_px": 68,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x43178E",
+    "en": "Assault Vest",
+    "es": "Chaleco asalto",
+    "es_nuevo": "Chaleco asal.",
+    "max_px": 68,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  },
+  {
+    "lote": "020",
+    "id": "0x4317A6",
+    "en": "Rocky Helmet",
+    "es": "Casco dentado",
+    "es_nuevo": "Casco dent.",
+    "max_px": 68,
+    "max_lineas": 1,
+    "nivel": "ERROR"
+  }
+]

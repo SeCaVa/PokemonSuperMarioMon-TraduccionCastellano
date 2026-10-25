@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "0x88F00C",
+  "clase": "suelto",
+  "en": "Bonetail",
+  "es": "Bonetail"
+ },
+ {
+  "id": "0x88F015",
+  "clase": "suelto",
+  "en": "At the deepest level of the PIT,\\nyou found BONETAIL!",
+  "es": "En lo más profundo de la PIT,\\n¡has encontrado a ZOMBABA!"
+ },
+ {
+  "id": "0x88F04A",
+  "clase": "suelto",
+  "en": "THE PIT",
+  "es": "THE PIT"
+ },
+ {
+  "id": "0x88F052",
+  "clase": "suelto",
+  "en": "BULLET KEY",
+  "es": "BULLET KEY"
+ },
+ {
+  "id": "0x88F05D",
+  "clase": "suelto",
+  "en": "CORPORAL PARAPLONK was guarding the\\nBULLET KEY. Isn’t there a door with this\\nkeyhole somewhere in 1F?",
+  "es": "CABO PARATROOPI custodiaba la\\nBULLET KEY. ¿No hay una puerta con esta\\ncerradura en 1F?"
+ },
+ {
+  "id": "0x88F0C3",
+  "clase": "suelto",
+  "en": "BOWSER’S CASTLE",
+  "es": "CAST. BOWSER"
+ },
+ {
+  "id": "0x88F0D3",
+  "clase": "suelto",
+  "en": "BUBBLE KEY",
+  "es": "BURBUJA KEY"
+ },
+ {
+  "id": "0x88F0DE",
+  "clase": "suelto",
+  "en": "PRIVATE GOOMP was guarding the\\nBUBBLE KEY. Isn’t there a door with this\\nkeyhole somewhere in 2F?",
+  "es": "RECLUTA GOOMBILÓN custodiaba la\\nBUBBLE KEY. ¿No hay una puerta con esta\\ncerradura en 2F?"
+ },
+ {
+  "id": "0x88F13F",
+  "clase": "suelto",
+  "en": "BOWSER’S CASTLE",
+  "es": "CAST. BOWSER"
+ },
+ {
+  "id": "0x88F14F",
+  "clase": "suelto",
+  "en": "BOWSER KEY",
+  "es": "BOWSER KEY"
+ },
+ {
+  "id": "0x88F15A",
+  "clase": "suelto",
+  "en": "SERGEANT GUY was guarding the\\nBOWSER KEY. This is it! Take the key\\nback to the start and defeat BOWSER!",
+  "es": "SARGENTO GUYDO custodiaba la\\nBOWSER KEY. ¡Es esta! Lleva la llave\\nal inicio y ¡derrota a BOWSER!"
+ },
+ {
+  "id": "0x88F1C2",
+  "clase": "suelto",
+  "en": "BOWSER’S CASTLE",
+  "es": "CAST. BOWSER"
+ },
+ {
+  "id": "0x88F1D2",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD’s Battle",
+  "es": "Combate de CAPITÁN TOAD"
+ },
+ {
+  "id": "0x88F1E8",
+  "clase": "suelto",
+  "en": "PRINCESS PEACH is busy as an ELITE\\nFOUR member at MUSHROOM HILL, so\\nCAPTAIN TOAD fought you instead!",
+  "es": "La PRINCESA PEACH está ocupada en el\\nALTO MANDO de COLINA DEL CHAMPIÑÓN,\\n¡así que te enfrentas a CAPITÁN TOAD!"
+ },
+ {
+  "id": "0x88F24D",
+  "clase": "suelto",
+  "en": "PEACH’S CASTLE",
+  "es": "CASTILLO de PEACH"
+ },
+ {
+  "id": "0x88F25C",
+  "clase": "suelto",
+  "en": "DAISY Rematch",
+  "es": "Revancha DAISY"
+ },
+ {
+  "id": "0x88F26A",
+  "clase": "suelto",
+  "en": "PRINCESS DAISY wanted a rematch!\\nHer team was much stronger than before,\\nbut you still won!",
+  "es": "¡La PRINCESA DAISY quería revancha!\\nSu equipo era mucho más fuerte que antes,\\n¡pero aun así has ganado!"
+ },
+ {
+  "id": "0x88F2C6",
+  "clase": "suelto",
+  "en": "DAISY’S CRUISER",
+  "es": "CRUCERO de DAISY"
+ },
+ {
+  "id": "0x88F2D6",
+  "clase": "suelto",
+  "en": "WARIO Rematch",
+  "es": "Revancha WARIO"
+ },
+ {
+  "id": "0x88F2E4",
+  "clase": "suelto",
+  "en": "WARIO wanted a rematch!\\nHis team was much stronger than before,\\nbut you still won!",
+  "es": "¡WARIO quería revancha!\\nSu equipo era mucho más fuerte que antes,\\n¡pero aun así has ganado!"
+ },
+ {
+  "id": "0x88F337",
+  "clase": "suelto",
+  "en": "DIAMOND CITY",
+  "es": "CIUDAD DIAMANTE"
+ },
+ {
+  "id": "0x88F344",
+  "clase": "suelto",
+  "en": "WALUIGI Rematch",
+  "es": "Revancha WALUIGI"
+ },
+ {
+  "id": "0x88F354",
+  "clase": "suelto",
+  "en": "WALUIGI wanted a rematch!\\nHis team was much stronger than before,\\nbut you still won!",
+  "es": "¡WALUIGI quería revancha!\\nSu equipo era mucho más fuerte que antes,\\n¡pero aun así has ganado!"
+ },
+ {
+  "id": "0x88F3A9",
+  "clase": "suelto",
+  "en": "MAIN STREET",
+  "es": "MAIN STREET"
+ },
+ {
+  "id": "0x88F3B5",
+  "clase": "suelto",
+  "en": "DONKEY KONG Rematch",
+  "es": "Revancha DONKEY KONG"
+ },
+ {
+  "id": "0x88F3C9",
+  "clase": "suelto",
+  "en": "DONKEY KONG wanted a rematch!\\nHis team was much stronger than before,\\nbut you still won!",
+  "es": "¡DONKEY KONG quería revancha!\\nSu equipo era mucho más fuerte que antes,\\n¡pero aun así has ganado!"
+ },
+ {
+  "id": "0x88F422",
+  "clase": "suelto",
+  "en": "JUNGLE CITY",
+  "es": "CIUDAD JUNGLA"
+ },
+ {
+  "id": "0x88F42E",
+  "clase": "suelto",
+  "en": "PAULINE Rematch",
+  "es": "Revancha PAULINE"
+ },
+ {
+  "id": "0x88F43E",
+  "clase": "suelto",
+  "en": "PAULINE wanted a rematch!\\nHer team was much stronger than before,\\nbut you still won!",
+  "es": "¡PAULINE quería revancha!\\nSu equipo era mucho más fuerte que antes,\\n¡pero aun así has ganado!"
+ },
+ {
+  "id": "0x88F493",
+  "clase": "suelto",
+  "en": "NEW DONK CITY",
+  "es": "NUEVA DONK"
+ },
+ {
+  "id": "0x88F4A1",
+  "clase": "suelto",
+  "en": "ROSALINA Rematch",
+  "es": "Revancha ESTELA"
+ },
+ {
+  "id": "0x88F4B2",
+  "clase": "suelto",
+  "en": "PRINCESS ROSALINA wanted a rematch!\\nHer team was much stronger than before,\\nbut you still won!",
+  "es": "¡La PRINCESA ESTELA quería revancha!\\nSu equipo era mucho más fuerte que antes,\\n¡pero aun así has ganado!"
+ },
+ {
+  "id": "0x88F511",
+  "clase": "suelto",
+  "en": "COMET OBSERVATORY",
+  "es": "PLANETARIO COMETA"
+ },
+ {
+  "id": "0x88F523",
+  "clase": "suelto",
+  "en": "BOWSER JUNIOR’s Battle",
+  "es": "Combate de BOWSY"
+ },
+ {
+  "id": "0x88F53A",
+  "clase": "suelto",
+  "en": "Turns out BOWSER is still upset about\\nlosing to you, so his son JUNIOR\\nfought you instead!",
+  "es": "Resulta que BOWSER sigue molesto por\\nhaber perdido contra ti. Así que, en su\\nlugar, ¡te enfrentó su hijo BOWSY!"
+ },
+ {
+  "id": "0x88F595",
+  "clase": "suelto",
+  "en": "BOWSER’S CASTLE",
+  "es": "CAST. BOWSER"
+ },
+ {
+  "id": "0x88F5A5",
+  "clase": "suelto",
+  "en": "Step 1: Recruitment",
+  "es": "Paso 1: Reclutamiento"
+ },
+ {
+  "id": "0x88F5B9",
+  "clase": "suelto",
+  "en": "FELONIUS only needs 1 MINION\\nto put his evil plan in motion.\\nWhat will become of them now?",
+  "es": "FELONIUS solo necesita 1 SECUAZ\\npara poner en marcha su malvado plan.\\n¿Qué será de ellos ahora?"
+ },
+ {
+  "id": "0x88F614",
+  "clase": "suelto",
+  "en": "DIAMOND CITY",
+  "es": "CIUDAD DIAMANTE"
+ },
+ {
+  "id": "0x88F621",
+  "clase": "suelto",
+  "en": "Step 2: Materials",
+  "es": "Paso 2: Materiales"
+ },
+ {
+  "id": "0x88F633",
+  "clase": "suelto",
+  "en": "FELONIUS is back and needs your help!\\nHe needs you to find 3 special\\nitems from the NEW DONK SEWERS!",
+  "es": "¡FELONIUS ha vuelto y necesita tu ayuda!\\n¡Busca 3 objetos especiales de las\\nALCANTARILLAS de NUEVA DONK!"
+ },
+ {
+  "id": "0x88F698",
+  "clase": "suelto",
+  "en": "NEW DONK CITY",
+  "es": "NUEVA DONK"
+ },
+ {
+  "id": "0x88F6A6",
+  "clase": "suelto",
+  "en": "A Long Thingy-Thing",
+  "es": "Un chisme largo"
+ },
+ {
+  "id": "0x88F6BA",
+  "clase": "suelto",
+  "en": "This is sure to be what FELONIUS\\nneeds, right?\\nWhat exactly is he planning?",
+  "es": "Esto seguro que es lo que\\nFELONIUS necesita, ¿verdad?\\n¿Qué planea exactamente?"
+ },
+ {
+  "id": "0x88F706",
+  "clase": "suelto",
+  "en": "NEW DONK SEWERS",
+  "es": "CLOACA NUEVA DONK"
+ },
+ {
+  "id": "0x88F716",
+  "clase": "suelto",
+  "en": "A Short Gizmo-Gadget",
+  "es": "Un cacharro corto"
+ },
+ {
+  "id": "0x88F72B",
+  "clase": "suelto",
+  "en": "This is sure to be what FELONIUS\\nneeds, right?\\nWhat exactly is he planning?",
+  "es": "Esto seguro que es lo que\\nFELONIUS necesita, ¿verdad?\\n¿Qué planea exactamente?"
+ },
+ {
+  "id": "0x88F777",
+  "clase": "suelto",
+  "en": "NEW DONK SEWERS",
+  "es": "CLOACA NUEVA DONK"
+ },
+ {
+  "id": "0x88F787",
+  "clase": "suelto",
+  "en": "A Secret Ingredient",
+  "es": "Un ingrediente secreto"
+ },
+ {
+  "id": "0x88F79B",
+  "clase": "suelto",
+  "en": "This is sure to be what FELONIUS\\nneeds, right?\\nWhat exactly is he planning?",
+  "es": "Esto seguro que es lo que\\nFELONIUS necesita, ¿verdad?\\n¿Qué planea exactamente?"
+ },
+ {
+  "id": "0x88F7E7",
+  "clase": "suelto",
+  "en": "NEW DONK SEWERS",
+  "es": "CLOACA NUEVA DONK"
+ },
+ {
+  "id": "0x88F803",
+  "clase": "suelto",
+  "en": "FELONIUS has run off with his MINIONS\\nonce again. Now with all 3 parts,\\nwill he be found in space?",
+  "es": "FELONIUS ha vuelto a huir con sus\\nSECUACES. Ahora, con las 3 piezas,\\n¿lo encontrarán en el espacio?"
+ },
+ {
+  "id": "0x88F86A",
+  "clase": "suelto",
+  "en": "TOADETTE’s first challenge was a tough\\n3v3 singles battle. What could she\\npossibly have for her next challenge?",
+  "es": "El primer desafío de TOADETTE fue un duro\\ncombate individual 3v3. ¿Qué podrá\\npreparar para el siguiente?"
+ },
+ {
+  "id": "0x88F8DA",
+  "clase": "suelto",
+  "en": "TOADETTE’s second challenge was a\\n4v4 doubles battle. I wonder what VGC\\nstands for?",
+  "es": "El segundo desafío de TOADETTE fue un\\ncombate dobles 4v4. ¿Qué significará\\nVGC?"
+ },
+ {
+  "id": "0x88F92E",
+  "clase": "suelto",
+  "en": "TOADETTE’s third challenge was a tough\\n6v6 singles battle. What could be\\nharder than fighting a full team?",
+  "es": "El tercer desafío de TOADETTE fue un duro\\ncombate individual 6v6. ¿Qué podría ser\\nmás duro que enfrentarse a un equipo entero?"
+ },
+ {
+  "id": "0x88F999",
+  "clase": "suelto",
+  "en": "TOADETTE’s fourth challenge was about\\nWILD BATTLES. I thought it was\\nsupposed to be called VGC?",
+  "es": "El cuarto desafío de TOADETTE iba de\\nCOMBATES SALVAJES. ¿No se suponía que\\nse llamaba VGC?"
+ },
+ {
+  "id": "0x88F9F9",
+  "clase": "suelto",
+  "en": "TOADETTE’s fifth challenge was her\\nOVER USED team? Though she only fought\\nwith 3 CAPTURES.",
+  "es": "El quinto desafío de TOADETTE era\\n¿su equipo OVER USED? Aunque solo luchó\\ncon 3 CAPTURAS."
+ },
+ {
+  "id": "0x88FA54",
+  "clase": "suelto",
+  "en": "TOADETTE’s sixth challenge was a\\nvery difficult VGC battle. What\\nhappened to WILD BATTLES?",
+  "es": "El sexto desafío de TOADETTE fue un\\ncombate VGC muy difícil. ¿Qué ha pasado\\ncon los COMBATES SALVAJES?"
+ },
+ {
+  "id": "0x88FAAF",
+  "clase": "suelto",
+  "en": "TOADETTE’s final challenge was an\\nall-out 6v6 battle! She was no match\\nfor you, though!",
+  "es": "El último desafío de TOADETTE fue un\\ncombate 6v6 a tope. ¡Pero no fue rival\\npara ti!"
+ },
+ {
+  "id": "0x88FC65",
+  "clase": "suelto",
+  "en": "After defeating JIMMY T. both on and\\noff the dance floor, he told you the\\nfirst word of the passcode: WARIO",
+  "es": "Tras derrotar a JIMMY T. tanto en la\\npista como fuera de ella, te dio la\\nprimera palabra de la contraseña: WARIO"
+ },
+ {
+  "id": "0x88FCD1",
+  "clase": "suelto",
+  "en": "PENNY has turned DIAMOND CITY ACADEMY\\ninto a center for unique battles!\\nShe also gave you this word: GONNA",
+  "es": "PENNY ha convertido la ACADEMIA de\\nCIUDAD DIAMANTE en ¡un centro de combates\\núnicos! También te dio esta palabra: GONNA"
+ },
+ {
+  "id": "0x88FD3C",
+  "clase": "suelto",
+  "en": "ASHLEY wasn’t too keen on being\\ninvolved in your affairs. After a quick\\nbattle, she gave you this word: WIN",
+  "es": "A ASHLEY no le hacía mucha gracia\\nmeterse en tus asuntos. Tras un combate\\nrápido, te dio esta palabra: WIN"
+ },
+ {
+  "id": "0x88FDA8",
+  "clase": "suelto",
+  "en": "You defeated WARIO! Time to\\nmove onto the next world.",
+  "es": "¡Has derrotado a WARIO! Es hora de\\npasar al siguiente mundo."
+ },
+ {
+  "id": "0x88FDDE",
+  "clase": "suelto",
+  "en": "CLUB SUGAR",
+  "es": "CLUB AZÚCAR"
+ },
+ {
+  "id": "0x88FDE9",
+  "clase": "suelto",
+  "en": "DIAMOND ACADEMY",
+  "es": "ACADEMIA de CIUDAD DIAMANTE"
+ },
+ {
+  "id": "0x88FDF9",
+  "clase": "suelto",
+  "en": "ASHLEY’S HOUSE",
+  "es": "CASA de ASHLEY"
+ },
+ {
+  "id": "0x88FE08",
+  "clase": "suelto",
+  "en": "WARIO WARE",
+  "es": "WARIO WARE"
+ },
+ {
+  "id": "0x88FE13",
+  "clase": "tabla",
+  "en": "RELEARN",
+  "es": "REAPRENDER"
+ },
+ {
+  "id": "0x88FE1B",
+  "clase": "tabla",
+  "en": "NICKNAME",
+  "es": "APODO"
+ },
+ {
+  "id": "0x88FE24",
+  "clase": "suelto",
+  "en": "This TM contains\\n{STR_VAR_1}.",
+  "es": "Esta MT contiene\\n{STR_VAR_1}."
+ },
+ {
+  "id": "0x88FE39",
+  "clase": "tabla",
+  "en": "Red Pill",
+  "es": "Píldora roja"
+ },
+ {
+  "id": "0x88FE42",
+  "clase": "tabla",
+  "en": "Yellow Pill",
+  "es": "Píldora amarilla"
+ },
+ {
+  "id": "0x88FE4E",
+  "clase": "tabla",
+  "en": "Blue Pill",
+  "es": "Píldora azul"
+ },
+ {
+  "id": "0x88FE76",
+  "clase": "tabla",
+  "en": "Who am I",
+  "es": "¿Quién soy?"
+ },
+ {
+  "id": "0x88FE7F",
+  "clase": "tabla",
+  "en": "Development",
+  "es": "Desarrollo"
+ },
+ {
+  "id": "0x88FE8B",
+  "clase": "tabla",
+  "en": "Fun Fact",
+  "es": "Dato curioso"
+ },
+ {
+  "id": "0x88FE94",
+  "clase": "tabla",
+  "en": "Rematch",
+  "es": "Revancha"
+ },
+ {
+  "id": "0x88FE9C",
+  "clase": "tabla",
+  "en": "Diploma",
+  "es": "Diploma"
+ },
+ {
+  "id": "0x88FEA4",
+  "clase": "tabla",
+  "en": "1 Space Vertical",
+  "es": "1 esp. vertical"
+ },
+ {
+  "id": "0x88FEB5",
+  "clase": "tabla",
+  "en": "1 Space Diagonal",
+  "es": "1 esp. diagonal"
+ },
+ {
+  "id": "0x88FEDC",
+  "clase": "suelto",
+  "en": "Would you like to view your last\\nrecorded battle?",
+  "es": "¿Quieres ver tu último\\ncombate grabado?"
+ },
+ {
+  "id": "0x88FF80",
+  "clase": "suelto",
+  "en": "Program Leader\\n\\nPlanning Leaders\\n\\n",
+  "es": "Líder de programación\\n\\nLíderes de planificación\\n\\n"
+ },
+ {
+  "id": "0x88FFF8",
+  "clase": "suelto",
+  "en": "Programmers\\n\\n\\n\\n\\n",
+  "es": "Programadores\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x89002C",
+  "clase": "suelto",
+  "en": "System Programmers\\n\\n\\n\\n\\n\\n",
+  "es": "Programadores de sistema\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890070",
+  "clase": "suelto",
+  "en": "Sprite Artists\\n\\n\\n\\n\\n\\n",
+  "es": "Artistas de sprites\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x8900B8",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": "Fuentes MIDI (cont.)\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890158",
+  "clase": "suelto",
+  "en": "Midi Sources taken from vgmusic.com.\\n\\n\\n\\n\\n\\n",
+  "es": "Fuentes MIDI tomadas de vgmusic.com.\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890224",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": "Fuentes MIDI (cont.)\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x8902C4",
+  "clase": "suelto",
+  "en": "Script Designers\\n\\n\\nMap Designers\\n\\n",
+  "es": "Diseñadores de guiones\\n\\n\\nDiseñadores de mapas\\n\\n"
+ },
+ {
+  "id": "0x89035C",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": "Fuentes MIDI (cont.)\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x8903F8",
+  "clase": "suelto",
+  "en": "CAPTURE Designers\\n\\n\\n\\n\\n\\n",
+  "es": "Diseñadores de CAPTURAS\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890438",
+  "clase": "suelto",
+  "en": "CAPTURE Designers\\n\\n\\n\\n\\n\\n",
+  "es": "Diseñadores de CAPTURAS\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x8904A4",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": "Fuentes MIDI (cont.)\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890508",
+  "clase": "suelto",
+  "en": "Supporting Programmers\\n\\n\\n\\n",
+  "es": "Programadores de apoyo\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x89057C",
+  "clase": "suelto",
+  "en": "Playtesters\\n\\n\\n\\n\\n\\n",
+  "es": "Probadores\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x8905BC",
+  "clase": "suelto",
+  "en": "Playtesters\\n\\n\\n\\n\\n\\n",
+  "es": "Probadores\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x8905FC",
+  "clase": "suelto",
+  "en": "Playtesters\\n\\n\\n\\n\\n\\n",
+  "es": "Probadores\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890638",
+  "clase": "suelto",
+  "en": "Playtesters\\n\\n\\n\\n\\n\\n",
+  "es": "Probadores\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890688",
+  "clase": "suelto",
+  "en": "Playtesters\\n\\n\\n\\n\\n\\n",
+  "es": "Probadores\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x8906D0",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": "Fuentes MIDI (cont.)\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890730",
+  "clase": "suelto",
+  "en": "Midi Sources cont.\\n\\n\\n\\n\\n\\n",
+  "es": "Fuentes MIDI (cont.)\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x8908E0",
+  "clase": "suelto",
+  "en": "Programmers\\n\\n\\n\\n\\n\\n",
+  "es": "Programadores\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890994",
+  "clase": "suelto",
+  "en": "Special Thanks - Sprite Art References\\n\\n\\n\\n\\n\\n",
+  "es": "Agradecimientos - Referencias de sprites\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x8909DC",
+  "clase": "suelto",
+  "en": "Braille Code Check\\n\\n\\n\\n\\n\\n",
+  "es": "Revisión del braille\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890AB8",
+  "clase": "suelto",
+  "en": "Special Thanks\\n\\n\\n\\n\\n\\n",
+  "es": "Agradecimientos especiales\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890B24",
+  "clase": "suelto",
+  "en": "Special Thanks\\n\\n\\n\\n\\n\\n",
+  "es": "Agradecimientos especiales\\n\\n\\n\\n\\n\\n"
+ },
+ {
+  "id": "0x890C11",
+  "clase": "suelto",
+  "en": "SUPER MARIOMON",
+  "es": "SUPER MARIOMON"
+ },
+ {
+  "id": "0x8B0860",
+  "clase": "suelto",
+  "en": "Ú       ú       &       ",
+  "es": "Ú       ú       &       "
+ },
+ {
+  "id": "0x8C8A53",
+  "clase": "suelto",
+  "en": "LIST",
+  "es": "LISTA"
+ },
+ {
+  "id": "0x8C8A58",
+  "clase": "suelto",
+  "en": "Name",
+  "es": "Nombre"
+ },
+ {
+  "id": "0x8C8A5D",
+  "clase": "suelto",
+  "en": "Type",
+  "es": "Tipo"
+ },
+ {
+  "id": "0x8C8A62",
+  "clase": "suelto",
+  "en": "Amount",
+  "es": "Cantidad"
+ },
+ {
+  "id": "0x8C8F80",
+  "clase": "suelto",
+  "en": "There’s nothing to sort!",
+  "es": "¡No hay nada que ordenar!"
+ },
+ {
+  "id": "0x8C8F99",
+  "clase": "suelto",
+  "en": "You already have too\\nmany items registered!",
+  "es": "¡Ya tienes demasiados\\nobjetos registrados!"
+ },
+ {
+  "id": "0x8C8FED",
+  "clase": "suelto",
+  "en": "name",
+  "es": "nombre"
+ },
+ {
+  "id": "0x8C8FF2",
+  "clase": "suelto",
+  "en": "type",
+  "es": "tipo"
+ },
+ {
+  "id": "0x8C8FF7",
+  "clase": "suelto",
+  "en": "amount",
+  "es": "cantidad"
+ },
+ {
+  "id": "0x8C8FFE",
+  "clase": "suelto",
+  "en": "Items sorted by {STR_VAR_1}!",
+  "es": "¡Objetos ordenados por {STR_VAR_1}!"
+ },
+ {
+  "id": "0x8CBF66",
+  "clase": "suelto",
+  "en": "Would you like to change {STR_VAR_1}’s\\nability to {STR_VAR_2}?",
+  "es": "¿Quieres cambiar la habilidad de\\n{STR_VAR_1} por {STR_VAR_2}?"
+ },
+ {
+  "id": "0x8CBF93",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s ability became\\n{STR_VAR_2}!{PAUSE_UNTIL_PRESS}",
+  "es": "¡La habilidad de {STR_VAR_1}\\npasó a ser {STR_VAR_2}!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8CBFAD",
+  "clase": "suelto",
+  "en": "Would you like to change {STR_VAR_1}’s\\nability to {STR_VAR_2}?",
+  "es": "¿Quieres cambiar la habilidad de\\n{STR_VAR_1} por {STR_VAR_2}?"
+ },
+ {
+  "id": "0x8CBFDA",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s ability became\\n{STR_VAR_2}!{PAUSE_UNTIL_PRESS}",
+  "es": "¡La habilidad de {STR_VAR_1}\\npasó a ser {STR_VAR_2}!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8CBFF4",
+  "clase": "suelto",
+  "en": "It might affect {STR_VAR_1}’s stats.\\nAre you sure you want to use it?",
+  "es": "Podría afectar a las estadísticas\\nde {STR_VAR_1}. ¿Seguro que quieres usarlo?"
+ },
+ {
+  "id": "0x8CC031",
+  "clase": "suelto",
+  "en": "{STR_VAR_1}’s stats may have changed due\\nto the effects of the {STR_VAR_2}!{PAUSE_UNTIL_PRESS}",
+  "es": "¡Las estadísticas de {STR_VAR_1} pueden\\nhaber cambiado por el efecto de {STR_VAR_2}!{PAUSE_UNTIL_PRESS}"
+ },
+ {
+  "id": "0x8CDFA0",
+  "clase": "suelto",
+  "en": "Berry Program Update",
+  "es": "Actualización de bayas"
+ },
+ {
+  "id": "0x8CDFB5",
+  "clase": "suelto",
+  "en": "Ruby/Sapphire",
+  "es": "Rubí/Zafiro"
+ },
+ {
+  "id": "0x8CDFC3",
+  "clase": "suelto",
+  "en": "Emerald",
+  "es": "Esmeralda"
+ },
+ {
+  "id": "0x8CE432",
+  "clase": "tabla",
+  "en": "An icy punch that may\\nleave the foe with frostbite.",
+  "es": "Puñetazo helado que puede\\ncongelar al rival."
+ },
+ {
+  "id": "0x8CE51B",
+  "clase": "tabla",
+  "en": "A 2-turn move that strikes\\nthe foe on the 2nd turn.",
+  "es": "1.er turno: prepara.\\n2.º: ataca."
+ },
+ {
+  "id": "0x8CE54F",
+  "clase": "tabla",
+  "en": "A fighting dance that\\nsharply raises Attack.",
+  "es": "Danza de lucha que\\nsube mucho el Ataque."
+ },
+ {
+  "id": "0x8CE63C",
+  "clase": "tabla",
+  "en": "Flies up on the first turn,\\nthen strikes the next turn.",
+  "es": "1.er turno: vuela.\\n2.º: ataca."
+ },
+ {
+  "id": "0x8CE674",
+  "clase": "tabla",
+  "en": "Binds and squeezes the foe\\nfor 4 or 5 turns.",
+  "es": "Atrapa y aprieta al rival\\ndurante 4 o 5 turnos."
+ },
+ {
+  "id": "0x8CE731",
+  "clase": "tabla",
+  "en": "A double-kicking attack\\nthat strikes the foe twice.",
+  "es": "Una patada doble.\\nGolpea 2 veces."
+ },
+ {
+  "id": "0x8CE8A5",
+  "clase": "tabla",
+  "en": "A one-hit KO attack that\\nuses a horn like a drill.",
+  "es": "Ataque taladro.\\nFulmina en 1 golpe."
+ },
+ {
+  "id": "0x8CE92D",
+  "clase": "tabla",
+  "en": "Wraps and squeezes the foe\\n4 or 5 times with vines, etc.",
+  "es": "Envuelve y aprieta al rival\\n4 o 5 veces con lianas, etc."
+ },
+ {
+  "id": "0x8CE9FB",
+  "clase": "tabla",
+  "en": "Wags the tail to lower the\\nfoe’s Defense.",
+  "es": "Menea la cola para bajar la\\nDefensa del rival."
+ },
+ {
+  "id": "0x8CEA57",
+  "clase": "tabla",
+  "en": "Stingers on the forelegs\\njab the foe twice.",
+  "es": "Clava aguijones al\\nrival 2 veces."
+ },
+ {
+  "id": "0x8CEAB0",
+  "clase": "tabla",
+  "en": "Frightens the foe with a\\nleer to lower Defense.",
+  "es": "Asusta al rival con una\\nmirada que baja la Defensa."
+ },
+ {
+  "id": "0x8CEB0F",
+  "clase": "tabla",
+  "en": "Growls cutely to reduce the\\nfoe’s Attack.",
+  "es": "Gruñe con ternura para bajar\\nel Ataque del rival."
+ },
+ {
+  "id": "0x8CEC2A",
+  "clase": "tabla",
+  "en": "Sprays a hide-melting acid.\\nMay lower Defense.",
+  "es": "Rocía un ácido que derrite la\\npiel. Puede bajar la Defensa."
+ },
+ {
+  "id": "0x8CED6C",
+  "clase": "tabla",
+  "en": "Blasts the foe with an icy\\nbeam. May cause frostbite.",
+  "es": "Dispara un rayo helado.\\nPuede congelar al rival."
+ },
+ {
+  "id": "0x8CEDA2",
+  "clase": "tabla",
+  "en": "Hits the foe with an icy\\nstorm. May cause frostbite.",
+  "es": "Azota al rival con una\\nventisca. Puede congelar."
+ },
+ {
+  "id": "0x8CEE06",
+  "clase": "tabla",
+  "en": "Forcefully sprays bubbles\\nthat may lower Speed.",
+  "es": "Lanza burbujas con fuerza\\nque puede bajar la Velocidad."
+ },
+ {
+  "id": "0x8CEE36",
+  "clase": "tabla",
+  "en": "Fires a rainbow-colored\\nbeam that may lower Attack.",
+  "es": "Dispara un rayo multicolor\\nque puede bajar el Ataque."
+ },
+ {
+  "id": "0x8CF087",
+  "clase": "tabla",
+  "en": "Forces the body to grow\\nand heightens Sp. Atk.",
+  "es": "Hace crecer el cuerpo y\\nsube el Ataque Esp."
+ },
+ {
+  "id": "0x8CF0EB",
+  "clase": "tabla",
+  "en": "Absorbs light in one turn,\\nthen attacks next turn.",
+  "es": "1.er turno: absorbe luz.\\n2.º: ataca."
+ },
+ {
+  "id": "0x8CF1E1",
+  "clase": "tabla",
+  "en": "Binds the foe with string\\nto reduce its Speed.",
+  "es": "Ata al rival con hilo para\\nreducir su Velocidad."
+ },
+ {
+  "id": "0x8CF247",
+  "clase": "tabla",
+  "en": "Traps the foe in a ring of\\nfire for 4 or 5 turns.",
+  "es": "Atrapa al rival en un aro de\\nfuego durante 4 o 5 turnos."
+ },
+ {
+  "id": "0x8CF399",
+  "clase": "tabla",
+  "en": "A one-hit KO move that\\ndrops the foe in a fissure.",
+  "es": "Ataque de tierra.\\nFulmina en 1 golpe."
+ },
+ {
+  "id": "0x8CF3CC",
+  "clase": "tabla",
+  "en": "Digs underground the first\\nturn and strikes next turn.",
+  "es": "1.er turno: cava.\\n2.º: ataca."
+ },
+ {
+  "id": "0x8CF45A",
+  "clase": "tabla",
+  "en": "A powerful psychic attack\\nthat may lower Sp. Def.",
+  "es": "Potente ataque psíquico que\\npuede bajar la Defensa Esp."
+ },
+ {
+  "id": "0x8CF4B6",
+  "clase": "tabla",
+  "en": "Meditates in a peaceful\\nfashion to raise Attack.",
+  "es": "Medita en calma para\\nsubir el Ataque."
+ },
+ {
+  "id": "0x8CF4E7",
+  "clase": "tabla",
+  "en": "Relaxes the body to sharply\\nboost Speed.",
+  "es": "Relaja el cuerpo para subir\\nmucho la Velocidad."
+ },
+ {
+  "id": "0x8CF510",
+  "clase": "tabla",
+  "en": "An extremely fast attack\\nthat always strikes first.",
+  "es": "Ataque rápido que permite\\ngolpear en 1.er lugar."
+ },
+ {
+  "id": "0x8CF544",
+  "clase": "tabla",
+  "en": "Raises the user’s Attack\\nevery time it is hit.",
+  "es": "Sube el Ataque del usuario\\ncada vez que lo golpean."
+ },
+ {
+  "id": "0x8CF605",
+  "clase": "tabla",
+  "en": "Emits a screech to sharply\\nreduce the foe’s Defense.",
+  "es": "Emite un chirrido que reduce\\nmucho la Defensa del rival."
+ },
+ {
+  "id": "0x8CF693",
+  "clase": "tabla",
+  "en": "Stiffens the body’s \\nmuscles to raise Defense.",
+  "es": "Tensa los músculos del cuerpo\\npara subir la Defensa."
+ },
+ {
+  "id": "0x8CF749",
+  "clase": "tabla",
+  "en": "Withdraws the body into its\\nhard shell to raise Defense.",
+  "es": "Se mete en su duro caparazón\\npara subir la Defensa."
+ },
+ {
+  "id": "0x8CF782",
+  "clase": "tabla",
+  "en": "Curls up to conceal weak\\nspots and raise Defense.",
+  "es": "Se enrosca para ocultar sus\\npuntos débiles. Sube la Def."
+ },
+ {
+  "id": "0x8CF7B4",
+  "clase": "tabla",
+  "en": "Creates a barrier that\\nsharply raises Defense.",
+  "es": "Crea una barrera que sube\\nmucho la Defensa."
+ },
+ {
+  "id": "0x8CF7E3",
+  "clase": "tabla",
+  "en": "Creates a wall of light that\\nlowers Sp. Atk damage.",
+  "es": "Crea un muro de luz que reduce\\nel daño del Ataque Esp."
+ },
+ {
+  "id": "0x8CF8E4",
+  "clase": "tabla",
+  "en": "Waggles a finger to use any\\nCAPTURE move at random.",
+  "es": "Mueve un dedo para usar un\\nmovimiento de CAPTURA al azar."
+ },
+ {
+  "id": "0x8CFACA",
+  "clase": "tabla",
+  "en": "Traps and squeezes the\\nfoe for 4 or 5 turns.",
+  "es": "Atrapa y aprieta al rival\\ndurante 4 o 5 turnos."
+ },
+ {
+  "id": "0x8CFB20",
+  "clase": "tabla",
+  "en": "Tucks in the head, then\\nattacks on the next turn.",
+  "es": "1.er turno: se prepara.\\n2.º: da el cabezazo."
+ },
+ {
+  "id": "0x8CFB82",
+  "clase": "tabla",
+  "en": "Constricts to inflict pain.\\nMay lower Speed.",
+  "es": "Aprieta para causar dolor.\\nPuede bajar la Velocidad."
+ },
+ {
+  "id": "0x8CFBAF",
+  "clase": "tabla",
+  "en": "Forgets about something\\nand sharply raises Sp. Def.",
+  "es": "Olvida algo y sube mucho\\nla Defensa Esp."
+ },
+ {
+  "id": "0x8CFD97",
+  "clase": "tabla",
+  "en": "Searches out weak spots,\\nthen strikes the next turn.",
+  "es": "1.º: busca punto flaco.\\n2.º: va a por él."
+ },
+ {
+  "id": "0x8CFE01",
+  "clase": "tabla",
+  "en": "An attack using bubbles.\\nMay lower the foe’s Speed.",
+  "es": "Ataque con burbujas.\\nPuede bajar la Vel. del rival."
+ },
+ {
+  "id": "0x8CFF2C",
+  "clase": "tabla",
+  "en": "Liquifies the user’s body\\nto sharply raise Defense.",
+  "es": "Licúa el cuerpo del usuario\\npara subir mucho la Defensa."
+ },
+ {
+  "id": "0x8D00BC",
+  "clase": "tabla",
+  "en": "Reduces the polygon count\\nand raises Attack.",
+  "es": "Reduce el número de polígonos\\ny sube el Ataque."
+ },
+ {
+  "id": "0x8D011B",
+  "clase": "tabla",
+  "en": "Fires three types of beams\\nat the same time.",
+  "es": "Dispara 3 tipos\\nde rayos a la vez."
+ },
+ {
+  "id": "0x8D047E",
+  "clase": "tabla",
+  "en": "Spores cling to the foe,\\nsharply reducing Speed.",
+  "es": "Las esporas se pegan al rival\\ny reducen mucho la Velocidad."
+ },
+ {
+  "id": "0x8D05AB",
+  "clase": "tabla",
+  "en": "Frightens with a scary face\\nto sharply reduce Speed.",
+  "es": "Asusta con cara terrorífica\\npara reducir mucho la Vel."
+ },
+ {
+  "id": "0x8D0646",
+  "clase": "tabla",
+  "en": "Maximizes Attack while\\nsacrificing HP.",
+  "es": "Maximiza el Ataque a costa de\\nPS."
+ },
+ {
+  "id": "0x8D07CD",
+  "clase": "tabla",
+  "en": "Any CAPTURE hearing this\\nsong faints in 3 turns.",
+  "es": "Toda CAPTURA que oiga esta\\ncanción se debilita en 3 turnos."
+ },
+ {
+  "id": "0x8D07FE",
+  "clase": "tabla",
+  "en": "A chilling attack that\\nlowers the foe’s Speed.",
+  "es": "Ataque gélido que baja la\\nVelocidad del rival."
+ },
+ {
+  "id": "0x8D098D",
+  "clase": "tabla",
+  "en": "Charms the foe and sharply\\nreduces its Attack.",
+  "es": "Encanta al rival y reduce\\nmucho su Ataque."
+ },
+ {
+  "id": "0x8D0A1F",
+  "clase": "tabla",
+  "en": "Confuses the foe, but also\\nsharply raises Attack.",
+  "es": "Confunde al rival, pero sube\\nmucho el Ataque."
+ },
+ {
+  "id": "0x8D0C36",
+  "clase": "tabla",
+  "en": "An attack that is stronger\\nif the Trainer is disliked.",
+  "es": "Más potente si la CAPTURA\\nno te tiene aprecio."
+ },
+ {
+  "id": "0x8D0EBF",
+  "clase": "tabla",
+  "en": "Attacks with a rock-hard\\ntail. May lower Defense.",
+  "es": "Ataca con una cola dura como\\nroca. Puede bajar la Defensa."
+ },
+ {
+  "id": "0x8D0EF1",
+  "clase": "tabla",
+  "en": "A claw attack that may\\nraise the user’s Attack.",
+  "es": "Ataque con garras que puede\\nsubir el Ataque del usuario."
+ },
+ {
+  "id": "0x8D106F",
+  "clase": "tabla",
+  "en": "Boosts the power of Water-\\ntype moves for 5 turns.",
+  "es": "Potencia los movimientos de\\ntipo Agua durante 5 turnos."
+ },
+ {
+  "id": "0x8D10A2",
+  "clase": "tabla",
+  "en": "Boosts the power of Fire-\\ntype moves for 5 turns.",
+  "es": "Potencia los movimientos de\\ntipo Fuego durante 5 turnos."
+ },
+ {
+  "id": "0x8D10D4",
+  "clase": "tabla",
+  "en": "Crunches with sharp fangs.\\nMay lower Defense.",
+  "es": "Muerde con colmillos afilados.\\nPuede bajar la Defensa."
+ },
+ {
+  "id": "0x8D11B6",
+  "clase": "tabla",
+  "en": "Hurls a black blob that may\\nlower the foe’s Sp. Def.",
+  "es": "Lanza una masa negra que puede\\nbajar la Defensa Esp. del rival."
+ },
+ {
+  "id": "0x8D121A",
+  "clase": "tabla",
+  "en": "A rock-crushing attack\\nthat may lower Defense.",
+  "es": "Ataque que tritura rocas y\\npuede bajar la Defensa."
+ },
+ {
+  "id": "0x8D1249",
+  "clase": "tabla",
+  "en": "Traps and hurts the foe in\\na whirlpool for 4 or 5 turns.",
+  "es": "Atrapa y daña al rival en un\\nremolino durante 4 o 5 turnos."
+ },
+ {
+  "id": "0x8D1282",
+  "clase": "tabla",
+  "en": "Summons party CAPTURES to\\njoin in the attack.",
+  "es": "Llama a las CAPTURAS del equipo\\npara unirse al ataque."
+ },
+ {
+  "id": "0x8D142F",
+  "clase": "tabla",
+  "en": "Confuses the foe, but\\nraises its Sp. Atk.",
+  "es": "Confunde al rival, pero\\nsube su Ataque Esp."
+ },
+ {
+  "id": "0x8D14B7",
+  "clase": "tabla",
+  "en": "Boosts Attack when burned,\\nparalyzed, or poisoned.",
+  "es": "Sube el Ataque si sufre\\nquemadura, parálisis o veneno."
+ },
+ {
+  "id": "0x8D1A21",
+  "clase": "tabla",
+  "en": "Dives underwater the first\\nturn and strikes next turn.",
+  "es": "1.er turno: bucea.\\n2.º: golpea."
+ },
+ {
+  "id": "0x8D1A8F",
+  "clase": "tabla",
+  "en": "Alters the CAPTURE’s type\\ndepending on the location.",
+  "es": "Cambia el tipo de la CAPTURA\\nsegún el lugar."
+ },
+ {
+  "id": "0x8D1AC4",
+  "clase": "tabla",
+  "en": "Flashes a light that sharply\\nraises Sp. Atk.",
+  "es": "Lanza un destello que sube\\nmucho el Ataque Esp."
+ },
+ {
+  "id": "0x8D1AF1",
+  "clase": "tabla",
+  "en": "Attacks with a burst of\\nlight. May lower Sp. Def.",
+  "es": "Ataca con una ráfaga de luz.\\nPuede bajar la Defensa Esp."
+ },
+ {
+  "id": "0x8D1B23",
+  "clase": "tabla",
+  "en": "Attacks with a flurry of\\ndown. May lower Sp. Atk.",
+  "es": "Ataca con lluvia de plumón.\\nPuede bajar el Ataque Esp."
+ },
+ {
+  "id": "0x8D1B55",
+  "clase": "tabla",
+  "en": "Envelops the foe with down\\nto sharply reduce Attack.",
+  "es": "Envuelve al rival en plumón\\npara reducir mucho el Ataque."
+ },
+ {
+  "id": "0x8D1B8A",
+  "clase": "tabla",
+  "en": "Confuses all CAPTURES on\\nthe scene.",
+  "es": "Confunde a todas las CAPTURAS\\npresentes."
+ },
+ {
+  "id": "0x8D1D10",
+  "clase": "tabla",
+  "en": "Tears at the foe with sharp\\nclaws. May lower Defense.",
+  "es": "Desgarra al rival con garras\\nafiladas. Puede bajar la Def."
+ },
+ {
+  "id": "0x8D1DB2",
+  "clase": "tabla",
+  "en": "Fires a meteor-like punch.\\nMay raise Attack.",
+  "es": "Lanza un puñetazo meteórico.\\nPuede subir el Ataque."
+ },
+ {
+  "id": "0x8D1E74",
+  "clase": "tabla",
+  "en": "Feigns crying to sharply\\nlower the foe’s Sp. Def.",
+  "es": "Finge llorar para bajar mucho\\nla Defensa Esp. del rival."
+ },
+ {
+  "id": "0x8D1EDA",
+  "clase": "tabla",
+  "en": "Allows a full-power attack,\\nbut sharply lowers Sp. Atk.",
+  "es": "Ataque a toda potencia, pero\\nbaja mucho el Ataque Esp."
+ },
+ {
+  "id": "0x8D1F45",
+  "clase": "tabla",
+  "en": "Stops the foe from moving\\nwith rocks and cuts Speed.",
+  "es": "Impide moverse al rival con\\nrocas y reduce la Velocidad."
+ },
+ {
+  "id": "0x8D1FA5",
+  "clase": "tabla",
+  "en": "Emits a horrible screech\\nthat sharply lowers Sp. Def.",
+  "es": "Emite un chirrido horrible\\nque baja mucho la Defensa Esp."
+ },
+ {
+  "id": "0x8D200C",
+  "clase": "tabla",
+  "en": "Makes the foe laugh to\\nlower Attack and Defense.",
+  "es": "Hace reír al rival para bajar\\nel Ataque y la Defensa."
+ },
+ {
+  "id": "0x8D203D",
+  "clase": "tabla",
+  "en": "Raises Defense and Sp. Def\\nwith a mystic power.",
+  "es": "Sube Defensa y Defensa Esp.\\ncon poder místico."
+ },
+ {
+  "id": "0x8D2161",
+  "clase": "tabla",
+  "en": "Traps and hurts the foe in\\nquicksand for 4 or 5 turns.",
+  "es": "Atrapa y daña al rival en arenas\\nmovedizas durante 4 o 5 turnos."
+ },
+ {
+  "id": "0x8D2288",
+  "clase": "tabla",
+  "en": "Hardens the body’s surface\\nto sharply raise Defense.",
+  "es": "Endurece la piel del cuerpo\\npara subir mucho la Defensa."
+ },
+ {
+  "id": "0x8D22E5",
+  "clase": "tabla",
+  "en": "Howls to raise the spirit\\nand boosts Attack.",
+  "es": "Aúlla para subir el ánimo\\ny sube el Ataque."
+ },
+ {
+  "id": "0x8D236A",
+  "clase": "tabla",
+  "en": "Bulks up the body to boost\\nboth Attack and Defense.",
+  "es": "Engorda el cuerpo para subir\\nel Ataque y la Defensa."
+ },
+ {
+  "id": "0x8D239E",
+  "clase": "tabla",
+  "en": "Bounces up, then down the\\nnext turn. May paralyze.",
+  "es": "1.er turno: bota.\\n2.º: golpea. Puede paralizar."
+ },
+ {
+  "id": "0x8D23D1",
+  "clase": "tabla",
+  "en": "Hurls mud at the foe and\\nreduces Speed.",
+  "es": "Lanza barro al rival y\\nreduce la Velocidad."
+ },
+ {
+  "id": "0x8D24F4",
+  "clase": "tabla",
+  "en": "Raises Sp. Atk and Sp. Def\\nby focusing the mind.",
+  "es": "Sube el Ataque Esp. y la\\nDefensa Esp. al concentrarse."
+ },
+ {
+  "id": "0x8D2559",
+  "clase": "tabla",
+  "en": "A mystical dance that ups\\nAttack and Speed.",
+  "es": "Danza mística que sube el\\nAtaque y la Velocidad."
+ },
+ {
+  "id": "0x8D2643",
+  "clase": "tabla",
+  "en": "Allows a full-power attack,\\nbut sharply lowers Sp. Atk.",
+  "es": "Ataque a toda potencia, pero\\nbaja mucho el Ataque Esp."
+ },
+ {
+  "id": "0x8D267B",
+  "clase": "tabla",
+  "en": "Restores the user’s HP by\\nhalf of its max HP.",
+  "es": "Recupera la mitad de los PS\\nmáximos del usuario."
+ },
+ {
+  "id": "0x8D26A9",
+  "clase": "tabla",
+  "en": "Gravity is intensified\\nnegating levitation.",
+  "es": "Aumenta la gravedad e impide\\nla levitación."
+ },
+ {
+  "id": "0x8D26D5",
+  "clase": "tabla",
+  "en": "Negate evasiveness and\\nDark-type’s immunities.",
+  "es": "Anula la evasión y las\\ninmunidades tipo Siniestro."
+ },
+ {
+  "id": "0x8D2704",
+  "clase": "tabla",
+  "en": "Powerful against sleeping\\nfoes, but also heals them.",
+  "es": "Potente contra rivales\\ndormidos. También los cura."
+ },
+ {
+  "id": "0x8D2739",
+  "clase": "tabla",
+  "en": "A swinging fist attack\\nthat also lowers Speed.",
+  "es": "Puñetazo oscilante que también\\nbaja la Velocidad."
+ },
+ {
+  "id": "0x8D2768",
+  "clase": "tabla",
+  "en": "A high-speed spin that does\\nmore damage to faster foes.",
+  "es": "Giro a gran velocidad que hace\\nmás daño a rivales rápidos."
+ },
+ {
+  "id": "0x8D27A0",
+  "clase": "tabla",
+  "en": "The user faints to heal up\\nthe recipient.",
+  "es": "El usuario se debilita para\\ncurar al receptor."
+ },
+ {
+  "id": "0x8D27CA",
+  "clase": "tabla",
+  "en": "Does double damage to foes\\nwith half HP.",
+  "es": "Hace el doble de daño a\\nrivales con la mitad de PS."
+ },
+ {
+  "id": "0x8D27F3",
+  "clase": "tabla",
+  "en": "The effectiveness varies\\nwith the held Berry.",
+  "es": "Su efecto varía según la\\nbaya equipada."
+ },
+ {
+  "id": "0x8D2821",
+  "clase": "tabla",
+  "en": "An attack that hits foes\\nusing moves like Protect.",
+  "es": "Golpea a rivales que usan\\nmovimientos como Protección."
+ },
+ {
+  "id": "0x8D2854",
+  "clase": "tabla",
+  "en": "Eats the foe’s held Berry\\ngaining its effect.",
+  "es": "Se come la baya del rival\\ny obtiene su efecto."
+ },
+ {
+  "id": "0x8D2882",
+  "clase": "tabla",
+  "en": "Whips up a turbulent breeze\\nthat raises Speed.",
+  "es": "Levanta una brisa turbulenta\\nque sube la Velocidad."
+ },
+ {
+  "id": "0x8D28B1",
+  "clase": "tabla",
+  "en": "The user sharply raises\\none of its stats.",
+  "es": "El usuario sube mucho una\\nde sus estadísticas."
+ },
+ {
+  "id": "0x8D28DB",
+  "clase": "tabla",
+  "en": "Retaliates any hit with\\ngreater power.",
+  "es": "Devuelve cualquier golpe con\\nmás potencia."
+ },
+ {
+  "id": "0x8D2902",
+  "clase": "tabla",
+  "en": "Does damage then switches\\nout the user.",
+  "es": "Causa daño y después el\\nusuario sale del combate."
+ },
+ {
+  "id": "0x8D292A",
+  "clase": "tabla",
+  "en": "A strong attack but lowers\\nthe defensive stats.",
+  "es": "Ataque potente, pero baja las\\nestadísticas defensivas."
+ },
+ {
+  "id": "0x8D295A",
+  "clase": "tabla",
+  "en": "An attack that gains power\\nif the user moves last.",
+  "es": "Gana potencia si el usuario\\nactúa el último."
+ },
+ {
+  "id": "0x8D298D",
+  "clase": "tabla",
+  "en": "An attack that gains power\\nif the foe has been hurt.",
+  "es": "Gana potencia si el rival\\nha sufrido daño."
+ },
+ {
+  "id": "0x8D29C2",
+  "clase": "tabla",
+  "en": "Prevents the foe from\\nusing any items.",
+  "es": "Impide al rival usar\\nningún objeto."
+ },
+ {
+  "id": "0x8D29E9",
+  "clase": "tabla",
+  "en": "The effectiveness varies\\nwith the held item.",
+  "es": "Su efecto varía según el\\nobjeto equipado."
+ },
+ {
+  "id": "0x8D2A16",
+  "clase": "tabla",
+  "en": "Transfers status problems\\nto the foe.",
+  "es": "Transfiere los problemas de\\nestado al rival."
+ },
+ {
+  "id": "0x8D2A3C",
+  "clase": "tabla",
+  "en": "The less PP the move has\\nthe more damage it does.",
+  "es": "Cuantos menos PP tenga el\\nmovimiento, más daño causa."
+ },
+ {
+  "id": "0x8D2A6E",
+  "clase": "tabla",
+  "en": "Prevents the foe from\\nrecovering any HP.",
+  "es": "Impide al rival recuperar\\nningún PS."
+ },
+ {
+  "id": "0x8D2A97",
+  "clase": "tabla",
+  "en": "The higher the foe’s HP\\nthe more damage caused.",
+  "es": "Cuantos más PS tenga el rival,\\nmás daño causa."
+ },
+ {
+  "id": "0x8D2AC7",
+  "clase": "tabla",
+  "en": "The user swaps its Attack\\nand Defense stats.",
+  "es": "El usuario intercambia su\\nAtaque y su Defensa."
+ },
+ {
+  "id": "0x8D2AF4",
+  "clase": "tabla",
+  "en": "Stomach acid suppresses\\nthe foe’s ability.",
+  "es": "El ácido del estómago anula\\nla habilidad del rival."
+ },
+ {
+  "id": "0x8D2B1F",
+  "clase": "tabla",
+  "en": "Prevents the foe from\\nlanding critical hits.",
+  "es": "Impide al rival asestar\\ngolpes críticos."
+ },
+ {
+  "id": "0x8D2B4C",
+  "clase": "tabla",
+  "en": "Executes the foe’s attack\\nwith greater power.",
+  "es": "Ejecuta el ataque del rival\\ncon más potencia."
+ },
+ {
+  "id": "0x8D2B7A",
+  "clase": "tabla",
+  "en": "The user mimics the last\\nmove used by a foe.",
+  "es": "El usuario imita el último\\nmovimiento usado por un rival."
+ },
+ {
+  "id": "0x8D2BA7",
+  "clase": "tabla",
+  "en": "Swaps changes to Attack\\nand Sp. Atk with the foe.",
+  "es": "Intercambia los cambios de\\nAtaque y Atq. Esp. con el rival."
+ },
+ {
+  "id": "0x8D2BD9",
+  "clase": "tabla",
+  "en": "Swaps changes to Defense\\nand Sp. Def with the foe.",
+  "es": "Intercambia los cambios de\\nDefensa y Def. Esp. con el rival."
+ },
+ {
+  "id": "0x8D2C0C",
+  "clase": "tabla",
+  "en": "Does more damage if the\\nfoe has powered up.",
+  "es": "Causa más daño si el rival\\nse ha potenciado."
+ },
+ {
+  "id": "0x8D2C38",
+  "clase": "tabla",
+  "en": "Can only be used if every\\nother move has been used.",
+  "es": "Solo se puede usar si se han\\nusado todos los demás ataques."
+ },
+ {
+  "id": "0x8D2C6C",
+  "clase": "tabla",
+  "en": "Plants a seed on the foe\\ngiving it Insomnia.",
+  "es": "Planta una semilla en el rival\\nque le da Insomnio."
+ },
+ {
+  "id": "0x8D2C99",
+  "clase": "tabla",
+  "en": "Strikes first if the foe\\nis preparing an attack.",
+  "es": "Golpea primero si el rival\\nprepara un ataque."
+ },
+ {
+  "id": "0x8D2CCA",
+  "clase": "tabla",
+  "en": "Sets spikes that poison a\\nfoe switching in.",
+  "es": "Coloca púas que envenenan al\\nrival que entra en combate."
+ }
+]

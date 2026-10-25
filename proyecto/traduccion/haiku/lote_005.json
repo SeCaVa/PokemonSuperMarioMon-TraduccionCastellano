@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "0x2CD0E5",
+  "clase": "dialogo",
+  "en": "I’m-a collecting clams for my seafood\\nstew!\\pYummy yummy in my tummy tummy!"
+ },
+ {
+  "id": "0x2CD130",
+  "clase": "dialogo",
+  "en": "The sea…She speaks to me…"
+ },
+ {
+  "id": "0x2CD14A",
+  "clase": "dialogo",
+  "en": "Welcome to Daisy’s Castle…Town?\\pIt doesn’t matter, it’s paradise here!"
+ },
+ {
+  "id": "0x2CD191",
+  "clase": "dialogo",
+  "en": "PRINCESS DAISY did a lot to beautify\\nthe coast!\\pIt’s so, well, beautiful!"
+ },
+ {
+  "id": "0x2CD1DB",
+  "clase": "dialogo",
+  "en": "Hey MARIO, when’s your next Grand Prix?\\nI bought myself a house right here on\\lthe circuit to watch you zoom!"
+ },
+ {
+  "id": "0x2CD248",
+  "clase": "dialogo",
+  "en": "Mom said I should put down the GameBoy\\nand go outside to touch grass. I told\\lher I’d only do one of those things, and\\lI can’t put down SUPER MARIO BROS. 3!"
+ },
+ {
+  "id": "0x2CD2E4",
+  "clase": "dialogo",
+  "en": "You’ll be able to buy more useful items\\nin the MARTS when you earn more POWER\\lSTARS!"
+ },
+ {
+  "id": "0x2CD339",
+  "clase": "dialogo",
+  "en": "PRINCESS DAISY uses GROUND-type\\nCAPTURES! It’s best to come prepared\\lwith some WATER or GRASS-type\\lCAPTURES to counter her!"
+ },
+ {
+  "id": "0x2CD444",
+  "clase": "dialogo",
+  "en": "Tripped up again!"
+ },
+ {
+  "id": "0x2CD456",
+  "clase": "dialogo",
+  "en": "I might sprain my ankle if I keep this\\nup."
+ },
+ {
+  "id": "0x2CD481",
+  "clase": "dialogo",
+  "en": "You found me! Tehe! Now we battle!"
+ },
+ {
+  "id": "0x2CD4A4",
+  "clase": "dialogo",
+  "en": "Boo!"
+ },
+ {
+  "id": "0x2CD4A9",
+  "clase": "dialogo",
+  "en": "You’ll find nothing but us commanders if\\nyou keep falling!"
+ },
+ {
+  "id": "0x2CD4E4",
+  "clase": "dialogo",
+  "en": "Falling, climbing, and running\\nmakes for great cardio!"
+ },
+ {
+  "id": "0x2CD51B",
+  "clase": "dialogo",
+  "en": "I need to hydrate more!"
+ },
+ {
+  "id": "0x2CD533",
+  "clase": "dialogo",
+  "en": "Don’t forget to hydrate!"
+ },
+ {
+  "id": "0x2CD54C",
+  "clase": "dialogo",
+  "en": "Hello? I’m a little lost."
+ },
+ {
+  "id": "0x2CD566",
+  "clase": "dialogo",
+  "en": "That didn’t help."
+ },
+ {
+  "id": "0x2CD578",
+  "clase": "dialogo",
+  "en": "Now I’m lost with no friends."
+ },
+ {
+  "id": "0x2CD6E0",
+  "clase": "dialogo",
+  "en": "Heeeeey MARIO!"
+ },
+ {
+  "id": "0x2CD6EF",
+  "clase": "dialogo",
+  "en": "Welcome to SARASALAND! Hope you like\\nwhat I’ve done to the place, really\\lneeded to liven it up with some grass!\\pAnyway, I hope you’re ready for a\\nchallenge!\\pWhat? Oh, we’re not battling right now!\\nYou’ll need to pass through my dungeon\\lfirst! Head towards the door over there\\lto enter.\\pI’ll see you at the bottom!"
+ },
+ {
+  "id": "0x2CD829",
+  "clase": "dialogo",
+  "en": "That was a great battle, MARIO! You\\nshould head back on over to the WARP\\lZONE, I hear the pipes to WORLD 3 and 4\\lare finally open!"
+ },
+ {
+  "id": "0x2CD9BD",
+  "clase": "dialogo",
+  "en": "Ready to head back up?"
+ },
+ {
+  "id": "0x2CD9D4",
+  "clase": "dialogo",
+  "en": "Hold on!"
+ },
+ {
+  "id": "0x2CD9DD",
+  "clase": "dialogo",
+  "en": "You’d rather take the long way? Suit\\nyourself, I guess."
+ },
+ {
+  "id": "0x2CDA15",
+  "clase": "dialogo",
+  "en": "Well well well! Took you long enough!\\pNo more games, let’s get going!\\pMy name is PRINCESS DAISY, beholder of\\nthe SARASALAND POWER STAR, and I\\laccept your challenge!"
+ },
+ {
+  "id": "0x2CDABA",
+  "clase": "dialogo",
+  "en": "Nooooooooooooooo!"
+ },
+ {
+  "id": "0x2CDACC",
+  "clase": "dialogo",
+  "en": "Pfft HAHAHAH! You’re a riot MARIO! I’m\\nnot surprised to lose to you, even in\\lthe slightest.\\pYou did give me the toughest battle\\nyet, that’s for sure!\\pYou’ve earned this!"
+ },
+ {
+  "id": "0x2CDB76",
+  "clase": "dialogo",
+  "en": "MARIO received the SARASALAND POWER\\nSTAR!"
+ },
+ {
+  "id": "0x2CDBA0",
+  "clase": "dialogo",
+  "en": "One more thing before you hit the road!"
+ },
+ {
+  "id": "0x2CDBC8",
+  "clase": "dialogo",
+  "en": "That TM is for the move Bulldoze! Use it\\nto crash through your enemies!\\pWelp, that’s it for me. If I got this\\nright, you can start heading to WORLD 3\\lor WORLD 4 now.\\pThe WARP ZONE in town can take you over\\nimmediately!\\pGood luck out there!"
+ },
+ {
+  "id": "0x2CDCB8",
+  "clase": "dialogo",
+  "en": "By the way, would you like to head back\\nup?"
+ },
+ {
+  "id": "0x2CDDFA",
+  "clase": "dialogo",
+  "en": "Why is it hiding? Nah it’s just sleepy!\\nJust wake it up in battle!"
+ },
+ {
+  "id": "0x2CDE3D",
+  "clase": "dialogo",
+  "en": "Hey MARIO!\\nBoy do I have a deal for you!\\pWhat I have will blow your mind and\\nyou’ll surely not want to pass it up!\\pAre you listening?\\pIt’s a one…\\pextremely rare…\\pextremely powerful…\\p{STR_VAR_1}!\\pYou heard me right! I have a fresh,\\nultra rare {STR_VAR_1} that I’M\\lgraciously willing to sell to you for a\\lgenerous 500 coins!\\pWhat do you say?\\nBuy my {STR_VAR_1} for 500 COINS?"
+ },
+ {
+  "id": "0x2CDF98",
+  "clase": "dialogo",
+  "en": "Hey! You don’t even have enough money!"
+ },
+ {
+  "id": "0x2CDFBF",
+  "clase": "dialogo",
+  "en": "That’s my MARIO! I’ll be taking that!"
+ },
+ {
+  "id": "0x2CDFE5",
+  "clase": "dialogo",
+  "en": "MARIO gave 500 COINS to the FISHERMAN."
+ },
+ {
+  "id": "0x2CE00C",
+  "clase": "dialogo",
+  "en": "And here’s your bona fide ultrarare and\\nuseful {STR_VAR_1}! Cherish it well!\\lOr don’t! I can’t really care less now!"
+ },
+ {
+  "id": "0x2CE078",
+  "clase": "dialogo",
+  "en": "MARIO received {STR_VAR_1}!"
+ },
+ {
+  "id": "0x2CE08B",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} was sent to the PC."
+ },
+ {
+  "id": "0x2CE0A2",
+  "clase": "dialogo",
+  "en": "BAH! You don’t know the kind of deal\\nyou’re missing here!"
+ },
+ {
+  "id": "0x2CE141",
+  "clase": "dialogo",
+  "en": "Full? Already? A lot of people must’ve\\ntraveled to SARASALAND now that the\\lC.A.P. CHALLENGE is under way and\\lprincess DAISY is participating."
+ },
+ {
+  "id": "0x2CE2F9",
+  "clase": "dialogo",
+  "en": "Hey, MARIO. I hope the TM I gave you is\\ncoming in handy."
+ },
+ {
+  "id": "0x2CE332",
+  "clase": "dialogo",
+  "en": "My sister worries too much. There’s no\\nway DAISY would let BOWSER anywhere\\lnear us!"
+ },
+ {
+  "id": "0x2CE493",
+  "clase": "dialogo",
+  "en": "Those LUREs should help you attract\\nmore critters when you’re out and\\labout. Give it a try!"
+ },
+ {
+  "id": "0x2CE4EF",
+  "clase": "dialogo",
+  "en": "SARASALAND is just perfect for fishing,\\ndon’t you agree? Personally I like to\\luse a LURE to aid in my fishing. Why\\ldon’t you take some?"
+ },
+ {
+  "id": "0x2CE577",
+  "clase": "dialogo",
+  "en": "That should help you attract more\\ncritters when you’re out and about.\\lGive it a try!"
+ },
+ {
+  "id": "0x2CE5CC",
+  "clase": "dialogo",
+  "en": "Yup… Fishing in SARASALAND is just\\nperfect."
+ },
+ {
+  "id": "0x2CE667",
+  "clase": "dialogo",
+  "en": "Yeah, yeah Grandpa. This is the\\nmillionth time you’ve told the council\\lstory. Tell me about literally anything\\lelse please."
+ },
+ {
+  "id": "0x2CE7B4",
+  "clase": "dialogo",
+  "en": "I can’t wait to see the look on her face\\nwhen I hand her a box of these!"
+ },
+ {
+  "id": "0x2CE7FD",
+  "clase": "dialogo",
+  "en": "My wife loves it here! I gotta get that\\nPOWER STAR from DAISY to ensure her\\lhappiness! I better find ways to\\lprepare to deal with GROUND-type\\lenemies…"
+ },
+ {
+  "id": "0x2CE8DD",
+  "clase": "dialogo",
+  "en": "Would you like to warp to TOAD TOWN?"
+ },
+ {
+  "id": "0x2CE903",
+  "clase": "dialogo",
+  "en": "ÍÔ éu{SUPER_ER}ËÌÇâÂÍÔ Fu{SUPER_ER}ËÌÇâÂÍÂAs an artist, I have traveled all the\\nway to SARASALAND in order to capture\\lthe beauty of these new CAPTURE\\lbattles. I hope they’re all they’ve been\\lhyped up to be."
+ },
+ {
+  "id": "0x2CE9C0",
+  "clase": "dialogo",
+  "en": "Goodness… This TOAD’s art may be\\nincredible, but their personality most\\lcertainly is not. Why did I ever agree to\\ltravel with him?"
+ },
+ {
+  "id": "0x2CEA8E",
+  "clase": "dialogo",
+  "en": "Hoo hah! I’m training to take on\\nprincess DAISY’s challenge for a POWER\\lSTAR!"
+ },
+ {
+  "id": "0x2CEBBD",
+  "clase": "dialogo",
+  "en": "SNARKY BOY: Um, acktually, MARIO’s\\nlatest achievement was starring in a\\lmovie. How could you not know that?"
+ },
+ {
+  "id": "0x2CEC29",
+  "clase": "dialogo",
+  "en": "Be quiet, Timmy! Why are you always\\ntrying to rain on my parade?"
+ },
+ {
+  "id": "0x2CEC6A",
+  "clase": "dialogo",
+  "en": "SNARKY BOY: Oh hey, MARIO. Yeah, I know\\nwho you are. And no, I’m not nervous or\\lanything like that. I just wanted to\\ltell you to not listen to anything my\\lsister may say to you, she’s a fake\\lMARIO fan."
+ },
+ {
+  "id": "0x2CED34",
+  "clase": "dialogo",
+  "en": "Honestly you two, stop fighting\\nalready… Dear, can’t you do something\\labout them?"
+ },
+ {
+  "id": "0x2CED86",
+  "clase": "dialogo",
+  "en": "Now now, you two. If you don’t stop\\nbickering, we won’t make it in time for\\lthe new MARIO movie!"
+ },
+ {
+  "id": "0x2CEDE7",
+  "clase": "dialogo",
+  "en": "Oh my goodness make it stop…"
+ },
+ {
+  "id": "0x2CEE04",
+  "clase": "dialogo",
+  "en": "The family in the next room over won’t\\nstop bickering about MARIO… I have to\\lwonder if they ever get along."
+ },
+ {
+  "id": "0x2CEF4B",
+  "clase": "dialogo",
+  "en": "Good luck collecting the POWER STARS,\\nMARIO! I’ll be rooting for you!"
+ },
+ {
+  "id": "0x2CEFE4",
+  "clase": "dialogo",
+  "en": "How may I serve you?"
+ },
+ {
+  "id": "0x2CEFF9",
+  "clase": "dialogo",
+  "en": "Please come again."
+ },
+ {
+  "id": "0x2CF00C",
+  "clase": "dialogo",
+  "en": "Gee, these marts sure are useful… I\\ndon’t know what we’d do without them."
+ },
+ {
+  "id": "0x2CF056",
+  "clase": "dialogo",
+  "en": "I’m stumped… I could use some more\\nC.A.Ps to help fill out my party, but I\\lalso need more MUSHROOMS…"
+ },
+ {
+  "id": "0x2CF0BB",
+  "clase": "dialogo",
+  "en": "You can get anything at a mart, even\\nMAIL!"
+ },
+ {
+  "id": "0x2CF2F8",
+  "clase": "dialogo",
+  "en": "Meanwhile…"
+ },
+ {
+  "id": "0x2CF303",
+  "clase": "dialogo",
+  "en": "Nine-thousand nine-hundred and ninety-\\nnine… Ten thousand!\\pAll powered up!"
+ },
+ {
+  "id": "0x2CF34E",
+  "clase": "dialogo",
+  "en": "Drained…"
+ },
+ {
+  "id": "0x2CF357",
+  "clase": "dialogo",
+  "en": "One…two…three…oh, now I have to start\\nover again!"
+ },
+ {
+  "id": "0x2CF389",
+  "clase": "dialogo",
+  "en": "All the bugs love me!"
+ },
+ {
+  "id": "0x2CF39F",
+  "clase": "dialogo",
+  "en": "You squished my bugs! How could you!"
+ },
+ {
+  "id": "0x2CF3C4",
+  "clase": "dialogo",
+  "en": "Do you think all the bugs are attracted\\nto my leaves?"
+ },
+ {
+  "id": "0x2CF3FA",
+  "clase": "dialogo",
+  "en": "I could work in a break."
+ },
+ {
+  "id": "0x2CF413",
+  "clase": "dialogo",
+  "en": "What a sweat!"
+ },
+ {
+  "id": "0x2CF421",
+  "clase": "dialogo",
+  "en": "Stay hydrated with fresh water. I know\\nthe coast looks tasty, but don’t drink\\lit. Trust me, I tried."
+ },
+ {
+  "id": "0x2CF486",
+  "clase": "dialogo",
+  "en": "You’re not going to DIAMOND CITY\\nthat easily."
+ },
+ {
+  "id": "0x2CF4B4",
+  "clase": "dialogo",
+  "en": "Defeated?!"
+ },
+ {
+  "id": "0x2CF4BF",
+  "clase": "dialogo",
+  "en": "Truth be told I’m afraid of big cities."
+ },
+ {
+  "id": "0x2CF4E7",
+  "clase": "dialogo",
+  "en": "Woah woah woah!\\nI’m practicing my drifts!"
+ },
+ {
+  "id": "0x2CF511",
+  "clase": "dialogo",
+  "en": "You messed up my fire hopping!"
+ },
+ {
+  "id": "0x2CF530",
+  "clase": "dialogo",
+  "en": "It’s hard to get some practice around\\nhere. Especially when trying to beat\\lyour ghost."
+ },
+ {
+  "id": "0x2CF587",
+  "clase": "dialogo",
+  "en": "I remember when,\\pI caught a glimpse of something\\nshimmering,\\pof a Mohs hardness scale value of 10,\\pcubic crystal structure unlike any\\nother."
+ },
+ {
+  "id": "0x2CF614",
+  "clase": "dialogo",
+  "en": "WARIO loves to talk big, especially like\\nhe owns DIAMOND CITY. He’s got friends\\leverywhere, with connections to all\\lsorts of…things…"
+ },
+ {
+  "id": "0x2CF699",
+  "clase": "dialogo",
+  "en": "The beach holds tons of secrets. Don’t\\nbe afraid to dig in the sand or poke\\laround rocks."
+ },
+ {
+  "id": "0x2CF6F3",
+  "clase": "dialogo",
+  "en": "My mind is a temple and a steel trap. No\\none can ever learn my secrets.\\pHow’d I become so zen? This TRAINING\\nMODULE for IMPRISON taught me\\leverything, and now I don’t need it\\lanymore."
+ },
+ {
+  "id": "0x2CF7AB",
+  "clase": "dialogo",
+  "en": "WARIO has the strangest food requests.\\nTonight, he asked for fresh caught sea\\lgarlic.\\pI don’t know what that is, so I’m here to\\npretend I’m picking up whatever that is."
+ },
+ {
+  "id": "0x2CF854",
+  "clase": "dialogo",
+  "en": "The Pianta sleeps peacefully on the\\ncliff side…\\pzzz… SLEEP TALK? zzz…"
+ },
+ {
+  "id": "0x2CF89A",
+  "clase": "dialogo",
+  "en": "zzz… which CAPTURE? zzz…"
+ },
+ {
+  "id": "0x2CF8B3",
+  "clase": "dialogo",
+  "en": "zzz…"
+ },
+ {
+  "id": "0x2CF8B8",
+  "clase": "dialogo",
+  "en": "Isn’t the beach beautiful? The sand is\\nalso a really nice temperature, it’s\\lnice."
+ },
+ {
+  "id": "0x2CF90A",
+  "clase": "dialogo",
+  "en": "Enjoying the beauty of 3-1? Between\\nthe ocean and DIAMOND CITY’s skyline,\\lthere’s a lot to see."
+ },
+ {
+  "id": "0x2CF96A",
+  "clase": "dialogo",
+  "en": "Kehehehe… DIAMOND CITY is the perfect\\ntarget! They’re all already so busy with\\lWARIO, they’ll never suspect another\\lthief!"
+ },
+ {
+  "id": "0x2CF9E5",
+  "clase": "dialogo",
+  "en": "Hey, heading to DIAMOND CITY? It’s just\\nover there.\\pMe? I’m just growing a little garden,\\naway from the hustle and bustle of the\\lcity."
+ },
+ {
+  "id": "0x2CFB1F",
+  "clase": "dialogo",
+  "en": "Welcome, wanderer. If you need to rest\\nfor the journey ahead, I suggest you do\\lso in this bed. Don’t worry, I’ll watch\\lover you during your respite."
+ },
+ {
+  "id": "0x2CFC76",
+  "clase": "dialogo",
+  "en": "Leave you shall!"
+ },
+ {
+  "id": "0x2CFC87",
+  "clase": "dialogo",
+  "en": "Alright! Go already! Yeesh!"
+ },
+ {
+  "id": "0x2CFCA3",
+  "clase": "dialogo",
+  "en": "Where… Where is it?"
+ },
+ {
+  "id": "0x2CFCB7",
+  "clase": "dialogo",
+  "en": "Where?!"
+ },
+ {
+  "id": "0x2CFCBF",
+  "clase": "dialogo",
+  "en": "Have you found a way to get us out of\\nhere yet?"
+ },
+ {
+  "id": "0x2CFD40",
+  "clase": "dialogo",
+  "en": "Duped!"
+ },
+ {
+  "id": "0x2CFD47",
+  "clase": "dialogo",
+  "en": "I guess you’re not gonna fall for the\\npetty tricks of a DUPLIGHOST so easily."
+ },
+ {
+  "id": "0x2CFF2B",
+  "clase": "dialogo",
+  "en": "ASHLEY! I need you to--"
+ },
+ {
+  "id": "0x2CFF47",
+  "clase": "dialogo",
+  "en": "Miss ASHLEY! MARIO made it!"
+ },
+ {
+  "id": "0x2CFF6A",
+  "clase": "dialogo",
+  "en": "Huh? Oh, of course he did."
+ },
+ {
+  "id": "0x2CFF85",
+  "clase": "dialogo",
+  "en": "I know how this goes, but are you sure\\nyou want to fight?\\pI can give you the passcode and we can\\nmove on.\\pWell? Wanna fight?"
+ },
+ {
+  "id": "0x2D0002",
+  "clase": "dialogo",
+  "en": "Okay, your loss."
+ },
+ {
+  "id": "0x2D0015",
+  "clase": "dialogo",
+  "en": "Do you need something? I’m trying to\\nfocus, here."
+ },
+ {
+  "id": "0x2D0047",
+  "clase": "dialogo",
+  "en": "Come to rub it in that you got past all\\nmy puzzles again, MARIO?\\pI bet next time you can’t make it\\nfurther!"
+ },
+ {
+  "id": "0x2D00B3",
+  "clase": "dialogo",
+  "en": "The third word is WIN. Now, begone."
+ },
+ {
+  "id": "0x2D00D7",
+  "clase": "dialogo",
+  "en": "MARIO found the third word to unlock\\nWARIO WARE, ’WIN’!"
+ },
+ {
+  "id": "0x2D0F95",
+  "clase": "dialogo",
+  "en": "DIAMOND CITY - DOWNTOWN\\nYou are at the {COLOR 04}RED square{COLOR 02}.\\pTourists should check out the PURPLE\\nareas{COLOR 02}, or {COLOR 05}WARIOWARE, INC.{COLOR 02}!"
+ },
+ {
+  "id": "0x2D1017",
+  "clase": "dialogo",
+  "en": "DIAMOND CITY - {COLOR 05}WARIOWARE, INC.{COLOR 02}\\pTourists should check out the PURPLE\\nareas{COLOR 02}!"
+ },
+ {
+  "id": "0x2D106B",
+  "clase": "dialogo",
+  "en": "KER-CLUNK!"
+ },
+ {
+  "id": "0x2D1076",
+  "clase": "dialogo",
+  "en": "It seems the doors are locked…"
+ },
+ {
+  "id": "0x2D1095",
+  "clase": "dialogo",
+  "en": "Welcome to DIAMOND CITY!"
+ },
+ {
+  "id": "0x2D10AE",
+  "clase": "dialogo",
+  "en": "Hope you’re having a good time\\nexploring DIAMOND CITY, MARIO!"
+ },
+ {
+  "id": "0x2D10EC",
+  "clase": "dialogo",
+  "en": "Hey wait a minute, you seem to be one of\\nthose people who are competing in the\\lcurrent challenge for POWER STARS, am I\\lcorrect? In that case, mind if I ask you\\la few things for a show I’m doing?"
+ },
+ {
+  "id": "0x2D11AF",
+  "clase": "dialogo",
+  "en": "Great! Let’s get started then."
+ },
+ {
+  "id": "0x2D11CE",
+  "clase": "dialogo",
+  "en": "Aw, changed your mind? That’s fine, I\\nsuppose. I’ll be here if you decide you\\lwanna do the interview after all."
+ },
+ {
+  "id": "0x2D123E",
+  "clase": "dialogo",
+  "en": "Great, thanks a lot… MARIO?! Oh wow, I\\ndidn’t realize it was you! Although, I\\lguess the overalls and mustache\\lshould’ve given it away… But last time I\\lmade that mistake, it ended up being\\lyour brother, LUIGI! Well I hope you\\lenjoy your stay in DIAMOND CITY, MARIO!"
+ },
+ {
+  "id": "0x2D1347",
+  "clase": "dialogo",
+  "en": "I’ll be here if you decide you wanna do\\nthe interview after all."
+ },
+ {
+  "id": "0x2D1388",
+  "clase": "dialogo",
+  "en": "Weeeeee! There sure is a lot of\\ndifferent… ehn-vi-rohn-ments in\\lDIAMOND CITY for me to play in!"
+ },
+ {
+  "id": "0x2D13E8",
+  "clase": "dialogo",
+  "en": "Temporary fight location for RBY meme"
+ },
+ {
+  "id": "0x2D140E",
+  "clase": "dialogo",
+  "en": "RBY"
+ },
+ {
+  "id": "0x2D1412",
+  "clase": "dialogo",
+  "en": "Gen 1 for life"
+ },
+ {
+  "id": "0x2D1421",
+  "clase": "dialogo",
+  "en": "Please come back after defeating\\nAshley, Penny, and Jimmy T."
+ },
+ {
+  "id": "0x2D145E",
+  "clase": "dialogo",
+  "en": "Wario"
+ },
+ {
+  "id": "0x2D1464",
+  "clase": "dialogo",
+  "en": "Wario Defeated"
+ },
+ {
+  "id": "0x2D1477",
+  "clase": "dialogo",
+  "en": "MARIO! STOP RIGHT THERE!!"
+ },
+ {
+  "id": "0x2D1491",
+  "clase": "suelto",
+  "en": "BOWSER"
+ },
+ {
+  "id": "0x2D1498",
+  "clase": "dialogo",
+  "en": "You’ve got some nerve showing your\\nface around here!\\pI’ve plotted my course around the\\nKINGDOMS perfectly with KAMEK, and you\\ljust so happen to be EXACTLY where I\\lam?!\\pCoincidence?\\pI DON’T THINK SO!!\\pI know you’re trying to get under my\\nshell, and I WON’T HAVE it!"
+ },
+ {
+  "id": "0x2D15A1",
+  "clase": "dialogo",
+  "en": "FIGHT ME!"
+ },
+ {
+  "id": "0x2D15AB",
+  "clase": "dialogo",
+  "en": "{FONT 00}in a way that complies to the rules of\\nthis stupid game…{FONT 01}"
+ },
+ {
+  "id": "0x2D15EA",
+  "clase": "dialogo",
+  "en": "SO I CAN SHOW EVERYONE WHO’S THE BEST!!"
+ },
+ {
+  "id": "0x2D1612",
+  "clase": "dialogo",
+  "en": "KAMEK!!! YOU SAID YOUR PLAN WAS\\nFOOLPROOF!!!!"
+ },
+ {
+  "id": "0x2D1640",
+  "clase": "suelto",
+  "en": "LUIGI"
+ },
+ {
+  "id": "0x2D1646",
+  "clase": "dialogo",
+  "en": "MAAAAAAAARIIIIOOOOOOO!"
+ },
+ {
+  "id": "0x2D165D",
+  "clase": "dialogo",
+  "en": "Boy, am I glad to see you!\\pWhat are you doing here?"
+ },
+ {
+  "id": "0x2D1691",
+  "clase": "dialogo",
+  "en": "Oh you’re going into the haunted\\nmansion?\\pY-you don’t say!\\pI don’t suppose you need your…"
+ },
+ {
+  "id": "0x2D16EB",
+  "clase": "dialogo",
+  "en": "…gulp…"
+ },
+ {
+  "id": "0x2D16F2",
+  "clase": "dialogo",
+  "en": "…brother?"
+ },
+ {
+  "id": "0x2D16FC",
+  "clase": "dialogo",
+  "en": "Ah…\\nerm…"
+ },
+ {
+  "id": "0x2D1705",
+  "clase": "dialogo",
+  "en": "Let’s battle!\\nNow!"
+ },
+ {
+  "id": "0x2D1718",
+  "clase": "dialogo",
+  "en": "Jeepers creepers!\\nWait a second…"
+ },
+ {
+  "id": "0x2D1739",
+  "clase": "dialogo",
+  "en": "Oh, ok!\\nPhew!\\pYou can handle it yourself, I trust you!\\pAnyway, to prove that I could\\nTOOOOOOTALLY go inside if I wanted to,\\llet’s battle!"
+ },
+ {
+  "id": "0x2D17C3",
+  "clase": "dialogo",
+  "en": "BWAHAHAHAHAHAHAHAHAHA!!!!!\\pYou think I’m going to get upset\\nbecause I lost in your stupid little\\lgame?\\pWELL I WON’T!\\pEVERYTHING IS GOING ACCORDING TO\\nPLAN!!\\pTHE PLAN THAT YOU DON’T KNOW ABOUT!!!\\pMY PLAN TO CHEAT THIS GAME AND GET MY\\nWISH BEFORE YOU DO!!!!"
+ },
+ {
+  "id": "0x2D18C3",
+  "clase": "dialogo",
+  "en": "HUFF… PUFF… HUFF… PUFF… HUFF… PUFF…\\nHUFF… PUFF…"
+ },
+ {
+  "id": "0x2D18F9",
+  "clase": "dialogo",
+  "en": "What he meant to say was…"
+ },
+ {
+  "id": "0x2D1913",
+  "clase": "dialogo",
+  "en": "Boy, you really know how to fight!\\pIt looks like you don’t need your\\nbrother in there with you!"
+ },
+ {
+  "id": "0x2D1975",
+  "clase": "dialogo",
+  "en": "Ok, I guess I’ll see you around, bro!"
+ },
+ {
+  "id": "0x2D199B",
+  "clase": "dialogo",
+  "en": "You are all so loud."
+ },
+ {
+  "id": "0x2D19B0",
+  "clase": "dialogo",
+  "en": "Come on, I don’t have all day."
+ },
+ {
+  "id": "0x2D19CF",
+  "clase": "dialogo",
+  "en": "It seems you can hear voices from\\ninside…"
+ },
+ {
+  "id": "0x2D19F9",
+  "clase": "dialogo",
+  "en": "WAHAHAHAHA!"
+ },
+ {
+  "id": "0x2D1A05",
+  "clase": "dialogo",
+  "en": "It seems the door is locked with a\\npasscode requiring three keywords…"
+ },
+ {
+  "id": "0x2D1A4B",
+  "clase": "dialogo",
+  "en": "You inputted the three keywords you\\nreceived from JIMMY T., PENNY, and\\lASHLEY…"
+ },
+ {
+  "id": "0x2D1A9A",
+  "clase": "dialogo",
+  "en": "WARIO"
+ },
+ {
+  "id": "0x2D1AA0",
+  "clase": "dialogo",
+  "en": "GONNA"
+ },
+ {
+  "id": "0x2D1AAA",
+  "clase": "dialogo",
+  "en": "…CLICK!"
+ },
+ {
+  "id": "0x2D1AB2",
+  "clase": "dialogo",
+  "en": "The door opened!"
+ },
+ {
+  "id": "0x2D1AC3",
+  "clase": "dialogo",
+  "en": "Seems you still don’t have all three\\nwords needed to open the door…"
+ },
+ {
+  "id": "0x2D1B07",
+  "clase": "dialogo",
+  "en": "Hey you! Where do you think you’re\\ngoing? This here is ASHLEY’s house! And\\lI don’t recall any mustached\\lindividuals being invited!"
+ },
+ {
+  "id": "0x2D1B8A",
+  "clase": "dialogo",
+  "en": "Hey there! Have you seen JIMMY T.\\nanywhere? He’s usually over here at\\lCLUB SUGAR right about now, livening up\\lthe dance floor. But I can’t seem to\\lfind him today…"
+ },
+ {
+  "id": "0x2D1C2D",
+  "clase": "dialogo",
+  "en": "Sorry, but DIAMOND ACADEMY seems to be\\nwithout power currently. As such, the\\ldoors are stuck locked."
+ },
+ {
+  "id": "0x2D1C92",
+  "clase": "dialogo",
+  "en": "CLUB SUGAR"
+ },
+ {
+  "id": "0x2D1C9D",
+  "clase": "dialogo",
+  "en": "ASHLEY’S HOUSE"
+ },
+ {
+  "id": "0x2D1CAC",
+  "clase": "dialogo",
+  "en": "DIAMOND CITY ACADEMY"
+ },
+ {
+  "id": "0x2D1CC1",
+  "clase": "dialogo",
+  "en": "The beach provides good resistance\\ntraining for the annual DIAMOND CITY\\lTRIATHLON."
+ },
+ {
+  "id": "0x2D1D14",
+  "clase": "dialogo",
+  "en": "The DIAMOND COAST has beautifully soft\\nsand. Take your shoes off and relish in\\lit."
+ },
+ {
+  "id": "0x2D1D67",
+  "clase": "dialogo",
+  "en": "WARIO isn’t the Mayor of DIAMOND CITY,\\nbut he loves to act like he is."
+ },
+ {
+  "id": "0x2D1DAE",
+  "clase": "dialogo",
+  "en": "The longer you live here, the more you\\nsee how weird and eccentric everyone\\lis."
+ },
+ {
+  "id": "0x2D1DFE",
+  "clase": "dialogo",
+  "en": "There’s so much to do here, I don’t know\\nwhere to go first!"
+ },
+ {
+  "id": "0x2D1E3A",
+  "clase": "dialogo",
+  "en": "Keep off my route, please.\\pI’m trying to boost my SPEED and HP EVs."
+ },
+ {
+  "id": "0x2D1E7E",
+  "clase": "dialogo",
+  "en": "I’ve seen this city change so much over\\nthe years.\\pIt’s almost as if it doesn’t have a\\ncanonical image or location."
+ },
+ {
+  "id": "0x2D1EF2",
+  "clase": "dialogo",
+  "en": "There’s something off about it here,\\nlike I’m always being watched, or about\\lto be a part of a zany game."
+ },
+ {
+  "id": "0x2D1F5C",
+  "clase": "dialogo",
+  "en": "CLUB SUGAR or the RENTAL FACILITY…\\nwhere to first?"
+ },
+ {
+  "id": "0x2D1F8F",
+  "clase": "dialogo",
+  "en": "It’s-a-me, a-MARIO! That’s not the\\nvoice…"
+ },
+ {
+  "id": "0x2D1FB9",
+  "clase": "dialogo",
+  "en": "I can’t wait for my billionaire\\ninfluencer to move in!\\pI’ve been following them since they\\nwere at 1.5 million!"
+ },
+ {
+  "id": "0x2D2032",
+  "clase": "dialogo",
+  "en": "Hello there little man. Would you like to\\nbecome my minion?\\pNo?\\pWell what if I threaten you with my\\nFREEZE RAY!"
+ },
+ {
+  "id": "0x2D20A2",
+  "clase": "dialogo",
+  "en": "Oh…the doctor forgot to refuel my\\nfreeze ray. This is what I need minions\\lfor.\\pLittle man, I do not have, how you say,\\nCAPs, for me to recruit my own minions,\\lbut having 1 will be enough.\\pCan you come back with a MINION? I’ll\\ntrade you a CAPTURE that hasn’t been\\ltoo useful to me."
+ },
+ {
+  "id": "0x2D21BB",
+  "clase": "dialogo",
+  "en": "Little man, do you have a MINION for\\ntrade?"
+ },
+ {
+  "id": "0x2D21E7",
+  "clase": "dialogo",
+  "en": "Do not play tricks on me! I know a\\nMINION when I see one!"
+ },
+ {
+  "id": "0x2D2221",
+  "clase": "dialogo",
+  "en": "That’s alright. The longer you take, the\\nmore time I have to charge my freeze\\lray."
+ },
+ {
+  "id": "0x2D2274",
+  "clase": "dialogo",
+  "en": "Alright! Let’s get this party started!"
+ },
+ {
+  "id": "0x2D229B",
+  "clase": "dialogo",
+  "en": "Little man, you have proven your worth\\nto me. So I will no longer call you little\\lman, but man in red and blue.\\pWe will meet again."
+ },
+ {
+  "id": "0x2D231F",
+  "clase": "dialogo",
+  "en": "MINION! I have big plans for us!"
+ },
+ {
+  "id": "0x2D2340",
+  "clase": "dialogo",
+  "en": "Excuse me!\\pSorry, but DIAMOND ACADEMY seems to be\\nwithout power currently. As such, the\\ldoors are stuck locked."
+ },
+ {
+  "id": "0x2D23B0",
+  "clase": "dialogo",
+  "en": "DIAMOND CITY GARDEN."
+ },
+ {
+  "id": "0x2D23C5",
+  "clase": "dialogo",
+  "en": "Hey! You looking to get around DIAMOND\\nCITY?\\pThe D.C.L, DIAMOND CITY LIFT, can help\\nyou for the cost of just 500 COINS!"
+ },
+ {
+  "id": "0x2D243D",
+  "clase": "dialogo",
+  "en": "You’re already there, ya dope!"
+ },
+ {
+  "id": "0x2D245C",
+  "clase": "dialogo",
+  "en": "Hey! You don’t have enough COINS!"
+ },
+ {
+  "id": "0x2D247E",
+  "clase": "dialogo",
+  "en": "Great! Let’s be off then!"
+ },
+ {
+  "id": "0x2D249E",
+  "clase": "dialogo",
+  "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?"
+ },
+ {
+  "id": "0x2D257E",
+  "clase": "dialogo",
+  "en": "Your photo in DIAMOND CITY should be\\nposted now!\\pJust go to my account\\nfottocap.bsky.social!"
+ },
+ {
+  "id": "0x2D25DB",
+  "clase": "dialogo",
+  "en": "Hey, MARIO! It’s me, FOTTO!\\pWant a picture taken for your time in\\nDIAMOND CITY?"
+ },
+ {
+  "id": "0x2D262B",
+  "clase": "dialogo",
+  "en": "Hey there, new to DIAMOND CITY? I’d\\nrecommend checking out the various\\lsigns, or talking to the TOADs in karts.\\lThe city is waaaaay too big and\\lconfusing if you’re new around here, so\\ldon’t be afraid to ask for help!"
+ },
+ {
+  "id": "0x2D2704",
+  "clase": "dialogo",
+  "en": "(Hey there! Feeling lost in the big\\ncity?)\\p(Well don’t worry, we’re offering free\\nrides on our backs! Wanna hop on?)"
+ },
+ {
+  "id": "0x2D2779",
+  "clase": "dialogo",
+  "en": "(Alright, hold on tight!)"
+ },
+ {
+  "id": "0x2D2793",
+  "clase": "dialogo",
+  "en": "(You’d rather walk? I get it, no worries.)"
+ },
+ {
+  "id": "0x2D27BE",
+  "clase": "dialogo",
+  "en": "(Hi again! Enjoying your ride? Or do you\\nwanna get back on foot now?)"
+ },
+ {
+  "id": "0x2D2804",
+  "clase": "dialogo",
+  "en": "(Great, keep enjoying yourself!)"
+ },
+ {
+  "id": "0x2D2825",
+  "clase": "dialogo",
+  "en": "(Have you heard of a YOSHI WHISTLE?\\nIt’ll let you ride a YOSHI anytime you\\lwant!)\\p(I don’t think they’re offered anywhere\\nhere in DIAMOND CITY, though.)"
+ },
+ {
+  "id": "0x2D28BE",
+  "clase": "dialogo",
+  "en": "(Have you CAPTURED one of us yet?)\\p(If you have, you should try giving us\\nsome SHELLs!)"
+ },
+ {
+  "id": "0x2D2916",
+  "clase": "dialogo",
+  "en": "Big street, huh? Nice for morning walks,\\nthough. Can confirm."
+ },
+ {
+  "id": "0x2D2954",
+  "clase": "dialogo",
+  "en": "There’s a lot to do here in DOWNTOWN,\\nlike going to CLUB SUGAR! I can’t wait\\lto see what kind of moves JIMMY T. has\\lcooked up for us tonight!"
+ },
+ {
+  "id": "0x2D29E2",
+  "clase": "dialogo",
+  "en": "Hey, pal! Do ya know hows to get to\\nWARIOWARE, INC?\\pWARIO owes da boss a great debt of\\nPURPLE, and I’m here to collect!"
+ },
+ {
+  "id": "0x2D2A5A",
+  "clase": "dialogo",
+  "en": "{FONT 00}Shhh! Do you want that PIANTA GOON\\nover there to see us?\\pListen, whatever you do, DON’T invest in\\nPURPLE, you hear me? It’s a scam!"
+ },
+ {
+  "id": "0x2D2AE1",
+  "clase": "dialogo",
+  "en": "The door is stuck with a towel wedged\\nbetween it and the floor. You hear\\lgiggling inside."
+ },
+ {
+  "id": "0x2D2B3B",
+  "clase": "dialogo",
+  "en": "WARIO GOING\\nTO WIN"
+ },
+ {
+  "id": "0x2D2DF8",
+  "clase": "dialogo",
+  "en": "DIAMOND CITY - SOUTH AREA\\nYou are at the {COLOR 04}RED square{COLOR 02}.\\pTourists should check out the PURPLE\\nareas{COLOR 02}, or the northen half of the CITY!"
+ },
+ {
+  "id": "0x2D2E83",
+  "clase": "dialogo",
+  "en": "DIAMOND CITY DAYCARE - Leave your\\nworries with us!"
+ },
+ {
+  "id": "0x2D2EB6",
+  "clase": "dialogo",
+  "en": "We’re the PURPLE square!"
+ },
+ {
+  "id": "0x2D2ECF",
+  "clase": "dialogo",
+  "en": "DIAMOND CITY DEPARTMENT STORE"
+ },
+ {
+  "id": "0x2D2EED",
+  "clase": "dialogo",
+  "en": "Have you tried that new PYRORMON game?\\nIf you do, tell me how it is! I can’t let\\lgo of SUPER MARIO BROS. 3 yet!"
+ },
+ {
+  "id": "0x2D2F5D",
+  "clase": "dialogo",
+  "en": "WARIO loves to make microgames, but I’m\\na bigger fan of macro-games, like SUPER\\lMARIO BROS. 3!"
+ },
+ {
+  "id": "0x2D2FBC",
+  "clase": "dialogo",
+  "en": "OI! Who said you could come trampling\\ninto my garden like this?"
+ },
+ {
+  "id": "0x2D2FFC",
+  "clase": "dialogo",
+  "en": "Hut hut hut hut."
+ },
+ {
+  "id": "0x2D300D",
+  "clase": "dialogo",
+  "en": "Oh my SUPER STARS!\\pI can’t believe I’m talking to THE\\nMARIO!\\pPlease, take a complimentary gift from\\nthe DEPARTMENT STORE."
+ },
+ {
+  "id": "0x2D3087",
+  "clase": "dialogo",
+  "en": "Please, check out our DEPARTMENT\\nSTORE!\\pWe’d be honored to have THE SUPER\\nMARIO shop here!"
+ },
+ {
+  "id": "0x2D30E2",
+  "clase": "dialogo",
+  "en": "I wonder what DR. CRYGOR does all the\\nway on his little island?"
+ },
+ {
+  "id": "0x2D3122",
+  "clase": "dialogo",
+  "en": "Come back later please."
+ },
+ {
+  "id": "0x2D313A",
+  "clase": "dialogo",
+  "en": "Do you know anyone else playing\\nPYOROMON? I need to trade my PYORO for\\la PYORO."
+ },
+ {
+  "id": "0x2D318A",
+  "clase": "dialogo",
+  "en": "This park gets really popular after\\nschool and on weekends."
+ },
+ {
+  "id": "0x2D31C6",
+  "clase": "dialogo",
+  "en": "THIS IS MY ZONE!"
+ },
+ {
+  "id": "0x2D31D7",
+  "clase": "dialogo",
+  "en": "I like to give people rides around the\\nplayground.\\pYou’re a little too big for me, sorry\\nMARIO!"
+ },
+ {
+  "id": "0x2D3237",
+  "clase": "dialogo",
+  "en": "I prefer jogging barefoot, so I stay on\\nthe grass instead of the sidewalk."
+ },
+ {
+  "id": "0x2D3282",
+  "clase": "dialogo",
+  "en": "Bro, I wish I had a KART to ride.\\pIt would make it so easy to get around\\nDIAMOND CITY."
+ },
+ {
+  "id": "0x2D32D9",
+  "clase": "dialogo",
+  "en": "Ever try eating raw garlic from the\\nbulb? Yeah, I do not recommend."
+ },
+ {
+  "id": "0x2D331D",
+  "clase": "dialogo",
+  "en": "Every Monday, JIMMY T. hosts pilates at\\nCLUB SUGAR. Gotta burn that weekend\\lsweat off!"
+ },
+ {
+  "id": "0x2D3374",
+  "clase": "dialogo",
+  "en": "Do you know a place where I can get\\nsome really good soup? Asking for a\\lfriend."
+ },
+ {
+  "id": "0x2D33C4",
+  "clase": "dialogo",
+  "en": "Woah! You have PROFESSOR E. GADD’s\\nCAPTURE encyclopedia! Have you heard\\lof the legendary DRAGONS? You should\\llook for them!"
+ },
+ {
+  "id": "0x2D3440",
+  "clase": "dialogo",
+  "en": "Up and off that daily grind…"
+ },
+ {
+  "id": "0x2D345D",
+  "clase": "dialogo",
+  "en": "Sometimes you need to forget about\\nyour worries and roll around in a puddle."
+ },
+ {
+  "id": "0x2D3AC0",
+  "clase": "suelto",
+  "en": "Quit factory without saving"
+ },
+ {
+  "id": "0x2D3ADC",
+  "clase": "suelto",
+  "en": "Tent quit"
+ },
+ {
+  "id": "0x2D3AEC",
+  "clase": "dialogo",
+  "en": "That goes right here…"
+ },
+ {
+  "id": "0x2D3B0D",
+  "clase": "dialogo",
+  "en": "And that goes over there…"
+ },
+ {
+  "id": "0x2D3B2C",
+  "clase": "dialogo",
+  "en": "Fixed!"
+ },
+ {
+  "id": "0x2D3B33",
+  "clase": "dialogo",
+  "en": "Well done PENNY! You got this RENTAL\\nFACILITY all up and ready.\\pWell, I should be getting back to my lab\\nto finish my Whos-an-whats-um-inator!\\lGood luck!"
+ },
+ {
+  "id": "0x2D3BCD",
+  "clase": "dialogo",
+  "en": "MARIO!"
+ },
+ {
+  "id": "0x2D3BD4",
+  "clase": "dialogo",
+  "en": "Have what it takes to beat the RENTAL\\nFACILITY?\\pBeat three of my ROBO-COMMANDERS with\\nyour HOLO-CAPTURES to face me!"
+ },
+ {
+  "id": "0x2D3C49",
+  "clase": "dialogo",
+  "en": "Congratulations on your win in the\\nbattle swap challenge!\\pHere, please accept this prize-"
+ },
+ {
+  "id": "0x2D3CA7",
+  "clase": "dialogo",
+  "en": "Wait a minute!"
+ },
+ {
+  "id": "0x2D3CB6",
+  "clase": "dialogo",
+  "en": "There you are, MARIO!\\pI’m not surprised you’re proficient in\\nCAPTURE battles. But that doesn’t\\lmatter now!\\pWhat does matter is intensive testing\\nof my team! Are you ready?"
+ },
+ {
+  "id": "0x2D3D62",
+  "clase": "dialogo",
+  "en": "Great! I’m looking forward to learning\\na lot in this battle!"
+ },
+ {
+  "id": "0x2D3D9F",
+  "clase": "dialogo",
+  "en": "Test successful…"
+ },
+ {
+  "id": "0x2D3DB0",
+  "clase": "dialogo",
+  "en": "Need some time to prepare? That’s no\\nproblem, I’ll be waiting here for when\\lyou’re ready!"
+ }
+]

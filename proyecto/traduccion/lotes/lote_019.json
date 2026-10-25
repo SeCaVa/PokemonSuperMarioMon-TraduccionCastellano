@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x2E1131",
+  "clase": "dialogo",
+  "en": "MARIO inserted 100 PURPLE COINS…",
+  "es": ""
+ },
+ {
+  "id": "0x2E1152",
+  "clase": "dialogo",
+  "en": "Something changed in the CASINO!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1177",
+  "clase": "dialogo",
+  "en": "WAAAAAAH!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1181",
+  "clase": "dialogo",
+  "en": "THUD!!!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1189",
+  "clase": "suelto",
+  "en": "BOWSER",
+  "es": ""
+ },
+ {
+  "id": "0x2E1190",
+  "clase": "dialogo",
+  "en": "MARIO! HOW’D YOU GET HERE SO FAST?! I\\nJUST destroyed that WARP PIPE - I mean\\luh…\\p…those TOADs work fast on repairs, huh…",
+  "es": ""
+ },
+ {
+  "id": "0x2E1209",
+  "clase": "dialogo",
+  "en": "Never mind THAT!\\nKAMEK!\\pI NEED YOU FOR MARIO BUTT KICKING\\nTIME!",
+  "es": ""
+ },
+ {
+  "id": "0x2E124F",
+  "clase": "dialogo",
+  "en": "Be right there, your gambliness!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1270",
+  "clase": "dialogo",
+  "en": "…You know what, take your time.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1290",
+  "clase": "dialogo",
+  "en": "MARIO! BACK TO BUTT KICKING TIME!",
+  "es": ""
+ },
+ {
+  "id": "0x2E12B2",
+  "clase": "dialogo",
+  "en": "KAMEK!!!\\nYOUR STRATEGY DIDN’T WORK!!!",
+  "es": ""
+ },
+ {
+  "id": "0x2E12D8",
+  "clase": "dialogo",
+  "en": "WATCH OUT!!!",
+  "es": ""
+ },
+ {
+  "id": "0x2E12E5",
+  "clase": "suelto",
+  "en": "LUIGI",
+  "es": ""
+ },
+ {
+  "id": "0x2E12EB",
+  "clase": "dialogo",
+  "en": "OOF! I’m so sorry! I don’t know where I’m\\ngoing!",
+  "es": ""
+ },
+ {
+  "id": "0x2E131C",
+  "clase": "dialogo",
+  "en": "MARIO! You don’t know how happy I am to\\nsee you!\\pThis casino is so weird, I have no idea\\nhow to get around in here!\\pBut… I feel a bit better knowing you’re\\nhere as well.\\pSay, how about we have a battle?\\nSomething about CAPTURE battles with\\lyou always seems to make me feel\\lbetter!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1435",
+  "clase": "dialogo",
+  "en": "My PURPLE COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1446",
+  "clase": "dialogo",
+  "en": "RAAAAAH! HOW DO I KEEP LOSING?! TAKE\\nYOUR STUPID PURPLE COINS, MARIO!",
+  "es": ""
+ },
+ {
+  "id": "0x2E148C",
+  "clase": "dialogo",
+  "en": "KAMEK! You and I are going to have a\\nserious talk about these…strategies.",
+  "es": ""
+ },
+ {
+  "id": "0x2E14D6",
+  "clase": "dialogo",
+  "en": "Now, is it this tile, or…",
+  "es": ""
+ },
+ {
+  "id": "0x2E14F0",
+  "clase": "dialogo",
+  "en": "RAAAAAAAAAAAAAAAAH!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1504",
+  "clase": "dialogo",
+  "en": "I see you’re still as strong as ever,\\nBRO!\\pHere, take your PURPLE COINS, the\\nCASINO rules say I have to give them to\\lanyone I lose to here.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1590",
+  "clase": "dialogo",
+  "en": "That battle and all this sliding is\\nmaking me dizzy…\\pI think I need to go sit down for a bit…",
+  "es": ""
+ },
+ {
+  "id": "0x2E15EE",
+  "clase": "dialogo",
+  "en": "…Hey…bro… Don’t mind me,\\nI just…\\lreally enjoy this carpet…",
+  "es": ""
+ },
+ {
+  "id": "0x2E1629",
+  "clase": "dialogo",
+  "en": "Excuse me! Can you please come here for\\na moment?",
+  "es": ""
+ },
+ {
+  "id": "0x2E165B",
+  "clase": "dialogo",
+  "en": "This is your first visit to our CASINO,\\ncorrect? Do you have a COIN CASE?",
+  "es": ""
+ },
+ {
+  "id": "0x2E16A5",
+  "clase": "dialogo",
+  "en": "…Ah, it appears you do not. That’s\\nalright, please have this one on the\\lhouse.",
+  "es": ""
+ },
+ {
+  "id": "0x2E16F4",
+  "clase": "dialogo",
+  "en": "Oh, you already have a COIN CASE.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1716",
+  "clase": "dialogo",
+  "en": "Now then, allow me to explain the rules\\nof this CASINO.\\pWALUIGI, who runs this CASINO, believes\\nin the philosophy of ’the rich get\\lricher’.\\pThis means, in order to progress\\nfurther into the CASINO to the\\lmachines with better odds, you need to\\lalready have quite a few PURPLE COINS.\\pPURPLE COINS can be obtained through\\nany means necessary throughout both\\lMAIN STREET and this CASINO.\\pYou’re not just restricted to gambling\\nat the slots in here.\\pUse your ingenuity to figure out the\\nbest way to acquire PURPLE COINS, and\\lmake your way to the final room with\\lWALUIGI.\\pOnly those capable of this are worth of\\nhis POWER STAR.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1984",
+  "clase": "dialogo",
+  "en": "Welcome to the CASINO.",
+  "es": ""
+ },
+ {
+  "id": "0x2E199B",
+  "clase": "dialogo",
+  "en": "I’m sorry, but you don’t have a COIN\\nCASE. Please, take one on the house.",
+  "es": ""
+ },
+ {
+  "id": "0x2E19E5",
+  "clase": "dialogo",
+  "en": "Welcome. You can exchange your coins\\nfor prizes here.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1A1B",
+  "clase": "dialogo",
+  "en": "You’d like the {STR_VAR_2}, correct?",
+  "es": ""
+ },
+ {
+  "id": "0x2E1A37",
+  "clase": "dialogo",
+  "en": "I’m sorry, but you don’t have enough\\nPURPLE COINS.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1A6A",
+  "clase": "dialogo",
+  "en": "{STR_VAR_2} was sent to the PC.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1A81",
+  "clase": "dialogo",
+  "en": "Welcome to MAIN STREET Casino!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1AA0",
+  "clase": "dialogo",
+  "en": "You don’t seem to have a COIN CASE.\\pIf you talk to one of my associates,\\nyou may obtain one.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1AFD",
+  "clase": "dialogo",
+  "en": "It seems they’re too distracted to\\nnotice you…",
+  "es": ""
+ },
+ {
+  "id": "0x2E1B2C",
+  "clase": "dialogo",
+  "en": "What’s that, you’re new to the CASINO?\\nHere, take these.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1B65",
+  "clase": "dialogo",
+  "en": "Don’t expect this sort of kindness from\\nthe other patrons, though.\\pYou’ll likely have to battle them if you\\nwant any PURPLE COINS.\\pGood luck out there, my mustached\\nfriend.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1C12",
+  "clase": "dialogo",
+  "en": "Hmmm? You don’t have a COIN CASE?\\pGo talk to one of the nice ladies at the\\ncounter and come back afterwards then.\\pGood luck out there, my mustached\\nfriend.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1CAE",
+  "clase": "dialogo",
+  "en": "Good luck out there, my mustached\\nfriend.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1CD8",
+  "clase": "dialogo",
+  "en": "You already got my PURPLE COINS, I\\ndon’t have any more!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1D10",
+  "clase": "dialogo",
+  "en": "Kekekek…you’ve fallen right into the\\ntrap.\\pThe trap of GAMBLING!\\nCome on, you know you want to!\\pAll you gotta do is win 15 PURPLE COINS\\nat the slot machine, or battle me!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1DBB",
+  "clase": "dialogo",
+  "en": "Attaboy, let’s go gambling!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1DD7",
+  "clase": "dialogo",
+  "en": "Remember, you need to earn at least 15\\nPURPLE COINS!\\pIf you can’t do it or go broke, well,\\nlet’s just say there’s another game I’m\\lpretty good at.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1E6A",
+  "clase": "dialogo",
+  "en": "No PURPLE COINS?!\\pMaybe after I beat you, think about\\ngetting a small loan!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1EB6",
+  "clase": "dialogo",
+  "en": "No… my master plan to make money…",
+  "es": ""
+ },
+ {
+  "id": "0x2E1ED8",
+  "clase": "dialogo",
+  "en": "You maxxed out your COIN CASE?!\\pI’m not even going to try and make a\\nbet, just go ahead!",
+  "es": ""
+ },
+ {
+  "id": "0x2E1F31",
+  "clase": "dialogo",
+  "en": "Wait you actually did it?! Maybe I set\\nthe bar too low.\\pOh well. Rules are rules. Go on ahead.",
+  "es": ""
+ },
+ {
+  "id": "0x2E1F90",
+  "clase": "dialogo",
+  "en": "You wimping out already? Or did you\\nthink a battle is more your speed?",
+  "es": ""
+ },
+ {
+  "id": "0x2E1FD7",
+  "clase": "dialogo",
+  "en": "So you want to play by your rules?\\nFine by me! I’m gonna hit it big!\\nJust you wait and see!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2033",
+  "clase": "dialogo",
+  "en": "MARIO! Don’t take any more of my COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x2E205B",
+  "clase": "dialogo",
+  "en": "Hey MARIO! Do you have games on your\\nTATTLEDEX?\\pNo? Then can I show you a game I like\\nplaying?",
+  "es": ""
+ },
+ {
+  "id": "0x2E20BA",
+  "clase": "dialogo",
+  "en": "Woo! MARIO to the roulette table!",
+  "es": ""
+ },
+ {
+  "id": "0x2E20DC",
+  "clase": "dialogo",
+  "en": "I’m not gonna let you move until you can\\nwin at least 30 PURPLE COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2123",
+  "clase": "dialogo",
+  "en": "You don’t have any PURPLE COINS?\\pI’m not giving you any of mine!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2164",
+  "clase": "dialogo",
+  "en": "No… my hot streak is ruined!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2181",
+  "clase": "dialogo",
+  "en": "You maxxed out your COIN CASE?!\\pI’m sorry for taking you as a mobile\\ngamer, go ahead!",
+  "es": ""
+ },
+ {
+  "id": "0x2E21D7",
+  "clase": "dialogo",
+  "en": "Aww man, I made a bet that you couldn’t\\ndo it…\\pGo ahead, I guess…",
+  "es": ""
+ },
+ {
+  "id": "0x2E2219",
+  "clase": "dialogo",
+  "en": "Oh, come on MARIO! Don’t quit while\\nyou’re still ahead!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2251",
+  "clase": "dialogo",
+  "en": "I’m not too great at this game,\\nbut I’m learning!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2283",
+  "clase": "dialogo",
+  "en": "Mr. HIGH ROLLER is on a winning streak!\\nCan anything stop him!",
+  "es": ""
+ },
+ {
+  "id": "0x2E22CE",
+  "clase": "dialogo",
+  "en": "I sense it.\\pA gamer.",
+  "es": ""
+ },
+ {
+  "id": "0x2E22E3",
+  "clase": "dialogo",
+  "en": "You have been on a hot streak, haven’t\\nyou? Care to challenge mine?",
+  "es": ""
+ },
+ {
+  "id": "0x2E2327",
+  "clase": "dialogo",
+  "en": "Very well. To the slots.",
+  "es": ""
+ },
+ {
+  "id": "0x2E2340",
+  "clase": "dialogo",
+  "en": "Earn at least 100 PURPLE COINS to be\\nseen as equal to the ultimate gamer.",
+  "es": ""
+ },
+ {
+  "id": "0x2E238A",
+  "clase": "dialogo",
+  "en": "I must have been mistaken. You are no\\pgamer if you are broke!",
+  "es": ""
+ },
+ {
+  "id": "0x2E23C8",
+  "clase": "dialogo",
+  "en": "High roller yields…",
+  "es": ""
+ },
+ {
+  "id": "0x2E23DC",
+  "clase": "dialogo",
+  "en": "Ah, my mistake. You have already won the\\ngame before even gripping the\\lcontroller. I yield.",
+  "es": ""
+ },
+ {
+  "id": "0x2E2438",
+  "clase": "dialogo",
+  "en": "Nothing surprises me anymore…\\pGo ahead, to meet the ultimate gamer…",
+  "es": ""
+ },
+ {
+  "id": "0x2E247C",
+  "clase": "dialogo",
+  "en": "Do you yield?",
+  "es": ""
+ },
+ {
+  "id": "0x2E248A",
+  "clase": "dialogo",
+  "en": "Very well. In my element",
+  "es": ""
+ },
+ {
+  "id": "0x2E24A3",
+  "clase": "dialogo",
+  "en": "Heh… you seem like a good\\ntarget to nab some PURPLE COINS from.",
+  "es": ""
+ },
+ {
+  "id": "0x2E24E3",
+  "clase": "dialogo",
+  "en": "I was the target!",
+  "es": ""
+ },
+ {
+  "id": "0x2E24F5",
+  "clase": "dialogo",
+  "en": "Come back to bother me even more? Or\\nare you gonna give me my coins back?",
+  "es": ""
+ },
+ {
+  "id": "0x2E253F",
+  "clase": "dialogo",
+  "en": "WALUIGI’s poison types won’t be so\\neasy!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2568",
+  "clase": "dialogo",
+  "en": "Bah! Take the PURPLE COINS and get out\\nof here.",
+  "es": ""
+ },
+ {
+  "id": "0x2E2598",
+  "clase": "dialogo",
+  "en": "If I give you some PURPLE COINS, will\\nyou leave me alone already?",
+  "es": ""
+ },
+ {
+  "id": "0x2E25DA",
+  "clase": "dialogo",
+  "en": "And I was doing so well… Well, rules are\\nrules.\\pWinners of battles in the CASINO\\nreceive PURPLE COINS.",
+  "es": ""
+ },
+ {
+  "id": "0x2E2641",
+  "clase": "dialogo",
+  "en": "Whew… I need a break. All of this\\nbattling for PURPLE COINS has really\\ltired me out, but I’m glad I at least\\ldon’t have to use the slots!",
+  "es": ""
+ },
+ {
+  "id": "0x2E26CB",
+  "clase": "dialogo",
+  "en": "Hey, have you checked out the prizes at\\nthe counter yet?\\pIt seems a bit odd, but they’re even\\noffering up some party members.\\pDoesn’t feel very legal, if you ask me.",
+  "es": ""
+ },
+ {
+  "id": "0x2E2771",
+  "clase": "dialogo",
+  "en": "Whew! Nothing like a cold drink after a\\nwin at the slots!",
+  "es": ""
+ },
+ {
+  "id": "0x2E27AB",
+  "clase": "dialogo",
+  "en": "Wow Grandpa! You’re really good at\\nslots!\\pHow long did you say you’ve been\\ngambling for? 50 years?",
+  "es": ""
+ },
+ {
+  "id": "0x2E280E",
+  "clase": "dialogo",
+  "en": "It’s all in the wrist. Back in my day if\\nyou ran out of money, the Casino would\\ltake the shell off your back!",
+  "es": ""
+ },
+ {
+  "id": "0x2E287C",
+  "clase": "dialogo",
+  "en": "They say 90% of gamblers hit it big\\nright before they quit. That means if I\\lbet 90% of my PURPLE COINS, I’m bound\\lto win big!",
+  "es": ""
+ },
+ {
+  "id": "0x2E28FA",
+  "clase": "dialogo",
+  "en": "You’s better not be thinking about\\ncounting no cards and da sort! Da house\\lis always watching.",
+  "es": ""
+ },
+ {
+  "id": "0x2E2959",
+  "clase": "dialogo",
+  "en": "Casino’s are great for the local\\neconomy! All the money goes to the top\\lso it’ll eventually trickle down!",
+  "es": ""
+ },
+ {
+  "id": "0x2E29C3",
+  "clase": "dialogo",
+  "en": "If only I could slow down the slot\\nmachines, then I can make sure I always\\lget three 7s!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2A1C",
+  "clase": "dialogo",
+  "en": "I think WALUIGI’s POISON-TYPES are\\nmaking me halucinate. I swear I had 500\\lPURPLE COINS when I came in here.",
+  "es": ""
+ },
+ {
+  "id": "0x2E2A89",
+  "clase": "dialogo",
+  "en": "I heard the PURPLE COIN market is\\nabout to crash, but that’s only a rumor,\\lright?",
+  "es": ""
+ },
+ {
+  "id": "0x2E2ADB",
+  "clase": "dialogo",
+  "en": "If I win enough PURPLE COINS, maybe I\\ndon’t have to work for BOWSER anymore!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2B28",
+  "clase": "dialogo",
+  "en": "Come on LOADED DICE, don’t fail me now!\\pOh no! These are loaded to 1!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2B6E",
+  "clase": "dialogo",
+  "en": "Always bet on green! It’s not fun\\nunless it’s thrilling.",
+  "es": ""
+ },
+ {
+  "id": "0x2E2BA7",
+  "clase": "dialogo",
+  "en": "MAIN STREET is so seedy, sometimes I\\nthink the CASINO is more safe with all\\lthe security and cameras.",
+  "es": ""
+ },
+ {
+  "id": "0x2E2C0D",
+  "clase": "dialogo",
+  "en": "Need a pick-me-up? Use some of your\\nPURPLE COINS on this vending machine,\\lit’ll heal your party right up!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2C77",
+  "clase": "dialogo",
+  "en": "MARIO rummages through the trash…\\pNothing but half-eaten MUSHROOMS…",
+  "es": ""
+ },
+ {
+  "id": "0x2E2CBB",
+  "clase": "dialogo",
+  "en": "MARIO rummages through the trash…",
+  "es": ""
+ },
+ {
+  "id": "0x2E2CDD",
+  "clase": "dialogo",
+  "en": "Wow!\\nI can’t stop winning!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2CF8",
+  "clase": "dialogo",
+  "en": "Let’s go gambling!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2D0B",
+  "clase": "dialogo",
+  "en": "Aw dangit!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2D16",
+  "clase": "dialogo",
+  "en": "WALUIGI’s room is up ahead. Want to go\\nin?",
+  "es": ""
+ },
+ {
+  "id": "0x2E2D41",
+  "clase": "dialogo",
+  "en": "Would you like to go back to the start\\nof the CASINO?",
+  "es": ""
+ },
+ {
+  "id": "0x2E2D77",
+  "clase": "dialogo",
+  "en": "You need to be facing the machine to\\nuse it!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2EF2",
+  "clase": "dialogo",
+  "en": "That rod will let you catch fish of\\ngreater rarity, so what are you waiting\\lfor? Go try it out!",
+  "es": ""
+ },
+ {
+  "id": "0x2E2F52",
+  "clase": "dialogo",
+  "en": "Oh my! You seem like you could use some\\nrest, I insist.",
+  "es": ""
+ },
+ {
+  "id": "0x2E2F8A",
+  "clase": "dialogo",
+  "en": "There we go, much better!",
+  "es": ""
+ },
+ {
+  "id": "0x2E32BD",
+  "clase": "dialogo",
+  "en": "So, MARIO. You’ve arrived.",
+  "es": ""
+ },
+ {
+  "id": "0x2E32D8",
+  "clase": "dialogo",
+  "en": "Tell me, MARIO. Are you a… gamer?",
+  "es": ""
+ },
+ {
+  "id": "0x2E32FA",
+  "clase": "dialogo",
+  "en": "I like to think my existence, my\\npurpose, is to become the ultimate\\lgamer.",
+  "es": ""
+ },
+ {
+  "id": "0x2E3345",
+  "clase": "dialogo",
+  "en": "Golf. Tennis. Racing. All are but a few\\nexamples of my gaming prowess.",
+  "es": ""
+ },
+ {
+  "id": "0x2E338C",
+  "clase": "dialogo",
+  "en": "Now, a new game has been presented to\\nme, and I must master it.",
+  "es": ""
+ },
+ {
+  "id": "0x2E33CC",
+  "clase": "dialogo",
+  "en": "MARIO! Do you think you can defeat me,\\nthe ultimate gamer? WAHAHAHA!",
+  "es": ""
+ },
+ {
+  "id": "0x2E3411",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAH!",
+  "es": ""
+ },
+ {
+  "id": "0x2E341E",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAAH!",
+  "es": ""
+ },
+ {
+  "id": "0x2E342C",
+  "clase": "dialogo",
+  "en": "WALUIGI disappeared!",
+  "es": ""
+ },
+ {
+  "id": "0x2E3441",
+  "clase": "dialogo",
+  "en": "…And left behind the CASINO KINGDOM\\nPOWER STAR!",
+  "es": ""
+ },
+ {
+  "id": "0x2E3471",
+  "clase": "dialogo",
+  "en": "He also left behind a TM!",
+  "es": ""
+ },
+ {
+  "id": "0x2E348B",
+  "clase": "dialogo",
+  "en": "There’s a label stitched onto the bag…\\pWALUIGI’S FAMOUS WARP POWDER -\\nShortcut to wherever your heart\\ldesires!\\pUse the so-called WARP POWDER?",
+  "es": ""
+ },
+ {
+  "id": "0x2E3519",
+  "clase": "dialogo",
+  "en": "It’s probably best to not trust\\nWALUIGI’s substances.",
+  "es": ""
+ },
+ {
+  "id": "0x2E3553",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAAAAHHHHH!",
+  "es": ""
+ },
+ {
+  "id": "0x2E3567",
+  "clase": "dialogo",
+  "en": "Wah?",
+  "es": ""
+ },
+ {
+  "id": "0x2E356C",
+  "clase": "dialogo",
+  "en": "Ejected from MUSHROOM HILL yet again.",
+  "es": ""
+ },
+ {
+  "id": "0x2E3592",
+  "clase": "dialogo",
+  "en": "WAH?! MARIO! YOU’RE ALWAYS HERE TO\\nRUIN MY DAY! GET OUT OF MY CASINO!",
+  "es": ""
+ },
+ {
+  "id": "0x2E35D8",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAAAAAAAHHHHHH!",
+  "es": ""
+ },
+ {
+  "id": "0x2E35EF",
+  "clase": "dialogo",
+  "en": "WAAAAAAAAH! CURSE YOU MARIOOOOOOO!",
+  "es": ""
+ },
+ {
+  "id": "0x2E3612",
+  "clase": "dialogo",
+  "en": "It seems WALUIGI dropped something on\\nhis way out.",
+  "es": ""
+ },
+ {
+  "id": "0x2E3645",
+  "clase": "dialogo",
+  "en": "Got 3,000 PURPLE COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x2E365D",
+  "clase": "dialogo",
+  "en": "It’s a shelf full of games WALUIGI has\\nbeaten. There’s a copy of WARIOMON\\lplaced on top of the rest.",
+  "es": ""
+ },
+ {
+  "id": "0x2E36C2",
+  "clase": "dialogo",
+  "en": "It’s a shelf full of games WALUIGI has\\nbeaten. There’s a spot marked as\\l’RESERVED’ with a W emblem on it.",
+  "es": ""
+ },
+ {
+  "id": "0x2E372C",
+  "clase": "dialogo",
+  "en": "The screen shows confusing charts and\\ngraphs with words like ’PURPLE TO THE\\lMOON’ written in various places.",
+  "es": ""
+ },
+ {
+  "id": "0x2E3A35",
+  "clase": "dialogo",
+  "en": "Huh? How’d you get into GLITTERING\\nCAVE?\\pNo way… you braved 4-2? Pah! This ruins\\nmy entire plan to make some quick cash…",
+  "es": ""
+ },
+ {
+  "id": "0x2E3AAE",
+  "clase": "dialogo",
+  "en": "What’s that? You wanna enter this here\\ncave? Sorry, no can do.\\pThis cave is off limits. We were trying\\nto tunnel through the mountain to the\\lother side, but ran into trouble part\\lway through.",
+  "es": ""
+ },
+ {
+  "id": "0x2E3B6E",
+  "clase": "dialogo",
+  "en": "Although… This chump could be useful…",
+  "es": ""
+ },
+ {
+  "id": "0x2E3B94",
+  "clase": "dialogo",
+  "en": "Actually, I think I could arrange for\\nyou to be allowed into this cave.\\pYou just have to give me a…donation of\\n1,000 PURPLE COINS.",
+  "es": ""
+ },
+ {
+  "id": "0x2E3C17",
+  "clase": "dialogo",
+  "en": "So? What do you say?",
+  "es": ""
+ },
+ {
+  "id": "0x2E3C2C",
+  "clase": "dialogo",
+  "en": "Much obliged- HEY! You don’t even have\\nenough coins?! Get out of here already\\lthen!",
+  "es": ""
+ },
+ {
+  "id": "0x2E3C80",
+  "clase": "dialogo",
+  "en": "Much obliged… heh.",
+  "es": ""
+ },
+ {
+  "id": "0x2E3C93",
+  "clase": "dialogo",
+  "en": "I’ll be off then to take care of the…\\npaperwork. Knock yourself out! Sucker…",
+  "es": ""
+ },
+ {
+  "id": "0x2E3CE0",
+  "clase": "dialogo",
+  "en": "Then you’re wasting my time! Get out of\\nhere already!",
+  "es": ""
+ },
+ {
+  "id": "0x2E3D16",
+  "clase": "dialogo",
+  "en": "What has MAIN STREET become…\\pThis cave used to be free for anyone to\\nenter, but ever since WALUIGI showed\\lup and bought all the land, they’ve been\\lgreedily trying to tunnel through to\\lthe other side!\\pAll I want is to go back to the days\\nwhere I could explore this cave freely…",
+  "es": ""
+ },
+ {
+  "id": "0x2E3E2B",
+  "clase": "dialogo",
+  "en": "I hear the reason WALUIGI even bought\\nthis part of MAIN STREET was because\\lthe cave had some serious money-making\\lpotential.\\pAlthough, I don’t think WALUIGI even\\ncares too much about the money in the\\lfirst place.\\pAll he wants to do is expand his\\noperations and become the ultimate\\lgamer… Whatever that means.",
+  "es": ""
+ },
+ {
+  "id": "0x2E3F60",
+  "clase": "dialogo",
+  "en": "Woah! Someone else made it all the way\\nout here, huh?\\pYou should take a moment and rest,\\nWORLD 4-2 is dangerous if you’re not\\lcareful.",
+  "es": ""
+ },
+ {
+  "id": "0x2E3FE7",
+  "clase": "dialogo",
+  "en": "Good luck out there!",
+  "es": ""
+ },
+ {
+  "id": "0x2E3FFC",
+  "clase": "dialogo",
+  "en": "Thinking of venturing into GLITTERING\\nCAVE? Be careful, there’s BANDITs\\leverywhere! Greedy moneygrubbers…",
+  "es": ""
+ },
+ {
+  "id": "0x2E4066",
+  "clase": "dialogo",
+  "en": "AH! WHAT ARE YOU?",
+  "es": ""
+ },
+ {
+  "id": "0x2E4078",
+  "clase": "dialogo",
+  "en": "Oh, you’re just a regular guy…",
+  "es": ""
+ },
+ {
+  "id": "0x2E4097",
+  "clase": "dialogo",
+  "en": "Sorry, I mistook you for something like\\na PHANTO…",
+  "es": ""
+ },
+ {
+  "id": "0x2E40C9",
+  "clase": "dialogo",
+  "en": "Goodness, you scared me half to death!",
+  "es": ""
+ },
+ {
+  "id": "0x2E40F0",
+  "clase": "dialogo",
+  "en": "This bush has been acting very strange\\never since my friend from SARASALAND\\lgifted it to me.\\pEvery time I trim it, it seems to grow\\nback immediately.\\pCan you give it a look for me?",
+  "es": ""
+ },
+ {
+  "id": "0x2E41A5",
+  "clase": "dialogo",
+  "en": "I should have known a POKEY was hiding\\nin there!\\pWell, thanks anyway for taking care of\\nit. Now my bush can be trimmed properly.",
+  "es": ""
+ },
+ {
+  "id": "0x2E4226",
+  "clase": "dialogo",
+  "en": "MARIO inspects the bush…\\pThe WILD POKEY leaped out to attack!",
+  "es": ""
+ },
+ {
+  "id": "0x2E4264",
+  "clase": "dialogo",
+  "en": "It’s a well-trimmed bush.",
+  "es": ""
+ },
+ {
+  "id": "0x2E427E",
+  "clase": "dialogo",
+  "en": "It’s a very thorny bush…",
+  "es": ""
+ },
+ {
+  "id": "0x2E439A",
+  "clase": "dialogo",
+  "en": "Defeated by a trespasser…",
+  "es": ""
+ },
+ {
+  "id": "0x2E43B4",
+  "clase": "dialogo",
+  "en": "Go on, I gave you my coins! Get outta\\nhere!",
+  "es": ""
+ },
+ {
+  "id": "0x2E43E0",
+  "clase": "dialogo",
+  "en": "Bah! Here, take your PURPLE COINS and\\nget out of here already.",
+  "es": ""
+ },
+ {
+  "id": "0x2E441F",
+  "clase": "dialogo",
+  "en": "Got 100 PURPLE COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x2E4435",
+  "clase": "dialogo",
+  "en": "What’s going on here?!",
+  "es": ""
+ },
+ {
+  "id": "0x2E444C",
+  "clase": "dialogo",
+  "en": "My ironclad defense…",
+  "es": ""
+ },
+ {
+  "id": "0x2E4461",
+  "clase": "dialogo",
+  "en": "You’re really not supposed to be in\\nhere, but I suppose I did lose…",
+  "es": ""
+ },
+ {
+  "id": "0x2E44A5",
+  "clase": "dialogo",
+  "en": "I guess if you’re here, then either the\\nguard outside let you in, or you came\\lfrom 4-2. Oh well, I lost fair and square,\\lso here’s your PURPLE COINS…",
+  "es": ""
+ },
+ {
+  "id": "0x2E4673",
+  "clase": "dialogo",
+  "en": "Sorry… I mistook you for a BANDIT.",
+  "es": ""
+ },
+ {
+  "id": "0x2E4696",
+  "clase": "dialogo",
+  "en": "This cave is very rich in gemstones and\\nother valuable objects. WALUIGI\\ldoesn’t seem too interested in many of\\lthem outside of securing funding, so us\\lminers have been pocketing whatever we\\lfind.",
+  "es": ""
+ },
+ {
+  "id": "0x2E475A",
+  "clase": "dialogo",
+  "en": "Alright, alright! You win! Here, have\\nsome PURPLE COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x2E4793",
+  "clase": "dialogo",
+  "en": "Got 100 PURPLE COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x2E47A9",
+  "clase": "dialogo",
+  "en": "It seems this rock is too tough to be\\nbroken…",
+  "es": ""
+ },
+ {
+  "id": "0x2E49AE",
+  "clase": "dialogo",
+  "en": "PURPLE COINS are so shiny and sparkly\\nand…purple!",
+  "es": ""
+ },
+ {
+  "id": "0x2E49E0",
+  "clase": "dialogo",
+  "en": "Ugh… I still feel so groggy.\\pI was trapped in such a terrible\\nnightmare… There was like, a bat guy?\\pI don’t know, it was really weird…",
+  "es": ""
+ },
+ {
+  "id": "0x2E4A67",
+  "clase": "dialogo",
+  "en": "zzzz…No! Please!!!…zzzz",
+  "es": ""
+ },
+ {
+  "id": "0x2E4A7F",
+  "clase": "dialogo",
+  "en": "Thank you so much for saving my son!",
+  "es": ""
+ },
+ {
+  "id": "0x2E4AA4",
+  "clase": "dialogo",
+  "en": "Please, take these PURPLE COINS as a\\nreward. I insist!",
+  "es": ""
+ },
+ {
+  "id": "0x2E4ADB",
+  "clase": "dialogo",
+  "en": "Got 3,000 PURPLE COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x2E4AF3",
+  "clase": "dialogo",
+  "en": "What am I going to do…",
+  "es": ""
+ },
+ {
+  "id": "0x2E4C38",
+  "clase": "dialogo",
+  "en": "My son brought back a stone from\\nGLITTERING CAVE.\\pIt’s the only clue I have about what\\nhappened!",
+  "es": ""
+ },
+ {
+  "id": "0x2E4C99",
+  "clase": "dialogo",
+  "en": "Please, save my son!",
+  "es": ""
+ },
+ {
+  "id": "0x2E4D78",
+  "clase": "dialogo",
+  "en": "Erm… Let’s see… The poison status\\ncondition can be cured by holding a\\lPECHA BERRY?\\pThat ought to be useful if I wanna get\\nWALUIGI’s POWER STAR, though I’d have\\lto make the trip to TOAD TOWN’s market\\lif I want any…",
+  "es": ""
+ },
+ {
+  "id": "0x2E50B7",
+  "clase": "suelto",
+  "en": "LOAN SHARK",
+  "es": ""
+ },
+ {
+  "id": "0x2E50C2",
+  "clase": "dialogo",
+  "en": "What’s that? Ya here to get some\\nPURPLE COINS?",
+  "es": ""
+ },
+ {
+  "id": "0x2E50F1",
+  "clase": "dialogo",
+  "en": "Well yer in luck, friend. I’m willing to\\nloan you some!\\pNo need to fill out an application or\\nanything…heh.",
+  "es": ""
+ },
+ {
+  "id": "0x2E515D",
+  "clase": "dialogo",
+  "en": "So what do you say? Trust me!",
+  "es": ""
+ },
+ {
+  "id": "0x2E517B",
+  "clase": "dialogo",
+  "en": "Smart choice, friend!",
+  "es": ""
+ },
+ {
+  "id": "0x2E5191",
+  "clase": "dialogo",
+  "en": "I’ll even throw in a COIN CASE as a\\nbonus! Don’t be shy!",
+  "es": ""
+ },
+ {
+  "id": "0x2E51CA",
+  "clase": "dialogo",
+  "en": "Got 5,000 PURPLE COINS!!!",
+  "es": ""
+ },
+ {
+  "id": "0x2E522F",
+  "clase": "dialogo",
+  "en": "Bah! Then you’re wasting my time!",
+  "es": ""
+ },
+ {
+  "id": "0x2E5251",
+  "clase": "dialogo",
+  "en": "Well? What are you waiting for? Get out\\nthere and earn some PURPLE COINS!",
+  "es": ""
+ },
+ {
+  "id": "0x2E529B",
+  "clase": "dialogo",
+  "en": "What’s that? Some BANDITs came after\\nyou? MAIN STREET is a dangerous place,\\lfriend! Don’t blame it on me!",
+  "es": ""
+ },
+ {
+  "id": "0x2E5305",
+  "clase": "dialogo",
+  "en": "Grrr… What are those goons doing?",
+  "es": ""
+ },
+ {
+  "id": "0x2E5327",
+  "clase": "dialogo",
+  "en": "MARIO. You really need to pay back your\\ndebt soon, you know that? I’ll be\\lwatching you.",
+  "es": ""
+ },
+ {
+  "id": "0x2E537F",
+  "clase": "dialogo",
+  "en": "M-MARIO?! I’ve forgiven all your debts!\\nLeave me alone!",
+  "es": ""
+ },
+ {
+  "id": "0x2E53B7",
+  "clase": "dialogo",
+  "en": "You here to see da boss? Be on your\\nbest behavior, you hear me, pal?",
+  "es": ""
+ },
+ {
+  "id": "0x2E53FC",
+  "clase": "dialogo",
+  "en": "What are you looking at, punk?",
+  "es": ""
+ },
+ {
+  "id": "0x2E541B",
+  "clase": "dialogo",
+  "en": "You need some PURPLE? Talk to the boss,\\nthen. And don’t be disrespectful, ya\\lhear me?",
+  "es": ""
+ },
+ {
+  "id": "0x2E5471",
+  "clase": "dialogo",
+  "en": "You better not get on the boss’s bad\\nside, otherwise we’ll have to come after\\lyou. I mean it!",
+  "es": ""
+ },
+ {
+  "id": "0x2E55CC",
+  "clase": "dialogo",
+  "en": "Wait a minute! You there! You have a\\nVIRUS on you, do you not?\\pThen I implore you to use the pills in\\nthis here cabinet!\\pDon’t look at me like that! I mean to\\nhave the VIRUSES use them, not you!\\pIt’ll change their form entirely!",
+  "es": ""
+ },
+ {
+  "id": "0x2E56B1",
+  "clase": "dialogo",
+  "en": "Huh? Don’t bother me, I’m busy playing\\nSUPER MARIO BROS 3. gacha edition!\\pYou use PURPLE COINS to get new lives;\\nit’s amazing!",
+  "es": ""
+ },
+ {
+  "id": "0x2E5730",
+  "clase": "dialogo",
+  "en": "Sigh… I live with maniacs.\\pOne of them is addicted to…pills, and\\nthe other, gacha games.\\pOur PURPLE COINS aren’t going to last\\nat this rate.",
+  "es": ""
+ },
+ {
+  "id": "0x2E57EA",
+  "clase": "dialogo",
+  "en": "What? Never seen a MAGIKOOPA besides\\nKAMEK before?\\pWe exist, I assure you!\\pNot everyone is a diehard fan of LORD\\nBOWSER.\\pThough… I probably shouldn’t be talking\\nto you now that I think about it.",
+  "es": ""
+ },
+ {
+  "id": "0x2E58AD",
+  "clase": "dialogo",
+  "en": "We’re supposed to be starting a minion\\nsupport group here, but it doesn’t seem\\llike many of LORD BOWSER’s minions are\\leven aware of us…",
+  "es": ""
+ },
+ {
+  "id": "0x2E59C9",
+  "clase": "dialogo",
+  "en": "MAIN STREET has really been booming\\nlately thanks to WALUIGI bringing over\\lPURPLE COINS. Although, it is a bit weird\\lhaving a different currency from the\\lrest of the world.",
+  "es": ""
+ },
+ {
+  "id": "0x2E5A76",
+  "clase": "dialogo",
+  "en": "Oh no… We don’t have enough PURPLE\\nCOINS for everyone! WALUIGI told us to\\lgo earn our keep at the CASINO rather\\lthan pay us upfront! What kind of\\lsolution is that?! Just telling us to\\lgamble for the work we did???",
+  "es": ""
+ },
+ {
+  "id": "0x2E5DC8",
+  "clase": "dialogo",
+  "en": "You feel an odd energy…",
+  "es": ""
+ },
+ {
+  "id": "0x2E5DE0",
+  "clase": "dialogo",
+  "en": "It seems you won’t be able to use CAPs\\nwhile here!",
+  "es": ""
+ },
+ {
+  "id": "0x2E5E17",
+  "clase": "dialogo",
+  "en": "Kehehehehe…",
+  "es": ""
+ },
+ {
+  "id": "0x2E5E23",
+  "clase": "dialogo",
+  "en": "You were overwhelmed by your defeat!",
+  "es": ""
+ },
+ {
+  "id": "0x2E5E48",
+  "clase": "dialogo",
+  "en": "You ran away…",
+  "es": ""
+ },
+ {
+  "id": "0x2E5E56",
+  "clase": "dialogo",
+  "en": "It seems this rock can be smashed…\\nWould you like to use your HAMMER?",
+  "es": ""
+ },
+ {
+  "id": "0x2E5E9C",
+  "clase": "dialogo",
+  "en": "You tried to use your hammer… But an\\nunknown force pulls you away!",
+  "es": ""
+ },
+ {
+  "id": "0x2E5EDF",
+  "clase": "dialogo",
+  "en": "You suddenly feel very tired…",
+  "es": ""
+ },
+ {
+  "id": "0x2E60BA",
+  "clase": "dialogo",
+  "en": "The doors are locked…",
+  "es": ""
+ },
+ {
+  "id": "0x2E60D0",
+  "clase": "dialogo",
+  "en": "It seems the stairs are blocked off.",
+  "es": ""
+ },
+ {
+  "id": "0x2E60F5",
+  "clase": "dialogo",
+  "en": "There’s a book open on the table… Read\\nit?",
+  "es": ""
+ },
+ {
+  "id": "0x2E6120",
+  "clase": "dialogo",
+  "en": "Well, MARIO has up and left again,\\nleaving me here all alone while he goes\\lon another adventure of his. Maybe I\\lshould go on my own adventure for\\lonce… I did get a strange letter about\\lsome sort of Waffle Kingdom? I don’t\\lknow how trustworthy it is, but it seems\\llike it could be fun. Then again, I have\\la bit of a ghost problem that needs\\ldealing with as well. I don’t like leaving\\lthe house unattended, but I’ll make\\lsure to leave a letter for MARIO in the\\l{COLOR 08}{SHADOW 09}cabinet.",
+  "es": ""
+ },
+ {
+  "id": "0x2E62FA",
+  "clase": "dialogo",
+  "en": "You decide against reading the book.",
+  "es": ""
+ },
+ {
+  "id": "0x2E631F",
+  "clase": "dialogo",
+  "en": "You open the cabinet… and find a\\nletter.",
+  "es": ""
+ },
+ {
+  "id": "0x2E6348",
+  "clase": "dialogo",
+  "en": "Hey bro… This is LUIGI. I’m writing this\\nletter to let you know that I’m sick of\\lyou going out on so many adventures\\lwithout me! And so I’m leaving! No\\llonger will I be stuck in your shadow!",
+  "es": ""
+ },
+ {
+  "id": "0x2E6407",
+  "clase": "dialogo",
+  "en": "Signed… MR. L???",
+  "es": ""
+ },
+ {
+  "id": "0x2E6418",
+  "clase": "dialogo",
+  "en": "Suddenly, something leaps out of the\\ncabinet to attack you!",
+  "es": ""
+ },
+ {
+  "id": "0x2E6454",
+  "clase": "dialogo",
+  "en": "It seems it was just a nightmare…",
+  "es": ""
+ },
+ {
+  "id": "0x2E6476",
+  "clase": "dialogo",
+  "en": "You were overwhelmed by your defeat!",
+  "es": ""
+ },
+ {
+  "id": "0x2E649B",
+  "clase": "dialogo",
+  "en": "You ran away…",
+  "es": ""
+ },
+ {
+  "id": "0x2E64A9",
+  "clase": "dialogo",
+  "en": "There doesn’t appear to be anything in\\nthe cabinet…",
+  "es": ""
+ },
+ {
+  "id": "0x2E660F",
+  "clase": "dialogo",
+  "en": "So, you’ve finally arrived! MARIO!\\pThis castle and the PRINCESS are MINE!\\pAnd I’ll never let you take them from\\nme! BAHAHAHAHA!!!",
+  "es": ""
+ },
+ {
+  "id": "0x2E6691",
+  "clase": "dialogo",
+  "en": "Your bag is sealed!",
+  "es": ""
+ },
+ {
+  "id": "0x2E66B3",
+  "clase": "dialogo",
+  "en": "It seems it was just a nightmare…",
+  "es": ""
+ },
+ {
+  "id": "0x2E66D5",
+  "clase": "dialogo",
+  "en": "You were overwhelmed by your defeat!",
+  "es": ""
+ },
+ {
+  "id": "0x2E66FA",
+  "clase": "dialogo",
+  "en": "You ran away…",
+  "es": ""
+ },
+ {
+  "id": "0x2E7D95",
+  "clase": "dialogo",
+  "en": "Your CAPTURES were raised to the next\\nlevel cap!",
+  "es": ""
+ },
+ {
+  "id": "0x2E7DC6",
+  "clase": "dialogo",
+  "en": "I’m sorry, you’re not playing with level\\ncaps enabled.",
+  "es": ""
+ },
+ {
+  "id": "0x2E7DFD",
+  "clase": "dialogo",
+  "en": "…Though, if you’d like, I can enable\\naccess to RARE CANDIES regardless. To\\ldo so, you’d need to consent to the\\lenabling of CONTENT CREATOR mode. With\\lthis option enabled, you’d be able to\\lreceive as many RARE CANDIES and COINS\\las you would like. However, you will be\\lunable to turn this feature off and it\\lwill become a permanent record on your\\lSAVE FILE.",
+  "es": ""
+ },
+ {
+  "id": "0x2E7F61",
+  "clase": "dialogo",
+  "en": "Even with all of this in mind, would you\\nlike to enable CONTENT CREATOR MODE?",
+  "es": ""
+ },
+ {
+  "id": "0x2E7FAF",
+  "clase": "dialogo",
+  "en": "Very well, I’ve enabled CONTENT CREATOR\\nmode. Please speak to me again to see\\lyour new options.",
+  "es": ""
+ },
+ {
+  "id": "0x2E800F",
+  "clase": "dialogo",
+  "en": "Welcome! What CONTENT CREATOR perks\\nwould you like to access?",
+  "es": ""
+ },
+ {
+  "id": "0x2E804D",
+  "clase": "dialogo",
+  "en": "Here you go!",
+  "es": ""
+ },
+ {
+  "id": "0x2E805A",
+  "clase": "dialogo",
+  "en": "Your current level cap is\\n{STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x2E8078",
+  "clase": "dialogo",
+  "en": "I’m sorry, but you don’t have a COIN\\nCASE. Please, take one on the house.",
+  "es": ""
+ },
+ {
+  "id": "0x2E80C2",
+  "clase": "dialogo",
+  "en": "I’m sorry, but you don’t have enough\\nPURPLE COINS.",
+  "es": ""
+ },
+ {
+  "id": "0x2E80F5",
+  "clase": "dialogo",
+  "en": "I’m sorry, but you already have that TM.",
+  "es": ""
+ },
+ {
+  "id": "0x2E811E",
+  "clase": "dialogo",
+  "en": "MARIO gained {STR_VAR_1} PURPLE\\nCOINS!",
+  "es": ""
+ },
+ {
+  "id": "0x2E813C",
+  "clase": "dialogo",
+  "en": "The Bill Blaster changed directions!",
+  "es": ""
+ },
+ {
+  "id": "0x2E8184",
+  "clase": "dialogo",
+  "en": "Even with a jump panel, I still can’t do\\nit!",
+  "es": ""
+ },
+ {
+  "id": "0x2E81B1",
+  "clase": "dialogo",
+  "en": "Sorry MARIO, I can’t jump like you can.\\nLet’s go our separate ways if you wanna\\ldo that.",
+  "es": ""
+ },
+ {
+  "id": "0x2E8256",
+  "clase": "dialogo",
+  "en": "Hey MARIO, I bet I could fit through\\nthat small gap in the bushes!\\pLet me in front!",
+  "es": ""
+ },
+ {
+  "id": "0x2E82AA",
+  "clase": "dialogo",
+  "en": "This gap seems too small for MARIO to\\nget through.",
+  "es": ""
+ },
+ {
+  "id": "0x2E82DD",
+  "clase": "dialogo",
+  "en": "It’s a LAUNCH STAR.\\pWould like to take it?",
+  "es": ""
+ },
+ {
+  "id": "0x2E8308",
+  "clase": "dialogo",
+  "en": "If you are stuck, you can reset CAPTAIN\\nTOAD to the start of the route. Would\\lyou like to reset your position?",
+  "es": ""
+ },
+ {
+  "id": "0x2E8377",
+  "clase": "dialogo",
+  "en": "Resetting…",
+  "es": ""
+ },
+ {
+  "id": "0x2E8382",
+  "clase": "dialogo",
+  "en": "You’ve caught all three legendary\\ndragons!",
+  "es": ""
+ },
+ {
+  "id": "0x2E83AD",
+  "clase": "dialogo",
+  "en": "You should head to E. GADD and show him!",
+  "es": ""
+ },
+ {
+  "id": "0x2E83D6",
+  "clase": "dialogo",
+  "en": "You’ve defeated all the POWER STAR\\nholders again!",
+  "es": ""
+ },
+ {
+  "id": "0x2E8408",
+  "clase": "dialogo",
+  "en": "You should see what LUIGI has to say\\nabout this!",
+  "es": ""
+ },
+ {
+  "id": "0x2E8439",
+  "clase": "dialogo",
+  "en": "VAR-TEMP-A: {STR_VAR_2}",
+  "es": ""
+ },
+ {
+  "id": "0x2E8448",
+  "clase": "dialogo",
+  "en": "adding 1 badge",
+  "es": ""
+ },
+ {
+  "id": "0x2E8457",
+  "clase": "dialogo",
+  "en": "Badges: {STR_VAR_1}",
+  "es": ""
+ },
+ {
+  "id": "0x2E8462",
+  "clase": "dialogo",
+  "en": "Lava is dripping from the floor\\nabove…You can’t fall any deeper…",
+  "es": ""
+ },
+ {
+  "id": "0x2E84B0",
+  "clase": "dialogo",
+  "en": "Ah, finally! A connection!\\pNice to meet you, I’m PROFESSOR ELVIN\\nGADD, but you can just call me E. GADD if\\lyou’re of a shortening mind.\\pNow then young feller, Let me tell you\\nabout the world of the MUSHROOM\\lKINGDOM.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x2E8589",
+  "clase": "dialogo",
+  "en": "Here’s a denizen of the MUSHROOM\\nKINGDOM.{PAUSE 60}\\p",
+  "es": ""
+ },
+ {
+  "id": "0x2E85B7",
+  "clase": "dialogo",
+  "en": "As a creature of the MUSHROOM KINGDOM,\\nyou’ll be seeing many of these\\lthroughout your adventure!\\pWhile they’re usually the hostile sort,\\nyou’ll be getting very familiar with\\lthem.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x2E866C",
+  "clase": "dialogo",
+  "en": "Why is that?\\pOhoho! You’ll be finding out shortly,\\ndon’t worry about that!\\pNow then, allow me to introduce some\\nfine young lads.\\p",
+  "es": ""
+ },
+ {
+  "id": "0x2E86EE",
+  "clase": "dialogo",
+  "en": "These two are called MARIO and LUIGI.\\pThey’re the unlikely plumber heroes of\\nthe MUSHROOM KINGDOM!\\pYou’ll be experiencing this journey\\nthrough the eyes of MARIO, but what’s\\lyour name?\\pYes, you the one reading this!",
+  "es": ""
+ },
+ {
+  "id": "0x2E87C5",
+  "clase": "dialogo",
+  "en": "So you’re {PLAYER}, eh?\\pWell met then, {PLAYER}!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x2E87EB",
+  "clase": "dialogo",
+  "en": "Alrighty, are you ready?\\pIt’s time to venture out into the\\nMUSHROOM KINGDOM!\\pMake sure to come see me in TOAD TOWN!\\p",
+  "es": ""
+ },
+ {
+  "id": "0x2E8860",
+  "clase": "dialogo",
+  "en": "MARIO!\\pIs that a… GOLD CARD?! Your COMMANDER\\nLICENSE is sparkingly so brightly! I’ve\\lnever seen anything like it!\\pPlease, allow me the honor of healing\\nyour CAPTURES!",
+  "es": ""
+ },
+ {
+  "id": "0x2E8907",
+  "clase": "dialogo",
+  "en": "A pleasure to see you again, MARIO! You\\nwant the usual, am I right?",
+  "es": ""
+ },
+ {
+  "id": "0x2E894B",
+  "clase": "dialogo",
+  "en": "Saving... Please do not turn\\noff the power.",
+  "es": ""
+ },
+ {
+  "id": "0x2E964D",
+  "clase": "dialogo",
+  "en": "MARIO! Have you heard? I think we\\nfinally found the secret of the PIT!\\pAlthough, a few explorers have gone in\\nand nobody has come back… Do you think\\lyou wanna give it a shot?",
+  "es": ""
+ },
+ {
+  "id": "0x2E96FC",
+  "clase": "dialogo",
+  "en": "Alright! Good luck down there, MARIO!",
+  "es": ""
+ },
+ {
+  "id": "0x2E9722",
+  "clase": "dialogo",
+  "en": "Maybe some other time, then.",
+  "es": ""
+ },
+ {
+  "id": "0x2E973F",
+  "clase": "dialogo",
+  "en": "Welcome to the NEW DONK CITY PIT!\\pAre you willing to brave the depths of\\nthe PIT, and reap the rewards within?",
+  "es": ""
+ },
+ {
+  "id": "0x2E97AE",
+  "clase": "dialogo",
+  "en": "I’m the guide for the PIT. Are you\\nlooking to take on the challenge?",
+  "es": ""
+ },
+ {
+  "id": "0x2E97F3",
+  "clase": "dialogo",
+  "en": "The trials of the PIT is a quest in which\\nyou explore the depths of the PIT and\\ltry to reach the deepest levels.\\pIn the PIT are seven floors of mazes,\\nall of them filled with not only skilled\\lbattlers, but also wild CAPTURES.\\pYou must enter with three of our\\ncertified CAPTURES, none of your own.\\pOn your descent, you will be provided\\nwith a special EXPLORERS PACK for your\\litems.\\pIf you fail at any point, any items will\\nbe discarded.\\pOnce you start your journey into the\\nPIT, there can be no rest until you make\\lit to the next REST AREA.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9A0F",
+  "clase": "dialogo",
+  "en": "Allow me to show you into the PIT.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9A32",
+  "clase": "dialogo",
+  "en": "You’re gonna have to swap out your team\\nfor our certified explorers. I hope you\\lunderstand.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9A8E",
+  "clase": "dialogo",
+  "en": "Seems like you had quite the choice\\nencounter at the end there!",
+  "es": ""
+ },
+ {
+  "id": "0x2E9ACE",
+  "clase": "dialogo",
+  "en": "Congrats on making it to a rest stop!",
+  "es": ""
+ },
+ {
+  "id": "0x2E9AF4",
+  "clase": "dialogo",
+  "en": "As a reward, you may choose one of your\\nCAPTURES to keep.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9B2E",
+  "clase": "dialogo",
+  "en": "Are you sure you wish to not keep any\\nof your CAPTURES?",
+  "es": ""
+ },
+ {
+  "id": "0x2E9B66",
+  "clase": "dialogo",
+  "en": "Very well.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9B71",
+  "clase": "dialogo",
+  "en": "Please select a CAPTURE to keep.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9B92",
+  "clase": "dialogo",
+  "en": "Are you sure you want to keep this\\nCAPTURE?",
+  "es": ""
+ },
+ {
+  "id": "0x2E9BBE",
+  "clase": "dialogo",
+  "en": "Received CAPTURE.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9BD0",
+  "clase": "dialogo",
+  "en": "Welcome to the NEW DONK PIT!\\nUnfortunately, we’re not quite ready to\\lopen yet.\\pAs consolation, I can take you straight\\nto the deepest level.\\pWell? Ready to venture to the deepest\\nlevel of the PIT?",
+  "es": ""
+ },
+ {
+  "id": "0x2E9C95",
+  "clase": "dialogo",
+  "en": "Welcome…\\pWould you like to know what awaits you\\nin the next levels of the PIT?",
+  "es": ""
+ },
+ {
+  "id": "0x2E9CE9",
+  "clase": "dialogo",
+  "en": "I see relatively weak CAPTURES, though\\nthey have awakened to their HIDDEN\\lpotentials…",
+  "es": ""
+ },
+ {
+  "id": "0x2E9D3F",
+  "clase": "dialogo",
+  "en": "I see poisonous CAPTURES, and your own\\nparty suffering greatly because of it…",
+  "es": ""
+ },
+ {
+  "id": "0x2E9D8D",
+  "clase": "dialogo",
+  "en": "I see CAPTURES of FIRE… A great\\ninferno awaits you in the PIT, and the\\lHIDDEN potential of FIRE will be on full\\ldisplay.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9E06",
+  "clase": "dialogo",
+  "en": "I see CAPTURES of WATER… A deluge of\\nWATER will face you in the PIT.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9E4B",
+  "clase": "dialogo",
+  "en": "I see CAPTURES of GRASS… A great\\nannoyance of forested creatures will\\lstand in your path.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9EA5",
+  "clase": "dialogo",
+  "en": "I cannot see what awaits you…\\nGoodluck…",
+  "es": ""
+ },
+ {
+  "id": "0x2E9ECD",
+  "clase": "dialogo",
+  "en": "Whether you believe me or not, that’s\\nfor you to decide…",
+  "es": ""
+ },
+ {
+  "id": "0x2E9F06",
+  "clase": "suelto",
+  "en": "why",
+  "es": ""
+ },
+ {
+  "id": "0x2E9F0A",
+  "clase": "suelto",
+  "en": "JIMMY T.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9F13",
+  "clase": "dialogo",
+  "en": "Oh yeah! Let’s get groovy!",
+  "es": ""
+ },
+ {
+  "id": "0x2E9F35",
+  "clase": "dialogo",
+  "en": "Honestly, do you have to always show up\\nat the most inconvenient of times?\\pI won’t be letting you off easy this\\ntime.",
+  "es": ""
+ },
+ {
+  "id": "0x2E9FAB",
+  "clase": "suelto",
+  "en": "PENNY",
+  "es": ""
+ },
+ {
+  "id": "0x2E9FB1",
+  "clase": "dialogo",
+  "en": "Let’s see… The PIT seems to get even\\ndeeper from here! I better make sure\\lI’m properly prepared before I move on!",
+  "es": ""
+ },
+ {
+  "id": "0x2EA023",
+  "clase": "dialogo",
+  "en": "MARIO, honey! I thought I might find\\nyou down here lighting up the dank, dark\\lPITs! I’ve been searching for you since\\lour little party at CLUB SUGAR! We\\lsimply HAVE to have a rematch!",
+  "es": ""
+ },
+ {
+  "id": "0x2EA0DB",
+  "clase": "dialogo",
+  "en": "Ugh, MARIO. You know, I actually wasn’t\\ntrying to find you, contrary to what\\lthat TOAD over there says. I’m just\\ltrying to get away from everyone… Yeah.\\pIf you keep getting in my way, I’ll make\\nyou pay.",
+  "es": ""
+ },
+ {
+  "id": "0x2EA1A6",
+  "clase": "dialogo",
+  "en": "Mister MARIO! Are you also conducting\\nsome tests on the PITs? They’re really\\lmysterious, aren’t they? Like how\\lthey’re different every time you enter,\\lor like how nobody knows just how deep\\lthey go!",
+  "es": ""
+ },
+ {
+  "id": "0x2EA26D",
+  "clase": "dialogo",
+  "en": "Now then! Show me what you got on the\\ndance floor!",
+  "es": ""
+ },
+ {
+  "id": "0x2EA2A0",
+  "clase": "dialogo",
+  "en": "Whatever. I knew it’d come to this\\nagain…",
+  "es": ""
+ }
+]

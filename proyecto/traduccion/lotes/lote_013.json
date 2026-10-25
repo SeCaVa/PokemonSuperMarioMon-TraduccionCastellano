@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "0x2A64EC",
+  "clase": "dialogo",
+  "en": "What I’m looking for is a TRAINER who’s\\ngoing to be challenging the BATTLE\\lTOWER’s MULTI BATTLE ROOMS.\\pBut so far, I haven’t seen a TRAINER\\nthat has that winning quality.",
+  "es": ""
+ },
+ {
+  "id": "0x2A6597",
+  "clase": "dialogo",
+  "en": "What I’m looking for is a TRAINER who’s\\ngoing to be entering the BATTLE\\lDOME’s SINGLE BATTLE Tourney.\\pBut so far, I haven’t seen a TRAINER\\nthat has that winning quality.",
+  "es": ""
+ },
+ {
+  "id": "0x2A6641",
+  "clase": "dialogo",
+  "en": "What I’m looking for is a TRAINER who’s\\ngoing to be entering the BATTLE\\lDOME’s DOUBLE BATTLE Tourney.\\pBut so far, I haven’t seen a TRAINER\\nthat has that winning quality.",
+  "es": ""
+ },
+ {
+  "id": "0x2A66EB",
+  "clase": "dialogo",
+  "en": "What I’m looking for is a TRAINER who’s\\ngoing to be entering the BATTLE\\lFACTORY’s Battle Swap Single Tourney.\\pBut so far, I haven’t seen a TRAINER\\nthat has that winning quality.",
+  "es": ""
+ },
+ {
+  "id": "0x2A679D",
+  "clase": "dialogo",
+  "en": "What I’m looking for is a TRAINER who’s\\ngoing to be entering the BATTLE\\lFACTORY’s Battle Swap Double Tourney.\\pBut so far, I haven’t seen a TRAINER\\nthat has that winning quality.",
+  "es": ""
+ },
+ {
+  "id": "0x2A684F",
+  "clase": "dialogo",
+  "en": "What I’m looking for is a TRAINER who’s\\ngoing to be challenging the BATTLE\\lPALACE’s SINGLE BATTLE HALLS.\\pBut so far, I haven’t seen a TRAINER\\nthat has that winning quality.",
+  "es": ""
+ },
+ {
+  "id": "0x2A68FC",
+  "clase": "dialogo",
+  "en": "What I’m looking for is a TRAINER who’s\\ngoing to be challenging the BATTLE\\lPALACE’s DOUBLE BATTLE HALLS.\\pBut so far, I haven’t seen a TRAINER\\nthat has that winning quality.",
+  "es": ""
+ },
+ {
+  "id": "0x2A69A9",
+  "clase": "dialogo",
+  "en": "What I’m looking for is a TRAINER who’s\\ngoing to be entering the BATTLE\\lARENA’s Set KO Tourney.\\pBut so far, I haven’t seen a TRAINER\\nthat has that winning quality.",
+  "es": ""
+ },
+ {
+  "id": "0x2A6A4D",
+  "clase": "dialogo",
+  "en": "What I’m looking for is a TRAINER who’s\\ngoing to be entering the BATTLE PIKE’s\\lBattle Choice.\\pBut so far, I haven’t seen a TRAINER\\nthat has that winning quality.",
+  "es": ""
+ },
+ {
+  "id": "0x2A6AEF",
+  "clase": "dialogo",
+  "en": "What I’m looking for is a TRAINER who’s\\ngoing to be entering the BATTLE\\lPYRAMID’s Battle Quest.\\pBut so far, I haven’t seen a TRAINER\\nthat has that winning quality.",
+  "es": ""
+ },
+ {
+  "id": "0x2A6B93",
+  "clase": "dialogo",
+  "en": "I’ll see to it that you benefit, too.\\nSo how about it?\\lHow about entering that event for me?",
+  "es": ""
+ },
+ {
+  "id": "0x2A6BF0",
+  "clase": "dialogo",
+  "en": "All right, that’s perfect.\\nSo, uh… How about spotting me some\\lof your Battle Points?\\pTrust me, I’ll show you my gratitude\\nafterward.",
+  "es": ""
+ },
+ {
+  "id": "0x2A6C75",
+  "clase": "dialogo",
+  "en": "Great, great!\\nSo, how much can you spot me?",
+  "es": ""
+ },
+ {
+  "id": "0x2A6CA1",
+  "clase": "dialogo",
+  "en": "Oh, no, no, no!\\nYou don’t have enough Battle Points!\\pI wish you wouldn’t monkey around and\\nwaste everyone’s time!",
+  "es": ""
+ },
+ {
+  "id": "0x2A6D13",
+  "clase": "dialogo",
+  "en": "Heheh! Thanks much!\\nSo, off you go!",
+  "es": ""
+ },
+ {
+  "id": "0x2A6D37",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE TOWER’s\\nSINGLE BATTLE ROOMS pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A6DC3",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE TOWER’s\\nDOUBLE BATTLE ROOMS pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A6E4F",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE TOWER’s\\nMULTI BATTLE ROOMS pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A6EDA",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE DOME’s\\nSINGLE BATTLE Tourney pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A6F67",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE DOME’s\\nDOUBLE BATTLE Tourney pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A6FF4",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE FACTORY’s\\nBattle Swap Single Tourney pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A7089",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE FACTORY’s\\nBattle Swap Double Tourney pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A711E",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE PALACE’s\\nSINGLE BATTLE HALLS pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A71AB",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE PALACE’s\\nDOUBLE BATTLE HALLS pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A7238",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE ARENA’s\\nSet KO Tourney pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A72BF",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE PIKE’s\\nBattle Choice pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A7344",
+  "clase": "dialogo",
+  "en": "Get to the BATTLE PYRAMID’s\\nBattle Quest pronto!\\pIt’s a must-win situation!\\nDon’t blow your chance!\\lBoth of our futures depend on you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A73CB",
+  "clase": "dialogo",
+  "en": "Oh, it’s you…\\nNice try…\\pI hate to break it to you, but I can’t\\nreturn your Battle Points…\\pI guess we’ll have to let it motivate\\nus to try harder next time!",
+  "es": ""
+ },
+ {
+  "id": "0x2A7467",
+  "clase": "dialogo",
+  "en": "Oh, yes!\\nHello there, champ!\\pI knew you could!\\nI knew you would!\\lWe’re both big winners!\\pI’ll return your Battle Points and,\\nof course, a little extra from me!",
+  "es": ""
+ },
+ {
+  "id": "0x2A7507",
+  "clase": "dialogo",
+  "en": "{PLAYER} obtained\\n{STR_VAR_1} Battle Points.",
+  "es": ""
+ },
+ {
+  "id": "0x2A7525",
+  "clase": "dialogo",
+  "en": "If you’re up for another challenge,\\nplease do think of me!",
+  "es": ""
+ },
+ {
+  "id": "0x2A7560",
+  "clase": "dialogo",
+  "en": "Not interested?! You shouldn’t be\\nso afraid to take a chance!",
+  "es": ""
+ },
+ {
+  "id": "0x2A759E",
+  "clase": "dialogo",
+  "en": "Oh…",
+  "es": ""
+ },
+ {
+  "id": "0x2A75A2",
+  "clase": "dialogo",
+  "en": "I backed the wrong TRAINER again!\\pMaybe I should be battling normally\\nlike everyone else…",
+  "es": ""
+ },
+ {
+  "id": "0x2A75FC",
+  "clase": "dialogo",
+  "en": "That TRAINER…\\pHe’s good, but he gets rattled too\\neasily to survive the BATTLE DOME…",
+  "es": ""
+ },
+ {
+  "id": "0x2A7650",
+  "clase": "dialogo",
+  "en": "Giggle!\\nI know a winner when I see one!",
+  "es": ""
+ },
+ {
+  "id": "0x2A7678",
+  "clase": "dialogo",
+  "en": "Those TRAINERS…\\nWhat are they doing?\\lThey should be taking challenges.",
+  "es": ""
+ },
+ {
+  "id": "0x2A771F",
+  "clase": "dialogo",
+  "en": "If I opened a restaurant here,\\nit’d make money for sure.",
+  "es": ""
+ },
+ {
+  "id": "0x2A7758",
+  "clase": "dialogo",
+  "en": "Whew…\\pI need to take a breather after\\nsome intense battles…\\pBut even now, I never take a break\\nfrom plotting strategy and combos.",
+  "es": ""
+ },
+ {
+  "id": "0x2A7C5C",
+  "clase": "dialogo",
+  "en": "On reflection, it was a terribly long\\njourney…\\pI left home alone on a quest to find\\nstrong TRAINERS.\\pNo one can imagine how much effort\\nor time it took to make this real.",
+  "es": ""
+ },
+ {
+  "id": "0x2A7D07",
+  "clase": "dialogo",
+  "en": "But that’s all in the past.\\nNo point dwelling on that!\\pAll I want for you is to enjoy battling\\nto your heart’s content here.\\p{PLAYER}{KUN}, I want you to have this\\nas a memento for all the time our\\lpaths crossed on our journeys.",
+  "es": ""
+ },
+ {
+  "id": "0x2A7DE3",
+  "clase": "dialogo",
+  "en": "{PLAYER} obtained\\n{STR_VAR_1} Battle Point(s).",
+  "es": ""
+ },
+ {
+  "id": "0x2A7E03",
+  "clase": "dialogo",
+  "en": "SCOTT: You can check your Battle\\nPoints on your FRONTIER PASS.\\pThe more success you have here at\\nthe BATTLE FRONTIER, the more Battle\\lPoints you will collect.\\pUse your Battle Points the way you\\nsee fit, like trading them for items.",
+  "es": ""
+ },
+ {
+  "id": "0x2A7EEB",
+  "clase": "dialogo",
+  "en": "I’m expecting great things from you!",
+  "es": ""
+ },
+ {
+  "id": "0x2A7F10",
+  "clase": "dialogo",
+  "en": "SCOTT: Every TRAINER is an individual.\\nThey all lead lives of their own.\\pBut when they’re in a battle,\\nit doesn’t matter who they are.\\pThey’re all the same!\\pI love the purity of battle,\\nwhere everyone is equal.\\pThat’s why I go everywhere seeking\\nTRAINERS who are serious about\\lbattling, and invite them here.",
+  "es": ""
+ },
+ {
+  "id": "0x2A8045",
+  "clase": "dialogo",
+  "en": "SCOTT: Have you met any of\\nthe FRONTIER BRAINS?\\pBetter yet, have you obtained any\\nsymbols from them?\\pI handpicked the FRONTIER BRAINS\\nas the toughest TRAINERS anywhere.\\pBut I’m sure that seeing how tough\\nyou are will startle even them!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8131",
+  "clase": "dialogo",
+  "en": "SCOTT: You don’t just train for battle,\\nright?\\pI think I remember you working on\\na POKéDEX as well.\\pWell, guess what?\\pYou may run into wild POKéMON in\\nthe BATTLE FRONTIER somewhere…\\lFufufu!",
+  "es": ""
+ },
+ {
+  "id": "0x2A81EF",
+  "clase": "dialogo",
+  "en": "SCOTT: Are you enjoying things in\\nthe BATTLE FRONTIER?\\p…Wait a second…\\nOh!\\pYour FRONTIER PASS!\\nYou’ve collected the full set\\lof silver symbols!\\pThat’s more than impressive!\\nYou are tough, just as I suspected!\\pNormally, I wouldn’t do something\\nlike this, but this is a special time!\\pI want you to have this.\\nI’m sure you can put it to proper use.",
+  "es": ""
+ },
+ {
+  "id": "0x2A8349",
+  "clase": "dialogo",
+  "en": "SCOTT: I hope you’re enjoying\\neverything in the BATTLE FRONTIER.\\p…Wait a second…\\nOh, my disbelieving eyes!\\pYour FRONTIER PASS!\\nYou’ve gathered up the full set\\lof gold symbols!\\pThat’s more than stupendous!\\nYou’re incredible, just as I suspected!\\p… … … … … …\\p{PLAYER}, you’ve got to accept this!\\pI think you will be able to\\nappreciate the value of my gift!",
+  "es": ""
+ },
+ {
+  "id": "0x2A84A6",
+  "clase": "dialogo",
+  "en": "I must say I have the gift of knowing\\na good TRAINER when I see one.\\pI’m so glad I had the foresight to\\nbring you here!",
+  "es": ""
+ },
+ {
+  "id": "0x2A851E",
+  "clase": "dialogo",
+  "en": "Your BERRY POCKET seems to\\nbe stuffed.",
+  "es": ""
+ },
+ {
+  "id": "0x2A8545",
+  "clase": "dialogo",
+  "en": "SCOTT: Oh, I heard about you!\\nHow you ruled the BATTLE TOWER!\\lYou beat over 50 TRAINERS in a row?\\pThat’s fantastic!\\nI want you to have this!",
+  "es": ""
+ },
+ {
+  "id": "0x2A85D2",
+  "clase": "dialogo",
+  "en": "SCOTT: Oh, my! I heard about you!\\nHow you overwhelmed the BATTLE TOWER!\\lYou beat over 100 TRAINERS in a row?\\pThat’s ridiculously spectacular!\\nYou’ve got to have this!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8679",
+  "clase": "dialogo",
+  "en": "I’ll be expecting to hear even greater\\nthings about you now!",
+  "es": ""
+ },
+ {
+  "id": "0x2A86B6",
+  "clase": "dialogo",
+  "en": "Oops, well, if you have too much\\nstuff, come back for this later.",
+  "es": ""
+ },
+ {
+  "id": "0x2A87B2",
+  "clase": "dialogo",
+  "en": "Boo!\\nCheapie!",
+  "es": ""
+ },
+ {
+  "id": "0x2A87C0",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to battle!\\nIt will battle even if it has a lot\\lof ouchies!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8818",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to be sneaky!\\nBut if it gets enough ouchies,\\lit will hit back!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8874",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to battle!\\nBut if it gets enough ouchies,\\lit will worry about itself!",
+  "es": ""
+ },
+ {
+  "id": "0x2A88D7",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to battle!\\nIt will battle even if it has a lot\\lof ouchies!",
+  "es": ""
+ },
+ {
+  "id": "0x2A892F",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it looks after itself!\\nBut if it gets enough ouchies,\\lit will hit back!",
+  "es": ""
+ },
+ {
+  "id": "0x2A898B",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to be sneaky!\\nBut if it gets enough ouchies,\\lit will worry about itself!",
+  "es": ""
+ },
+ {
+  "id": "0x2A89F1",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to battle!\\nIt will battle even if it has a lot\\lof ouchies!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8A49",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to be sneaky!\\nBut if it gets enough ouchies,\\lit will hit back!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8AA5",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to battle!\\nBut if it gets enough ouchies,\\lit will worry about itself!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8B08",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to be sneaky!\\nIt says it likes to be sneaky even\\lif it has a lot of ouchies!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8B72",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to battle!\\nBut if it gets enough ouchies,\\lit will turn sneaky!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8BCE",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to battle!\\nIt will battle even if it has a lot\\lof ouchies!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8C26",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to be sneaky!\\nIt says it likes to be sneaky even\\lif it has a lot of ouchies!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8C90",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to be sneaky!\\nBut if it gets enough ouchies,\\lit will worry about itself!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8CF6",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it looks after itself!\\nIt says it worries about itself whether\\lor not it has a lot of ouchies!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8D69",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it looks after itself!\\nBut if it gets enough ouchies,\\lit will turn sneaky!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8DC8",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it looks after itself!\\nIt says it worries about itself even\\lif it has a lot of ouchies!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8E34",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to be sneaky!\\nIt says it likes to be sneaky even\\lif it has a lot of ouchies!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8E9E",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it looks after itself!\\nIt says it worries about itself even\\lif it has a lot of ouchies!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8F0A",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it looks after itself!\\nBut if it gets enough ouchies,\\lit will hit back!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8F66",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it likes to battle!\\nBut if it gets enough ouchies,\\lit will turn sneaky!",
+  "es": ""
+ },
+ {
+  "id": "0x2A8FC2",
+  "clase": "dialogo",
+  "en": "Hmhm…\\pThis one says it looks after itself!\\nBut if it gets enough ouchies,\\lit will turn sneaky!",
+  "es": ""
+ },
+ {
+  "id": "0x2A9021",
+  "clase": "dialogo",
+  "en": "That’s silly! An EGG is asleep!\\nI can’t talk to it!",
+  "es": ""
+ },
+ {
+  "id": "0x2A9055",
+  "clase": "dialogo",
+  "en": "How charming!\\nThat little lady claims she can\\lunderstand POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x2A9097",
+  "clase": "dialogo",
+  "en": "I have this feeling that the little girl\\nis saying something profound.",
+  "es": ""
+ },
+ {
+  "id": "0x2A90DE",
+  "clase": "dialogo",
+  "en": "I know something!\\pThat little girl plays at the red house\\na lot!",
+  "es": ""
+ },
+ {
+  "id": "0x2A925B",
+  "clase": "dialogo",
+  "en": "Oh, it’s adorable!\\nThank you!\\lI promise I’ll be good to it!\\pOh! I hope you’ll be good to\\nmy {STR_VAR_2}, too!",
+  "es": ""
+ },
+ {
+  "id": "0x2A92C0",
+  "clase": "dialogo",
+  "en": "Oh, I’m sorry!\\nI don’t intend to trade for anything\\lbut a {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x2A92FE",
+  "clase": "dialogo",
+  "en": "Oh, you won’t?\\nWell, that’s fine, too.\\lPlease come visit us again.",
+  "es": ""
+ },
+ {
+  "id": "0x2A9341",
+  "clase": "dialogo",
+  "en": "Giggle!\\nA SKITTY is so much cuter than I had\\limagined. I’m delighted!",
+  "es": ""
+ },
+ {
+  "id": "0x2A9A30",
+  "clase": "dialogo",
+  "en": "Buhahaha!\\pAre you back to learn special and\\nyet cute POKéMON moves?",
+  "es": ""
+ },
+ {
+  "id": "0x2A9A74",
+  "clase": "dialogo",
+  "en": "Fine, fine, look here!\\nWhich move should I teach?",
+  "es": ""
+ },
+ {
+  "id": "0x2A9AA6",
+  "clase": "dialogo",
+  "en": "The move {STR_VAR_1}, is it?\\nThat will be {STR_VAR_2} Battle Points, okay?",
+  "es": ""
+ },
+ {
+  "id": "0x2A9ADF",
+  "clase": "dialogo",
+  "en": "Fine, fine, now pick the POKéMON\\nI should teach the move to.",
+  "es": ""
+ },
+ {
+  "id": "0x2A9B1C",
+  "clase": "dialogo",
+  "en": "What the…\\nYou haven’t got enough Battle Points!",
+  "es": ""
+ },
+ {
+  "id": "0x2A9B4C",
+  "clase": "dialogo",
+  "en": "Do you see how skilled I am now?\\nI’ll take your Battle Points, thanks!",
+  "es": ""
+ },
+ {
+  "id": "0x2A9B93",
+  "clase": "dialogo",
+  "en": "What’s that?\\nYou don’t want to…\\pIf you want to see how skilled I am,\\nyou come see me anytime!",
+  "es": ""
+ },
+ {
+  "id": "0x2A9BF1",
+  "clase": "dialogo",
+  "en": "Ihihihi!\\pI know it’s hard to see now, but I used\\nto be one fantastic TRAINER.\\pI had a reputation as the most\\ninvincible SWIMMER around, I tell you!\\p… … … … … …\\pWhat’s wrong?\\nYou don’t believe me.\\pI’m not like that buffoonish woman over\\nthere. I’m actually experienced!\\pI can prove it to you.\\nI can teach your POKéMON hard and\\lyet pretty moves.\\pBut my lessons don’t come free.\\nHow about paying for the moves I teach\\lwith a wee bit of Battle Points?",
+  "es": ""
+ },
+ {
+  "id": "0x2A9DB1",
+  "clase": "dialogo",
+  "en": "Ihihihi!\\pHave you come to learn hard and\\nyet pretty POKéMON moves?",
+  "es": ""
+ },
+ {
+  "id": "0x2A9DF4",
+  "clase": "dialogo",
+  "en": "Those ladies, the way they bad-mouth\\neach other, you probably think that\\lthey don’t get along.\\pBut if that were true, they wouldn’t\\nstay out here together, would they?",
+  "es": ""
+ },
+ {
+  "id": "0x2A9E9C",
+  "clase": "dialogo",
+  "en": "When I was just a wee YOUNGSTER,\\nthose ladies were strong and beautiful.\\pThey were idols among us TRAINERS.\\pEven now, age hasn’t dulled their\\nabilities.\\pIn fact, their POKéMON moves have\\ngrown even more polished.\\pBut… For some reason, I can’t help\\nbut feel this…\\pTime is so cruel…",
+  "es": ""
+ },
+ {
+  "id": "0x2A9FB5",
+  "clase": "tabla",
+  "en": "Recovers up to\\nhalf the user’s\\nmaximum HP.",
+  "es": ""
+ },
+ {
+  "id": "0x2A9FE0",
+  "clase": "tabla",
+  "en": "Inflicts damage\\nidentical to the\\nuser’s level.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA00F",
+  "clase": "tabla",
+  "en": "Recovers half the\\ndamage inflicted\\non a sleeping foe.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA045",
+  "clase": "tabla",
+  "en": "A strong punch\\nthrown with\\nincredible power.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA072",
+  "clase": "tabla",
+  "en": "An extremely\\npowerful kick with\\nintense force.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA0A1",
+  "clase": "tabla",
+  "en": "A full-body slam\\nthat may cause\\nparalysis.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA0CC",
+  "clase": "tabla",
+  "en": "Large boulders\\nare hurled. May\\ncause flinching.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA0FC",
+  "clase": "tabla",
+  "en": "Retaliates any\\nphysical hit with\\ndouble the power.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA12F",
+  "clase": "tabla",
+  "en": "A weak jolt of\\nelectricity that\\nparalyzes the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA162",
+  "clase": "tabla",
+  "en": "A fighting dance\\nthat sharply\\nraises ATTACK.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA18F",
+  "clase": "tabla",
+  "en": "Curls up to con-\\nceal weak spots\\nand raise DEFENSE.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA1C3",
+  "clase": "tabla",
+  "en": "A loud attack\\nthat can be used\\nonly while asleep.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA1F5",
+  "clase": "tabla",
+  "en": "Hurls mud in the\\nfoe’s face to re-\\nduce its accuracy.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA22B",
+  "clase": "tabla",
+  "en": "Sprays star-\\nshaped rays\\nthat never miss.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA255",
+  "clase": "tabla",
+  "en": "A chilling attack\\nthat lowers the\\nfoe’s SPEED.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA284",
+  "clase": "tabla",
+  "en": "Endures any at-\\ntack for 1 turn,\\nleaving 1HP.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA2B2",
+  "clase": "tabla",
+  "en": "Copies the foe’s\\neffect(s) and\\ngives to the user.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA2E4",
+  "clase": "tabla",
+  "en": "An icy punch\\nthat may\\nfreeze the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA30A",
+  "clase": "tabla",
+  "en": "An electrified\\npunch that may\\nparalyze the foe.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA33A",
+  "clase": "tabla",
+  "en": "A fiery punch\\nthat may burn\\nthe foe.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA737",
+  "clase": "dialogo",
+  "en": "The front lines of POKéMON battling!\\nWelcome to the BATTLE FRONTIER!",
+  "es": ""
+ },
+ {
+  "id": "0x2AA77C",
+  "clase": "dialogo",
+  "en": "For a first-time visitor, we issue\\nthe FRONTIER PASS.\\pIt’s for use at all the facilities\\nin the BATTLE FRONTIER.\\pHere you are!",
+  "es": ""
+ },
+ {
+  "id": "0x2AA7FB",
+  "clase": "dialogo",
+  "en": "{PLAYER} obtained\\nthe FRONTIER PASS.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA81A",
+  "clase": "dialogo",
+  "en": "{PLAYER} placed the TRAINER CARD\\nin the FRONTIER PASS.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA84B",
+  "clase": "dialogo",
+  "en": "We hope you enjoy all that the BATTLE\\nFRONTIER has to offer!",
+  "es": ""
+ },
+ {
+  "id": "0x2AA888",
+  "clase": "dialogo",
+  "en": "???: Well, if it isn’t {PLAYER}{KUN}!\\nYou came out here!",
+  "es": ""
+ },
+ {
+  "id": "0x2AA8B8",
+  "clase": "dialogo",
+  "en": "GUIDE: Oh! MR. SCOTT, sir!\\nGood day to you, sir!",
+  "es": ""
+ },
+ {
+  "id": "0x2AA8E9",
+  "clase": "dialogo",
+  "en": "SCOTT: It’s great to see you here,\\nit really is!\\pI hope you’ll take your time and\\nexplore everywhere.\\pNaturally, I hope you’ll also experience\\nthe pure essence of battling.\\pI also have my quarters here, so feel\\nfree to visit if you have time.",
+  "es": ""
+ },
+ {
+  "id": "0x2AA9DC",
+  "clase": "dialogo",
+  "en": "I’m your guide to the various facilities\\nhere in the BATTLE FRONTIER.",
+  "es": ""
+ },
+ {
+  "id": "0x2AAA22",
+  "clase": "dialogo",
+  "en": "Which would you like to learn about?",
+  "es": ""
+ },
+ {
+  "id": "0x2AAA47",
+  "clase": "dialogo",
+  "en": "It is the gigantic tower considered\\nto be the BATTLE FRONTIER’s symbol.\\pThere are four kinds of BATTLE ROOMS\\nin the tower for SINGLE, DOUBLE, MULTI,\\land LINK MULTI BATTLES.",
+  "es": ""
+ },
+ {
+  "id": "0x2AAAF4",
+  "clase": "dialogo",
+  "en": "The BATTLE DOME is the large building\\nshaped like a huge egg.\\pEvents named Battle Tourneys are held\\nin this facility.\\pThe Battle Tourneys are offered in\\ntwo courses--for SINGLE and DOUBLE\\lBATTLES.",
+  "es": ""
+ },
+ {
+  "id": "0x2AABB9",
+  "clase": "dialogo",
+  "en": "The BATTLE PALACE is the red building\\non the right of the BATTLE FRONTIER.\\pThere are two kinds of BATTLE HALLS\\nfor SINGLE and DOUBLE BATTLES.",
+  "es": ""
+ },
+ {
+  "id": "0x2AAC47",
+  "clase": "dialogo",
+  "en": "The BATTLE ARENA is the dojo-like\\nbuilding at the center-right of\\lthe BATTLE FRONTIER.\\pAn event called the Set KO Tourney\\ntakes place at the BATTLE ARENA.",
+  "es": ""
+ },
+ {
+  "id": "0x2AACE2",
+  "clase": "dialogo",
+  "en": "The BATTLE FACTORY is the large\\nbuilding that is the closest to us.\\pAn event called the Battle Swap\\nis conducted there.\\pThe Battle Swap event is offered in\\ntwo courses for SINGLE and DOUBLE\\lBATTLES.",
+  "es": ""
+ },
+ {
+  "id": "0x2AADA9",
+  "clase": "dialogo",
+  "en": "The BATTLE PIKE is the building shaped\\nlike a POKéMON at the center-left of\\lthe BATTLE FRONTIER.\\pAn event called the Battle Choice\\nis conducted there.",
+  "es": ""
+ },
+ {
+  "id": "0x2AAE40",
+  "clase": "dialogo",
+  "en": "The BATTLE PYRAMID is the enormous\\npyramid.\\pAn event called the Battle Quest\\nis conducted there.",
+  "es": ""
+ },
+ {
+  "id": "0x2AAEA1",
+  "clase": "dialogo",
+  "en": "The RANKING HALL is located near\\nthe BATTLE TOWER.\\pThere, you may see the most fantastic\\nrecords left by the TRAINERS that\\ltook on the many challenges of\\lthe BATTLE FRONTIER.",
+  "es": ""
+ },
+ {
+  "id": "0x2AAF50",
+  "clase": "dialogo",
+  "en": "The EXCHANGE SERVICE CORNER is near\\nthe BATTLE TOWER.\\pThe Battle Points you have earned in\\nthe BATTLE FRONTIER may be exchanged\\lfor fabulous prizes there.",
+  "es": ""
+ },
+ {
+  "id": "0x2AAFEB",
+  "clase": "dialogo",
+  "en": "I’m your guide to the basic rules that\\nare common to all the challenges\\loffered by the facilities in the BATTLE\\lFRONTIER.",
+  "es": ""
+ },
+ {
+  "id": "0x2AB065",
+  "clase": "dialogo",
+  "en": "What would you like to learn about?",
+  "es": ""
+ },
+ {
+  "id": "0x2AB089",
+  "clase": "dialogo",
+  "en": "All the challenges at the BATTLE\\nFRONTIER’s facilities come in\\ltwo courses--Level 50 and Open Level.",
+  "es": ""
+ },
+ {
+  "id": "0x2AB0EE",
+  "clase": "dialogo",
+  "en": "The Level 50 course is open to POKéMON\\nup to and including Level 50.\\pPlease keep in mind, however, that\\nno TRAINER you face will have any\\lPOKéMON below Level 50.\\pThis course is the entry level for\\nbattles at the BATTLE FRONTIER.\\pTo begin, we hope you will challenge\\nthis course.",
+  "es": ""
+ },
+ {
+  "id": "0x2AB205",
+  "clase": "dialogo",
+  "en": "The Open Level course places no limit\\non the levels of POKéMON entering\\lchallenges.\\pThe levels of your opponents will\\nbe adjusted to match the levels of\\lyour POKéMON.\\pHowever, no TRAINER you face will\\nhave any POKéMON below Level 60.",
+  "es": ""
+ },
+ {
+  "id": "0x2AB2EF",
+  "clase": "dialogo",
+  "en": "Virtually any kind of POKéMON may take\\non the challenges at all facilities.\\pEGGS and certain kinds of POKéMON,\\nhowever, are not permitted.\\pThe numbers of POKéMON required for\\nchallenges will depend on the facility.\\pAt all facilities, however, two or more\\nof the same kind of POKéMON are not\\lpermitted.",
+  "es": ""
+ },
+ {
+  "id": "0x2AB41D",
+  "clase": "dialogo",
+  "en": "When entering a challenge at a BATTLE\\nFRONTIER facility, POKéMON may not\\lbe holding the same kind of item.\\pPlease make sure that all POKéMON\\nentering a challenge are holding\\ldifferent items.",
+  "es": ""
+ },
+ {
+  "id": "0x2AB4DC",
+  "clase": "dialogo",
+  "en": "I’m your guide to the FRONTIER PASS.",
+  "es": ""
+ },
+ {
+  "id": "0x2AB501",
+  "clase": "dialogo",
+  "en": "Which would you like to learn about?",
+  "es": ""
+ },
+ {
+  "id": "0x2AB526",
+  "clase": "dialogo",
+  "en": "There are seven facilities at\\nthe BATTLE FRONTIER.\\pTRAINERS who gain recognition for\\ntheir abilities may be rewarded with\\lsymbols from each of the facilities.\\pTo earn a symbol, TRAINERS may need\\nto defeat other TRAINERS in a row,\\land may need to win events repeatedly.\\pIt’s certainly not easy to win symbols.\\nI wish you the best of luck!",
+  "es": ""
+ },
+ {
+  "id": "0x2AB678",
+  "clase": "dialogo",
+  "en": "It is possible to record one battle\\non your FRONTIER PASS.\\pYou may record a battle you had with\\na friend or friends.\\pOr you may record a battle conducted\\nat the BATTLE FRONTIER excluding\\lmatches at the BATTLE PIKE or\\lthe BATTLE PYRAMID.\\pYou may choose to record your match\\nat the end of a battle.",
+  "es": ""
+ },
+ {
+  "id": "0x2AB7A1",
+  "clase": "dialogo",
+  "en": "Battle Points are rewards given to\\nTRAINERS who battled outstandingly\\lat the BATTLE FRONTIER.\\pYou may trade in your Battle Points\\nfor prizes at the EXCHANGE SERVICE\\lCORNER.",
+  "es": ""
+ },
+ {
+  "id": "0x2AB921",
+  "clase": "dialogo",
+  "en": "Do you know about the FRONTIER\\nBRAINS?\\pThat’s what SCOTT calls the seven\\nspecial TRAINERS that run the seven\\lfacilities in the BATTLE FRONTIER.",
+  "es": ""
+ },
+ {
+  "id": "0x2AB9B1",
+  "clase": "dialogo",
+  "en": "At the BATTLE TOWER, an older girl\\ntold me that I have a lot of talent\\lfor battling!\\pI like POKéMON CONTESTS more!\\pBut I’m no good at CONTESTS!\\pI guess having talent and liking\\nsomething aren’t the same.",
+  "es": ""
+ },
+ {
+  "id": "0x2ABB70",
+  "clase": "dialogo",
+  "en": "Okay! Next stop, the BATTLE ARENA!\\nI’d better get the right POKéMON from\\lthe PC Storage System.",
+  "es": ""
+ },
+ {
+  "id": "0x2ABBD0",
+  "clase": "dialogo",
+  "en": "Giggle… I’m going to go through every\\nchallenge with just this baby!",
+  "es": ""
+ },
+ {
+  "id": "0x2ABC15",
+  "clase": "dialogo",
+  "en": "SKITTY: Mya myaaah!",
+  "es": ""
+ },
+ {
+  "id": "0x2ABD13",
+  "clase": "dialogo",
+  "en": "Dear, what do you think of this?\\nWouldn’t this make a nice gift?\\pIt’s…PRO…TE…IN?\\nIt sounds delicious, doesn’t it?",
+  "es": ""
+ },
+ {
+  "id": "0x2ABD85",
+  "clase": "dialogo",
+  "en": "A lot of the BATTLE FRONTIER’s\\nfacilities don’t allow the use of items\\lduring battles.\\pThat rule makes things tougher than\\nthey already are!",
+  "es": ""
+ },
+ {
+  "id": "0x2AC64A",
+  "clase": "dialogo",
+  "en": "Welcome!\\pThis is the TRAINER HILL where\\nyou may enjoy tag battles with many\\lTRAINERS!",
+  "es": ""
+ },
+ {
+  "id": "0x2AC6A0",
+  "clase": "dialogo",
+  "en": "Is this your first visit here?\\pBefore you enter, please save\\nyour game.",
+  "es": ""
+ },
+ {
+  "id": "0x2AC6E8",
+  "clase": "dialogo",
+  "en": "Let’s see…\\nThe TRAINERS here now are…\\pUp to floor no. {STR_VAR_1}.",
+  "es": ""
+ },
+ {
+  "id": "0x2AC722",
+  "clase": "dialogo",
+  "en": "Let’s see…\\nThe TRAINERS here now are…\\pThere appear to be TRAINERS gathered\\nin every room.",
+  "es": ""
+ },
+ {
+  "id": "0x2AC77C",
+  "clase": "dialogo",
+  "en": "Would you like to challenge the\\nwaiting TRAINERS?",
+  "es": ""
+ },
+ {
+  "id": "0x2AC7AE",
+  "clase": "dialogo",
+  "en": "I will time your progress.\\nBest of luck!\\pOn your marks…\\pGet set…\\pGo!",
+  "es": ""
+ },
+ {
+  "id": "0x2AC7F3",
+  "clase": "dialogo",
+  "en": "Please do visit us again!",
+  "es": ""
+ },
+ {
+  "id": "0x2AC80D",
+  "clase": "dialogo",
+  "en": "That was too bad.\\pI think you put in a tremendous\\neffort in your battling.\\pPlease come back and try again!",
+  "es": ""
+ },
+ {
+  "id": "0x2AC878",
+  "clase": "dialogo",
+  "en": "I hope you give it your best.",
+  "es": ""
+ },
+ {
+  "id": "0x2AC896",
+  "clase": "dialogo",
+  "en": "When the TRAINERS switch places,\\nthe movement can be hectic.\\pTo avoid the stampede, we moved\\nthe reception counter here.\\pI’m sorry for the inconvenience.",
+  "es": ""
+ },
+ {
+  "id": "0x2AC930",
+  "clase": "dialogo",
+  "en": "Thank you for playing!",
+  "es": ""
+ },
+ {
+  "id": "0x2AC947",
+  "clase": "dialogo",
+  "en": "Here at the TRAINER HILL, we conduct\\nan event called the Time Attack.\\pIt is a race that measures how long\\nyou take to reach our owner on\\lthe rooftop from this counter.\\pThe fastest times are posted on\\nthe Time Board--try competing with\\lyour friends.\\pIn TRAINER battles along the way,\\nneither Exp. Points nor money will\\lbe awarded.",
+  "es": ""
+ },
+ {
+  "id": "0x2ACB0A",
+  "clase": "dialogo",
+  "en": "Hm! Hm!\\pYou finally came!\\nYes, you have arrived!\\pWait! Don’t say it!\\nI know why you came all the way\\lhere by yourself!\\pYou wanted to see me, the owner\\nof the TRAINER HILL, because…\\pYou want to form a tag team with me!\\nWa-hoo!\\p…Uh?\\nThat’s not it?\\pAnyway, I watched you on your way up.\\nMarvelous battling! Bravo, indeed!",
+  "es": ""
+ },
+ {
+  "id": "0x2ACC49",
+  "clase": "dialogo",
+  "en": "For a marvelous someone like you,\\nI have the most marvelous gift!",
+  "es": ""
+ },
+ {
+  "id": "0x2ACC8B",
+  "clase": "dialogo",
+  "en": "Oh, no, full up with things!\\nYou’ll be back later for this!",
+  "es": ""
+ },
+ {
+  "id": "0x2ACCC7",
+  "clase": "dialogo",
+  "en": "Oh, hold on here! Did you possibly get\\nhere marvelously quickly?\\pHow splendid! You needn’t have\\nhurried so to see me!\\pThat is so delightful. I’ll have the Time\\nBoard at the reception updated!",
+  "es": ""
+ },
+ {
+  "id": "0x2ACD87",
+  "clase": "dialogo",
+  "en": "But, oh…\\nYou weren’t very quick getting here.",
+  "es": ""
+ },
+ {
+  "id": "0x2ACDB5",
+  "clase": "dialogo",
+  "en": "Perhaps it would please me more if you\\narrived zippier next time.\\pThen, I should be pleased to form\\na tag team with you!\\pUntil we meet again, amigo!",
+  "es": ""
+ },
+ {
+  "id": "0x2ACECB",
+  "clase": "dialogo",
+  "en": "{STR_VAR_1} min. {STR_VAR_2}.{STR_VAR_3} sec.",
+  "es": ""
+ },
+ {
+  "id": "0x2ACEDE",
+  "clase": "dialogo",
+  "en": "Who knows what sort of TRAINERS\\nand POKéMON combos are ahead?\\pAll I know is that I’ll knock aside\\nanyone that stands in my way!",
+  "es": ""
+ },
+ {
+  "id": "0x2ACF5E",
+  "clase": "dialogo",
+  "en": "I heard tough TRAINERS come to this\\nTRAINER HILL from all over.\\pI can’t wait to test the waters!\\pI’ll knock aside anyone that stands\\nin my way!",
+  "es": ""
+ },
+ {
+  "id": "0x2ACFEE",
+  "clase": "dialogo",
+  "en": "Do you see the Time Board over there?\\pMy friends and I are trying to see who\\ncan reach the top in the least time.",
+  "es": ""
+ },
+ {
+  "id": "0x2AD060",
+  "clase": "dialogo",
+  "en": "Do you know when they’re opening\\nthis place up?\\pI’m waiting here to be the first\\nchallenger ever!",
+  "es": ""
+ },
+ {
+  "id": "0x2AD0C2",
+  "clase": "dialogo",
+  "en": "Would you like to return to\\nthe reception counter?",
+  "es": ""
+ },
+ {
+  "id": "0x2AD7B9",
+  "clase": "dialogo",
+  "en": "Show me some hot matches!\\pI run this SEASHORE HOUSE just for\\nthat reason alone!",
+  "es": ""
+ },
+ {
+  "id": "0x2AD809",
+  "clase": "dialogo",
+  "en": "You’re scorching hot!\\nThose battles blazed!\\lI’m more than just satisfied!\\pAs thanks for showing me your hot\\nstreak, I want you to take these.\\pIt’s half a dozen bottles of SODA POP!",
+  "es": ""
+ },
+ {
+  "id": "0x2AD8BE",
+  "clase": "dialogo",
+  "en": "Oh, but hey, your BAG’s jammed full.\\nI’ll hang on to these for you.",
+  "es": ""
+ },
+ {
+  "id": "0x2AD902",
+  "clase": "dialogo",
+  "en": "Want to buy some SODA POP?\\nPOKéMON love it!\\pJust ¥300 a bottle!\\nBuy some!",
+  "es": ""
+ },
+ {
+  "id": "0x2AD94C",
+  "clase": "dialogo",
+  "en": "Here you go!",
+  "es": ""
+ },
+ {
+  "id": "0x2AD959",
+  "clase": "dialogo",
+  "en": "You don’t have the money.",
+  "es": ""
+ },
+ {
+  "id": "0x2AD973",
+  "clase": "dialogo",
+  "en": "No?\\nThat’s too bad.",
+  "es": ""
+ },
+ {
+  "id": "0x2AD987",
+  "clase": "dialogo",
+  "en": "If you’re looking for a battle in the\\nSEASHORE HOUSE, you’ll find no\\lhotter TRAINER than me, matey!",
+  "es": ""
+ },
+ {
+  "id": "0x2AD9EB",
+  "clase": "dialogo",
+  "en": "That was a hot battle!\\nI can accept that loss, matey!",
+  "es": ""
+ },
+ {
+  "id": "0x2ADA21",
+  "clase": "dialogo",
+  "en": "Whenever I’m in SLATEPORT, I enjoy\\nhot battles and ice-cold SODA POP!",
+  "es": ""
+ },
+ {
+  "id": "0x2ADA67",
+  "clase": "dialogo",
+  "en": "Boring battles aren’t worth the effort.\\pFiery hot battles are what toughen up\\nTRAINERS and POKéMON!",
+  "es": ""
+ },
+ {
+  "id": "0x2ADACB",
+  "clase": "dialogo",
+  "en": "That’s hot!",
+  "es": ""
+ },
+ {
+  "id": "0x2ADAD7",
+  "clase": "dialogo",
+  "en": "Whew, I’m all thirsty.\\nMaybe I’ll have a SODA POP.",
+  "es": ""
+ },
+ {
+  "id": "0x2ADB0A",
+  "clase": "dialogo",
+  "en": "I’m going to show you how great\\nmy POKéMON are, but don’t cry!",
+  "es": ""
+ },
+ {
+  "id": "0x2ADB49",
+  "clase": "dialogo",
+  "en": "…I lost, but I won’t cry…",
+  "es": ""
+ },
+ {
+  "id": "0x2ADB63",
+  "clase": "dialogo",
+  "en": "If one of my POKéMON knew the move\\nfor carrying me across water on its\\lback, I could get rid of this inner tube.",
+  "es": ""
+ },
+ {
+  "id": "0x2AE60E",
+  "clase": "dialogo",
+  "en": "Hah? Grrr…\\pHow did you know I concealed myself\\nbeneath this desk? You’re sharp!",
+  "es": ""
+ },
+ {
+  "id": "0x2AE65E",
+  "clase": "dialogo",
+  "en": "Hah? Grrr…\\pHow did you know I concealed myself\\nbehind this tree? You’re sharp!",
+  "es": ""
+ },
+ {
+  "id": "0x2AE6AD",
+  "clase": "dialogo",
+  "en": "Hah? Grrr…\\pHow did you know I concealed myself\\nin this dresser? You’re sharp!",
+  "es": ""
+ },
+ {
+  "id": "0x2AE6FB",
+  "clase": "dialogo",
+  "en": "Hah? Grrr…\\pHow did you know I concealed myself\\nbeyond this window? You’re sharp!",
+  "es": ""
+ },
+ {
+  "id": "0x2AE74C",
+  "clase": "dialogo",
+  "en": "Hah? Grrr…\\pHow did you know I concealed myself\\nin this planter? You’re sharp!",
+  "es": ""
+ },
+ {
+  "id": "0x2AE79A",
+  "clase": "dialogo",
+  "en": "Hah? Grrr…\\pHow did you know I concealed myself\\nin this cupboard? You’re sharp!",
+  "es": ""
+ },
+ {
+  "id": "0x2AE7E9",
+  "clase": "dialogo",
+  "en": "Hah? Grrr…\\pHow did you know I concealed myself\\nbehind this window? You’re sharp!",
+  "es": ""
+ },
+ {
+  "id": "0x2AE83A",
+  "clase": "dialogo",
+  "en": "Hah? Grrr…\\pHow did you know I concealed myself\\nbeneath this cushion? You’re sharp!",
+  "es": ""
+ },
+ {
+  "id": "0x2AE88D",
+  "clase": "dialogo",
+  "en": "Behold!\\pFor I am the greatest living mystery\\nof a man in all of HOENN!\\lThey call me…\\pThe TRICK MASTER!\\nWahahaha! Glad to meet you!",
+  "es": ""
+ },
+ {
+  "id": "0x2AE910",
+  "clase": "dialogo",
+  "en": "You, you’ve come to challenge\\nmy TRICK HOUSE, haven’t you?\\pThat’s why you’re here, isn’t it?\\nYes, it is!\\pConsider your challenge accepted!\\pEnter through the scroll there,\\nand let your challenge commence!\\pI shall be waiting in the back!",
+  "es": ""
+ },
+ {
+  "id": "0x2AE9FC",
+  "clase": "dialogo",
+  "en": "It’s a scroll.",
+  "es": ""
+ },
+ {
+  "id": "0x2AEA0B",
+  "clase": "dialogo",
+  "en": "There is a big hole behind the scroll!\\pWant to go in?",
+  "es": ""
+ },
+ {
+  "id": "0x2AEA41",
+  "clase": "dialogo",
+  "en": "There is a note affixed to the scroll…\\p“I am leaving on a journey.\\nDon’t look for me. TRICK MASTER”",
+  "es": ""
+ },
+ {
+  "id": "0x2AEAA5",
+  "clase": "dialogo",
+  "en": "For the next time, I’ll use this trick,\\nand that scheme, and those ruses…\\pMufufufu… If I may say so, it’s\\nbrilliantly difficult, even for me!",
+  "es": ""
+ },
+ {
+  "id": "0x2AEB33",
+  "clase": "dialogo",
+  "en": "Hah? What?!\\nOh, it’s you!\\pI’m in the midst of devising new tricky\\nchallenges!\\pIt’s not too much to ask for a bit more\\ntime for me to think, is it now?\\lYou wouldn’t begrudge me that?\\lCome back in a little while!",
+  "es": ""
+ },
+ {
+  "id": "0x2AEC06",
+  "clase": "dialogo",
+  "en": "Ah, it’s you! You’re here to accept the\\nreward from before, isn’t that right?\\lYes, right I am!\\pHere!\\nI’ll give it to you now!",
+  "es": ""
+ },
+ {
+  "id": "0x2AEC84",
+  "clase": "dialogo",
+  "en": "Hah?\\nDid you not come to claim your reward?",
+  "es": ""
+ },
+ {
+  "id": "0x2AECB0",
+  "clase": "dialogo",
+  "en": "MECHADOLL 5 I AM!\\nIF REWARD IS NOT TAKEN BY YOU,\\lTHEN TRICK MASTER YOU CANNOT FOLLOW.\\pRED TENT OR BLUE TENT,\\nWHICH DO YOU PREFER?",
+  "es": ""
+ },
+ {
+  "id": "0x2AED32",
+  "clase": "dialogo",
+  "en": "THEN FAREWELL.",
+  "es": ""
+ },
+ {
+  "id": "0x2AED41",
+  "clase": "dialogo",
+  "en": "YOUR PC STATUS: FULL AGAIN.\\nMEAN, YOU ARE.",
+  "es": ""
+ },
+ {
+  "id": "0x2AED6C",
+  "clase": "dialogo",
+  "en": "{PLAYER} found a scroll.",
+  "es": ""
+ },
+ {
+  "id": "0x2AED7F",
+  "clase": "dialogo",
+  "en": "{PLAYER} memorized the secret code\\nwritten on the scroll.",
+  "es": ""
+ },
+ {
+  "id": "0x2AEDB3",
+  "clase": "dialogo",
+  "en": "A secret code is written on it.",
+  "es": ""
+ },
+ {
+  "id": "0x2AEDD3",
+  "clase": "dialogo",
+  "en": "The door is locked.\\p…On closer inspection, this is written\\non it: “Write the secret code here.”",
+  "es": ""
+ },
+ {
+  "id": "0x2AF211",
+  "clase": "dialogo",
+  "en": "Aak!\\nYou’ve made it to me?\\lHmmm… You’re sharp!",
+  "es": ""
+ },
+ {
+  "id": "0x2AF240",
+  "clase": "dialogo",
+  "en": "It took me all night to plant all those\\ntrees…\\pYou’re almost my equal in greatness by\\none, two, three, four, five, six places!",
+  "es": ""
+ },
+ {
+  "id": "0x2AF2BF",
+  "clase": "dialogo",
+  "en": "It took me all night to make the maze…\\pYou’re almost my equal in greatness by\\none, two, three, four, five places!",
+  "es": ""
+ },
+ {
+  "id": "0x2AF331",
+  "clase": "dialogo",
+  "en": "It took me all night to prepare\\nthe wall panels…\\pYou’re almost my equal in greatness by\\none, two, three, four places!",
+  "es": ""
+ },
+ {
+  "id": "0x2AF3A7",
+  "clase": "dialogo",
+  "en": "It took me all night to shove in those\\nboulders…\\pYou’re almost my equal in greatness by\\none, two, three places!",
+  "es": ""
+ },
+ {
+  "id": "0x2AF417",
+  "clase": "dialogo",
+  "en": "It took me all night to make MECHADOLLS\\nand another to think up the quiz…\\pYou’re almost my equal in greatness by\\none, two places!",
+  "es": ""
+ },
+ {
+  "id": "0x2AF499",
+  "clase": "dialogo",
+  "en": "It took me all night to install\\nthe doors…\\pYou’re almost my equal in greatness!",
+  "es": ""
+ },
+ {
+  "id": "0x2AF4E9",
+  "clase": "dialogo",
+  "en": "It took me all night setting up arrows…\\pYou’re my equal in greatness!",
+  "es": ""
+ },
+ {
+  "id": "0x2AF52F",
+  "clase": "dialogo",
+  "en": "It took me all night polishing floors…\\pYou’re above me in greatness!\\nPossibly…",
+  "es": ""
+ },
+ {
+  "id": "0x2AF57E",
+  "clase": "dialogo",
+  "en": "Wh-what should I do?\\nMy fountain of ideas for tricks has\\lrun dry…\\pPerhaps it is time I toured the country\\non a quest to devise new tricks…",
+  "es": ""
+ },
+ {
+  "id": "0x2AF609",
+  "clase": "dialogo",
+  "en": "I hate to admit defeat, but you have\\nbested me!\\pStill, you must have been reeled in by\\nmy charisma for you to visit me again\\land again. Yes, you must have!\\pBut that has nothing to do with my\\nlosing!\\pIn recognition of the friendship\\nbetween you, the driven, and the genius\\lthat is myself, I demand that you take\\lthis keepsake!\\pActually there are two--\\na RED TENT and a BLUE TENT.\\lWhich do you prefer?",
+  "es": ""
+ },
+ {
+  "id": "0x2AF799",
+  "clase": "dialogo",
+  "en": "What? No room in your PC?\\nWhat am I to make of that?\\pI wish I could say that, but I am much\\ntoo kind and caring, so come back later!",
+  "es": ""
+ },
+ {
+  "id": "0x2AF81E",
+  "clase": "dialogo",
+  "en": "… … … … … …\\pI am leaving on a journey of discovery.\\nA quest in search of new tricks.\\pI wish that you will one day visit and\\nentertain me again.\\pAnd now, farewell!",
+  "es": ""
+ },
+ {
+  "id": "0x2AF8C1",
+  "clase": "dialogo",
+  "en": "Fine!\\nYou have earned this reward!",
+  "es": ""
+ },
+ {
+  "id": "0x2AF8E4",
+  "clase": "dialogo",
+  "en": "What? Have you no room for this?\\nWhat manner of items do you carry?\\pBut fine, since you’ve reached me,\\nyour reward will be with me till later.",
+  "es": ""
+ },
+ {
+  "id": "0x2AF973",
+  "clase": "dialogo",
+  "en": "Scrub that smug smirk from your face!\\nIt’s much too early to think you’ve won!\\pI’ll make new tricks to stump you, I will.\\nYou may mock me only when you’re done.\\pCome back for the next exciting\\ninstallment!",
+  "es": ""
+ },
+ {
+  "id": "0x2AFA41",
+  "clase": "dialogo",
+  "en": "Now, now! You’re ignoring me now?\\nNow that, I consider heartbreaking!",
+  "es": ""
+ },
+ {
+  "id": "0x2AFB7F",
+  "clase": "dialogo",
+  "en": "I’ll hack and slash my way to victory\\nwith the CUT we just learned!",
+  "es": ""
+ },
+ {
+  "id": "0x2AFBC3",
+  "clase": "dialogo",
+  "en": "Why are you so serious?",
+  "es": ""
+ },
+ {
+  "id": "0x2AFBDB",
+  "clase": "dialogo",
+  "en": "I never get tired of hacking\\nand slashing!",
+  "es": ""
+ },
+ {
+  "id": "0x2AFC06",
+  "clase": "dialogo",
+  "en": "I wandered into this weird house\\nby accident…",
+  "es": ""
+ },
+ {
+  "id": "0x2AFC34",
+  "clase": "dialogo",
+  "en": "And now I’ve lost…",
+  "es": ""
+ },
+ {
+  "id": "0x2AFC47",
+  "clase": "dialogo",
+  "en": "I lost my way, I lost a battle, and I’m\\nnow even more lost… I can’t get out…",
+  "es": ""
+ },
+ {
+  "id": "0x2AFC94",
+  "clase": "dialogo",
+  "en": "Just who is the TRICK MASTER?",
+  "es": ""
+ },
+ {
+  "id": "0x2AFCB2",
+  "clase": "dialogo",
+  "en": "I lost while I was lost in thought!",
+  "es": ""
+ },
+ {
+  "id": "0x2AFCD6",
+  "clase": "dialogo",
+  "en": "You’re strong!\\nJust who are you?",
+  "es": ""
+ },
+ {
+  "id": "0x2AFEA9",
+  "clase": "dialogo",
+  "en": "Which switch closes which hole?",
+  "es": ""
+ },
+ {
+  "id": "0x2AFEC9",
+  "clase": "dialogo",
+  "en": "After that battle, I’m even more\\nconfused!",
+  "es": ""
+ },
+ {
+  "id": "0x2AFEF4",
+  "clase": "dialogo",
+  "en": "Can I get you to push all the buttons\\nfor me?",
+  "es": ""
+ },
+ {
+  "id": "0x2AFF22",
+  "clase": "dialogo",
+  "en": "Oh! You’re on your second TRICK HOUSE\\nchallenge!",
+  "es": ""
+ },
+ {
+  "id": "0x2AFF53",
+  "clase": "dialogo",
+  "en": "You’re good at battling too?",
+  "es": ""
+ },
+ {
+  "id": "0x2AFF70",
+  "clase": "dialogo",
+  "en": "The TRICK MASTER rigged all the tricks\\nin this house all by himself.",
+  "es": ""
+ },
+ {
+  "id": "0x2AFFB5",
+  "clase": "dialogo",
+  "en": "I want to make my own GYM one day.\\nSo, I’m studying how to set traps.",
+  "es": ""
+ },
+ {
+  "id": "0x2AFFFB",
+  "clase": "dialogo",
+  "en": "I didn’t study battling enough!",
+  "es": ""
+ },
+ {
+  "id": "0x2B001B",
+  "clase": "dialogo",
+  "en": "You’re strong, aren’t you?\\nMaybe even enough to be a GYM LEADER!",
+  "es": ""
+ },
+ {
+  "id": "0x2B07FA",
+  "clase": "dialogo",
+  "en": "I keep coming back to this same place!",
+  "es": ""
+ },
+ {
+  "id": "0x2B0821",
+  "clase": "dialogo",
+  "en": "I’m already having trouble, and then\\nyou have to beat me? It’s not fair!",
+  "es": ""
+ },
+ {
+  "id": "0x2B086A",
+  "clase": "dialogo",
+  "en": "It’s full of doors here!\\nIt’s too small and dark in here! Help!",
+  "es": ""
+ },
+ {
+  "id": "0x2B08AA",
+  "clase": "dialogo",
+  "en": "I don’t know what’s going on here.\\nI’m starting to feel sad…",
+  "es": ""
+ },
+ {
+  "id": "0x2B08E7",
+  "clase": "dialogo",
+  "en": "You… You’re awful!",
+  "es": ""
+ },
+ {
+  "id": "0x2B08FA",
+  "clase": "dialogo",
+  "en": "I know I’m weak!\\nAnd, I have no sense of direction!",
+  "es": ""
+ },
+ {
+  "id": "0x2B092E",
+  "clase": "dialogo",
+  "en": "I don’t get it. What would anyone want\\nwith a house this bizarre?",
+  "es": ""
+ },
+ {
+  "id": "0x2B0970",
+  "clase": "dialogo",
+  "en": "I don’t get it.\\nHow did I lose?",
+  "es": ""
+ },
+ {
+  "id": "0x2B0990",
+  "clase": "dialogo",
+  "en": "I don’t get it.\\nHow many traps are in this house?\\pYou may be the one to solve that.",
+  "es": ""
+ },
+ {
+  "id": "0x2B0AB1",
+  "clase": "dialogo",
+  "en": "It’s too much bother to think this out.\\nI only wanted to battle!",
+  "es": ""
+ },
+ {
+  "id": "0x2B0AF2",
+  "clase": "dialogo",
+  "en": "Even though I lost, I still like battling\\nthe best!",
+  "es": ""
+ },
+ {
+  "id": "0x2B0B26",
+  "clase": "dialogo",
+  "en": "Wouldn’t you agree? You would go\\nanywhere if TRAINERS were there.",
+  "es": ""
+ },
+ {
+  "id": "0x2B0B68",
+  "clase": "dialogo",
+  "en": "Heh! Boulders like this, I can brush\\naside with one finger!",
+  "es": ""
+ },
+ {
+  "id": "0x2B0BA4",
+  "clase": "dialogo",
+  "en": "I can push boulders, but I can’t solve\\nthe puzzle…",
+  "es": ""
+ },
+ {
+  "id": "0x2B0BD7",
+  "clase": "dialogo",
+  "en": "It’s not good enough to be brawny…\\nYou have to use your head. Be brainy!",
+  "es": ""
+ },
+ {
+  "id": "0x2B0C20",
+  "clase": "dialogo",
+  "en": "The TRICK HOUSE is getting trickier,\\nisn’t it?",
+  "es": ""
+ },
+ {
+  "id": "0x2B0C4F",
+  "clase": "dialogo",
+  "en": "Aaak!",
+  "es": ""
+ },
+ {
+  "id": "0x2B0C55",
+  "clase": "dialogo",
+  "en": "Has anyone made it to the end?",
+  "es": ""
+ },
+ {
+  "id": "0x2B17E4",
+  "clase": "dialogo",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER is a genius.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": ""
+ },
+ {
+  "id": "0x2B1852",
+  "clase": "dialogo",
+  "en": "CLICKETY-CLACK…\\nMECHADOLL 1 AM I!\\pIF YOU ANSWER QUIZZES CORRECTLY,\\nTHEN YOU WILL GO TO MECHADOLL 5.\\lTHEN YOU CAN OBTAIN THE SECRET CODE.",
+  "es": ""
+ },
+ {
+  "id": "0x2B18DB",
+  "clase": "dialogo",
+  "en": "MECHADOLL 1 QUIZ.\\pOne of these POKéMON is not found\\non ROUTE 110. Which one is it?",
+  "es": ""
+ },
+ {
+  "id": "0x2B192E",
+  "clase": "dialogo",
+  "en": "MECHADOLL 1 QUIZ.\\pOne of these POKéMON is not of the\\nWATER type. Which one is it?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1980",
+  "clase": "dialogo",
+  "en": "MECHADOLL 1 QUIZ.\\pOne of these POKéMON does not use\\nLEECH LIFE. Which one is it?",
+  "es": ""
+ },
+ {
+  "id": "0x2B19D1",
+  "clase": "dialogo",
+  "en": "CONGRATULATIONS. CORRECT YOU ARE.\\nGO THROUGH. PLEASE.",
+  "es": ""
+ },
+ {
+  "id": "0x2B1A07",
+  "clase": "dialogo",
+  "en": "BZZZT. DISAPPOINTMENT.\\nERROR.",
+  "es": ""
+ },
+ {
+  "id": "0x2B1A25",
+  "clase": "dialogo",
+  "en": "WAHAHAHAHA! WAHAHAHAHA!\\nCLICKETY-CLACK!",
+  "es": ""
+ },
+ {
+  "id": "0x2B1A4D",
+  "clase": "dialogo",
+  "en": "YOUR NEXT CHALLENGE WE WAIT FOR.",
+  "es": ""
+ },
+ {
+  "id": "0x2B1A6E",
+  "clase": "dialogo",
+  "en": "CLICKETY-CLACK…\\nMECHADOLL 2 AM I!\\pMECHADOLL 1’S QUIZ DIFFICULTY LEVEL\\nIS SET TOO LOW.",
+  "es": ""
+ },
+ {
+  "id": "0x2B1AC4",
+  "clase": "dialogo",
+  "en": "MECHADOLL 2 QUIZ.\\pWhich of these POKéMON did WALLY\\nborrow from your father?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1B10",
+  "clase": "dialogo",
+  "en": "MECHADOLL 2 QUIZ.\\pWhich of these POKéMON was chasing\\nPROF. BIRCH?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1B52",
+  "clase": "dialogo",
+  "en": "MECHADOLL 2 QUIZ.\\pWhich of these POKéMON did TEAM AQUA\\nuse in PETALBURG FOREST?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1BA2",
+  "clase": "dialogo",
+  "en": "CLICKETY-CLACK…\\nMECHADOLL 3 AM I!\\pMATTERS OF MONEY ARE MY SOLE FOCUS.",
+  "es": ""
+ },
+ {
+  "id": "0x2B1BE8",
+  "clase": "dialogo",
+  "en": "MECHADOLL 3 QUIZ.\\pWhich costs more?\\nThree HARBOR MAILS or one BURN HEAL?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1C31",
+  "clase": "dialogo",
+  "en": "MECHADOLL 3 QUIZ.\\pSell one GREAT BALL and buy\\none POTION. How much money remains?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1C83",
+  "clase": "dialogo",
+  "en": "MECHADOLL 3 QUIZ.\\pDo one REPEL and SODA POP cost\\nmore than one SUPER POTION?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1CD0",
+  "clase": "dialogo",
+  "en": "CLICKETY-CLACK…\\nMECHADOLL 4 THAT IS ME!\\pMY QUIZ IS AN OBJECT OF BEAUTY.",
+  "es": ""
+ },
+ {
+  "id": "0x2B1D18",
+  "clase": "dialogo",
+  "en": "MECHADOLL 4 QUIZ.\\pIn SEASHORE HOUSE, were there more men\\nor women?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1D5B",
+  "clase": "dialogo",
+  "en": "MECHADOLL 4 QUIZ.\\pIn LAVARIDGE TOWN, were there more\\nelderly men or elderly women?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1DAE",
+  "clase": "dialogo",
+  "en": "MECHADOLL 4 QUIZ.\\pIn the TRAINER’S SCHOOL, how many\\ngirl students were there?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1DFC",
+  "clase": "dialogo",
+  "en": "CLICKETY-CLACK…\\nMECHADOLL 5 AM I!\\pTHE MASTER’S BEST AND PROUDEST\\nACHIEVEMENT AM I.",
+  "es": ""
+ },
+ {
+  "id": "0x2B1E4F",
+  "clase": "dialogo",
+  "en": "MECHADOLL 5 QUIZ.\\pIn SLATEPORT’s POKéMON FAN CLUB,\\nhow many POKéMON were there?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1E9F",
+  "clase": "dialogo",
+  "en": "MECHADOLL 5 QUIZ.\\pIn FORTREE CITY, how many\\ntree houses were there?",
+  "es": ""
+ },
+ {
+  "id": "0x2B1EE3",
+  "clase": "dialogo",
+  "en": "MECHADOLL 5 QUIZ.\\pOn the CYCLING ROAD, how many\\nTRIATHLETES were there?",
+  "es": ""
+ },
+ {
+  "id": "0x2B2017",
+  "clase": "dialogo",
+  "en": "When I heard there was a strange\\nhouse, I had to check it out.",
+  "es": ""
+ },
+ {
+  "id": "0x2B2056",
+  "clase": "dialogo",
+  "en": "I’ve discovered a tough TRAINER!",
+  "es": ""
+ },
+ {
+  "id": "0x2B2077",
+  "clase": "dialogo",
+  "en": "I’m sure having a good time checking\\nthis place out.\\pIt’s a challenge I’ve found worth\\nrepeating!",
+  "es": ""
+ }
+]

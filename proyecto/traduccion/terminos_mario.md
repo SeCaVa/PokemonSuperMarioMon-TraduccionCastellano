@@ -1,0 +1,56 @@
+# Términos de Mario (oficiales de España, Super Mario Wiki). Usar SIEMPRE estas formas.
+
+| inglés | castellano | género |
+|---|---|---|
+| PURPLE COINS | MONEDAS MORADAS | fem. pl. |
+| PURPLE COIN | MONEDA MORADA | fem. |
+| POWER STARS | ESTRELLAS DE PODER | fem. pl. |
+| POWER STAR | ESTRELLA DE PODER | fem. |
+| SILVER STARS | ESTRELLAS DE PLATA | fem. pl. |
+| SILVER STAR | ESTRELLA DE PLATA | fem. |
+| LAUNCH STAR | ANILLO ESTELAR | masc. |
+| MUSHROOM KINGDOM | REINO CHAMPIÑÓN | masc. |
+| MUSHROOM HILL | COLINA DEL CHAMPIÑÓN | fem. |
+| METRO KINGDOM | REINO URBANO | masc. |
+| JUNGLE KINGDOM | REINO DE LA JUNGLA | masc. |
+| SAND KINGDOM | REINO DE LAS ARENAS | masc. |
+| DIAMOND CITY | CIUDAD DIAMANTE | fem. |
+| NEW DONK CITY | NUEVA DONK | fem. |
+| TOAD TOWN | VILLA TOAD | fem. |
+| TOSTARENAN | SOLTITLECO | — |
+| TOSTARENA | SOLTITLÁN | — |
+| SARASALAND | SASARALAND | — |
+| CLUB SUGAR | CLUB AZÚCAR | masc. |
+| GLITZ PIT | ARENA DOJO | fem. |
+| COMET OBSERVATORY | PLANETARIUM DEL COMETA | masc. |
+| RAINBOW ROAD | SENDA ARCO IRIS | fem. |
+| WARP PIPES | TUBERÍAS | fem. pl. |
+| WARP PIPE | TUBERÍA | fem. |
+| WARP ZONES | ZONAS DE TELETRANSPORTE | fem. pl. |
+| WARP ZONE | ZONA DE TELETRANSPORTE | fem. |
+| E. GADD | PROFESOR FESOR | masc. |
+| TOADSWORTH | MAESTRO KINOPIO | masc. |
+| CAPTAIN TOAD | CAPITÁN TOAD | masc. |
+| CORPORAL PARAPLONK | CABO PARATROOPI | masc. |
+| PRIVATE GOOMP | RECLUTA GOOMBILÓN | masc. |
+| BOWSER JR. | BOWSY | masc. |
+| ROSALINA | ESTELA | fem. |
+| TIPTRON | PAQUIBOT | masc. |
+| JABBLE | PINCHITO | masc. |
+| PIANTAS | FORESTANOS | masc. pl. |
+| PIANTA | FORESTANO | masc. |
+| RAWK HAWK | HAWK HOGAN | masc. |
+| PIRANHA PLANTS | PLANTAS PIRAÑA | fem. pl. |
+| PIRANHA PLANT | PLANTA PIRAÑA | fem. |
+| HAMMER BROS. | HERMANOS MARTILLO | masc. pl. |
+| HAMMER BRO | HERMANO MARTILLO | masc. |
+| BULLET BILLS | BILLS BALA | masc. pl. |
+| BULLET BILL | BILL BALA | masc. |
+| KOOPATROL | KOOPATRULLERO | masc. |
+| DUPLIGHOST | DUPLIFANT | masc. |
+| PHANTO | FANTASMÁSCARA | fem. |
+| LUMAS | DESTELLOS | masc. pl. |
+| LUMA | DESTELLO | masc. |
+
+Se quedan igual: MARIO, LUIGI, BOWSER, PEACH, DAISY, WARIO, WALUIGI, YOSHI, TOAD, TOADETTE, KAMEK, KOOPA, GOOMBA, PAULINE, PENNY, ASHLEY, PYORO, JIMMY T, DONKEY KONG, CRANKY KONG, BOO, BLOOPER, BOB-OMB, LAKITU, SHY GUY.
+Resto de nombres de Mario: buscar en glosario.json ("termino" y "especie": campo "es", ponerlo en MAYÚSCULAS). Si no está, en inglés y a las notas.

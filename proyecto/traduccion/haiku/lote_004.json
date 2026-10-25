@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "0x2C71BD",
+  "clase": "dialogo",
+  "en": "Yes PRINCESS?"
+ },
+ {
+  "id": "0x2C71CB",
+  "clase": "dialogo",
+  "en": "JUNIOR?"
+ },
+ {
+  "id": "0x2C71D3",
+  "clase": "dialogo",
+  "en": "PRINCESS, this party was a hastened\\neffort, along with the desire to\\lexclude BOWSER and KAMEK."
+ },
+ {
+  "id": "0x2C7232",
+  "clase": "dialogo",
+  "en": "Let’s have a discussion about that\\nlater."
+ },
+ {
+  "id": "0x2C725C",
+  "clase": "dialogo",
+  "en": "Don’t worry PRINCESS! We’ll get the\\nPOWER STARS before BOWSER does!"
+ },
+ {
+  "id": "0x2C72A0",
+  "clase": "dialogo",
+  "en": "I know you both will. Which reminds me,\\nyou still need the POWER STAR from the\\lMUSHROOM KINGDOM.\\pThere’s only one more battle you need\\nto win to get one."
+ },
+ {
+  "id": "0x2C733A",
+  "clase": "dialogo",
+  "en": "That’s right! You hold the MUSHROOM\\nKINGDOM POWER STAR!"
+ },
+ {
+  "id": "0x2C7372",
+  "clase": "dialogo",
+  "en": "I’ll only fight one of you at a time, so\\ndecide who wants to challenge me first."
+ },
+ {
+  "id": "0x2C73C3",
+  "clase": "dialogo",
+  "en": "Hey bro, I’m still a little shaken from\\nBOWSER, so you can fight the PRINCESS\\lfirst.\\pHere, I’ll heal your CAPTURES too!"
+ },
+ {
+  "id": "0x2C743B",
+  "clase": "dialogo",
+  "en": "LUIGI healed your party!"
+ },
+ {
+  "id": "0x2C7454",
+  "clase": "dialogo",
+  "en": "You got this!"
+ },
+ {
+  "id": "0x2C7462",
+  "clase": "dialogo",
+  "en": "You should head on back to the WARP\\nZONE, MARIO.\\pThe pipe to WORLD 2 should be open by\\nnow. Good luck!"
+ },
+ {
+  "id": "0x2C74C9",
+  "clase": "dialogo",
+  "en": "I am PRINCESS PEACH of the MUSHROOM\\nKINGDOM, and I accept your challenge!"
+ },
+ {
+  "id": "0x2C7513",
+  "clase": "dialogo",
+  "en": "Aww…did I lose?"
+ },
+ {
+  "id": "0x2C7523",
+  "clase": "dialogo",
+  "en": "MARIO received the MUSHROOM KINGDOM\\nPOWER STAR!"
+ },
+ {
+  "id": "0x2C7553",
+  "clase": "dialogo",
+  "en": "With this POWER STAR, you’ll be able to\\nrally and motivate higher leveled\\lteammates!\\pOn top of that, I’d like to give you\\nsomething that could help your team\\lout."
+ },
+ {
+  "id": "0x2C75F6",
+  "clase": "dialogo",
+  "en": "What I just gave you is a Training\\nModule, or TM for short.\\pIt’s a video that teaches your\\nCAPTURES how to use special moves! This\\lone is called CHARM!"
+ },
+ {
+  "id": "0x2C768E",
+  "clase": "dialogo",
+  "en": "I have one more thing for you, hold on\\njust a moment."
+ },
+ {
+  "id": "0x2C76C4",
+  "clase": "dialogo",
+  "en": "Here MARIO, take this YOSHI EGG. I have\\nfaith that you’ll raise them well."
+ },
+ {
+  "id": "0x2C770F",
+  "clase": "dialogo",
+  "en": "MARIO obtained the YOSHI EGG!"
+ },
+ {
+  "id": "0x2C772D",
+  "clase": "dialogo",
+  "en": "The EGG was sent to the CAPTURE\\nSTORAGE SYSTEM."
+ },
+ {
+  "id": "0x2C775D",
+  "clase": "dialogo",
+  "en": "Ok LUIGI, now it’s your turn. Are you\\nready?"
+ },
+ {
+  "id": "0x2C778A",
+  "clase": "dialogo",
+  "en": "Ready as I’ll ever be, PRINCESS!"
+ },
+ {
+  "id": "0x2C77AB",
+  "clase": "dialogo",
+  "en": "I’ll catch up with you later, MARIO!"
+ },
+ {
+  "id": "0x2C77D0",
+  "clase": "dialogo",
+  "en": "Congratulations on your first POWER\\nSTAR, MASTER MARIO.\\pTake good care of the YOSHI EGG the\\nPRINCESS gave you.\\pI hear that YOSHI have the capability\\nto turn into a variety of types, so I\\ldaresay it will be a great asset to you\\lin the future."
+ },
+ {
+  "id": "0x2C78C2",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, please allow me to heal\\nyour party before you face the\\lPRINCESS."
+ },
+ {
+  "id": "0x2C7911",
+  "clase": "dialogo",
+  "en": "Good luck MASTER MARIO!"
+ },
+ {
+  "id": "0x2C7929",
+  "clase": "dialogo",
+  "en": "Alright bro, wish me luck!"
+ },
+ {
+  "id": "0x2C7944",
+  "clase": "dialogo",
+  "en": "Good luck bro! I’ll go after you."
+ },
+ {
+  "id": "0x2C7966",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD"
+ },
+ {
+  "id": "0x2C7973",
+  "clase": "dialogo",
+  "en": "Hi, MARIO! Are you here for another\\nrematch?"
+ },
+ {
+  "id": "0x2C79A0",
+  "clase": "dialogo",
+  "en": "Great! HAMMER BRO and I am ready to\\nfinally beat you!"
+ },
+ {
+  "id": "0x2C79D6",
+  "clase": "dialogo",
+  "en": "So that’s how you battle! Thanks a lot,\\nMARIO!"
+ },
+ {
+  "id": "0x2C7A05",
+  "clase": "dialogo",
+  "en": "Whew! Battling against you is always\\nsuch great practice, MARIO! Although I\\lprobably shouldn’t be using my full team\\llike this if I’m giving out the first\\lPOWER STAR.\\pCome back again if you ever want\\nanother battle!"
+ },
+ {
+  "id": "0x2C7ADD",
+  "clase": "dialogo",
+  "en": "That’s alright! I’ll be here whenever\\nyou’re ready."
+ },
+ {
+  "id": "0x2C7B11",
+  "clase": "dialogo",
+  "en": "MARIO! Surprised to see me?\\pThe PRINCESS is busy with her duties at\\nMUSHROOM HILL, so she asked me to fill\\lin for giving out WORLD 1 POWER STARS!\\pWhich reminds me, we’ve never actually\\nbattled before! What do you say, wanna\\ltake me and my team on?"
+ },
+ {
+  "id": "0x2C7C09",
+  "clase": "dialogo",
+  "en": "Alright! I’ll warn you, I don’t hold back!"
+ },
+ {
+  "id": "0x2C7C34",
+  "clase": "dialogo",
+  "en": "Wow, so that’s what it’s like to be a\\nC.A.P. CHAMPION! Thanks so much for the\\lbattle, MARIO. Let me give you a little\\lsomething for coming all the way out\\lhere to battle me."
+ },
+ {
+  "id": "0x2C7CE2",
+  "clase": "dialogo",
+  "en": "That item will increase the amount of\\nturns SNOW is on the field. It’s useful\\lfor strategies involving HAMMER BRO\\llike my own!\\pBy the way, MARIO. If you ever wanna\\nanother rematch with me, just come find\\lme here! I’m always willing to take you\\lon!"
+ },
+ {
+  "id": "0x2C7E28",
+  "clase": "dialogo",
+  "en": "Don’t worry about taking my rod. I have\\nmore, MARIO!"
+ },
+ {
+  "id": "0x2C7EE6",
+  "clase": "dialogo",
+  "en": "Welcome to the WARP ZONE!"
+ },
+ {
+  "id": "0x2C7F00",
+  "clase": "dialogo",
+  "en": "I’m sorry, but we’re currently\\nundergoing scheduled pipe maintenance.\\lPlease come back later."
+ },
+ {
+  "id": "0x2C7F5E",
+  "clase": "dialogo",
+  "en": "Would you like to warp to TOAD TOWN?"
+ },
+ {
+  "id": "0x2C7F83",
+  "clase": "dialogo",
+  "en": "Goodness! Why is there a KOOPA here?!"
+ },
+ {
+  "id": "0x2C7FA9",
+  "clase": "dialogo",
+  "en": "Sheesh…"
+ },
+ {
+  "id": "0x2C7FB1",
+  "clase": "dialogo",
+  "en": "Not all KOOPAs are loyal to BOWSER…"
+ },
+ {
+  "id": "0x2C7FD5",
+  "clase": "dialogo",
+  "en": "Isn’t that right, MARIO? You used\\nto travel alongside quite a few KOOPAS\\pin your time!"
+ },
+ {
+  "id": "0x2C802C",
+  "clase": "dialogo",
+  "en": "Welcome to the PEACH’S CASTLE WARP\\nZONE! Can I offer you some\\lrefreshments? We also offer CAPs."
+ },
+ {
+  "id": "0x2C80EC",
+  "clase": "dialogo",
+  "en": "Defeat"
+ },
+ {
+  "id": "0x2C80F3",
+  "clase": "dialogo",
+  "en": "Did you see my BALD CLEFT? You can get\\none for yourself if you break some of\\lthe rocks around here with your HAMMER!"
+ },
+ {
+  "id": "0x2C823D",
+  "clase": "dialogo",
+  "en": "You cheated, didn’t you!"
+ },
+ {
+  "id": "0x2C8256",
+  "clase": "dialogo",
+  "en": "Can’t follow the rules if you don’t play\\nthe game!"
+ },
+ {
+  "id": "0x2C8289",
+  "clase": "dialogo",
+  "en": "We can’t cheat if we don’t play the game…"
+ },
+ {
+  "id": "0x2C82B3",
+  "clase": "dialogo",
+  "en": "This is bad! We gotta tell the boss!"
+ },
+ {
+  "id": "0x2C82D8",
+  "clase": "dialogo",
+  "en": "Trainer 3"
+ },
+ {
+  "id": "0x2C82E2",
+  "clase": "dialogo",
+  "en": "Defeat"
+ },
+ {
+  "id": "0x2C82E9",
+  "clase": "dialogo",
+  "en": "Defeated"
+ },
+ {
+  "id": "0x2C82F2",
+  "clase": "dialogo",
+  "en": "Did you know certain party members\\ncan evolve?"
+ },
+ {
+  "id": "0x2C8321",
+  "clase": "dialogo",
+  "en": "Hohoho! Well done taking down my\\nevolved CAPTURE! Here, let me heal your\\lparty as a reward."
+ },
+ {
+  "id": "0x2C837D",
+  "clase": "dialogo",
+  "en": "The exit to the warp pipe is just up\\nahead, you’re in the home stretch!"
+ },
+ {
+  "id": "0x2C83C5",
+  "clase": "dialogo",
+  "en": "Your luck ends here MARIO!"
+ },
+ {
+  "id": "0x2C83E0",
+  "clase": "dialogo",
+  "en": "I thought my party was pretty good."
+ },
+ {
+  "id": "0x2C8455",
+  "clase": "dialogo",
+  "en": "Lava fishing sure is unique, isn’t it?"
+ },
+ {
+  "id": "0x2C847C",
+  "clase": "dialogo",
+  "en": "That’s right! You can fish in lava.\\nThough you won’t be hooking much more\\lthan PODOBOO…"
+ },
+ {
+  "id": "0x2C9023",
+  "clase": "dialogo",
+  "en": "The rock seems to emit a calming aura…"
+ },
+ {
+  "id": "0x2C904A",
+  "clase": "dialogo",
+  "en": "Your party was healed!"
+ },
+ {
+  "id": "0x2C906B",
+  "clase": "dialogo",
+  "en": "It seems the rock wasn’t the only\\nmystery this tower was holding! Never\\lthought we’d find a way to the top…"
+ },
+ {
+  "id": "0x2C90D7",
+  "clase": "dialogo",
+  "en": "This rock is quite mysterious. It seems\\nto have special healing properties,\\lmaking this a rest stop of sorts for\\ltravelers."
+ },
+ {
+  "id": "0x2C9161",
+  "clase": "dialogo",
+  "en": "Oh, MARIO…"
+ },
+ {
+  "id": "0x2C916C",
+  "clase": "dialogo",
+  "en": "I hate to admit it, but I’m not quite up\\nto the C.A.P. CHALLENGE. I feel bad for\\lmy JABBLE partner though. Would you\\lmind taking them with you, MARIO?"
+ },
+ {
+  "id": "0x2C9203",
+  "clase": "dialogo",
+  "en": "Thanks, MARIO!"
+ },
+ {
+  "id": "0x2C9212",
+  "clase": "dialogo",
+  "en": "{PLAYER} received JABBLE!"
+ },
+ {
+  "id": "0x2C9226",
+  "clase": "dialogo",
+  "en": "JABBLE was sent to the PC."
+ },
+ {
+  "id": "0x2C9241",
+  "clase": "dialogo",
+  "en": "Aw…"
+ },
+ {
+  "id": "0x2C9245",
+  "clase": "dialogo",
+  "en": "Hey MARIO!\\pHow’s my JABBLE doing?"
+ },
+ {
+  "id": "0x2C9274",
+  "clase": "dialogo",
+  "en": "I knew it! I knew there was a way up the\\ntower! I can’t wait ’til someone gets up\\lthere and gives KAMEK what’s coming to\\lhim!"
+ },
+ {
+  "id": "0x2C92F2",
+  "clase": "dialogo",
+  "en": "Feeling lost, MARIO? I’ve heard we\\nshould check ALL the rocks in here, but\\lI don’t know why."
+ },
+ {
+  "id": "0x2C934F",
+  "clase": "dialogo",
+  "en": "I wonder what’s up with this tower… I\\ncan’t understand a single thing on\\lthese weird rocks."
+ },
+ {
+  "id": "0x2C93AB",
+  "clase": "dialogo",
+  "en": "I was told that I could get to METRO\\nKINGDOM through this tower, but there’s\\lno way to the top! What a scam!"
+ },
+ {
+  "id": "0x2C9418",
+  "clase": "dialogo",
+  "en": "A way up! Finally, I can get out of here!"
+ },
+ {
+  "id": "0x2C9442",
+  "clase": "dialogo",
+  "en": "I’m sorry, but the path to METRO\\nKINGDOM has been closed off by KAMEK.\\pIf only there was something we could\\ndo…"
+ },
+ {
+  "id": "0x2C94B2",
+  "clase": "dialogo",
+  "en": "The way up is back! Now we can finally\\ncommunicate with METRO KINGDOM again\\land get these tourists out of here!"
+ },
+ {
+  "id": "0x2C9522",
+  "clase": "dialogo",
+  "en": "The tower’s secret has already been\\nunlocked."
+ },
+ {
+  "id": "0x2C9550",
+  "clase": "dialogo",
+  "en": "There’s something engraved on the\\nrock…"
+ },
+ {
+  "id": "0x2C9578",
+  "clase": "dialogo",
+  "en": "Touch the strange marking?"
+ },
+ {
+  "id": "0x2C9593",
+  "clase": "dialogo",
+  "en": "Something jumped out to attack you!"
+ },
+ {
+  "id": "0x2C95B7",
+  "clase": "dialogo",
+  "en": "You heard a clicking noise!"
+ },
+ {
+  "id": "0x2C95D3",
+  "clase": "dialogo",
+  "en": "You decided to not touch the rock."
+ },
+ {
+  "id": "0x2C95F6",
+  "clase": "dialogo",
+  "en": "II"
+ },
+ {
+  "id": "0x2C95F9",
+  "clase": "dialogo",
+  "en": "I…I"
+ },
+ {
+  "id": "0x2C9605",
+  "clase": "dialogo",
+  "en": "Something changed in the tower!"
+ },
+ {
+  "id": "0x2C9625",
+  "clase": "dialogo",
+  "en": "Hey, MARIO! You better come over here."
+ },
+ {
+  "id": "0x2C964C",
+  "clase": "dialogo",
+  "en": "Strange rocks, right? Don’t worry if you\\ncan’t solve their riddles, the ancient\\lTOSTARENAN language has been lost for\\lyears.\\pI called up an archaeologist to help us\\nout with the tower, and they should be\\lhere at any moment."
+ },
+ {
+  "id": "0x2C972C",
+  "clase": "dialogo",
+  "en": "That should be them now. CAPTAIN! Over\\nhere!"
+ },
+ {
+  "id": "0x2C9759",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD"
+ },
+ {
+  "id": "0x2C9766",
+  "clase": "dialogo",
+  "en": "MARIO! You’re here too?"
+ },
+ {
+  "id": "0x2C977E",
+  "clase": "dialogo",
+  "en": "You know the CAPTAIN, MARIO?"
+ },
+ {
+  "id": "0x2C979B",
+  "clase": "dialogo",
+  "en": "Of course we know each other! We just\\nwent through the entire JUNGLE\\lKINGDOM together!"
+ },
+ {
+  "id": "0x2C97F2",
+  "clase": "dialogo",
+  "en": "So that’s what had you away for so long,\\neh? Well never mind that, we’ve got a\\lpuzzle that needs solving!"
+ },
+ {
+  "id": "0x2C985C",
+  "clase": "dialogo",
+  "en": "Right, the TOSTARENAN ROCKS, right?\\nThis one is easy.\\pAll you gotta do is touch all of the\\nrocks and then go to the center one!"
+ },
+ {
+  "id": "0x2C98DC",
+  "clase": "dialogo",
+  "en": "Huh? You already touched all the rocks?\\nPerfect! Then all we gotta do is touch\\lthis one, and the way should open."
+ },
+ {
+  "id": "0x2C994E",
+  "clase": "dialogo",
+  "en": "Woah! Where’d that ladder come from?"
+ },
+ {
+  "id": "0x2C9973",
+  "clase": "dialogo",
+  "en": "Hah! I knew it! That’ll lead you right to\\nthe top of the TOWER!"
+ },
+ {
+  "id": "0x2C99B3",
+  "clase": "dialogo",
+  "en": "You want me to come with you again?\\nSorry MARIO, but I gotta be heading\\lback into the desert. Besides, you\\lshouldn’t rely on me so much.\\pI’m sure we’ll get a chance to work\\ntogether again sometime in the future,\\lbut for now, it’s goodbye once more!"
+ },
+ {
+  "id": "0x2C9AAC",
+  "clase": "dialogo",
+  "en": "Gone, just like that.\\pWell, you better not waste any time.\\nKAMEK is up there, and he needs to be\\lstopped!"
+ },
+ {
+  "id": "0x2C9B8B",
+  "clase": "dialogo",
+  "en": "Why is it so c-cold…"
+ },
+ {
+  "id": "0x2C9BA0",
+  "clase": "dialogo",
+  "en": "MARIO! Hurry, I think I’m gonna freeze\\nto death. Point me to the way out of\\lhere!"
+ },
+ {
+  "id": "0x2CA18B",
+  "clase": "dialogo",
+  "en": "Welcome to TOSTARENA. We’re a bit of a\\nsmall town, but our role as a rest stop\\lis quite important! We get all sorts of\\lfolk coming and going."
+ },
+ {
+  "id": "0x2CA219",
+  "clase": "dialogo",
+  "en": "Whew… Am I almost to the tower? I need\\nto get to METRO KINGDOM as fast as\\lpossible!"
+ },
+ {
+  "id": "0x2CA26D",
+  "clase": "dialogo",
+  "en": "Hey there, come on in! We’ve got a rest\\nstop set up inside for estranged\\ltourists."
+ },
+ {
+  "id": "0x2CA2C0",
+  "clase": "dialogo",
+  "en": "Wow… the desert sure is vast. Hard to\\nimagine crossing it all."
+ },
+ {
+  "id": "0x2CA2FF",
+  "clase": "dialogo",
+  "en": "Isn’t the TOSTARENA desert amazing?\\nThere’s so much history to explore\\lhere!"
+ },
+ {
+  "id": "0x2CA351",
+  "clase": "dialogo",
+  "en": "Alright local heroes!\\nLet’s use our powers for good!"
+ },
+ {
+  "id": "0x2CA38A",
+  "clase": "dialogo",
+  "en": "Sometimes I’ll play along in KIDD’s\\ngames, if it means getting out of work."
+ },
+ {
+  "id": "0x2CA3D6",
+  "clase": "suelto",
+  "en": "PAPA T."
+ },
+ {
+  "id": "0x2CA3DE",
+  "clase": "dialogo",
+  "en": "KIDD over there likes playing heroes\\nwith us. Who am I to say no, he even gave\\lus rocks glued to nuts."
+ },
+ {
+  "id": "0x2CA449",
+  "clase": "dialogo",
+  "en": "Meow."
+ },
+ {
+  "id": "0x2CA44F",
+  "clase": "dialogo",
+  "en": "Don’t tell them I can talk."
+ },
+ {
+  "id": "0x2CA470",
+  "clase": "dialogo",
+  "en": "SMASH! SMASH!! SMASH!!!"
+ },
+ {
+  "id": "0x2CA493",
+  "clase": "dialogo",
+  "en": "What does the young KOOPA KING even\\nwant with these… UMBRELLAS? Better\\lnot to question his orders actually."
+ },
+ {
+  "id": "0x2CA4FF",
+  "clase": "dialogo",
+  "en": "Huh? MARIO? I’m not doing anything\\nsinister, I promise!"
+ },
+ {
+  "id": "0x2CA537",
+  "clase": "dialogo",
+  "en": "The young lord is gonna kill me…"
+ },
+ {
+  "id": "0x2CA558",
+  "clase": "dialogo",
+  "en": "Is this what I was meant to snatch?\\nDoesn’t look very important…"
+ },
+ {
+  "id": "0x2CA599",
+  "clase": "dialogo",
+  "en": "What’s that? What am I doing in this\\ncorner? Nothing, now scram!"
+ },
+ {
+  "id": "0x2CA5DA",
+  "clase": "dialogo",
+  "en": "Oh nonono… This is NOT going to end well\\nfor me. I’ll make sure you regret this,\\lMARIO!"
+ },
+ {
+  "id": "0x2CA632",
+  "clase": "dialogo",
+  "en": "It seems the KOOPA dropped something…"
+ },
+ {
+  "id": "0x2CA658",
+  "clase": "dialogo",
+  "en": "MARIO picked up two UMBRELLAS!"
+ },
+ {
+  "id": "0x2CA677",
+  "clase": "dialogo",
+  "en": "Better return these to their rightful\\nowner!"
+ },
+ {
+  "id": "0x2CA6A4",
+  "clase": "dialogo",
+  "en": "Sorry, we can’t let you pass MARIO.\\pThe sandstorm between TOSTARENA and\\nSARASALAND makes traveling too\\lchallenging.\\pMaybe come back in, say, months from\\nnow once the dust has settled?"
+ },
+ {
+  "id": "0x2CA75C",
+  "clase": "dialogo",
+  "en": "Hey! Thanks to you, we were able to\\nunfreeze everyone! Thanks so much!"
+ },
+ {
+  "id": "0x2CA7A3",
+  "clase": "dialogo",
+  "en": "Get that wand away from KAMEK, please!"
+ },
+ {
+  "id": "0x2CA7CA",
+  "clase": "dialogo",
+  "en": "Hey there!"
+ },
+ {
+  "id": "0x2CA7E0",
+  "clase": "dialogo",
+  "en": "Did you come from TOAD TOWN? Sorry\\nabout the WARP PIPE not working\\lproperly. We’ve been running into some\\lissues and could really use the help."
+ },
+ {
+  "id": "0x2CA870",
+  "clase": "dialogo",
+  "en": "All the tourists bound for METRO\\nKINGDOM are getting a little antsy\\labout being blocked in."
+ },
+ {
+  "id": "0x2CA8CC",
+  "clase": "dialogo",
+  "en": "And lastly, we have KAMEK trying to\\nfreeze the entire desert!"
+ },
+ {
+  "id": "0x2CA93C",
+  "clase": "dialogo",
+  "en": "Don’t worry! TOADSWORTH will figure\\nsomething out!"
+ },
+ {
+  "id": "0x2CA96F",
+  "clase": "dialogo",
+  "en": "MARIO, is that you! Thank goodness, our\\ntrip is saved!"
+ },
+ {
+  "id": "0x2CA9A6",
+  "clase": "dialogo",
+  "en": "Tch… I didn’t even wanna go to METRO\\nKINGDOM in the first place, and now I’m\\lstuck in this unbearable desert!"
+ },
+ {
+  "id": "0x2CAA14",
+  "clase": "dialogo",
+  "en": "Welcome to TOSTARENA! Sorry about the\\nPIPE issue, although you can still get\\lto METRO KINGDOM through the painting\\lin the TOWER!"
+ },
+ {
+  "id": "0x2CAA95",
+  "clase": "suelto",
+  "en": "TOADSWORTH"
+ },
+ {
+  "id": "0x2CAAA0",
+  "clase": "dialogo",
+  "en": "Ah, MASTER MARIO! Thank you so much for\\nrescuing my cohort. Thanks to you, we\\lcan get back to our trip to the METRO\\lKINGDOM.\\pHere, take this is a token of our\\nappreciation."
+ },
+ {
+  "id": "0x2CAB4D",
+  "clase": "dialogo",
+  "en": "That item is one of the PRINCESS’\\nfavorite TMs! It contains the move\\lRETURN, and I am certain you can put it\\lto good use.\\pNow then, I must escort these toads to\\nNEW DONK CITY, posthaste!"
+ },
+ {
+  "id": "0x2CAC08",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, have you had any luck\\nfinding any of the TOADs?"
+ },
+ {
+  "id": "0x2CAC46",
+  "clase": "dialogo",
+  "en": "MASTER MARIO! Were you also attempting\\nto go to the METRO KINGDOM?"
+ },
+ {
+  "id": "0x2CAC89",
+  "clase": "dialogo",
+  "en": "I was given the duty of bringing this\\ngroup of TOADs there as well, although\\lit seems we’ve found ourselves stuck\\lhere."
+ },
+ {
+  "id": "0x2CAD01",
+  "clase": "dialogo",
+  "en": "What’s worse, some of our group has\\ngotten lost in the desert! MASTER\\lMARIO, I wish to ask for your help in\\lthis matter, although I feel I must\\ltest you in order to ensure you are\\lprepared for the harsh desert.\\pAre you ready to do battle?"
+ },
+ {
+  "id": "0x2CADF0",
+  "clase": "dialogo",
+  "en": "Do your best, MASTER MARIO!"
+ },
+ {
+  "id": "0x2CAE0C",
+  "clase": "dialogo",
+  "en": "Stupendous job, MASTER MARIO."
+ },
+ {
+  "id": "0x2CAE2A",
+  "clase": "dialogo",
+  "en": "No worries, come back when you are\\nbetter equipped."
+ },
+ {
+  "id": "0x2CAE5E",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, are you sufficiently\\nprepared this time?"
+ },
+ {
+  "id": "0x2CAE95",
+  "clase": "dialogo",
+  "en": "Excellent job as always, MASTER MARIO.\\nI apologize for testing you, but I felt\\lit necessary.\\pNow then, about the lost TOADs."
+ },
+ {
+  "id": "0x2CAF12",
+  "clase": "dialogo",
+  "en": "I’ve marked down their likely locations\\nin your QUEST BOOK. I hope you are able\\lto deliver them to safety."
+ },
+ {
+  "id": "0x2CAF7D",
+  "clase": "dialogo",
+  "en": "Hey, thanks again! That quicksand came\\nout of nowhere…"
+ },
+ {
+  "id": "0x2CAFB4",
+  "clase": "dialogo",
+  "en": "Thanks for finding me, MARIO! That\\nledge was scary, but TOADSWORTH is even\\lscarier when upset!"
+ },
+ {
+  "id": "0x2CB013",
+  "clase": "dialogo",
+  "en": "The tower is all-consuming… I don’t\\nthink I wanna go to METRO KINGDOM if it\\linvolves going back in there."
+ },
+ {
+  "id": "0x2CB07D",
+  "clase": "dialogo",
+  "en": "TOSTARENA CAPTURE CENTER"
+ },
+ {
+  "id": "0x2CB096",
+  "clase": "dialogo",
+  "en": "TOSTARENA GENERAL STORE"
+ },
+ {
+  "id": "0x2CB0B4",
+  "clase": "dialogo",
+  "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?"
+ },
+ {
+  "id": "0x2CB194",
+  "clase": "dialogo",
+  "en": "Your photo in TOSTARENA should be\\nposted now!\\pJust go to my account\\nfottocap.bsky.social!"
+ },
+ {
+  "id": "0x2CB1EE",
+  "clase": "dialogo",
+  "en": "Hey, MARIO! It’s me, FOTTO!\\pWant a picture taken for your time in\\nTOSTARENA?"
+ },
+ {
+  "id": "0x2CB337",
+  "clase": "dialogo",
+  "en": "TOADSWORTH has been really helpful with\\nkeeping everyone calm."
+ },
+ {
+  "id": "0x2CB376",
+  "clase": "dialogo",
+  "en": "Two, four, six, eight!\\nWho do we appreciate?\\pThat’s ba-by yo-shi,\\nhe’s always up to somethin!"
+ },
+ {
+  "id": "0x2CB3D4",
+  "clase": "dialogo",
+  "en": "Alright, let’s take that one more time."
+ },
+ {
+  "id": "0x2CB3FC",
+  "clase": "dialogo",
+  "en": "Palm so loud, you can track our trail,\\pflaunt my style, but it’s not for sale!"
+ },
+ {
+  "id": "0x2CB44B",
+  "clase": "dialogo",
+  "en": "Gold across my smile, while I count my\\nscales,\\pI been out my mind, get from out my\\ntrails!"
+ },
+ {
+  "id": "0x2CB4A6",
+  "clase": "dialogo",
+  "en": "Rip the cord with no parachute!"
+ },
+ {
+  "id": "0x2CB4C6",
+  "clase": "dialogo",
+  "en": "We up in the core and we prepared to\\nshoot!"
+ },
+ {
+  "id": "0x2CB4F2",
+  "clase": "dialogo",
+  "en": "Rigor mortis - you scared to move!"
+ },
+ {
+  "id": "0x2CB515",
+  "clase": "suelto",
+  "en": "BOTH"
+ },
+ {
+  "id": "0x2CB51A",
+  "clase": "dialogo",
+  "en": "Our spirit enormous, we could never\\nlose!"
+ },
+ {
+  "id": "0x2CB544",
+  "clase": "dialogo",
+  "en": "That’s it bro!\\nLocked in!"
+ },
+ {
+  "id": "0x2CB5AB",
+  "clase": "dialogo",
+  "en": "Defeat"
+ },
+ {
+  "id": "0x2CB5B2",
+  "clase": "dialogo",
+  "en": "Need 2 mons"
+ },
+ {
+  "id": "0x2CB749",
+  "clase": "dialogo",
+  "en": "The heat…"
+ },
+ {
+  "id": "0x2CB753",
+  "clase": "dialogo",
+  "en": "Too hot…"
+ },
+ {
+  "id": "0x2CB75C",
+  "clase": "dialogo",
+  "en": "Water…"
+ },
+ {
+  "id": "0x2CB763",
+  "clase": "dialogo",
+  "en": "Welcome to the harsh desert!"
+ },
+ {
+  "id": "0x2CB780",
+  "clase": "dialogo",
+  "en": "Harsh indeed…"
+ },
+ {
+  "id": "0x2CB78E",
+  "clase": "dialogo",
+  "en": "Don’t let the sun get to you!"
+ },
+ {
+  "id": "0x2CB7AC",
+  "clase": "dialogo",
+  "en": "Hey! Aren’t you MARIO?"
+ },
+ {
+  "id": "0x2CB7C3",
+  "clase": "dialogo",
+  "en": "I didn’t know MARIO could be so mean."
+ },
+ {
+  "id": "0x2CB7E9",
+  "clase": "dialogo",
+  "en": "Wow. Never meet your heroes, I guess.\\nThanks, MARIO."
+ },
+ {
+  "id": "0x2CB81E",
+  "clase": "dialogo",
+  "en": "Hold on!"
+ },
+ {
+  "id": "0x2CB827",
+  "clase": "dialogo",
+  "en": "Careful, some of the sand up ahead is\\nquicksand. It’ll suck you right into the\\lcave below!"
+ },
+ {
+  "id": "0x2CB882",
+  "clase": "dialogo",
+  "en": "Stay safe out there!"
+ },
+ {
+  "id": "0x2CB897",
+  "clase": "dialogo",
+  "en": "You see that tower behind me? Nothing\\nfrom bad vibes from it."
+ },
+ {
+  "id": "0x2CB8D5",
+  "clase": "dialogo",
+  "en": "Are you trying to get to METRO\\nKINGDOM?"
+ },
+ {
+  "id": "0x2CB8FD",
+  "clase": "dialogo",
+  "en": "Well in that case, you’ll need to get\\nthrough the TOSTARENA TOWER."
+ },
+ {
+  "id": "0x2CB940",
+  "clase": "dialogo",
+  "en": "Good luck if you plan on scaling it."
+ },
+ {
+  "id": "0x2CB965",
+  "clase": "dialogo",
+  "en": "Then I’d suggest you turn back. The\\nTOSTARENA TOWER can be a dangerous\\lplace for those unprepared."
+ },
+ {
+  "id": "0x2CB9C8",
+  "clase": "dialogo",
+  "en": "This ledge sure is intimidating…"
+ },
+ {
+  "id": "0x2CB9E9",
+  "clase": "dialogo",
+  "en": "Ough…"
+ },
+ {
+  "id": "0x2CB9EF",
+  "clase": "dialogo",
+  "en": "Huh?! MARIO? Why are you here?\\pTOADSWORTH has been looking for me? I\\ncompletely forgot about everyone back\\lin town!\\pThanks MARIO, I’ll get back right away!"
+ },
+ {
+  "id": "0x2CBB71",
+  "clase": "dialogo",
+  "en": "I don’t like this one bit…"
+ },
+ {
+  "id": "0x2CBB8C",
+  "clase": "dialogo",
+  "en": "What’s that? TOADSWORTH is looking for\\nme back in TOSTARENA?\\pT-Thanks! I was a little too scared to\\nleave on my own, but with you here I\\lthink I can do it.\\pI’ll be sure to get back right away!"
+ },
+ {
+  "id": "0x2CBCC0",
+  "clase": "dialogo",
+  "en": "Welcome to our general store! Would you\\nlike to buy something?"
+ },
+ {
+  "id": "0x2CBCFF",
+  "clase": "dialogo",
+  "en": "Come back soon!"
+ },
+ {
+  "id": "0x2CBD0F",
+  "clase": "dialogo",
+  "en": "Better make sure I’m prepared for the\\nharsh desert. Some FRESH WATER would\\lbe nice, but all they seem to sell here\\lare NUTS?"
+ },
+ {
+  "id": "0x2CBD8C",
+  "clase": "dialogo",
+  "en": "’No one heals themselves by wounding\\nanother’. Yeah, alright buddy, explain\\lDRAIN PUNCH."
+ },
+ {
+  "id": "0x2CBDE5",
+  "clase": "dialogo",
+  "en": "PRINCESS DAISY was asked earlier to\\nhave her STAR LEADER challenge in\\lTOSTARENA and SARASALAND, but she\\lcouldn’t stay grounded! Get it!"
+ },
+ {
+  "id": "0x2CBEFA",
+  "clase": "dialogo",
+  "en": "This is so exciting! The C.A.P.\\nCHALLENGE! I hope I can participate.\\lCanI?CanI?CanI?CanI?CanI?CanI?"
+ },
+ {
+  "id": "0x2CC02C",
+  "clase": "dialogo",
+  "en": "Thanks again for finding my UMBRELLA!"
+ },
+ {
+  "id": "0x2CC052",
+  "clase": "dialogo",
+  "en": "Those are… my UMBRELLAS! Oh, thank you\\nso much! Here, you can have one as a\\lreward."
+ },
+ {
+  "id": "0x2CC0A6",
+  "clase": "dialogo",
+  "en": "That item will protect you from all\\nsorts of weather, even the RAIN and\\lSUN!"
+ },
+ {
+  "id": "0x2CC0F3",
+  "clase": "dialogo",
+  "en": "Oh dear… Where did I put my UMBRELLA?\\nDid I forget it somewhere?"
+ },
+ {
+  "id": "0x2CC134",
+  "clase": "dialogo",
+  "en": "Oh, hello there! Sorry, I didn’t hear you\\ncome in, I was busy searching for my\\lUMBRELLA."
+ },
+ {
+  "id": "0x2CC18D",
+  "clase": "dialogo",
+  "en": "Is that a QUEST BOOK? Then you’re\\naccepting people’s troubles then,\\lcorrect? Do you think you could help me\\lfind my UMBRELLA? Last I remember\\lhaving it, I was out for a nice stroll\\lnear the front of town…"
+ },
+ {
+  "id": "0x2CC25A",
+  "clase": "dialogo",
+  "en": "Please let me know if you find my\\nUMBRELLA!"
+ },
+ {
+  "id": "0x2CC5D4",
+  "clase": "dialogo",
+  "en": "When are they ever gonna fix that\\nWARP PIPE?"
+ },
+ {
+  "id": "0x2CC601",
+  "clase": "dialogo",
+  "en": "WARPED straight to defeat!"
+ },
+ {
+  "id": "0x2CC61C",
+  "clase": "dialogo",
+  "en": "Ever since the WARP PIPE has been\\nacting up, TOSTARENA has been getting\\la lot more tourism. So I guess I can’t\\lreally complain."
+ },
+ {
+  "id": "0x2CC69C",
+  "clase": "dialogo",
+  "en": "Are you prepared to weather the\\nSANDSTORM?"
+ },
+ {
+  "id": "0x2CC6C7",
+  "clase": "dialogo",
+  "en": "Blown away…"
+ },
+ {
+  "id": "0x2CC6D3",
+  "clase": "dialogo",
+  "en": "There aren’t actually any SANDSTORMs\\naround here. You should be more\\lconcerned about the harsh sun."
+ },
+ {
+  "id": "0x2CC737",
+  "clase": "dialogo",
+  "en": "Do you think we’re almost out of here?"
+ },
+ {
+  "id": "0x2CC75E",
+  "clase": "dialogo",
+  "en": "Still got a ways to go."
+ },
+ {
+  "id": "0x2CC776",
+  "clase": "dialogo",
+  "en": "I don’t think this stretch of the\\ndesert is too big. Shouldn’t be much\\llonger ’til I arrive in TOSTARENA."
+ },
+ {
+  "id": "0x2CC7E0",
+  "clase": "dialogo",
+  "en": "Looking to get into TOSTARENA?"
+ },
+ {
+  "id": "0x2CC7FF",
+  "clase": "dialogo",
+  "en": "Go on!"
+ },
+ {
+  "id": "0x2CC806",
+  "clase": "dialogo",
+  "en": "TOSTARENA is right ahead, enjoy the\\ntown!"
+ },
+ {
+  "id": "0x2CC830",
+  "clase": "dialogo",
+  "en": "I think I’m almost there…"
+ },
+ {
+  "id": "0x2CC84A",
+  "clase": "dialogo",
+  "en": "So close!"
+ },
+ {
+  "id": "0x2CC854",
+  "clase": "dialogo",
+  "en": "Traversing the desert really takes a\\ntoll on the body."
+ },
+ {
+  "id": "0x2CC88B",
+  "clase": "dialogo",
+  "en": "Can we please go now?"
+ },
+ {
+  "id": "0x2CC8A1",
+  "clase": "dialogo",
+  "en": "Not until he stops counting."
+ },
+ {
+  "id": "0x2CC8D9",
+  "clase": "dialogo",
+  "en": "Come on, he’s using letters now…"
+ },
+ {
+  "id": "0x2CC8FA",
+  "clase": "dialogo",
+  "en": "Count how much sand there is, GRUNT.\\nThat’s your first mission."
+ },
+ {
+  "id": "0x2CC93A",
+  "clase": "dialogo",
+  "en": "OK."
+ },
+ {
+  "id": "0x2CC947",
+  "clase": "dialogo",
+  "en": "Why would you make him do that?"
+ },
+ {
+  "id": "0x2CC96D",
+  "clase": "dialogo",
+  "en": "It passes the time."
+ },
+ {
+  "id": "0x2CC981",
+  "clase": "dialogo",
+  "en": "It’s gonna take so loooooooong."
+ },
+ {
+  "id": "0x2CC9AD",
+  "clase": "dialogo",
+  "en": "KOOPATROL…"
+ },
+ {
+  "id": "0x2CC9C0",
+  "clase": "dialogo",
+  "en": "It’s going to be so annoying…"
+ },
+ {
+  "id": "0x2CC9DE",
+  "clase": "dialogo",
+  "en": "I’m curious what the biggest number is."
+ },
+ {
+  "id": "0x2CCA52",
+  "clase": "dialogo",
+  "en": "There are only 30 million sand particles\\nin this desert."
+ },
+ {
+  "id": "0x2CCA8B",
+  "clase": "dialogo",
+  "en": "See, that was easy."
+ },
+ {
+  "id": "0x2CCA9F",
+  "clase": "dialogo",
+  "en": "Oh my stars…"
+ },
+ {
+  "id": "0x2CCAAC",
+  "clase": "dialogo",
+  "en": "Trainer 6"
+ },
+ {
+  "id": "0x2CCAB6",
+  "clase": "dialogo",
+  "en": "Defeated"
+ },
+ {
+  "id": "0x2CCABF",
+  "clase": "dialogo",
+  "en": "Defeated."
+ },
+ {
+  "id": "0x2CCAC9",
+  "clase": "dialogo",
+  "en": "TOSTARENA TOWER - Rest stop for\\ntravelers!"
+ },
+ {
+  "id": "0x2CCCED",
+  "clase": "suelto",
+  "en": "BOWSER"
+ },
+ {
+  "id": "0x2CCCF4",
+  "clase": "dialogo",
+  "en": "BWAHAHA! The SARASALAND POWER STAR\\nwill be mine!"
+ },
+ {
+  "id": "0x2CCD25",
+  "clase": "dialogo",
+  "en": "MARIO! I’m not surprised my cronies\\ncouldn’t hold you back! You better be\\lprepared, because I had KAMEK teach me\\lhow to play your little game! This time\\lI’ll win for sure!"
+ },
+ {
+  "id": "0x2CCDD1",
+  "clase": "dialogo",
+  "en": "WHAT?!"
+ },
+ {
+  "id": "0x2CCDD8",
+  "clase": "dialogo",
+  "en": "BWAHAHA! WHATEVER!\\pThat was just a taste of my true power!\\pYou can have the SARASALAND POWER\\nSTAR!\\pI’m going straight to the next one!"
+ },
+ {
+  "id": "0x2CCE63",
+  "clase": "dialogo",
+  "en": "MARIO, wait up!"
+ },
+ {
+  "id": "0x2CCE81",
+  "clase": "dialogo",
+  "en": "Glad I finally caught up to you.\\nTOADSWORTH informed me the Princess\\lgifted you a YOSHI egg? If that’s the\\lcase, you’ll be needing this."
+ },
+ {
+  "id": "0x2CCF0A",
+  "clase": "dialogo",
+  "en": "This shell will change your YOSHI into a\\nwhole new type! Although, I also heard\\lthere’s been some research conducted\\lthat shows if you wait to use one of\\lthese on a YOSHI for too long,\\lsomething else will happen…"
+ },
+ {
+  "id": "0x2CCFDF",
+  "clase": "dialogo",
+  "en": "That’s all I really have for you, MARIO.\\nHow’s the EXP. SHARE and PORTABLE\\lSTORAGE SYSTEM helping you on your\\lquest? I hope you’re making good use of\\lthe devices I’ve made for you. Now then,\\lhave you seen LUIGI anywhere? I need\\lto give him one of these as well."
+ }
+]

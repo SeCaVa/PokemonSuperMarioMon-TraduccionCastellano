@@ -1,0 +1,494 @@
+[
+ {
+  "id": "0x296DDB",
+  "en": "This is a sample message.",
+  "sitios": [
+   "0x296DA3",
+   "0x296DA7"
+  ],
+  "tipo": [
+   "script"
+  ],
+  "clase": "dialogo",
+  "es": "Mensaje de prueba."
+ },
+ {
+  "id": "0x3D6E44",
+  "en": "1 player\\nneeded.",
+  "sitios": [
+   "0x3D6EC4",
+   "0x3D6EE0",
+   "0x3D6EEC",
+   "0x3D6F04",
+   "0x3D6F14"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "tabla",
+  "es": "Falta 1\\njugador."
+ },
+ {
+  "id": "0x3D70BC",
+  "en": "The {STR_VAR_1} MODE with\\nthese members will be canceled.{PAUSE 3C}",
+  "sitios": [
+   "0x1325C"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "Se cancelará\\n{STR_VAR_1}\\lpara este grupo.{PAUSE 3C}"
+ },
+ {
+  "id": "0x3D7130",
+  "en": "The other TRAINER appears\\nunavailable…\\p",
+  "sitios": [
+   "0x3D7208"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "No parece que el otro ENTRENADOR\\nesté disponible…\\p"
+ },
+ {
+  "id": "0x3D7228",
+  "en": "The WIRELESS COMMUNICATION\\nSYSTEM link has been established.",
+  "sitios": [
+   "0x15934"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "Se ha establecido la COMUNICACIÓN\\nINALÁMBRICA."
+ },
+ {
+  "id": "0x3D74EC",
+  "en": "Hiya! Is there something that you\\nwanted to do?",
+  "sitios": [
+   "0x3D75B0"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "¡Hola! ¿Querías algo?"
+ },
+ {
+  "id": "0x3D75C0",
+  "en": "Want to do something?",
+  "sitios": [
+   "0x3D763C"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "¿Quieres hacer algo?"
+ },
+ {
+  "id": "0x3D764C",
+  "en": "Somebody has contacted you.{PAUSE 3C}",
+  "sitios": [
+   "0x3D7688"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "Se están comunicando contigo.{PAUSE 3C}"
+ },
+ {
+  "id": "0x3D7690",
+  "en": "Awaiting a response from\\nthe other TRAINER…",
+  "sitios": [
+   "0x3D76DC"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "Esperando respuesta del otro\\nENTRENADOR…"
+ },
+ {
+  "id": "0x3D76E4",
+  "en": "The other TRAINER showed\\nyou their TRAINER CARD.\\pWould you like to show your\\nTRAINER CARD?",
+  "sitios": [
+   "0x18380",
+   "0x3D7914"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "El otro ENTRENADOR te ha mostrado\\nsu FICHA de ENTRENADOR.\\p¿Quieres enseñarle la tuya?"
+ },
+ {
+  "id": "0x3D7924",
+  "en": "Oh, hey! We’re in a chat right now.\\nWant to join us?",
+  "sitios": [
+   "0x3D7A1C"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "¡Eh, hola! ¡Estamos chateando!\\n¿Te apuntas?"
+ },
+ {
+  "id": "0x3D7A2C",
+  "en": "……\\nThe TRAINER appears to be busy…\\p",
+  "sitios": [
+   "0x15F9C",
+   "0x15FD0",
+   "0x17F1C"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "(?)… Parece que el ENTRENADOR\\nestá comunicando…\\p"
+ },
+ {
+  "id": "0x3D7D18",
+  "en": "Sorry! My POKéMON don’t seem to\\nbe feeling too well right now.\\lLet me battle you another time.\\p",
+  "sitios": [
+   "0x3D7DCC"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "Lo siento, pero mis POKéMON\\nno se encuentran muy allá…\\lDejémoslo para otra ocasión.\\p"
+ },
+ {
+  "id": "0x3D7DD4",
+  "en": "Huh? My TRAINER CARD…\\nWhere’d it go now?\\lSorry! I’ll show you another time!\\p",
+  "sitios": [
+   "0x3D7E6C"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "¿Mmm? ¿Dónde habré puesto\\nmi FICHA de ENTRENADOR?…\\l¡Bueno, otra vez será!\\p"
+ },
+ {
+  "id": "0x3D7E74",
+  "en": "If you want to do something with\\nme, just give me a shout!\\p",
+  "sitios": [
+   "0x3D7EE4"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "Cuando quieras que hagamos algo,\\n¡ya sabes dónde estoy!\\p"
+ },
+ {
+  "id": "0x3D7EEC",
+  "en": "Whoops! Sorry, but I have to do\\nsomething else.\\lAnother time, okay?\\p",
+  "sitios": [
+   "0x16138",
+   "0x161E0"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "¡Anda, si yo tenía que hacer\\nun montón de cosas!\\lOtra vez será, ¡lo siento!\\p"
+ },
+ {
+  "id": "0x3D8008",
+  "en": "Oh, sorry!\\nI just can’t right this instant.\\lLet’s chat another time.\\p",
+  "sitios": [
+   "0x3D80A0"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "Lo siento, ahora mismo no me\\nviene bien.\\lYa chatearemos en otro momento.\\p"
+ },
+ {
+  "id": "0x3D80A8",
+  "en": "Whoa!\\nI can tell you’re pretty tough!\\p",
+  "sitios": [
+   "0x3D8210"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "¡Guauuu!\\n¡Sí que sois fuertes!\\p"
+ },
+ {
+  "id": "0x3D8230",
+  "en": "Oh, I see!\\nThis is educational!\\p",
+  "sitios": [
+   "0x3D8374"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "¡Hay cosas que se aprenden\\ndesde pequeño!\\p"
+ },
+ {
+  "id": "0x3D8394",
+  "en": "I’m just showing my TRAINER CARD\\nas my way of greeting.\\p",
+  "sitios": [
+   "0x3D8464"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "Mira mi FICHA de ENTRENADOR.\\p"
+ },
+ {
+  "id": "0x3D8474",
+  "en": "Yeahah!\\nI really wanted this POKéMON!\\p",
+  "sitios": [
+   "0x3D8530"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "¡Yuuuujuu!\\n¡Siempre he querido este POKéMON!\\p"
+ },
+ {
+  "id": "0x3D8B14",
+  "en": "Your trade offer was rejected.\\p",
+  "sitios": [
+   "0x181B0"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "Tu oferta ha sido rechazada.\\p"
+ },
+ {
+  "id": "0x3D8F2C",
+  "en": "Searching for a WIRELESS\\nCOMMUNICATION SYSTEM. Wait...",
+  "sitios": [
+   "0x15768"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "Buscando el sistema de\\nCOMUNICACIÓN INALÁMBRICA…"
+ },
+ {
+  "id": "0x3D92C8",
+  "en": "This is {DYN_00} {DYN_01}’s\\nTRAINER CARD…\\l{DYN_02}\\pPOKéDEX: {DYN_03}\\nTIME:    {DYN_04}:{DYN_05}\\p",
+  "sitios": [
+   "0x18790"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "dialogo",
+  "es": "Ésta es la FICHA de ENTRENADOR\\nde {DYN_00} {DYN_01}…\\l{DYN_02}\\pPOKéDEX: {DYN_03}\\nTIEMPO J.:    {DYN_04}:{DYN_05}\\p"
+ },
+ {
+  "id": "0x3D9384",
+  "en": "Finished checking {DYN_01}’s\\nTRAINER CARD.{PAUSE 3C}",
+  "sitios": [
+   "0x187A0"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "Leída la FICHA de ENTRENADOR\\nde {DYN_01}.{PAUSE 3C}"
+ },
+ {
+  "id": "0x3DBED8",
+  "en": "Canceled reading\\nthe Card.",
+  "sitios": [
+   "0x3DC104"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "Cancelada la lectura\\nde la tarjeta."
+ },
+ {
+  "id": "0x3E15A4",
+  "en": "lÀ  OÚ  vÚ  ",
+  "sitios": [
+   "0x2B198"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "lÀ  OÚ  vÚ  "
+ },
+ {
+  "id": "0x699894",
+  "en": "Á   J",
+  "sitios": [
+   "0x6998B0"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "Á   J"
+ },
+ {
+  "id": "0x699AB8",
+  "en": "Á   J",
+  "sitios": [
+   "0x699AE0"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "Á   J"
+ },
+ {
+  "id": "0x699C28",
+  "en": "Á   x",
+  "sitios": [
+   "0x699C44"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "Á   x"
+ },
+ {
+  "id": "0x7EFCF4",
+  "en": "l l     ",
+  "sitios": [
+   "0x7EFD04"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "l l     "
+ },
+ {
+  "id": "0x81B0C0",
+  "en": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!",
+  "sitios": [
+   "0x10F7C8"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!"
+ },
+ {
+  "id": "0x82751C",
+  "en": "l l     ",
+  "sitios": [
+   "0x82756C"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "l l     "
+ },
+ {
+  "id": "0x828674",
+  "en": "F F     Á {PH_FF} È  \\n",
+  "sitios": [
+   "0x828694"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "F F     Á {PH_FF} È  \\n"
+ },
+ {
+  "id": "0x862504",
+  "en": "was too spicy!",
+  "sitios": [
+   "0x862550"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "demasiado picante!"
+ },
+ {
+  "id": "0x8670FC",
+  "en": "{HIGHLIGHT 02}SAFARI BALLS",
+  "sitios": [
+   "0x9764C"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "{HIGHLIGHT 02}SAFARI BALLS"
+ },
+ {
+  "id": "0x8677D4",
+  "en": "Would you like to forfeit the match\\nand quit now?",
+  "sitios": [
+   "0x8666F4"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "tabla",
+  "es": "¿Quieres abandonar el encuentro\\ny salir?"
+ },
+ {
+  "id": "0x885A24",
+  "en": "Return to\\n{STR_VAR_1}.",
+  "sitios": [
+   "0x1E2DDC",
+   "0x1FD0EC"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "Volver\\n{STR_VAR_1}."
+ },
+ {
+  "id": "0x8E038C",
+  "en": "2003 REGIONAL TOURNEY",
+  "sitios": [
+   "0x8E0710",
+   "0x8E0728",
+   "0x8E0740"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "tabla",
+  "es": "TORNEO REGIONAL 2003"
+ },
+ {
+  "id": "0x8E8234",
+  "en": "{CLEAR 0B}A{CLEAR 06}B{CLEAR 06}C{CLEAR 1A}D{CLEAR 06}E{CLEAR 06}F{CLEAR 1A}others",
+  "sitios": [
+   "0x82DA84"
+  ],
+  "tipo": [
+   "ptr"
+  ],
+  "clase": "suelto",
+  "es": "{CLEAR 0B}A{CLEAR 06}B{CLEAR 06}C{CLEAR 1A}D{CLEAR 06}E{CLEAR 06}F{CLEAR 1A}otros"
+ }
+]

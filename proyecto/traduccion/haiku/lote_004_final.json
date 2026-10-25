@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "0x2C71BD",
+  "clase": "dialogo",
+  "en": "Yes PRINCESS?",
+  "es": "¿Sí, PRINCESA?"
+ },
+ {
+  "id": "0x2C71CB",
+  "clase": "dialogo",
+  "en": "JUNIOR?",
+  "es": "¿JUNIOR?"
+ },
+ {
+  "id": "0x2C71D3",
+  "clase": "dialogo",
+  "en": "PRINCESS, this party was a hastened\\neffort, along with the desire to\\lexclude BOWSER and KAMEK.",
+  "es": "PRINCESA, esta fiesta se ha preparado\\na la carrera, y además queríamos dejar\\lfuera a BOWSER y KAMEK."
+ },
+ {
+  "id": "0x2C7232",
+  "clase": "dialogo",
+  "en": "Let’s have a discussion about that\\nlater.",
+  "es": "Ya hablaremos de eso más tarde."
+ },
+ {
+  "id": "0x2C725C",
+  "clase": "dialogo",
+  "en": "Don’t worry PRINCESS! We’ll get the\\nPOWER STARS before BOWSER does!",
+  "es": "¡No te preocupes, PRINCESA!\\n¡Conseguiremos las ESTRELLAS DE PODER\\lantes que BOWSER!"
+ },
+ {
+  "id": "0x2C72A0",
+  "clase": "dialogo",
+  "en": "I know you both will. Which reminds me,\\nyou still need the POWER STAR from the\\lMUSHROOM KINGDOM.\\pThere’s only one more battle you need\\nto win to get one.",
+  "es": "Sé que lo conseguiréis los dos. Hablando\\nde eso, aún te falta la ESTRELLA DE\\lPODER del REINO CHAMPIÑÓN.\\pSolo tienes que ganar un combate más\\npara conseguirla."
+ },
+ {
+  "id": "0x2C733A",
+  "clase": "dialogo",
+  "en": "That’s right! You hold the MUSHROOM\\nKINGDOM POWER STAR!",
+  "es": "¡Así es! ¡Tienes la ESTRELLA DE PODER\\ndel REINO CHAMPIÑÓN!"
+ },
+ {
+  "id": "0x2C7372",
+  "clase": "dialogo",
+  "en": "I’ll only fight one of you at a time, so\\ndecide who wants to challenge me first.",
+  "es": "Solo lucharé contra uno de vosotros\\na la vez, así que decidid quién quiere\\ldesafiarme primero."
+ },
+ {
+  "id": "0x2C73C3",
+  "clase": "dialogo",
+  "en": "Hey bro, I’m still a little shaken from\\nBOWSER, so you can fight the PRINCESS\\lfirst.\\pHere, I’ll heal your CAPTURES too!",
+  "es": "Eh, hermano, todavía estoy un poco\\nafectado por BOWSER, así que puedes\\lenfrentarte tú primero a la PRINCESA.\\p¡Y toma, también curaré tus CAPTURAS!"
+ },
+ {
+  "id": "0x2C743B",
+  "clase": "dialogo",
+  "en": "LUIGI healed your party!",
+  "es": "¡LUIGI ha curado a tu equipo!"
+ },
+ {
+  "id": "0x2C7454",
+  "clase": "dialogo",
+  "en": "You got this!",
+  "es": "¡Tú puedes!"
+ },
+ {
+  "id": "0x2C7462",
+  "clase": "dialogo",
+  "en": "You should head on back to the WARP\\nZONE, MARIO.\\pThe pipe to WORLD 2 should be open by\\nnow. Good luck!",
+  "es": "Deberías volver a la ZONA DE\\nTELETRANSPORTE, MARIO.\\pLa tubería al MUNDO 2 ya debería estar\\nabierta. ¡Buena suerte!"
+ },
+ {
+  "id": "0x2C74C9",
+  "clase": "dialogo",
+  "en": "I am PRINCESS PEACH of the MUSHROOM\\nKINGDOM, and I accept your challenge!",
+  "es": "¡Soy la PRINCESA PEACH del REINO\\nCHAMPIÑÓN, y acepto tu desafío!"
+ },
+ {
+  "id": "0x2C7513",
+  "clase": "dialogo",
+  "en": "Aww…did I lose?",
+  "es": "¡Ay…! ¿He perdido?"
+ },
+ {
+  "id": "0x2C7523",
+  "clase": "dialogo",
+  "en": "MARIO received the MUSHROOM KINGDOM\\nPOWER STAR!",
+  "es": "¡MARIO ha recibido la ESTRELLA DE PODER\\ndel REINO CHAMPIÑÓN!"
+ },
+ {
+  "id": "0x2C7553",
+  "clase": "dialogo",
+  "en": "With this POWER STAR, you’ll be able to\\nrally and motivate higher leveled\\lteammates!\\pOn top of that, I’d like to give you\\nsomething that could help your team\\lout.",
+  "es": "Con esta ESTRELLA DE PODER podrás\\nanimar y motivar a compañeros de equipo\\lde mayor nivel.\\pAdemás, me gustaría darte algo que\\nle eche una mano a tu equipo."
+ },
+ {
+  "id": "0x2C75F6",
+  "clase": "dialogo",
+  "en": "What I just gave you is a Training\\nModule, or TM for short.\\pIt’s a video that teaches your\\nCAPTURES how to use special moves! This\\lone is called CHARM!",
+  "es": "Lo que acabo de darte es un Módulo de\\nEntrenamiento, o MT para abreviar.\\pEs un vídeo que enseña a tus CAPTURAS\\na usar movimientos especiales.\\l¡Este se llama ENCANTO!"
+ },
+ {
+  "id": "0x2C768E",
+  "clase": "dialogo",
+  "en": "I have one more thing for you, hold on\\njust a moment.",
+  "es": "Tengo una cosa más para ti, espera\\nun momento."
+ },
+ {
+  "id": "0x2C76C4",
+  "clase": "dialogo",
+  "en": "Here MARIO, take this YOSHI EGG. I have\\nfaith that you’ll raise them well.",
+  "es": "Toma, MARIO, este HUEVO YOSHI.\\nConfío en que lo criarás bien."
+ },
+ {
+  "id": "0x2C770F",
+  "clase": "dialogo",
+  "en": "MARIO obtained the YOSHI EGG!",
+  "es": "¡MARIO ha conseguido el HUEVO YOSHI!"
+ },
+ {
+  "id": "0x2C772D",
+  "clase": "dialogo",
+  "en": "The EGG was sent to the CAPTURE\\nSTORAGE SYSTEM.",
+  "es": "El HUEVO se ha enviado al SISTEMA DE\\nALMACENAMIENTO DE CAPTURAS."
+ },
+ {
+  "id": "0x2C775D",
+  "clase": "dialogo",
+  "en": "Ok LUIGI, now it’s your turn. Are you\\nready?",
+  "es": "Vale, LUIGI, ahora te toca a ti.\\n¿Estás listo?"
+ },
+ {
+  "id": "0x2C778A",
+  "clase": "dialogo",
+  "en": "Ready as I’ll ever be, PRINCESS!",
+  "es": "¡Más listo imposible, PRINCESA!"
+ },
+ {
+  "id": "0x2C77AB",
+  "clase": "dialogo",
+  "en": "I’ll catch up with you later, MARIO!",
+  "es": "¡Ya te alcanzaré más tarde, MARIO!"
+ },
+ {
+  "id": "0x2C77D0",
+  "clase": "dialogo",
+  "en": "Congratulations on your first POWER\\nSTAR, MASTER MARIO.\\pTake good care of the YOSHI EGG the\\nPRINCESS gave you.\\pI hear that YOSHI have the capability\\nto turn into a variety of types, so I\\ldaresay it will be a great asset to you\\lin the future.",
+  "es": "Enhorabuena por tu primera ESTRELLA DE\\nPODER, MAESTRO MARIO.\\pCuida bien del HUEVO YOSHI que te ha dado\\nla PRINCESA.\\pOigo que los YOSHI pueden transformarse\\nen varios tipos, así que me atrevo a\\ldecir que serán un gran activo para ti\\len el futuro."
+ },
+ {
+  "id": "0x2C78C2",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, please allow me to heal\\nyour party before you face the\\lPRINCESS.",
+  "es": "MAESTRO MARIO, permíteme curar a\\ntu equipo antes de que te enfrentes a\\lla PRINCESA."
+ },
+ {
+  "id": "0x2C7911",
+  "clase": "dialogo",
+  "en": "Good luck MASTER MARIO!",
+  "es": "¡Buena suerte, MAESTRO MARIO!"
+ },
+ {
+  "id": "0x2C7929",
+  "clase": "dialogo",
+  "en": "Alright bro, wish me luck!",
+  "es": "¡Vale, hermano, deséame suerte!"
+ },
+ {
+  "id": "0x2C7944",
+  "clase": "dialogo",
+  "en": "Good luck bro! I’ll go after you.",
+  "es": "¡Buena suerte, hermano! Voy después\\nde ti."
+ },
+ {
+  "id": "0x2C7966",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD"
+ },
+ {
+  "id": "0x2C7973",
+  "clase": "dialogo",
+  "en": "Hi, MARIO! Are you here for another\\nrematch?",
+  "es": "¡Hola, MARIO! ¿Has venido a por\\notra revancha?"
+ },
+ {
+  "id": "0x2C79A0",
+  "clase": "dialogo",
+  "en": "Great! HAMMER BRO and I am ready to\\nfinally beat you!",
+  "es": "¡Genial! ¡HERMANO MARTILLO y yo estamos\\nlistos para por fin ganarte!"
+ },
+ {
+  "id": "0x2C79D6",
+  "clase": "dialogo",
+  "en": "So that’s how you battle! Thanks a lot,\\nMARIO!",
+  "es": "¡Así que así se combate! ¡Muchas gracias,\\nMARIO!"
+ },
+ {
+  "id": "0x2C7A05",
+  "clase": "dialogo",
+  "en": "Whew! Battling against you is always\\nsuch great practice, MARIO! Although I\\lprobably shouldn’t be using my full team\\llike this if I’m giving out the first\\lPOWER STAR.\\pCome back again if you ever want\\nanother battle!",
+  "es": "¡Uf! Luchar contra ti siempre es una gran\\npráctica, MARIO. Aunque probablemente\\lno debería usar todo mi equipo así si\\lvoy a entregar la primera ESTRELLA\\lDE PODER.\\pVuelve cuando quieras otro combate."
+ },
+ {
+  "id": "0x2C7ADD",
+  "clase": "dialogo",
+  "en": "That’s alright! I’ll be here whenever\\nyou’re ready.",
+  "es": "¡No pasa nada! Estaré aquí cuando\\nestés listo."
+ },
+ {
+  "id": "0x2C7B11",
+  "clase": "dialogo",
+  "en": "MARIO! Surprised to see me?\\pThe PRINCESS is busy with her duties at\\nMUSHROOM HILL, so she asked me to fill\\lin for giving out WORLD 1 POWER STARS!\\pWhich reminds me, we’ve never actually\\nbattled before! What do you say, wanna\\ltake me and my team on?",
+  "es": "¡MARIO! ¿Te sorprende verme?\\pLa PRINCESA está ocupada con\\nsus obligaciones en COLINA\\lDEL CHAMPIÑÓN, así que me ha pedido que\\lla sustituya al entregar las ESTRELLAS\\lDE PODER del MUNDO 1.\\p¡Y, hablando de eso, nunca hemos\\ncombatido de verdad! ¿Qué me dices?\\l¿Te animas a enfrentarte a mí y a\\lmi equipo?"
+ },
+ {
+  "id": "0x2C7C09",
+  "clase": "dialogo",
+  "en": "Alright! I’ll warn you, I don’t hold back!",
+  "es": "¡Vale! ¡Te aviso, no me voy a contener!"
+ },
+ {
+  "id": "0x2C7C34",
+  "clase": "dialogo",
+  "en": "Wow, so that’s what it’s like to be a\\nC.A.P. CHAMPION! Thanks so much for the\\lbattle, MARIO. Let me give you a little\\lsomething for coming all the way out\\lhere to battle me.",
+  "es": "¡Vaya, así se siente ser un CAMPEÓN\\nC.A.P.! Muchas gracias por el combate,\\lMARIO. Déjame darte un pequeño detalle\\lpor haber venido hasta aquí para luchar\\lcontra mí."
+ },
+ {
+  "id": "0x2C7CE2",
+  "clase": "dialogo",
+  "en": "That item will increase the amount of\\nturns SNOW is on the field. It’s useful\\lfor strategies involving HAMMER BRO\\llike my own!\\pBy the way, MARIO. If you ever wanna\\nanother rematch with me, just come find\\lme here! I’m always willing to take you\\lon!",
+  "es": "Ese objeto aumentará los turnos que\\nla NIEVE está en el campo de batalla.\\l¡Es muy útil para estrategias con\\lHERMANO MARTILLO, como las mías!\\pPor cierto, MARIO. Si alguna vez quieres\\notra revancha conmigo, ¡solo tienes que\\lvenir a buscarme aquí! ¡Siempre estoy\\ldispuesto a enfrentarme a ti!"
+ },
+ {
+  "id": "0x2C7E28",
+  "clase": "dialogo",
+  "en": "Don’t worry about taking my rod. I have\\nmore, MARIO!",
+  "es": "No te preocupes por quedarte con\\nmi caña. ¡Tengo más, MARIO!"
+ },
+ {
+  "id": "0x2C7EE6",
+  "clase": "dialogo",
+  "en": "Welcome to the WARP ZONE!",
+  "es": "¡Bienvenido a la ZONA DE TELETRANSPORTE!"
+ },
+ {
+  "id": "0x2C7F00",
+  "clase": "dialogo",
+  "en": "I’m sorry, but we’re currently\\nundergoing scheduled pipe maintenance.\\lPlease come back later.",
+  "es": "Lo siento, pero ahora mismo estamos\\nhaciendo un mantenimiento programado\\lde las tuberías. Vuelve más tarde,\\lpor favor."
+ },
+ {
+  "id": "0x2C7F5E",
+  "clase": "dialogo",
+  "en": "Would you like to warp to TOAD TOWN?",
+  "es": "¿Quieres teletransportarte a\\nVILLA TOAD?"
+ },
+ {
+  "id": "0x2C7F83",
+  "clase": "dialogo",
+  "en": "Goodness! Why is there a KOOPA here?!",
+  "es": "¡Madre mía! ¿Qué hace un KOOPA aquí?"
+ },
+ {
+  "id": "0x2C7FA9",
+  "clase": "dialogo",
+  "en": "Sheesh…",
+  "es": "Vaya…"
+ },
+ {
+  "id": "0x2C7FB1",
+  "clase": "dialogo",
+  "en": "Not all KOOPAs are loyal to BOWSER…",
+  "es": "No todos los KOOPA son leales a BOWSER…"
+ },
+ {
+  "id": "0x2C7FD5",
+  "clase": "dialogo",
+  "en": "Isn’t that right, MARIO? You used\\nto travel alongside quite a few KOOPAS\\pin your time!",
+  "es": "¿A que sí, MARIO? Antes viajabas junto a\\nbastantes KOOPA.\\p¡En aquellos tiempos!"
+ },
+ {
+  "id": "0x2C802C",
+  "clase": "dialogo",
+  "en": "Welcome to the PEACH’S CASTLE WARP\\nZONE! Can I offer you some\\lrefreshments? We also offer CAPs.",
+  "es": "¡Bienvenido a la ZONA DE\\nTELETRANSPORTE del CASTILLO de PEACH!\\l¿Te puedo ofrecer algo de beber?\\lTambién tenemos GORRAS."
+ },
+ {
+  "id": "0x2C80EC",
+  "clase": "dialogo",
+  "en": "Defeat",
+  "es": "Derrota"
+ },
+ {
+  "id": "0x2C80F3",
+  "clase": "dialogo",
+  "en": "Did you see my BALD CLEFT? You can get\\none for yourself if you break some of\\lthe rocks around here with your HAMMER!",
+  "es": "¿Has visto mi CLEFT CALVO? ¡Puedes\\nconseguir uno para ti si rompes algunas\\lde las rocas de aquí con tu MARTILLO!"
+ },
+ {
+  "id": "0x2C823D",
+  "clase": "dialogo",
+  "en": "You cheated, didn’t you!",
+  "es": "¡Has hecho trampa, ¿verdad?!"
+ },
+ {
+  "id": "0x2C8256",
+  "clase": "dialogo",
+  "en": "Can’t follow the rules if you don’t play\\nthe game!",
+  "es": "¡No se pueden seguir las reglas si no\\njuegas de verdad!"
+ },
+ {
+  "id": "0x2C8289",
+  "clase": "dialogo",
+  "en": "We can’t cheat if we don’t play the game…",
+  "es": "No podemos hacer trampa si no jugamos\\nde verdad…"
+ },
+ {
+  "id": "0x2C82B3",
+  "clase": "dialogo",
+  "en": "This is bad! We gotta tell the boss!",
+  "es": "¡Esto es malo! ¡Tenemos que avisar\\nal jefe!"
+ },
+ {
+  "id": "0x2C82D8",
+  "clase": "dialogo",
+  "en": "Trainer 3",
+  "es": "Entrenador 3"
+ },
+ {
+  "id": "0x2C82E2",
+  "clase": "dialogo",
+  "en": "Defeat",
+  "es": "Derrota"
+ },
+ {
+  "id": "0x2C82E9",
+  "clase": "dialogo",
+  "en": "Defeated",
+  "es": "Derrotado"
+ },
+ {
+  "id": "0x2C82F2",
+  "clase": "dialogo",
+  "en": "Did you know certain party members\\ncan evolve?",
+  "es": "¿Sabías que algunos miembros del equipo\\npueden evolucionar?"
+ },
+ {
+  "id": "0x2C8321",
+  "clase": "dialogo",
+  "en": "Hohoho! Well done taking down my\\nevolved CAPTURE! Here, let me heal your\\lparty as a reward.",
+  "es": "¡Jo, jo, jo! ¡Bien hecho al derrotar a\\nmi CAPTURA evolucionada! Toma, déjame\\lcurar a tu equipo como recompensa."
+ },
+ {
+  "id": "0x2C837D",
+  "clase": "dialogo",
+  "en": "The exit to the warp pipe is just up\\nahead, you’re in the home stretch!",
+  "es": "La salida de la tubería warp está justo\\nahí delante, ¡ya estás en la recta final!"
+ },
+ {
+  "id": "0x2C83C5",
+  "clase": "dialogo",
+  "en": "Your luck ends here MARIO!",
+  "es": "¡Tu suerte se acaba aquí, MARIO!"
+ },
+ {
+  "id": "0x2C83E0",
+  "clase": "dialogo",
+  "en": "I thought my party was pretty good.",
+  "es": "Creía que mi equipo era bastante bueno."
+ },
+ {
+  "id": "0x2C8455",
+  "clase": "dialogo",
+  "en": "Lava fishing sure is unique, isn’t it?",
+  "es": "La pesca en lava sí que es única,\\n¿verdad?"
+ },
+ {
+  "id": "0x2C847C",
+  "clase": "dialogo",
+  "en": "That’s right! You can fish in lava.\\nThough you won’t be hooking much more\\lthan PODOBOO…",
+  "es": "¡Así es! Se puede pescar en lava. Aunque\\nno vas a sacar mucho más que PODOBOO…"
+ },
+ {
+  "id": "0x2C9023",
+  "clase": "dialogo",
+  "en": "The rock seems to emit a calming aura…",
+  "es": "La roca parece emitir\\nun aura tranquilizadora…"
+ },
+ {
+  "id": "0x2C904A",
+  "clase": "dialogo",
+  "en": "Your party was healed!",
+  "es": "¡Tu equipo se ha curado!"
+ },
+ {
+  "id": "0x2C906B",
+  "clase": "dialogo",
+  "en": "It seems the rock wasn’t the only\\nmystery this tower was holding! Never\\lthought we’d find a way to the top…",
+  "es": "Parece que la roca no era el único\\nmisterio que guardaba esta torre.\\l¡Nunca pensé que encontraríamos\\lun camino hasta la cima…!"
+ },
+ {
+  "id": "0x2C90D7",
+  "clase": "dialogo",
+  "en": "This rock is quite mysterious. It seems\\nto have special healing properties,\\lmaking this a rest stop of sorts for\\ltravelers.",
+  "es": "Esta roca es bastante misteriosa.\\nParece tener propiedades curativas\\lespeciales, lo que la convierte en\\luna especie de parada de descanso\\lpara viajeros."
+ },
+ {
+  "id": "0x2C9161",
+  "clase": "dialogo",
+  "en": "Oh, MARIO…",
+  "es": "Ay, MARIO…"
+ },
+ {
+  "id": "0x2C916C",
+  "clase": "dialogo",
+  "en": "I hate to admit it, but I’m not quite up\\nto the C.A.P. CHALLENGE. I feel bad for\\lmy JABBLE partner though. Would you\\lmind taking them with you, MARIO?",
+  "es": "Odio admitirlo, pero no estoy a la altura\\ndel DESAFÍO C.A.P. Aunque me da pena\\lmi compañero PINCHITO. ¿Te importaría\\lllevarlo contigo, MARIO?"
+ },
+ {
+  "id": "0x2C9203",
+  "clase": "dialogo",
+  "en": "Thanks, MARIO!",
+  "es": "¡Gracias, MARIO!"
+ },
+ {
+  "id": "0x2C9212",
+  "clase": "dialogo",
+  "en": "{PLAYER} received JABBLE!",
+  "es": "¡{PLAYER} ha recibido a PINCHITO!"
+ },
+ {
+  "id": "0x2C9226",
+  "clase": "dialogo",
+  "en": "JABBLE was sent to the PC.",
+  "es": "PINCHITO ha sido enviado al PC."
+ },
+ {
+  "id": "0x2C9241",
+  "clase": "dialogo",
+  "en": "Aw…",
+  "es": "Ay…"
+ },
+ {
+  "id": "0x2C9245",
+  "clase": "dialogo",
+  "en": "Hey MARIO!\\pHow’s my JABBLE doing?",
+  "es": "¡Eh, MARIO!\\p¿Qué tal le va a mi PINCHITO?"
+ },
+ {
+  "id": "0x2C9274",
+  "clase": "dialogo",
+  "en": "I knew it! I knew there was a way up the\\ntower! I can’t wait ’til someone gets up\\lthere and gives KAMEK what’s coming to\\lhim!",
+  "es": "¡Lo sabía! ¡Sabía que había una forma\\nde subir a la torre! Estoy deseando que\\lalguien llegue arriba y le dé a KAMEK\\llo que se merece."
+ },
+ {
+  "id": "0x2C92F2",
+  "clase": "dialogo",
+  "en": "Feeling lost, MARIO? I’ve heard we\\nshould check ALL the rocks in here, but\\lI don’t know why.",
+  "es": "¿Perdido, MARIO? He oído que deberíamos\\nrevisar TODAS las rocas de aquí dentro,\\lpero no sé por qué."
+ },
+ {
+  "id": "0x2C934F",
+  "clase": "dialogo",
+  "en": "I wonder what’s up with this tower… I\\ncan’t understand a single thing on\\lthese weird rocks.",
+  "es": "Me pregunto qué pasa con esta torre…\\nNo entiendo ni una palabra de estas\\lrocas tan raras."
+ },
+ {
+  "id": "0x2C93AB",
+  "clase": "dialogo",
+  "en": "I was told that I could get to METRO\\nKINGDOM through this tower, but there’s\\lno way to the top! What a scam!",
+  "es": "Me dijeron que podía llegar a REINO\\nURBANO por esta torre, ¡pero no hay\\lforma de llegar arriba! ¡Menuda estafa!"
+ },
+ {
+  "id": "0x2C9418",
+  "clase": "dialogo",
+  "en": "A way up! Finally, I can get out of here!",
+  "es": "¡Un camino hacia arriba! ¡Por fin puedo\\nsalir de aquí!"
+ },
+ {
+  "id": "0x2C9442",
+  "clase": "dialogo",
+  "en": "I’m sorry, but the path to METRO\\nKINGDOM has been closed off by KAMEK.\\pIf only there was something we could\\ndo…",
+  "es": "Lo siento, pero KAMEK ha cerrado\\nel camino a REINO URBANO.\\pSi solo hubiera algo que\\npudiéramos hacer…"
+ },
+ {
+  "id": "0x2C94B2",
+  "clase": "dialogo",
+  "en": "The way up is back! Now we can finally\\ncommunicate with METRO KINGDOM again\\land get these tourists out of here!",
+  "es": "¡El camino hacia arriba ha vuelto!\\n¡Ahora por fin podemos volver a\\lcomunicarnos con REINO URBANO y sacar\\lde aquí a estos turistas!"
+ },
+ {
+  "id": "0x2C9522",
+  "clase": "dialogo",
+  "en": "The tower’s secret has already been\\nunlocked.",
+  "es": "El secreto de la torre ya ha\\nsido desbloqueado."
+ },
+ {
+  "id": "0x2C9550",
+  "clase": "dialogo",
+  "en": "There’s something engraved on the\\nrock…",
+  "es": "Hay algo grabado en la roca…"
+ },
+ {
+  "id": "0x2C9578",
+  "clase": "dialogo",
+  "en": "Touch the strange marking?",
+  "es": "¿Tocar la extraña marca?"
+ },
+ {
+  "id": "0x2C9593",
+  "clase": "dialogo",
+  "en": "Something jumped out to attack you!",
+  "es": "¡Algo ha saltado para atacarte!"
+ },
+ {
+  "id": "0x2C95B7",
+  "clase": "dialogo",
+  "en": "You heard a clicking noise!",
+  "es": "¡Has oído un chasquido!"
+ },
+ {
+  "id": "0x2C95D3",
+  "clase": "dialogo",
+  "en": "You decided to not touch the rock.",
+  "es": "Has decidido no tocar la roca."
+ },
+ {
+  "id": "0x2C95F6",
+  "clase": "dialogo",
+  "en": "II",
+  "es": "II"
+ },
+ {
+  "id": "0x2C95F9",
+  "clase": "dialogo",
+  "en": "I…I",
+  "es": "I…I"
+ },
+ {
+  "id": "0x2C9605",
+  "clase": "dialogo",
+  "en": "Something changed in the tower!",
+  "es": "¡Algo ha cambiado en la torre!"
+ },
+ {
+  "id": "0x2C9625",
+  "clase": "dialogo",
+  "en": "Hey, MARIO! You better come over here.",
+  "es": "¡Eh, MARIO! Mejor ven para acá."
+ },
+ {
+  "id": "0x2C964C",
+  "clase": "dialogo",
+  "en": "Strange rocks, right? Don’t worry if you\\ncan’t solve their riddles, the ancient\\lTOSTARENAN language has been lost for\\lyears.\\pI called up an archaeologist to help us\\nout with the tower, and they should be\\lhere at any moment.",
+  "es": "Rocas raras, ¿verdad? No te preocupes\\nsi no sabes resolver sus acertijos,\\lel antiguo idioma SOLTITLECO se perdió\\lhace años.\\pHe llamado a un arqueólogo para que\\nnos ayude con la torre, y debería estar\\laquí en cualquier momento."
+ },
+ {
+  "id": "0x2C972C",
+  "clase": "dialogo",
+  "en": "That should be them now. CAPTAIN! Over\\nhere!",
+  "es": "Deben de ser ellos. ¡CAPITÁN! ¡Por aquí!"
+ },
+ {
+  "id": "0x2C9759",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD"
+ },
+ {
+  "id": "0x2C9766",
+  "clase": "dialogo",
+  "en": "MARIO! You’re here too?",
+  "es": "¡MARIO! ¿Tú también estás aquí?"
+ },
+ {
+  "id": "0x2C977E",
+  "clase": "dialogo",
+  "en": "You know the CAPTAIN, MARIO?",
+  "es": "¿Conoces al CAPITÁN, MARIO?"
+ },
+ {
+  "id": "0x2C979B",
+  "clase": "dialogo",
+  "en": "Of course we know each other! We just\\nwent through the entire JUNGLE\\lKINGDOM together!",
+  "es": "¡Claro que nos conocemos! ¡Acabamos de\\natravesar juntos el REINO DE LA JUNGLA!"
+ },
+ {
+  "id": "0x2C97F2",
+  "clase": "dialogo",
+  "en": "So that’s what had you away for so long,\\neh? Well never mind that, we’ve got a\\lpuzzle that needs solving!",
+  "es": "¿Así que eso es lo que te ha tenido\\ntanto tiempo fuera? Bueno, da igual.\\l¡Tenemos un acertijo que resolver!"
+ },
+ {
+  "id": "0x2C985C",
+  "clase": "dialogo",
+  "en": "Right, the TOSTARENAN ROCKS, right?\\nThis one is easy.\\pAll you gotta do is touch all of the\\nrocks and then go to the center one!",
+  "es": "Vale, las ROCAS SOLTITLECO, ¿verdad?\\nEsta es fácil.\\pTodo lo que tienes que hacer es tocar\\ntodas las rocas y luego ir a la del centro."
+ },
+ {
+  "id": "0x2C98DC",
+  "clase": "dialogo",
+  "en": "Huh? You already touched all the rocks?\\nPerfect! Then all we gotta do is touch\\lthis one, and the way should open.",
+  "es": "¿Eh? ¿Ya has tocado todas las rocas?\\n¡Perfecto! Entonces solo tenemos que\\ltocar esta, y el camino debería abrirse."
+ },
+ {
+  "id": "0x2C994E",
+  "clase": "dialogo",
+  "en": "Woah! Where’d that ladder come from?",
+  "es": "¡Uau! ¿De dónde ha salido esa escalera?"
+ },
+ {
+  "id": "0x2C9973",
+  "clase": "dialogo",
+  "en": "Hah! I knew it! That’ll lead you right to\\nthe top of the TOWER!",
+  "es": "¡Ja! ¡Lo sabía! ¡Eso te llevará directo a\\nla cima de la TORRE!"
+ },
+ {
+  "id": "0x2C99B3",
+  "clase": "dialogo",
+  "en": "You want me to come with you again?\\nSorry MARIO, but I gotta be heading\\lback into the desert. Besides, you\\lshouldn’t rely on me so much.\\pI’m sure we’ll get a chance to work\\ntogether again sometime in the future,\\lbut for now, it’s goodbye once more!",
+  "es": "¿Quieres que vuelva a acompañarte?\\nLo siento, MARIO, pero tengo que\\lvolver al desierto. Además, no deberías\\ldepender tanto de mí.\\pSeguro que algún día volvemos a trabajar\\njuntos, pero por ahora, ¡adiós otra vez!"
+ },
+ {
+  "id": "0x2C9AAC",
+  "clase": "dialogo",
+  "en": "Gone, just like that.\\pWell, you better not waste any time.\\nKAMEK is up there, and he needs to be\\lstopped!",
+  "es": "Se ha ido, así sin más.\\pBueno, más te vale no perder el tiempo.\\nKAMEK está ahí arriba, ¡y hay\\lque detenerlo!"
+ },
+ {
+  "id": "0x2C9B8B",
+  "clase": "dialogo",
+  "en": "Why is it so c-cold…",
+  "es": "¿P-por qué hace tanto f-frío…?"
+ },
+ {
+  "id": "0x2C9BA0",
+  "clase": "dialogo",
+  "en": "MARIO! Hurry, I think I’m gonna freeze\\nto death. Point me to the way out of\\lhere!",
+  "es": "¡MARIO! ¡Date prisa, creo que me voy a\\ncongelar! ¡Indícame la salida de aquí!"
+ },
+ {
+  "id": "0x2CA18B",
+  "clase": "dialogo",
+  "en": "Welcome to TOSTARENA. We’re a bit of a\\nsmall town, but our role as a rest stop\\lis quite important! We get all sorts of\\lfolk coming and going.",
+  "es": "Bienvenido a SOLTITLÁN. Aunque somos\\npequeños, nuestra función como\\lparada de descanso es muy importante.\\lPor aquí pasa todo tipo de viajeros."
+ },
+ {
+  "id": "0x2CA219",
+  "clase": "dialogo",
+  "en": "Whew… Am I almost to the tower? I need\\nto get to METRO KINGDOM as fast as\\lpossible!",
+  "es": "Uf… ¿Estoy cerca de la torre? ¡Necesito\\nllegar a REINO URBANO lo antes posible!"
+ },
+ {
+  "id": "0x2CA26D",
+  "clase": "dialogo",
+  "en": "Hey there, come on in! We’ve got a rest\\nstop set up inside for estranged\\ltourists.",
+  "es": "¡Eh, pasa! Tenemos aquí dentro\\nuna parada de descanso preparada para\\lturistas desorientados."
+ },
+ {
+  "id": "0x2CA2C0",
+  "clase": "dialogo",
+  "en": "Wow… the desert sure is vast. Hard to\\nimagine crossing it all.",
+  "es": "Vaya… el desierto sí que es inmenso.\\nCuesta imaginar cruzarlo entero."
+ },
+ {
+  "id": "0x2CA2FF",
+  "clase": "dialogo",
+  "en": "Isn’t the TOSTARENA desert amazing?\\nThere’s so much history to explore\\lhere!",
+  "es": "¿A que el desierto de SOLTITLÁN es\\nincreíble? ¡Hay muchísima historia por\\lexplorar aquí!"
+ },
+ {
+  "id": "0x2CA351",
+  "clase": "dialogo",
+  "en": "Alright local heroes!\\nLet’s use our powers for good!",
+  "es": "¡Vale, héroes locales! ¡Usemos nuestros\\npoderes para el bien!"
+ },
+ {
+  "id": "0x2CA38A",
+  "clase": "dialogo",
+  "en": "Sometimes I’ll play along in KIDD’s\\ngames, if it means getting out of work.",
+  "es": "A veces sigo los juegos de KIDD,\\nsi con eso me libro del trabajo."
+ },
+ {
+  "id": "0x2CA3D6",
+  "clase": "suelto",
+  "en": "PAPA T.",
+  "es": "PAPA T."
+ },
+ {
+  "id": "0x2CA3DE",
+  "clase": "dialogo",
+  "en": "KIDD over there likes playing heroes\\nwith us. Who am I to say no, he even gave\\lus rocks glued to nuts.",
+  "es": "A KIDD de allí le gusta jugar a los héroes\\ncon nosotros. ¿Quién soy yo para decir\\lque no? ¡Hasta nos ha dado rocas\\lpegadas a nueces!"
+ },
+ {
+  "id": "0x2CA449",
+  "clase": "dialogo",
+  "en": "Meow.",
+  "es": "Miau."
+ },
+ {
+  "id": "0x2CA44F",
+  "clase": "dialogo",
+  "en": "Don’t tell them I can talk.",
+  "es": "No les digas que sé hablar."
+ },
+ {
+  "id": "0x2CA470",
+  "clase": "dialogo",
+  "en": "SMASH! SMASH!! SMASH!!!",
+  "es": "¡PUM! ¡PUM!! ¡PUM!!!"
+ },
+ {
+  "id": "0x2CA493",
+  "clase": "dialogo",
+  "en": "What does the young KOOPA KING even\\nwant with these… UMBRELLAS? Better\\lnot to question his orders actually.",
+  "es": "¿Qué querrá el joven REY KOOPA\\ncon estas… SOMBRILLAS? Mejor no\\lcuestionar sus órdenes, la verdad."
+ },
+ {
+  "id": "0x2CA4FF",
+  "clase": "dialogo",
+  "en": "Huh? MARIO? I’m not doing anything\\nsinister, I promise!",
+  "es": "¿Eh? ¿MARIO? ¡No estoy haciendo nada\\nsiniestro, te lo prometo!"
+ },
+ {
+  "id": "0x2CA537",
+  "clase": "dialogo",
+  "en": "The young lord is gonna kill me…",
+  "es": "El joven señor me va a matar…"
+ },
+ {
+  "id": "0x2CA558",
+  "clase": "dialogo",
+  "en": "Is this what I was meant to snatch?\\nDoesn’t look very important…",
+  "es": "¿Esto es lo que se suponía que tenía que\\nrobar? No parece muy importante…"
+ },
+ {
+  "id": "0x2CA599",
+  "clase": "dialogo",
+  "en": "What’s that? What am I doing in this\\ncorner? Nothing, now scram!",
+  "es": "¿Qué? ¿Qué hago yo en esta esquina?\\n¡Nada, ahora lárgate!"
+ },
+ {
+  "id": "0x2CA5DA",
+  "clase": "dialogo",
+  "en": "Oh nonono… This is NOT going to end well\\nfor me. I’ll make sure you regret this,\\lMARIO!",
+  "es": "¡Oh, no, no, no… esto NO va a acabar bien\\npara mí! ¡Te vas a arrepentir de esto,\\lMARIO!"
+ },
+ {
+  "id": "0x2CA632",
+  "clase": "dialogo",
+  "en": "It seems the KOOPA dropped something…",
+  "es": "Parece que el KOOPA ha soltado algo…"
+ },
+ {
+  "id": "0x2CA658",
+  "clase": "dialogo",
+  "en": "MARIO picked up two UMBRELLAS!",
+  "es": "¡MARIO ha recogido dos SOMBRILLAS!"
+ },
+ {
+  "id": "0x2CA677",
+  "clase": "dialogo",
+  "en": "Better return these to their rightful\\nowner!",
+  "es": "¡Mejor devolverlas a su legítimo dueño!"
+ },
+ {
+  "id": "0x2CA6A4",
+  "clase": "dialogo",
+  "en": "Sorry, we can’t let you pass MARIO.\\pThe sandstorm between TOSTARENA and\\nSARASALAND makes traveling too\\lchallenging.\\pMaybe come back in, say, months from\\nnow once the dust has settled?",
+  "es": "Lo siento, MARIO, pero no podemos\\ndejarte pasar.\\pLa tormenta de arena entre SOLTITLÁN\\ny SASARALAND hace que viajar sea\\ldemasiado complicado.\\pQuizá vuelvas dentro de unos meses,\\ncuando se haya asentado el polvo, ¿vale?"
+ },
+ {
+  "id": "0x2CA75C",
+  "clase": "dialogo",
+  "en": "Hey! Thanks to you, we were able to\\nunfreeze everyone! Thanks so much!",
+  "es": "¡Eh! ¡Gracias a ti hemos\\npodido descongelar a todos!\\l¡Muchísimas gracias!"
+ },
+ {
+  "id": "0x2CA7A3",
+  "clase": "dialogo",
+  "en": "Get that wand away from KAMEK, please!",
+  "es": "¡Aparta esa varita de KAMEK, por favor!"
+ },
+ {
+  "id": "0x2CA7CA",
+  "clase": "dialogo",
+  "en": "Hey there!",
+  "es": "¡Eh, hola!"
+ },
+ {
+  "id": "0x2CA7E0",
+  "clase": "dialogo",
+  "en": "Did you come from TOAD TOWN? Sorry\\nabout the WARP PIPE not working\\lproperly. We’ve been running into some\\lissues and could really use the help.",
+  "es": "¿Vienes de VILLA TOAD? Perdona por\\nlo de la TUBERÍA, que no funciona bien.\\lHemos tenido algunos problemas y de\\lverdad necesitamos ayuda."
+ },
+ {
+  "id": "0x2CA870",
+  "clase": "dialogo",
+  "en": "All the tourists bound for METRO\\nKINGDOM are getting a little antsy\\labout being blocked in.",
+  "es": "Todos los turistas que iban a\\nREINO URBANO están empezando a\\limpacientarse por haber quedado\\lbloqueados aquí."
+ },
+ {
+  "id": "0x2CA8CC",
+  "clase": "dialogo",
+  "en": "And lastly, we have KAMEK trying to\\nfreeze the entire desert!",
+  "es": "Y, por último, ¡tenemos a KAMEK\\nintentando congelar todo el desierto!"
+ },
+ {
+  "id": "0x2CA93C",
+  "clase": "dialogo",
+  "en": "Don’t worry! TOADSWORTH will figure\\nsomething out!",
+  "es": "¡No te preocupes! MAESTRO KINOPIO\\nencontrará una solución."
+ },
+ {
+  "id": "0x2CA96F",
+  "clase": "dialogo",
+  "en": "MARIO, is that you! Thank goodness, our\\ntrip is saved!",
+  "es": "¡MARIO, eres tú! ¡Menos mal, nuestro viaje\\nestá salvado!"
+ },
+ {
+  "id": "0x2CA9A6",
+  "clase": "dialogo",
+  "en": "Tch… I didn’t even wanna go to METRO\\nKINGDOM in the first place, and now I’m\\lstuck in this unbearable desert!",
+  "es": "Tss… ¡Ni siquiera quería ir\\na REINO URBANO al principio,\\ly ahora me tengo que aguantar este\\ldesierto insoportable!"
+ },
+ {
+  "id": "0x2CAA14",
+  "clase": "dialogo",
+  "en": "Welcome to TOSTARENA! Sorry about the\\nPIPE issue, although you can still get\\lto METRO KINGDOM through the painting\\lin the TOWER!",
+  "es": "¡Bienvenido a SOLTITLÁN!\\nPerdona por el problema con la tubería,\\launque todavía puedes llegar a REINO\\lURBANO a través del cuadro de la TORRE."
+ },
+ {
+  "id": "0x2CAA95",
+  "clase": "suelto",
+  "en": "TOADSWORTH",
+  "es": "MAESTRO KINOPIO"
+ },
+ {
+  "id": "0x2CAAA0",
+  "clase": "dialogo",
+  "en": "Ah, MASTER MARIO! Thank you so much for\\nrescuing my cohort. Thanks to you, we\\lcan get back to our trip to the METRO\\lKINGDOM.\\pHere, take this is a token of our\\nappreciation.",
+  "es": "¡Ah, MAESTRO MARIO! Muchísimas gracias\\npor rescatar a mi compañero. Gracias a\\lti podremos seguir con nuestro viaje a\\lREINO URBANO.\\pToma, esto es un detalle de\\nnuestro agradecimiento."
+ },
+ {
+  "id": "0x2CAB4D",
+  "clase": "dialogo",
+  "en": "That item is one of the PRINCESS’\\nfavorite TMs! It contains the move\\lRETURN, and I am certain you can put it\\lto good use.\\pNow then, I must escort these toads to\\nNEW DONK CITY, posthaste!",
+  "es": "Ese objeto es una de las MT favoritas\\nde la PRINCESA. Contiene el movimiento\\lRETROCESO, y estoy seguro de que\\lle sacarás buen partido.\\p¡Ahora debo escoltar a estos TOAD hasta\\nNUEVA DONK sin demora!"
+ },
+ {
+  "id": "0x2CAC08",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, have you had any luck\\nfinding any of the TOADs?",
+  "es": "MAESTRO MARIO, ¿has tenido suerte\\nencontrando a alguno de los TOAD?"
+ },
+ {
+  "id": "0x2CAC46",
+  "clase": "dialogo",
+  "en": "MASTER MARIO! Were you also attempting\\nto go to the METRO KINGDOM?",
+  "es": "¡MAESTRO MARIO! ¿Tú también intentabas\\nir a REINO URBANO?"
+ },
+ {
+  "id": "0x2CAC89",
+  "clase": "dialogo",
+  "en": "I was given the duty of bringing this\\ngroup of TOADs there as well, although\\lit seems we’ve found ourselves stuck\\lhere.",
+  "es": "A mí también me encargaron llevar a este\\ngrupo de TOAD hasta allí, aunque parece\\lque nos hemos quedado atascados aquí."
+ },
+ {
+  "id": "0x2CAD01",
+  "clase": "dialogo",
+  "en": "What’s worse, some of our group has\\ngotten lost in the desert! MASTER\\lMARIO, I wish to ask for your help in\\lthis matter, although I feel I must\\ltest you in order to ensure you are\\lprepared for the harsh desert.\\pAre you ready to do battle?",
+  "es": "Y lo peor es que algunos del grupo se han\\nperdido en el desierto. MAESTRO MARIO,\\lquisiera pedirte ayuda con este asunto,\\launque creo que antes debo ponerte a\\lprueba para asegurarme de que estás\\lpreparado para el duro desierto.\\p¿Estás listo para el combate?"
+ },
+ {
+  "id": "0x2CADF0",
+  "clase": "dialogo",
+  "en": "Do your best, MASTER MARIO!",
+  "es": "¡Haz lo que puedas, MAESTRO MARIO!"
+ },
+ {
+  "id": "0x2CAE0C",
+  "clase": "dialogo",
+  "en": "Stupendous job, MASTER MARIO.",
+  "es": "Magnífico trabajo, MAESTRO MARIO."
+ },
+ {
+  "id": "0x2CAE2A",
+  "clase": "dialogo",
+  "en": "No worries, come back when you are\\nbetter equipped.",
+  "es": "No pasa nada. Vuelve cuando estés\\nmejor equipado."
+ },
+ {
+  "id": "0x2CAE5E",
+  "clase": "dialogo",
+  "en": "MASTER MARIO, are you sufficiently\\nprepared this time?",
+  "es": "MAESTRO MARIO, ¿estás lo bastante\\npreparado esta vez?"
+ },
+ {
+  "id": "0x2CAE95",
+  "clase": "dialogo",
+  "en": "Excellent job as always, MASTER MARIO.\\nI apologize for testing you, but I felt\\lit necessary.\\pNow then, about the lost TOADs.",
+  "es": "Excelente trabajo, como siempre, MAESTRO\\nMARIO. Te pido disculpas por ponerte a\\lprueba, pero lo consideré necesario.\\pBien, en cuanto a los TOAD perdidos."
+ },
+ {
+  "id": "0x2CAF12",
+  "clase": "dialogo",
+  "en": "I’ve marked down their likely locations\\nin your QUEST BOOK. I hope you are able\\lto deliver them to safety.",
+  "es": "He anotado sus posibles ubicaciones\\nen tu LIBRO DE MISIONES. Espero que\\lpuedas llevarlos a salvo."
+ },
+ {
+  "id": "0x2CAF7D",
+  "clase": "dialogo",
+  "en": "Hey, thanks again! That quicksand came\\nout of nowhere…",
+  "es": "¡Eh, gracias otra vez! Esas arenas\\nmovedizas han aparecido de la nada…"
+ },
+ {
+  "id": "0x2CAFB4",
+  "clase": "dialogo",
+  "en": "Thanks for finding me, MARIO! That\\nledge was scary, but TOADSWORTH is even\\lscarier when upset!",
+  "es": "¡Gracias por encontrarme, MARIO!\\nEse saliente daba miedo, pero MAESTRO\\lKINOPIO da todavía más miedo cuando\\lse enfada."
+ },
+ {
+  "id": "0x2CB013",
+  "clase": "dialogo",
+  "en": "The tower is all-consuming… I don’t\\nthink I wanna go to METRO KINGDOM if it\\linvolves going back in there.",
+  "es": "La torre lo consume todo… No creo que\\nquiera ir a REINO URBANO si implica\\lvolver a entrar ahí."
+ },
+ {
+  "id": "0x2CB07D",
+  "clase": "dialogo",
+  "en": "TOSTARENA CAPTURE CENTER",
+  "es": "CENTRO DE CAPTURAS SOLTITLÁN"
+ },
+ {
+  "id": "0x2CB096",
+  "clase": "dialogo",
+  "en": "TOSTARENA GENERAL STORE",
+  "es": "TIENDA GENERAL SOLTITLÁN"
+ },
+ {
+  "id": "0x2CB0B4",
+  "clase": "dialogo",
+  "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?",
+  "es": "¡Eh, es MARIO!\\p¿Me conoces? ¡Todavía no, pero pronto\\nlo harás!\\pMe llamo FRANK OTTO, pero puedes llamarme\\nFOTTO. ¡Me encanta hacer fotos a\\lla gente que juega al DESAFÍO C.A.P.!\\p¿Puedo hacerte una foto y subirla\\na internet?"
+ },
+ {
+  "id": "0x2CB194",
+  "clase": "dialogo",
+  "en": "Your photo in TOSTARENA should be\\nposted now!\\pJust go to my account\\nfottocap.bsky.social!",
+  "es": "¡Tu foto de SOLTITLÁN ya debería\\nestar publicada!\\p¡Solo tienes que entrar en mi cuenta,\\nfottocap.bsky.social!"
+ },
+ {
+  "id": "0x2CB1EE",
+  "clase": "dialogo",
+  "en": "Hey, MARIO! It’s me, FOTTO!\\pWant a picture taken for your time in\\nTOSTARENA?",
+  "es": "¡Eh, MARIO! ¡Soy yo, FOTTO!\\p¿Quieres que te hagamos una foto por\\ntu estancia en SOLTITLÁN?"
+ },
+ {
+  "id": "0x2CB337",
+  "clase": "dialogo",
+  "en": "TOADSWORTH has been really helpful with\\nkeeping everyone calm.",
+  "es": "MAESTRO KINOPIO ha sido de gran ayuda\\npara mantener la calma a todo el mundo."
+ },
+ {
+  "id": "0x2CB376",
+  "clase": "dialogo",
+  "en": "Two, four, six, eight!\\nWho do we appreciate?\\pThat’s ba-by yo-shi,\\nhe’s always up to somethin!",
+  "es": "¡Dos, cuatro, seis, ocho!\\n¿A quién celebramos?\\p¡Es el pequeño Yoshi, siempre\\nanda liándola!"
+ },
+ {
+  "id": "0x2CB3D4",
+  "clase": "dialogo",
+  "en": "Alright, let’s take that one more time.",
+  "es": "Vale, vamos a repetirlo una vez más."
+ },
+ {
+  "id": "0x2CB3FC",
+  "clase": "dialogo",
+  "en": "Palm so loud, you can track our trail,\\pflaunt my style, but it’s not for sale!",
+  "es": "Palmas tan fuertes que se siguen\\nnuestras huellas,\\pluzco mi estilo, ¡pero no está en venta!"
+ },
+ {
+  "id": "0x2CB44B",
+  "clase": "dialogo",
+  "en": "Gold across my smile, while I count my\\nscales,\\pI been out my mind, get from out my\\ntrails!",
+  "es": "Oro en mi sonrisa mientras cuento\\nmis escamas,\\p¡me he vuelto loco, fuera de mi camino!"
+ },
+ {
+  "id": "0x2CB4A6",
+  "clase": "dialogo",
+  "en": "Rip the cord with no parachute!",
+  "es": "¡Tira de la cuerda sin paracaídas!"
+ },
+ {
+  "id": "0x2CB4C6",
+  "clase": "dialogo",
+  "en": "We up in the core and we prepared to\\nshoot!",
+  "es": "¡Estamos en el núcleo y listos\\npara disparar!"
+ },
+ {
+  "id": "0x2CB4F2",
+  "clase": "dialogo",
+  "en": "Rigor mortis - you scared to move!",
+  "es": "Rigor mortis: ¡tienes miedo de moverte!"
+ },
+ {
+  "id": "0x2CB515",
+  "clase": "suelto",
+  "en": "BOTH",
+  "es": "AMBOS"
+ },
+ {
+  "id": "0x2CB51A",
+  "clase": "dialogo",
+  "en": "Our spirit enormous, we could never\\nlose!",
+  "es": "¡Nuestro espíritu es enorme,\\nnunca podríamos perder!"
+ },
+ {
+  "id": "0x2CB544",
+  "clase": "dialogo",
+  "en": "That’s it bro!\\nLocked in!",
+  "es": "¡Eso es, hermano! ¡Concentrados\\nal máximo!"
+ },
+ {
+  "id": "0x2CB5AB",
+  "clase": "dialogo",
+  "en": "Defeat",
+  "es": "Derrota"
+ },
+ {
+  "id": "0x2CB5B2",
+  "clase": "dialogo",
+  "en": "Need 2 mons",
+  "es": "Necesitas 2 CAPTURAS"
+ },
+ {
+  "id": "0x2CB749",
+  "clase": "dialogo",
+  "en": "The heat…",
+  "es": "El calor…"
+ },
+ {
+  "id": "0x2CB753",
+  "clase": "dialogo",
+  "en": "Too hot…",
+  "es": "Demasiado calor…"
+ },
+ {
+  "id": "0x2CB75C",
+  "clase": "dialogo",
+  "en": "Water…",
+  "es": "Agua…"
+ },
+ {
+  "id": "0x2CB763",
+  "clase": "dialogo",
+  "en": "Welcome to the harsh desert!",
+  "es": "¡Bienvenido al duro desierto!"
+ },
+ {
+  "id": "0x2CB780",
+  "clase": "dialogo",
+  "en": "Harsh indeed…",
+  "es": "Desde luego que es duro…"
+ },
+ {
+  "id": "0x2CB78E",
+  "clase": "dialogo",
+  "en": "Don’t let the sun get to you!",
+  "es": "¡Que el sol no te afecte!"
+ },
+ {
+  "id": "0x2CB7AC",
+  "clase": "dialogo",
+  "en": "Hey! Aren’t you MARIO?",
+  "es": "¡Eh! ¿No eres MARIO?"
+ },
+ {
+  "id": "0x2CB7C3",
+  "clase": "dialogo",
+  "en": "I didn’t know MARIO could be so mean.",
+  "es": "No sabía que MARIO pudiera ser tan malo."
+ },
+ {
+  "id": "0x2CB7E9",
+  "clase": "dialogo",
+  "en": "Wow. Never meet your heroes, I guess.\\nThanks, MARIO.",
+  "es": "Vaya. Supongo que nunca hay que conocer\\na tus héroes. Gracias, MARIO."
+ },
+ {
+  "id": "0x2CB81E",
+  "clase": "dialogo",
+  "en": "Hold on!",
+  "es": "¡Espera!"
+ },
+ {
+  "id": "0x2CB827",
+  "clase": "dialogo",
+  "en": "Careful, some of the sand up ahead is\\nquicksand. It’ll suck you right into the\\lcave below!",
+  "es": "Cuidado, parte de la arena que hay\\nmás adelante son arenas movedizas.\\l¡Te arrastrarán directamente a la cueva\\lde abajo!"
+ },
+ {
+  "id": "0x2CB882",
+  "clase": "dialogo",
+  "en": "Stay safe out there!",
+  "es": "¡Ten cuidado ahí fuera!"
+ },
+ {
+  "id": "0x2CB897",
+  "clase": "dialogo",
+  "en": "You see that tower behind me? Nothing\\nfrom bad vibes from it.",
+  "es": "¿Ves esa torre detrás de mí? No emana\\nnada de malas vibraciones."
+ },
+ {
+  "id": "0x2CB8D5",
+  "clase": "dialogo",
+  "en": "Are you trying to get to METRO\\nKINGDOM?",
+  "es": "¿Intentas llegar a REINO URBANO?"
+ },
+ {
+  "id": "0x2CB8FD",
+  "clase": "dialogo",
+  "en": "Well in that case, you’ll need to get\\nthrough the TOSTARENA TOWER.",
+  "es": "Pues en ese caso, tendrás que atravesar\\nla TORRE de SOLTITLÁN."
+ },
+ {
+  "id": "0x2CB940",
+  "clase": "dialogo",
+  "en": "Good luck if you plan on scaling it.",
+  "es": "Buena suerte si piensas escalarla."
+ },
+ {
+  "id": "0x2CB965",
+  "clase": "dialogo",
+  "en": "Then I’d suggest you turn back. The\\nTOSTARENA TOWER can be a dangerous\\lplace for those unprepared.",
+  "es": "Entonces te aconsejo que des media\\nvuelta. La TORRE de SOLTITLÁN puede\\lser un lugar peligroso para quien no\\lesté preparado."
+ },
+ {
+  "id": "0x2CB9C8",
+  "clase": "dialogo",
+  "en": "This ledge sure is intimidating…",
+  "es": "Este saliente da mucho miedo…"
+ },
+ {
+  "id": "0x2CB9E9",
+  "clase": "dialogo",
+  "en": "Ough…",
+  "es": "Uf…"
+ },
+ {
+  "id": "0x2CB9EF",
+  "clase": "dialogo",
+  "en": "Huh?! MARIO? Why are you here?\\pTOADSWORTH has been looking for me? I\\ncompletely forgot about everyone back\\lin town!\\pThanks MARIO, I’ll get back right away!",
+  "es": "¿¡Eh?! ¿MARIO? ¿Qué haces aquí?\\p¿MAESTRO KINOPIO me ha estado\\nbuscando? ¡Me olvidé por completo de\\ltodos los del pueblo!\\p¡Gracias, MARIO, vuelvo ya mismo!"
+ },
+ {
+  "id": "0x2CBB71",
+  "clase": "dialogo",
+  "en": "I don’t like this one bit…",
+  "es": "No me gusta nada de esto…"
+ },
+ {
+  "id": "0x2CBB8C",
+  "clase": "dialogo",
+  "en": "What’s that? TOADSWORTH is looking for\\nme back in TOSTARENA?\\pT-Thanks! I was a little too scared to\\nleave on my own, but with you here I\\lthink I can do it.\\pI’ll be sure to get back right away!",
+  "es": "¿Qué? ¿MAESTRO KINOPIO me está\\nbuscando en SOLTITLÁN?\\p¡G-gracias! Me daba demasiado miedo irme\\npor mi cuenta, pero contigo aquí creo\\lque puedo hacerlo.\\p¡Volveré enseguida!"
+ },
+ {
+  "id": "0x2CBCC0",
+  "clase": "dialogo",
+  "en": "Welcome to our general store! Would you\\nlike to buy something?",
+  "es": "¡Bienvenido a nuestra tienda general!\\n¿Quieres comprar algo?"
+ },
+ {
+  "id": "0x2CBCFF",
+  "clase": "dialogo",
+  "en": "Come back soon!",
+  "es": "¡Vuelve pronto!"
+ },
+ {
+  "id": "0x2CBD0F",
+  "clase": "dialogo",
+  "en": "Better make sure I’m prepared for the\\nharsh desert. Some FRESH WATER would\\lbe nice, but all they seem to sell here\\lare NUTS?",
+  "es": "Mejor me aseguro de estar preparado\\npara el duro desierto. Un poco de AGUA\\lFRESCA estaría bien, pero ¿aquí solo\\lvenden NUECES?"
+ },
+ {
+  "id": "0x2CBD8C",
+  "clase": "dialogo",
+  "en": "’No one heals themselves by wounding\\nanother’. Yeah, alright buddy, explain\\lDRAIN PUNCH.",
+  "es": "’Nadie se cura hiriendo a otro’. Vale,\\ncolega, explícame el PUÑO DRENAJE."
+ },
+ {
+  "id": "0x2CBDE5",
+  "clase": "dialogo",
+  "en": "PRINCESS DAISY was asked earlier to\\nhave her STAR LEADER challenge in\\lTOSTARENA and SARASALAND, but she\\lcouldn’t stay grounded! Get it!",
+  "es": "¡La PRINCESA DAISY tenía que celebrar\\nsu desafío STAR LEADER en SOLTITLÁN\\ly SASARALAND, pero no supo mantener\\llos pies en la tierra! ¡Lo pillas!"
+ },
+ {
+  "id": "0x2CBEFA",
+  "clase": "dialogo",
+  "en": "This is so exciting! The C.A.P.\\nCHALLENGE! I hope I can participate.\\lCanI?CanI?CanI?CanI?CanI?CanI?",
+  "es": "¡Qué emocionante! ¡El DESAFÍO C.A.P.!\\nEspero poder participar. ¿Puedo?\\l¿Puedo? ¿Puedo? ¿Puedo? ¿Puedo?\\l¿Puedo?"
+ },
+ {
+  "id": "0x2CC02C",
+  "clase": "dialogo",
+  "en": "Thanks again for finding my UMBRELLA!",
+  "es": "¡Gracias otra vez por encontrar\\nmi SOMBRILLA!"
+ },
+ {
+  "id": "0x2CC052",
+  "clase": "dialogo",
+  "en": "Those are… my UMBRELLAS! Oh, thank you\\nso much! Here, you can have one as a\\lreward.",
+  "es": "¡Esas son… mis SOMBRILLAS! ¡Oh,\\nmuchísimas gracias! Toma, puedes\\lquedarte con una como recompensa."
+ },
+ {
+  "id": "0x2CC0A6",
+  "clase": "dialogo",
+  "en": "That item will protect you from all\\nsorts of weather, even the RAIN and\\lSUN!",
+  "es": "Ese objeto te protegerá de todo tipo de\\nclima, ¡incluso de la LLUVIA y el SOL!"
+ },
+ {
+  "id": "0x2CC0F3",
+  "clase": "dialogo",
+  "en": "Oh dear… Where did I put my UMBRELLA?\\nDid I forget it somewhere?",
+  "es": "¡Ay, Dios…! ¿Dónde habré puesto\\nmi SOMBRILLA? ¿Me la habré dejado por\\lalgún sitio?"
+ },
+ {
+  "id": "0x2CC134",
+  "clase": "dialogo",
+  "en": "Oh, hello there! Sorry, I didn’t hear you\\ncome in, I was busy searching for my\\lUMBRELLA.",
+  "es": "¡Oh, hola! Perdona, no te he oído entrar.\\nEstaba buscando mi SOMBRILLA."
+ },
+ {
+  "id": "0x2CC18D",
+  "clase": "dialogo",
+  "en": "Is that a QUEST BOOK? Then you’re\\naccepting people’s troubles then,\\lcorrect? Do you think you could help me\\lfind my UMBRELLA? Last I remember\\lhaving it, I was out for a nice stroll\\lnear the front of town…",
+  "es": "¿Eso es un LIBRO DE MISIONES? Entonces\\naceptas los problemas de la gente,\\l¿verdad? ¿Crees que podrías ayudarme\\la encontrar mi SOMBRILLA? La última vez\\lque la recuerdo, estaba dando un paseo\\lcerca de la entrada del pueblo…"
+ },
+ {
+  "id": "0x2CC25A",
+  "clase": "dialogo",
+  "en": "Please let me know if you find my\\nUMBRELLA!",
+  "es": "¡Avísame si encuentras mi SOMBRILLA!"
+ },
+ {
+  "id": "0x2CC5D4",
+  "clase": "dialogo",
+  "en": "When are they ever gonna fix that\\nWARP PIPE?",
+  "es": "¿Cuándo van a arreglar esa TUBERÍA?"
+ },
+ {
+  "id": "0x2CC601",
+  "clase": "dialogo",
+  "en": "WARPED straight to defeat!",
+  "es": "¡Teletransportado directo a la derrota!"
+ },
+ {
+  "id": "0x2CC61C",
+  "clase": "dialogo",
+  "en": "Ever since the WARP PIPE has been\\nacting up, TOSTARENA has been getting\\la lot more tourism. So I guess I can’t\\lreally complain.",
+  "es": "Desde que la TUBERÍA da problemas,\\nSOLTITLÁN recibe muchos más turistas.\\lAsí que supongo que no puedo quejarme."
+ },
+ {
+  "id": "0x2CC69C",
+  "clase": "dialogo",
+  "en": "Are you prepared to weather the\\nSANDSTORM?",
+  "es": "¿Estás preparado para aguantar\\nla TORMENTA DE ARENA?"
+ },
+ {
+  "id": "0x2CC6C7",
+  "clase": "dialogo",
+  "en": "Blown away…",
+  "es": "¡Me has volado la cabeza…!"
+ },
+ {
+  "id": "0x2CC6D3",
+  "clase": "dialogo",
+  "en": "There aren’t actually any SANDSTORMs\\naround here. You should be more\\lconcerned about the harsh sun.",
+  "es": "En realidad no hay TORMENTAS DE ARENA\\npor aquí. Deberías preocuparte más por\\lel duro sol."
+ },
+ {
+  "id": "0x2CC737",
+  "clase": "dialogo",
+  "en": "Do you think we’re almost out of here?",
+  "es": "¿Crees que estamos a punto de salir\\nde aquí?"
+ },
+ {
+  "id": "0x2CC75E",
+  "clase": "dialogo",
+  "en": "Still got a ways to go.",
+  "es": "Todavía queda un buen trecho."
+ },
+ {
+  "id": "0x2CC776",
+  "clase": "dialogo",
+  "en": "I don’t think this stretch of the\\ndesert is too big. Shouldn’t be much\\llonger ’til I arrive in TOSTARENA.",
+  "es": "No creo que este tramo del desierto sea\\nmuy grande. No debería faltar mucho\\lpara llegar a SOLTITLÁN."
+ },
+ {
+  "id": "0x2CC7E0",
+  "clase": "dialogo",
+  "en": "Looking to get into TOSTARENA?",
+  "es": "¿Quieres entrar en SOLTITLÁN?"
+ },
+ {
+  "id": "0x2CC7FF",
+  "clase": "dialogo",
+  "en": "Go on!",
+  "es": "¡Adelante!"
+ },
+ {
+  "id": "0x2CC806",
+  "clase": "dialogo",
+  "en": "TOSTARENA is right ahead, enjoy the\\ntown!",
+  "es": "SOLTITLÁN está justo ahí delante.\\n¡Disfruta del pueblo!"
+ },
+ {
+  "id": "0x2CC830",
+  "clase": "dialogo",
+  "en": "I think I’m almost there…",
+  "es": "Creo que ya casi llego…"
+ },
+ {
+  "id": "0x2CC84A",
+  "clase": "dialogo",
+  "en": "So close!",
+  "es": "¡Tan cerca!"
+ },
+ {
+  "id": "0x2CC854",
+  "clase": "dialogo",
+  "en": "Traversing the desert really takes a\\ntoll on the body.",
+  "es": "Atravesar el desierto pasa factura\\nal cuerpo."
+ },
+ {
+  "id": "0x2CC88B",
+  "clase": "dialogo",
+  "en": "Can we please go now?",
+  "es": "¿Podemos irnos ya, por favor?"
+ },
+ {
+  "id": "0x2CC8A1",
+  "clase": "dialogo",
+  "en": "Not until he stops counting.",
+  "es": "Hasta que no deje de contar."
+ },
+ {
+  "id": "0x2CC8D9",
+  "clase": "dialogo",
+  "en": "Come on, he’s using letters now…",
+  "es": "Venga, ahora usa letras…"
+ },
+ {
+  "id": "0x2CC8FA",
+  "clase": "dialogo",
+  "en": "Count how much sand there is, GRUNT.\\nThat’s your first mission.",
+  "es": "Cuenta cuánta arena hay, GRUNT.\\nEsa es tu primera misión."
+ },
+ {
+  "id": "0x2CC93A",
+  "clase": "dialogo",
+  "en": "OK.",
+  "es": "Vale."
+ },
+ {
+  "id": "0x2CC947",
+  "clase": "dialogo",
+  "en": "Why would you make him do that?",
+  "es": "¿Por qué le haces hacer eso?"
+ },
+ {
+  "id": "0x2CC96D",
+  "clase": "dialogo",
+  "en": "It passes the time.",
+  "es": "Así pasa el tiempo."
+ },
+ {
+  "id": "0x2CC981",
+  "clase": "dialogo",
+  "en": "It’s gonna take so loooooooong.",
+  "es": "Va a tardar muchííísimo…"
+ },
+ {
+  "id": "0x2CC9AD",
+  "clase": "dialogo",
+  "en": "KOOPATROL…",
+  "es": "KOOPATRULLERO…"
+ },
+ {
+  "id": "0x2CC9C0",
+  "clase": "dialogo",
+  "en": "It’s going to be so annoying…",
+  "es": "Va a ser tan pesado…"
+ },
+ {
+  "id": "0x2CC9DE",
+  "clase": "dialogo",
+  "en": "I’m curious what the biggest number is.",
+  "es": "Tengo curiosidad por saber cuál es\\nel número más grande."
+ },
+ {
+  "id": "0x2CCA52",
+  "clase": "dialogo",
+  "en": "There are only 30 million sand particles\\nin this desert.",
+  "es": "En este desierto solo hay 30 millones de\\ngranos de arena."
+ },
+ {
+  "id": "0x2CCA8B",
+  "clase": "dialogo",
+  "en": "See, that was easy.",
+  "es": "Ves, eso ha sido fácil."
+ },
+ {
+  "id": "0x2CCA9F",
+  "clase": "dialogo",
+  "en": "Oh my stars…",
+  "es": "Madre mía…"
+ },
+ {
+  "id": "0x2CCAAC",
+  "clase": "dialogo",
+  "en": "Trainer 6",
+  "es": "Entrenador 6"
+ },
+ {
+  "id": "0x2CCAB6",
+  "clase": "dialogo",
+  "en": "Defeated",
+  "es": "Derrotado"
+ },
+ {
+  "id": "0x2CCABF",
+  "clase": "dialogo",
+  "en": "Defeated.",
+  "es": "Derrotado."
+ },
+ {
+  "id": "0x2CCAC9",
+  "clase": "dialogo",
+  "en": "TOSTARENA TOWER - Rest stop for\\ntravelers!",
+  "es": "TORRE SOLTITLÁN - ¡Parada de descanso\\npara viajeros!"
+ },
+ {
+  "id": "0x2CCCED",
+  "clase": "suelto",
+  "en": "BOWSER",
+  "es": "BOWSER"
+ },
+ {
+  "id": "0x2CCCF4",
+  "clase": "dialogo",
+  "en": "BWAHAHA! The SARASALAND POWER STAR\\nwill be mine!",
+  "es": "¡BUAJAJA! ¡La ESTRELLA DE PODER de\\nSASARALAND será mía!"
+ },
+ {
+  "id": "0x2CCD25",
+  "clase": "dialogo",
+  "en": "MARIO! I’m not surprised my cronies\\ncouldn’t hold you back! You better be\\lprepared, because I had KAMEK teach me\\lhow to play your little game! This time\\lI’ll win for sure!",
+  "es": "¡MARIO! No me sorprende que mis secuaces\\nno pudieran frenarte. ¡Más te vale\\lestar preparado, porque hice que KAMEK\\lme enseñara a jugar a tu jueguecito!\\l¡Esta vez seguro que gano!"
+ },
+ {
+  "id": "0x2CCDD1",
+  "clase": "dialogo",
+  "en": "WHAT?!",
+  "es": "¡¿QUÉ?!"
+ },
+ {
+  "id": "0x2CCDD8",
+  "clase": "dialogo",
+  "en": "BWAHAHA! WHATEVER!\\pThat was just a taste of my true power!\\pYou can have the SARASALAND POWER\\nSTAR!\\pI’m going straight to the next one!",
+  "es": "¡BUAJAJA! ¡BAH, DA IGUAL!\\p¡Eso era solo una muestra de\\nmi verdadero poder!\\p¡Puedes quedarte con la ESTRELLA DE\\nPODER de SASARALAND!\\p¡Voy directo a por la siguiente!"
+ },
+ {
+  "id": "0x2CCE63",
+  "clase": "dialogo",
+  "en": "MARIO, wait up!",
+  "es": "¡MARIO, espera!"
+ },
+ {
+  "id": "0x2CCE81",
+  "clase": "dialogo",
+  "en": "Glad I finally caught up to you.\\nTOADSWORTH informed me the Princess\\lgifted you a YOSHI egg? If that’s the\\lcase, you’ll be needing this.",
+  "es": "Menos mal que por fin te he alcanzado.\\nMAESTRO KINOPIO me ha informado de que\\lla PRINCESA te regaló un HUEVO YOSHI.\\lSi es así, vas a necesitar esto."
+ },
+ {
+  "id": "0x2CCF0A",
+  "clase": "dialogo",
+  "en": "This shell will change your YOSHI into a\\nwhole new type! Although, I also heard\\lthere’s been some research conducted\\lthat shows if you wait to use one of\\lthese on a YOSHI for too long,\\lsomething else will happen…",
+  "es": "¡Este caparazón cambiará a tu YOSHI a\\nun tipo completamente nuevo! Aunque\\ltambién he oído que hay estudios que\\ldemuestran que si esperas demasiado\\lpara usar uno de estos con un YOSHI,\\lpasará otra cosa…"
+ },
+ {
+  "id": "0x2CCFDF",
+  "clase": "dialogo",
+  "en": "That’s all I really have for you, MARIO.\\nHow’s the EXP. SHARE and PORTABLE\\lSTORAGE SYSTEM helping you on your\\lquest? I hope you’re making good use of\\lthe devices I’ve made for you. Now then,\\lhave you seen LUIGI anywhere? I need\\lto give him one of these as well.",
+  "es": "Eso es todo lo que tengo para ti, MARIO.\\n¿Qué tal te están ayudando el REPARTIR\\lEXP y el SISTEMA DE ALMACENAMIENTO\\lPORTÁTIL en tu misión? Espero que\\lestés aprovechando los aparatos\\lque he preparado para ti. Bueno,\\l¿has visto a LUIGI por algún sitio?\\lNecesito darle también uno de estos."
+ }
+]
