@@ -1,15 +1,6 @@
 [
 {
 "nivel": "DUDOSO",
-"regla": "espacios",
-"dir": "0x1A811",
-"huella": "#cf66eab0",
-"es": "♂x{DYN_29}\\nx{DYN_79}",
-"en": "♂x{DYN_29}\\nx{DYN_79}",
-"detalle": "palabra repetida: «xX xX»"
-},
-{
-"nivel": "DUDOSO",
 "regla": "flecha",
 "dir": "0xD68B1",
 "huella": "#2c02fa84",
@@ -47,20 +38,29 @@
 {
 "nivel": "AVISO",
 "regla": "pieza_pisada",
-"dir": "0x1080E54",
+"dir": "0x1F0FA6C",
 "huella": "#25f153b6",
 "es": "(mapa)",
 "en": "(mapa)",
-"detalle": "mapa traducido (puntero 0x407990) usa 6 piezas que el inglés no usaba (0x31, 0x32, 0x102, 0x202, 0x253, 0x35F…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+"detalle": "mapa traducido (puntero 0x1E87E8) usa 3 piezas que el inglés no usaba (0x1DE, 0x1DF, 0x2EE…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
 },
 {
 "nivel": "AVISO",
 "regla": "pieza_pisada",
-"dir": "0x1275330",
+"dir": "0x1F112F8",
 "huella": "#25f153b6",
 "es": "(mapa)",
 "en": "(mapa)",
-"detalle": "mapa traducido (puntero 0x409120) usa 4 piezas que el inglés no usaba (0x42, 0x53, 0x74, 0x35B…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+"detalle": "mapa traducido (puntero 0x1F7400) usa 2 piezas que el inglés no usaba (0xCF, 0xD9…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+},
+{
+"nivel": "AVISO",
+"regla": "pieza_pisada",
+"dir": "0x103036C",
+"huella": "#25f153b6",
+"es": "(mapa)",
+"en": "(mapa)",
+"detalle": "mapa traducido (puntero 0x4073D0) usa 5 piezas que el inglés no usaba (0x31, 0x4F, 0x11D, 0x234, 0x3CD…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
 },
 {
 "nivel": "AVISO",
@@ -69,7 +69,7 @@
 "huella": "#25f153b6",
 "es": "(mapa)",
 "en": "(mapa)",
-"detalle": "mapa traducido (puntero 0x409278) usa 1 piezas que el inglés no usaba (0x63…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+"detalle": "mapa traducido (puntero 0x409278) usa 2 piezas que el inglés no usaba (0x32, 0x63…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
 },
 {
 "nivel": "AVISO",
@@ -87,7 +87,25 @@
 "huella": "#25f153b6",
 "es": "(mapa)",
 "en": "(mapa)",
-"detalle": "mapa traducido (puntero 0x409410) usa 2 piezas que el inglés no usaba (0x1AB, 0x209…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+"detalle": "mapa traducido (puntero 0x409410) usa 1 piezas que el inglés no usaba (0x209…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+},
+{
+"nivel": "AVISO",
+"regla": "pieza_pisada",
+"dir": "0x1F0F8D0",
+"huella": "#25f153b6",
+"es": "(mapa)",
+"en": "(mapa)",
+"detalle": "mapa traducido (puntero 0x7B6F14) usa 6 piezas que el inglés no usaba (0x10, 0x110, 0x114, 0x233, 0x313, 0x332…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
+},
+{
+"nivel": "AVISO",
+"regla": "pieza_pisada",
+"dir": "0x1F0F088",
+"huella": "#25f153b6",
+"es": "(mapa)",
+"en": "(mapa)",
+"detalle": "mapa traducido (puntero 0x8CBD64) usa 2 piezas que el inglés no usaba (0x82, 0x228…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
 },
 {
 "nivel": "AVISO",

@@ -4,7 +4,8 @@ set -e
 P=/home/user/supermariomon; R=/home/user/roms
 python3 -X utf8 -I $P/tools/juntar.py
 python3 -X utf8 -I $P/tools/insertar.py $P/build/supermariomon_en.gba $P/traduccion/textos_build.json $P/build/inventario.json $P/build/supermariomon_es.gba --fijas $P/traduccion/fijas_build.json
-python3 -X utf8 -I $P/tools/parches.py $P/build/supermariomon_es.gba | tail -2
+python3 -X utf8 -I $P/tools/parches.py $P/build/supermariomon_es.gba | grep -v "^gráfico\|^fuente"
+python3 -X utf8 $P/tools/codigo.py $P/build/supermariomon_es.gba
 cd /home/user/barrido-traducciones
 python3 -X utf8 barrido.py --es $P/build/supermariomon_es.gba --en $P/build/supermariomon_en.gba \
   --vanilla-en "$R/Pokemon - Emerald Version (USA, Europe).gba" --vanilla-es "$R/Pokemon - Edicion Esmeralda (Spain).gba" \

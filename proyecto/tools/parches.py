@@ -2,7 +2,7 @@
 
     python3 -X utf8 tools/parches.py ROM_ES.gba
 
-1. Glifos localizados de la vanilla ES («Lv» → «Nv» 0x34 y 0x57-0x59) en todas las fuentes del hack
+1. Glifos localizados de la vanilla ES («Lv» → «Nv» 0x34, 0x57-0x59 y los símbolos extra 0x105 {LV_2} y 0x108) en todas las fuentes del hack
    que tienen el glifo inglés. La fuente ES equivalente se busca por la imagen de la «A».
 2. Gráficos LZ77 del hack idénticos a la vanilla inglesa y localizados en la vanilla ES (build/graf_pares.json,
    emparejados por orden y tamaño y revisados en mosaico): se copia el comprimido ES a espacio libre
@@ -50,7 +50,7 @@ def main():
         eb = k - BYTE['A'] * G
         ew = eb + (vw - vb)
         for hb, hw in es.fuentes():
-            for c in (0x34, 0x57, 0x58, 0x59):
+            for c in (0x34, 0x57, 0x58, 0x59, 0x105, 0x108):
                 g_en = glifo(ven.d, vb, c)
                 if glifo(d, hb, c) == g_en and glifo(ves.d, eb, c) != g_en:
                     d[hb + c * G: hb + (c + 1) * G] = glifo(ves.d, eb, c)
@@ -58,6 +58,18 @@ def main():
                     hechos += 1
                     print('fuente %X: glifo %02X de la ES %X (ancho %d)' % (hb, c, eb, ves.d[ew + c]))
     print(hechos, 'glifos')
+    # 1b. Fuentes propias de la expansión (sin equivalente en la vanilla ES) y la estrecha: «Lv» → «Nv» compuesto con
+    #     la N y la v de la misma fuente (glifos 0x34 {LV} y 0x105 {LV_2}; ancho en la tabla de +0x8000).
+    #     Tablas sacadas del código de DecompressGlyph_* (0x80066E8, 0x80067D0, 0x80068B8): el recuadro de PS, el
+    #     equipo y la ficha usan la fuente 0 (0x8F0708).
+    sys.path.insert(0, '/home/user/supermariomon/tools')
+    from glifos import componer
+    for base in (0x8E8508, 0x8F0708, 0x8F8908, 0x929308):
+        for c in (0x34, 0x105):
+            g, ancho, _ = componer(d, base, [BYTE['N'], BYTE['v']], [1, 0], c)
+            d[base + c * G: base + (c + 1) * G] = g
+            d[base + 0x8000 + c] = ancho
+    print('Nv compuesto en 4 fuentes')
     pos = 0x1F00000
     n = 0
     for p in json.load(open('/home/user/supermariomon/build/graf_pares.json')):
@@ -81,7 +93,100 @@ def main():
         print('gráfico %X → %X (%d B, %d punteros)' % (h, pos, largo, sit))
         pos = (pos + largo + 3) & ~3; n += 1
     print(n, 'gráficos')
+    # 3. Gráficos del hack que son la vanilla inglesa retocada (build/graf_mezcla.json, revisados en mosaico): pieza a
+    #    pieza, la que sigue igual que una pieza de texto de la inglesa (en su sitio o movida) se cambia por la
+    #    española de esa posición; las piezas propias del hack se quedan.
+    sys.path.insert(0, '/home/user/barrido-traducciones/plantilla_gen3')
+    from lz77 import descomprimir, comprimir
+    for p in json.load(open('/home/user/supermariomon/build/graf_mezcla.json')):
+        h, e, s = p['hack'], p['ven'], p['ves']
+        gh, _ = descomprimir(d, h); ge, _ = descomprimir(ven.d, e); gs, _ = descomprimir(ves.d, s)
+        th = [bytes(gh[k:k + 32]) for k in range(0, len(gh), 32)]
+        te = [bytes(ge[k:k + 32]) for k in range(0, len(ge), 32)]
+        ts = [bytes(gs[k:k + 32]) for k in range(0, len(gs), 32)]
+        cuenta = {}
+        for t in te: cuenta[t] = cuenta.get(t, 0) + 1
+        idx = {t: j for j, t in enumerate(te) if cuenta[t] == 1}
+        def pix(t):
+            return [(t[i // 2] >> (4 * (i & 1))) & 15 for i in range(64)]
+
+        def junta(p):
+            return bytes(p[2 * i] | p[2 * i + 1] << 4 for i in range(32))
+        out, cambiadas = [], 0
+        for k, t in enumerate(th):
+            j = k if k < len(te) and te[k] == t else idx.get(t)
+            if j is not None and te[j] != ts[j] and len(set(t)) > 1:
+                out.append(ts[j]); cambiadas += 1
+            elif k < len(te) and te[k] != ts[k]:
+                # pieza retocada por el hack (p. ej. «HP» del equipo con otra columna de borde): píxel a píxel, si
+                # coincide con la inglesa en ≥ 75 % se toma la española donde el hack no tocó nada
+                ph, pe, ps = pix(t), pix(te[k]), pix(ts[k])
+                if sum(a == b for a, b in zip(ph, pe)) >= 48:
+                    out.append(junta([c if a == b else a for a, b, c in zip(ph, pe, ps)])); cambiadas += 1
+                else:
+                    out.append(t)
+            else:
+                out.append(t)
+        blo = comprimir(b''.join(out))
+        assert d[pos:pos + len(blo)] == b'\xff' * len(blo), 'espacio libre ocupado'
+        d[pos:pos + len(blo)] = blo
+        viejo = struct.pack('<I', 0x08000000 + h); nuevo = struct.pack('<I', 0x08000000 + pos)
+        sit = 0; k = 0
+        while True:
+            k = d.find(viejo, k)
+            if k == -1: break
+            if k % 4 == 0:
+                d[k:k + 4] = nuevo; sit += 1
+            k += 1
+        print('mezcla %X (%s): %d piezas ES → %X (%d punteros)' % (h, p['que'], cambiadas, pos, sit))
+        pos = (pos + len(blo) + 3) & ~3
+    # 4. Hojas que el hack redibujó con otros colores (tools/rotulos.py): rótulo a rótulo desde la vanilla ES; si el
+    #    castellano es más largo, piezas libres de la hoja en lugar del relleno de la barra (se tocan los mapas).
+    from rotulos import reescribir
+
+    def meter(datos, viejo_dir, que):
+        nonlocal pos
+        blo = comprimir(bytes(datos))
+        assert d[pos:pos + len(blo)] == b'\xff' * len(blo), 'espacio libre ocupado'
+        d[pos:pos + len(blo)] = blo
+        viejo = struct.pack('<I', 0x08000000 + viejo_dir); nuevo = struct.pack('<I', 0x08000000 + pos)
+        sit = 0; k = 0
+        while True:
+            k = d.find(viejo, k)
+            if k == -1: break
+            if k % 4 == 0:
+                d[k:k + 4] = nuevo; sit += 1
+            k += 1
+        print('  %s %X → %X (%d punteros)' % (que, viejo_dir, pos, sit))
+        pos = (pos + len(blo) + 3) & ~3
+
+    for hoja in ROTULOS:
+        g = bytearray(descomprimir(d, hoja['hack'])[0])
+        ge, gs = descomprimir(ven.d, hoja['ven'])[0], descomprimir(ves.d, hoja['ves'])[0]
+        mapas = []
+        for a in hoja['mapas']:
+            m = descomprimir(d, a)[0]
+            mapas.append(list(struct.unpack('<%dH' % (len(m) // 2), m)))
+        antes = [list(m) for m in mapas]
+        print('rótulos (%s):' % hoja['que'])
+        for linea in reescribir(g, ge, gs, mapas, hoja['etiquetas']):
+            print('  ' + linea)
+        meter(g, hoja['hack'], 'hoja')
+        for a, m, m0 in zip(hoja['mapas'], mapas, antes):
+            if m != m0:
+                meter(struct.pack('<%dH' % len(m), *m), a, 'mapa')
     open(ruta, 'wb').write(d)
+
+
+# Rótulos redibujados: hoja, su vanilla EN/ES, los mapas que la usan y [(col, fila, ancho) del rótulo en la vanilla,
+# primera pieza del rótulo en el hack]. Textos: los de la vanilla ES.
+ROTULOS = [
+    {'que': 'ficha de CAPTURA', 'hack': 0x1334E0C, 'ven': 0xD97D0C, 'ves': 0xD97CF0,
+     'mapas': [0x1335F28, 0x1336534, 0x13360B0, 0x133622C, 0x1336394],
+     # PERFIL, HABILIDAD, OBJETO, CINTAS, CARACTER, ESTADO, EXPERIENC, MOVIMIENTOS, EFECTO, DESCRIPCIÓN
+     'etiquetas': [((0, 4, 9), 122), ((16, 4, 9), 149, [149, 150, 151, 152, 224, 225]), ((9, 4, 7), 137), ((25, 4, 7), 153), ((9, 5, 7), 169),
+                   ((16, 5, 9), 176), ((25, 5, 7), 185), ((0, 6, 9), 192), ((10, 6, 6), 202), ((16, 6, 9), 208)]},
+]
 
 
 if __name__ == '__main__':

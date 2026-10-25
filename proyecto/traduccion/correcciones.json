@@ -1,0 +1,467 @@
+[
+ {
+  "id": "0x2B7003",
+  "de": "una SETA",
+  "a": "un CHAMPIÑÓN",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2B70F6",
+  "de": "la SETA",
+  "a": "el CHAMPIÑÓN",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2B7136",
+  "de": "la SETA",
+  "a": "el CHAMPIÑÓN",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2C0258",
+  "de": "CINTA SETA",
+  "a": "CINTA CHAMPIÑÓN",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2CF056",
+  "de": "más SETAS",
+  "a": "más CHAMPIÑONES",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2D45E8",
+  "de": "SETAS",
+  "a": "CHAMPIÑONES",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2D8434",
+  "de": "Las SETAS",
+  "a": "Los CHAMPIÑONES",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2D855B",
+  "de": "SETAS",
+  "a": "CHAMPIÑONES",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2E2C77",
+  "de": "SETAS a medio comer",
+  "a": "CHAMPIÑONES a medio comer",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2ED68C",
+  "de": "SETAS",
+  "a": "CHAMPIÑONES",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2ED7D5",
+  "de": "sus SETAS",
+  "a": "sus CHAMPIÑONES",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2EDA26",
+  "de": "unas SETAS",
+  "a": "unos CHAMPIÑONES",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2EDB3E",
+  "de": "SETAS",
+  "a": "CHAMPIÑONES",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x2EE0ED",
+  "de": "SETAS",
+  "a": "CHAMPIÑONES",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0x3251D3",
+  "de": "SETAS a medio comer",
+  "a": "CHAMPIÑONES a medio comer",
+  "motivo": "SETA → CHAMPIÑÓN (objeto del hack: Champiñón)"
+ },
+ {
+  "id": "0xE96C64",
+  "es": "Igual que NORMAL, pero ¡además\\n{COLOR 07}{COLOR 08}borra la PARTIDA si pierdes!",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE96CE2",
+  "es": "Solo es primer encuentro una CAPTURA\\nno capturada antes. {COLOR 07}{COLOR 08}¡RECOMENDADO!",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE96D2E",
+  "es": "Solo puedes capturar una CAPTURA\\nvariocolor si es el primer encuentro.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE96DCD",
+  "es": "Obliga a poner apodo a cada\\nCAPTURA. {COLOR 07}{COLOR 08}¡RECOMENDADO!",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE96E0E",
+  "es": "Las CAPTURAS debilitadas van al PC\\ntras el combate y no se recuperan.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE96E57",
+  "es": "¡Las CAPTURAS debilitadas se {COLOR 07}{COLOR 08}liberan{COLOR 01}{COLOR 02}\\ntras el combate!",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE96FCF",
+  "es": "Sin límite: puedes pasarte de nivel.\\n",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE9707C",
+  "es": "Niveles de ENTRENADORES: normales.\\n",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE970A5",
+  "es": "Nv = (nivel máximo - 3) + puesto\\nen el equipo. Tope: tu nivel máximo.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE9717D",
+  "es": "Se pueden usar objetos de combate.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE9719E",
+  "es": "{COLOR 07}{COLOR 08}NO puedes usar objetos de combate.\\n¡Se permiten los equipables!",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE97233",
+  "es": "Puedes ir a varios lugares\\npara curar a tu equipo.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE973B1",
+  "es": "CAPTURAS de ENTRENADORES rivales\\ncon los EV esperados.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE973E7",
+  "es": "CAPTURAS de ENTRENADORES rivales\\nsin EV.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE9755B",
+  "es": "Guarda tras eventos importantes.\\nAjustable en opciones.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE9759D",
+  "es": "Guarda solo si hace falta.\\nAjustable en opciones.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE97681",
+  "es": "Las CAPTURAS solo pueden llegar\\na su primera evolución.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE976B6",
+  "es": "¡Las CAPTURAS {COLOR 07}{COLOR 08}NO pueden\\nevolucionar!",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE97746",
+  "es": "Estadísticas de CAPTURAS con 100\\nen cada estadística base.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE97780",
+  "es": "Estadísticas de CAPTURAS con 255\\nen cada estadística base.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE977BA",
+  "es": "Estadísticas de CAPTURAS con 500\\nen cada estadística base.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE97815",
+  "es": "¡En combates de ENTRENADOR recibes\\nuna copia del equipo rival!",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE978CB",
+  "es": "¡Conservas el equipo rival\\ntras el combate!",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE963DC",
+  "es": "EQUIL. TIERS",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0xE96E8F",
+  "es": "Ir a las opciones de ALEATORIO.",
+  "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
+ },
+ {
+  "id": "0x2EDB3E",
+  "de": "cógelas",
+  "a": "cógelos",
+  "motivo": "concordancia con CHAMPIÑONES"
+ },
+ {
+  "id": "0x3453E4",
+  "de": "Gonzales",
+  "a": "GONZÁLEZ",
+  "motivo": "nombre en mayúsculas como en el resto"
+ },
+ {
+  "id": "0x2E85B7",
+  "de": "suelen ser de las hostiles",
+  "a": "suelen ser hostiles",
+  "motivo": "calco"
+ },
+ {
+  "id": "0x2EDB3E",
+  "de": "de las que",
+  "a": "de los que",
+  "motivo": "concordancia con CHAMPIÑONES"
+ },
+ {
+  "id": "0x2B950C",
+  "es": "PROF. FESOR",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2BA302",
+  "es": "FAN DE MARIO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2BA572",
+  "es": "FAN DE LUIGI",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2C38C0",
+  "es": "M. KINOPIO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2C5838",
+  "es": "M. KINOPIO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2CAA95",
+  "es": "M. KINOPIO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2D5D10",
+  "es": "WARIO (TEL.)",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2D919C",
+  "es": "M. KINOPIO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2DCEF3",
+  "es": "GOOMBILÓN",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2DD027",
+  "es": "PARATROOPI",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2DD128",
+  "es": "PARATROOPI",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2F0780",
+  "es": "M. KINOPIO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x3504CD",
+  "es": "PARATROOPI",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x350526",
+  "es": "GOOMBILÓN",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x362F6A",
+  "es": "PARATROOPI",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x362FD7",
+  "es": "GOOMBILÓN",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x23BDE3",
+  "es": "REPORTERO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2B91D8",
+  "es": "M. KINOPIO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2B989A",
+  "es": "TOAD MIEDICA",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2BECE0",
+  "es": "RECEPCIÓN",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2C689C",
+  "es": "M. KINOPIO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2CFF1D",
+  "es": "WARIO (TEL.)",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x3509BA",
+  "es": "GOOMBILÓN",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2C2FA4",
+  "es": "TOAD PERDIDO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2C9153",
+  "es": "TOAD VENCIDO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x2DAD1C",
+  "es": "WARIO (TEL.)",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x34636C",
+  "es": "M. KINOPIO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x35E44E",
+  "es": "KOOPA LOCO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x36D6B5",
+  "es": "M. KINOPIO",
+  "motivo": "placa del hablante: cabe (≤69 px)"
+ },
+ {
+  "id": "0x8622C9",
+  "de": "es el POKéMON enviado",
+  "a": "es la CAPTURA enviada",
+  "motivo": "en el hack son CAPTURAS (el inglés no dice POKéMON)"
+ },
+ {
+  "id": "0x8673C6",
+  "de": "es el POKéMON enviado",
+  "a": "es la CAPTURA enviada",
+  "motivo": "en el hack son CAPTURAS (el inglés no dice POKéMON)"
+ },
+ {
+  "id": "0x8673EC",
+  "de": "es el POKéMON enviado",
+  "a": "es la CAPTURA enviada",
+  "motivo": "en el hack son CAPTURAS (el inglés no dice POKéMON)"
+ },
+ {
+  "id": "0x867420",
+  "de": "es el POKéMON enviado",
+  "a": "es la CAPTURA enviada",
+  "motivo": "en el hack son CAPTURAS (el inglés no dice POKéMON)"
+ },
+ {
+  "id": "0x2EC980",
+  "de": "ha guardado el {STR_VAR_2}",
+  "a": "ha guardado {STR_VAR_2}",
+  "motivo": "sin artículo: el objeto puede ser femenino o plural (GORRAS)"
+ },
+ {
+  "id": "0x2EC9A8",
+  "de": "ha guardado el {STR_VAR_2}",
+  "a": "ha guardado {STR_VAR_2}",
+  "motivo": "sin artículo: el objeto puede ser femenino o plural (GORRAS)"
+ },
+ {
+  "id": "0x861A25",
+  "es": "subió mucho!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
+  "motivo": "el código pega intensidad + verbo («sharply »+«rose!»): la frase entera va aquí y el verbo que añade el código queda invisible (color 0)"
+ },
+ {
+  "id": "0x861A34",
+  "es": "bajó mucho!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
+  "motivo": "el código pega intensidad + verbo («sharply »+«rose!»): la frase entera va aquí y el verbo que añade el código queda invisible (color 0)"
+ },
+ {
+  "id": "0x863AE4",
+  "es": "subió muchísimo!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
+  "motivo": "el código pega intensidad + verbo («sharply »+«rose!»): la frase entera va aquí y el verbo que añade el código queda invisible (color 0)"
+ },
+ {
+  "id": "0x863AF1",
+  "es": "bajó muchísimo!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
+  "motivo": "el código pega intensidad + verbo («sharply »+«rose!»): la frase entera va aquí y el verbo que añade el código queda invisible (color 0)"
+ },
+ {
+  "id": "0x86248E",
+  "es": "¡{PH_0F} ha usado\\n{PH_34}!",
+  "motivo": "prefijo + nombre + movimiento largo no caben en una línea"
+ },
+ {
+  "id": "0x8854D8",
+  "es": "Has seleccionado\\n{STR_VAR_1}.",
+  "motivo": "sin género del objeto"
+ },
+ {
+  "id": "0x8867CD",
+  "es": "¿Qué hacer con esta CAPTURA?",
+  "motivo": "el oficial «{PK}{MN} seleccionado.» enseña el glifo PKMN"
+ },
+ {
+  "id": "0x886CBB",
+  "es": "VELOC.",
+  "motivo": "columna de la ficha: «VELOCID.» se corta en «VELOCI»"
+ },
+ {
+  "id": "0x88B546",
+  "es": "VELOC.",
+  "motivo": "columna de la ficha: «VELOCID.» se corta en «VELOCI»"
+ }
+]

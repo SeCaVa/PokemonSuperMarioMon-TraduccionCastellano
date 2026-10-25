@@ -1,0 +1,6 @@
+- ¡Espera!!! → ¡¡¡Espera!!! (buscar ¡...!!! global)
+- Prefijo de combate «Wild »/«Foe » → «Salvaje »/«Enemigo » delante del nombre: «¡Salvaje HORMIGOIDE ha usado…!». El código pone el prefijo antes; decidir forma (p. ej. «El » + nombre, o dejar).
+- Lv del recuadro de PS: gráfico en inglés (debería ser Nv).
+- TATTLDEX (menú START) cortado/abreviado: pendiente con TATTLEDEX.
+- Ficha TATTLEDEX: categoría + « CAPTURE» pegados por código → «Marchador CAPTURA» (orden inglés). Decidir: dejar, o quitar el sufijo. Categorías de Haiku mezclan sustantivo/adjetivo (Castaña, Marchador).
+- Equipo y combate: «HP» y «Lv» gráficos sin comprimir en inglés (vanilla ES: PS, Nv). El barrido solo compara LZ77.

@@ -29390,7 +29390,7 @@
   "id": "0x2BD1EC",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -30426,7 +30426,7 @@
   "id": "0x2C2114",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -73244,7 +73244,7 @@
   "id": "0x3695DE",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -74973,7 +74973,7 @@
   "id": "0x370011",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -75890,7 +75890,7 @@
   "id": "0x374347",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -77360,7 +77360,7 @@
   "id": "0x37CE1D",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -105578,7 +105578,7 @@
   "id": "0x861A25",
   "clase": "tabla",
   "en": "sharply ",
-  "es": "subió mucho",
+  "es": "notablemente ",
   "fuente": "oficial"
  },
  {
@@ -105592,7 +105592,7 @@
   "id": "0x861A34",
   "clase": "tabla",
   "en": "harshly ",
-  "es": "bajó mucho",
+  "es": "notablemente ",
   "fuente": "oficial"
  },
  {
@@ -134213,7 +134213,7 @@
   "id": "0xE97B61",
   "clase": "suelto",
   "en": "HARD",
-  "es": "DIFÍCIL",
+  "es": "DURO",
   "fuente": "manual_menu"
  },
  {
@@ -140422,5 +140422,1064 @@
   "en": "GENERAL",
   "es": "",
   "fuente": "nuevo2"
+ },
+ {
+  "id": "0x23BDE3",
+  "clase": "dialogo",
+  "en": "INTERVIEWER",
+  "es": "ENTREVISTADOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2B918A",
+  "clase": "dialogo",
+  "en": "PEACH",
+  "es": "PEACH",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2B91D8",
+  "clase": "dialogo",
+  "en": "TOADSWORTH",
+  "es": "MAESTRO KINOPIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2B9347",
+  "clase": "dialogo",
+  "en": "SAILOR",
+  "es": "MARINERO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2B9557",
+  "clase": "dialogo",
+  "en": "TOAD",
+  "es": "TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2B989A",
+  "clase": "dialogo",
+  "en": "SCARED TOAD",
+  "es": "TOAD ASUSTADO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BA2A8",
+  "clase": "dialogo",
+  "en": "BUGGY TOAD",
+  "es": "TOAD BICHERO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BD016",
+  "clase": "dialogo",
+  "en": "WARIO",
+  "es": "WARIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BD448",
+  "clase": "dialogo",
+  "en": "BOWSER",
+  "es": "BOWSER",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BD713",
+  "clase": "dialogo",
+  "en": "LUIGI",
+  "es": "LUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BEB60",
+  "clase": "dialogo",
+  "en": "PROF. E. GADD",
+  "es": "PROF. FESOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BEC0C",
+  "clase": "dialogo",
+  "en": "TOADETTE",
+  "es": "TOADETTE",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BECE0",
+  "clase": "dialogo",
+  "en": "RECEPTIONIST",
+  "es": "RECEPCIONISTA",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C5A8F",
+  "clase": "dialogo",
+  "en": "LUIGI",
+  "es": "LUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C689C",
+  "clase": "dialogo",
+  "en": "TOADSWORTH",
+  "es": "MAESTRO KINOPIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA34C",
+  "clase": "dialogo",
+  "en": "KIDD",
+  "es": "KIDD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA386",
+  "clase": "dialogo",
+  "en": "BEA",
+  "es": "BEA",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA46B",
+  "clase": "dialogo",
+  "en": "LILY",
+  "es": "LILY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA7D5",
+  "clase": "dialogo",
+  "en": "TOSTARENAN",
+  "es": "SOLTITLECO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CCE73",
+  "clase": "dialogo",
+  "en": "PROF. E. GADD",
+  "es": "PROF. FESOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CD6DA",
+  "clase": "dialogo",
+  "en": "DAISY",
+  "es": "DAISY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CD9B7",
+  "clase": "dialogo",
+  "en": "DAISY",
+  "es": "DAISY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CFF1D",
+  "clase": "dialogo",
+  "en": "WARIO (PHONE)",
+  "es": "WARIO (TELÉFONO)",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CFF43",
+  "clase": "dialogo",
+  "en": "RED",
+  "es": "ROJO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CFF63",
+  "clase": "dialogo",
+  "en": "ASHLEY",
+  "es": "ASHLEY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D3AE6",
+  "clase": "dialogo",
+  "en": "PENNY",
+  "es": "PENNY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D3B02",
+  "clase": "dialogo",
+  "en": "DR. CRYGOR",
+  "es": "DR. CRYGOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D3B27",
+  "clase": "dialogo",
+  "en": "BOTH",
+  "es": "AMBOS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2DAD45",
+  "clase": "dialogo",
+  "en": "PENNY",
+  "es": "PENNY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2DEEC8",
+  "clase": "dialogo",
+  "en": "SHADY DEALER",
+  "es": "TRAFICANTE",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E1249",
+  "clase": "dialogo",
+  "en": "KAMEK",
+  "es": "KAMEK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E22C2",
+  "clase": "dialogo",
+  "en": "HIGH ROLLER",
+  "es": "HIGH ROLLER",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E32B5",
+  "clase": "dialogo",
+  "en": "WALUIGI",
+  "es": "WALUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E6607",
+  "clase": "dialogo",
+  "en": "BOWSER?",
+  "es": "BOWSER?",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E8177",
+  "clase": "dialogo",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E9F2E",
+  "clase": "dialogo",
+  "en": "ASHLEY",
+  "es": "ASHLEY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2F0791",
+  "clase": "dialogo",
+  "en": "WARIO",
+  "es": "WARIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2F0797",
+  "clase": "dialogo",
+  "en": "WALUIGI",
+  "es": "WALUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x348E40",
+  "clase": "dialogo",
+  "en": "CPT. TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34A56B",
+  "clase": "dialogo",
+  "en": "MINION 1",
+  "es": "SECUAZ 1",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34A5EE",
+  "clase": "dialogo",
+  "en": "KAMEK",
+  "es": "KAMEK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34C723",
+  "clase": "dialogo",
+  "en": "FRANK",
+  "es": "FRANK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34DF16",
+  "clase": "dialogo",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34E343",
+  "clase": "dialogo",
+  "en": "KAMEK",
+  "es": "KAMEK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3509BA",
+  "clase": "dialogo",
+  "en": "PRIVATE GOOMP",
+  "es": "RECLUTA GOOMBILÓN",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x350F89",
+  "clase": "dialogo",
+  "en": "MINION 1",
+  "es": "SECUAZ 1",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35136A",
+  "clase": "dialogo",
+  "en": "SNIFIT",
+  "es": "OLFITI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3549E5",
+  "clase": "dialogo",
+  "en": "LARRY",
+  "es": "LARRY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x355D1C",
+  "clase": "dialogo",
+  "en": "GRUNT",
+  "es": "SOLDADO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x355DF4",
+  "clase": "dialogo",
+  "en": "MONKEY",
+  "es": "MONO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x355FD7",
+  "clase": "dialogo",
+  "en": "SNIFIT",
+  "es": "OLFITI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x358EB8",
+  "clase": "dialogo",
+  "en": "FRANK",
+  "es": "FRANK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x359576",
+  "clase": "dialogo",
+  "en": "DK",
+  "es": "DK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35AB18",
+  "clase": "dialogo",
+  "en": "CRANKY",
+  "es": "CRANKY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35ACE3",
+  "clase": "dialogo",
+  "en": "CROWD",
+  "es": "PÚBLICO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35B920",
+  "clase": "dialogo",
+  "en": "CAPT. TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35C83B",
+  "clase": "dialogo",
+  "en": "CRANKY",
+  "es": "CRANKY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35DF4E",
+  "clase": "dialogo",
+  "en": "TOSTARENAN",
+  "es": "SOLTITLECO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35E0BC",
+  "clase": "dialogo",
+  "en": "FELONIUS",
+  "es": "FELONIUS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35FEE2",
+  "clase": "dialogo",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x360F2E",
+  "clase": "dialogo",
+  "en": "GUARDIAN",
+  "es": "GUARDIÁN",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x36303E",
+  "clase": "dialogo",
+  "en": "SERGEANT GUY",
+  "es": "SARGENTO GUY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3630AC",
+  "clase": "dialogo",
+  "en": "ALL",
+  "es": "TODOS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x364483",
+  "clase": "dialogo",
+  "en": "LUIGI",
+  "es": "LUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3644F5",
+  "clase": "dialogo",
+  "en": "PENNY",
+  "es": "PENNY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x36516A",
+  "clase": "dialogo",
+  "en": "LUIGI",
+  "es": "LUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x365943",
+  "clase": "dialogo",
+  "en": "ROSLAINA",
+  "es": "ESTELA",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3693D4",
+  "clase": "dialogo",
+  "en": "LUIGI",
+  "es": "LUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x373605",
+  "clase": "dialogo",
+  "en": "ROSLAINA",
+  "es": "ESTELA",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x377856",
+  "clase": "dialogo",
+  "en": "PEZ",
+  "es": "PEZ",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x379E47",
+  "clase": "dialogo",
+  "en": "BOTH",
+  "es": "AMBOS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x37D605",
+  "clase": "dialogo",
+  "en": "ASHLEY",
+  "es": "ASHLEY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x37D66B",
+  "clase": "dialogo",
+  "en": "RED",
+  "es": "ROJO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x37FD13",
+  "clase": "dialogo",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3827C7",
+  "clase": "dialogo",
+  "en": "RED",
+  "es": "ROJO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x382DC3",
+  "clase": "dialogo",
+  "en": "RED",
+  "es": "ROJO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C2FA4",
+  "clase": "suelto",
+  "en": "LOST? TOAD",
+  "es": "¿TOAD PERDIDO?",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C400D",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C9061",
+  "clase": "suelto",
+  "en": "ADV. TOAD",
+  "es": "ADV. TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C9153",
+  "clase": "suelto",
+  "en": "DEFEATED TOAD",
+  "es": "TOAD DERROTADO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C9267",
+  "clase": "suelto",
+  "en": "CURIOUS TOAD",
+  "es": "TOAD CURIOSO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA445",
+  "clase": "suelto",
+  "en": "GAR",
+  "es": "GAR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA488",
+  "clase": "suelto",
+  "en": "SUS. KOOPA",
+  "es": "KOOPA RARO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CB0AE",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CC020",
+  "clase": "suelto",
+  "en": "PARASOL FAN",
+  "es": "PARASOL FAN",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CDDF0",
+  "clase": "suelto",
+  "en": "FISHERMAN",
+  "es": "PESCADOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D18F3",
+  "clase": "suelto",
+  "en": "KAMEK",
+  "es": "KAMEK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D2029",
+  "clase": "suelto",
+  "en": "FELONIUS",
+  "es": "FELONIUS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D2498",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2DAD1C",
+  "clase": "suelto",
+  "en": "WARIO (PHONE)",
+  "es": "WARIO (TELÉFONO)",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2DDFAA",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E57E0",
+  "clase": "suelto",
+  "en": "MAGIKOOPA",
+  "es": "MAGIKOOPA",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2F076D",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34636C",
+  "clase": "suelto",
+  "en": "TOADSWORTH",
+  "es": "MAESTRO KINOPIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34A527",
+  "clase": "suelto",
+  "en": "GOON",
+  "es": "MATÓN",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x353462",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x354948",
+  "clase": "suelto",
+  "en": "LAWRENCE",
+  "es": "LAWRENCE",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35765C",
+  "clase": "suelto",
+  "en": "E. GADD",
+  "es": "PROF. FESOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35BD89",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35E44E",
+  "clase": "suelto",
+  "en": "KOOKY KOOPA",
+  "es": "KOOPA CHIFLADO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35F6BC",
+  "clase": "suelto",
+  "en": "CROWD",
+  "es": "PÚBLICO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3632EF",
+  "clase": "suelto",
+  "en": "GOOMP",
+  "es": "GOOMBILÓN",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x363312",
+  "clase": "suelto",
+  "en": "SGT. GUY",
+  "es": "SGTO. GUY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x366BEE",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x36D6B5",
+  "clase": "suelto",
+  "en": "TOADSWORTH",
+  "es": "MAESTRO KINOPIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x36DF1C",
+  "clase": "suelto",
+  "en": "KAMEK",
+  "es": "KAMEK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x36E3F8",
+  "clase": "suelto",
+  "en": "PEACH",
+  "es": "PEACH",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x377D61",
+  "clase": "suelto",
+  "en": "ALPHARAD",
+  "es": "ALPHARAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x377E57",
+  "clase": "suelto",
+  "en": "CAPTAIN KIDD",
+  "es": "CAPITÁN KIDD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x379FCE",
+  "clase": "suelto",
+  "en": "WARIO",
+  "es": "WARIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x37CFF9",
+  "clase": "suelto",
+  "en": "MARIO",
+  "es": "MARIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x37E6D8",
+  "clase": "suelto",
+  "en": "FELONIUS",
+  "es": "FELONIUS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x383DC5",
+  "clase": "suelto",
+  "en": "E. GADD",
+  "es": "PROF. FESOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3845A5",
+  "clase": "suelto",
+  "en": "CRYGOR",
+  "es": "CRYGOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x31B75F",
+  "clase": "dialogo",
+  "en": "… … … … … …\\n… … … … … …\\lWant to battle?",
+  "es": "Ejem…\\nEjem…\\l¿Quieres luchar?",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x31B7B9",
+  "clase": "dialogo",
+  "en": "… … … … … …\\n… … … … … …\\lDo you have a POKéNAV…?",
+  "es": "Ejem…\\nEjem…\\l¿Tienes un POKéNAV…?",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x3D7390",
+  "clase": "suelto",
+  "en": "Communicating{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "es": "  Comunicando{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x3D73FC",
+  "clase": "suelto",
+  "en": "Communicating with {STR_VAR_1}{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "es": "   Comunicando con {STR_VAR_1}{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x3D7468",
+  "clase": "suelto",
+  "en": "Please wait a while{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "es": "Un momento{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x861AEB",
+  "clase": "dialogo",
+  "en": "{PAUSE 20}1, {PAUSE 0F}2, and{PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 38 00}Poof!\\p",
+  "es": "{PAUSE 20}1, {PAUSE 0F}2 y{PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 38 00}¡puf!\\p",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x88C46E",
+  "clase": "dialogo",
+  "en": "{PAUSE 20}1, {PAUSE 0F}2, and {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 38 00}Poof!\\p",
+  "es": "{PAUSE 20}1, {PAUSE 0F}2 {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 38 00}¡puf!\\p",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x862370",
+  "clase": "suelto",
+  "en": "Go! {KUN}!",
+  "es": "¡Adelante, {KUN}!",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x862387",
+  "clase": "suelto",
+  "en": "Go! {PH_00}!",
+  "es": "¡Adelante, {PH_00}!",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x887859",
+  "clase": "tabla",
+  "en": "NUT{CLEAR_TO 48}¥200",
+  "es": "FRUTO{CLEAR_TO 48}¥200",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x887A19",
+  "clase": "tabla",
+  "en": "TM32{CLEAR_TO 48}1,500 COINS",
+  "es": "MT32{CLEAR_TO 3C}1.500 MONEDAS",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x887A2C",
+  "clase": "tabla",
+  "en": "TM29{CLEAR_TO 48}3,500 COINS",
+  "es": "MT29{CLEAR_TO 3C}3.500 MONEDAS",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x887A3F",
+  "clase": "tabla",
+  "en": "TM35{CLEAR_TO 48}4,000 COINS",
+  "es": "MT35{CLEAR_TO 3C}4.000 MONEDAS",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x887A52",
+  "clase": "tabla",
+  "en": "TM24{CLEAR_TO 48}4,000 COINS",
+  "es": "MT24{CLEAR_TO 3C}4.000 MONEDAS",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x887A65",
+  "clase": "tabla",
+  "en": "TM13{CLEAR_TO 48}4,000 COINS",
+  "es": "MT13{CLEAR_TO 3C}4.000 MONEDAS",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x8880A2",
+  "clase": "tabla",
+  "en": "IRON{CLEAR_TO 63}{FONT 00}1,000",
+  "es": "HIERRO{CLEAR_TO 63}{FONT 00}1.000",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x8880B2",
+  "clase": "tabla",
+  "en": "CARBOS{CLEAR_TO 63}{FONT 00}1,000",
+  "es": "CARBURANTE{CLEAR_TO 63}{FONT 00}1.000",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x8880D7",
+  "clase": "tabla",
+  "en": "ZINC{CLEAR_TO 63}{FONT 00}1,000",
+  "es": "ZINC{CLEAR_TO 63}{FONT 00}1.000",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x8880E7",
+  "clase": "tabla",
+  "en": "HP UP{CLEAR_TO 63}{FONT 00}1,000",
+  "es": "MÁS PS{CLEAR_TO 63}{FONT 00}1.000",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x8880F8",
+  "clase": "tabla",
+  "en": "PP UP{CLEAR_TO 63}{FONT 00}3,000",
+  "es": "MÁS PP{CLEAR_TO 63}{FONT 00}3.000",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x861A43",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_00}\\n{PLAYER}",
+  "es": "¡{PH_00} de {PH_0F}\\n{PLAYER}!",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x866474"
+  ]
+ },
+ {
+  "id": "0x861A4E",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_00}\\n{PLAYER}",
+  "es": "¡{PH_00} de {PH_10}\\n{PLAYER}!",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x8CC50",
+   "0x866478"
+  ]
+ },
+ {
+  "id": "0x861A73",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_00}\\n{PLAYER}",
+  "es": "¡{PH_00} de {PH_0F}\\n{PLAYER}!",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x86647C"
+  ]
+ },
+ {
+  "id": "0x861A7E",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_00}\\n{PLAYER}",
+  "es": "¡{PH_00} de {PH_10}\\n{PLAYER}!",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x866480"
+  ]
+ },
+ {
+  "id": "0x886E7F",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nmet at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01},\\n{DYN_00}{DYN_04}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}. Visto\\nen {DYN_00}{DYN_04}{DYN_01},\\ncon {EXTRA_05} {DYN_00}{DYN_03}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA77C"
+  ]
+ },
+ {
+  "id": "0x886EA9",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nhatched at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01},\\n{DYN_00}{DYN_04}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nAbierto con {EXTRA_05} {DYN_00}{DYN_03}{DYN_01},\\nen {DYN_00}{DYN_04}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA768"
+  ]
+ },
+ {
+  "id": "0x886ED7",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nobtained in a trade.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nRecibido por intercambio.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA7C8"
+  ]
+ },
+ {
+  "id": "0x886EFD",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nobtained in a fateful\\nencounter at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nObtenido de forma curiosa,\\ncon {EXTRA_05} {DYN_00}{DYN_03}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA790"
+  ]
+ },
+ {
+  "id": "0x886F3B",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nprobably met at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01},\\n{DYN_00}{DYN_04}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nVisto, según parece, en\\n{DYN_00}{DYN_04}{DYN_01} con {EXTRA_05} {DYN_00}{DYN_03}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA7C4"
+  ]
+ },
+ {
+  "id": "0x886F6E",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA70C"
+  ]
+ },
+ {
+  "id": "0x886F7E",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nmet somewhere at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nVisto en algún lugar,\\ncon {EXTRA_05} {DYN_00}{DYN_03}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA780"
+  ]
+ },
+ {
+  "id": "0x886FAA",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nhatched somewhere at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nAbierto en algún lugar,\\ncon {EXTRA_05} {DYN_00}{DYN_03}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA76C"
+  ]
  }
 ]

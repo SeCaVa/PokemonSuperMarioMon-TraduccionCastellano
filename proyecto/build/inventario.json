@@ -7210,6 +7210,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x23BDE3",
+"en": "INTERVIEWER",
+"sitios": [
+"0x30F6D6"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x23BDEF",
 "en": "…We brought you this\\nreport from in front of PETALBURG GYM.",
 "sitios": [
@@ -44421,10 +44432,25 @@
 "0x2B5F88",
 "0x2B6258",
 "0x2B6270",
-"0x2B6444"
+"0x2B6444",
+"0x2B5EAD",
+"0x2B5FDD",
+"0x2B601D",
+"0x2B6086",
+"0x2B60A1",
+"0x2B6102",
+"0x2B611A",
+"0x2B628F",
+"0x2B6336",
+"0x2B6351",
+"0x2B6381",
+"0x2B63BA",
+"0x2B640A",
+"0x2B6431",
+"0x2B648B"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -44820,7 +44846,7 @@
 "0x2B6424"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -45045,6 +45071,18 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2B918A",
+"en": "PEACH",
+"sitios": [
+"0x2B7AF6",
+"0x2B7B27"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2B9190",
 "en": "MARIO! You’ve done wonderfully, thank\\nyou so much for defeating BOWSER!",
 "sitios": [
@@ -45054,6 +45092,19 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2B91D8",
+"en": "TOADSWORTH",
+"sitios": [
+"0x2B7B17",
+"0x2B7B51",
+"0x2B7BCE"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2B91E3",
@@ -45087,6 +45138,18 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2B9347",
+"en": "SAILOR",
+"sitios": [
+"0x2B7BBA",
+"0x2B7BDB"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2B934E",
@@ -45162,10 +45225,25 @@
 "0x2B7D70",
 "0x2B7EFC",
 "0x2B804C",
-"0x2B8214"
+"0x2B8214",
+"0x2B7CAB",
+"0x2B7D06",
+"0x2B7D8A",
+"0x2B7DC3",
+"0x2B7E2E",
+"0x2B7E95",
+"0x2B7FD6",
+"0x2B8026",
+"0x2B8107",
+"0x2B8321",
+"0x2B840D",
+"0x2B849B",
+"0x2B84BD",
+"0x2B84DF",
+"0x2B8501"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -45179,6 +45257,20 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2B9557",
+"en": "TOAD",
+"sitios": [
+"0x2B7C9E",
+"0x2B7CDE",
+"0x2B7D56",
+"0x2B852E"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2B955C",
@@ -45218,10 +45310,15 @@
 "en": "LUIGI",
 "sitios": [
 "0x2B7DAC",
-"0x2B8034"
+"0x2B8034",
+"0x2B7CF9",
+"0x2B7D7D",
+"0x2B7DD1",
+"0x2B7FAD",
+"0x2B85FF"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -45268,6 +45365,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2B989A",
+"en": "SCARED TOAD",
+"sitios": [
+"0x2B7D63"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2B98A6",
@@ -45725,7 +45833,7 @@
 "0x2B851C"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -45758,7 +45866,7 @@
 "0x2B8540"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -45772,6 +45880,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2BA2A8",
+"en": "BUGGY TOAD",
+"sitios": [
+"0x2B8552"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2BA2B3",
@@ -45791,7 +45910,7 @@
 "0x2B8564"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -45901,7 +46020,7 @@
 "0x2B8638"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -46462,6 +46581,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2BD016",
+"en": "WARIO",
+"sitios": [
+"0x2BC469"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2BD01C",
 "en": "Where’s the leak, ma’am?",
 "sitios": [
@@ -46589,10 +46719,11 @@
 "id": "0x2BD1EC",
 "en": "E. GADD",
 "sitios": [
-"0x2BC730"
+"0x2BC730",
+"0x2BC74E"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -46641,6 +46772,21 @@
 "clase": "suelto"
 },
 {
+"id": "0x2BD448",
+"en": "BOWSER",
+"sitios": [
+"0x2BC8D7",
+"0x2BC8F9",
+"0x2BC95D",
+"0x2BC989",
+"0x2BC9B1"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2BD44F",
 "en": "So MARIO thinks he can beat us by going\\nto {STR_VAR_2} first?\\pHA! He doesn’t know that\\n{STR_VAR_3} is quicker to go\\lthrough! He’s going to be mighty\\lsurprised when he returns!\\pKAMEK!",
 "sitios": [
@@ -46655,10 +46801,14 @@
 "id": "0x2BD4F4",
 "en": "KAMEK",
 "sitios": [
-"0x2BC8E8"
+"0x2BC8E8",
+"0x2BC906",
+"0x2BC996",
+"0x2BCCF6",
+"0x2BCD76"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -46702,7 +46852,7 @@
 "0x2BC94C"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -46804,6 +46954,18 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2BD713",
+"en": "LUIGI",
+"sitios": [
+"0x2BCB45",
+"0x2BCBF7"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2BD719",
@@ -47008,6 +47170,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2BEB60",
+"en": "PROF. E. GADD",
+"sitios": [
+"0x2BDDCB"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2BEB6E",
 "en": "MARIO, over here!",
 "sitios": [
@@ -47030,6 +47203,21 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2BEC0C",
+"en": "TOADETTE",
+"sitios": [
+"0x2BDE05",
+"0x2BE249",
+"0x2BE3A1",
+"0x2BE40A",
+"0x2BE5E5"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2BEC15",
 "en": "Hi MARIO! I’m the instructor at this\\nBattle School.\\pI’ll be offering a number of interesting\\nand unique challenges you can take on\\lfor some fabulous rewards! Of course,\\lthat’s only if you can defeat me!",
 "sitios": [
@@ -47039,6 +47227,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2BECE0",
+"en": "RECEPTIONIST",
+"sitios": [
+"0x2BDE4F"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2BECED",
@@ -47533,10 +47732,11 @@
 "id": "0x2C027D",
 "en": "TOADETE",
 "sitios": [
-"0x2BE62C"
+"0x2BE62C",
+"0x2BE676"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -48188,10 +48388,17 @@
 "0x2C1550",
 "0x2C1728",
 "0x2C1A68",
-"0x2C1B1C"
+"0x2C1B1C",
+"0x2C1642",
+"0x2C1682",
+"0x2C16F3",
+"0x2C176E",
+"0x2C184D",
+"0x2C196E",
+"0x2C1AD2"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -48244,10 +48451,18 @@
 "en": "E. GADD",
 "sitios": [
 "0x2C1748",
-"0x2C19B4"
+"0x2C19B4",
+"0x2C164F",
+"0x2C165F",
+"0x2C1699",
+"0x2C16D6",
+"0x2C170A",
+"0x2C1865",
+"0x2C1A03",
+"0x2C1A29"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -48682,6 +48897,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2C2FA4",
+"en": "LOST? TOAD",
+"sitios": [
+"0x2C2EAB"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2C2FAF",
 "en": "You’re… MARIO? Why are you here?",
 "sitios": [
@@ -48795,10 +49021,13 @@
 "id": "0x2C38C0",
 "en": "TOADSWORTH",
 "sitios": [
-"0x2C339C"
+"0x2C339C",
+"0x2C33D7",
+"0x2C33F1",
+"0x2C347B"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -49023,6 +49252,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2C400D",
+"en": "FOTTO",
+"sitios": [
+"0x2C3603"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2C4013",
 "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?",
 "sitios": [
@@ -49081,10 +49321,21 @@
 "id": "0x2C498C",
 "en": "LUIGI",
 "sitios": [
-"0x2C4794"
+"0x2C4794",
+"0x2C42A3",
+"0x2C4305",
+"0x2C4342",
+"0x2C436A",
+"0x2C43CE",
+"0x2C43FA",
+"0x2C4422",
+"0x2C44BF",
+"0x2C44D1",
+"0x2C44E1",
+"0x2C4647"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -49104,10 +49355,14 @@
 "en": "PEACH",
 "sitios": [
 "0x2C42F8",
-"0x2C4450"
+"0x2C4450",
+"0x2C42CF",
+"0x2C434F",
+"0x2C43DB",
+"0x2C4407"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -49625,10 +49880,18 @@
 "id": "0x2C5838",
 "en": "TOADSWORTH",
 "sitios": [
-"0x2C5774"
+"0x2C5774",
+"0x2C557D",
+"0x2C55D9",
+"0x2C561F",
+"0x2C563E",
+"0x2C5675",
+"0x2C575D",
+"0x2C5787",
+"0x2C579B"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -49686,6 +49949,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2C5A8F",
+"en": "LUIGI",
+"sitios": [
+"0x2C56A2"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2C5A95",
@@ -49808,10 +50082,19 @@
 "0x2C64B4",
 "0x2C6540",
 "0x2C6568",
-"0x2C65B4"
+"0x2C65B4",
+"0x2C5EE5",
+"0x2C5F06",
+"0x2C6145",
+"0x2C6181",
+"0x2C61D9",
+"0x2C645E",
+"0x2C6489",
+"0x2C658A",
+"0x2C65EF"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -49825,6 +50108,24 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2C689C",
+"en": "TOADSWORTH",
+"sitios": [
+"0x2C5EF2",
+"0x2C6063",
+"0x2C612B",
+"0x2C6377",
+"0x2C6437",
+"0x2C6451",
+"0x2C6653",
+"0x2C666F"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2C68A7",
@@ -49855,10 +50156,17 @@
 "0x2C62F0",
 "0x2C64C8",
 "0x2C65FC",
-"0x2C668C"
+"0x2C668C",
+"0x2C5F52",
+"0x2C616D",
+"0x2C6363",
+"0x2C646B",
+"0x2C64A7",
+"0x2C64FD",
+"0x2C6622"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -49877,10 +50185,16 @@
 "id": "0x2C6955",
 "en": "KAMEK",
 "sitios": [
-"0x2C6214"
+"0x2C6214",
+"0x2C5FA7",
+"0x2C61F3",
+"0x2C624F",
+"0x2C6269",
+"0x2C6293",
+"0x2C63D5"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -49925,10 +50239,20 @@
 "0x2C61CC",
 "0x2C625C",
 "0x2C62A0",
-"0x2C63BC"
+"0x2C63BC",
+"0x2C604F",
+"0x2C60C5",
+"0x2C60DE",
+"0x2C60FB",
+"0x2C61E6",
+"0x2C6207",
+"0x2C622B",
+"0x2C6276",
+"0x2C62BE",
+"0x2C634B"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -50630,10 +50954,12 @@
 "en": "CAPTAIN TOAD",
 "sitios": [
 "0x2C6724",
-"0x2C67E8"
+"0x2C67E8",
+"0x2C6797",
+"0x2C67B5"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -51049,6 +51375,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2C9061",
+"en": "ADV. TOAD",
+"sitios": [
+"0x2C853E"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2C906B",
 "en": "It seems the rock wasn’t the only\\nmystery this tower was holding! Never\\lthought we’d find a way to the top…",
 "sitios": [
@@ -51069,6 +51406,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2C9153",
+"en": "DEFEATED TOAD",
+"sitios": [
+"0x2C8569"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2C9161",
@@ -51146,6 +51494,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2C9267",
+"en": "CURIOUS TOAD",
+"sitios": [
+"0x2C85EF"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2C9274",
@@ -51390,10 +51749,13 @@
 "id": "0x2C9759",
 "en": "CAPTAIN TOAD",
 "sitios": [
-"0x2C8ED4"
+"0x2C8ED4",
+"0x2C8DCF",
+"0x2C8DFD",
+"0x2C8E1E"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -51596,6 +51958,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2CA34C",
+"en": "KIDD",
+"sitios": [
+"0x2C9CC2"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2CA351",
 "en": "Alright local heroes!\\nLet’s use our powers for good!",
 "sitios": [
@@ -51605,6 +51978,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2CA386",
+"en": "BEA",
+"sitios": [
+"0x2C9CD3"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2CA38A",
@@ -51624,7 +52008,7 @@
 "0x2C9CE4"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -51638,6 +52022,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2CA445",
+"en": "GAR",
+"sitios": [
+"0x2C9CF9"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2CA449",
@@ -51666,6 +52061,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2CA46B",
+"en": "LILY",
+"sitios": [
+"0x2C9D9F"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2CA470",
 "en": "SMASH! SMASH!! SMASH!!!",
 "sitios": [
@@ -51675,6 +52081,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2CA488",
+"en": "SUS. KOOPA",
+"sitios": [
+"0x2C9DB2"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2CA493",
@@ -51821,6 +52238,20 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2CA7D5",
+"en": "TOSTARENAN",
+"sitios": [
+"0x2C9EA3",
+"0x2C9EBE",
+"0x2C9ED6",
+"0x2C9EF5"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2CA7E0",
 "en": "Did you come from TOAD TOWN? Sorry\\nabout the WARP PIPE not working\\lproperly. We’ve been running into some\\lissues and could really use the help.",
 "sitios": [
@@ -51901,10 +52332,13 @@
 "id": "0x2CAA95",
 "en": "TOADSWORTH",
 "sitios": [
-"0x2CA010"
+"0x2CA010",
+"0x2C9F52",
+"0x2CA07E",
+"0x2CA0A7"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -52099,6 +52533,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2CB0AE",
+"en": "FOTTO",
+"sitios": [
+"0x2CA0F9"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2CB0B4",
 "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?",
 "sitios": [
@@ -52226,7 +52671,7 @@
 "0x2CB2EC"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -52592,6 +53037,19 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2CC020",
+"en": "PARASOL FAN",
+"sitios": [
+"0x2CBF63",
+"0x2CBF8B",
+"0x2CBFBD"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2CC02C",
@@ -53037,10 +53495,12 @@
 "id": "0x2CCCED",
 "en": "BOWSER",
 "sitios": [
-"0x2CCB5C"
+"0x2CCB5C",
+"0x2CCB2D",
+"0x2CCB45"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -53098,6 +53558,18 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2CCE73",
+"en": "PROF. E. GADD",
+"sitios": [
+"0x2CCBB6",
+"0x2CCBEA"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2CCE81",
@@ -53342,6 +53814,18 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2CD6DA",
+"en": "DAISY",
+"sitios": [
+"0x2CD60B",
+"0x2CD623"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2CD6E0",
 "en": "Heeeeey MARIO!",
 "sitios": [
@@ -53373,6 +53857,20 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2CD9B7",
+"en": "DAISY",
+"sitios": [
+"0x2CD8AE",
+"0x2CD919",
+"0x2CD93B",
+"0x2CD959"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2CD9BD",
@@ -53486,6 +53984,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2CDDF0",
+"en": "FISHERMAN",
+"sitios": [
+"0x2CDD22"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2CDDFA",
@@ -54292,6 +54801,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2CFF1D",
+"en": "WARIO (PHONE)",
+"sitios": [
+"0x2CFDF3"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2CFF2B",
 "en": "ASHLEY! I need you to--",
 "sitios": [
@@ -54303,6 +54823,18 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2CFF43",
+"en": "RED",
+"sitios": [
+"0x2CFE31",
+"0x2CFECB"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2CFF47",
 "en": "Miss ASHLEY! MARIO made it!",
 "sitios": [
@@ -54312,6 +54844,19 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2CFF63",
+"en": "ASHLEY",
+"sitios": [
+"0x2CFE3F",
+"0x2CFE62",
+"0x2CFEB9"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2CFF6A",
@@ -54615,10 +55160,13 @@
 "id": "0x2D1491",
 "en": "BOWSER",
 "sitios": [
-"0x2D045C"
+"0x2D045C",
+"0x2D04A1",
+"0x2D05E6",
+"0x2D0601"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -54681,10 +55229,13 @@
 "id": "0x2D1640",
 "en": "LUIGI",
 "sitios": [
-"0x2D0668"
+"0x2D0668",
+"0x2D0347",
+"0x2D0375",
+"0x2D068B"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -54814,6 +55365,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2D18F3",
+"en": "KAMEK",
+"sitios": [
+"0x2D0612"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2D18F9",
@@ -55169,6 +55731,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2D2029",
+"en": "FELONIUS",
+"sitios": [
+"0x2D096E"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2D2032",
 "en": "Hello there little man. Would you like to\\nbecome my minion?\\pNo?\\pWell what if I threaten you with my\\nFREEZE RAY!",
 "sitios": [
@@ -55321,6 +55894,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2D2498",
+"en": "FOTTO",
+"sitios": [
+"0x2D0DE2"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2D249E",
@@ -55807,6 +56391,24 @@
 "clase": "suelto"
 },
 {
+"id": "0x2D3AE6",
+"en": "PENNY",
+"sitios": [
+"0x2D35BA",
+"0x2D3625",
+"0x2D363A",
+"0x2D37BE",
+"0x2D38CF",
+"0x2D396B",
+"0x2D397D",
+"0x2D398E"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2D3AEC",
 "en": "That goes right here…",
 "sitios": [
@@ -55818,6 +56420,18 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2D3B02",
+"en": "DR. CRYGOR",
+"sitios": [
+"0x2D35C7",
+"0x2D35F1"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2D3B0D",
 "en": "And that goes over there…",
 "sitios": [
@@ -55827,6 +56441,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2D3B27",
+"en": "BOTH",
+"sitios": [
+"0x2D35E3"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2D3B2C",
@@ -56420,7 +57045,7 @@
 "0x2D5464"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -56440,10 +57065,11 @@
 "en": "JIMMY T.",
 "sitios": [
 "0x2D5498",
-"0x2D5A58"
+"0x2D5A58",
+"0x2D5905"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -56675,10 +57301,11 @@
 "en": "JIMMY T.",
 "sitios": [
 "0x2D6158",
-"0x2D6178"
+"0x2D6178",
+"0x2D623B"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -56769,10 +57396,23 @@
 "0x2D664C",
 "0x2D6818",
 "0x2D690C",
-"0x2D6948"
+"0x2D6948",
+"0x2D660A",
+"0x2D66DE",
+"0x2D6701",
+"0x2D6719",
+"0x2D6743",
+"0x2D676A",
+"0x2D6799",
+"0x2D6861",
+"0x2D687D",
+"0x2D68C2",
+"0x2D68DE",
+"0x2D69C3",
+"0x2D69FF"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -57678,10 +58318,29 @@
 "0x2D8CF4",
 "0x2D8DDC",
 "0x2D8E80",
-"0x2D9010"
+"0x2D9010",
+"0x2D8A57",
+"0x2D8CC9",
+"0x2D8D35",
+"0x2D8D46",
+"0x2D8D5F",
+"0x2D8E07",
+"0x2D8E33",
+"0x2D8E92",
+"0x2D8EAB",
+"0x2D8EC9",
+"0x2D8EF6",
+"0x2D8F21",
+"0x2D8F4D",
+"0x2D8F5F",
+"0x2D8F8F",
+"0x2D8FE3",
+"0x2D9022",
+"0x2D903B",
+"0x2D9059"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -58202,6 +58861,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2DAD1C",
+"en": "WARIO (PHONE)",
+"sitios": [
+"0x2DAAAC"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2DAD2A",
 "en": "PENNY! Gadgets and gizmos!",
 "sitios": [
@@ -58211,6 +58881,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2DAD45",
+"en": "PENNY",
+"sitios": [
+"0x2DAAE1"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2DAD4B",
@@ -58240,10 +58921,12 @@
 "en": "TEACHER",
 "sitios": [
 "0x2DAB78",
-"0x2DABD8"
+"0x2DABD8",
+"0x2DAB13",
+"0x2DAB5F"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -58919,10 +59602,19 @@
 "0x2DBC18",
 "0x2DBCD8",
 "0x2DBD30",
-"0x2DBE18"
+"0x2DBE18",
+"0x2DBB7F",
+"0x2DBBA1",
+"0x2DBD12",
+"0x2DBDBB",
+"0x2DBDDF",
+"0x2DBE56",
+"0x2DBEBA",
+"0x2DBEDF",
+"0x2DBF42"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -58944,10 +59636,19 @@
 "0x2DBB68",
 "0x2DBD8C",
 "0x2DBDC8",
-"0x2DBE74"
+"0x2DBE74",
+"0x2DBBE9",
+"0x2DBCCB",
+"0x2DBCEF",
+"0x2DBD23",
+"0x2DBD6E",
+"0x2DBE07",
+"0x2DBE25",
+"0x2DBED2",
+"0x2DBF31"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -58991,7 +59692,7 @@
 "0x2DBBC0"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -59547,6 +60248,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2DDFAA",
+"en": "FOTTO",
+"sitios": [
+"0x2DC1BB"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2DDFB0",
 "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?",
 "sitios": [
@@ -59843,6 +60555,18 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2DEEC8",
+"en": "SHADY DEALER",
+"sitios": [
+"0x2DE4AE",
+"0x2DE503"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2DEED5",
@@ -60170,10 +60894,15 @@
 "id": "0x2E1189",
 "en": "BOWSER",
 "sitios": [
-"0x2DFCA4"
+"0x2DFCA4",
+"0x2DFBB2",
+"0x2DFC27",
+"0x2DFCBB",
+"0x2DFCD3",
+"0x2DFCE9"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -60198,6 +60927,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2E1249",
+"en": "KAMEK",
+"sitios": [
+"0x2DFC06"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2E124F",
@@ -60258,10 +60998,13 @@
 "id": "0x2E12E5",
 "en": "LUIGI",
 "sitios": [
-"0x2DFAC4"
+"0x2DFAC4",
+"0x2DFD22",
+"0x2DFD3A",
+"0x2DFD61"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -60823,6 +61566,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2E22C2",
+"en": "HIGH ROLLER",
+"sitios": [
+"0x2E07BA"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2E22CE",
 "en": "I sense it.\\pA gamer.",
 "sitios": [
@@ -61318,6 +62072,22 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2E32B5",
+"en": "WALUIGI",
+"sitios": [
+"0x2E2FEE",
+"0x2E3015",
+"0x2E302D",
+"0x2E3045",
+"0x2E30A6",
+"0x2E31A1"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2E32BD",
@@ -62109,10 +62879,11 @@
 "id": "0x2E50B7",
 "en": "LOAN SHARK",
 "sitios": [
-"0x2E4EC0"
+"0x2E4EC0",
+"0x2E4E6D"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -62324,6 +63095,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2E57E0",
+"en": "MAGIKOOPA",
+"sitios": [
+"0x2E57C3"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2E57EA",
@@ -62612,6 +63394,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2E6607",
+"en": "BOWSER?",
+"sitios": [
+"0x2E6526"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2E660F",
 "en": "So, you’ve finally arrived! MARIO!\\pThis castle and the PRINCESS are MINE!\\pAnd I’ll never let you take them from\\nme! BAHAHAHAHA!!!",
 "sitios": [
@@ -62808,6 +63601,19 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x2E8177",
+"en": "CAPTAIN TOAD",
+"sitios": [
+"0x2E7073",
+"0x2E7083",
+"0x2E70F5"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x2E8184",
@@ -63396,6 +64202,20 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2E9F2E",
+"en": "ASHLEY",
+"sitios": [
+"0x2E902A",
+"0x2E9087",
+"0x2E90BD",
+"0x2E9161"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2E9F35",
 "en": "Honestly, do you have to always show up\\nat the most inconvenient of times?\\pI won’t be letting you off easy this\\ntime.",
 "sitios": [
@@ -63413,10 +64233,13 @@
 "en": "PENNY",
 "sitios": [
 "0x2E903C",
-"0x2E917C"
+"0x2E917C",
+"0x2E9099",
+"0x2E90CF",
+"0x2E9633"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -65605,13 +66428,28 @@
 "clase": "dialogo"
 },
 {
+"id": "0x2F076D",
+"en": "CAPTAIN TOAD",
+"sitios": [
+"0x2EF9DC",
+"0x2EFA09",
+"0x2EFA31"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x2F077A",
 "en": "PEACH",
 "sitios": [
-"0x2EFB4C"
+"0x2EFB4C",
+"0x2EFB89",
+"0x2EFBD3"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -65619,10 +66457,11 @@
 "id": "0x2F0780",
 "en": "TOADSWORTH",
 "sitios": [
-"0x2EFAC0"
+"0x2EFAC0",
+"0x2EFBA1"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -65631,10 +66470,38 @@
 "en": "DAISY",
 "sitios": [
 "0x2EFD20",
-"0x2EFD48"
+"0x2EFD48",
+"0x2EFC8F",
+"0x2EFD7E",
+"0x2EFDC5",
+"0x2EFDE3"
 ],
 "tipo": [
-"ptr"
+"hablante"
+],
+"clase": "suelto"
+},
+{
+"id": "0x2F0791",
+"en": "WARIO",
+"sitios": [
+"0x2EFEBA",
+"0x2EFF1F"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
+"id": "0x2F0797",
+"en": "WALUIGI",
+"sitios": [
+"0x2EFE8F",
+"0x2EFF05"
+],
+"tipo": [
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -65644,10 +66511,13 @@
 "sitios": [
 "0x2F018C",
 "0x2F01D4",
-"0x2F01EC"
+"0x2F01EC",
+"0x2F0156",
+"0x2F01B9",
+"0x2F020A"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -65656,10 +66526,12 @@
 "en": "PAULINE",
 "sitios": [
 "0x2EFFE8",
-"0x2F00C8"
+"0x2F00C8",
+"0x2F0043",
+"0x2F009B"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -65668,10 +66540,11 @@
 "en": "ROSALINA",
 "sitios": [
 "0x2EFFD4",
-"0x2EFFFC"
+"0x2EFFFC",
+"0x2F005B"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -65682,10 +66555,13 @@
 "0x2F02B4",
 "0x2F03E0",
 "0x2F03F4",
-"0x2F0448"
+"0x2F0448",
+"0x2F02F5",
+"0x2F031D",
+"0x2F03B7"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -65694,10 +66570,13 @@
 "en": "BOWSER JR.",
 "sitios": [
 "0x2F0434",
-"0x2F0470"
+"0x2F0470",
+"0x2F02E1",
+"0x2F0309",
+"0x2F040F"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -86440,10 +87319,32 @@
 "clase": "dialogo"
 },
 {
+"id": "0x31B75F",
+"en": "… … … … … …\\n… … … … … …\\lWant to battle?",
+"sitios": [
+"0x23979C"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
 "id": "0x31B787",
 "en": "Lost it…",
 "sitios": [
 "0x2397A0"
+],
+"tipo": [
+"script"
+],
+"clase": "dialogo"
+},
+{
+"id": "0x31B7B9",
+"en": "… … … … … …\\n… … … … … …\\lDo you have a POKéNAV…?",
+"sitios": [
+"0x2397CA"
 ],
 "tipo": [
 "script"
@@ -103183,6 +104084,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x34636C",
+"en": "TOADSWORTH",
+"sitios": [
+"0x3462AE"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x346377",
 "en": "Ahoy, MASTER MARIO! I trust the cannon\\nride wasn’t too terrifying, eh? Either\\lway, allow me to be the first to welcome\\lyou to WORLD 2!",
 "sitios": [
@@ -104020,6 +104932,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x348E40",
+"en": "CPT. TOAD",
+"sitios": [
+"0x34854B"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x348E4A",
 "en": "Maybe there’s a LAKITU somewhere\\naround here?\\pIf not, I hear PRINCESS DAISY is in the\\narea with a whole airship!\\pThough I don’t know how you’d convince\\nher to use it to help me…",
 "sitios": [
@@ -104056,10 +104979,11 @@
 "id": "0x348F33",
 "en": "CAPTAIN TOAD",
 "sitios": [
-"0x3485DC"
+"0x3485DC",
+"0x3485FA"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -104452,10 +105376,16 @@
 "id": "0x34A4F0",
 "en": "BOWSER",
 "sitios": [
-"0x349414"
+"0x349414",
+"0x3493E2",
+"0x3494D1",
+"0x34973B",
+"0x349782",
+"0x3497C5",
+"0x3497F7"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -104469,6 +105399,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x34A527",
+"en": "GOON",
+"sitios": [
+"0x3493EF"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x34A52C",
@@ -104504,6 +105445,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x34A56B",
+"en": "MINION 1",
+"sitios": [
+"0x349463"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x34A574",
 "en": "You hear that, Johnson? We’re MINIONS!\\nWOOOOOOO!",
 "sitios": [
@@ -104521,7 +105473,7 @@
 "0x34949C"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -104535,6 +105487,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x34A5EE",
+"en": "KAMEK",
+"sitios": [
+"0x3494BD"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x34A5F4",
@@ -104617,10 +105580,11 @@
 "id": "0x34A6CD",
 "en": "LUIGI",
 "sitios": [
-"0x34980C"
+"0x34980C",
+"0x3498CE"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -104655,10 +105619,28 @@
 "0x34B078",
 "0x34B154",
 "0x34B314",
-"0x34B3F8"
+"0x34B3F8",
+"0x34A9FD",
+"0x34AA1D",
+"0x34AAC9",
+"0x34ABA6",
+"0x34AC1B",
+"0x34AE7E",
+"0x34AEB9",
+"0x34AEEB",
+"0x34AF3A",
+"0x34AF72",
+"0x34AF8B",
+"0x34AFF5",
+"0x34B1EB",
+"0x34B295",
+"0x34B2EE",
+"0x34B3CB",
+"0x34B805",
+"0x34B90F"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -105246,10 +106228,17 @@
 "id": "0x34C6E8",
 "en": "BOWSER",
 "sitios": [
-"0x34B6A4"
+"0x34B6A4",
+"0x34B54E",
+"0x34B5C6",
+"0x34B5F6",
+"0x34B662",
+"0x34B6D5",
+"0x34B6FE",
+"0x34B70F"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -105269,10 +106258,14 @@
 "en": "KAMEK",
 "sitios": [
 "0x34B584",
-"0x34B684"
+"0x34B684",
+"0x34B55E",
+"0x34B5B2",
+"0x34B5DF",
+"0x34B6B1"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -105286,6 +106279,18 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x34C723",
+"en": "FRANK",
+"sitios": [
+"0x34B56B",
+"0x34B5A5"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x34C729",
@@ -105391,10 +106396,12 @@
 "en": "LUIGI",
 "sitios": [
 "0x34B6EC",
-"0x34B738"
+"0x34B738",
+"0x34B631",
+"0x34B6BE"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -105635,10 +106642,21 @@
 "en": "DAISY",
 "sitios": [
 "0x34CDD4",
-"0x34CF50"
+"0x34CF50",
+"0x34CD9B",
+"0x34CDF2",
+"0x34CE4B",
+"0x34CF2D",
+"0x34D00A",
+"0x34D395",
+"0x34D3B2",
+"0x34D3D9",
+"0x34D3F7",
+"0x34D456",
+"0x34D6C6"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -105931,6 +106949,21 @@
 "clase": "dialogo"
 },
 {
+"id": "0x34DF16",
+"en": "FOTTO",
+"sitios": [
+"0x34D15E",
+"0x34D52E",
+"0x34D5F1",
+"0x34D63B",
+"0x34D67E"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x34DF1C",
 "en": "Hey, MARIO! Congrats on putting all the\\npieces of the puzzle together!\\pI’ve had so much fun watching you run\\naround solving everything, but there’s\\lone more challenge for you to overcome.\\pMe!\\pI’ve got a fresh new team I wanna\\nbattle with, so come over to me\\lwhenever you’re ready.\\pIf you win, I have a prize waiting!",
 "sitios": [
@@ -105956,10 +106989,15 @@
 "id": "0x34E0F0",
 "en": "BOWSER",
 "sitios": [
-"0x34D1E0"
+"0x34D1E0",
+"0x34D1BB",
+"0x34D205",
+"0x34D22A",
+"0x34D279",
+"0x34D29F"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -106039,6 +107077,19 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x34E343",
+"en": "KAMEK",
+"sitios": [
+"0x34D2C3",
+"0x34D2F3",
+"0x34D322"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x34E349",
@@ -106475,10 +107526,17 @@
 "en": "CAPTAIN TOAD",
 "sitios": [
 "0x34F5F0",
-"0x34FF74"
+"0x34FF74",
+"0x34F151",
+"0x34F6C5",
+"0x34F977",
+"0x34FB62",
+"0x34FC1A",
+"0x34FC5B",
+"0x34FD5F"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -106544,10 +107602,13 @@
 "en": "PARAPLONK",
 "sitios": [
 "0x34F2E0",
-"0x34F4C4"
+"0x34F4C4",
+"0x34F245",
+"0x34F2B5",
+"0x34F64A"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -106578,10 +107639,12 @@
 "en": "GOOMP",
 "sitios": [
 "0x34F2FC",
-"0x34F4A8"
+"0x34F4A8",
+"0x34F40D",
+"0x34F47D"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -106701,10 +107764,12 @@
 "id": "0x3508E5",
 "en": "BOTH",
 "sitios": [
-"0x34F594"
+"0x34F594",
+"0x34FAF5",
+"0x34FECD"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -106752,6 +107817,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x3509BA",
+"en": "PRIVATE GOOMP",
+"sitios": [
+"0x34F63D"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x3509C8",
@@ -107007,6 +108083,20 @@
 "clase": "dialogo"
 },
 {
+"id": "0x350F89",
+"en": "MINION 1",
+"sitios": [
+"0x34FA96",
+"0x34FAC2",
+"0x34FB55",
+"0x34FC27"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x350F92",
 "en": "{FONT 00}yawn…{FONT 01} Sure is boring here.",
 "sitios": [
@@ -107021,10 +108111,13 @@
 "id": "0x350FB3",
 "en": "MINION 2",
 "sitios": [
-"0x34FCA8"
+"0x34FCA8",
+"0x34FAA7",
+"0x34FACF",
+"0x34FB6F"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -107269,6 +108362,18 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x35136A",
+"en": "SNIFIT",
+"sitios": [
+"0x35007F",
+"0x3500BE"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x351371",
@@ -107822,6 +108927,21 @@
 "clase": "dialogo"
 },
 {
+"id": "0x353462",
+"en": "CAPTAIN TOAD",
+"sitios": [
+"0x35308C",
+"0x352E6E",
+"0x352F17",
+"0x35306A",
+"0x3530A6"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x35346F",
 "en": "Sure thing!",
 "sitios": [
@@ -107874,7 +108994,7 @@
 "0x353288"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -108060,10 +109180,14 @@
 "id": "0x354143",
 "en": "CAPTAIN TOAD",
 "sitios": [
-"0x353FA0"
+"0x353FA0",
+"0x353B9D",
+"0x353CB1",
+"0x353D62",
+"0x353F6F"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -108204,10 +109328,13 @@
 "en": "LUIGI",
 "sitios": [
 "0x353D98",
-"0x353F7C"
+"0x353F7C",
+"0x353DE7",
+"0x353EDE",
+"0x353F55"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -108226,10 +109353,15 @@
 "id": "0x35441C",
 "en": "BOWSER",
 "sitios": [
-"0x353E28"
+"0x353E28",
+"0x353DA9",
+"0x353DDA",
+"0x353E0E",
+"0x353EA9",
+"0x353EEB"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -108292,10 +109424,14 @@
 "id": "0x35453F",
 "en": "KAMEK",
 "sitios": [
-"0x353E70"
+"0x353E70",
+"0x353E1B",
+"0x353E35",
+"0x353ECE",
+"0x353FD3"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -108465,6 +109601,18 @@
 "clase": "dialogo"
 },
 {
+"id": "0x354948",
+"en": "LAWRENCE",
+"sitios": [
+"0x3548F9",
+"0x354927"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x354951",
 "en": "I’m sorry, we don’t offer refunds.\\pBut I suppose I could fix things for\\nyou, in case you’re not a fan of legally\\ldistinct turtles.\\pHave a nice day.",
 "sitios": [
@@ -108474,6 +109622,20 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x3549E5",
+"en": "LARRY",
+"sitios": [
+"0x3548D1",
+"0x3548E9",
+"0x354916",
+"0x354939"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x3549EB",
@@ -108534,10 +109696,12 @@
 "id": "0x355A58",
 "en": "CAPTAIN TOAD",
 "sitios": [
-"0x3555E8"
+"0x3555E8",
+"0x354F07",
+"0x3559D2"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -108694,6 +109858,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x355D1C",
+"en": "GRUNT",
+"sitios": [
+"0x3556FD"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x355D22",
 "en": "MARIO! Stop right there-why do you\\nhave backup?",
 "sitios": [
@@ -108772,6 +109947,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x355DF4",
+"en": "MONKEY",
+"sitios": [
+"0x355815"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x355DFB",
@@ -108882,6 +110068,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x355FD7",
+"en": "SNIFIT",
+"sitios": [
+"0x355955"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x355FDE",
@@ -109304,6 +110501,19 @@
 "clase": "dialogo"
 },
 {
+"id": "0x35765C",
+"en": "E. GADD",
+"sitios": [
+"0x357000",
+"0x357034",
+"0x35706D"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x357664",
 "en": "MARIO! MARIO! Hold up for just a\\nmoment!",
 "sitios": [
@@ -109362,10 +110572,12 @@
 "id": "0x357A78",
 "en": "CAPTAIN TOAD",
 "sitios": [
-"0x357270"
+"0x357270",
+"0x357137",
+"0x357515"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -109400,7 +110612,7 @@
 "0x3571A8"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -109725,6 +110937,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x358EB8",
+"en": "FRANK",
+"sitios": [
+"0x358181"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x358EBE",
 "en": "seeker 9999\\nstay set",
 "sitios": [
@@ -109741,10 +110964,19 @@
 "sitios": [
 "0x358238",
 "0x358760",
-"0x358C5C"
+"0x358C5C",
+"0x3581AF",
+"0x3583D9",
+"0x358499",
+"0x3584C1",
+"0x35873A",
+"0x358945",
+"0x358C23",
+"0x358C8A",
+"0x358DFD"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -109763,10 +110995,28 @@
 "id": "0x358F0F",
 "en": "BOWSER",
 "sitios": [
-"0x358394"
+"0x358394",
+"0x3581EA",
+"0x358212",
+"0x35824D",
+"0x358279",
+"0x35833D",
+"0x358361",
+"0x35853E",
+"0x358589",
+"0x35890F",
+"0x358A03",
+"0x358A35",
+"0x358A6B",
+"0x358A7B",
+"0x358AA9",
+"0x358B37",
+"0x358BAD",
+"0x358BEA",
+"0x358C97"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -109787,10 +111037,15 @@
 "sitios": [
 "0x35826C",
 "0x358B4C",
-"0x358BDC"
+"0x358BDC",
+"0x3581F7",
+"0x35834A",
+"0x358902",
+"0x358AC7",
+"0x358C73"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -109953,10 +111208,16 @@
 "en": "CRANKY KONG",
 "sitios": [
 "0x3584DC",
-"0x358674"
+"0x358674",
+"0x3584A6",
+"0x3585FB",
+"0x35862A",
+"0x3586A5",
+"0x3586CD",
+"0x35870E"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -110113,6 +111374,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x359576",
+"en": "DK",
+"sitios": [
+"0x3586B6"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x359579",
@@ -110295,10 +111567,11 @@
 "en": "GUARDIAN",
 "sitios": [
 "0x3589C0",
-"0x358A88"
+"0x358A88",
+"0x358B0E"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -110743,6 +112016,23 @@
 "clase": "dialogo"
 },
 {
+"id": "0x35AB18",
+"en": "CRANKY",
+"sitios": [
+"0x35A366",
+"0x35A45B",
+"0x35A4D6",
+"0x35A599",
+"0x35A7F5",
+"0x35A84A",
+"0x35A872"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x35AB1F",
 "en": "And now, the moment you’ve all been\\nwaiting for. Put your hands together\\lfor ME! CRANKY KOOOOOOOOOOOOOOOOONG!",
 "sitios": [
@@ -110796,6 +112086,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x35ACE3",
+"en": "CROWD",
+"sitios": [
+"0x35A446"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x35ACE9",
@@ -111129,6 +112430,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x35B920",
+"en": "CAPT. TOAD",
+"sitios": [
+"0x35B862"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x35B92B",
 "en": "I’m not going to translate that.",
 "sitios": [
@@ -111217,6 +112529,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x35BD89",
+"en": "FOTTO",
+"sitios": [
+"0x35BD0B"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x35BD8F",
 "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?",
 "sitios": [
@@ -111280,10 +112603,20 @@
 "0x35C144",
 "0x35C17C",
 "0x35C294",
-"0x35C454"
+"0x35C454",
+"0x35BF97",
+"0x35C04B",
+"0x35C066",
+"0x35C277",
+"0x35C31F",
+"0x35C33A",
+"0x35C3F6",
+"0x35C426",
+"0x35C459",
+"0x35C495"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -111406,10 +112739,14 @@
 "en": "ALL",
 "sitios": [
 "0x35C1F4",
-"0x35C50C"
+"0x35C50C",
+"0x35C0A1",
+"0x35C137",
+"0x35C375",
+"0x35C3E9"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -111482,6 +112819,18 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x35C83B",
+"en": "CRANKY",
+"sitios": [
+"0x35C1E3",
+"0x35C4FB"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x35C842",
@@ -111831,10 +113180,12 @@
 "id": "0x35DC7B",
 "en": "TOURIST",
 "sitios": [
-"0x35CDE8"
+"0x35CDE8",
+"0x35CDD6",
+"0x35CEBF"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -111886,10 +113237,11 @@
 "id": "0x35DD44",
 "en": "WORKER",
 "sitios": [
-"0x35CE18"
+"0x35CE18",
+"0x35CE29"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -111922,7 +113274,7 @@
 "0x35CE40"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -111969,6 +113321,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x35DF4E",
+"en": "TOSTARENAN",
+"sitios": [
+"0x35CED1"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x35DF59",
@@ -112128,6 +113491,18 @@
 "clase": "dialogo"
 },
 {
+"id": "0x35E0BC",
+"en": "FELONIUS",
+"sitios": [
+"0x35D141",
+"0x35D1EB"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x35E0C5",
 "en": "Man in red and blue, you made it back\\nwith the LONG THINGY-THING, the SHORT\\lGIZMO-GADGET, and the SECRET\\lINGREDIENT!\\pYour help is starting to make me think\\nyou want to be a minion for the great\\lFELONIUS.\\pSo, I will give you something I give to\\nall of my MINIONS.",
 "sitios": [
@@ -112172,6 +113547,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x35E44E",
+"en": "KOOKY KOOPA",
+"sitios": [
+"0x35D24E"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x35E45A",
 "en": "{FONT 00}Keke. Want to go to my secret spot?",
 "sitios": [
@@ -112197,10 +113583,11 @@
 "id": "0x35E4A9",
 "en": "KAMEK",
 "sitios": [
-"0x35D3BC"
+"0x35D3BC",
+"0x35D49D"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -112411,10 +113798,17 @@
 "0x35EB90",
 "0x35EFC4",
 "0x35F0B0",
-"0x35F1E4"
+"0x35F1E4",
+"0x35EAD5",
+"0x35EBA7",
+"0x35EC23",
+"0x35EE5D",
+"0x35EEC6",
+"0x35F033",
+"0x35F101"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -112439,6 +113833,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x35F6BC",
+"en": "CROWD",
+"sitios": [
+"0x35EA93"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x35F6C2",
@@ -112468,10 +113873,22 @@
 "sitios": [
 "0x35EAF0",
 "0x35EEEC",
-"0x35F0F4"
+"0x35F0F4",
+"0x35EEB9",
+"0x35EF1F",
+"0x35EF49",
+"0x35EFAB",
+"0x35EFD1",
+"0x35F00F",
+"0x35F06A",
+"0x35F135",
+"0x35F14E",
+"0x35F175",
+"0x35F191",
+"0x35F20F"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -112720,6 +114137,18 @@
 "clase": "dialogo"
 },
 {
+"id": "0x35FEE2",
+"en": "CAPTAIN TOAD",
+"sitios": [
+"0x35EDEE",
+"0x35EE0F"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x35FEEF",
 "en": "MARIO! It’s me! CAPTAIN TOAD! Fancy\\nmeeting you here of all places, huh?\\lHere, have a little something from me to\\lyou.",
 "sitios": [
@@ -112958,7 +114387,7 @@
 "0x35F1B4"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -113186,10 +114615,11 @@
 "id": "0x3609F5",
 "en": "TOURIST",
 "sitios": [
-"0x35F464"
+"0x35F464",
+"0x35F476"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -113225,6 +114655,18 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x360F2E",
+"en": "GUARDIAN",
+"sitios": [
+"0x360BB1",
+"0x360BC3"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x360F37",
@@ -113296,10 +114738,15 @@
 "id": "0x36149B",
 "en": "KAMEK",
 "sitios": [
-"0x36116C"
+"0x36116C",
+"0x361191",
+"0x3611BF",
+"0x361343",
+"0x361361",
+"0x3613DB"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -113869,10 +115316,16 @@
 "en": "BOWSER",
 "sitios": [
 "0x362784",
-"0x362A80"
+"0x362A80",
+"0x362769",
+"0x36279F",
+"0x3627BB",
+"0x3627F1",
+"0x3628B9",
+"0x362902"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -113990,10 +115443,12 @@
 "id": "0x362F6A",
 "en": "PARAPLONK",
 "sitios": [
-"0x362C48"
+"0x362C48",
+"0x362921",
+"0x362963"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -114034,10 +115489,11 @@
 "id": "0x362FD7",
 "en": "PRIVATE GOOMP",
 "sitios": [
-"0x3629C4"
+"0x3629C4",
+"0x362982"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -114075,6 +115531,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x36303E",
+"en": "SERGEANT GUY",
+"sitios": [
+"0x3629E6"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x36304B",
 "en": "Don’t worry, men. I’ll take down MARIO!",
 "sitios": [
@@ -114106,6 +115573,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x3630AC",
+"en": "ALL",
+"sitios": [
+"0x362A3A"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x3630B0",
@@ -114207,6 +115685,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x3632EF",
+"en": "GOOMP",
+"sitios": [
+"0x362C59"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x3632F5",
 "en": "WOOOO! YOU GO LORD BOWSER!!!",
 "sitios": [
@@ -114216,6 +115705,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x363312",
+"en": "SGT. GUY",
+"sitios": [
+"0x362C77"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x36331B",
@@ -114290,10 +115790,16 @@
 "0x363694",
 "0x363788",
 "0x3637C0",
-"0x363900"
+"0x363900",
+"0x36373F",
+"0x3637D2",
+"0x363832",
+"0x36391E",
+"0x363951",
+"0x3639FB"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -114541,6 +116047,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x364483",
+"en": "LUIGI",
+"sitios": [
+"0x363A1F"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x364489",
 "en": "Hey bro! What a SUPER battle! I’ll meet\\nyou outside, ok?",
 "sitios": [
@@ -114561,6 +116078,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x3644F5",
+"en": "PENNY",
+"sitios": [
+"0x363AA1"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x3644FB",
@@ -114684,6 +116212,19 @@
 "clase": "dialogo"
 },
 {
+"id": "0x36516A",
+"en": "LUIGI",
+"sitios": [
+"0x364983",
+"0x3649AF",
+"0x364A69"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x365170",
 "en": "We were all like SKRRRRRRT and\\nKABLOOOOOOOOO!!\\pOh well!",
 "sitios": [
@@ -114709,10 +116250,15 @@
 "id": "0x3652A8",
 "en": "ROSALINA",
 "sitios": [
-"0x364C0C"
+"0x364C0C",
+"0x3649CF",
+"0x3649F2",
+"0x364A32",
+"0x364ACA",
+"0x364BAB"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -114903,6 +116449,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x365943",
+"en": "ROSLAINA",
+"sitios": [
+"0x364BEE"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x36594C",
@@ -115277,6 +116834,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x366BEE",
+"en": "FOTTO",
+"sitios": [
+"0x36504B"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x366BF4",
@@ -115989,10 +117557,13 @@
 "id": "0x36932A",
 "en": "KAMEK",
 "sitios": [
-"0x368A78"
+"0x368A78",
+"0x36895A",
+"0x3689B5",
+"0x368A1E"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -116006,6 +117577,19 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x3693D4",
+"en": "LUIGI",
+"sitios": [
+"0x368967",
+"0x3689C9",
+"0x3689F5"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x3693DA",
@@ -116044,10 +117628,11 @@
 "id": "0x3694F5",
 "en": "BOWSER JR.",
 "sitios": [
-"0x368A64"
+"0x368A64",
+"0x3689DD"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -116121,10 +117706,12 @@
 "id": "0x3695DE",
 "en": "E. GADD",
 "sitios": [
-"0x368B2C"
+"0x368B2C",
+"0x368B6A",
+"0x368B9E"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -116176,10 +117763,14 @@
 "id": "0x369885",
 "en": "LOAN SHARK",
 "sitios": [
-"0x368CE0"
+"0x368CE0",
+"0x368C5E",
+"0x368D39",
+"0x368D5E",
+"0x368D87"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -116278,7 +117869,7 @@
 "0x368DF4"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -117525,7 +119116,7 @@
 "0x36C04C"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -117823,7 +119414,7 @@
 "0x36CA40"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -118103,6 +119694,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x36D6B5",
+"en": "TOADSWORTH",
+"sitios": [
+"0x36D5E9"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x36D6C0",
 "en": "Your skills are as superb as ever,\\nMASTER MARIO. You are assuredly worthy\\lof the PRINCESS’s wish. Now then,\\lproceed through this door and continue\\lyour challenge.",
 "sitios": [
@@ -118163,10 +119765,14 @@
 "id": "0x36DB63",
 "en": "WARIO",
 "sitios": [
-"0x36DAEC"
+"0x36DAEC",
+"0x36D9F7",
+"0x36DA4E",
+"0x36DA8D",
+"0x36DB2B"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -118197,10 +119803,12 @@
 "en": "WALUIGI",
 "sitios": [
 "0x36DAD8",
-"0x36DB38"
+"0x36DB38",
+"0x36DA3A",
+"0x36DA9A"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -118284,6 +119892,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x36DF1C",
+"en": "KAMEK",
+"sitios": [
+"0x36DE0E"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x36DF22",
 "en": "MARIO?! You even followed me here after\\nI ditched-I mean made a tactical\\lretreat from the young LORD?\\pKehehe, no matter, I’m more prepared for\\nyou now than I ever was before!",
 "sitios": [
@@ -118349,6 +119968,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x36E3F8",
+"en": "PEACH",
+"sitios": [
+"0x36E341"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x36E3FE",
@@ -118706,10 +120336,17 @@
 "en": "MR. L",
 "sitios": [
 "0x36F4E0",
-"0x36F508"
+"0x36F508",
+"0x36F4A6",
+"0x36F4BE",
+"0x36F532",
+"0x36F5BD",
+"0x36F837",
+"0x36F852",
+"0x36F933"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -118805,10 +120442,14 @@
 "0x36F5F8",
 "0x36F6BC",
 "0x36F6F4",
-"0x36F964"
+"0x36F964",
+"0x36F692",
+"0x36F732",
+"0x36F765",
+"0x36F9EB"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -118861,10 +120502,12 @@
 "en": "PEACH",
 "sitios": [
 "0x36F744",
-"0x36F9CC"
+"0x36F9CC",
+"0x36F67B",
+"0x36F6E2"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -118894,10 +120537,14 @@
 "id": "0x370011",
 "en": "E. GADD",
 "sitios": [
-"0x36F9F8"
+"0x36F9F8",
+"0x36F6AA",
+"0x36F6C9",
+"0x36F71A",
+"0x36F9D9"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -119007,7 +120654,7 @@
 "0x36F784"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -119152,10 +120799,25 @@
 "0x370604",
 "0x370E08",
 "0x370FA0",
-"0x3710F4"
+"0x3710F4",
+"0x370557",
+"0x3706A1",
+"0x3706E9",
+"0x37077B",
+"0x370805",
+"0x370ABD",
+"0x370C23",
+"0x370C9E",
+"0x370DF2",
+"0x370E27",
+"0x370E5B",
+"0x370E8E",
+"0x371005",
+"0x371021",
+"0x371057"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -119178,10 +120840,12 @@
 "0x3709C8",
 "0x370A8C",
 "0x3712A8",
-"0x3712E4"
+"0x3712E4",
+"0x370753",
+"0x37086F"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -119205,10 +120869,18 @@
 "0x371278",
 "0x371360",
 "0x371398",
-"0x3713B8"
+"0x3713B8",
+"0x3705E5",
+"0x37068D",
+"0x370822",
+"0x370A7B",
+"0x3712D7",
+"0x371325",
+"0x3714F1",
+"0x371512"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -119273,10 +120945,19 @@
 "sitios": [
 "0x3706CC",
 "0x370704",
-"0x370AA4"
+"0x370AA4",
+"0x370767",
+"0x37078F",
+"0x370862",
+"0x37089D",
+"0x370A11",
+"0x370B16",
+"0x370B27",
+"0x370F82",
+"0x370FDA"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -119648,10 +121329,12 @@
 "en": "GIGA BOWSER",
 "sitios": [
 "0x370BE4",
-"0x370C58"
+"0x370C58",
+"0x370E1A",
+"0x370E4E"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -120213,10 +121896,13 @@
 "sitios": [
 "0x373204",
 "0x373234",
-"0x37324C"
+"0x37324C",
+"0x3731C5",
+"0x3731DD",
+"0x373291"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -120320,6 +122006,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x373605",
+"en": "ROSLAINA",
+"sitios": [
+"0x373273"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x37360E",
 "en": "And here, take this TM. It contains the\\nmove PSYCHO CUT.",
 "sitios": [
@@ -120371,10 +122068,20 @@
 "0x3738B8",
 "0x373918",
 "0x3739C0",
-"0x373ABC"
+"0x373ABC",
+"0x3738DD",
+"0x3738FB",
+"0x373946",
+"0x3739D3",
+"0x373A1E",
+"0x373A75",
+"0x373AE5",
+"0x373BF7",
+"0x3742AF",
+"0x3742FB"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -120650,10 +122357,12 @@
 "id": "0x374E0B",
 "en": "ALAINA",
 "sitios": [
-"0x373DAC"
+"0x373DAC",
+"0x373C7B",
+"0x373CC1"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -120816,10 +122525,12 @@
 "id": "0x375777",
 "en": "CANNONS",
 "sitios": [
-"0x373FB0"
+"0x373FB0",
+"0x373DFF",
+"0x37407D"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -121110,6 +122821,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x377856",
+"en": "PEZ",
+"sitios": [
+"0x3740A9"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x37785A",
 "en": "I’m Pez. I did the first drafts of some\\nsprites and levels.\\pThis project was my first chance to\\nmake a video game, which had always\\lbeen a dream of mine.\\pI’m off doing other things now, but\\nthanks for letting me live that dream\\lfor a little bit.\\pHere, let me heal your party.",
 "sitios": [
@@ -121198,6 +122920,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x377D61",
+"en": "ALPHARAD",
+"sitios": [
+"0x374125"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x377D6A",
 "en": "Hi, I’m Jacob Alpharad. Thank you so\\nmuch for playing my game. Would you like\\lto battle?",
 "sitios": [
@@ -121229,6 +122962,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x377E57",
+"en": "CAPTAIN KIDD",
+"sitios": [
+"0x374167"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x377E64",
@@ -121289,10 +123033,12 @@
 "id": "0x377E90",
 "en": "JORDANOS",
 "sitios": [
-"0x374258"
+"0x374258",
+"0x3741B9",
+"0x37423A"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -121403,7 +123149,7 @@
 "0x37426C"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -121554,10 +123300,14 @@
 "id": "0x379B55",
 "en": "KAMEK",
 "sitios": [
-"0x378BB0"
+"0x378BB0",
+"0x378C35",
+"0x378DE7",
+"0x378E05",
+"0x378E92"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -121653,10 +123403,14 @@
 "id": "0x379D59",
 "en": "BOWSER",
 "sitios": [
-"0x378DF8"
+"0x378DF8",
+"0x378DD6",
+"0x378E59",
+"0x378E85",
+"0x378EAD"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -121703,6 +123457,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x379E47",
+"en": "BOTH",
+"sitios": [
+"0x378E47"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x379E4C",
@@ -121793,6 +123558,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x379FCE",
+"en": "WARIO",
+"sitios": [
+"0x379585"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x379FD4",
 "en": "WAHAHAHA! What an easy job! I couldn’t\\nhave done it without you!",
 "sitios": [
@@ -121811,7 +123587,7 @@
 "0x3795B8"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -122692,10 +124468,18 @@
 "0x37CAAC",
 "0x37CB78",
 "0x37CCB0",
-"0x37CD34"
+"0x37CD34",
+"0x37C9D5",
+"0x37CA4B",
+"0x37CA69",
+"0x37CAE9",
+"0x37CBB5",
+"0x37CBEE",
+"0x37CC12",
+"0x37CC4F"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -122714,10 +124498,14 @@
 "id": "0x37CE1D",
 "en": "E. GADD",
 "sitios": [
-"0x37CA80"
+"0x37CA80",
+"0x37CA2B",
+"0x37CACA",
+"0x37CC3D",
+"0x37CD1D"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -122748,10 +124536,14 @@
 "en": "PEACH",
 "sitios": [
 "0x37CA58",
-"0x37CC5C"
+"0x37CC5C",
+"0x37CAFE",
+"0x37CBD6",
+"0x37CBFB",
+"0x37CD45"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -122842,6 +124634,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x37CFF9",
+"en": "MARIO",
+"sitios": [
+"0x37CB85"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x37CFFF",
@@ -123020,6 +124823,18 @@
 "clase": "dialogo"
 },
 {
+"id": "0x37D605",
+"en": "ASHLEY",
+"sitios": [
+"0x37D545",
+"0x37D58D"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x37D60C",
 "en": "Took you long enough. Come on.",
 "sitios": [
@@ -123040,6 +124855,17 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x37D66B",
+"en": "RED",
+"sitios": [
+"0x37D5B5"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x37D66F",
@@ -123441,6 +125267,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x37E6D8",
+"en": "FELONIUS",
+"sitios": [
+"0x37DD5E"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x37E6E1",
 "en": "Man in red and blue, it seems we meet\\nnot on the moon, but in a more\\lspectacular space.\\pI am rather embarrassed that it was not\\non the moon, because BOB was too\\ldistracted with a banana to be steering\\lthe ship properly!\\pDon’t worry, I have already taken the\\nnecessary means to punish him. The time\\lout corner!\\pBut there isn’t a good corner to go to\\nhere so I told him to wander around, and\\lyou wouldn’t believe what happened.\\pHe changed color!\\pNow he’s all yellow and blue and he’s\\nmaking it his entire personality and I\\lcan’t stand it. Bleh!\\pCan you take him from me?",
 "sitios": [
@@ -123692,6 +125529,18 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x37FD13",
+"en": "FOTTO",
+"sitios": [
+"0x37F85F",
+"0x37F8AA"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x37FD19",
@@ -123994,10 +125843,12 @@
 "id": "0x380C8F",
 "en": "LUIGI",
 "sitios": [
-"0x3805F0"
+"0x3805F0",
+"0x3805BD",
+"0x380602"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -124306,10 +126157,14 @@
 "id": "0x3822DD",
 "en": "RED",
 "sitios": [
-"0x381DD8"
+"0x381DD8",
+"0x381D2A",
+"0x381E43",
+"0x381F26",
+"0x3820A2"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -124427,6 +126282,19 @@
 "clase": "suelto"
 },
 {
+"id": "0x3827C7",
+"en": "RED",
+"sitios": [
+"0x382513",
+"0x38254D",
+"0x382642"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x3827CB",
 "en": "Alright! Make sure you pay attention to\\nwhat you’re about to see!",
 "sitios": [
@@ -124535,6 +126403,22 @@
 "script"
 ],
 "clase": "dialogo"
+},
+{
+"id": "0x382DC3",
+"en": "RED",
+"sitios": [
+"0x3829C2",
+"0x382AE2",
+"0x382C03",
+"0x382C99",
+"0x382CE7",
+"0x382D49"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
 },
 {
 "id": "0x382DC7",
@@ -124834,6 +126718,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x383DC5",
+"en": "E. GADD",
+"sitios": [
+"0x383CA2"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x383DCD",
 "en": "Ah, MARIO, you’re back! I’ve added a\\nnasty new ghost to my collection, and\\lI’m just itching to show you! Shall we\\lget right to it?",
 "sitios": [
@@ -124933,6 +126828,17 @@
 "clase": "dialogo"
 },
 {
+"id": "0x3845A5",
+"en": "CRYGOR",
+"sitios": [
+"0x384326"
+],
+"tipo": [
+"hablante"
+],
+"clase": "suelto"
+},
+{
 "id": "0x3845AC",
 "en": "MARIO? I’m far too busy debugging\\nPYOROMON right now to take any robot\\lrequests.\\pPlease, entertain yourself with my\\n2-TOR machine off to the right.",
 "sitios": [
@@ -124994,7 +126900,7 @@
 "0x384368"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -125764,10 +127670,11 @@
 "sitios": [
 "0x3864E8",
 "0x38659C",
-"0x386660"
+"0x386660",
+"0x3865BD"
 ],
 "tipo": [
-"ptr"
+"hablante"
 ],
 "clase": "suelto"
 },
@@ -126302,6 +128209,39 @@
 "en": "Awaiting {STR_VAR_1}’s response about\\nthe trade…",
 "sitios": [
 "0x16010"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x3D7390",
+"en": "Communicating{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+"sitios": [
+"0x3D74E0"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x3D73FC",
+"en": "Communicating with {STR_VAR_1}{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+"sitios": [
+"0x3D74E4"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x3D7468",
+"en": "Please wait a while{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+"sitios": [
+"0x3D74E8"
 ],
 "tipo": [
 "ptr"
@@ -167812,7 +169752,7 @@
 "tipo": [
 "ptr"
 ],
-"clase": "suelto"
+"clase": "tabla"
 },
 {
 "id": "0x861AD8",
@@ -167823,7 +169763,18 @@
 "tipo": [
 "ptr"
 ],
-"clase": "suelto"
+"clase": "tabla"
+},
+{
+"id": "0x861AEB",
+"en": "{PAUSE 20}1, {PAUSE 0F}2, and{PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 38 00}Poof!\\p",
+"sitios": [
+"0x86648C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo"
 },
 {
 "id": "0x861B17",
@@ -168754,11 +170705,33 @@
 "clase": "combate"
 },
 {
+"id": "0x862370",
+"en": "Go! {KUN}!",
+"sitios": [
+"0x18BCE4"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
 "id": "0x862378",
 "en": "Go! {KUN} and\\n{VERSION}!",
 "sitios": [
 "0x18BCC4",
 "0x18BCD8"
+],
+"tipo": [
+"ptr"
+],
+"clase": "suelto"
+},
+{
+"id": "0x862387",
+"en": "Go! {PH_00}!",
+"sitios": [
+"0x18BE98"
 ],
 "tipo": [
 "ptr"
@@ -182414,6 +184387,17 @@
 "clase": "tabla"
 },
 {
+"id": "0x887859",
+"en": "NUT{CLEAR_TO 48}¥200",
+"sitios": [
+"0x819354"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
 "id": "0x887864",
 "en": "SUPER NUT{CLEAR_TO 48}¥300",
 "sitios": [
@@ -182778,6 +184762,61 @@
 "en": "Left",
 "sitios": [
 "0x8194CC"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0x887A19",
+"en": "TM32{CLEAR_TO 48}1,500 COINS",
+"sitios": [
+"0x81943C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0x887A2C",
+"en": "TM29{CLEAR_TO 48}3,500 COINS",
+"sitios": [
+"0x819444"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0x887A3F",
+"en": "TM35{CLEAR_TO 48}4,000 COINS",
+"sitios": [
+"0x81944C"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0x887A52",
+"en": "TM24{CLEAR_TO 48}4,000 COINS",
+"sitios": [
+"0x819454"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0x887A65",
+"en": "TM13{CLEAR_TO 48}4,000 COINS",
+"sitios": [
+"0x81945C"
 ],
 "tipo": [
 "ptr"
@@ -184350,7 +186389,7 @@
 "tipo": [
 "ptr"
 ],
-"clase": "suelto"
+"clase": "tabla"
 },
 {
 "id": "0x888051",
@@ -184361,7 +186400,7 @@
 "tipo": [
 "ptr"
 ],
-"clase": "suelto"
+"clase": "tabla"
 },
 {
 "id": "0x888065",
@@ -184372,7 +186411,7 @@
 "tipo": [
 "ptr"
 ],
-"clase": "suelto"
+"clase": "tabla"
 },
 {
 "id": "0x888079",
@@ -184383,7 +186422,7 @@
 "tipo": [
 "ptr"
 ],
-"clase": "suelto"
+"clase": "tabla"
 },
 {
 "id": "0x88808F",
@@ -184394,7 +186433,29 @@
 "tipo": [
 "ptr"
 ],
-"clase": "suelto"
+"clase": "tabla"
+},
+{
+"id": "0x8880A2",
+"en": "IRON{CLEAR_TO 63}{FONT 00}1,000",
+"sitios": [
+"0x849164"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0x8880B2",
+"en": "CARBOS{CLEAR_TO 63}{FONT 00}1,000",
+"sitios": [
+"0x849168"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
 },
 {
 "id": "0x8880C4",
@@ -184405,7 +186466,40 @@
 "tipo": [
 "ptr"
 ],
-"clase": "suelto"
+"clase": "tabla"
+},
+{
+"id": "0x8880D7",
+"en": "ZINC{CLEAR_TO 63}{FONT 00}1,000",
+"sitios": [
+"0x849170"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0x8880E7",
+"en": "HP UP{CLEAR_TO 63}{FONT 00}1,000",
+"sitios": [
+"0x849174"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
+},
+{
+"id": "0x8880F8",
+"en": "PP UP{CLEAR_TO 63}{FONT 00}3,000",
+"sitios": [
+"0x849178"
+],
+"tipo": [
+"ptr"
+],
+"clase": "tabla"
 },
 {
 "id": "0x888109",
@@ -193113,6 +195207,17 @@
 "ptr"
 ],
 "clase": "suelto"
+},
+{
+"id": "0x88C46E",
+"en": "{PAUSE 20}1, {PAUSE 0F}2, and {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 38 00}Poof!\\p",
+"sitios": [
+"0x19ECB4"
+],
+"tipo": [
+"ptr"
+],
+"clase": "dialogo"
 },
 {
 "id": "0x88C49B",

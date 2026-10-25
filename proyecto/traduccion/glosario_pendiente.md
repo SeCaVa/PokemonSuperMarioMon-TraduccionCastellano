@@ -460,3 +460,8 @@ Fecha: 25-oct. Fuentes: Super Mario Wiki (`{{foreign names}}`, solo `SpaE`/`Spa`
 ### Ya resueltos en glosario.json (no se repiten)
 
 KOOPA TROOP, LUMA, SHROOB, NOKI, TOADY, MAGIKOOPA, MECHAKOOPA, GADD SCIENCE, TOADSWORTH, GIGA BOWSER, POWER STAR, SILVER STAR, JIMMY T, MUSHROOM HILL, PODOBOO, POKEY, BLOOPER, BLARGG, HEAVE-HO, MAX NUT, NUT, SYRUP.
+
+## Placas de nombre (setspeaker) sin forma oficial
+- ADV. TOAD (¿aventurero?), PARASOL FAN: en inglés de momento.
+- Traducidas por sentido: SUS. KOOPA → KOOPA RARO, KOOKY KOOPA → KOOPA CHIFLADO, GOON → MATÓN, BUGGY TOAD → TOAD BICHERO,
+  SCARED/DEFEATED/CURIOUS TOAD → TOAD ASUSTADO/DERROTADO/CURIOSO, LOST? TOAD → ¿TOAD PERDIDO?

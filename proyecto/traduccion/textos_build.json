@@ -28221,7 +28221,7 @@
   "id": "0x2B7003",
   "clase": "dialogo",
   "en": "Why don’t you grab a MUSHROOM from the\\nfridge to get the day started!",
-  "es": "¿Por qué no coges una SETA de la nevera\\npara empezar el día?",
+  "es": "¿Por qué no coges un CHAMPIÑÓN de\\nla nevera para empezar el día?",
   "fuente": "nuevo"
  },
  {
@@ -28256,14 +28256,14 @@
   "id": "0x2B70F6",
   "clase": "dialogo",
   "en": "It’s in the kitchen! Grab the MUSHROOM\\nso we can start the day!",
-  "es": "¡Está en la cocina! Coge la SETA para que\\npodamos empezar el día.",
+  "es": "¡Está en la cocina! Coge el CHAMPIÑÓN\\npara que podamos empezar el día.",
   "fuente": "nuevo"
  },
  {
   "id": "0x2B7136",
   "clase": "dialogo",
   "en": "You look groggy. Grab the MUSHROOM so\\nwe can start the day!",
-  "es": "Pareces atontado. ¡Coge la SETA para que\\npodamos empezar el día!",
+  "es": "Pareces atontado. ¡Coge el CHAMPIÑÓN\\npara que podamos empezar el día!",
   "fuente": "nuevo"
  },
  {
@@ -28508,7 +28508,7 @@
   "id": "0x2B950C",
   "clase": "suelto",
   "en": "PROF. E. GADD",
-  "es": "PROFESOR FESOR",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -28893,7 +28893,7 @@
   "id": "0x2BA302",
   "clase": "suelto",
   "en": "MARIO FAN TOAD",
-  "es": "TOAD FAN MARIO",
+  "es": "FAN DE MARIO",
   "fuente": "nuevo"
  },
  {
@@ -28963,7 +28963,7 @@
   "id": "0x2BA572",
   "clase": "suelto",
   "en": "LUIGI FAN TOAD",
-  "es": "TOAD FAN LUIGI",
+  "es": "FAN DE LUIGI",
   "fuente": "nuevo"
  },
  {
@@ -29390,7 +29390,7 @@
   "id": "0x2BD1EC",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "PROFESOR FESOR",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -29978,7 +29978,7 @@
   "id": "0x2C0258",
   "clase": "dialogo",
   "en": "Your CAPTURES got the SHROOM RIBBON!",
-  "es": "¡Tus CAPTURAS han conseguido\\nla CINTA SETA!",
+  "es": "¡Tus CAPTURAS han conseguido\\nla CINTA CHAMPIÑÓN!",
   "fuente": "nuevo"
  },
  {
@@ -30412,7 +30412,7 @@
   "id": "0x2C2098",
   "clase": "dialogo",
   "en": "Wait!!!",
-  "es": "¡Espera!!!",
+  "es": "¡¡¡Espera!!!",
   "fuente": "nuevo"
  },
  {
@@ -30426,7 +30426,7 @@
   "id": "0x2C2114",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "PROFESOR FESOR",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -30776,7 +30776,7 @@
   "id": "0x2C38C0",
   "clase": "suelto",
   "en": "TOADSWORTH",
-  "es": "MAESTRO KINOPIO",
+  "es": "M. KINOPIO",
   "fuente": "nuevo"
  },
  {
@@ -31294,7 +31294,7 @@
   "id": "0x2C5838",
   "clase": "suelto",
   "en": "TOADSWORTH",
-  "es": "MAESTRO KINOPIO",
+  "es": "M. KINOPIO",
   "fuente": "nuevo"
  },
  {
@@ -32547,7 +32547,7 @@
   "id": "0x2CA470",
   "clase": "dialogo",
   "en": "SMASH! SMASH!! SMASH!!!",
-  "es": "¡PUM! ¡PUM!! ¡PUM!!!",
+  "es": "¡PUM! ¡¡PUM!! ¡¡¡PUM!!!",
   "fuente": "nuevo"
  },
  {
@@ -32694,7 +32694,7 @@
   "id": "0x2CAA95",
   "clase": "suelto",
   "en": "TOADSWORTH",
-  "es": "MAESTRO KINOPIO",
+  "es": "M. KINOPIO",
   "fuente": "nuevo"
  },
  {
@@ -33933,7 +33933,7 @@
   "id": "0x2CF056",
   "clase": "dialogo",
   "en": "I’m stumped… I could use some more\\nC.A.Ps to help fill out my party, but I\\lalso need more MUSHROOMS…",
-  "es": "Estoy atascado… Me vendrían bien\\nmás GORRAS para completar mi equipo,\\lpero también me hacen falta más SETAS…",
+  "es": "Estoy atascado… Me vendrían bien más\\nGORRAS para completar mi equipo, pero\\ltambién me hacen falta más CHAMPIÑONES…",
   "fuente": "nuevo"
  },
  {
@@ -34423,14 +34423,14 @@
   "id": "0x2D15EA",
   "clase": "dialogo",
   "en": "SO I CAN SHOW EVERYONE WHO’S THE BEST!!",
-  "es": "¡PARA DEMOSTRAR A TODOS QUIÉN ES\\nEL MEJOR!!",
+  "es": "¡¡PARA DEMOSTRAR A TODOS QUIÉN ES\\nEL MEJOR!!",
   "fuente": "nuevo"
  },
  {
   "id": "0x2D1612",
   "clase": "dialogo",
   "en": "KAMEK!!! YOU SAID YOUR PLAN WAS\\nFOOLPROOF!!!!",
-  "es": "¡¡¡KAMEK!!! ¡¡DIJISTE QUE TU PLAN ERA A\\nPRUEBA DE TONTOS!!!!",
+  "es": "¡¡¡KAMEK!!! ¡¡¡¡DIJISTE QUE TU PLAN ERA A\\nPRUEBA DE TONTOS!!!!",
   "fuente": "nuevo"
  },
  {
@@ -34507,7 +34507,7 @@
   "id": "0x2D17C3",
   "clase": "dialogo",
   "en": "BWAHAHAHAHAHAHAHAHAHA!!!!!\\pYou think I’m going to get upset\\nbecause I lost in your stupid little\\lgame?\\pWELL I WON’T!\\pEVERYTHING IS GOING ACCORDING TO\\nPLAN!!\\pTHE PLAN THAT YOU DON’T KNOW ABOUT!!!\\pMY PLAN TO CHEAT THIS GAME AND GET MY\\nWISH BEFORE YOU DO!!!!",
-  "es": "¡¡BUAJAJAJAJAJAJAJAJAJÁ!!!!!\\p¿Crees que me voy a enfadar porque he\\nperdido en tu estúpido jueguecito?\\p¡¡PUES NO!!\\p¡TODO SALE SEGÚN EL PLAN!!\\p¡EL PLAN QUE NO CONOCES!!!\\p¡MI PLAN PARA HACER TRAMPA EN ESTE\\nJUEGO Y CONSEGUIR MI DESEO ANTES\\lQUE TÚ!!!!",
+  "es": "¡¡¡¡¡BUAJAJAJAJAJAJAJAJAJÁ!!!!!\\p¿Crees que me voy a enfadar porque he\\nperdido en tu estúpido jueguecito?\\p¡¡PUES NO!!\\p¡¡TODO SALE SEGÚN EL PLAN!!\\p¡¡¡EL PLAN QUE NO CONOCES!!!\\p¡¡¡¡MI PLAN PARA HACER TRAMPA EN ESTE\\nJUEGO Y CONSEGUIR MI DESEO ANTES\\lQUE TÚ!!!!",
   "fuente": "nuevo"
  },
  {
@@ -35368,7 +35368,7 @@
   "id": "0x2D45E8",
   "clase": "dialogo",
   "en": "Hmm…do I get MUSHROOMs here, or head\\nonto the roof to get NUTs from the\\lvending machine?",
-  "es": "Hmmm… ¿Aquí me dan SETAS,\\no subo a la azotea a por NUECES de\\lla máquina expendedora?",
+  "es": "Hmmm… ¿Aquí me dan CHAMPIÑONES,\\no subo a la azotea a por NUECES de\\lla máquina expendedora?",
   "fuente": "nuevo"
  },
  {
@@ -35522,7 +35522,7 @@
   "id": "0x2D5D10",
   "clase": "suelto",
   "en": "WARIO (PHONE)",
-  "es": "WARIO (TELÉFONO)",
+  "es": "WARIO (TEL.)",
   "fuente": "nuevo"
  },
  {
@@ -36215,7 +36215,7 @@
   "id": "0x2D8434",
   "clase": "dialogo",
   "en": "MUSHROOM boost real fast when I drive\\ncars.",
-  "es": "Las SETAS dan impulso muy rápido cuando\\nconduzco coches.",
+  "es": "Los CHAMPIÑONES dan impulso muy rápido\\ncuando conduzco coches.",
   "fuente": "nuevo"
  },
  {
@@ -36257,7 +36257,7 @@
   "id": "0x2D855B",
   "clase": "dialogo",
   "en": "There’s a man holding something in his\\nhands with text underneath reading,\\l’My doctor told me to eat more greens\\land MUSHROOMS. He knows best.’",
-  "es": "Hay un hombre sosteniendo algo en\\nlas manos, con un texto debajo que dice:\\l’Mi médico me dijo que comiera más\\lverduras y SETAS. Él sabe lo que hace.’",
+  "es": "Hay un hombre sosteniendo algo en\\nlas manos, con un texto debajo que dice:\\l’Mi médico me dijo que comiera más\\lverduras y CHAMPIÑONES. Él sabe\\llo que hace.’",
   "fuente": "nuevo"
  },
  {
@@ -36313,7 +36313,7 @@
   "id": "0x2D919C",
   "clase": "suelto",
   "en": "TOADSWORTH",
-  "es": "MAESTRO KINOPIO",
+  "es": "M. KINOPIO",
   "fuente": "nuevo"
  },
  {
@@ -37090,7 +37090,7 @@
   "id": "0x2DCEF3",
   "clase": "suelto",
   "en": "PRIVATE GOOMP",
-  "es": "RECLUTA GOOMBILÓN",
+  "es": "GOOMBILÓN",
   "fuente": "nuevo"
  },
  {
@@ -37104,7 +37104,7 @@
   "id": "0x2DD027",
   "clase": "suelto",
   "en": "PARAPLONK",
-  "es": "CABO PARATROOPI",
+  "es": "PARATROOPI",
   "fuente": "nuevo"
  },
  {
@@ -37132,7 +37132,7 @@
   "id": "0x2DD128",
   "clase": "suelto",
   "en": "COPR.PARAPLONK",
-  "es": "CAB. CABO PARATROOPI",
+  "es": "PARATROOPI",
   "fuente": "nuevo"
  },
  {
@@ -37230,7 +37230,7 @@
   "id": "0x2DD50E",
   "clase": "dialogo",
   "en": "You’ll pay for this, PARAPLONK!!!",
-  "es": "¡Me las pagarás, CABO PARATROOPI!!!",
+  "es": "¡¡¡Me las pagarás, CABO PARATROOPI!!!",
   "fuente": "nuevo"
  },
  {
@@ -37580,7 +37580,7 @@
   "id": "0x2DE98F",
   "clase": "dialogo",
   "en": "…You don’t have a COIN CASE?! I can’t\\neven throw these damned things away\\lproperly!!!",
-  "es": "…¿¡No tienes MONEDERO?! ¡Ni siquiera\\npuedo deshacerme bien de estas\\lmalditas cosas!!!",
+  "es": "…¿¡No tienes MONEDERO?! ¡¡¡Ni siquiera\\npuedo deshacerme bien de estas\\lmalditas cosas!!!",
   "fuente": "nuevo"
  },
  {
@@ -37923,14 +37923,14 @@
   "id": "0x2E12B2",
   "clase": "dialogo",
   "en": "KAMEK!!!\\nYOUR STRATEGY DIDN’T WORK!!!",
-  "es": "¡¡KAMEK!!! ¡¡TU ESTRATEGIA NO\\nHA FUNCIONADO!!!",
+  "es": "¡¡¡KAMEK!!! ¡¡¡TU ESTRATEGIA NO\\nHA FUNCIONADO!!!",
   "fuente": "nuevo"
  },
  {
   "id": "0x2E12D8",
   "clase": "dialogo",
   "en": "WATCH OUT!!!",
-  "es": "¡¡CUIDADO!!!",
+  "es": "¡¡¡CUIDADO!!!",
   "fuente": "nuevo"
  },
  {
@@ -38518,7 +38518,7 @@
   "id": "0x2E2C77",
   "clase": "dialogo",
   "en": "MARIO rummages through the trash…\\pNothing but half-eaten MUSHROOMS…",
-  "es": "MARIO revuelve la basura…\\p¡Solo SETAS a medio comer…!",
+  "es": "MARIO revuelve la basura…\\p¡Solo CHAMPIÑONES a medio comer…!",
   "fuente": "nuevo"
  },
  {
@@ -39029,7 +39029,7 @@
   "id": "0x2E4A67",
   "clase": "dialogo",
   "en": "zzzz…No! Please!!!…zzzz",
-  "es": "zzzz… ¡No! ¡Por favor!!!… zzzz",
+  "es": "zzzz… ¡No! ¡¡¡Por favor!!!… zzzz",
   "fuente": "nuevo"
  },
  {
@@ -39127,7 +39127,7 @@
   "id": "0x2E51CA",
   "clase": "dialogo",
   "en": "Got 5,000 PURPLE COINS!!!",
-  "es": "¡Has conseguido 5000 MONEDAS MORADAS!!!",
+  "es": "¡¡¡Has conseguido 5000\\nMONEDAS MORADAS!!!",
   "fuente": "nuevo"
  },
  {
@@ -39400,7 +39400,7 @@
   "id": "0x2E660F",
   "clase": "dialogo",
   "en": "So, you’ve finally arrived! MARIO!\\pThis castle and the PRINCESS are MINE!\\pAnd I’ll never let you take them from\\nme! BAHAHAHAHA!!!",
-  "es": "¡Así que por fin has llegado! ¡MARIO!\\p¡Este castillo y la PRINCESA son MÍOS!\\p¡Y nunca dejaré que me los quites!\\n¡BUAJAJAJÁ!!!",
+  "es": "¡Así que por fin has llegado! ¡MARIO!\\p¡Este castillo y la PRINCESA son MÍOS!\\p¡Y nunca dejaré que me los quites!\\n¡¡¡BUAJAJAJÁ!!!",
   "fuente": "nuevo"
  },
  {
@@ -39645,7 +39645,7 @@
   "id": "0x2E85B7",
   "clase": "dialogo",
   "en": "As a creature of the MUSHROOM KINGDOM,\\nyou’ll be seeing many of these\\lthroughout your adventure!\\pWhile they’re usually the hostile sort,\\nyou’ll be getting very familiar with\\lthem.\\p",
-  "es": "Como criatura del REINO CHAMPIÑÓN,\\n¡verás muchas de estas durante\\ltu aventura!\\pAunque suelen ser de las hostiles,\\nllegarás a familiarizarte mucho\\lcon ellas.\\p",
+  "es": "Como criatura del REINO CHAMPIÑÓN,\\n¡verás muchas de estas durante\\ltu aventura!\\pAunque suelen ser hostiles,\\nllegarás a familiarizarte mucho\\lcon ellas.\\p",
   "fuente": "nuevo"
  },
  {
@@ -40338,14 +40338,14 @@
   "id": "0x2EC980",
   "clase": "dialogo",
   "en": "MARIO put away the {STR_VAR_2}\\nin the {STR_VAR_3} POCKET.",
-  "es": "MARIO ha guardado el {STR_VAR_2} en\\nel BOLSILLO {STR_VAR_3}.",
+  "es": "MARIO ha guardado {STR_VAR_2} en\\nel BOLSILLO {STR_VAR_3}.",
   "fuente": "nuevo"
  },
  {
   "id": "0x2EC9A8",
   "clase": "dialogo",
   "en": "TOAD put away the {STR_VAR_2}\\nin the {STR_VAR_3} POCKET.",
-  "es": "TOAD ha guardado el {STR_VAR_2} en\\nel BOLSILLO {STR_VAR_3}.",
+  "es": "TOAD ha guardado {STR_VAR_2} en\\nel BOLSILLO {STR_VAR_3}.",
   "fuente": "nuevo"
  },
  {
@@ -40667,7 +40667,7 @@
   "id": "0x2ED68C",
   "clase": "dialogo",
   "en": "Oh, hello!\\pYou know the first\\nSTARTER PACK phrase!\\pHere, take these!\\nMUSHROOMs to help you out\\lon your journey!",
-  "es": "¡Oh, hola!\\pConoces la primera frase\\ndel KIT INICIAL.\\p¡Toma! SETAS para ayudarte en tu viaje.",
+  "es": "¡Oh, hola!\\pConoces la primera frase\\ndel KIT INICIAL.\\p¡Toma! CHAMPIÑONES para ayudarte en\\ntu viaje.",
   "fuente": "nuevo"
  },
  {
@@ -40688,7 +40688,7 @@
   "id": "0x2ED7D5",
   "clase": "dialogo",
   "en": "Oh, MARIO!\\pLUIGI left this for\\nyou earlier!\\pThank you for reminding\\nme with the QUESTIONNAIRE!\\pHe also left this message:\\p’Make sure to tell MARIO\\nto eat his MUSHROOMs!’",
-  "es": "¡Oh, MARIO!\\pLUIGI te dejó esto antes.\\p¡Gracias por recordármelo con\\nel CUESTIONARIO!\\pTambién dejó este mensaje:\\p’¡Asegúrate de decirle a MARIO que\\nse coma sus SETAS!’",
+  "es": "¡Oh, MARIO!\\pLUIGI te dejó esto antes.\\p¡Gracias por recordármelo con\\nel CUESTIONARIO!\\pTambién dejó este mensaje:\\p’¡Asegúrate de decirle a MARIO que\\nse coma sus CHAMPIÑONES!’",
   "fuente": "nuevo"
  },
  {
@@ -40730,7 +40730,7 @@
   "id": "0x2EDA26",
   "clase": "dialogo",
   "en": "Oh, hey MARIO!\\pI was just stopping into the\\nMART to grab some MUSHROOMs!\\pWhat are you doing here?\\pFilling out the QUESTIONNAIRE?\\pOoo I love puzzles! Can I see\\nwhat you have written so far?",
-  "es": "¡Oh, oye, MARIO!\\pAcababa de pasarme por la TIENDA a por\\nunas SETAS.\\p¿Y tú qué haces aquí?\\p¿Rellenando el CUESTIONARIO?\\p¡Uy, me encantan los puzles! ¿Puedo ver\\nlo que llevas escrito hasta ahora?",
+  "es": "¡Oh, oye, MARIO!\\pAcababa de pasarme por la TIENDA a por\\nunos CHAMPIÑONES.\\p¿Y tú qué haces aquí?\\p¿Rellenando el CUESTIONARIO?\\p¡Uy, me encantan los puzles! ¿Puedo ver\\nlo que llevas escrito hasta ahora?",
   "fuente": "nuevo"
  },
  {
@@ -40744,7 +40744,7 @@
   "id": "0x2EDB3E",
   "clase": "dialogo",
   "en": "Here, I bought a couple more\\nMUSHROOMs than I needed!\\pPlease, take them! For\\nbeing a great friend!",
-  "es": "¡Toma, compré un par de SETAS más de\\nlas que necesitaba!\\p¡Por favor, cógelas! Por ser\\nun gran amigo.",
+  "es": "¡Toma, compré un par de CHAMPIÑONES más\\nde las que necesitaba!\\p¡Por favor, cógelos! Por ser\\nun gran amigo.",
   "fuente": "nuevo"
  },
  {
@@ -40793,7 +40793,7 @@
   "id": "0x2EDDCB",
   "clase": "dialogo",
   "en": "WATCH OUT BELOW!!!",
-  "es": "¡CUIDADO, ABAJO!!!",
+  "es": "¡¡¡CUIDADO, ABAJO!!!",
   "fuente": "nuevo"
  },
  {
@@ -40856,7 +40856,7 @@
   "id": "0x2EE0ED",
   "clase": "dialogo",
   "en": "Hello MUSHROOM seller! We’re going\\ninto battle, and we want\\lyour strongest lures!\\pLast I heard, they make finding\\nshinies easier! Whatever that means.",
-  "es": "¡Hola, vendedor de SETAS!\\nVamos a combatir y queremos tus cebos\\lmás potentes.\\pMe han dicho que con ellos es más fácil\\nencontrar variocolores. Sea lo que\\lsea eso.",
+  "es": "¡Hola, vendedor de CHAMPIÑONES!\\nVamos a combatir y queremos tus cebos\\lmás potentes.\\pMe han dicho que con ellos es más fácil\\nencontrar variocolores. Sea lo que\\lsea eso.",
   "fuente": "nuevo"
  },
  {
@@ -41213,7 +41213,7 @@
   "id": "0x2F0780",
   "clase": "suelto",
   "en": "TOADSWORTH",
-  "es": "MAESTRO KINOPIO",
+  "es": "M. KINOPIO",
   "fuente": "nuevo"
  },
  {
@@ -58526,7 +58526,7 @@
   "id": "0x3251D3",
   "clase": "dialogo",
   "en": "MARIO rummages through the trash...\\pNothing but half-eaten MUSHROOMS...",
-  "es": "MARIO revuelve la basura...\\pSolo hay SETAS a medio comer...",
+  "es": "MARIO revuelve la basura...\\pSolo hay CHAMPIÑONES a medio comer...",
   "fuente": "nuevo"
  },
  {
@@ -64791,7 +64791,7 @@
   "id": "0x3453E4",
   "clase": "dialogo",
   "en": "RAAAAAAAAAAAAWK!\\nListen to me, Gonzales!\\lAnybody who’s beat me\\nis not ALLOWED to lose!!!",
-  "es": "¡¡RAAAAAAAAAAAWK!! ¡Escúchame,\\nGonzales! ¡Quien me haya ganado NO\\ltiene PERMITIDO perder!!!",
+  "es": "¡¡RAAAAAAAAAAAWK!! ¡Escúchame,\\nGONZÁLEZ! ¡¡¡Quien me haya ganado NO\\ltiene PERMITIDO perder!!!",
   "fuente": "nuevo"
  },
  {
@@ -65278,7 +65278,7 @@
   "id": "0x3472F7",
   "clase": "dialogo",
   "en": "My BULLET BILL!!!",
-  "es": "¡Mi BILL BALA!!!",
+  "es": "¡¡¡Mi BILL BALA!!!",
   "fuente": "nuevo"
  },
  {
@@ -65292,7 +65292,7 @@
   "id": "0x347385",
   "clase": "dialogo",
   "en": "Did someone finally hit the switch?! Can\\nI finally escape from here? Please tell\\lme that’s how you got here!!!",
-  "es": "¡¿Por fin alguien ha pulsado\\nel interruptor?! ¿Puedo escapar de\\laquí por fin? ¡Dime que así llegaste tú!!!",
+  "es": "¡¿Por fin alguien ha pulsado\\nel interruptor?! ¿Puedo escapar\\lde aquí por fin? ¡¡¡Dime que así\\lllegaste tú!!!",
   "fuente": "nuevo"
  },
  {
@@ -67245,7 +67245,7 @@
   "id": "0x3504CD",
   "clase": "suelto",
   "en": "PARAPLONK",
-  "es": "CABO PARATROOPI",
+  "es": "PARATROOPI",
   "fuente": "nuevo"
  },
  {
@@ -67266,7 +67266,7 @@
   "id": "0x350526",
   "clase": "suelto",
   "en": "GOOMP",
-  "es": "RECLUTA GOOMBILÓN",
+  "es": "GOOMBILÓN",
   "fuente": "nuevo"
  },
  {
@@ -67980,7 +67980,7 @@
   "id": "0x352704",
   "clase": "dialogo",
   "en": "The rules don’t say I’m not\\nallowed to help!\\p{COLOR 04}{CLEAR_TO 50}FIRE!!!",
-  "es": "¡Las reglas no dicen que no\\npueda ayudar!\\p{COLOR 04}{CLEAR_TO 50}¡FUEGO!!!",
+  "es": "¡Las reglas no dicen que no\\npueda ayudar!\\p{COLOR 04}{CLEAR_TO 50}¡¡¡FUEGO!!!",
   "fuente": "nuevo"
  },
  {
@@ -68232,7 +68232,7 @@
   "id": "0x3541FF",
   "clase": "dialogo",
   "en": "Eeeeeee!!! Ooo aaa!",
-  "es": "¡Eeeeeee!!! ¡Ooo aaa!",
+  "es": "¡¡¡Eeeeeee!!! ¡Ooo aaa!",
   "fuente": "nuevo"
  },
  {
@@ -68246,7 +68246,7 @@
   "id": "0x354254",
   "clase": "dialogo",
   "en": "Eeeeeee!!! Ooo aaa!\\p(Hmph! I didn’t really trust those\\nKOOPAs that were here earlier!)",
-  "es": "¡Eeeeeee!!! ¡Ooo aaa!\\p(¡Hmph! ¡No me fiaba demasiado de esos\\nKOOPAs que había aquí antes!)",
+  "es": "¡¡¡Eeeeeee!!! ¡Ooo aaa!\\p(¡Hmph! ¡No me fiaba demasiado de esos\\nKOOPAs que había aquí antes!)",
   "fuente": "nuevo"
  },
  {
@@ -69051,7 +69051,7 @@
   "id": "0x357BA4",
   "clase": "dialogo",
   "en": "So rally, my KOOPA TROOPAs!\\pRally, my GOOMBAs!!\\pRally to the call of BOWSER!!!",
-  "es": "¡Así que reuníos, mis KOOPA TROOPAS!\\p¡Reuníos, mis GOOMBAS!!\\p¡Acudid a la llamada de BOWSER!!!",
+  "es": "¡Así que reuníos, mis KOOPA TROOPAS!\\p¡¡Reuníos, mis GOOMBAS!!\\p¡¡¡Acudid a la llamada de BOWSER!!!",
   "fuente": "nuevo"
  },
  {
@@ -69611,7 +69611,7 @@
   "id": "0x359AE4",
   "clase": "dialogo",
   "en": "NOOOOOOOOOOOOOOOOO!!",
-  "es": "¡NOOOOOOOOOOOOOOOOOO!!",
+  "es": "¡¡NOOOOOOOOOOOOOOOOOO!!",
   "fuente": "nuevo"
  },
  {
@@ -69765,14 +69765,14 @@
   "id": "0x359EBC",
   "clase": "dialogo",
   "en": "Please! Stomp that KOOPA!!!",
-  "es": "¡Por favor! ¡Pisa a ese KOOPA!!!",
+  "es": "¡Por favor! ¡¡¡Pisa a ese KOOPA!!!",
   "fuente": "nuevo"
  },
  {
   "id": "0x359ED8",
   "clase": "dialogo",
   "en": "Aaaa! Ooo eee!!!\\p(Please! Stomp that KOOPA!!!)",
-  "es": "¡¡Aaaa!! ¡¡Ooo eee!!!\\p(¡Por favor! ¡Pisa a ese KOOPA!!!)",
+  "es": "¡¡Aaaa!! ¡¡¡Ooo eee!!!\\p(¡Por favor! ¡¡¡Pisa a ese KOOPA!!!)",
   "fuente": "nuevo"
  },
  {
@@ -71900,7 +71900,7 @@
   "id": "0x362F6A",
   "clase": "suelto",
   "en": "PARAPLONK",
-  "es": "CABO PARATROOPI",
+  "es": "PARATROOPI",
   "fuente": "nuevo"
  },
  {
@@ -71928,7 +71928,7 @@
   "id": "0x362FD7",
   "clase": "suelto",
   "en": "PRIVATE GOOMP",
-  "es": "RECLUTA GOOMBILÓN",
+  "es": "GOOMBILÓN",
   "fuente": "nuevo"
  },
  {
@@ -72040,7 +72040,7 @@
   "id": "0x3632F5",
   "clase": "dialogo",
   "en": "WOOOO! YOU GO LORD BOWSER!!!",
-  "es": "¡UUUUH! ¡VAMOS, SEÑOR BOWSER!!!",
+  "es": "¡UUUUH! ¡¡¡VAMOS, SEÑOR BOWSER!!!",
   "fuente": "nuevo"
  },
  {
@@ -72341,7 +72341,7 @@
   "id": "0x365170",
   "clase": "dialogo",
   "en": "We were all like SKRRRRRRT and\\nKABLOOOOOOOOO!!\\pOh well!",
-  "es": "¡Todos hacíamos SKRRRRRRT\\ny KABLOOOOOOOOO!!\\p¡Bah, qué más da!",
+  "es": "¡¡Todos hacíamos SKRRRRRRT\\ny KABLOOOOOOOOO!!\\p¡Bah, qué más da!",
   "fuente": "nuevo"
  },
  {
@@ -73041,7 +73041,7 @@
   "id": "0x36854E",
   "clase": "dialogo",
   "en": "Hey MARIO! Find any STAR BITS yet? Us\\nLUMAs love them!!",
-  "es": "¡Oye, MARIO! ¿Ya has encontrado algún\\nTROZO DE ESTRELLA? ¡A los LUMAs\\lnos encantan!!",
+  "es": "¡Oye, MARIO! ¿Ya has encontrado algún\\nTROZO DE ESTRELLA? ¡¡A los LUMAs\\lnos encantan!!",
   "fuente": "nuevo"
  },
  {
@@ -73244,7 +73244,7 @@
   "id": "0x3695DE",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "PROFESOR FESOR",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -74973,7 +74973,7 @@
   "id": "0x370011",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "PROFESOR FESOR",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -75582,7 +75582,7 @@
   "id": "0x3723E3",
   "clase": "dialogo",
   "en": "THIS ISN’T THE END!!!!!!!",
-  "es": "¡ESTO NO ES EL FINAL!!!!!!!",
+  "es": "¡¡¡¡¡¡¡ESTO NO ES EL FINAL!!!!!!!",
   "fuente": "nuevo"
  },
  {
@@ -75890,7 +75890,7 @@
   "id": "0x374347",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "PROFESOR FESOR",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -76443,7 +76443,7 @@
   "id": "0x377E6B",
   "clase": "dialogo",
   "en": "MARRRIOOOOOO!!!",
-  "es": "¡MARRRIOOOOOO!!!",
+  "es": "¡¡¡MARRRIOOOOOO!!!",
   "fuente": "nuevo"
  },
  {
@@ -77290,7 +77290,7 @@
   "id": "0x37C711",
   "clase": "dialogo",
   "en": "My secret techniques!!!",
-  "es": "¡Mis técnicas secretas!!!",
+  "es": "¡¡¡Mis técnicas secretas!!!",
   "fuente": "nuevo"
  },
  {
@@ -77360,7 +77360,7 @@
   "id": "0x37CE1D",
   "clase": "suelto",
   "en": "E. GADD",
-  "es": "PROFESOR FESOR",
+  "es": "PROF. FESOR",
   "fuente": "nuevo"
  },
  {
@@ -79229,7 +79229,7 @@
   "id": "0x386A4B",
   "clase": "dialogo",
   "en": "And the winner is… THE GREAT\\nGONZALES!!!",
-  "es": "¡Y el ganador es… el GRAN GONZÁLEZ!!!",
+  "es": "¡¡¡Y el ganador es… el GRAN GONZÁLEZ!!!",
   "fuente": "nuevo"
  },
  {
@@ -79320,7 +79320,7 @@
   "id": "0x386EF5",
   "clase": "dialogo",
   "en": "The GREAT GONZALES does it again! They\\nare now the undisputed champion of the\\lGLITZ PIT!!!",
-  "es": "¡El GRAN GONZÁLEZ lo ha vuelto a hacer!\\n¡Ahora es el campeón indiscutible de\\lla ARENA DOJO!!!",
+  "es": "¡El GRAN GONZÁLEZ lo ha vuelto a hacer!\\n¡¡¡Ahora es el campeón indiscutible de\\lla ARENA DOJO!!!",
   "fuente": "nuevo"
  },
  {
@@ -80790,105 +80790,105 @@
   "id": "0x420005",
   "clase": "suelto",
   "en": "Jolteon",
-  "es": "JOLTEON",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42001B",
   "clase": "suelto",
   "en": "Porygon",
-  "es": "PORYGON",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x420025",
   "clase": "dialogo",
   "en": " Omanyte",
-  "es": " OMANYTE",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x420026",
   "clase": "suelto",
   "en": "Omanyte",
-  "es": "OMANYTE",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x420031",
   "clase": "suelto",
   "en": "Omastar",
-  "es": "OMASTAR",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42003C",
   "clase": "suelto",
   "en": "Kabuto",
-  "es": "KABUTO",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x420047",
   "clase": "suelto",
   "en": "Kabutops",
-  "es": "KABUTOPS",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42005D",
   "clase": "suelto",
   "en": "Snorlax",
-  "es": "SNORLAX",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x420073",
   "clase": "suelto",
   "en": "Zapdos",
-  "es": "ZAPDOS",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42007E",
   "clase": "suelto",
   "en": "Moltres",
-  "es": "MOLTRES",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x4200EC",
   "clase": "suelto",
   "en": "Quilava",
-  "es": "QUILAVA",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42012E",
   "clase": "suelto",
   "en": "Furret",
-  "es": "FURRET",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x4224C2",
   "clase": "suelto",
   "en": "SUPER FLY",
-  "es": "SUPER FLY",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x422740",
   "clase": "suelto",
   "en": "PHANTO",
-  "es": "FANTASMÁSCARA",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42278D",
   "clase": "suelto",
   "en": "BONETAIL",
-  "es": "ZOMBABA",
+  "es": "",
   "fuente": "nuevo"
  },
  {
@@ -80909,98 +80909,98 @@
   "id": "0x4273F7",
   "clase": "tabla",
   "en": "Fly",
-  "es": "VUELO",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42769F",
   "clase": "suelto",
   "en": "Blizzard",
-  "es": "VENTISCA",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x4278BF",
   "clase": "tabla",
   "en": "Dig",
-  "es": "EXCAVAR",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x427958",
   "clase": "tabla",
   "en": "Teleport",
-  "es": "TELETRANSP",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x427BAB",
   "clase": "tabla",
   "en": "Soft-Boiled",
-  "es": "AMORTIGUADOR",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x427BDE",
   "clase": "suelto",
   "en": "Dream Eater",
-  "es": "COME SUEÑOS",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x427E4B",
   "clase": "dialogo",
   "en": "        Flail",
-  "es": "        AZOTE",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x427F96",
   "clase": "suelto",
   "en": "Destiny Bond",
-  "es": "MISMODESTINO",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x428084",
   "clase": "tabla",
   "en": "Milk Drink",
-  "es": "BATIDO",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x4281FA",
   "clase": "tabla",
   "en": "Sweet Scent",
-  "es": "DULCE AROMA",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42825F",
   "clase": "dialogo",
   "en": " Moonlight",
-  "es": " LUZ LUNAR",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x4285F6",
   "clase": "tabla",
   "en": "Secret Power",
-  "es": "DAÑO SECRETO",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AA7C",
   "clase": "tabla",
   "en": "Breakneck Blitz",
-  "es": "CARRERA ARROLLADORA",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AA8C",
   "clase": "tabla",
   "en": "All Out Pummeling",
-  "es": "RÁFAGA DEMOLEDORA",
+  "es": "",
   "fuente": "nuevo"
  },
  {
@@ -86324,7 +86324,7 @@
   "id": "0x7EA0DC",
   "clase": "suelto",
   "en": "Unknown",
-  "es": "Ignoto",
+  "es": "",
   "fuente": "nuevo"
  },
  {
@@ -91627,14 +91627,14 @@
   "id": "0x810C10",
   "clase": "suelto",
   "en": "Soul Dew",
-  "es": "Rocío Bondad",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x812088",
   "clase": "dialogo",
   "en": "Nanab Berry",
-  "es": "Baya Latano",
+  "es": "",
   "fuente": "nuevo"
  },
  {
@@ -105578,7 +105578,7 @@
   "id": "0x861A25",
   "clase": "tabla",
   "en": "sharply ",
-  "es": "subió mucho",
+  "es": "subió mucho!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
   "fuente": "oficial"
  },
  {
@@ -105592,7 +105592,7 @@
   "id": "0x861A34",
   "clase": "tabla",
   "en": "harshly ",
-  "es": "bajó mucho",
+  "es": "bajó mucho!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
   "fuente": "oficial"
  },
  {
@@ -106174,7 +106174,7 @@
   "id": "0x8622C9",
   "clase": "combate",
   "en": "{PH_1C} {PH_1D} sent\\nout {RIVAL}!",
-  "es": "¡{RIVAL} es el POKéMON enviado \\npor {PH_1C} {PH_1D}!",
+  "es": "¡{RIVAL} es la CAPTURA enviada \\npor {PH_1C} {PH_1D}!",
   "fuente": "oficial"
  },
  {
@@ -106379,7 +106379,7 @@
   "id": "0x86248E",
   "clase": "combate",
   "en": "{PH_0F} used\\n{PH_34}!",
-  "es": "¡{PH_0F} ha usado {PH_34}!",
+  "es": "¡{PH_0F} ha usado\\n{PH_34}!",
   "fuente": "nuevo"
  },
  {
@@ -107641,14 +107641,14 @@
   "id": "0x863AE4",
   "clase": "tabla",
   "en": "drastically ",
-  "es": "drásticamente ",
+  "es": "subió muchísimo!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
   "fuente": "nuevo"
  },
  {
   "id": "0x863AF1",
   "clase": "tabla",
   "en": "severely ",
-  "es": "gravemente ",
+  "es": "bajó muchísimo!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
   "fuente": "nuevo"
  },
  {
@@ -109642,14 +109642,14 @@
   "id": "0x8673C6",
   "clase": "combate",
   "en": "{PH_1C} {PH_1D} sent\\nout {RIVAL}!\\p{PH_2E} {PH_2F} sent\\nout {AQUA}!",
-  "es": "¡{RIVAL} es el POKéMON enviado \\npor {PH_1C} {PH_1D}!\\p¡{AQUA} es el POKéMON enviado \\npor {PH_2E} {PH_2F}!",
+  "es": "¡{RIVAL} es la CAPTURA enviada \\npor {PH_1C} {PH_1D}!\\p¡{AQUA} es la CAPTURA enviada \\npor {PH_2E} {PH_2F}!",
   "fuente": "oficial"
  },
  {
   "id": "0x8673EC",
   "clase": "combate",
   "en": "{PH_2E} {PH_2F} sent\\nout {PH_00}!",
-  "es": "¡{PH_00} es el POKéMON enviado por\\n{PH_2E} {PH_2F}!",
+  "es": "¡{PH_00} es la CAPTURA enviada por\\n{PH_2E} {PH_2F}!",
   "fuente": "vanilla_sin_par",
   "sugerencia": "¡{PH_00} es el POKéMON enviado \\npor {PH_2E} {PH_2F}!"
  },
@@ -109664,7 +109664,7 @@
   "id": "0x867420",
   "clase": "combate",
   "en": "{PH_32} {PH_33} sent\\nout {VERSION}!\\lGo, {KUN}!",
-  "es": "¡{VERSION} es el POKéMON enviado por\\n{PH_32} {PH_33}! ¡Adelante,\\l{KUN}!",
+  "es": "¡{VERSION} es la CAPTURA enviada por\\n{PH_32} {PH_33}! ¡Adelante,\\l{KUN}!",
   "fuente": "vanilla_sin_par",
   "sugerencia": "¡{VERSION} es el POKéMON enviado \\npor {PH_32} {PH_33}!\\p¡Adelante, {KUN}!"
  },
@@ -112123,7 +112123,7 @@
   "id": "0x8854D8",
   "clase": "suelto",
   "en": "{STR_VAR_1} is\\nselected.",
-  "es": "{STR_VAR_1} está\\nseleccionado.",
+  "es": "Has seleccionado\\n{STR_VAR_1}.",
   "fuente": "vanilla_sin_par",
   "sugerencia": "¿Qué te gustaría\\nhacer?"
  },
@@ -113375,7 +113375,7 @@
   "id": "0x8867CD",
   "clase": "tabla",
   "en": "Do what with this {PK}{MN}?",
-  "es": "{PK}{MN} seleccionado.",
+  "es": "¿Qué hacer con esta CAPTURA?",
   "fuente": "oficial"
  },
  {
@@ -113776,7 +113776,7 @@
   "id": "0x886CBB",
   "clase": "tabla",
   "en": "SPEED",
-  "es": "VELOCID.",
+  "es": "VELOC.",
   "fuente": "oficial"
  },
  {
@@ -120533,7 +120533,7 @@
   "id": "0x88B546",
   "clase": "tabla",
   "en": "SPEED",
-  "es": "VELOCID.",
+  "es": "VELOC.",
   "fuente": "oficial"
  },
  {
@@ -133643,7 +133643,7 @@
   "id": "0xE963DC",
   "clase": "tabla",
   "en": "BALANCE ON TIERS",
-  "es": "EQUILIBRIO TIERS",
+  "es": "EQUIL. TIERS",
   "fuente": "nuevo"
  },
  {
@@ -133896,7 +133896,7 @@
   "id": "0xE96C64",
   "clase": "suelto",
   "en": "Same rules as NORMAL but also\\n{COLOR 07}{COLOR 08}deletes SAVE on battle loss!",
-  "es": "Igual que NORMAL, pero además\\n{COLOR 07}{COLOR 08}¡borra la PARTIDA al perder un combate!",
+  "es": "Igual que NORMAL, pero ¡además\\n{COLOR 07}{COLOR 08}borra la PARTIDA si pierdes!",
   "fuente": "nuevo"
  },
  {
@@ -133910,14 +133910,14 @@
   "id": "0xE96CE2",
   "clase": "suelto",
   "en": "Only not prior caught CAPTURES count\\nas first encounter. {COLOR 07}{COLOR 08}RECOMMENDED!",
-  "es": "Solo cuentan como primer encuentro las\\nCAPTURAS no capturadas antes. {COLOR 07}{COLOR 08}¡RECOMENDADO!",
+  "es": "Solo es primer encuentro una CAPTURA\\nno capturada antes. {COLOR 07}{COLOR 08}¡RECOMENDADO!",
   "fuente": "nuevo"
  },
  {
   "id": "0xE96D2E",
   "clase": "suelto",
   "en": "The player can only catch a shiny\\nCAPTURES if it’s the first encounter.",
-  "es": "El jugador solo puede capturar una\\nCAPTURA variocolor si es el primer encuentro.",
+  "es": "Solo puedes capturar una CAPTURA\\nvariocolor si es el primer encuentro.",
   "fuente": "nuevo"
  },
  {
@@ -133938,35 +133938,35 @@
   "id": "0xE96DCD",
   "clase": "suelto",
   "en": "Forces the player to nickname every\\nCAPTURES. {COLOR 07}{COLOR 08}RECOMMENDED!",
-  "es": "Obliga al jugador a poner apodo a cada\\nCAPTURA. {COLOR 07}{COLOR 08}¡RECOMENDADO!",
+  "es": "Obliga a poner apodo a cada\\nCAPTURA. {COLOR 07}{COLOR 08}¡RECOMENDADO!",
   "fuente": "nuevo"
  },
  {
   "id": "0xE96E0E",
   "clase": "suelto",
   "en": "Fainted CAPTURES are send to the PC\\nafter battle and can’t be retrieved.",
-  "es": "Las CAPTURAS debilitadas se envían al PC\\ntras el combate y son irrecuperables.",
+  "es": "Las CAPTURAS debilitadas van al PC\\ntras el combate y no se recuperan.",
   "fuente": "nuevo"
  },
  {
   "id": "0xE96E57",
   "clase": "suelto",
   "en": "Fainted CAPTURES are {COLOR 07}{COLOR 08}released{COLOR 01}{COLOR 02} after\\nbattle!",
-  "es": "¡Las CAPTURAS debilitadas son {COLOR 07}{COLOR 08}liberadas{COLOR 01}{COLOR 02}\\ntras el combate!",
+  "es": "¡Las CAPTURAS debilitadas se {COLOR 07}{COLOR 08}liberan{COLOR 01}{COLOR 02}\\ntras el combate!",
   "fuente": "nuevo"
  },
  {
   "id": "0xE96E8F",
   "clase": "suelto",
   "en": "Continue to randomizer options.",
-  "es": "Ir a las opciones de RANDOMIZER.",
+  "es": "Ir a las opciones de ALEATORIO.",
   "fuente": "nuevo"
  },
  {
   "id": "0xE96FCF",
   "clase": "suelto",
   "en": "No level cap. Overleveling possible.\\n",
-  "es": "Sin límite de nivel. Es posible pasarse de nivel.\\n",
+  "es": "Sin límite: puedes pasarte de nivel.\\n",
   "fuente": "nuevo"
  },
  {
@@ -133980,35 +133980,35 @@
   "id": "0xE9707C",
   "clase": "suelto",
   "en": "Enemy trainer levels are their default.\\n",
-  "es": "Niveles de ENTRENADORES: por defecto.\\n",
+  "es": "Niveles de ENTRENADORES: normales.\\n",
   "fuente": "nuevo"
  },
  {
   "id": "0xE970A5",
   "clase": "suelto",
   "en": "lvl = (highest level - 3) + party slot.\\nCapped at your highest level.",
-  "es": "Nv = (nivel más alto - 3) + puesto en el equipo.\\nLimitado a tu nivel más alto.",
+  "es": "Nv = (nivel máximo - 3) + puesto\\nen el equipo. Tope: tu nivel máximo.",
   "fuente": "nuevo"
  },
  {
   "id": "0xE9717D",
   "clase": "suelto",
   "en": "The player can use battle items.",
-  "es": "El jugador puede usar objetos de combate.",
+  "es": "Se pueden usar objetos de combate.",
   "fuente": "nuevo"
  },
  {
   "id": "0xE9719E",
   "clase": "suelto",
   "en": "The player can {COLOR 07}{COLOR 08}NOT use battle items.\\nHold items are allowed!",
-  "es": "El jugador {COLOR 07}{COLOR 08}NO puede usar objetos de combate.\\n¡Se permiten los objetos equipables!",
+  "es": "{COLOR 07}{COLOR 08}NO puedes usar objetos de combate.\\n¡Se permiten los equipables!",
   "fuente": "nuevo"
  },
  {
   "id": "0xE97233",
   "clase": "suelto",
   "en": "The player can visit various locations\\nto heal their party.",
-  "es": "El jugador puede visitar varios lugares\\npara curar a su equipo.",
+  "es": "Puedes ir a varios lugares\\npara curar a tu equipo.",
   "fuente": "nuevo"
  },
  {
@@ -134036,14 +134036,14 @@
   "id": "0xE973B1",
   "clase": "suelto",
   "en": "The CAPTURES of enemy Trainers have\\nthe expected EVs.",
-  "es": "Las CAPTURAS de ENTRENADORES enemigos\\ntienen los EV esperados.",
+  "es": "CAPTURAS de ENTRENADORES rivales\\ncon los EV esperados.",
   "fuente": "nuevo"
  },
  {
   "id": "0xE973E7",
   "clase": "suelto",
   "en": "The CAPTURES of enemy Trainers have\\nno EVs.",
-  "es": "Las CAPTURAS de ENTRENADORES enemigos\\nno tienen EV.",
+  "es": "CAPTURAS de ENTRENADORES rivales\\nsin EV.",
   "fuente": "nuevo"
  },
  {
@@ -134071,63 +134071,63 @@
   "id": "0xE9755B",
   "clase": "suelto",
   "en": "Automatically save after important\\nevents. Toggleable in options.",
-  "es": "Guarda automáticamente tras eventos\\nimportantes. Ajustable en opciones.",
+  "es": "Guarda tras eventos importantes.\\nAjustable en opciones.",
   "fuente": "nuevo"
  },
  {
   "id": "0xE9759D",
   "clase": "suelto",
   "en": "Don’t Autosave unless required.\\nToggleable in options.",
-  "es": "Guardado automático solo si es preciso.\\nAjustable en opciones.",
+  "es": "Guarda solo si hace falta.\\nAjustable en opciones.",
   "fuente": "nuevo"
  },
  {
   "id": "0xE97681",
   "clase": "suelto",
   "en": "CAPTURES can only evolve into\\ntheir first evolution.",
-  "es": "Las CAPTURAS solo pueden evolucionar\\na su primera evolución.",
+  "es": "Las CAPTURAS solo pueden llegar\\na su primera evolución.",
   "fuente": "nuevo"
  },
  {
   "id": "0xE976B6",
   "clase": "suelto",
   "en": "CAPTURES can {COLOR 07}{COLOR 08}NOT evolve at all!",
-  "es": "¡Las CAPTURAS {COLOR 07}{COLOR 08}NO pueden evolucionar en absoluto!",
+  "es": "¡Las CAPTURAS {COLOR 07}{COLOR 08}NO pueden\\nevolucionar!",
   "fuente": "nuevo"
  },
  {
   "id": "0xE97746",
   "clase": "suelto",
   "en": "CAPTURES stats are calculated with\\n100 of each base stat.",
-  "es": "Estadísticas de CAPTURAS calculadas con\\n100 en cada estadística base.",
+  "es": "Estadísticas de CAPTURAS con 100\\nen cada estadística base.",
   "fuente": "nuevo"
  },
  {
   "id": "0xE97780",
   "clase": "suelto",
   "en": "CAPTURES stats are calculated with\\n255 of each base stat.",
-  "es": "Estadísticas de CAPTURAS calculadas con\\n255 en cada estadística base.",
+  "es": "Estadísticas de CAPTURAS con 255\\nen cada estadística base.",
   "fuente": "nuevo"
  },
  {
   "id": "0xE977BA",
   "clase": "suelto",
   "en": "CAPTURES stats are calculated with\\n500 of each base stat.",
-  "es": "Estadísticas de CAPTURAS calculadas con\\n500 en cada estadística base.",
+  "es": "Estadísticas de CAPTURAS con 500\\nen cada estadística base.",
   "fuente": "nuevo"
  },
  {
   "id": "0xE97815",
   "clase": "suelto",
   "en": "In Trainer battles the player gets\\na copy of the enemies party!",
-  "es": "¡En combates de entrenador el jugador\\nrecibe una copia del equipo enemigo!",
+  "es": "¡En combates de ENTRENADOR recibes\\nuna copia del equipo rival!",
   "fuente": "nuevo"
  },
  {
   "id": "0xE978CB",
   "clase": "suelto",
   "en": "The player keeps the enemies party\\nafter battle!",
-  "es": "¡El jugador conserva el equipo enemigo\\ntras el combate!",
+  "es": "¡Conservas el equipo rival\\ntras el combate!",
   "fuente": "nuevo"
  },
  {
@@ -134213,7 +134213,7 @@
   "id": "0xE97B61",
   "clase": "suelto",
   "en": "HARD",
-  "es": "DIFÍCIL",
+  "es": "DURO",
   "fuente": "manual_menu"
  },
  {
@@ -135422,7 +135422,7 @@
   "id": "0x14100A4",
   "clase": "suelto",
   "en": "NOT DEFINED!!!",
-  "es": "¡NO DEFINIDO!!!",
+  "es": "¡¡¡NO DEFINIDO!!!",
   "fuente": "nuevo"
  },
  {
@@ -140422,6 +140422,1065 @@
   "en": "GENERAL",
   "es": "GENERAL",
   "fuente": "nuevo2"
+ },
+ {
+  "id": "0x23BDE3",
+  "clase": "dialogo",
+  "en": "INTERVIEWER",
+  "es": "REPORTERO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2B918A",
+  "clase": "dialogo",
+  "en": "PEACH",
+  "es": "PEACH",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2B91D8",
+  "clase": "dialogo",
+  "en": "TOADSWORTH",
+  "es": "M. KINOPIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2B9347",
+  "clase": "dialogo",
+  "en": "SAILOR",
+  "es": "MARINERO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2B9557",
+  "clase": "dialogo",
+  "en": "TOAD",
+  "es": "TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2B989A",
+  "clase": "dialogo",
+  "en": "SCARED TOAD",
+  "es": "TOAD MIEDICA",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BA2A8",
+  "clase": "dialogo",
+  "en": "BUGGY TOAD",
+  "es": "TOAD BICHERO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BD016",
+  "clase": "dialogo",
+  "en": "WARIO",
+  "es": "WARIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BD448",
+  "clase": "dialogo",
+  "en": "BOWSER",
+  "es": "BOWSER",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BD713",
+  "clase": "dialogo",
+  "en": "LUIGI",
+  "es": "LUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BEB60",
+  "clase": "dialogo",
+  "en": "PROF. E. GADD",
+  "es": "PROF. FESOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BEC0C",
+  "clase": "dialogo",
+  "en": "TOADETTE",
+  "es": "TOADETTE",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2BECE0",
+  "clase": "dialogo",
+  "en": "RECEPTIONIST",
+  "es": "RECEPCIÓN",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C5A8F",
+  "clase": "dialogo",
+  "en": "LUIGI",
+  "es": "LUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C689C",
+  "clase": "dialogo",
+  "en": "TOADSWORTH",
+  "es": "M. KINOPIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA34C",
+  "clase": "dialogo",
+  "en": "KIDD",
+  "es": "KIDD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA386",
+  "clase": "dialogo",
+  "en": "BEA",
+  "es": "BEA",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA46B",
+  "clase": "dialogo",
+  "en": "LILY",
+  "es": "LILY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA7D5",
+  "clase": "dialogo",
+  "en": "TOSTARENAN",
+  "es": "SOLTITLECO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CCE73",
+  "clase": "dialogo",
+  "en": "PROF. E. GADD",
+  "es": "PROF. FESOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CD6DA",
+  "clase": "dialogo",
+  "en": "DAISY",
+  "es": "DAISY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CD9B7",
+  "clase": "dialogo",
+  "en": "DAISY",
+  "es": "DAISY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CFF1D",
+  "clase": "dialogo",
+  "en": "WARIO (PHONE)",
+  "es": "WARIO (TEL.)",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CFF43",
+  "clase": "dialogo",
+  "en": "RED",
+  "es": "ROJO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CFF63",
+  "clase": "dialogo",
+  "en": "ASHLEY",
+  "es": "ASHLEY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D3AE6",
+  "clase": "dialogo",
+  "en": "PENNY",
+  "es": "PENNY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D3B02",
+  "clase": "dialogo",
+  "en": "DR. CRYGOR",
+  "es": "DR. CRYGOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D3B27",
+  "clase": "dialogo",
+  "en": "BOTH",
+  "es": "AMBOS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2DAD45",
+  "clase": "dialogo",
+  "en": "PENNY",
+  "es": "PENNY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2DEEC8",
+  "clase": "dialogo",
+  "en": "SHADY DEALER",
+  "es": "TRAFICANTE",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E1249",
+  "clase": "dialogo",
+  "en": "KAMEK",
+  "es": "KAMEK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E22C2",
+  "clase": "dialogo",
+  "en": "HIGH ROLLER",
+  "es": "HIGH ROLLER",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E32B5",
+  "clase": "dialogo",
+  "en": "WALUIGI",
+  "es": "WALUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E6607",
+  "clase": "dialogo",
+  "en": "BOWSER?",
+  "es": "BOWSER?",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E8177",
+  "clase": "dialogo",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E9F2E",
+  "clase": "dialogo",
+  "en": "ASHLEY",
+  "es": "ASHLEY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2F0791",
+  "clase": "dialogo",
+  "en": "WARIO",
+  "es": "WARIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2F0797",
+  "clase": "dialogo",
+  "en": "WALUIGI",
+  "es": "WALUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x348E40",
+  "clase": "dialogo",
+  "en": "CPT. TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34A56B",
+  "clase": "dialogo",
+  "en": "MINION 1",
+  "es": "SECUAZ 1",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34A5EE",
+  "clase": "dialogo",
+  "en": "KAMEK",
+  "es": "KAMEK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34C723",
+  "clase": "dialogo",
+  "en": "FRANK",
+  "es": "FRANK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34DF16",
+  "clase": "dialogo",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34E343",
+  "clase": "dialogo",
+  "en": "KAMEK",
+  "es": "KAMEK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3509BA",
+  "clase": "dialogo",
+  "en": "PRIVATE GOOMP",
+  "es": "GOOMBILÓN",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x350F89",
+  "clase": "dialogo",
+  "en": "MINION 1",
+  "es": "SECUAZ 1",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35136A",
+  "clase": "dialogo",
+  "en": "SNIFIT",
+  "es": "OLFITI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3549E5",
+  "clase": "dialogo",
+  "en": "LARRY",
+  "es": "LARRY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x355D1C",
+  "clase": "dialogo",
+  "en": "GRUNT",
+  "es": "SOLDADO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x355DF4",
+  "clase": "dialogo",
+  "en": "MONKEY",
+  "es": "MONO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x355FD7",
+  "clase": "dialogo",
+  "en": "SNIFIT",
+  "es": "OLFITI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x358EB8",
+  "clase": "dialogo",
+  "en": "FRANK",
+  "es": "FRANK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x359576",
+  "clase": "dialogo",
+  "en": "DK",
+  "es": "DK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35AB18",
+  "clase": "dialogo",
+  "en": "CRANKY",
+  "es": "CRANKY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35ACE3",
+  "clase": "dialogo",
+  "en": "CROWD",
+  "es": "PÚBLICO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35B920",
+  "clase": "dialogo",
+  "en": "CAPT. TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35C83B",
+  "clase": "dialogo",
+  "en": "CRANKY",
+  "es": "CRANKY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35DF4E",
+  "clase": "dialogo",
+  "en": "TOSTARENAN",
+  "es": "SOLTITLECO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35E0BC",
+  "clase": "dialogo",
+  "en": "FELONIUS",
+  "es": "FELONIUS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35FEE2",
+  "clase": "dialogo",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x360F2E",
+  "clase": "dialogo",
+  "en": "GUARDIAN",
+  "es": "GUARDIÁN",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x36303E",
+  "clase": "dialogo",
+  "en": "SERGEANT GUY",
+  "es": "SARGENTO GUY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3630AC",
+  "clase": "dialogo",
+  "en": "ALL",
+  "es": "TODOS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x364483",
+  "clase": "dialogo",
+  "en": "LUIGI",
+  "es": "LUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3644F5",
+  "clase": "dialogo",
+  "en": "PENNY",
+  "es": "PENNY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x36516A",
+  "clase": "dialogo",
+  "en": "LUIGI",
+  "es": "LUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x365943",
+  "clase": "dialogo",
+  "en": "ROSLAINA",
+  "es": "ESTELA",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3693D4",
+  "clase": "dialogo",
+  "en": "LUIGI",
+  "es": "LUIGI",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x373605",
+  "clase": "dialogo",
+  "en": "ROSLAINA",
+  "es": "ESTELA",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x377856",
+  "clase": "dialogo",
+  "en": "PEZ",
+  "es": "PEZ",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x379E47",
+  "clase": "dialogo",
+  "en": "BOTH",
+  "es": "AMBOS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x37D605",
+  "clase": "dialogo",
+  "en": "ASHLEY",
+  "es": "ASHLEY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x37D66B",
+  "clase": "dialogo",
+  "en": "RED",
+  "es": "ROJO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x37FD13",
+  "clase": "dialogo",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3827C7",
+  "clase": "dialogo",
+  "en": "RED",
+  "es": "ROJO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x382DC3",
+  "clase": "dialogo",
+  "en": "RED",
+  "es": "ROJO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C2FA4",
+  "clase": "suelto",
+  "en": "LOST? TOAD",
+  "es": "TOAD PERDIDO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C400D",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C9061",
+  "clase": "suelto",
+  "en": "ADV. TOAD",
+  "es": "ADV. TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C9153",
+  "clase": "suelto",
+  "en": "DEFEATED TOAD",
+  "es": "TOAD VENCIDO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2C9267",
+  "clase": "suelto",
+  "en": "CURIOUS TOAD",
+  "es": "TOAD CURIOSO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA445",
+  "clase": "suelto",
+  "en": "GAR",
+  "es": "GAR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CA488",
+  "clase": "suelto",
+  "en": "SUS. KOOPA",
+  "es": "KOOPA RARO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CB0AE",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CC020",
+  "clase": "suelto",
+  "en": "PARASOL FAN",
+  "es": "PARASOL FAN",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2CDDF0",
+  "clase": "suelto",
+  "en": "FISHERMAN",
+  "es": "PESCADOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D18F3",
+  "clase": "suelto",
+  "en": "KAMEK",
+  "es": "KAMEK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D2029",
+  "clase": "suelto",
+  "en": "FELONIUS",
+  "es": "FELONIUS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2D2498",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2DAD1C",
+  "clase": "suelto",
+  "en": "WARIO (PHONE)",
+  "es": "WARIO (TEL.)",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2DDFAA",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2E57E0",
+  "clase": "suelto",
+  "en": "MAGIKOOPA",
+  "es": "MAGIKOOPA",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x2F076D",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34636C",
+  "clase": "suelto",
+  "en": "TOADSWORTH",
+  "es": "M. KINOPIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x34A527",
+  "clase": "suelto",
+  "en": "GOON",
+  "es": "MATÓN",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x353462",
+  "clase": "suelto",
+  "en": "CAPTAIN TOAD",
+  "es": "CAPITÁN TOAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x354948",
+  "clase": "suelto",
+  "en": "LAWRENCE",
+  "es": "LAWRENCE",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35765C",
+  "clase": "suelto",
+  "en": "E. GADD",
+  "es": "PROF. FESOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35BD89",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35E44E",
+  "clase": "suelto",
+  "en": "KOOKY KOOPA",
+  "es": "KOOPA LOCO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x35F6BC",
+  "clase": "suelto",
+  "en": "CROWD",
+  "es": "PÚBLICO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3632EF",
+  "clase": "suelto",
+  "en": "GOOMP",
+  "es": "GOOMBILÓN",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x363312",
+  "clase": "suelto",
+  "en": "SGT. GUY",
+  "es": "SGTO. GUY",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x366BEE",
+  "clase": "suelto",
+  "en": "FOTTO",
+  "es": "FOTTO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x36D6B5",
+  "clase": "suelto",
+  "en": "TOADSWORTH",
+  "es": "M. KINOPIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x36DF1C",
+  "clase": "suelto",
+  "en": "KAMEK",
+  "es": "KAMEK",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x36E3F8",
+  "clase": "suelto",
+  "en": "PEACH",
+  "es": "PEACH",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x377D61",
+  "clase": "suelto",
+  "en": "ALPHARAD",
+  "es": "ALPHARAD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x377E57",
+  "clase": "suelto",
+  "en": "CAPTAIN KIDD",
+  "es": "CAPITÁN KIDD",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x379FCE",
+  "clase": "suelto",
+  "en": "WARIO",
+  "es": "WARIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x37CFF9",
+  "clase": "suelto",
+  "en": "MARIO",
+  "es": "MARIO",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x37E6D8",
+  "clase": "suelto",
+  "en": "FELONIUS",
+  "es": "FELONIUS",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x383DC5",
+  "clase": "suelto",
+  "en": "E. GADD",
+  "es": "PROF. FESOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x3845A5",
+  "clase": "suelto",
+  "en": "CRYGOR",
+  "es": "CRYGOR",
+  "fuente": "nombre_hablante"
+ },
+ {
+  "id": "0x31B75F",
+  "clase": "dialogo",
+  "en": "… … … … … …\\n… … … … … …\\lWant to battle?",
+  "es": "Ejem…\\nEjem…\\l¿Quieres luchar?",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x31B7B9",
+  "clase": "dialogo",
+  "en": "… … … … … …\\n… … … … … …\\lDo you have a POKéNAV…?",
+  "es": "Ejem…\\nEjem…\\l¿Tienes un POKéNAV…?",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x3D7390",
+  "clase": "suelto",
+  "en": "Communicating{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "es": "  Comunicando{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x3D73FC",
+  "clase": "suelto",
+  "en": "Communicating with {STR_VAR_1}{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "es": "   Comunicando con {STR_VAR_1}{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x3D7468",
+  "clase": "suelto",
+  "en": "Please wait a while{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "es": "Un momento{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.\\n{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.{PAUSE 0F}.",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x861AEB",
+  "clase": "dialogo",
+  "en": "{PAUSE 20}1, {PAUSE 0F}2, and{PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 38 00}Poof!\\p",
+  "es": "{PAUSE 20}1, {PAUSE 0F}2 y{PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 38 00}¡puf!\\p",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x88C46E",
+  "clase": "dialogo",
+  "en": "{PAUSE 20}1, {PAUSE 0F}2, and {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 38 00}Poof!\\p",
+  "es": "{PAUSE 20}1, {PAUSE 0F}2 {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}… {PAUSE 0F}{PLAY_SE 38 00}¡puf!\\p",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x862370",
+  "clase": "suelto",
+  "en": "Go! {KUN}!",
+  "es": "¡Adelante, {KUN}!",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x862387",
+  "clase": "suelto",
+  "en": "Go! {PH_00}!",
+  "es": "¡Adelante, {PH_00}!",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x887859",
+  "clase": "tabla",
+  "en": "NUT{CLEAR_TO 48}¥200",
+  "es": "FRUTO{CLEAR_TO 48}¥200",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x887A19",
+  "clase": "tabla",
+  "en": "TM32{CLEAR_TO 48}1,500 COINS",
+  "es": "MT32{CLEAR_TO 3C}1.500 MONEDAS",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x887A2C",
+  "clase": "tabla",
+  "en": "TM29{CLEAR_TO 48}3,500 COINS",
+  "es": "MT29{CLEAR_TO 3C}3.500 MONEDAS",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x887A3F",
+  "clase": "tabla",
+  "en": "TM35{CLEAR_TO 48}4,000 COINS",
+  "es": "MT35{CLEAR_TO 3C}4.000 MONEDAS",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x887A52",
+  "clase": "tabla",
+  "en": "TM24{CLEAR_TO 48}4,000 COINS",
+  "es": "MT24{CLEAR_TO 3C}4.000 MONEDAS",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x887A65",
+  "clase": "tabla",
+  "en": "TM13{CLEAR_TO 48}4,000 COINS",
+  "es": "MT13{CLEAR_TO 3C}4.000 MONEDAS",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x8880A2",
+  "clase": "tabla",
+  "en": "IRON{CLEAR_TO 63}{FONT 00}1,000",
+  "es": "HIERRO{CLEAR_TO 63}{FONT 00}1.000",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x8880B2",
+  "clase": "tabla",
+  "en": "CARBOS{CLEAR_TO 63}{FONT 00}1,000",
+  "es": "CARBURANTE{CLEAR_TO 63}{FONT 00}1.000",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x8880D7",
+  "clase": "tabla",
+  "en": "ZINC{CLEAR_TO 63}{FONT 00}1,000",
+  "es": "ZINC{CLEAR_TO 63}{FONT 00}1.000",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x8880E7",
+  "clase": "tabla",
+  "en": "HP UP{CLEAR_TO 63}{FONT 00}1,000",
+  "es": "MÁS PS{CLEAR_TO 63}{FONT 00}1.000",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x8880F8",
+  "clase": "tabla",
+  "en": "PP UP{CLEAR_TO 63}{FONT 00}3,000",
+  "es": "MÁS PP{CLEAR_TO 63}{FONT 00}3.000",
+  "fuente": "oficial_vecino"
+ },
+ {
+  "id": "0x861A43",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_00}\\n{PLAYER}",
+  "es": "¡{PH_00} de {PH_0F}\\n{PLAYER}!",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x866474"
+  ]
+ },
+ {
+  "id": "0x861A4E",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_00}\\n{PLAYER}",
+  "es": "¡{PH_00} de {PH_10}\\n{PLAYER}!",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x8CC50",
+   "0x866478"
+  ]
+ },
+ {
+  "id": "0x861A73",
+  "clase": "combate",
+  "en": "{PH_0F}’s {PH_00}\\n{PLAYER}",
+  "es": "¡{PH_00} de {PH_0F}\\n{PLAYER}!",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x86647C"
+  ]
+ },
+ {
+  "id": "0x861A7E",
+  "clase": "combate",
+  "en": "{PH_10}’s {PH_00}\\n{PLAYER}",
+  "es": "¡{PH_00} de {PH_10}\\n{PLAYER}!",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x866480"
+  ]
+ },
+ {
+  "id": "0x886E7F",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nmet at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01},\\n{DYN_00}{DYN_04}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}. Visto\\nen {DYN_00}{DYN_04}{DYN_01},\\ncon {EXTRA_05} {DYN_00}{DYN_03}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA77C"
+  ]
+ },
+ {
+  "id": "0x886EA9",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nhatched at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01},\\n{DYN_00}{DYN_04}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nAbierto con {EXTRA_05} {DYN_00}{DYN_03}{DYN_01},\\nen {DYN_00}{DYN_04}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA768"
+  ]
+ },
+ {
+  "id": "0x886ED7",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nobtained in a trade.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nRecibido por intercambio.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA7C8"
+  ]
+ },
+ {
+  "id": "0x886EFD",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nobtained in a fateful\\nencounter at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nObtenido de forma curiosa,\\ncon {EXTRA_05} {DYN_00}{DYN_03}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA790"
+  ]
+ },
+ {
+  "id": "0x886F3B",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nprobably met at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01},\\n{DYN_00}{DYN_04}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nVisto, según parece, en\\n{DYN_00}{DYN_04}{DYN_01} con {EXTRA_05} {DYN_00}{DYN_03}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA7C4"
+  ]
+ },
+ {
+  "id": "0x886F6E",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA70C"
+  ]
+ },
+ {
+  "id": "0x886F7E",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nmet somewhere at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nVisto en algún lugar,\\ncon {EXTRA_05} {DYN_00}{DYN_03}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA780"
+  ]
+ },
+ {
+  "id": "0x886FAA",
+  "clase": "suelto",
+  "en": "{DYN_00}{DYN_02}{DYN_01}{DYN_05} nature,\\nhatched somewhere at {EXTRA_05}{DYN_00}{DYN_03}{DYN_01}.",
+  "es": "Naturaleza {DYN_00}{DYN_02}{DYN_01}{DYN_05}.\\nAbierto en algún lugar,\\ncon {EXTRA_05} {DYN_00}{DYN_03}{DYN_01}.",
+  "fuente": "oficial_vecino",
+  "sitios": [
+   "0x1FA76C"
+  ]
  },
  {
   "id": "0x27E429",
