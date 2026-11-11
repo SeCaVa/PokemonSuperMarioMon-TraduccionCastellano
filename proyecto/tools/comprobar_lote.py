@@ -1,18 +1,18 @@
 """Comprueba un lote traducido: reparte las líneas de los diálogos y pasa el barrido por lote.
 
-    python3 -X utf8 /home/user/supermariomon/tools/comprobar_lote.py NNN
+    python3 -X utf8 C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/tools/comprobar_lote.py NNN
 
 Lee traduccion/haiku/lote_NNN_es.json ([{id, clase, en, es, fija?}]), escribe traduccion/haiku/lote_NNN_final.json
 y imprime los ERROR y AVISO del barrido. Código 0 = 0 ERROR.
 """
 import json, os, re, subprocess, sys
-sys.path.insert(0, '/home/user/barrido-traducciones'); sys.path.insert(0, '/home/user/barrido-traducciones/plantilla_gen3')
-sys.path.insert(0, '/home/user/supermariomon/tools')
+sys.path.insert(0, 'C:/Users/SeCaVa/Desktop/Proyectos/github/barrido-traducciones'); sys.path.insert(0, 'C:/Users/SeCaVa/Desktop/Proyectos/github/barrido-traducciones/plantilla_gen3')
+sys.path.insert(0, 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/tools')
 from gba import Rom
 from repartir import repartir
 from insertar import encode
 
-P = '/home/user/supermariomon'; R = '/home/user/roms'
+P = 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto'; R = 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/roms'
 n = sys.argv[1].zfill(3)
 src = '%s/traduccion/haiku/lote_%s_es.json' % (P, n); dst = '%s/traduccion/haiku/lote_%s_final.json' % (P, n)
 lote = json.load(open(src, encoding='utf-8'))
@@ -34,7 +34,7 @@ json.dump([{'id': e['id'], 'clase': e['clase'], 'en': e['en'], 'es': e.get('es',
           open(dst, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 for m in mal: print('ERROR formato', m)
 sal = '%s/build/barrido_lotes/%s' % (P, n)
-cmd = ['python3', '-X', 'utf8', '/home/user/barrido-traducciones/barrido.py', '--textos', dst, '--en', P + '/build/supermariomon_en.gba',
+cmd = [sys.executable, '-X', 'utf8', 'C:/Users/SeCaVa/Desktop/Proyectos/github/barrido-traducciones/barrido.py', '--textos', dst, '--en', P + '/build/supermariomon_en.gba',
        '--vanilla-en', R + '/Pokemon - Emerald Version (USA, Europe).gba', '--vanilla-es', R + '/Pokemon - Edicion Esmeralda (Spain).gba',
        '--otra-vanilla-en', R + '/Pokemon - FireRed Version (USA).gba', '--otra-vanilla-es', R + '/Pokemon - Edicion Rojo Fuego (Spain).gba',
        '--config', P + '/barrido_supermariomon.json', '--salida', sal]

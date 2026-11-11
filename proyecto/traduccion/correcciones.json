@@ -463,5 +463,453 @@
   "id": "0x88B546",
   "es": "VELOC.",
   "motivo": "columna de la ficha: «VELOCID.» se corta en «VELOCI»"
+ },
+ {
+  "id": "0x42AA8C",
+  "es": "Ráfaga Demoledora",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AA9E",
+  "es": "Picado Supersónico",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AAB3",
+  "es": "Diluvio Corrosivo",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AAC1",
+  "es": "Barrena Telúrica",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AACF",
+  "es": "Aplastamiento Gigalítico",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AAE1",
+  "es": "Guadaña Sedosa",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AAF1",
+  "es": "Presa Espectral",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AB08",
+  "es": "Hélice Trepanadora",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AB18",
+  "es": "Hecatombe Pírica",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AB2A",
+  "es": "Hidrovórtice Abisal",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AB37",
+  "es": "Megatón Floral",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AB42",
+  "es": "Gigavoltio Destructor",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AB51",
+  "es": "Disruptor Psíquico",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AB62",
+  "es": "Crioaliento Despiadado",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AB72",
+  "es": "Dracoaliento Devastador",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AB84",
+  "es": "Agujero Negro Aniquilador",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AB97",
+  "es": "Arrumaco Sideral",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42ABA6",
+  "es": "Pikavoltio Letal",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42ABB3",
+  "es": "Gigarrayo Fulminante",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42ABCD",
+  "es": "Surfeo Galvánico",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42ABE0",
+  "es": "Novena Potencia",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42ABF1",
+  "es": "Arrojo Intempestivo",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AC05",
+  "es": "Supernova Original",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AC17",
+  "es": "Aluvión de Flechas Sombrías",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AC2B",
+  "es": "Hiperplancha Oscura",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AC3F",
+  "es": "Sinfonía de la Diva Marina",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AC50",
+  "es": "Tempestad Rocosa",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AC67",
+  "es": "Somanta Amistosa",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AC7D",
+  "es": "Estruendo Implacable",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42AC92",
+  "es": "Cólera del Guardián",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42ACA4",
+  "es": "Embestida Solar",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42ACBA",
+  "es": "Deflagración Lunar",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42ACD6",
+  "es": "Fotodestrucción Apocalíptica",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42ACEF",
+  "es": "Constelación Robaalmas",
+  "motivo": "movimiento Z oficial (WikiDex «Movimiento Z»), en mayúsculas iniciales como la tabla de movimientos del hack (11-nov)"
+ },
+ {
+  "id": "0x42B264",
+  "es": "Normal",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B26B",
+  "es": "Lucha",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B272",
+  "es": "Volador",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B279",
+  "es": "Veneno",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B280",
+  "es": "Tierra",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B287",
+  "es": "Roca",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B295",
+  "es": "Fantasma",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B29C",
+  "es": "Acero",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B2AA",
+  "es": "Fuego",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B2B1",
+  "es": "Agua",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B2B8",
+  "es": "Planta",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B2BF",
+  "es": "Eléctr",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B2C6",
+  "es": "Psíqui",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B2D4",
+  "es": "Dragón",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B2DB",
+  "es": "Siniestro",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x42B2E2",
+  "es": "Hada",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x8624A7",
+  "es": "Ataque",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x8624AE",
+  "es": "Defensa",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x8624B6",
+  "es": "Velocidad",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x8624BC",
+  "es": "At. Esp.",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x8624C4",
+  "es": "Def. Esp.",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x8624CC",
+  "es": "Precisión",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x8624D5",
+  "es": "Evasión",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x2DD9F4",
+  "es": "Ambos",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x2EB12A",
+  "es": "Iniciar desafío",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x369A07",
+  "es": "¡Jefe!",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x385B4F",
+  "es": "Sencillo",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x385B56",
+  "es": "Dobles",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x430AC4",
+  "es": "Efecto",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0xE9865C",
+  "es": "En curso",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x88CF42",
+  "es": "WarioWare Inc.",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x140EF4A",
+  "es": "Capitán Toad",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x422D6B",
+  "es": "     Unown",
+  "motivo": "capitalización del hack (barrido mayusculas_rotulo) (11-nov)"
+ },
+ {
+  "id": "0x2349EC",
+  "es": "PROF. ABEDUL: ¡Eh, {PLAYER}{KUN}!\\n¡Qué sorpresa verte por aquí!\\pA todo esto, ¿dónde estará mi {RIVAL}?",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x29255B",
+  "es": "Bien.\\nAhora, sígueme.",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x3425F6",
+  "es": "Bien.\\nAhora, sígueme.",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x2A3B3D",
+  "es": "Deseas el MUÑECO CYNDAQUIL.\\n¿Verdad?",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x30399A",
+  "es": "PRESENTADOR: Ya lo veis, tenía razón:\\n¡{STR_VAR_1} está pegando muy fuerte!\\pEntre los FANS de {STR_VAR_1},\\nhay un grito muy especial.\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pPRESENTADOR: Eso es, si alguien dice,\\n“{STR_VAR_1}”…\\pResponded: “¡{STR_VAR_2}!\\n¡{STR_VAR_3}!”\\p¡Suena de una manera especial!\\n¡Ahora veo por qué la gente\\lse hace FAN de {STR_VAR_1}!\\p¡Y ahora todos, desde vuestras casas!\\n¡Gritemos juntos a la vez!\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pPRESENTADOR: Y ahora me despido\\ndándole las gracias a todos los\\lFANS de {STR_VAR_1} por venir.\\l¡Hasta otra!\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x2886D8",
+  "es": "¿Y eso?…\\p¡Lástima! ¡Habríamos hecho\\nun buen equipo, {PLAYER}!",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x2890AB",
+  "es": "¡Buaaa!…\\p¿No sientes remordimientos, verdad?\\nSi es que encima eso te hace más guay…",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x289AD1",
+  "es": "Me llamo {STR_VAR_3},\\npero hay nombres peores.\\p{STR_VAR_1} me hizo su aprendiz n.º {STR_VAR_2}.",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x2533B9",
+  "es": "La BICI se mueve en la dirección\\nque eliges en el + Panel de Control.\\pIrá cogiendo velocidad poco a poco.\\pPara parar, suelta el + Panel de\\nControl. La BICI perderá velocidad\\lgradualmente hasta detenerse.\\p¿Quieres leer otro capítulo?",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x2A3EEC",
+  "es": "Deseas la CINTA FOCUS.\\n¿Verdad?",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x2AAA22",
+  "es": "¿Te explico algo en especial?",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x2AB501",
+  "es": "¿Te explico algo en especial?",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x311ECE",
+  "es": "Aaaaargh…",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x314101",
+  "es": "Aaaaargh…",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x316446",
+  "es": "Aaaaargh…",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x2DED12",
+  "es": "¡GOOOOOOOOOOMBA!",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x885366",
+  "es": "N.º ID",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x889992",
+  "es": "N.º ID",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x88B5BC",
+  "es": "¿Mote de {STR_VAR_1}?",
+  "motivo": "barrido 11-nov (oficial Esmeralda ES / N.º / mote)"
+ },
+ {
+  "id": "0x2CDBC8",
+  "de": "movimiento Bulldoze",
+  "a": "movimiento Terratemblor",
+  "motivo": "barrido 11-nov"
+ },
+ {
+  "id": "0x140F5C7",
+  "de": "Nº hab.:",
+  "a": "N.º hab.:",
+  "motivo": "barrido 11-nov"
+ },
+ {
+  "id": "0x7D8A72",
+  "de": "Lanza\\nSpiny Eggs para atacar",
+  "a": "Lanza\\nhuevos de Pinchón para atacar",
+  "motivo": "barrido 11-nov"
  }
 ]

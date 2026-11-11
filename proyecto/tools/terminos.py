@@ -72,7 +72,7 @@ NO = r'(?<![A-Za-zÁÉÍÓÚÑáéíóúñé])'; NOF = r'(?![A-Za-zÁÉÍÓÚÑ�
 def _glosario():
     """Movimientos, habilidades y objetos de WikiDex (es-ES) y especies/términos de Mario del glosario:
     su forma inglesa en MAYÚSCULAS dentro de un texto castellano es un nombre sin traducir."""
-    g = json.load(open('/home/user/supermariomon/traduccion/glosario.json', encoding='utf-8'))
+    g = json.load(open('C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/traduccion/glosario.json', encoding='utf-8'))
     out = {}
     for cat in ('movimiento', 'habilidad', 'objeto', 'especie', 'termino'):
         for en, v in g[cat].items():
@@ -90,7 +90,7 @@ def _glosario():
             out.setdefault(en.upper(), es.upper())
     # segunda búsqueda (glosario_extra.json: Super Mario Wiki SpaE/Spa y títulos europeos)
     import os
-    f = '/home/user/supermariomon/traduccion/glosario_extra.json'
+    f = 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/traduccion/glosario_extra.json'
     if os.path.exists(f):
         for en, v in json.load(open(f, encoding='utf-8')).items():
             es = v.get('es') or ''
@@ -128,7 +128,7 @@ def cambiar(s):
 
 
 def main():
-    fs = sys.argv[1:] or sorted(glob.glob('/home/user/supermariomon/traduccion/haiku/lote_*_es.json'))
+    fs = sys.argv[1:] or sorted(glob.glob('C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/traduccion/haiku/lote_*_es.json'))
     tot = 0
     for f in fs:
         L = json.load(open(f, encoding='utf-8')); n = 0

@@ -8,7 +8,7 @@ esperados antes de tocarlos, para no romper nada si cambia la versión del hack.
 import struct, sys
 from keystone import Ks, KS_ARCH_ARM, KS_MODE_THUMB
 from capstone import Cs, CS_ARCH_ARM, CS_MODE_THUMB
-sys.path.insert(0, '/home/user/supermariomon/tools')
+sys.path.insert(0, 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/tools')
 from insertar import encode
 
 ZONA = 0x1F70000
@@ -45,6 +45,10 @@ def main():
     #    (El mismo texto se usa en otra pantalla por 0x191DA0: solo se cambia este puntero.)
     vacio = poner(b'\xff')
     struct.pack_into('<I', d, 0x212FA0, 0x08000000 + vacio)
+    # 1b. El hack usa como cadena vacía (puntero en 0x8C2E68) el byte bajo FF del puntero 0x08326EFF guardado en
+    #     0x8C2874; al reapuntar ese texto el byte cambia (barrido cadena_vacia). Se le da su propia cadena vacía.
+    assert struct.unpack_from('<I', d, 0x8C2E68)[0] == 0x088C2874
+    struct.pack_into('<I', d, 0x8C2E68, 0x08000000 + vacio)
 
     # 2. Teclado de mote (DrawMonTextEntryHeader, 0x10F044): el motor copia la especie y pega detrás el título
     #    («HORMIGOIDE: ¿qué mote?»). Ahora: «¿Mote de » + especie + «?».
@@ -102,7 +106,7 @@ def main():
                               (0x18C7E8, 0x0886246D, m_f), (0x18C838, 0x0886246D, m_f), (0x18C890, 0x0886246D, m_f),
                               (0x18C8E0, 0x0886246D, m_f), (0x18CC34, 0x0886246D, m_f), (0x18D190, 0x0886246D, m_f)]:
         # insertar.py ya los reapuntó a «Salvaje »/«Enemigo »: se comprueba en la inglesa
-        assert struct.unpack_from('<I', open('/home/user/supermariomon/build/supermariomon_en.gba', 'rb').read(lit + 4)[lit:], 0)[0] == viejo
+        assert struct.unpack_from('<I', open('C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/build/supermariomon_en.gba', 'rb').read(lit + 4)[lit:], 0)[0] == viejo
         struct.pack_into('<I', d, lit, 0x08000000 + nuevo_)
     arreglo = '''
         cmp r6, #0
@@ -271,6 +275,11 @@ def main():
     esperar(0x1404C58, 'f0b557464e464546')
     for entrada, f in ((0x1404B4C, metrico('m', 45)), (0x1404C58, metrico('kg', 48))):
         d[entrada:entrada + 8] = bytes.fromhex('004b1847') + struct.pack('<I', 0x08000000 + f + 1)
+
+    # 5. Cartel de habilidad (expansion, 0x982F4): el código pega «’s» a mano tras el nombre
+    #    («Pidgeotto’s Vista Lince»). Ahora solo cierra la cadena: movs r0,#0xFF / strb r0,[r1] / b 0x0809830C.
+    esperar(0x982F4, 'b42008700131cd2a04d0e72a02d0e72008700131')
+    d[0x982F4:0x982FA] = bytes.fromhex('ff20087008e0')
 
     open(ruta, 'wb').write(d)
     print('código: parches aplicados, zona %X-%X' % (ZONA, pos[0]))

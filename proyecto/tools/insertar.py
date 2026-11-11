@@ -8,7 +8,7 @@
 Cada sitio se comprueba antes de escribir (debe apuntar al texto inglés).
 """
 import json, re, struct, sys
-sys.path.insert(0, '/home/user/barrido-traducciones')
+sys.path.insert(0, 'C:/Users/SeCaVa/Desktop/Proyectos/github/barrido-traducciones')
 from gba import CHARS, CAMPO, FC, decode
 
 BYTE = {v: k for k, v in CHARS.items()}
@@ -86,6 +86,18 @@ def main():
         for o, t in json.load(open(a[a.index('--fijas') + 1], encoding='utf-8')).get('_sitio', {}).items():
             o = int(o, 16); b = encode(t); _, largo = decode(d, o)
             if len(b) > largo: errores.append('sitio %X %r: %d > %d' % (o, t, len(b), largo)); continue
+            d[o:o + len(b)] = b
+    if '--anclas' in a:
+        # traduccion/anclas.json (barrido 11-nov): "_vetar" = sitios que NO son punteros a texto (datos LZ77, sonido…)
+        # o literales que el código usa de base de tabla: vuelven al inglés. "_ancla" = {"0xTEXTO": ["es", max_bytes]}:
+        # esos textos de base de tabla se traducen en su sitio, sin pasar del hueco de la celda.
+        an = json.load(open(a[a.index('--anclas') + 1], encoding='utf-8'))
+        en = open(rom_en, 'rb').read()
+        for s in an.get('_vetar', []):
+            s = int(s, 16); d[s:s + 4] = en[s:s + 4]
+        for o, (t, mx) in an.get('_ancla', {}).items():
+            o = int(o, 16); b = encode(t)
+            if len(b) > mx: errores.append('ancla %X %r: %d > %d' % (o, t, len(b), mx)); continue
             d[o:o + len(b)] = b
     open(salida, 'wb').write(d)
     print('reubicados %d, en su sitio %d, espacio usado %X-%X (%d KB)' % (n_reub, n_sitio, libre, pos, (pos - libre) // 1024))

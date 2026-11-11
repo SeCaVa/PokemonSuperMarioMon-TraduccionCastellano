@@ -1,6 +1,6 @@
 """Aplica traduccion/ancho/ancho_NN.json (es_nuevo) a los lotes Haiku y los marca fija (líneas a mano)."""
 import glob, json, collections
-P = '/home/user/supermariomon/traduccion/'
+P = 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/traduccion/'
 cambios = collections.defaultdict(dict)
 for f in sorted(glob.glob(P + 'ancho/ancho_*.json')):
     for e in json.load(open(f, encoding='utf-8')):

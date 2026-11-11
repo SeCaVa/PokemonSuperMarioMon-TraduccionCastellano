@@ -1,7 +1,7 @@
 """Mueve al jugador tile a tile: python3 tools/ir.py R3 D1 L2 U4 … (R/L/U/D + número). Para si se bloquea."""
 import subprocess, sys, os, struct
-T = '/home/user/supermariomon/tools/'
-J = os.environ.get('JUEGO', '/home/user/supermariomon/juego/')
+T = 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/tools/'
+J = os.environ.get('JUEGO', 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/../../juego/')
 D = {'R': 'RIGHT', 'L': 'LEFT', 'U': 'UP', 'D': 'DOWN'}
 def pos():
     s = open(J + 'estado.ss', 'rb').read(); IW, EW = 0x19000, 0x21000
@@ -13,7 +13,7 @@ for paso in sys.argv[1:]:
         x0 = pos()
         ok = False
         for intento in range(3):
-            subprocess.run(['python3', T + 'jugar.py', 'mov', '24', '1 16 %s' % D[d]], capture_output=True)
+            subprocess.run([sys.executable, T + 'jugar.py', 'mov', '24', '1 16 %s' % D[d]], capture_output=True)
             p = pos()
             if p[:2] != x0[:2] or p[2:] != x0[2:]:
                 ok = True; break

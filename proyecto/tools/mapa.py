@@ -1,7 +1,7 @@
 """Mapa de colisiones del mapa actual (juego/estado.ss): '#' bloqueado, '.' libre, 'P' jugador, '~' otra altura.
 SuperMarioMon: gBackupMapLayout 0x03004C00 (ancho, alto, puntero; borde de 7), gSaveBlock1Ptr 0x03004BCC."""
 import struct, os, sys
-J = os.environ.get('JUEGO', '/home/user/supermariomon/juego/')
+J = os.environ.get('JUEGO', 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/../../juego/')
 s = open(J + 'estado.ss', 'rb').read(); IW, EW = 0x19000, 0x21000
 w, h, p = struct.unpack_from('<iiI', s, IW + 0x4C00)
 m = struct.unpack_from('<%dH' % (w * h), s, EW + p - 0x02000000)

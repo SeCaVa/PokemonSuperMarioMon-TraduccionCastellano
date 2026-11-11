@@ -3551,7 +3551,7 @@
   "id": "0x2349EC",
   "clase": "dialogo",
   "en": "PROF. BIRCH: Oh, {PLAYER}{KUN}!\\nImagine seeing you here!\\pAnd where might my {RIVAL} be?",
-  "es": "PROF. ABEDUL: ¡Oh, {PLAYER}{KUN}! ¡Qué sorpresa\\nverte aquí!\\pY ¿dónde andará mi {RIVAL}?",
+  "es": "PROF. ABEDUL: ¡Eh, {PLAYER}{KUN}!\\n¡Qué sorpresa verte por aquí!\\pA todo esto, ¿dónde estará mi {RIVAL}?",
   "fuente": "nuevo"
  },
  {
@@ -8177,7 +8177,7 @@
   "id": "0x2533B9",
   "clase": "dialogo",
   "en": "A BIKE moves in the direction that\\nthe + Control Pad is pressed.\\pIt will speed up once it gets rolling.\\pTo stop, release the + Control Pad.\\nThe BIKE will slow to a stop.\\pWant to read a different page?",
-  "es": "La BICI se mueve en la dirección en la que\\npulses el Control +.\\pSe acelera cuando ya va rodando.\\pPara frenar, suelta el Control +.\\nLa BICI irá frenando poco a poco.\\p¿Quieres leer otra página?",
+  "es": "La BICI se mueve en la dirección\\nque eliges en el + Panel de Control.\\pIrá cogiendo velocidad poco a poco.\\pPara parar, suelta el + Panel de\\nControl. La BICI perderá velocidad\\lgradualmente hasta detenerse.\\p¿Quieres leer otro capítulo?",
   "fuente": "nuevo"
  },
  {
@@ -17847,7 +17847,7 @@
   "id": "0x2886D8",
   "clase": "tabla",
   "en": "Aww, why?\\nI wanted to team up, {PLAYER}!",
-  "es": "Ay, ¿por qué?\\n¡Quería formar equipo, {PLAYER}!",
+  "es": "¿Y eso?…\\p¡Lástima! ¡Habríamos hecho\\nun buen equipo, {PLAYER}!",
   "fuente": "vanilla_sin_par",
   "sugerencia": "¿Y eso?…\\p¡Lástima! ¡Habríamos hecho\\nun buen equipo, {PLAYER}!"
  },
@@ -18099,7 +18099,7 @@
   "id": "0x2890AB",
   "clase": "tabla",
   "en": "Waaah! Don’t you feel any pity?\\nBut that makes you cooler…",
-  "es": "¡Buaa! ¿No sientes ni pena?\\nPero eso te hace más guay…",
+  "es": "¡Buaaa!…\\p¿No sientes remordimientos, verdad?\\nSi es que encima eso te hace más guay…",
   "fuente": "vanilla_sin_par",
   "sugerencia": "¡Buaaa!…\\p¿No sientes remordimientos, verdad?\\nSi es que encima eso te hace más guay…"
  },
@@ -18321,7 +18321,7 @@
   "id": "0x289AD1",
   "clase": "tabla",
   "en": "I am {STR_VAR_3}, and that’s no lie.\\nI am {STR_VAR_1}’s no. {STR_VAR_2} apprentice.",
-  "es": "Me llamo {STR_VAR_3}, y no es mentira.\\nSoy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}.",
+  "es": "Me llamo {STR_VAR_3},\\npero hay nombres peores.\\p{STR_VAR_1} me hizo su aprendiz n.º {STR_VAR_2}.",
   "fuente": "vanilla_sin_par",
   "sugerencia": "Me llamo {STR_VAR_3},\\npero hay nombres peores.\\p{STR_VAR_1} me hizo su aprendiz n.º {STR_VAR_2}."
  },
@@ -20945,7 +20945,7 @@
   "id": "0x29255B",
   "clase": "dialogo",
   "en": "Good.\\nNow, follow me.",
-  "es": "Bien.\\nVamos, pues.",
+  "es": "Bien.\\nAhora, sígueme.",
   "fuente": "oficial_ambiguo"
  },
  {
@@ -24578,7 +24578,7 @@
   "id": "0x2A3B3D",
   "clase": "dialogo",
   "en": "You’ve chosen the CYNDAQUIL DOLL.\\nIs that correct?",
-  "es": "Has elegido el MUÑECO CYNDAQUIL.\\n¿Es correcto?",
+  "es": "Deseas el MUÑECO CYNDAQUIL.\\n¿Verdad?",
   "fuente": "nuevo"
  },
  {
@@ -24718,7 +24718,7 @@
   "id": "0x2A3EEC",
   "clase": "dialogo",
   "en": "You’ve chosen the FOCUS BAND.\\nIs that correct?",
-  "es": "Deseas la CINTA AGUANTE. ¿Verdad?",
+  "es": "Deseas la CINTA FOCUS.\\n¿Verdad?",
   "fuente": "oficial"
  },
  {
@@ -26133,7 +26133,7 @@
   "id": "0x2AAA22",
   "clase": "dialogo",
   "en": "Which would you like to learn about?",
-  "es": "¿Sobre cuál?",
+  "es": "¿Te explico algo en especial?",
   "fuente": "oficial_ambiguo"
  },
  {
@@ -26259,7 +26259,7 @@
   "id": "0x2AB501",
   "clase": "dialogo",
   "en": "Which would you like to learn about?",
-  "es": "¿Sobre cuál?",
+  "es": "¿Te explico algo en especial?",
   "fuente": "oficial_ambiguo"
  },
  {
@@ -33681,7 +33681,7 @@
   "id": "0x2CDBC8",
   "clase": "dialogo",
   "en": "That TM is for the move Bulldoze! Use it\\nto crash through your enemies!\\pWelp, that’s it for me. If I got this\\nright, you can start heading to WORLD 3\\lor WORLD 4 now.\\pThe WARP ZONE in town can take you over\\nimmediately!\\pGood luck out there!",
-  "es": "¡Esa MT es para el movimiento Bulldoze!\\n¡Úsala para arrasar a tus enemigos!\\pBueno, eso es todo por mi parte. Si lo he\\nhecho bien, ya puedes ir al MUNDO 3 o\\lal MUNDO 4.\\pLa ZONA DE TELETRANSPORTE del pueblo\\nte puede llevar al instante.\\p¡Buena suerte ahí fuera!",
+  "es": "¡Esa MT es para el movimiento\\nTerratemblor! ¡Úsala para arrasar a\\ltus enemigos!\\pBueno, eso es todo por mi parte. Si lo he\\nhecho bien, ya puedes ir al MUNDO 3 o\\lal MUNDO 4.\\pLa ZONA DE TELETRANSPORTE del pueblo\\nte puede llevar al instante.\\p¡Buena suerte ahí fuera!",
   "fuente": "nuevo"
  },
  {
@@ -37321,7 +37321,7 @@
   "id": "0x2DD9F4",
   "clase": "suelto",
   "en": "Both",
-  "es": "AMBOS",
+  "es": "Ambos",
   "fuente": "nuevo"
  },
  {
@@ -37622,7 +37622,7 @@
   "id": "0x2DED12",
   "clase": "dialogo",
   "en": "GOOOOOOOOOOMBA!",
-  "es": "GOOOOOOOOOMBA!",
+  "es": "¡GOOOOOOOOOOMBA!",
   "fuente": "nuevo"
  },
  {
@@ -40114,7 +40114,7 @@
   "id": "0x2EB12A",
   "clase": "suelto",
   "en": "Start Factory challenge",
-  "es": "INICIAR DESAFÍO",
+  "es": "Iniciar desafío",
   "fuente": "nuevo"
  },
  {
@@ -46346,7 +46346,7 @@
   "id": "0x30399A",
   "clase": "dialogo",
   "en": "MC: As you’ve just seen, {STR_VAR_1}\\nis hot! Like, too hot to touch, yow!\\pAmong {STR_VAR_1}’s FANS\\nthere’s a special slogan!\\pMC: When I say {STR_VAR_1},\\nyou say…\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pMC: That’s right, when someone says,\\n“{STR_VAR_1}”…\\pCome back with, “{STR_VAR_2}\\n{STR_VAR_3}!”\\pThat has such a unique ring to it!\\nI can see why people become FANS\\lof {STR_VAR_1}!\\pOkay, you, in front of the TV, join us!\\nAll together now!\\pMC: When I say {STR_VAR_1},\\nyou say…\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!\\pMC: Thanks for joining us, all you\\nwild FANS of {STR_VAR_1}!\\lThat’s the show! See you again!\\pMC: When I say {STR_VAR_1},\\nyou say…\\pFANS: {STR_VAR_2}!\\pFANS: {STR_VAR_3}!",
-  "es": "PRESENTADOR: Como acabáis de ver,\\n¡{STR_VAR_1} está que arde!\\l¡Tan caliente que no se puede ni tocar!\\pEntre los FANS de {STR_VAR_1} hay\\nun grito muy especial.\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pPRESENTADOR: Así es, cuando alguien\\ndiga “{STR_VAR_1}”…\\pRespondedle:\\n“¡{STR_VAR_2} {STR_VAR_3}!”\\p¡Suena de una forma muy especial!\\n¡Ahora entiendo por qué la gente\\lse hace FAN de {STR_VAR_1}!\\p¡Y ahora vosotros, desde casa, uníos!\\n¡Todos a una!\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pPRESENTADOR: ¡Gracias por acompañarnos,\\ntodos los FANS de {STR_VAR_1}!\\lEso es todo. ¡Hasta la próxima!\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!",
+  "es": "PRESENTADOR: Ya lo veis, tenía razón:\\n¡{STR_VAR_1} está pegando muy fuerte!\\pEntre los FANS de {STR_VAR_1},\\nhay un grito muy especial.\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pPRESENTADOR: Eso es, si alguien dice,\\n“{STR_VAR_1}”…\\pResponded: “¡{STR_VAR_2}!\\n¡{STR_VAR_3}!”\\p¡Suena de una manera especial!\\n¡Ahora veo por qué la gente\\lse hace FAN de {STR_VAR_1}!\\p¡Y ahora todos, desde vuestras casas!\\n¡Gritemos juntos a la vez!\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pPRESENTADOR: Y ahora me despido\\ndándole las gracias a todos los\\lFANS de {STR_VAR_1} por venir.\\l¡Hasta otra!\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!",
   "fuente": "vanilla_sin_par",
   "sugerencia": "PRESENTADOR: Ya lo veis, tenía razón:\\n¡{STR_VAR_1} está pegando muy fuerte!\\pEntre los FANS de {STR_VAR_1},\\nhay un grito muy especial.\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pPRESENTADOR: Eso es, si alguien dice,\\n“{STR_VAR_1}”…\\pResponded: “¡{STR_VAR_2}!\\n¡{STR_VAR_3}!”\\p¡Suena de una manera especial!\\n¡Ahora veo por qué la gente\\lse hace FAN de {STR_VAR_1}!\\p¡Y ahora todos, desde vuestras casas!\\n¡Gritemos juntos a la vez!\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!\\pPRESENTADOR: Y ahora me despido\\ndándole las gracias a todos los\\lFANS de {STR_VAR_1} por venir.\\l¡Hasta otra!\\pPRESENTADOR: Si yo digo {STR_VAR_1},\\nvosotros decís…\\pFANS: ¡{STR_VAR_2}!\\pFANS: ¡{STR_VAR_3}!"
  },
@@ -49786,7 +49786,7 @@
   "id": "0x311ECE",
   "clase": "dialogo",
   "en": "Groan…",
-  "es": "Glu, glu, glu…",
+  "es": "Aaaaargh…",
   "fuente": "oficial_ambiguo"
  },
  {
@@ -50858,7 +50858,7 @@
   "id": "0x314101",
   "clase": "dialogo",
   "en": "Groan…",
-  "es": "Glu, glu, glu…",
+  "es": "Aaaaargh…",
   "fuente": "oficial_ambiguo"
  },
  {
@@ -51943,7 +51943,7 @@
   "id": "0x316446",
   "clase": "dialogo",
   "en": "Groan…",
-  "es": "Glu, glu, glu…",
+  "es": "Aaaaargh…",
   "fuente": "oficial_ambiguo"
  },
  {
@@ -64252,7 +64252,7 @@
   "id": "0x3425F6",
   "clase": "dialogo",
   "en": "Good.\\nNow, follow me.",
-  "es": "Bien.\\nVamos, pues.",
+  "es": "Bien.\\nAhora, sígueme.",
   "fuente": "oficial_ambiguo"
  },
  {
@@ -73300,7 +73300,7 @@
   "id": "0x369A07",
   "clase": "suelto",
   "en": "Boss!!!",
-  "es": "¡JEFE!",
+  "es": "¡Jefe!",
   "fuente": "nuevo"
  },
  {
@@ -79089,14 +79089,14 @@
   "id": "0x385B4F",
   "clase": "suelto",
   "en": "Single",
-  "es": "SENCILLO",
+  "es": "Sencillo",
   "fuente": "nuevo"
  },
  {
   "id": "0x385B56",
   "clase": "suelto",
   "en": "Double",
-  "es": "DOBLES",
+  "es": "Dobles",
   "fuente": "nuevo"
  },
  {
@@ -80895,7 +80895,7 @@
   "id": "0x422D6B",
   "clase": "dialogo",
   "en": "     Unown",
-  "es": "     UNOWN",
+  "es": "     Unown",
   "fuente": "nuevo"
  },
  {
@@ -81007,182 +81007,182 @@
   "id": "0x42AA9E",
   "clase": "tabla",
   "en": "Supersonic Skystrike",
-  "es": "Supersonic Skystrike",
+  "es": "Picado Supersónico",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AAB3",
   "clase": "tabla",
   "en": "Acid Downpour",
-  "es": "Acid Downpour",
+  "es": "Diluvio Corrosivo",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AAC1",
   "clase": "tabla",
   "en": "Tectonic Rage",
-  "es": "Tectonic Rage",
+  "es": "Barrena Telúrica",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AACF",
   "clase": "tabla",
   "en": "Continental Crush",
-  "es": "APLASTAMIENTO GIGALÍTICO",
+  "es": "Aplastamiento Gigalítico",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AAE1",
   "clase": "tabla",
   "en": "Savage Spin Out",
-  "es": "Savage Spin Out",
+  "es": "Guadaña Sedosa",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AAF1",
   "clase": "tabla",
   "en": "Never Ending Nightmare",
-  "es": "Never Ending Nightmare",
+  "es": "Presa Espectral",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AB08",
   "clase": "tabla",
   "en": "Corkscrew Crash",
-  "es": "Corkscrew Crash",
+  "es": "Hélice Trepanadora",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AB18",
   "clase": "tabla",
   "en": "Inferno Overdrive",
-  "es": "Inferno Overdrive",
+  "es": "Hecatombe Pírica",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AB2A",
   "clase": "tabla",
   "en": "Hydro Vortex",
-  "es": "Hydro Vortex",
+  "es": "Hidrovórtice Abisal",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AB37",
   "clase": "tabla",
   "en": "Bloom Doom",
-  "es": "MEGATÓN FLORAL",
+  "es": "Megatón Floral",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AB42",
   "clase": "tabla",
   "en": "Gigavolt Havoc",
-  "es": "GIGAVOLTIO DESTRUCTOR",
+  "es": "Gigavoltio Destructor",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AB51",
   "clase": "tabla",
   "en": "Shattered Psyche",
-  "es": "DISRUPTOR PSÍQUICO",
+  "es": "Disruptor Psíquico",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AB62",
   "clase": "tabla",
   "en": "Subzero Slammer",
-  "es": "CRIOALIENTO DESPIADADO",
+  "es": "Crioaliento Despiadado",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AB72",
   "clase": "tabla",
   "en": "Devastating Drake",
-  "es": "DRACOALIENTO DEVASTADOR",
+  "es": "Dracoaliento Devastador",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AB84",
   "clase": "tabla",
   "en": "Black Hole Eclipse",
-  "es": "AGUJERO NEGRO ANIQUILADOR",
+  "es": "Agujero Negro Aniquilador",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AB97",
   "clase": "tabla",
   "en": "Twinkle Tackle",
-  "es": "Twinkle Tackle",
+  "es": "Arrumaco Sideral",
   "fuente": "nuevo"
  },
  {
   "id": "0x42ABA6",
   "clase": "tabla",
   "en": "Catastropika",
-  "es": "Catastropika",
+  "es": "Pikavoltio Letal",
   "fuente": "nuevo"
  },
  {
   "id": "0x42ABB3",
   "clase": "tabla",
   "en": "10000000 Volt Thunderbolt",
-  "es": "GIGARRAYO FULMINANTE",
+  "es": "Gigarrayo Fulminante",
   "fuente": "nuevo"
  },
  {
   "id": "0x42ABCD",
   "clase": "tabla",
   "en": "Stoked Sparksurfer",
-  "es": "SURFEO GALVÁNICO",
+  "es": "Surfeo Galvánico",
   "fuente": "nuevo"
  },
  {
   "id": "0x42ABE0",
   "clase": "tabla",
   "en": "Extreme Evoboost",
-  "es": "NOVENA POTENCIA",
+  "es": "Novena Potencia",
   "fuente": "nuevo"
  },
  {
   "id": "0x42ABF1",
   "clase": "tabla",
   "en": "Pulverizing Pancake",
-  "es": "Pulverizing Pancake",
+  "es": "Arrojo Intempestivo",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AC05",
   "clase": "tabla",
   "en": "Genesis Supernova",
-  "es": "Genesis Supernova",
+  "es": "Supernova Original",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AC17",
   "clase": "tabla",
   "en": "Sinister Arrow Raid",
-  "es": "ALUVIÓN DE FLECHAS SOMBRÍAS",
+  "es": "Aluvión de Flechas Sombrías",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AC2B",
   "clase": "tabla",
   "en": "Malicious Moonsault",
-  "es": "Malicious Moonsault",
+  "es": "Hiperplancha Oscura",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AC3F",
   "clase": "tabla",
   "en": "Oceanic Operetta",
-  "es": "SINFONÍA DE LA DIVA MARINA",
+  "es": "Sinfonía de la Diva Marina",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AC50",
   "clase": "tabla",
   "en": "Splintered Stormshards",
-  "es": "TEMPESTAD ROCOSA",
+  "es": "Tempestad Rocosa",
   "fuente": "nuevo"
  },
  {
@@ -81196,84 +81196,84 @@
   "id": "0x42AC7D",
   "clase": "tabla",
   "en": "Clangorous Soulblaze",
-  "es": "Clangorous Soulblaze",
+  "es": "Estruendo Implacable",
   "fuente": "nuevo"
  },
  {
   "id": "0x42AC92",
   "clase": "tabla",
   "en": "Guardian Of Alola",
-  "es": "CÓLERA DEL GUARDIÁN",
+  "es": "Cólera del Guardián",
   "fuente": "nuevo"
  },
  {
   "id": "0x42ACA4",
   "clase": "tabla",
   "en": "Searing Sunraze Smash",
-  "es": "Searing Sunraze Smash",
+  "es": "Embestida Solar",
   "fuente": "nuevo"
  },
  {
   "id": "0x42ACBA",
   "clase": "tabla",
   "en": "Menacing Moonraze Maelstrom",
-  "es": "Menacing Moonraze Maelstrom",
+  "es": "Deflagración Lunar",
   "fuente": "nuevo"
  },
  {
   "id": "0x42ACD6",
   "clase": "tabla",
   "en": "Light That Burns The Sky",
-  "es": "FOTODESTRUCCIÓN APOCALÍPTICA",
+  "es": "Fotodestrucción Apocalíptica",
   "fuente": "nuevo"
  },
  {
   "id": "0x42ACEF",
   "clase": "tabla",
   "en": "Soul Stealing 7 Star Strike",
-  "es": "Soul Stealing 7 Star Strike",
+  "es": "Constelación Robaalmas",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B264",
   "clase": "tabla",
   "en": "Normal",
-  "es": "NORMAL",
+  "es": "Normal",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B26B",
   "clase": "tabla",
   "en": "Fight",
-  "es": "LUCHA",
+  "es": "Lucha",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B272",
   "clase": "tabla",
   "en": "Flying",
-  "es": "VOLADOR",
+  "es": "Volador",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B279",
   "clase": "tabla",
   "en": "Poison",
-  "es": "VENENO",
+  "es": "Veneno",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B280",
   "clase": "tabla",
   "en": "Ground",
-  "es": "TIERRA",
+  "es": "Tierra",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B287",
   "clase": "tabla",
   "en": "Rock",
-  "es": "ROCA",
+  "es": "Roca",
   "fuente": "nuevo"
  },
  {
@@ -81287,49 +81287,49 @@
   "id": "0x42B295",
   "clase": "tabla",
   "en": "Ghost",
-  "es": "FANTASMA",
+  "es": "Fantasma",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B29C",
   "clase": "tabla",
   "en": "Steel",
-  "es": "ACERO",
+  "es": "Acero",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2AA",
   "clase": "tabla",
   "en": "Fire",
-  "es": "FUEGO",
+  "es": "Fuego",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2B1",
   "clase": "tabla",
   "en": "Water",
-  "es": "AGUA",
+  "es": "Agua",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2B8",
   "clase": "tabla",
   "en": "Grass",
-  "es": "PLANTA",
+  "es": "Planta",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2BF",
   "clase": "tabla",
   "en": "Electr",
-  "es": "ELÉCTR",
+  "es": "Eléctr",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2C6",
   "clase": "tabla",
   "en": "Psychc",
-  "es": "PSÍQUI",
+  "es": "Psíqui",
   "fuente": "nuevo"
  },
  {
@@ -81343,21 +81343,21 @@
   "id": "0x42B2D4",
   "clase": "tabla",
   "en": "Dragon",
-  "es": "DRAGÓN",
+  "es": "Dragón",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2DB",
   "clase": "tabla",
   "en": "Dark",
-  "es": "SINIESTRO",
+  "es": "Siniestro",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2E2",
   "clase": "tabla",
   "en": "Fairy",
-  "es": "HADA",
+  "es": "Hada",
   "fuente": "nuevo"
  },
  {
@@ -85680,7 +85680,7 @@
   "id": "0x7D8A72",
   "clase": "tabla",
   "en": "A turtle riding a cloud. It throws\\nSpiny Eggs to attack, which eventually\\nhatch and turn into Spinies; in large\\nnumbers, they quickly overwhelm foes.",
-  "es": "Tortuga que cabalga sobre una nube. Lanza\\nSpiny Eggs para atacar; al eclosionar se\\nconvierten en Pinchones. En gran número,\\nabruman rápido a sus enemigos.",
+  "es": "Tortuga que cabalga sobre una nube. Lanza\\nhuevos de Pinchón para atacar; al eclosionar se\\nconvierten en Pinchones. En gran número,\\nabruman rápido a sus enemigos.",
   "fuente": "nuevo"
  },
  {
@@ -106394,49 +106394,49 @@
   "id": "0x8624A7",
   "clase": "tabla",
   "en": "Attack",
-  "es": "ATAQUE",
+  "es": "Ataque",
   "fuente": "nuevo"
  },
  {
   "id": "0x8624AE",
   "clase": "tabla",
   "en": "Defense",
-  "es": "DEFENSA",
+  "es": "Defensa",
   "fuente": "nuevo"
  },
  {
   "id": "0x8624B6",
   "clase": "tabla",
   "en": "Speed",
-  "es": "VELOCIDAD",
+  "es": "Velocidad",
   "fuente": "nuevo"
  },
  {
   "id": "0x8624BC",
   "clase": "tabla",
   "en": "Sp. Atk",
-  "es": "ATQ. ESP.",
+  "es": "At. Esp.",
   "fuente": "nuevo"
  },
  {
   "id": "0x8624C4",
   "clase": "tabla",
   "en": "Sp. Def",
-  "es": "DEF. ESP.",
+  "es": "Def. Esp.",
   "fuente": "nuevo"
  },
  {
   "id": "0x8624CC",
   "clase": "tabla",
   "en": "accuracy",
-  "es": "PRECISIÓN",
+  "es": "Precisión",
   "fuente": "oficial"
  },
  {
   "id": "0x8624D5",
   "clase": "tabla",
   "en": "evasiveness",
-  "es": "EVASIÓN",
+  "es": "Evasión",
   "fuente": "oficial"
  },
  {
@@ -109564,7 +109564,7 @@
   "id": "0x867193",
   "clase": "suelto",
   "en": "a NORMAL move",
-  "es": "un mov. NORMAL",
+  "es": "",
   "fuente": "oficial"
  },
  {
@@ -111935,7 +111935,7 @@
   "id": "0x885366",
   "clase": "suelto",
   "en": "IDNo.",
-  "es": "ID Nº",
+  "es": "N.º ID",
   "fuente": "vanilla_sin_par",
   "sugerencia": "NOMBRE"
  },
@@ -118277,7 +118277,7 @@
   "id": "0x889992",
   "clase": "suelto",
   "en": "IDNo.",
-  "es": "ID Nº",
+  "es": "N.º ID",
   "fuente": "vanilla_sin_par",
   "sugerencia": "NOMBRE"
  },
@@ -120590,7 +120590,7 @@
   "id": "0x88B5BC",
   "clase": "suelto",
   "en": "{STR_VAR_1}’s nickname?",
-  "es": "{STR_VAR_1}: ¿qué mote?",
+  "es": "¿Mote de {STR_VAR_1}?",
   "fuente": "manual"
  },
  {
@@ -122613,7 +122613,7 @@
   "id": "0x88CF42",
   "clase": "suelto",
   "en": "WarioWare Inc.",
-  "es": "WARIOWARE, INC.",
+  "es": "WarioWare Inc.",
   "fuente": "nuevo"
  },
  {
@@ -134589,7 +134589,7 @@
   "id": "0x140EF4A",
   "clase": "tabla",
   "en": "Captain Toad",
-  "es": "CAPITÁN TOAD",
+  "es": "Capitán Toad",
   "fuente": "depuracion"
  },
  {
@@ -135226,7 +135226,7 @@
   "id": "0x140F5C7",
   "clase": "suelto",
   "en": "AbilityNum: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
-  "es": "Nº hab.: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
+  "es": "N.º hab.: {STR_VAR_3}{CLEAR_TO 5A}\\n{STR_VAR_1}{CLEAR_TO 5A}\\n{CLEAR_TO 5A}\\n{STR_VAR_2}{CLEAR_TO 5A}",
   "fuente": "depuracion"
  },
  {
@@ -135415,7 +135415,7 @@
   "id": "0x140FE94",
   "clase": "suelto",
   "en": "NONE",
-  "es": "NINGUNO",
+  "es": "",
   "fuente": "manual_menu"
  },
  {
@@ -140140,7 +140140,7 @@
   "id": "0x430AC4",
   "clase": "suelto",
   "en": "Hold Effect",
-  "es": "EFECTO",
+  "es": "Efecto",
   "fuente": "nuevo2"
  },
  {
@@ -140385,7 +140385,7 @@
   "id": "0xE9865C",
   "clase": "suelto",
   "en": "Begun",
-  "es": "EN CURSO",
+  "es": "En curso",
   "fuente": "nuevo2"
  },
  {
@@ -141508,5 +141508,4203 @@
    "0x27C055"
   ],
   "clase": "dialogo"
+ },
+ {
+  "id": "0x230141",
+  "en": "WALLY: {PLAYER}…\\nPOKéMON hide in tall grass like this,\\ldon’t they?\\pPlease watch me and see if I can\\ncatch one properly.\\p…Whoa!",
+  "es": "BLASCO: {PLAYER}…\\nLos POKéMON se ocultan en la hierba\\lalta como ésta, ¿verdad?\\pPor favor, obsérvame a ver si lo\\nhago bien…\\p¡Guau!",
+  "sitios": [
+   "0x2202F4"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2215F6",
+  "en": "I’m the ENERGY GURU! I’ll go for it and\\nsell you what you need!",
+  "es": "¡Soy CURRO!\\n¡Se me va la olla y te vendo todo\\llo que necesitas barato, barato!",
+  "sitios": [
+   "0x220D6C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2251EB",
+  "en": "The DEVON CORPORATION…\\nWe all just shorten it to DEVON.\\pThat company makes all sorts of\\nconvenient products.",
+  "es": "Todos llaman a DEVON S.A.\\nDEVON a secas, para no gastar saliva.\\pEs una empresa que fabrica todo tipo\\nde productos de lo más práctico.",
+  "sitios": [
+   "0x224818"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x22D8F1",
+  "en": "DEWFORD is a tiny island community.\\nIf something gets trendy here,\\leveryone picks up on it right away.",
+  "es": "PUEBLO AZULIZA es una islita de nada,\\npero si se crea una moda aquí,\\lenseguida nos copian todos.",
+  "sitios": [
+   "0x22D4FC"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x22E709",
+  "en": "MAY: {PLAYER}{KUN}! Long time no see!\\pOh? While I visited the hot springs,\\nyou got the LAVARIDGE GYM BADGE.\\pYou must have collected\\ngood POKéMON…\\lNo, I believe you raised some.\\pI guess it would be okay for you to\\nhave this.",
+  "es": "AURA: ¡{PLAYER}{KUN}, cuánto tiempo!\\p¡Anda! Mientras yo estaba en los baños\\ntermales, tú has ganado la MEDALLA\\ldel GIMNASIO de LAVACALDA.\\pDebes de haber atrapado buenos\\nPOKéMON… ¿O no? ¿Es más\\lbien que los has entrenado tú?\\pCreo que te mereces esto…",
+  "sitios": [
+   "0x22E500"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x23E4D7",
+  "en": "Hunh? PROF. BIRCH?\\pThe PROF’s away on fieldwork.\\nErgo, he isn’t here.\\pOh, let me explain what fieldwork is.\\pIt is to study things in the natural\\nenvironment, like fields and mountains,\\linstead of a laboratory.\\pThe PROF isn’t one for doing desk work.\\nHe’s the type of person who would\\lrather go outside and experience\\lthings than read about them here.",
+  "es": "¿Cómo? ¿El PROF. ABEDUL?\\pEl PROFESOR ha ido a hacer un trabajo\\nde campo. Vamos, que no está.\\pDéjame que te explique qué es\\nun trabajo de campo.\\pSe trata de estudiar las cosas\\nen su entorno natural: en el campo o\\lla montaña, en vez de en el laboratorio.\\pEl PROFESOR no es de los que se quedan\\npegados a la mesa. Él prefiere salir\\ly experimentar cosas. No le basta\\lcon leer sobre ellas en los libros.",
+  "sitios": [
+   "0x23DEE0"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x23FFA8",
+  "en": "When POKéMON battle, they eventually\\nlevel up and become stronger.",
+  "es": "Cuando los POKéMON luchan,\\nsuben de nivel y se hacen más fuertes.",
+  "sitios": [
+   "0x23FF98"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24042F",
+  "en": "There’s a lot to be said for living on\\na small island like this in harmony with\\lPOKéMON and the family.",
+  "es": "La vida en una islita como ésta, en paz\\ny armonía con los POKéMON y tu familia,\\lda para hablar largo y tendido.",
+  "sitios": [
+   "0x24040C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x240A12",
+  "en": "Hey, how’s it going, CHAMPION-\\nbound {PLAYER}?\\pDEWFORD’s GYM LEADER BRAWLY commands\\nFIGHTING-type POKéMON.\\pGoing against him with NORMAL-type\\nPOKéMON is asking for trouble.\\pFIGHTING POKéMON will lay a serious\\nsmack down on NORMAL POKéMON,\\lso be careful!\\pWhat’s worse, the GYM is as dark as\\nthe ocean floor.\\pBut it will get brighter after defeating\\nthe TRAINERS in your way.\\pHey, okay, go for it!",
+  "es": "Eh, ¿cómo lo llevas, {PLAYER}?\\n¿Camino del CAMPEONATO?\\pMARCIAL, el LÍDER del GIMNASIO\\nde AZULIZA, usa POKéMON de tipo\\lLUCHA.\\p¡Si lo desafías con POKéMON de tipo\\nNORMAL, acabarás mal!\\pLos POKéMON de tipo LUCHA pueden\\nacabar con los POKéMON de tipo NORMAL\\len un santiamén, así que ten cuidado…\\pY lo que es aún peor: el GIMNASIO\\nestá oscuro como boca de lobo.\\pPero se irá iluminando a medida\\nque derrotes a los ENTRENADORES\\lque te encuentres en tu camino.\\pBueno, ¡ve a por él!",
+  "sitios": [
+   "0x2409CC"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24394A",
+  "en": "My wife’s warming an EGG in the hot\\nsprings. This is what she told me.\\pShe left two POKéMON with the DAY CARE.\\nAnd they discovered that EGG!",
+  "es": "Mi mujer está calentando un HUEVO\\nen los baños termales. Eso me ha dicho.\\pResulta que dejó a dos POKéMON en la\\nGUARDERÍA… ¡y apareció ese HUEVO!",
+  "sitios": [
+   "0x243930"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x243A2C",
+  "en": "Use X SPEED to add to a POKéMON’s\\nSPEED in battle.\\pThat will help it get in the first\\nstrike--a decided advantage!",
+  "es": "Usa VELOCIDAD X para aumentar la\\nVELOCIDAD de tus POKéMON en combate.\\pAsí podrán asestar el primer golpe.\\n¡Es una gran ventaja!",
+  "sitios": [
+   "0x243A1C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x244320",
+  "en": "Fufufufufu.\\pI’m going to make everyone think\\nI’m just a kid and let them play down.\\pThen, I’ll shock them and grab\\nthe title!",
+  "es": "Je, je, je, je.\\pLe haré pensar a todo el mundo que sólo\\nsoy un niño para que se confíen.\\p¡Se van a llevar una sorpresa,\\ny yo me voy a llevar el título!",
+  "sitios": [
+   "0x244234"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24500A",
+  "en": "PROF. COZMO: Oh…\\nI never should have let myself be\\lconned into telling TEAM MAGMA where\\lyou can find METEORITES…\\pThat METEORITE from METEOR FALLS…\\nIt’s never going to be mine now…",
+  "es": "PROF. COZMO: Oh…\\nNo debería haberme dejado\\lamedrentar por el EQUIPO MAGMA y\\lrevelar dónde hay METEORITOS…\\pEse METEORITO de la CASCADA METEORO…\\nYa nunca lo recuperaré…",
+  "sitios": [
+   "0x244F4C",
+   "0x244FA9"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x245BF0",
+  "en": "If it doesn’t like a certain move,\\na POKéMON will be reluctant to use it.\\pIt doesn’t matter how strong it is,\\neither.\\pFor example, a POKéMON with a GENTLE\\nnature probably won’t enjoy hurting\\lits opponents.\\pIf it can’t seem to live up to its\\npotential, it’s probably failing at\\lusing a disliked move against its will.",
+  "es": "Si a un POKéMON no le gusta\\nun determinado movimiento,\\lse mostrará reticente a usarlo.\\pY no importa lo fuerte que sea.\\pPor ejemplo, a un POKéMON de naturaleza\\nAMABLE probablemente no le gustará\\lhacerle daño a sus rivales.\\pSi tu POKéMON no combate al nivel\\nque esperabas de él, probablemente sea\\lpor usar movimientos que no le gustan.",
+  "sitios": [
+   "0x245AE4"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2465F1",
+  "en": "For any POKéMON match, X SPECIAL\\nis crucial.\\pIt jacks up the power of some moves\\neven though it’s only for one battle.",
+  "es": "En cualquier combate POKéMON,\\nun ESPECIAL X es crucial.\\pPotencia la fuerza de algunos\\nmovimientos, pero sólo durante\\lun combate.",
+  "sitios": [
+   "0x2465D8"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2469AF",
+  "en": "WALLY: I lost to you, {PLAYER}, but I’m\\nnot feeling down anymore.\\pBecause I have a new purpose in life.\\nTogether with my RALTS, I’m going\\lto challenge POKéMON GYMS and become\\la great TRAINER.\\pPlease watch me, {PLAYER}.\\nI’m going to be stronger than you.\\pWhen I do, I’m going to challenge you\\nto another battle.",
+  "es": "BLASCO: Me has vencido, {PLAYER}, pero\\nahora eso me importa un comino…\\pPorque tengo un nuevo objetivo\\nen la vida. Junto a mi RALTS,\\lvoy a desafiar a los GIMNASIOS POKéMON\\ly convertirme en un gran ENTRENADOR.\\pNo me pierdas de vista, {PLAYER}.\\nVoy a ser más fuerte que tú.\\pY, cuando lo sea, te voy a desafiar\\na otro combate…",
+  "sitios": [
+   "0x2468E8"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24B7C8",
+  "en": "Traveling is wonderful!\\pWhen I was young, I roamed the seas\\nand the mountains!",
+  "es": "¡Viajar es maravilloso!\\pDe joven recorrí los mares y\\nlas montañas.",
+  "sitios": [
+   "0x24B7B8"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x24BA92",
+  "en": "That PC-based POKéMON Storage\\nSystem…\\pWhoever made it must be some kind\\nof a scientific wizard!",
+  "es": "Ese sistema de almacenamiento\\nde POKéMON en PC es tremendo…\\p¡Quienquiera que lo haya hecho\\ndebe de ser un científico de categoría!",
+  "sitios": [
+   "0x24BA28"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24BE0D",
+  "en": "Even if a POKéMON is weak now,\\nit will grow stronger.\\pThe most important thing is love!\\nLove for your POKéMON!",
+  "es": "Aunque un POKéMON sea débil,\\npronto se hará más fuerte.\\pLo más importante es quererlo.\\n¡Quiere a tu POKéMON!",
+  "sitios": [
+   "0x24BDF4"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24C66C",
+  "en": "Designing a large ship is more like\\nmaking a big building than putting\\ltogether a transportation vehicle.",
+  "es": "Diseñar un gran barco se parece\\nmás a construir un edificio que\\la crear un medio de transporte.",
+  "sitios": [
+   "0x24C65C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24E24F",
+  "en": "Er-hem! I am the CHAIRMAN of the\\nPOKéMON FAN CLUB!\\pBeing the CHAIRMAN, I am naturally\\nthe most important!\\pNo one can best me when it comes\\nto raising POKéMON. No one!\\pWell, let me tell you about\\nPOKéMON CONTESTS.\\pThey’re events where one can show off\\nPOKéMON for the world to see!\\pHowever, they’re held in far-off towns,\\nso I cannot participate often enough.\\pThat is why we gather here to show\\noff our POKéMON, and have others\\lshow us theirs.",
+  "es": "Ejem, ejem… ¡Soy el PRESIDENTE\\ndel CLUB de FANS de POKéMON!\\pNaturalmente, el PRESIDENTE\\nes la persona más importante…\\pNadie me iguala entrenando POKéMON.\\n¡Nadie!\\pBueno, te voy a explicar qué son\\nlos CONCURSOS POKéMON.\\p¡Son competiciones donde puedes\\nmostrar tus POKéMON al mundo mundial!\\pPero siempre tienen lugar en el quinto\\npino, así que no puedo participar mucho.\\pPor eso nos reunimos aquí, para\\nque todo el mundo pueda fardar\\lde POKéMON, aunque sea un poco.",
+  "sitios": [
+   "0x24E190",
+   "0x24E179"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24FDA9",
+  "en": "Yes? If you’re looking for STERN,\\nthat would be me.\\pAh! Those must be the parts I ordered\\nfrom MR. STONE of DEVON.\\pThank you! That’s great!\\nWe can prepare for our expedition now.",
+  "es": "Si estás buscando a un tal BABOR,\\nése soy yo.\\p¡Anda! Ésas deben de ser las piezas\\nque pedí al SR. PEÑAS de DEVON.\\p¡Gracias! ¡Qué bien me vienen!\\nYa puedo preparar la expedición.",
+  "sitios": [
+   "0x24FB20"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x251CA4",
+  "en": "The MARKET does have some interesting\\nmerchandise.\\pBut there are some items you can only\\nget at a POKéMON MART.",
+  "es": "El MERCADO ofrece muchos artículos\\nmuy interesantes.\\pPero hay muchos otros que sólo se\\nvenden en las TIENDAS POKéMON.",
+  "sitios": [
+   "0x251C94"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x252D54",
+  "en": "Well, well, what have we here?\\nA most energetic customer!\\pMe? You may call me RYDEL.\\nI’m the owner of this cycle shop.",
+  "es": "Bueno, bueno, bueno, ¿a quién tenemos\\naquí? ¡Una personita con muchos bríos!\\p¿Mi nombre? Me llaman ANACLETO y soy\\nel propietario de esta tienda de bicis.",
+  "sitios": [
+   "0x252B04"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x254C20",
+  "en": "If I had a BIKE, it’d be easy to cycle to\\nSLATEPORT for some shopping.\\pI’d be able to buy HARBOR MAIL at the\\nPOKéMON MART in SLATEPORT…",
+  "es": "Si tuviera una BICI, sería facilísimo\\nir de compras por CIUDAD PORTUAL.\\pPodría comprar una CARTA PUERTO en\\nla TIENDA POKéMON de CIUDAD PORTUAL.",
+  "sitios": [
+   "0x254B9C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x257008",
+  "en": "Yo, how’s it going?\\pListen, my friend!\\nWould you like to become the CHAMPION?\\pI’m no TRAINER, not me, but I can\\nsure give you winning advice.\\pThat’s settled, then! We’ll aim for the\\nPOKéMON CHAMPIONSHIP together!\\pIt’s your job as a TRAINER to collect\\nGYM BADGES, am I right?\\pBut GYM LEADERS aren’t pushovers!\\pAnd that’s where I come in!\\nI’m here to provide expert advice!\\pROXANNE, the GYM LEADER, is a user\\nof ROCK-type POKéMON.\\pThe ROCK type is very durable, but\\nit can’t stand WATER-type and\\lGRASS-type moves.\\pCome see me afterwards, if you beat\\nthe GYM LEADER.\\pWell, go for it!",
+  "es": "Eh, ¿qué tal vamos?\\p¡Escucha algo que te va a interesar!\\n¿Vas camino del CAMPEONATO?\\pYo no soy ENTRENADOR, pero te puedo\\ndar un par de buenos consejos.\\p¡Así me gusta! ¡Te voy a decir cómo\\nganar el CAMPEONATO POKéMON!\\pUn ENTRENADOR tiene que reunir\\nMEDALLAS de GIMNASIO, ¿no?\\p¡Pero ganar a los LÍDERES no es\\npan comido!\\p¡Y ahí entro yo!\\nPuedo asesorarte como nadie.\\pPETRA, la LÍDER del GIMNASIO,\\nusa POKéMON de tipo ROCA.\\pEl tipo ROCA es muy resistente, pero no\\ntiene ninguna oportunidad si se usan\\lmovimientos de tipo AGUA o PLANTA.\\pSi derrotas a la LÍDER, ven a verme.\\pVenga, ¡valor y al toro!",
+  "sitios": [
+   "0x256FA0"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25904C",
+  "en": "Every POKéMON has a special ability\\nthat it can use.",
+  "es": "Cada POKéMON tiene una habilidad\\nespecial propia.",
+  "sitios": [
+   "0x25903C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x259954",
+  "en": "Huh? My POKéMON is cute?\\nSure, I knew that.\\pBut if you really want, I’m willing\\nto trade it to you.\\pI’ll trade you my {STR_VAR_2} for\\na {STR_VAR_1} if you want.",
+  "es": "¿Qué? ¿Que mi POKéMON es una monada?\\nEso ya lo sabía yo.\\pPues, si te hace mucha ilusión, podría\\nincluso dártelo a cambio de algo.\\pSi quieres, te cambio mi {STR_VAR_2}\\npor un {STR_VAR_1}.",
+  "sitios": [
+   "0x2598CC"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25A2E7",
+  "en": "Wrooooaaar! I need it!\\nI have to get me a {STR_VAR_1}!\\lI’ll do anything for it!\\p…Uh… Did you hear that?\\nMy shout from the bottom of my heart?\\pHaving heard that, you will trade\\nyour {STR_VAR_1} for my {STR_VAR_2},\\lwon’t you?",
+  "es": "¡Grrrrrr! ¡Quiero uno!\\n¡Necesito un {STR_VAR_1}!\\l¡Daría lo que fuera!\\pEh… ¿Has oído el grito desgarrado\\nque sale del fondo de mi corazón?\\pPues si lo has oído, no dudarás\\nen cambiarme tu {STR_VAR_1}\\lpor mi {STR_VAR_2}, ¿verdad?",
+  "sitios": [
+   "0x25A248"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25B7EE",
+  "en": "People… POKéMON…\\pTheir hidden powers are aroused by\\nliving in natural environments…",
+  "es": "Los poderes ocultos de la gente y de\\nlos POKéMON salen a la luz cuando\\lviven en contacto con la naturaleza.",
+  "sitios": [
+   "0x25B7D0"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25BE83",
+  "en": "The tree houses of FORTREE are great!\\pI think it’s the number one town for\\nliving together with POKéMON.",
+  "es": "Las casas de ARBORADA son geniales.\\pÉste es el mejor pueblo para vivir con\\nlos POKéMON…, ¡encima de un árbol!",
+  "sitios": [
+   "0x25BE60"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25BFE4",
+  "en": "Merchandise you buy here is sent to\\nyour own PC.\\pThat’s fantastic! I wish they could\\nalso deliver me home like that.",
+  "es": "Lo que compras aquí se envía\\na tu PC.\\p¡Es superpráctico! Ojalá me pudieran\\nenviar a mí también a mi casita…",
+  "sitios": [
+   "0x25BF7C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25D957",
+  "en": "This is our special exhibit hall.",
+  "es": "Esta es nuestra sala de\\nexposiciones especiales.",
+  "sitios": [
+   "0x25D788"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x26058A",
+  "en": "I wonder how many kinds of POKéMON\\nthere are in the world.\\pIt’d be great to cross seas and\\ntrade POKéMON with people far away.",
+  "es": "¿Cuántos tipos de POKéMON puede\\nhaber en el mundo?\\pOjalá pudiera intercambiar POKéMON\\ncon la gente que vive lejos, muy lejos…",
+  "sitios": [
+   "0x260564"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x262A69",
+  "en": "Uh…\\nOh, yes, I’m the MOVE DELETER.\\pI can make POKéMON forget their moves.\\pWould you like me to do that?",
+  "es": "Eh… Ah, hola.\\nSoy el QUITA-MOVIMIENTOS.\\pPuedo hacer que los POKéMON\\nolviden sus movimientos.\\p¿Quieres que me ocupe de los tuyos?",
+  "sitios": [
+   "0x262984"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x262C56",
+  "en": "POKéMON are partners to people.\\nThey aren’t our tools.\\pUnfortunately, there are some people\\nwho fail to understand that…",
+  "es": "Los POKéMON son amigos de la gente,\\nno sus esclavos o algo así.\\pPor desgracia parece que hay gente\\nque es incapaz de entender esto…",
+  "sitios": [
+   "0x262C3C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x263C3D",
+  "en": "For quickly toughening up POKéMON,\\nitems are the best.\\pPROTEIN boosts ATTACK,\\nand CALCIUM raises SP. ATK.",
+  "es": "Si quieres hacer mejorar rápidamente\\na tus POKéMON, usa objetos.\\pLa PROTEÍNA mejora el ATAQUE\\ny el CALCIO aumenta el AT. ESP.",
+  "sitios": [
+   "0x263C24"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2661D0",
+  "en": "The GYM LEADERS in this town are\\na formidable duo.\\pTheir combination attacks are, like,\\nexcellent and wow!",
+  "es": "Los LÍDERES de GIMNASIO de este\\npueblo forman un dúo formidable.\\pSus ataques combinados son, en dos\\npalabras, “im-presionantes”.",
+  "sitios": [
+   "0x2661C0"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x266375",
+  "en": "REVIVE is fantastic!\\pGive it to a fainted POKéMON,\\nand the POKéMON will arise.\\pBut be careful, REVIVE doesn’t restore\\nthe used-up PP of moves.",
+  "es": "¡REVIVIR es lo mejor!\\pSi se lo das a un POKéMON debilitado,\\nse recupera y puede luchar de nuevo.\\pPero ten cuidado: REVIVIR no restaura\\nlos PP usados de cada movimiento.",
+  "sitios": [
+   "0x26635C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26657A",
+  "en": "Hey there, TRAINER!\\nA SUPER ROD really is super!\\pSay all you want, but this baby can\\ncatch POKéMON off the seafloor!\\pWhat do you think?\\nYou want it, don’t you?",
+  "es": "¡Oye, tú, una SUPERCAÑA es lo mejor\\npara cualquier ENTRENADOR!\\p¿Que no? Pues es lo mejor para\\npescar POKéMON marinos.\\p¿Qué te parece?\\n¿A que quieres una?",
+  "sitios": [
+   "0x266534"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x266DD0",
+  "en": "My little brother says he likes to go\\nfind people’s SECRET BASES.",
+  "es": "Mi hermano pequeño dice que quiere\\nencontrar las BASES SECRETAS\\lde otros ENTRENADORES.",
+  "sitios": [
+   "0x266D84"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x269032",
+  "en": "Yo! How’s it going, CHAMPION-\\nbound {PLAYER}?\\pSOOTOPOLIS’s GYM LEADER JUAN is\\na master of WATER-type POKéMON.\\pAnd, to get to JUAN, an icy floor\\nwill hamper your progress…\\pListen, I’m sorry, but that’s all the\\nadvice that I have for you.\\pThe rest of the way, you have to\\ngo for it yourself!",
+  "es": "Eh, ¿cómo lo llevas, {PLAYER}?\\n¿Camino del CAMPEONATO?\\pGALANO, el LÍDER del GIMNASIO\\nde ARRECÍPOLIS es un maestro\\lde los POKéMON de tipo AGUA.\\pY, si quieres llegar hasta GALANO,\\ntendrás que superar un suelo helado.\\pLo siento, pero no puedo decirte más.\\p¡El resto tendrás que descubrirlo tú!",
+  "sitios": [
+   "0x268FEC"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x269D10",
+  "en": "I’ll show you the sublime techniques\\nI learned from our LEADER JUAN!",
+  "es": "Te voy a enseñar una muestra de todo\\nlo que he aprendido con GALANO.",
+  "sitios": [
+   "0x269C30"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26A7B6",
+  "en": "PP UP is great!\\pIt raises the POWER POINTS, the PP,\\nof a POKéMON move.",
+  "es": "¡El MÁS PP es estupendo!\\pAumenta los PUNTOS DE PODER, los PP,\\nde un movimiento de un POKéMON.",
+  "sitios": [
+   "0x26A784"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x26ACDB",
+  "en": "Listen up, and I’ll tell you something\\ngood.\\pThere’s supposed to be an ancient\\nruin in the sea around here.\\pThere could be treasures just waiting\\nto be discovered down there.",
+  "es": "Escúchame bien si quieres aprender\\nalgo muy interesante.\\pDicen que hay unas antiguas ruinas\\ncerca de aquí, en el mar.\\pEs posible que alberguen tesoros\\nque sólo esperan a ser descubiertos.",
+  "sitios": [
+   "0x26ACB8"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26C1CE",
+  "en": "Ahahaha!\\pI’m PHOEBE of the ELITE FOUR.\\nI did my training on MT. PYRE.\\pWhile I trained, I gained the ability\\nto commune with GHOST-type POKéMON.\\pYes, the bond I developed with POKéMON\\nis extremely tight.\\pSo, come on, just try and see if you can\\neven inflict damage on my POKéMON!",
+  "es": "¡Ja, ja, ja!\\pSoy FÁTIMA, del ALTO MANDO.\\nMe he entrenado en el MONTE PÍRICO.\\pAllí desarrollé un estrecho vínculo\\ncon los POKéMON de tipo FANTASMA.\\pSí, ahora ellos y yo tenemos\\nuna relación casi simbiótica.\\p¡Así que, adelante, prueba a ver\\nsi puedes debilitar a mis POKéMON!",
+  "sitios": [
+   "0x26C19C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26C6FE",
+  "en": "I am the last of the POKéMON LEAGUE\\nELITE FOUR, DRAKE the DRAGON master!\\pIn their natural state, POKéMON are\\nwild living things. They are free.\\pAt times, they hinder us.\\nAt times, they help us.\\pFor us to battle with POKéMON as\\npartners, do you know what it takes?\\pDo you know what is needed?\\pIf you don’t, then you will never\\nprevail over me!",
+  "es": "Soy el último miembro del ALTO MANDO\\nde la LIGA POKéMON. Soy DRACÓN,\\lel gran experto en los POKéMON DRAGÓN.\\pEn su estado natural, los POKéMON son\\nseres salvajes que viven en libertad.\\pA veces pueden ser un estorbo,\\npero muchas otras veces nos ayudan.\\p¿Sabes lo que se necesita para luchar\\ncon la ayuda de los POKéMON?\\p¿Lo sabes?\\pPues si no lo sabes…, ¡nunca podrás\\nderrotarme!",
+  "sitios": [
+   "0x26C6C4"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26E952",
+  "en": "Sorry, you are playing\\nwith the POKéCENTER challenge!",
+  "es": "¡Lo siento, estás jugando con el reto\\ndel CENTRO POKéMON!",
+  "sitios": [
+   "0x26E940"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x26EFE0",
+  "en": "I’m the FOSSIL MANIAC…\\nI’m a nice guy who loves FOSSILS…\\pDo you want a FOSSIL?\\pBut the FOSSILS around these parts all\\nbelong to me… None for you…\\pIf you can’t bear to go without\\na FOSSIL, look in a desert where there\\lare boulders and sand that may hide\\lFOSSILS…",
+  "es": "Soy el FOSILMANÍACO…\\nMe enseñas un FÓSIL y lo flipo…\\p¿Quieres un FÓSIL?\\pMe parece muy bien, pero todos los que\\nhay aquí son míos, sólo míos…\\pSi necesitas desesperadamente\\nun FÓSIL, ve al desierto. Allí hay rocas\\ly arena que quizás escondan FÓSILES…",
+  "sitios": [
+   "0x26EFC4"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26F89B",
+  "en": "That RUSTURF TUNNEL there…\\pAt first, we had a huge work crew boring\\nthrough rock with the latest machinery.\\lBut, we had to stop.\\pIt turns out that we would have had\\na negative effect on wild POKéMON in\\lthe area.\\pSo, we’ve got nothing to do but loll\\naround here doing nothing.",
+  "es": "El TÚNEL FERVERGAL…\\pAl principio teníamos un equipo con el\\núltimo grito en maquinaria trabajando\\len él y tuvimos que parar.\\pResulta que podríamos haber afectado\\nnegativamente a los POKéMON\\lsalvajes de la zona.\\pPor eso ahora nos dedicamos\\na tocarnos la barriga…",
+  "sitios": [
+   "0x26F86C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x270618",
+  "en": "This is where we DRAGON users do our\\ntraining.\\pThe CHAMPION even visits.\\nNow do you see how special it is here?",
+  "es": "Aquí es donde los amantes de los\\nDRAGONES entrenamos.\\pA veces viene el CAMPEÓN de visita.\\n¿Ves como somos algo especial?",
+  "sitios": [
+   "0x2704F4"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x271AA9",
+  "en": "Hey, you.\\nIt gets awfully dark ahead.\\lIt’ll be tough trying to explore.\\pThat guy who came by earlier…\\nSTEVEN, I think it was.\\pHe knew how to use FLASH, so he ought\\nto be all right, but…\\pWell, for us HIKERS, helping out those\\nthat we meet is our motto.\\pHere you go, I’ll pass this on to you.",
+  "es": "Oye, tú.\\nAquí dentro está muy oscuro.\\lNo va a ser fácil explorar esto.\\pEse tipo que vino antes…\\nMÁXIMO se llamaba…\\pÉl sabía cómo usar DESTELLO, así\\nque no ha debido de tener problemas…\\pPero nosotros, los MONTAÑEROS,\\nestamos siempre dispuestos a echar\\luna mano… ¡o dos!\\pAsí que toma, es para ti.",
+  "sitios": [
+   "0x271A80"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27489D",
+  "en": "MT. CHIMNEY’s JAGGED PASS…\\pNow this is what I’ve always wanted\\nin a mountain.\\pThis jagged bumpiness…\\nIt rocks my soul!",
+  "es": "El DESFILADERO del MONTE CENIZO…\\pSiempre he querido encontrar\\nuna montaña como ésta.\\pEsta superficie irregular…\\n¡Me hace dar botes de alegría!",
+  "sitios": [
+   "0x2747A0"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x275BF5",
+  "en": "Teacher…\\nPlease watch over my progress!",
+  "es": "El espíritu de mi maestro me observa…\\n¡Y verá que he mejorado una burrada!",
+  "sitios": [
+   "0x275BE4"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27646E",
+  "en": "No! Those TEAM MAGMA goons got\\nhere ahead of us!\\pWe can’t fall behind!",
+  "es": "¡Aaaah! ¡Los niñatos del EQUIPO MAGMA\\nse han adelantado!\\p¡Hay que ponerse las pilas!",
+  "sitios": [
+   "0x276418"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27988D",
+  "en": "Ah, so you are {PLAYER}{KUN}?\\nI’ve heard tales of your exploits.\\pMy name is WALLACE.\\pI was once the GYM LEADER of\\nSOOTOPOLIS, but something came up.\\pSo now, I’ve entrusted my mentor JUAN\\nwith the GYM’s operation.\\p… … … … … …\\n… … … … … …\\pGROUDON and KYOGRE, the two POKéMON\\nwreaking havoc here, are considered\\lto be super-ancient POKéMON.\\pBut there aren’t just two super-\\nancient POKéMON.\\pThere is one more somewhere.\\pSomewhere, there is a super-\\nancient POKéMON named RAYQUAZA.\\pIt’s said that it was RAYQUAZA that\\nbecalmed the two combatants in\\lthe distant past.\\pBut even I have no clue as to\\nRAYQUAZA’s whereabouts…",
+  "es": "Ah, así que eres {PLAYER}{KUN}.\\nHe oído hablar mucho de ti.\\pMe llamo PLUBIO.\\pEra el LÍDER del GIMNASIO\\nde ARRECÍPOLIS, pero ocurrió algo.\\pAsí que pedí a mi mentor, GALANO,\\nque se ocupara del GIMNASIO.\\pVerás…\\nResulta que…\\pGROUDON y KYOGRE, los dos POKéMON\\nque están haciendo estragos aquí,\\lson dos POKéMON muy antiguos.\\pPero no son los únicos…\\pHay alguno más en algún lugar.\\pExiste un tercer POKéMON\\nantiquísimo llamado RAYQUAZA.\\pSe cuenta que fue RAYQUAZA\\nquien calmó a estos combatientes\\len un pasado ya muy lejano.\\pPero ni siquiera yo sé dónde\\npodemos encontrar a RAYQUAZA…",
+  "sitios": [
+   "0x2797CC"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x279F05",
+  "en": "WALLY: Hi! {PLAYER}!\\pI bet you’re surprised to see me here!\\pI made it all the way here, and it’s\\nall thanks to you!\\p{PLAYER}, losing to you that time\\nmade me stronger!\\pBut I’m not going to lose anymore!\\pI’m going to win! For the POKéMON who\\ngave me courage and strength!\\pOkay… Here I come!",
+  "es": "BLASCO: ¡Hola, {PLAYER}!\\p¿Te sorprende verme aquí?\\pHe conseguido llegar hasta aquí,\\n¡y todo gracias a ti!\\pDesde que perdí ante ti aquel día,\\n{PLAYER}, he mejorado mucho.\\p¡Pero esta vez no perderé!\\p¡Voy a ganar! ¡Por los POKéMON\\nque me han estado apoyando sin cesar!\\pMuy bien, ¡allá voy!",
+  "sitios": [
+   "0x279E0C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27B8C4",
+  "en": "The generator is radiating heat that\\ncan be felt even at a distance.\\pIt looks like it should be turned off\\nas soon as possible.",
+  "es": "El generador está irradiando\\nuna gran cantidad de calor.\\pSe diría que habría que apagarlo\\nlo antes posible…",
+  "sitios": [
+   "0x27B7BC"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27CE2C",
+  "en": "It’s bright and shiny!\\nBut it’s just trash…",
+  "es": "¡Brilla un montón!\\nPero no tiene ningún valor…",
+  "sitios": [
+   "0x27CE24"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27DBEA",
+  "en": "What, what, what?\\pOnly TEAM MAGMA members are supposed\\nto be in here!\\pBut you’re not dressed in TEAM MAGMA’s\\nuniform…\\pYou rouse my suspicion!\\nBattle with me!",
+  "es": "¿Y esto? Pero vamos a ver…\\p¡Los únicos que pueden estar aquí son\\nlos miembros del EQUIPO MAGMA!\\pY tú no llevas el uniforme\\ndel EQUIPO MAGMA…\\p¡Has levantado mis sospechas!\\n¡Te voy a dar para el pelo!",
+  "sitios": [
+   "0x27DB94"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x28000B",
+  "en": "The box is printed with a POKéMON logo.\\pIt’s a POKéMON brand moving and\\ndelivery service.",
+  "es": "Una caja con un gran logotipo POKéMON.\\pEs un servicio POKéMON de mudanzas\\ny envíos.",
+  "sitios": [
+   "0x280004"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2817F7",
+  "en": "This is the BATTLE DOME!\\nYour path to the invincible superstar!",
+  "es": "¡Ésta es la CÚPULA BATALLA!\\n¡La ruta a la fama pasa por aquí!",
+  "sitios": [
+   "0x2815E4"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x288169",
+  "en": "Please find a partner from out of\\nthe TRAINERS gathered here.",
+  "es": "Búscate un compañero entre los\\nENTRENADORES que hay aquí.",
+  "sitios": [
+   "0x287F78"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x286326",
+  "en": "We will restore your POKéMON to\\nfull health.",
+  "es": "Vamos a devolver la forma\\na esos POKéMON.",
+  "sitios": [
+   "0x28D220",
+   "0x28D22C",
+   "0x285D91"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x29FC85",
+  "en": "Where the luck of TRAINERS\\nis put to the test…\\pWelcome to the BATTLE PIKE…\\pI am your guide to the BATTLE PIKE…",
+  "es": "¡Aquí ponemos a prueba la suerte\\nde los ENTRENADORES!\\p¡Te doy la bienvenida\\na la SIERPE BATALLA!\\pYo seré tu primera guía si aceptas\\nel desafío de la ELECCIÓN de COMBATES.",
+  "sitios": [
+   "0x29F9AC"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2A2525",
+  "en": "Congratulations…\\nNow, this way, please…",
+  "es": "Enhorabuena…\\nPor aquí, por favor…",
+  "sitios": [
+   "0x2A24FC"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2A26AF",
+  "en": "This is the RANKING HALL.\\pThis is where we recognize the immortal\\nTRAINERS who left great records in\\lBATTLE FRONTIER events.",
+  "es": "Éste es el archiconocido\\nHALL de las CLASIFICACIONES.\\pAquí es donde inmortalizamos a los\\nENTRENADORES que dejan récords\\linolvidables en el FRENTE de BATALLA.",
+  "sitios": [
+   "0x2A2664"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2ABCAD",
+  "en": "We came here to chaperon our\\ngrandson.\\pBut since we’re here, we thought\\nwe should get some souvenirs.",
+  "es": "Hemos venido a animar a nuestro nieto.\\pPero, ya que estamos aquí, he pensado\\ncomprarme algo de recuerdo.",
+  "sitios": [
+   "0x2ABC88"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2AC075",
+  "en": "The feeling of being watched faded…",
+  "es": "La sensación de estar siendo observado\\nha desaparecido…",
+  "sitios": [
+   "0x2AC06C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2AC5B4",
+  "en": "This is the TRAINER HILL where\\nyou may enjoy tag battles with many\\lTRAINERS.\\pUnfortunately, we’re still getting\\nthings ready. Please come back later!",
+  "es": "Ésta es la COLINA DESAFÍO.\\nAquí podrás enfrentarte a otros\\lENTRENADORES en una carrera\\lpor llegar arriba lo antes posible.\\pPor desgracia, aún no está preparado\\ntodo. Pásate por aquí en otro momento.",
+  "sitios": [
+   "0x2AC4F0"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B2C45",
+  "en": "On CYCLING ROAD, you can go all out\\nand cycle as fast as you’d like.\\pIt feels great to go that fast, but try\\nnot to crash into anyone!",
+  "es": "En el CAMINO de BICIS, puedes ir\\ntan rápido como quieras.\\pEs genial correr a esa velocidad, ¡pero\\ncuidado con no chocarte con nadie!",
+  "sitios": [
+   "0x2B2C00"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B2DA7",
+  "en": "On CYCLING ROAD, you can go all out\\nand cycle as fast as you’d like.\\pIt feels great to go that fast, but try\\nnot to crash into anyone!",
+  "es": "En el CAMINO de BICIS, puedes ir\\ntan rápido como quieras.\\pEs genial correr a esa velocidad, ¡pero\\ncuidado con no chocarte con nadie!",
+  "sitios": [
+   "0x2B2D4C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2C10B1",
+  "en": "We’re in a very intense chess match, so\\nif you could please excuse us.",
+  "es": "Estamos en una partida de ajedrez muy\\nintensa, así que, si nos disculpas…",
+  "sitios": [
+   "0x2C109C"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CE0F3",
+  "en": "Welcome to the GRAND STAR HOTEL. I’m\\nsorry, but we’re currently fully booked.",
+  "es": "Bienvenido al HOTEL GRAN ESTRELLA.\\nLo siento, pero ahora mismo\\lestamos completos.",
+  "sitios": [
+   "0x2CE0E0"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CE20D",
+  "en": "You’re MARIO, aren’t you? I’ve heard\\nBOWSER was recently sighted around\\lhere, and I just can’t help but worry\\lfor my family’s safety. Would you mind\\ltaking this TM I bought recently? I’m\\lsure you’ll put it to good use to defeat\\lBOWSER.",
+  "es": "Eres MARIO, ¿verdad? He oído que hace\\npoco vieron a BOWSER por aquí y no\\lpuedo evitar preocuparme por mi familia.\\l¿Te importaría quedarte esta MT\\lque compré hace poco? Seguro que\\lle sacarás partido para derrotar\\la BOWSER.",
+  "sitios": [
+   "0x2CE1E8"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CE60E",
+  "en": "Back in my day, we used to have an\\nentire council of TOADS. Why won’t\\lanyone believe me?",
+  "es": "En mis tiempos teníamos un consejo\\nentero de TOADS. ¿Por qué nadie me cree?",
+  "sitios": [
+   "0x2CE5FC"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CEB3A",
+  "en": "Ohmygosh, are you MARIO?! Eeeee, I\\ncan’t believe I’m meeting you! I loved\\lhearing about your latest exploits with\\lyour hat, CAPPY!",
+  "es": "¡Madre mía! ¿¡Eres MARIO!? ¡Aaah,\\nno me creo que te esté conociendo!\\l¡Me encantó enterarme de tus últimas\\lhazañas con tu gorra, CAPPY!",
+  "sitios": [
+   "0x2CEAE0"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D4E9F",
+  "en": "Wow, we sure are high up…",
+  "es": "Hala, qué alto estamos…",
+  "sitios": [
+   "0x2D4E40"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D50CC",
+  "en": "Want me to crash the game?",
+  "es": "¿Quieres que cuelgue el juego?",
+  "sitios": [
+   "0x2D507C"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D7619",
+  "en": "Beach view villa, I’m loving it!",
+  "es": "¡Villa con vistas a la playa, me encanta!",
+  "sitios": [
+   "0x2D7610"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D7788",
+  "en": "My husband loves to pick things off the\\nstreets. I think it’s a little gross, but\\lit makes him happy.",
+  "es": "A mi marido le encanta recoger cosas\\nde la calle. A mí me parece un poco\\lasqueroso, pero a él le hace feliz.",
+  "sitios": [
+   "0x2D76A0"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2E4CC9",
+  "en": "Oh, hello there! Are you looking for the\\nCASINO?\\pI’m sorry to say, but that’s not in this\\nbuilding. You gotta head on down to the\\lfar end of MAIN STREET if you wanna\\lfind it.",
+  "es": "¡Oh, hola! ¿Buscas el CASINO?\\pSiento decirte que no está en este\\nedificio. Si quieres encontrarlo,\\ltienes que ir hasta el otro extremo de\\lMAIN STREET.",
+  "sitios": [
+   "0x2E4CB4"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x30D84D",
+  "en": "The sea is deep here. A SUIT\\nmay be able to go underwater.",
+  "es": "Aquí el mar es profundo. Con un TRAJE\\nse podría bucear.",
+  "sitios": [
+   "0x30D810"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x30E391",
+  "en": "Hello there, TRAINER!\\nYou’ve got a wonderful smile, there.\\pI have a hobby--collecting the profiles\\nof CAPTURE TRAINERS.",
+  "es": "¡Hola, ENTRENADOR! Qué sonrisa tan\\nbonita tienes.\\pTengo una afición: coleccionar\\nlos perfiles de ENTRENADORES\\lde CAPTURAS.",
+  "sitios": [
+   "0x30E250"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x345FB2",
+  "en": "It’s full of cardboard boxes with\\nvarious pills in them.",
+  "es": "Está lleno de cajas de cartón con\\npastillas de todo tipo.",
+  "sitios": [
+   "0x345F8C"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x352DE5",
+  "en": "Did you know that BOB-OMB learns\\nEXPLOSION at LEVEL 34?\\pDon’t believe, look up in your TATTLEDEX\\nBOB-OMB LEVEL 34!",
+  "es": "¿Sabías que BOB-OMB aprende EXPLOSIÓN\\nal NIVEL 34?\\p¿No te lo crees? ¡Mira en tu TATTLEDEX:\\nBOB-OMB, NIVEL 34!",
+  "sitios": [
+   "0x352DDC"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x359FEB",
+  "en": "Hello! I can speak Mushroomish good! I\\nlike KONG KAPITAL!",
+  "es": "¡Hola! ¡Yo hablar champiñonés muy bien!\\n¡Gustar KONG KAPITAL!",
+  "sitios": [
+   "0x359FC8"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x35A144",
+  "en": "CRANKY KONG performs comedy every\\nnight at J-Apes.\\pHe always has a big crowd, so I wanna\\nsee what the big deal is.",
+  "es": "CRANKY KONG hace comedia todas\\nlas noches en J-Apes.\\pSiempre tiene muchísimo público,\\nasí que quiero ver qué tiene de especial.",
+  "sitios": [
+   "0x35A13C"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x36B879",
+  "en": "Wow, I didn’t think you’d get halfway\\nthrough, MARIO.\\pWould you like me to heal your party?",
+  "es": "Vaya, no pensaba que llegarías a la mitad,\\nMARIO.\\p¿Quieres que cure a tu equipo?",
+  "sitios": [
+   "0x36B7D4"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x36BD77",
+  "en": "Welcome to the second floor! We hope\\nyour stay is awful!",
+  "es": "¡Bienvenido a la segunda planta!\\n¡Esperamos que tu estancia sea horrible!",
+  "sitios": [
+   "0x36BCD4"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x36C5F0",
+  "en": "I love the smell of LAVA at an\\nnondescript time of day.",
+  "es": "Me encanta el olor de la LAVA a una hora\\nindeterminada del día.",
+  "sitios": [
+   "0x36C55C"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37F0EF",
+  "en": "I’m sniffin’ out for that WISH the\\nPRINCESS is offering!\\pWhat do you mean I’m a CAPTURE?!",
+  "es": "¡Voy tras el DESEO que ofrece\\nla PRINCESA!\\p¿¡Cómo que soy una CAPTURA!?",
+  "sitios": [
+   "0x37F0CC"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x383ABB",
+  "en": "People toss all kinds of stuff down\\nhere, and sometimes they get trapped\\lbetween the rocks.\\pDon’t forget to check every nook and\\ncranny if you’re looking to dumpster\\ldive.",
+  "es": "La gente tira aquí abajo todo tipo de\\ncosas y a veces se quedan atrapadas\\lentre las rocas.\\pSi te va rebuscar en la basura,\\nno te olvides de mirar en cada rincón.",
+  "sitios": [
+   "0x383A98"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2207E3",
+  "en": "Where has our WALLY gone?\\pWe have to leave for VERDANTURF TOWN\\nvery soon…",
+  "es": "¿Adónde se ha ido BLASCO?\\pTenemos que irnos a PUEBLO\\nVERDEGAL muy pronto…",
+  "sitios": [
+   "0x2203AB"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x220A9D",
+  "en": "PETALBURG CITY\\n“Where people mingle with nature.”",
+  "es": "CIUDAD PETALIA\\n“Donde las personas viven en\\larmonía con la naturaleza.”",
+  "sitios": [
+   "0x22042D"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x220ADD",
+  "en": "Excuse me!\\pLet me guess, from the way you’re\\ndressed, are you a POKéMON TRAINER?",
+  "es": "¡Disculpa!\\pDéjame adivinar. Por tu forma de vestir,\\nse ve que entrenas POKéMON, ¿a que sí?",
+  "sitios": [
+   "0x2206D1"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x223788",
+  "en": "UNCLE: It’s because of POKéMON that\\nthis boy’s got more pep, I suppose…\\lBut he’s become a bit too peppy…",
+  "es": "TÍO: Creo que este chico está tan vital\\núltimamente gracias a los POKéMON.\\lPero es que ya es demasiado…",
+  "sitios": [
+   "0x2233D6"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x226FA1",
+  "en": "MAY: Oh, hey?\\n{PLAYER}{KUN}, are you shopping, too?\\pI bought a whole bunch of DOLLS and\\nPOSTERS.\\pOf course, I’ve also caught a lot of\\nPOKéMON, and I’m raising them\\lproperly, too.\\pActually, I’m more worried if you’re\\nraising POKéMON properly, {PLAYER}{KUN}.\\pI’ll battle with you, so you can show\\nme your POKéMON, {PLAYER}{KUN}.",
+  "es": "AURA: ¡Mira por donde!\\n{PLAYER}{KUN}, ¿también estás de compras?\\pHe comprado un montón de MUÑECOS\\ny PÓSTERS.\\pY por supuesto también he atrapado\\nun montón de POKéMON y los estoy\\lentrenando como se debe hacer.\\pDe hecho, me preocupa pensar que igual\\ntú no entrenas los tuyos como debes…\\pVoy a luchar contigo para que puedas\\nmostrarme tus POKéMON, {PLAYER}{KUN}.",
+  "sitios": [
+   "0x226D93"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x22AC0A",
+  "en": "Hm!\\nYou’ve come all the way to SOOTOPOLIS?\\lYou’re no ordinary tourist.\\pBut I suppose that doesn’t make you\\nan extraordinary tourist, either.",
+  "es": "¡Eh! ¿Has venido expresamente\\ndesde tan lejos a ARRECÍPOLIS?\\lPero tú no vienes de turismo…\\pPero tampoco vienes a nada\\ninteresante, ¿no?…",
+  "sitios": [
+   "0x229F66"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x232B54",
+  "en": "MR. BRINEY: Ahoy!\\nWe’ve made land in SLATEPORT!\\pI suppose you’re going to visit CAPT.\\nSTERN and deliver the DEVON GOODS?",
+  "es": "SR. ARENQUE: ¡Eh, grumete!\\n¡Hemos arribado a CIUDAD PORTUAL!\\pSupongo que vas a visitar al CAP.\\nBABOR y entregar las PIEZAS DEVON,\\l¿no es así?",
+  "sitios": [
+   "0x22D6DB"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x22F1B4",
+  "en": "Something’s happening,\\nand I don’t like it!\\pI’ve seen shady characters wandering\\nin and out of PROF. COZMO’s home…",
+  "es": "¿Qué pasa, qué pasa?\\pHe visto a un tipo muy sospechoso\\nmerodeando por el LABORATORIO del\\lPROF. COZMO…",
+  "sitios": [
+   "0x22F162"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x22F546",
+  "en": "My papa told me.\\pHe says this tunnel is full of\\ntimid POKéMON.\\pThey get all scared of loud noise and\\nmake a big uproar.\\pSo they had to stop the big tunnel\\nproject.\\pBut there’s one man. He’s trying to dig\\nthe tunnel by himself!",
+  "es": "Me lo ha dicho mi papá.\\pDice que este túnel está lleno\\nde POKéMON asustadizos.\\pSi escuchan algún ruido fuerte, se\\nasustan y montan alborotos.\\pPor eso detuvieron el proyecto de\\nconstrucción del túnel.\\p¡Pero hay un hombre empeñado en\\nterminar el túnel él solito!",
+  "sitios": [
+   "0x22F4CB"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x22FA30",
+  "en": "The sea between PACIFIDLOG and\\nSLATEPORT has a fast-running tide.\\pIf you decide to SURF, you could end\\nup swept away somewhere else.",
+  "es": "El mar que separa OROMAR de CIUDAD\\nPORTUAL tiene muchas corrientes.\\p¡Si haces SURF en él, puedes acabar\\nen cualquier sitio!",
+  "sitios": [
+   "0x22FA17"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2306EF",
+  "en": "MAY: Let’s see… The POKéMON found\\non ROUTE 103 include…",
+  "es": "AURA: Veamos… En la RUTA 103 puedes\\nencontrar POKéMON como…",
+  "sitios": [
+   "0x230325"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x230AFE",
+  "en": "If you cross the sea from here,\\nit’ll be a shortcut to OLDALE TOWN.\\pFufufu, that’s useful, isn’t it?",
+  "es": "Si atraviesas el mar por aquí,\\natajas para ir a PUEBLO ESCASO.\\pJe, je, je, es práctico, ¿verdad?",
+  "sitios": [
+   "0x23052D"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x231535",
+  "en": "That seaside cottage is where\\nMR. BRINEY lives.\\pHe was once a mighty sailor who never\\nfeared the sea, however stormy.",
+  "es": "El SR. ARENQUE vive en esa casita\\nal lado del mar.\\pSolía ser un gran marinero que\\nnavegaba contra viento y marea.",
+  "sitios": [
+   "0x230F51"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x232471",
+  "en": "TRAINER TIPS\\pAdvice on catching POKéMON with a ROD:\\nPress the A Button if you get a bite.",
+  "es": "PISTAS para ENTRENADORES\\pCómo atrapar POKéMON con una CAÑA:\\npulsa el Botón A cuando piquen.",
+  "sitios": [
+   "0x2323C3"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x23539A",
+  "en": "Hello! I take it you’re a traveler.\\pHow’s this? What do you say to taking\\non our family of four in a series of\\lPOKéMON battles?",
+  "es": "¡Hola! Se ve que te gusta viajar.\\pTengo una propuesta para ti: luchar\\nuna serie de combates POKéMON con\\llos cuatro miembros de nuestra familia.",
+  "sitios": [
+   "0x234EF1"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x235E64",
+  "en": "Hey, man, is our leader really going\\nto awaken that thing?",
+  "es": "Eh, ¿tú crees que nuestro líder\\nva a despertar de verdad a esa cosa?",
+  "sitios": [
+   "0x235CEF"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x236280",
+  "en": "Wahahaha! Today’s technology is a\\nwondrous thing!\\pTake this volcanic ash here.\\nIt can be fashioned into glass.",
+  "es": "¡Hoy en día, la ciencia avanza\\nque es una barbaridad!\\pPor ejemplo, mira esta ceniza volcánica.\\nSe puede hacer cristal con ella.",
+  "sitios": [
+   "0x2360B1"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x23672E",
+  "en": "All my POKéMON does is ROAR…\\nNo one dares to come near me…\\pSigh… If you would, please take\\nthis TM away…",
+  "es": "Mi POKéMON sólo tiene que dar un\\nRUGIDO y nadie se atreve a acercarse…\\pAsí que estoy más solo que la una, snif…\\nMira, te voy a dar esta MT.",
+  "sitios": [
+   "0x236503"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x236A7A",
+  "en": "Exploring a cave isn’t like walking\\non a road.\\pYou never know when wild POKéMON will\\nappear. It’s full of suspense.",
+  "es": "Explorar cuevas no es como darse\\nun paseo…\\pNunca sabes cuándo aparecerá un\\nPOKéMON salvaje. ¡Qué emoción!",
+  "sitios": [
+   "0x23689A"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x236FC2",
+  "en": "Ohhh, what am I to do?\\pWe were on our walk, PEEKO and I, when\\nwe were jumped by an odd thug…\\pThe scoundrel made off with my\\ndarling PEEKO!\\pWrrrooooooaaaar! PEEKO!",
+  "es": "Oooooh… ¿Y ahora qué hago?\\pEstaba paseando con mi PEEKO cuando\\nun gamberro con muy mala pinta se\\labalanzó sobre nosotros.\\p¡Ese desgraciado se largó con mi\\nPEEKO precioso!\\p¡Buaaaaaaaaa! ¡PEEKO, vuelve!",
+  "sitios": [
+   "0x236CAD",
+   "0x236CCE"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x237BA1",
+  "en": "I left my POKéMON at the DAY CARE.\\pWhen I got it back, it had a new move\\nthat I didn’t teach it.\\lI was really, really surprised.",
+  "es": "Dejé a mi POKéMON en la GUARDERÍA.\\pCuando lo recogí, había aprendido un\\nnuevo movimiento él solito.\\lNo me lo esperaba para nada.",
+  "sitios": [
+   "0x2378D3"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x237FE3",
+  "en": "STEVEN: Hi, {PLAYER}{KUN}!\\pIt’s me, STEVEN!\\nWe met in the cave near DEWFORD.\\pHave you met many kinds of POKéMON\\nsince I last saw you?\\pThere are many, many kinds of POKéMON\\nin this wide world of ours.\\pIf you wanted to raise only your\\nfavorites, that’s fine.\\pPerhaps you find it more fun to raise\\nall sorts of POKéMON.\\pAs a TRAINER of POKéMON,\\nwhat do you think?\\pOf course, it’s not any of my business.\\pIt would be nice if we were to meet\\nagain somewhere.",
+  "es": "MÁXIMO: ¡Hola, {PLAYER}{KUN}!\\p¡Soy yo, MÁXIMO! ¡Nos conocemos\\nde una cueva cerca de AZULIZA!\\p¿Has visto muchos tipos diferentes\\nde POKéMON desde la última vez?\\pPorque en este mundo hay muchos tipos\\nde POKéMON, ¿sabes? Un montón.\\pSi sólo quieres criar a tus tipos\\npreferidos, tienes todo el derecho.\\pPero quizás descubras que es más\\ndivertido criar toda clase de POKéMON.\\pDado que tú entrenas POKéMON,\\ndime, ¿qué piensas de todo esto?\\pPerdona, igual soy indiscreto…\\pEn fin, no importa. Ya nos volveremos\\na ver en otra ocasión.",
+  "sitios": [
+   "0x237E1B"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x238922",
+  "en": "MAY: {PLAYER}{KUN}!\\nWhere were you? I was looking for you!\\pHow much stronger have you gotten?\\nLet me check for you!\\pReady with your POKéMON?\\nOf course you are! Go!",
+  "es": "AURA: ¡{PLAYER}{KUN}!\\n¿Dónde estabas? ¡Te estaba buscando!\\p¿Has mejorado mucho?\\nVamos a comprobarlo…\\p¿Tus POKéMON están listos?\\n¿Y tú? ¡Pues adelante!",
+  "sitios": [
+   "0x238432"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2398B0",
+  "en": "STEVEN: Hm? {PLAYER}{KUN}, hi.\\nIt’s been a while.\\pThere’s something here that you can’t\\nsee, right?\\pNow, if I were to use this device on\\nthe invisible obstacle…\\pNo, no. Rather than describing it,\\nI should just show you.\\lThat would be more fun.\\p{PLAYER}{KUN}, are your POKéMON ready for\\nbattle?",
+  "es": "MÁXIMO: ¿Mmm? Ah, hola, {PLAYER}{KUN}.\\n¡Cuánto tiempo…!\\pFíjate, aquí hay algo que no puedes ver\\ny no te deja pasar, ¿verdad?\\pPues si usas este dispositivo sobre\\nese obstáculo invisible…\\pNo, no, mejor no te explico nada y\\nte enseño cómo funciona.\\lSerá mucho más claro.\\p{PLAYER}{KUN}, ¿tus POKéMON están\\nlistos para luchar?",
+  "sitios": [
+   "0x239561"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x239F72",
+  "en": "Okay!\\nWe’re to move out to MT. PYRE!",
+  "es": "¡Muy bien!\\n¡Nos largamos al MONTE PÍRICO!",
+  "sitios": [
+   "0x239D41"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x31C30A",
+  "en": "JOY: Ehehe, I’ll have to train with KATE,\\nmy senior student partner, again.",
+  "es": "FELI: Qué mal… Tendré que entrenarme\\ncon CATI, mi tutora, muchísimo más…",
+  "sitios": [
+   "0x239E4B"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x23A336",
+  "en": "I love GRASS-type POKéMON!\\pDo you have any GRASS-type POKéMON?",
+  "es": "Me encantan los POKéMON de\\ntipo PLANTA.\\p¿Tú tienes alguno? ¿Eh, eh?",
+  "sitios": [
+   "0x23A076"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x23AD0D",
+  "en": "ARCHIE: What happened…\\nWhat is this wretched scene…\\pDid I…make a horrible mistake?",
+  "es": "AQUILES: ¿Qué ha pasado?\\n¿Qué significa todo esto…?\\p¿Me he…? ¿Me he equivocado en algo?",
+  "sitios": [
+   "0x23AA7F"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x23FECA",
+  "en": "When a POKéMON battle starts, the one\\nat the left of the list goes out first.\\pSo, when you get more POKéMON in your\\nparty, try switching around the order\\lof your POKéMON.\\pIt could give you an advantage.",
+  "es": "Cuando empieza un combate POKéMON,\\nel que está a la izquierda de la lista\\lsale a luchar primero.\\pAsí que, cuando tengas varios POKéMON\\nen tu equipo, prueba a cambiar el orden.\\pEn algunos casos, podría darte ventaja.",
+  "sitios": [
+   "0x23FEC3"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x240094",
+  "en": "That PC in the corner there is\\nfor any POKéMON TRAINER to use.\\pNaturally, that means you’re welcome\\nto use it, too.",
+  "es": "Ese PC de la esquina es para el uso\\nde cualquier ENTRENADOR POKéMON.\\pEso quiere decir que tú también\\nlo puedes usar, claro.",
+  "sitios": [
+   "0x240065"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2402EE",
+  "en": "The clerk says they’re all sold out.\\nI can’t buy any POKé BALLS.",
+  "es": "No puedo comprar POKé BALLS…\\nEl encargado dice que están agotadas.",
+  "sitios": [
+   "0x2402D3"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x240593",
+  "en": "There’s a stone cavern at the edge\\nof town.\\pI’ve heard you can find rare stones\\nthere.",
+  "es": "Hay una caverna de roca en la otra\\npunta del pueblo.\\pCreo que puedes encontrar piedras\\nraras por allí.",
+  "sitios": [
+   "0x240583"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x241854",
+  "en": "What’s in vogue? Why, it has to be\\n“{STR_VAR_1}”!\\pI can’t imagine what life would be like\\nwithout “{STR_VAR_1}”!",
+  "es": "¿Qué es lo que está de moda? ¡Pues\\n“{STR_VAR_1}”, claro!\\p¡No puedo imaginarme lo que sería la\\nvida sin “{STR_VAR_1}”!",
+  "sitios": [
+   "0x241523"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2422B6",
+  "en": "Gorge your eyes on this!\\pIt’s a SILK SCARF. It’s right at the\\ncutting edge of fashion, yeah!\\pOh, I can see your eyes twinkling!\\nYou appreciate my dazzling style!\\pOh, you’re a delight!\\nHere you go. I want you to have it!",
+  "es": "¡Recrea la vista en esto!\\pEs un PAÑUELO de SEDA.\\nEs lo último de lo último.\\lUna preciosidad.\\pAjá, ya veo que te gusta…\\n¡Te brillan los ojos y todo!\\p¡Me has caído bien!\\n¡Toma, te lo voy a dar!",
+  "sitios": [
+   "0x242277"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24257A",
+  "en": "Welcome to the HERB SHOP, home of\\neffective and inexpensive medicine!",
+  "es": "Hola. Éste es el HERBOLARIO. Nuestras\\nmedicinas son baratas y eficaces.",
+  "sitios": [
+   "0x242516"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2429DB",
+  "en": "Hey, how’s it going, CHAMPION-\\nbound {PLAYER}?\\pLAVARIDGE’s GYM LEADER FLANNERY\\nuses FIRE-type POKéMON.\\pHer passion for POKéMON burns stronger\\nand hotter than a volcano.\\pDon’t get too close to her--you’ll burn!\\nHose her down with water and then\\lgo for it!",
+  "es": "Eh, ¿cómo lo llevas, {PLAYER}?\\n¿Camino del CAMPEONATO?\\pCANDELA, la LÍDER del GIMNASIO\\nde LAVACALDA, usa POKéMON\\lde tipo FUEGO.\\pSu pasión por los POKéMON es más\\nardiente que la lava de un volcán.\\p¡No te acerques mucho a ella\\nsi no quieres salir ardiendo!\\p¡Bájale los humos! ¡Ve a por ella!",
+  "sitios": [
+   "0x242995"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x243B53",
+  "en": "I think POKéMON get closer to their\\nTRAINERS if they spend time together.\\pThe longer the better.\\nThat’s what I think.",
+  "es": "Creo que los POKéMON se van uniendo\\nmás a los ENTRENADORES a medida\\lque van pasando más tiempo juntos.\\pCuanto más tiempo, mejor.\\nEso creo.",
+  "sitios": [
+   "0x243B43"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x243D35",
+  "en": "I’m having a hard time deciding if I\\nshould make my SKITTY evolve or not.\\pI only have to use this MOON STONE,\\nbut it’s so hard to decide…\\pIf I make it evolve, it will become\\nmuch stronger.\\pBut it will look so different, too.",
+  "es": "No acabo de decidirme sobre si quiero\\nque mi SKITTY evolucione o no…\\pSólo tengo que usar la PIEDRA LUNAR,\\npero es una decisión tan difícil…\\pSi lo hago evolucionar, será mucho\\nmás fuerte…\\pPero también tendrá otro aspecto…",
+  "sitios": [
+   "0x243D12"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x245478",
+  "en": "I’m the MOVE TUTOR.\\pI know all the moves that POKéMON\\nlearn--every one of them--and I can\\lteach POKéMON those moves.\\pI can teach a move to a POKéMON\\nof yours if you’d like.\\pI’ll do it for a HEART SCALE.\\nI’m collecting those now.",
+  "es": "Soy el TUTOR de MOVIMIENTOS.\\pMe sé todos los movimientos que\\naprenden los POKéMON. Todos, toditos,\\ltodos. Y además los puedo enseñar.\\pSi quieres, puedo enseñar a uno\\nde tus POKéMON un movimiento.\\pLo haré por una insignificante ESCAMA\\nCORAZÓN. Es que las colecciono.",
+  "sitios": [
+   "0x2453B5"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x246776",
+  "en": "You can’t consider yourself a real\\nTRAINER if you don’t have faith\\lin your POKéMON.\\pOnly those people who can believe\\nin their battling POKéMON can win\\lthrough to the very end.",
+  "es": "¡Nadie puede considerarse ENTRENADOR\\nsi no tiene fe en sus POKéMON!\\pSólo aquellos que confían plenamente\\nen la habilidad de sus POKéMON podrán\\lllegar hasta el final.",
+  "sitios": [
+   "0x246766"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x247109",
+  "en": "Let me see your POKéMON.\\nI’ll check to see how much it likes you.\\pOh.\\nYour POKéMON…",
+  "es": "Déjame que vea a tu POKéMON.\\nQuiero saber cuánto te quiere…\\pAjá…\\nTu POKéMON…",
+  "sitios": [
+   "0x247051"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24738D",
+  "en": "Far away, deep in EVER GRANDE CITY,\\nis the POKéMON LEAGUE.\\pThe TRAINERS who gather there are\\nall frighteningly well skilled.",
+  "es": "Lejos, muy lejos, en CIUDAD COLOSALIA,\\nestá la LIGA POKéMON.\\pLos ENTRENADORES que se reúnen\\nallí son espeluznantemente buenos.",
+  "sitios": [
+   "0x24737D"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24740A",
+  "en": "In the POKéMON LEAGUE, I think the\\nrules say that you have to battle the\\lELITE FOUR all in a row.\\pIf you lose to any of them, you have\\nto begin your challenge again from the\\lfirst one.",
+  "es": "Según las reglas de la LIGA POKéMON,\\ntienes que luchar contra los miembros\\ldel ALTO MANDO uno tras otro, seguidos.\\pSi pierdes contra alguno de ellos, debes\\ncomenzar otra vez desde el primero.",
+  "sitios": [
+   "0x247386"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2474FB",
+  "en": "What color is your TRAINER CARD?\\nMine’s copper!",
+  "es": "¿De qué color es tu FICHA de\\nENTRENADOR? ¡La mía es de color cobre!",
+  "sitios": [
+   "0x2474E2"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24768B",
+  "en": "In the HOENN region, there are three\\nPOKéMON that represent the power of\\lrock, ice, and steel.\\pEach of them is said to hide away deep\\ninside caves.\\pThat’s the story I heard when I was\\njust a little kid.",
+  "es": "En la región de HOENN, hay tres\\nPOKéMON que representan el poder\\lde la roca, el hielo y el acero.\\pCada uno de ellos se esconde\\nen lo más profundo de una cueva.\\pÉsa es la historia que me contaban\\ncuando era pequeñito.",
+  "sitios": [
+   "0x24767B"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2478E3",
+  "en": "Er-hem!\\pI am the POKéMON FAN CLUB’s most\\nimportant person, the CHAIRMAN’s\\lyounger brother.\\pI’m here enjoying my vacation with\\nPOKéMON, yes, indeed.",
+  "es": "Ejem…\\pSoy la persona más importante del CLUB\\nde FANS de POKéMON: el hermano menor\\lde nuestro PRESIDENTE.\\pEstoy aquí disfrutando de unas\\nmerecidas vacaciones con mis POKéMON.",
+  "sitios": [
+   "0x24781F"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x247CDA",
+  "en": "Check out this {STR_VAR_2}!\\pIt’s the {STR_VAR_2} that I caught\\nyesterday to celebrate my birthday!\\pOh, I can see that you want it!\\nAfter all, it’s priceless!\\pI’ll tell you what. I might be willing\\nto trade it for a {STR_VAR_1}.",
+  "es": "¿Qué te parece este {STR_VAR_2}?\\p¡Es el {STR_VAR_2} que atrapé ayer\\npara celebrar mi cumpleaños!\\p¡Se te ve en la mirada que lo quieres!\\nNo me extraña, ¡no tiene precio!\\pTe diré algo. Si quieres,\\nte lo cambio por tu {STR_VAR_1}.",
+  "sitios": [
+   "0x247C4E"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x247FAF",
+  "en": "People were saying they saw a POKéMON\\nflying high above HOENN.\\pIs it flying around all the time?\\nDoesn’t it need to rest somewhere?",
+  "es": "La gente dice que han visto un POKéMON\\nde tipo VOLADOR sobre HOENN.\\pDicen que no para de dar vueltas…\\n¿No necesita descansar nunca?",
+  "sitios": [
+   "0x247F73"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24815C",
+  "en": "I can’t see MIRAGE ISLAND today…",
+  "es": "Hoy no se ve la ISLA ESPEJISMO…",
+  "sitios": [
+   "0x248141"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2482FB",
+  "en": "You’re…\\nAh, you must be {PLAYER}{KUN}, right?\\pThank you for playing with WALLY a\\nlittle while ago.\\pHe’s been frail and sickly ever\\nsince he was a baby.\\pWe’ve sent him to stay with my relatives\\nin VERDANTURF TOWN for a while.\\pThe air is a lot cleaner there\\nthan it is here.\\pWhat’s that? Where’s WALLY?\\nHe’s already left, our WALLY.\\pI wonder where he could have\\ngotten by now?",
+  "es": "Tú eres…\\nSí, tú eres {PLAYER}{KUN}, ¿verdad?\\pGracias por jugar con BLASCO\\nhace un rato.\\pEl pobrecito siempre ha sido\\nun chico enfermizo.\\pLo hemos enviado con unos parientes\\nque viven en PUEBLO VERDEGAL.\\pAllí el aire está mucho más limpio\\ny es más sano que aquí.\\p¿Cómo? ¿Que dónde está BLASCO?\\n¡Ya se ha ido!\\pMe pregunto dónde estará\\nen estos momentos…",
+  "sitios": [
+   "0x2482B3"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2497BE",
+  "en": "DAD: Hm?\\pWell, if it isn’t {PLAYER}!\\nSo you’re all finished moving in?\\pI’m surprised that you managed to\\nget here by yourself.\\pOh, I see.\\nYou’re with your POKéMON.\\pHm… Then I guess you’re going to\\nbecome a TRAINER like me, {PLAYER}.\\pThat’s great news!\\nI’ll be looking forward to it!",
+  "es": "PAPÁ: ¿Eh?\\p¡Anda, si es mi {PLAYER}!\\n¿Ya habéis terminado\\lcon la mudanza?\\pMe sorprende que hayas\\nllegado aquí sin guía.\\pAh, claro, estás con un buen\\nPOKéMON…\\pEntonces quieres entrenar POKéMON\\ncomo yo, ¿no, {PLAYER}?\\p¡Maravilloso!\\n¡También es mi mayor deseo!",
+  "sitios": [
+   "0x248A63"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24B921",
+  "en": "NORMAN became our town’s new\\nGYM LEADER.\\pI think he called his family over from\\nsomewhere far away.",
+  "es": "NORMAN se convirtió en el nuevo\\nLÍDER de nuestro GIMNASIO.\\pCreo que se ha traído a toda\\nsu familia desde muy lejos.",
+  "sitios": [
+   "0x24B911"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24C024",
+  "en": "Umm… If this goes here, and that\\ngoes over there…\\pThen where does this thing go?\\nAnd what about that doohickey?\\pAaargh! I can’t make heads or tails\\nof this!",
+  "es": "A ver… Si esto va aquí\\ny aquello va allá…\\p¿Dónde va esto entonces?\\n¿Y qué es esta cosa?\\p¡Aaaaah!\\n¡No entiendo nada de nada!",
+  "sitios": [
+   "0x24BF83"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24C40A",
+  "en": "MR. BRINEY: Ah, {PLAYER}{KUN}!\\nIt’s been too long!\\pAye, since I met you, this old sea dog’s\\nbeen feeling frisky!\\pSo I’ve decided to help DOCK make\\na ferry.\\pAye, after all, a ferry would be able\\nto carry a lot of people.\\pBut, you know, that DOCK is really\\nsomething special.\\pWith his knack for technology and\\nmy experience, I’m sure that we can\\lbuild one great ship, aye!",
+  "es": "SR. ARENQUE: ¡Anda, {PLAYER}{KUN}!\\n¡Cuánto tiempo!\\pDesde que te conocí, me he\\nsentido la mar de inquieto.\\pAsí que he decidido ayudar a\\nMUÉLLEZ a construir el ferry.\\p¡Imagina cuánta gente podría\\ntransportar en cada viaje!\\p¿Sabes? Este MUÉLLEZ es\\nun tipo especial de verdad.\\pUniendo sus conocimientos\\ny mi experiencia, haremos\\lun gran barco, ¡ya lo creo!",
+  "sitios": [
+   "0x24C01D"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24CB6A",
+  "en": "So, like, I couldn’t find myself any\\nPOKéMON that were, like, for me.\\pSo, I figured, like, hey, I should file\\na complaint to the guy there?\\pAnd he wouldn’t hear me out, like, hey!\\nSo, like, total bummer, man!\\pHey, like, you! Zip it, you know?\\nJust, you know, take this!",
+  "es": "Mi problema es que no he encontrado\\nni un POKéMON que me mole, ¿sabes?\\pAsí que decidí ir a montarle un pollo\\nal pibe ese de allí, pues porque sí.\\pY el tronco pasó de mí…\\nNo se enrolló nada, ¿entiendes?\\pIgualito, igualito… ¡que tú! Pues vale,\\nya lo pillo, colega, pero toma esto.",
+  "sitios": [
+   "0x24CA66"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24DBAA",
+  "en": "Hi, hi! I’m the NAME RATER!\\nI’m the fortune-teller of names!\\pI shall be pleased to rate your\\nPOKéMON’s nickname.",
+  "es": "¡Je, je! ¡Hola! ¡Soy el INSPECTOR\\nde los MOTES! ¡El adivinador de nombres!\\pEstaré encantado de evaluar\\nel nombre de tu POKéMON, je, je.",
+  "sitios": [
+   "0x24DAC5"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x24E40A",
+  "en": "The POKéMON of a TRAINER who has\\nentered a POKéMON CONTEST…\\lThat, I would like to see.",
+  "es": "Ya me gustaría ver al POKéMON de algún\\nENTRENADOR que haya participado\\len algún CONCURSO POKéMON…",
+  "sitios": [
+   "0x24E186"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2519DD",
+  "en": "My POKéMON has a HASTY nature.\\pIt has higher SPEED compared to\\nmy other POKéMON.\\pMaybe their nature has something to\\ndo with the stat gains of POKéMON.",
+  "es": "Mi POKéMON tiene una naturaleza\\nACTIVA.\\pComparado con otros POKéMON,\\nsu VELOCIDAD es mayor.\\pQuizás la naturaleza de los POKéMON\\nesté relacionada con cómo mejoran\\lalgunas habilidades más que otras.",
+  "sitios": [
+   "0x2519CD"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x251B0F",
+  "en": "Want a tip for battling?\\pI’d say it’s raising different kinds\\nof POKéMON in a balanced manner.\\pIt’s no good to make just one\\nPOKéMON strong.\\pIf it has a type disadvantage,\\nit might not stand a chance.",
+  "es": "¿Quieres un consejo?\\pDebes entrenar POKéMON\\nde distintos tipos de manera\\lequilibrada.\\pNo es buena idea tener un único\\nPOKéMON fuerte.\\pSi su tipo le pone en desventaja\\nen un combate, no tendrá\\lninguna oportunidad.",
+  "sitios": [
+   "0x251AFF"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2520B1",
+  "en": "Hey, how’s it going, CHAMPION-\\nbound {PLAYER}?\\pWATTSON, the LEADER of MAUVILLE\\nGYM, uses ELECTRIC-type POKéMON.\\pIf you challenge him with WATER-type\\nPOKéMON, he’ll zap them! Bzzt!\\pAnd, he’s put in switch-controlled\\ndoors all over his GYM! Eccentric!\\pHey, go for it!",
+  "es": "Eh, ¿cómo lo llevas, {PLAYER}?\\n¿Camino del CAMPEONATO?\\pERICO, el LÍDER del GIMNASIO\\nde MALVALONA, usa POKéMON\\lde tipo ELÉCTRICO.\\p¡Si le desafías con POKéMON\\nde tipo AGUA, te fulminará!\\p¡Y además ha puesto por todo\\nel GIMNASIO puertas controladas\\lpor interruptores! Mira que es rarito…\\pBueno, ¡ve a por él!",
+  "sitios": [
+   "0x25206B"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2538E1",
+  "en": "Woohoo!\\pI hear people call me the ROCK SMASH\\nGUY, but I find that sort of degrading.\\pI think I deserve a bit more respect,\\nlike maybe the ROCK SMASH DUDE.\\pWoohoo!\\pAnyways, your POKéMON look pretty\\nstrong.\\pI like that!\\nHere, take this HIDDEN MACHINE!",
+  "es": "¡Chubidubidú!\\pAlgunos me llaman el “MACHACARROCAS”,\\npero me parece que no es respetuoso.\\pMerezco más consideración. Algo así\\ncomo el “MAESTRO GOLPE ROCA”.\\p¡Chubidubidú!\\pGuau, tus POKéMON parecen bastante\\nfuertes.\\p¡Así me gusta! ¡Como premio te doy\\nesta MÁQUINA OCULTA!",
+  "sitios": [
+   "0x2538B5"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x254392",
+  "en": "This is MAUVILLE GAME CORNER.",
+  "es": "Éste es el CASINO de MALVALONA.",
+  "sitios": [
+   "0x253AEF"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x254DD3",
+  "en": "That man over there, he says weird\\nthings!\\pHe’s funny in a weird way.\\nI doubt I’ll forget about him!",
+  "es": "¡Ese hombre de ahí dice unas cosas\\nmuy raras!\\pEn cierto modo tiene gracia.\\nCreo que no le olvidaré fácilmente.",
+  "sitios": [
+   "0x254DBA"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x254F6A",
+  "en": "Did you know that you can link battle\\nat the COLOSSEUM here?\\pThey put up your record on the wall\\nfor everyone to see.\\pIt’s embarrassing if you lose more\\noften than you win…",
+  "es": "¿Sabes que puedes luchar contra un\\namigo en el COLISEO?\\pCuando consigues un récord, lo ponen\\nen la pared para que lo vean todos.\\pImagínate el papelón si pierdes muchas\\nmás veces de las que ganas…",
+  "sitios": [
+   "0x254F63"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25505E",
+  "en": "There are items that temporarily\\nelevate the stats of POKéMON.\\pThe ones I know you use in battle\\nare X ATTACK and X DEFEND…\\pI do believe that there are others\\nlike them.",
+  "es": "Hay objetos que aumentan\\nde forma temporal las habilidades\\lde los POKéMON.\\pSé que durante el combate se puede\\nusar ATAQUE X y DEFENSA X…\\pPero creo que hay más objetos\\npor el estilo.",
+  "sitios": [
+   "0x25504E"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25524B",
+  "en": "Hello and welcome to the DEVON\\nCORPORATION.\\pWe’re proud producers of items and\\nmedicine that enhance your life.",
+  "es": "Buenos días. Estás en DEVON S.A.\\pSomos los orgullosos fabricantes\\nde miles de objetos y medicinas\\lque hacen la vida más fácil.",
+  "sitios": [
+   "0x25521D",
+   "0x255227"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x255B66",
+  "en": "We’re developing a device for talking\\nwith POKéMON.\\pBut we haven’t had much success…",
+  "es": "Estamos desarrollando un dispositivo\\npara hablar con los POKéMON.\\pBueno, la verdad es que todavía no\\nhemos conseguido gran cosa…",
+  "sitios": [
+   "0x2557AE"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x256574",
+  "en": "I’m MR. STONE, the PRESIDENT of\\nthe DEVON CORPORATION.\\pI’d just got word about you!\\pYou saved our staff not just once,\\nbut twice!\\pI have a favor to ask of an amazing\\nperson like you.\\pI understand that you’re delivering\\na package to SLATEPORT’s SHIPYARD.\\pWell, on the way, could you stop off in\\nDEWFORD TOWN?\\pI was hoping that you’d deliver a\\nLETTER to STEVEN in DEWFORD.",
+  "es": "Soy el SR. PEÑAS, el PRESIDENTE\\nde DEVON S.A.\\p¿Puedo hablar contigo un segundo?\\pNos has salvado no sólo una vez,\\n¡sino dos veces!\\pEres una persona asombrosa…\\ny quisiera pedirte un favor.\\pTengo entendido que vas a llevar\\nun paquete a los ASTILLEROS\\lque hay en CIUDAD PORTUAL.\\p¿Podrías parar de camino un\\nsegundo en PUEBLO AZULIZA?\\pTe agradecería que le entregaras\\nuna CARTA a MÁXIMO en AZULIZA.",
+  "sitios": [
+   "0x256435"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25801D",
+  "en": "The blackboard lists status changes\\nthat may affect POKéMON in battle.",
+  "es": "En la pizarra hay notas sobre los\\ncambios de estado que pueden afectar\\la los POKéMON durante un combate.",
+  "sitios": [
+   "0x257E17"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x258D0A",
+  "en": "My POKéMON has a NAIVE nature, and my\\nfriend’s has a JOLLY nature.\\pIt’s fascinating how POKéMON have\\npersonalities!",
+  "es": "Mi POKéMON tiene una naturaleza\\nINGENUA y el de mi amigo tiene\\luna naturaleza ALEGRE.\\p¡Es increíble ver cómo cada POKéMON\\ntiene una personalidad diferente!",
+  "sitios": [
+   "0x258CF1"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x258EFB",
+  "en": "I’m buying some PARLYZ HEALS and\\nANTIDOTES.\\pJust in case I run into SHROOMISH\\nin PETALBURG WOODS.",
+  "es": "Estoy comprando ANTIPARALIZACIÓN\\ny ANTÍDOTOS.\\pPor si acaso caigo sobre un SHROOMISH\\nen el BOSQUE PETALIA…",
+  "sitios": [
+   "0x258EE2"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2591BB",
+  "en": "Oh, it’s so hard every day…\\pWhat’s hard?\\nYou need to ask?\\pIt’s trying to figure out what to\\nmake for meals every day.\\pIt really isn’t easy coming up with\\nmeals every day.",
+  "es": "Cada día es tan duro…\\p¿Que qué es duro?\\n¿Hace falta preguntar?\\pPues levantarse para ir\\na trabajar, claro.\\pLlevo fatal lo de madrugar…",
+  "sitios": [
+   "0x2591AB"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x259B7F",
+  "en": "That determined expression…\\nThat limber way you move…\\lAnd your well-trained POKéMON…\\pYou’re obviously a skilled TRAINER!\\pNo, wait, don’t say a word.\\nI can tell just by looking at you.\\pI’m sure that you can put this\\nHIDDEN MACHINE to good use.\\pNo need to be modest or shy.\\nGo on, take it!",
+  "es": "Esa expresión decidida…\\nEsa manera de caminar…\\lEsos POKéMON tan bien entrenados…\\pSin duda tú sabes entrenar POKéMON.\\pNo, espera, no digas nada.\\nMe basta con mirarte…\\pEstoy seguro de que puedes\\ndar buen uso a esta MO.\\pNada de falsa modestia…\\nAnda, toma.",
+  "sitios": [
+   "0x259B4D"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x259E32",
+  "en": "The TRAINER’S SCHOOL is excellent.\\pIf you study there, you could even\\nbecome a GYM LEADER.",
+  "es": "La ESCUELA de ENTRENADORES\\nes excelente.\\pSi estudias allí, es probable que un día\\nllegues a ser LÍDER de GIMNASIO.",
+  "sitios": [
+   "0x259E22"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x259EFF",
+  "en": "DEVON CORPORATION’s workers live in\\nthis building.",
+  "es": "Los empleados de DEVON S.A.\\nviven en este edificio.",
+  "sitios": [
+   "0x259EE5"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x259F86",
+  "en": "Way back in the old days, DEVON was just\\na teeny, tiny company.",
+  "es": "Hace mucho, mucho tiempo, DEVON no\\nera más que una mini-empresa de nada.",
+  "sitios": [
+   "0x259F46"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25A122",
+  "en": "For my own POKéMON, I give them\\nperfectly suited nicknames!\\pIt’s my expression of, uh…\\noriginality, yes, that’s it!",
+  "es": "Yo siempre pongo motes estupendos\\na mis POKéMON.\\pAsí puedo demostrar al mundo\\nlo original que soy, je, je.",
+  "sitios": [
+   "0x25A0FF"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25A6F1",
+  "en": "Yo, how’s it going, CHAMPION-\\nbound {PLAYER}?\\pFORTREE GYM LEADER WINONA is\\na master of FLYING-type POKéMON.\\pShe’s waiting at the back of this GYM,\\nbehind the rotating doors.\\pShe’s waiting for new challengers\\nwho are trying to take wing!\\pOkay, go for it!",
+  "es": "Eh, ¿cómo lo llevas, {PLAYER}?\\n¿Camino del CAMPEONATO?\\pALANA, la LÍDER del GIMNASIO\\nde ARBORADA, es una maestra\\lde los POKéMON de tipo VOLADOR.\\pElla está al fondo del GIMNASIO,\\ntras las puertas giratorias.\\pEstá esperando a los ENTRENADORES\\nque quieren volar a lo más alto.\\pMuy bien, ¡adelante!",
+  "sitios": [
+   "0x25A6AB"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25B37C",
+  "en": "Listen, kid, are you working\\non a POKéDEX?\\pHmm… Go to the SAFARI ZONE.\\nThat’s my suggestion.",
+  "es": "Oye, dime, ¿estás intentando\\ncompletar tu POKéDEX?\\pPues entonces ve a la ZONA SAFARI,\\nen la RUTA 121. No te arrepentirás.",
+  "sitios": [
+   "0x25B363"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25B61F",
+  "en": "SUPER REPEL lasts a long time,\\nand it gets the job done.\\pIt’s much better than an ordinary\\nREPEL.",
+  "es": "Un SUPERREPELENTE dura mucho tiempo y\\nes de lo más práctico.\\pEs muchísimo mejor que\\nel REPELENTE normal.",
+  "sitios": [
+   "0x25B606"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25BA66",
+  "en": "While speaking about POKéDEXES,\\nI remembered something.\\pI met this TRAINER, STEVEN, when\\nI was searching for rare stones.\\pHoo, boy, he had some amazing POKéMON\\nwith him.\\pThey weren’t just rare, they were\\ntrained to terrifying extremes!\\pHe might even be stronger than the\\nGYM LEADER in this town…",
+  "es": "Hablando de POKéDEX, me acabo\\nde acordar de algo…\\pConocí a un ENTRENADOR, MÁXIMO se\\nllamaba, mientras buscaba rocas raras.\\pJo, jo, jo, llevaba consigo POKéMON\\nextraordinarios.\\pNo eran sólo poco comunes, sino que\\nademás estaban muy bien entrenados.\\pEs posible que este chico sea más\\nfuerte que la LÍDER del GIMNASIO\\lde este pueblo.",
+  "sitios": [
+   "0x25BA56"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25BC9F",
+  "en": "By being together with POKéMON,\\npeople make more and more friends.\\pAnd that brings the world closer\\ntogether. I think it’s wonderful!",
+  "es": "Cuando va con sus POKéMON,\\nla gente hace muchos amigos.\\pAsí, todos tienen cada vez más\\namigos y son más felices.\\l¿No te parece maravilloso?",
+  "sitios": [
+   "0x25BBEF"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25C6E0",
+  "en": "I’m the GAME DESIGNER.\\pOh, is that right?\\nYou’re working on a POKéDEX?\\pIt’s tough trying to complete it,\\nbut don’t give up.\\pIf you do complete it, please come\\nshow me.",
+  "es": "Yo soy el DISEÑADOR del JUEGO.\\p¿Ah, sí? ¿Estás trabajando\\nen una POKéDEX?\\pCuesta trabajo completarla,\\npero tú no desistas.\\pY, cuando esté completa,\\nven a verme.",
+  "sitios": [
+   "0x25C667"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25CDB7",
+  "en": "Welcome to LILYCOVE MUSEUM.\\pPlease take the time to enjoy our\\ncollection of fantastic artwork\\lfeaturing POKéMON.",
+  "es": "Hola. Estás en el MUSEO de CALAGUA.\\pTe rogamos que entres y disfrutes\\nde nuestra extraordinaria colección\\lde arte sobre temática POKéMON.",
+  "sitios": [
+   "0x25CC27"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25EC7C",
+  "en": "Yippee!\\pThe lady at the reception counter\\ngave me a case for {PO}{KE}{BL}{OC}{K}S!",
+  "es": "¡Yupiiii!\\p¡La señora de la recepción me ha\\ndado un TUBO para los {PO}{KE}{BL}{OC}{K}S!",
+  "sitios": [
+   "0x25EC6A"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25F6BA",
+  "en": "This POKéMON won the BEAUTY CONTEST\\nhere before.\\pWell, guess what? Today, I made it\\nwin a SMARTNESS CONTEST!\\pMy abilities scare even me…",
+  "es": "Este POKéMON ya ha ganado\\nel CONCURSO de BELLEZA…\\p¿Y sabes qué? ¡Hoy ha ganado\\nel CONCURSO de INGENIO!\\pSoy tan bueno que no me lo creo…",
+  "sitios": [
+   "0x25F3F3"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x262D22",
+  "en": "Huh? What? What’s that?\\pI’m not near awake yet…\\nYou can have this…",
+  "es": "¿Eh? ¿Qué? ¿Cómo?\\pEstaba durmiendo…\\nToma esto y déjame descansar…",
+  "sitios": [
+   "0x262CEE"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x262F05",
+  "en": "Oh, my, my! Are you traveling alone?\\nBut you’re so young! Good for you!\\pI’m sure my kids could learn a thing\\nor two from you!\\pMe? I’m a master of {PO}{KE}{BL}{OC}{K}S.\\pIf I get serious just a little, why,\\nI can concoct great {PO}{KE}{BL}{OC}{K}S.\\pWould you like to learn from me,\\na master of {PO}{KE}{BL}{OC}{K}S?",
+  "es": "¡Ahí va! ¿Estás viajando sin compañía?\\n¡Si eres muy joven! ¡Qué valiente eres!\\pSeguro que mis hijos podrían aprender\\nun par de cosas de ti.\\pYo soy la MAESTRA de los {PO}{KE}{BL}{OC}{K}S.\\pSi me pongo un poco en serio, vaya,\\nhago unos {PO}{KE}{BL}{OC}{K}S increíbles.\\p¿Te apetece aprender un par\\nde cosas de mí?",
+  "sitios": [
+   "0x262DBB"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x263533",
+  "en": "This planet’s biggest mysteries are\\nat the bottom of the sea.\\pSomebody said that, but I don’t know…",
+  "es": "“Los mayores misterios de nuestro\\nplaneta están en el fondo del mar.”\\pNo me acuerdo de quién dijo eso…",
+  "sitios": [
+   "0x263523"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x263B18",
+  "en": "Learn to use items properly.\\nThat’s basic, really.",
+  "es": "Aprende a usar bien los objetos.\\nEs algo verdaderamente fundamental.",
+  "sitios": [
+   "0x263A9B"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x263DBC",
+  "en": "Hmm…\\pAn attacking move…\\nOr a defensive move…\\pIt’s no easy matter to decide which TM\\nmoves should be taught to POKéMON…",
+  "es": "Mmmm…\\pUn movimiento de ATAQUE…\\nUn movimiento de DEFENSA…\\pNo es fácil decidir qué movimientos de\\nMT hay que enseñar a un POKéMON…",
+  "sitios": [
+   "0x263D59"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x264031",
+  "en": "This place is full of cute DOLLS.\\pI should buy some for me, instead of\\njust for my children.",
+  "es": "Esto está lleno de MUÑECOS preciosos.\\p¡En vez de comprarlos para los niños,\\ndebería comprarme uno yo!",
+  "sitios": [
+   "0x263FDA"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2643CF",
+  "en": "Don’t they have set dates for their\\nclear-out sales?\\pI watch TV, but they never show any\\ncommercials.",
+  "es": "¿Todavía no saben cuándo\\nvan a hacer la liquidación?\\pAquí nadie sabe decirme nada…",
+  "sitios": [
+   "0x2641E6"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2662C6",
+  "en": "If I win a whole lot of link battles\\nand show everyone how good I am,\\lI might get a fan following!",
+  "es": "Si gano un montón de combates\\nen conexión y demuestro a todos\\llo buena que soy…,\\p¡puede que consiga mi propio\\nclub de fans!",
+  "sitios": [
+   "0x2662BF"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x268140",
+  "en": "MOSSDEEP has mainly sunny weather,\\nand its winds are stable.\\pIt’s an ideal location for launching\\nrockets.",
+  "es": "ALGARIA suele tener buen tiempo\\ny vientos estables.\\pEs el mejor lugar para lanzar cohetes\\nal espacio exterior.",
+  "sitios": [
+   "0x267E55"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26A501",
+  "en": "WALLACE is rumored to be the toughest\\nTRAINER in the whole HOENN region.\\pThis town’s GYM is led by the TRAINER\\nwho taught WALLACE.\\pBut the ELITE FOUR… They’re said to be\\neven stronger than WALLACE’s mentor.\\pHow strong could they be?",
+  "es": "Dicen que PLUBIO es el mejor\\nENTRENADOR de HOENN.\\pEl GIMNASIO de este lugar está\\ndirigido por el maestro de PLUBIO.\\pPero los del ALTO MANDO… son aún\\nmás fuertes que el mentor de PLUBIO.\\pNo me lo puedo ni imaginar…",
+  "sitios": [
+   "0x26A4CF"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26A941",
+  "en": "For thirty years I’ve remained in\\nSOOTOPOLIS honing my skills.\\pI developed a shattering TM.\\nI bequeath it to you!",
+  "es": "Llevo treinta años en ARRECÍPOLIS\\nperfeccionando mis habilidades.\\pHe creado una MT demoledora.\\n¡Y ahora quiero que la tengas tú!",
+  "sitios": [
+   "0x26A8FA"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26AA4B",
+  "en": "MT. PYRE…\\pAt its peak are two orbs placed side\\nby side. Did you know?",
+  "es": "El MONTE PÍRICO…\\p¿Sabías que en la cumbre hay\\ndos esferas, una al lado de otra?",
+  "sitios": [
+   "0x26AA1B"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26AB44",
+  "en": "You’re a POKéMON TRAINER, aren’t you?\\pSOOTOPOLIS’s JUAN has many fans.\\nEven more than his student WALLACE!\\pDo you have any?",
+  "es": "Tú entrenas POKéMON, ¿verdad?\\pGALANO, de ARRECÍPOLIS, tiene muchos\\nfans. ¡Más que su alumno PLUBIO!\\p¿Y tú? ¿Tienes alguno?",
+  "sitios": [
+   "0x26AB16"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26AE46",
+  "en": "There appears to be some connection\\nbetween SOOTOPOLIS and MT. PYRE.\\pMy friends and I did some research on\\nit at the lab where I used to work.",
+  "es": "Parece que hay algún tipo de conexión\\nentre ARRECÍPOLIS y el MONTE PÍRICO.\\pEstuvimos investigando sobre eso\\nen el laboratorio donde trabajaba.",
+  "sitios": [
+   "0x26AE36"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26AF63",
+  "en": "Hello! You’re our first guest in\\na good while.\\pYou’ve brightened up my day, so I’ll\\ngive you a big WAILMER DOLL.",
+  "es": "¡Hola! Hacía un siglo que no\\nvenía ningún cliente…\\pMe has alegrado el día, así que quiero\\ndarte este enorme MUÑECO WAILMER.",
+  "sitios": [
+   "0x26AF09"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26B07E",
+  "en": "An underwater volcano erupted and\\nforced itself up from the depths.\\pIts crater emerged from the sea and\\nbecame filled with rainwater.\\pThat’s how SOOTOPOLIS CITY came into\\nbeing.",
+  "es": "Un volcán submarino entró en erupción\\ny surgió desde el fondo del mar.\\pUna vez emergido, su cráter\\nse llenó de agua de lluvia.\\pY así nació ARRECÍPOLIS.",
+  "sitios": [
+   "0x26B06E"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26B33D",
+  "en": "Do you know the POKéMON SEEDOT?\\nIt’s hardly ever seen in SOOTOPOLIS.\\pAnyway, I love big SEEDOT.\\nThe bigger the better.\\pBut my younger brother, he says that\\nLOTAD is bigger.\\pThat’s silly.\\nSEEDOT has to be bigger than that!\\pHuh? Do you have a SEEDOT with you?\\nP-p-please, show me!",
+  "es": "¿Conoces el POKéMON SEEDOT?\\nApenas se le ve en ARRECÍPOLIS.\\pPero igualmente me encanta:\\ncuanto más grande, mejor.\\pMi hermano pequeño dice que\\nLOTAD es más grande.\\p¡Qué chorrada! SEEDOT es gigantesco…\\pEh… ¿Tienes un SEEDOT?\\n¿Me lo puedes enseñar?",
+  "sitios": [
+   "0x26B1D2"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26BF67",
+  "en": "Welcome, challenger!\\nI’m SIDNEY of the ELITE FOUR.\\pI like that look you’re giving me.\\nI guess you’ll give me a good match.\\lThat’s good! Looking real good!\\pAll right! You and me, let’s enjoy\\na battle that can only be staged\\lhere in the POKéMON LEAGUE!",
+  "es": "¡Te doy la bienvenida!\\nSoy SIXTO, del ALTO MANDO.\\pMe gusta esa mirada que tienes…\\nPareces estar a mi altura…\\lSí, sí, esto pinta bien…\\p¡Muy bien! Tú y yo vamos a disfrutar\\nde un gran combate al más puro estilo\\lLIGA POKéMON.",
+  "sitios": [
+   "0x26BF35"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26C46C",
+  "en": "Welcome, my name is GLACIA\\nof the ELITE FOUR.\\pI’ve traveled from afar to HOENN\\nso that I may hone my ice skills.\\pBut all I have seen are challenges by\\nweak TRAINERS and their POKéMON.\\pWhat about you?\\pIt would please me to no end if I could\\ngo all out against you!",
+  "es": "Mi nombre es NÍVEA, del ALTO\\nMANDO.\\pHe viajado desde muy lejos hasta HOENN\\npara mejorar mis glaciales habilidades.\\pPero todo lo que he visto ha sido\\nENTRENADORES muy débiles…\\p¿Y tú, qué?\\p¡Me encantaría poder enfrentarme a ti!",
+  "sitios": [
+   "0x26C43A"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26DE30",
+  "en": "MR. BRINEY: Hold on, lass!\\nWait up, PEEKO!",
+  "es": "SR. ARENQUE: ¡Un segundo, grumete!\\n¡PEEKO, para de una vez!",
+  "sitios": [
+   "0x26DD4F"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26E4F9",
+  "en": "You’re the first TRAINER I’ve seen who\\ndeploys POKéMON so masterfully.\\pBut, I should tell you--my son is\\nstronger than you.\\pHe even took the POKéMON LEAGUE\\nchallenge, I’ll have you know.",
+  "es": "Nunca antes había visto a nadie que\\nusara los POKéMON con tanto arte.\\pNo te ofendas, pero mi hijo es\\nmás fuerte que tú.\\pHa participado incluso en el desafío\\nde la LIGA POKéMON. Que lo sepas…",
+  "sitios": [
+   "0x26E456"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26ED95",
+  "en": "My big brother’s the FOSSIL MANIAC…\\nHe’s a nice guy who loves FOSSILS…\\pHe loves digging holes, too…\\nHe dug this hole by himself…\\pYou can have this, so you can DIG\\nholes just like my big brother…",
+  "es": "Mi hermano mayor es el FOSILMANÍACO.\\nLe enseñas un fósil y se vuelve loco…\\pTambién le pirra cavar agujeros…\\nÉl mismo cavó esta cueva que ves.\\pTe voy a dar esto para que puedas\\nEXCAVAR agujeros como mi hermano.",
+  "sitios": [
+   "0x26ED57"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26F35E",
+  "en": "LANETTE: Oh! {PLAYER}{KUN}!\\pI’m sorry everything is so cluttered…\\nWhen I get engrossed in research,\\lthings end up this way…\\pThis is embarrassing… Please keep\\nthis a secret in exchange for this.",
+  "es": "AREDIA: ¡Anda! ¡{PLAYER}{KUN}!\\pPerdona el desorden, es que estoy\\nen medio de una investigación vital\\ly no tengo tiempo para nada…\\pQué vergüenza… No le digas a nadie\\nlo desastre que soy. Mira, te daré\\lesto en agradecimiento…",
+  "sitios": [
+   "0x26F2F2"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x26FF57",
+  "en": "Hehehe!\\pWith this METEORITE, that thing in\\nMT. CHIMNEY will…",
+  "es": "¡Je, je, je!\\pCon este METEORITO, lo del \\nMONTE CENIZO va a…",
+  "sitios": [
+   "0x26FD8D"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2711D8",
+  "en": "What, are you coming?\\nCome and get some, then!",
+  "es": "¿Y esto? ¿Vienes a por mí?\\n¡Pues te voy a dar una buena!",
+  "sitios": [
+   "0x271096"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x272347",
+  "en": "Hmmm…\\nNot a one to be found…",
+  "es": "Mmmm…\\nNi uno… No hay ni uno…",
+  "sitios": [
+   "0x272145"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27327F",
+  "en": "The power contained in the METEORITE…\\pBy amplifying its power with this\\nmachine, MT. CHIMNEY’s volcanic\\lactivity will instantly intensify…\\pIts energy will grow deep inside\\nthe crater and…\\lFufufu…",
+  "es": "Ese METEORITO posee un gran poder…\\pSi lo amplificamos con esta máquina,\\nla actividad volcánica del MONTE CENIZO\\laumentará al instante…\\pSu energía inundará el cráter\\ny entonces…\\lJua, jua, jua…",
+  "sitios": [
+   "0x272E27"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x274F9F",
+  "en": "All sorts of beings wander the slopes\\nof MT. PYRE…\\pThere is no telling what may happen.\\nTake this. It’s for your own good.",
+  "es": "En el MONTE PÍRICO te puedes encontrar\\ncon todo tipo de criaturas…\\pNunca se sabe qué puede pasar,\\nasí que toma esto por tu bien.",
+  "sitios": [
+   "0x274F61"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2751B8",
+  "en": "Memories of my darling SKITTY…\\nMy eyes overflow thinking about it.",
+  "es": "Cómo recuerdo a mi querido SKITTY…\\nEs que se me saltan las lágrimas…",
+  "sitios": [
+   "0x27512D"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x277532",
+  "en": "What? What? What do you want with \\nTEAM AQUA?\\pOur BOSS isn’t here! He’s gone off to\\nsnatch something important!\\p… …\\nWhere did he go?\\pWahaha! Do you really think I’d tell\\nyou something that crucial?",
+  "es": "¿Qué haces aquí? ¿Por qué vienes\\na dar la lata al EQUIPO AQUA?\\p¡Nuestro JEFE no está aquí! ¡Está en\\nla RUTA 122, de camino al MONTE PÍRICO!\\p¿Qué?\\n¿Que por qué se ha ido?\\p¡Jua, jua, jua! ¿Pero tú crees que te\\ndiría algo tan sumamente importante?",
+  "sitios": [
+   "0x2774BF"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27B20A",
+  "en": "The penetrating cold around these\\nparts is an impediment to training.\\pBut with focus, one can overcome!\\pWith this FOCUS BAND, buckle down and\\nwithstand the cold!",
+  "es": "Con este frío glacial que hace,\\nno hay quién entrene…\\pPero si uno se concentra, puede dejar\\nde sentirlo.\\pConcéntrate con esta CINTA AGUANTE y\\nenfréntate al frío.",
+  "sitios": [
+   "0x27B1DE"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27B3A1",
+  "en": "The door is locked.",
+  "es": "La puerta está cerrada.",
+  "sitios": [
+   "0x27B32B"
+  ],
+  "clase": "suelto",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27BB43",
+  "en": "Ships of this sort are rare, so I’m\\ntaking a look around.\\pHmhm…\\nThere appear to be other cabins…",
+  "es": "Los barcos de este tipo son poco\\ncomunes, así que estoy de inspección.\\pMmmm…\\nParece que hay muchos camarotes…",
+  "sitios": [
+   "0x27BAC3"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27BFFD",
+  "en": "Urrrrppp…\\pI’m getting queasy just being aboard\\nthis ship…\\pIt’s not even moving, but…",
+  "es": "Ay, ay, ay…\\pMe estoy poniendo malo en este barco…\\pEstá parado, pero da igual…",
+  "sitios": [
+   "0x27BFF6"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27C852",
+  "en": "I’m investigating this ship on behalf\\nof CAPT. STERN.\\pHe also asked me to find a SCANNER,\\nbut I haven’t had any success…",
+  "es": "Estoy investigando este barco\\nen nombre del CAP. BABOR.\\pTambién me ha pedido que encuentre\\nun ESCÁNER, pero no lo he visto aún…",
+  "sitios": [
+   "0x27C836"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27CB55",
+  "en": "The door is locked.\\p“RM. 1” is painted on the door.",
+  "es": "La puerta está cerrada.\\pEn la puerta pone “CABINA 1”.",
+  "sitios": [
+   "0x27CB25"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27EE36",
+  "en": "You found the ROOT FOSSIL.\\pIf this FOSSIL is taken, the ground\\naround it will likely crumble away…\\pTake the ROOT FOSSIL anyway?",
+  "es": "Has encontrado el FÓSIL RAÍZ.\\pSi recoges este FÓSIL, es probable\\nque el terreno se hunda…\\p¿Lo recoges de todas formas?",
+  "sitios": [
+   "0x27ED89"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27F228",
+  "en": "STEVEN: Oh, wow, {PLAYER}{KUN}.\\nI’m amazed you knew where to find me.\\pDo you, uh…maybe think of me as\\njust a rock maniac?\\pNo, that can’t be right.\\pWe battled alongside each other at\\nthe SOOTOPOLIS SPACE CENTER.\\pYou should have a very good idea\\nabout how good I am.\\pOkay, {PLAYER}{KUN}, if you’re going to mount\\na serious challenge, expect the worst!",
+  "es": "MÁXIMO: Anda, {PLAYER}{KUN}.\\nMe sorprende que me hayas encontrado.\\pDime… ¿Tú crees que las rocas\\nme encantan?\\pPues que sepas que no.\\pYa nos enfrentamos en el CENTRO\\nESPACIAL de CIUDAD ALGARIA.\\pDeberías saber de sobra que soy muy,\\npero que muy bueno.\\p¡Tú lo has querido, {PLAYER}{KUN},\\nsi buscas pelea, espérate lo peor!",
+  "sitios": [
+   "0x27F1F7"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2F34E1",
+  "en": "All decorations and furniture in your\\nSECRET BASE will be returned to your PC.\\pIs that okay?",
+  "es": "Todos los muebles y elementos de\\ndecoración de tu BASE SECRETA\\lvolverán a tu PC.\\p¿Estás de acuerdo?",
+  "sitios": [
+   "0x27F5B1",
+   "0x2F2A4F"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x286F24",
+  "en": "This is the BATTLE TOWER!\\nKeep the win streak as the toughest\\lTRAINER!",
+  "es": "¡Ésta es la TORRE BATALLA!\\n¡Nada como una buena racha\\lpara demostrar lo que vales!",
+  "sitios": [
+   "0x286D53"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x28DFCA",
+  "en": "Where the strategies of TRAINERS\\nare put to the test!\\pWelcome to the BATTLE DOME!\\pI am your guide to the SINGLE BATTLE\\nTournament.",
+  "es": "¡Aquí ponemos a prueba la táctica\\nde los ENTRENADORES!\\p¡Te doy la más calurosa bienvenida\\na la CÚPULA BATALLA!\\pYo soy la guía del TORNEO \\nde COMBATES INDIVIDUALES.",
+  "sitios": [
+   "0x28DE12"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x28FC0A",
+  "en": "Should I record your last match\\non your FRONTIER PASS?",
+  "es": "¿Quieres que tu último combate sea\\ngrabado en tu PASE del FRENTE?",
+  "sitios": [
+   "0x28F421"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x290AC3",
+  "en": "{PLAYER} has entered the BATTLE DOME!",
+  "es": "¡Aquí viene {PLAYER}! ¡Encantados de\\ntenerte en la CÚPULA BATALLA!",
+  "sitios": [
+   "0x28FE3F"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x290AE3",
+  "en": "{STR_VAR_1}\\nmatch!\\p{PLAYER} versus {STR_VAR_2}!\\pLet the battle begin!",
+  "es": "¡{STR_VAR_1}!\\p¡{PLAYER} contra {STR_VAR_2}!\\p¡Que comience el duelo!",
+  "sitios": [
+   "0x28FE9F"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x291EAE",
+  "en": "Where the hearts of TRAINERS\\nare put to the test.\\pI welcome you to the BATTLE PALACE.\\pI accept challenges to the SINGLE\\nBATTLE HALLS.",
+  "es": "¡Aquí ponemos a prueba el ánimo\\ny el arrojo de los ENTRENADORES!\\p¡Te doy la bienvenida\\nal PALACIO BATALLA!\\pYo soy el guía del COMBATE\\nsin TUTELA INDIVIDUAL.",
+  "sitios": [
+   "0x291CF3"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x295062",
+  "en": "Where the courage of TRAINERS\\nis put to the test!\\pWelcome to the BATTLE PYRAMID!\\pI am your guide to\\nthe Battle Quest.",
+  "es": "¡Aquí ponemos a prueba la valentía\\nde los ENTRENADORES!\\p¡Te doy la bienvenida\\na la PIRÁMIDE BATALLA!\\pYo soy el guía de las\\nEXPEDICIONES de COMBATES.",
+  "sitios": [
+   "0x2949F3"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x29A27A",
+  "en": "Where the battling spirit of TRAINERS\\nis put to the test!\\pI welcome you to the BATTLE ARENA!\\pI am your guide to the Set KO Tourney!",
+  "es": "¡Aquí ponemos a prueba el coraje\\nde los ENTRENADORES!\\p¡Te doy la bienvenida al DOJO BATALLA!\\p¡Soy el guía del TORNEO con JUEZ!",
+  "sitios": [
+   "0x299F19"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x29CA02",
+  "en": "Where the intelligence of TRAINERS\\nis put to the test!\\pWelcome to the BATTLE FACTORY!\\pI am your guide to the Battle Swap\\nSingle Tournament.",
+  "es": "¡Aquí ponemos a prueba el saber\\nde los ENTRENADORES!\\p¡Te doy la más calurosa bienvenida\\na la FÁBRICA BATALLA!\\pYo soy el guía del TORNEO de COMBATES\\ncon TRUEQUE INDIVIDUALES.",
+  "sitios": [
+   "0x29C8C7"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2A2A92",
+  "en": "For 70 years I have raised POKéMON!\\nI am the man they revere as\\lthe legendary top POKéMON BREEDER!\\pIf you ever become as seasoned as me,\\nyou’ll see the abilities of POKéMON\\lat a glance.\\pYou’re a TRAINER. Doesn’t it interest\\nyou to know your own POKéMON’s\\labilities?\\pHere!\\nLet’s have a look at your POKéMON!",
+  "es": "¡Llevo 70 años entrenando POKéMON!\\n¡Todos me consideran una leyenda viva\\ly me rinden sus honores!\\p¡Soy el mejor CRIAPOKéMON!\\pSi llegas a alcanzar mi maestría,\\npodrás reconocer las habilidades\\lde un POKéMON nada más verlo.\\pTú parece que sabes algo de entrenar.\\n¿Te interesa conocer las habilidades\\lde tus propios POKéMON?\\p¡Venga!\\n¡Veamos a esos POKéMON que llevas ahí!",
+  "sitios": [
+   "0x2A28E2"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2A392D",
+  "en": "Hello, this is the EXCHANGE SERVICE\\nCORNER.\\pWe exchange the Battle Points you\\nhave collected for lovely prizes.\\pPlease choose a prize from this list.",
+  "es": "Hola, éste es el CENTRO del SERVICIO\\nde CANJE.\\pAquí podemos cambiar tus PUNTOS\\nde BATALLA por fabulosos premios.\\pElige el premio que desees de la lista.",
+  "sitios": [
+   "0x2A31A6"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2A4899",
+  "en": "Howdy! When it comes to news about\\nthe BATTLE FRONTIER, I’m no. 1.\\pYou can think of me as\\nthe FRONTIER MANIAC.\\pJust checking, but you are a TRAINER,\\nisn’t that right?\\pI’ll happily share the hottest news\\nI gathered about the BATTLE FRONTIER.",
+  "es": "¡Eh, qué tal! Si quieres saber algo sobre\\nel FRENTE de BATALLA, yo soy tu hombre.\\pSe puede decir que soy\\nel FOROFO del FRENTE.\\pSólo para asegurarme,\\ntú entrenas POKéMON, ¿verdad?\\pPues estaré encantado de contarte las\\núltimas noticias del FRENTE de BATALLA.",
+  "sitios": [
+   "0x2A4786"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2A76DB",
+  "en": "I wonder if they’ll be airing interviews\\nwith tough TRAINERS today?",
+  "es": "¿Entrevistarán hoy a algún ENTRENADOR\\nde los buenos?",
+  "sitios": [
+   "0x2A76C2"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2A8765",
+  "en": "Ehehe!\\nI can tell what POKéMON are thinking!\\pPlease!\\nCan I see your POKéMON?",
+  "es": "¡Je, je, je!\\n¡Yo puedo decirte lo que piensan los\\lPOKéMON sobre esto de los combates!\\pPorfa, ¿me dejas ver tus POKéMON?",
+  "sitios": [
+   "0x2A86FD"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2A91C0",
+  "en": "My POKéMON is a {STR_VAR_2}.\\nDo you know it?\\lIt’s quite cute and rather nice.\\pThis little one, I could trade with\\npride!\\pWould you like to trade me a {STR_VAR_1}\\nfor my {STR_VAR_2}?",
+  "es": "Mi POKéMON es un {STR_VAR_2}.\\n¿Lo conoces?\\l¿A que es una monada?\\pSi quieres, te lo cambio por uno tuyo.\\p¿Qué tal cambiar tu {STR_VAR_1}\\npor mi {STR_VAR_2}?",
+  "sitios": [
+   "0x2A9141"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2A9872",
+  "en": "Buhahaha!\\pYou couldn’t tell it from looking now,\\nbut I used to be one tough TRAINER.\\pI had a reputation as the toughest\\nBEAUTY around, I tell you!\\p… … … … … …\\pWhat is it now?\\nYou don’t believe me.\\pI’m not like that blowhard woman over\\nthere. I’m actually talented!\\pLet me prove it to you.\\nI can teach your POKéMON special and\\lyet cute moves.\\pBut my lessons don’t come free.\\nHow about paying for the moves I teach\\lwith a wee bit of Battle Points?",
+  "es": "¡Ji, ji, ji, ji!\\pQuizás ahora no lo parezca, pero yo\\nen su día fui una gran ENTRENADORA.\\p¡Decían que yo era la BELLA y la bestia!\\n¡Las dos juntas!\\p¿Mmm?\\p¿Qué?…\\nAh, ¿que no me crees?\\p¡Pues no te pienses que sólo\\nsoy una pobre viejecita!\\l¡Como ésa de ahí enfrente!\\pTe lo voy a demostrar.\\nLes puedo enseñar a tus POKéMON\\lmovimientos especiales.\\pPero las lecciones no son gratis, claro.\\nYo cobro en PUNTOS de BATALLA.",
+  "sitios": [
+   "0x2A939A"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2AA705",
+  "en": "Is it your first time here?\\nPlease step this way!",
+  "es": "¿Es la primera vez que vienes?\\n¡Entonces por aquí, por favor!",
+  "sitios": [
+   "0x2AA397"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2AB86A",
+  "en": "What a TRAINER needs…\\pKnowledge…\\nStrategy…\\lLuck…\\lGuts…\\lSpirit…\\lBravery…\\lAnd ability…\\pWell, I’m all set in every way!\\nI’ll be unstoppable at every building!\\pHuh? POKéMON?\\nWhat’s that?",
+  "es": "Dicen que un ENTRENADOR necesita:\\psabiduría,\\ntáctica,\\lfortuna,\\lcoraje,\\lánimo,\\lvalentía\\ly destreza.\\pBien, ¡pues yo lo tengo todo!\\n¡No va a haber nadie que me pare!\\p¿Eh? ¿POKéMON?\\n¿Y eso qué es lo que es?",
+  "sitios": [
+   "0x2AB851"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2ABAC9",
+  "en": "There was someone here using a \\nPOKéMON I’ve never seen before.\\pI never learned about it at\\nTRAINER’S SCHOOL at least.\\pI wonder where you can catch POKéMON\\nlike that.",
+  "es": "¡Antes ha estado aquí alguien con un \\nPOKéMON que no había visto nunca!\\pPor lo menos nadie me habló de él\\nen la ESCUELA de ENTRENADORES.\\pYa me gustaría saber dónde se pueden\\npillar POKéMON como ése…",
+  "sitios": [
+   "0x2ABA9D"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2AD6D9",
+  "en": "I’m the owner of the SEASHORE HOUSE.\\nBut you can call me MR. SEA!\\pWhat I love above all is to see hot\\nPOKéMON battles.\\pLet me see that your heart burns hot!\\pIf you can defeat all the TRAINERS\\nhere, I’ll reward your efforts.",
+  "es": "Soy el dueño de la CASA de la PLAYA,\\npero me puedes llamar SR. MARINO.\\pLo que más me gusta del mundo es ver\\ncombates POKéMON bien candentes.\\p¡A ver si tú también peleas con pasión!\\pSi logras derrotar a todos los\\nENTRENADORES, tendrás una recompensa.",
+  "sitios": [
+   "0x2AD5A1"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B3321",
+  "en": "This area is covered in volcanic ash,\\nhuff-puff!\\pI’m specially gifted, huff-puff.\\pI make glass out of volcanic ash\\nand make items, huff-puff.\\pGo collect ashes with this, huff-puff.",
+  "es": "Esta zona está cubierta de ceniza\\nvolcánica, ¡achís, achís!\\pYo sé cómo usarla, ¡achís!\\pFabrico objetos de cristal con ella,\\n¿a que molo? ¡¡¡ACHÍS!!!\\pPuedes recoger ceniza con esto…",
+  "sitios": [
+   "0x2B2EC7"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B4B91",
+  "en": "I heard about a cave called the CAVE\\nOF ORIGIN.\\pPeople rumor that the spirits of\\nPOKéMON are revived there. Could\\lsomething like that really happen?",
+  "es": "He oído hablar de una cueva llamada\\nCUEVA ANCESTRAL.\\pSe rumorea que allí resucitan los\\nespíritus de los POKéMON que han\\lpartido. ¿Será verdad…?",
+  "sitios": [
+   "0x2B4B77"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B517B",
+  "en": "I’m the DIVING TREASURE HUNTER!\\pI’m the awesome dude who makes\\ndeep-sea dives to gather treasures\\lresting at the bottom.",
+  "es": "¡Soy el BUSCATESOROS MARINOS!\\pSoy ese increíble tipo que bucea en las\\nprofundidades oceánicas en busca de\\lfabulosos tesoros sumergidos.",
+  "sitios": [
+   "0x2B4C4E"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B5D7E",
+  "en": "You have no Pokémon at Daycare.",
+  "es": "No tienes POKéMON en la GUARDERÍA.",
+  "sitios": [
+   "0x2B5D62"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2B7434",
+  "en": "There’s a copy of SUPER MARIO BROS. 3\\nin the NES.\\pThere’s another copy of SUPER MARIO\\nBROS. 3 next to it with a note attached.\\p’Congratulations C.A.P. CHAMPION LUIGI!\\nI hope you and your brother have lots\\lof fun with your WISH!’\\p- PRINCESS PEACH",
+  "es": "Hay una copia de SUPER MARIO BROS. 3\\nen la NES.\\pAl lado hay otra copia de\\nSUPER MARIO BROS. 3 con una nota.\\p“¡Enhorabuena, CAMPEÓN C.A.P. LUIGI!\\n¡Espero que tu hermano y tú os\\ldivirtáis mucho con vuestro DESEO!”\\p- PRINCESA PEACH",
+  "sitios": [
+   "0x2B734E"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2BBEEC",
+  "en": "That PC in the corner there is\\nfor any POKéMON TRAINER to use.\\pNaturally, that means you’re welcome\\nto use it, too.",
+  "es": "Ese PC de la esquina es para el uso\\nde cualquier ENTRENADOR POKéMON.\\pEso quiere decir que tú también\\nlo puedes usar, claro.",
+  "sitios": [
+   "0x2BBEBD"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2BC126",
+  "en": "The clerk says they’re all sold out.\\nI can’t buy any POKé BALLS.",
+  "es": "No puedo comprar POKé BALLS…\\nEl encargado dice que están agotadas.",
+  "sitios": [
+   "0x2BC10B"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2C0A68",
+  "en": "Hey MARIO! First time at the trouble\\ncenter?\\pHere, let me help you get started then.",
+  "es": "¡Hola, MARIO! ¿Es tu primera vez en\\nel centro de problemas?\\pPues deja que te ayude a empezar.",
+  "sitios": [
+   "0x2C06FE"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2C0ABD",
+  "en": "That right there is a QUEST BOOK.\\pWith it, you can keep track of all the\\ntasks you’ve taken on from people\\laround the MUSHROOM KINGDOM.\\pIn fact, since it’s your first time here,\\nlet me get you started.",
+  "es": "Eso de ahí es un LIBRO DE MISIONES.\\pCon él puedes llevar la cuenta de todos\\nlos encargos que aceptes de la gente\\ldel REINO CHAMPIÑÓN.\\pDe hecho, como es tu primera vez aquí,\\ndeja que te ayude a empezar.",
+  "sitios": [
+   "0x2C0719"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2C103A",
+  "en": "The storehouse is such a mess! If I had\\nmy HAMMER, I’d be able to easily clean up\\lthis mess…",
+  "es": "¡El almacén está hecho un desastre!\\nSi tuviera mi MARTILLO, podría limpiar\\leste lío en un momento…",
+  "sitios": [
+   "0x2C1032"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2C128C",
+  "en": "MARIO! I wish I could be a part of the\\nC.A.P. CHALLENGE!\\pI have to stay in here and watch this\\nscreen.\\pWhy?\\pBecause I was told to.",
+  "es": "¡MARIO! ¡Ojalá pudiera participar en\\nel DESAFÍO C.A.P.!\\pTengo que quedarme aquí dentro\\nvigilando esta pantalla.\\p¿Por qué?\\pPorque me lo han dicho.",
+  "sitios": [
+   "0x2C125D"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CA90A",
+  "en": "What’s gonna happen to our trip to\\nMETRO KINGDOM?",
+  "es": "¿Qué va a pasar con nuestro viaje\\nal REINO URBANO?",
+  "sitios": [
+   "0x2C9F17"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CBE87",
+  "en": "Oh, you’re MARIO, aren’t you? Can you\\ntell this child of mine to calm down?\\lMaybe he’ll listen to a hero like you.",
+  "es": "Oh, eres MARIO, ¿verdad? ¿Puedes decirle\\na este hijo mío que se calme? A lo mejor\\la un héroe como tú sí le hace caso.",
+  "sitios": [
+   "0x2CBE71"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CE3F9",
+  "en": "SARASALAND is just perfect for fishing,\\ndon’t you agree? What’s that, you don’t\\lhave a FISHING ROD? Here, you can have\\lone of mine along with some LURES.",
+  "es": "SASARALAND es perfecto para pescar,\\n¿no crees? ¿Cómo? ¿No tienes CAÑA DE\\lPESCAR? Toma, quédate una de las mías y\\lunos CEBOS.",
+  "sitios": [
+   "0x2CE3A6"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CE724",
+  "en": "Shhh… don’t tell my wife that I got some\\nspecial BERRIES to help with her battle\\lagainst DAISY.\\pI’ll give you one if you promise to keep\\nquiet!",
+  "es": "Chist… No le digas a mi mujer que he\\nconseguido unas BAYAS especiales para\\layudarla en su combate contra DAISY.\\p¡Te daré una si prometes no decir nada!",
+  "sitios": [
+   "0x2CE6FA"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CEA5C",
+  "en": "Oh dear… I can’t seem to find the way to\\nmy room.",
+  "es": "Ay, madre… No encuentro el camino a\\nmi habitación.",
+  "sitios": [
+   "0x2CEA47"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CFA7F",
+  "en": "Ever take a moment to sit down and\\nbreathe? Rest up, let it be now.",
+  "es": "¿Alguna vez te paras a sentarte y\\nrespirar? Descansa, déjalo estar.",
+  "sitios": [
+   "0x2CFA71"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CFAF3",
+  "en": "Would you like to rest and heal your\\nparty?",
+  "es": "¿Quieres descansar y curar a tu equipo?",
+  "sitios": [
+   "0x2CFAC7"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D3E0A",
+  "en": "Congrats on winning the battle swap\\nchallenge!\\pHere’s your prize.",
+  "es": "¡Enhorabuena por superar el reto de\\ncombates de intercambio!\\pAquí tienes tu premio.",
+  "sitios": [
+   "0x2D36D9"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D43B1",
+  "en": "Welcome to the DIAMOND CITY\\nDepartment Store.",
+  "es": "Bienvenido al CENTRO COMERCIAL de\\nCIUDAD DIAMANTE.",
+  "sitios": [
+   "0x2D4389"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D4563",
+  "en": "I’m a little disappointed that I can’t\\nbuy SOMBRERO CAPs here.\\pIt’s not a big deal, that just gives me\\nan excuse to visit TOSTARENA.",
+  "es": "Me da un poco de pena no poder comprar\\nGORRAS SOMBRERO aquí.\\pTampoco pasa nada, así tengo una excusa\\npara ir a SOLTITLÁN.",
+  "sitios": [
+   "0x2D4541"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D480D",
+  "en": "I’m sorry, you seem to have CONTENT\\nCREATOR mode enabled. With that in mind,\\lI can’t sell you these items yet. It\\lwould simply be too strong.",
+  "es": "Lo siento, parece que tienes activado\\nel modo CONTENT CREATOR. Por eso,\\ltodavía no puedo venderte estos\\lobjetos. Serían demasiado potentes.",
+  "sitios": [
+   "0x2D47B2"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D4C98",
+  "en": "My friend got me this {FONT 00}yawn{FONT 01} TM to help\\nwith my sleep, but it’s {FONT 00}yawn{FONT 01} not really\\lworking.",
+  "es": "Un amigo me regaló esta MT de\\n{FONT 00}bostezo{FONT 01} para ayudarme a dormir,\\lpero {FONT 00}bostezo{FONT 01} no me funciona.",
+  "sitios": [
+   "0x2D4C53"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D532D",
+  "en": "Why do I always get stuck at the bottom\\nof the stack?",
+  "es": "¿Por qué siempre me toca quedarme debajo\\ndel montón?",
+  "sitios": [
+   "0x2D5302"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D6D0A",
+  "en": "POKéMON?!\\pWhat the heck is POKéMON?!\\pThis is just a cheap knockoff of\\nPYOROMON!\\pI can’t believe it!\\nUUUEEEEEHHHH!",
+  "es": "¿¡POKéMON!?\\p¿¡Qué narices es un POKéMON!?\\p¡Esto es una imitación barata\\nde PYOROMON!\\p¡No me lo puedo creer! ¡UUUEEEEEHHHH!",
+  "sitios": [
+   "0x2D6707"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D7648",
+  "en": "Do you know about Pyoro? I heard\\nthey’re making a monster tamer game\\lbased off it!",
+  "es": "¿Conoces a Pyoro? ¡He oído que van\\na sacar un juego de domar monstruos\\lbasado en él!",
+  "sitios": [
+   "0x2D763F"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D787D",
+  "en": "If they keep playing this Pyoromon\\ngame, they might try to become\\lPyoromon!",
+  "es": "Si siguen jugando a ese juego de\\nPyoromon, ¡a lo mejor intentan\\lconvertirse en Pyoromon!",
+  "sitios": [
+   "0x2D7867"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D78EB",
+  "en": "One of us.",
+  "es": "Uno de los nuestros.",
+  "sitios": [
+   "0x2D78E2"
+  ],
+  "clase": "suelto",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D7904",
+  "en": "Since the C.A.P. CHALLENGE started, I’ve\\nseen some CAPTURES with a totally\\ldifferent color! I wonder why that is.",
+  "es": "Desde que empezó el DESAFÍO C.A.P., he\\nvisto CAPTURAS de un color totalmente\\ldistinto. ¿Por qué será?",
+  "sitios": [
+   "0x2D78FB"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D867A",
+  "en": "Those two always have karting on the\\nmind. It drives me crazy.",
+  "es": "Esos dos solo piensan en el kart.\\nMe vuelven loca.",
+  "sitios": [
+   "0x2D8657"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D86F0",
+  "en": "MARIO, be careful, this world is not\\nwhat it seems. Question everything.",
+  "es": "MARIO, ten cuidado: este mundo no es\\nlo que parece. Cuestiónalo todo.",
+  "sitios": [
+   "0x2D86E7"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D8753",
+  "en": "My son won’t look me in the eye anymore.\\nI’m sorry I had to drill into the ground\\lto look for oil, it’s not like the\\ldinosaurs were using it or anything.",
+  "es": "Mi hijo ya no me mira a los ojos. Siento\\nhaber tenido que perforar el suelo\\lpara buscar petróleo, tampoco es que\\llos dinosaurios lo estuvieran usando.",
+  "sitios": [
+   "0x2D873E"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D883C",
+  "en": "It’s a little quieter in the suburbs. I\\ncan’t stand the loud noise of the city.",
+  "es": "En las afueras hay un poco más de\\ntranquilidad. No soporto el ruido de\\lla ciudad.",
+  "sitios": [
+   "0x2D8826"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2D8940",
+  "en": "I thought I was paying more for a nicer\\nhouse here in the suburbs.\\pIn reality, they’re all the same inside!",
+  "es": "Pensaba que pagaba más por una casa\\nmejor aquí en las afueras.\\p¡Y resulta que por dentro son\\ntodas iguales!",
+  "sitios": [
+   "0x2D892A"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2DF06D",
+  "en": "I gotta get out of this KINGDOM soon.\\pThere’s weirdos everywhere.",
+  "es": "Tengo que irme de este REINO\\ncuanto antes.\\pHay bichos raros por todas partes.",
+  "sitios": [
+   "0x2DF033"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2DF24D",
+  "en": "I can help you sell your items and\\nconvert your COINS into PURPLE COINS.\\lWhich would you like?",
+  "es": "Puedo ayudarte a vender tus objetos\\ny a cambiar tus MONEDAS por MONEDAS\\lMORADAS. ¿Qué prefieres?",
+  "sitios": [
+   "0x2DF18F"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2E2DF2",
+  "en": "This entire area was only developed\\nrecently, you know? It used to be, and\\lstill somewhat is, a marsh. Because of\\lthis, you can get some good fish in the\\lnearby river!\\pAlthough, you’d need this GOOD ROD in\\norder to find them, so here you go!\\lDon’t be shy!",
+  "es": "Toda esta zona se urbanizó hace poco,\\n¿sabes? Antes era, y en parte todavía\\les, una marisma. Por eso, ¡en el río de\\lal lado se pescan buenos peces!\\pClaro que para encontrarlos\\nnecesitarías esta CAÑA BUENA,\\lasí que aquí tienes. ¡No te cortes!",
+  "sitios": [
+   "0x2E2DBD"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2E4922",
+  "en": "Everyone’s so keen on the new PURPLE\\nCOINS craze… I’m not really too crazy\\labout them, but they’ve practically\\lreplaced our entire economy!",
+  "es": "Todo el mundo está loco con la nueva\\nmoda de las MONEDAS MORADAS… A mí no\\lme entusiasman, ¡pero prácticamente\\lhan sustituido a toda nuestra economía!",
+  "sitios": [
+   "0x2E47ED"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2E4B0A",
+  "en": "Oh! Sorry, I didn’t notice you.\\pI’m just so worried about my son, I\\nhaven’t been able to focus lately.\\pYou see, he went out east to work at\\nGLITTERING CAVE a while back, and fell\\linto these nightmares shortly after…\\pHe hasn’t woke up since and I’ve been\\nworried sick! Please, you have to do\\lsomething!",
+  "es": "¡Oh! Perdona, no te había visto.\\pEs que estoy muy preocupada por mi hijo,\\núltimamente no consigo concentrarme.\\pVerás, hace tiempo se fue al este a\\ntrabajar en GLITTERING CAVE y, poco\\ldespués, empezó a tener pesadillas…\\p¡No se ha despertado desde entonces\\ny estoy muerta de preocupación!\\l¡Por favor, tienes que hacer algo!",
+  "sitios": [
+   "0x2E48AB"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2E4FF4",
+  "en": "I only recently moved to MAIN STREET\\nafter I heard about the brand-new\\lCASINO.\\pI’m gonna strike it out and get rich\\nquick! As soon as I take out a small\\lloan from the guy on this floor, that\\lis…",
+  "es": "Me mudé hace poco a MAIN STREET,\\ncuando me enteré del nuevo CASINO.\\p¡Voy a dar el pelotazo y hacerme rico en\\nun momento! En cuanto pida un pequeño\\lpréstamo al tipo de esta planta, claro…",
+  "sitios": [
+   "0x2E4E53"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2E5558",
+  "en": "Hmm… If only I had some VIRUSES to test\\nthese pills out on…\\pBut the prices at the CASINO are much\\ntoo steep for me…",
+  "es": "Mmm… Si tuviera unos VIRUS para probar\\nestas pastillas…\\pPero en el CASINO los precios son\\ndemasiado altos para mí…",
+  "sitios": [
+   "0x2E54D3"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2E595D",
+  "en": "I hope WALUIGI ends up paying us what\\nwe’re owed for the work in GLITTERING\\lCAVE. We need our PURPLE COINS!",
+  "es": "Espero que WALUIGI acabe pagándonos\\nlo que nos debe por el trabajo en\\lGLITTERING CAVE. ¡Necesitamos\\lnuestras MONEDAS MORADAS!",
+  "sitios": [
+   "0x2E593A"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2E820A",
+  "en": "There seems to be a gap in the leaves,\\nbut you’re too large to fit through.",
+  "es": "Parece que hay un hueco entre las hojas,\\npero eres demasiado grande para pasar.",
+  "sitios": [
+   "0x2E70C3"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2EC4A1",
+  "en": "Would you like to mix records with\\nother TRAINERS?",
+  "es": "¿Quieres mezclar récords\\ncon otros ENTRENADORES?",
+  "sitios": [
+   "0x2EBC05"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27F727",
+  "en": "There’s a small indent in the wall.",
+  "es": "Hay una muesca en la roca.",
+  "sitios": [
+   "0x2F28CA"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2F3100",
+  "en": "What’s that?\\nWhat am I doing?\\pI’m thinking about making my own room\\nhere using a POKéMON move.\\pI know! I’ll give you this TM.\\nWill you use it to make your own room?",
+  "es": "¿Qué es esto?\\n¿Qué he hecho?\\p¡Anda, qué guay! Me he construido mi\\npropio cuartel general aquí gracias a\\lun movimiento POKéMON.\\p¡Tengo una idea! Te daré esta MT para\\nque tú también te construyas el tuyo.",
+  "sitios": [
+   "0x2F343A"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2F4CEF",
+  "en": "Welcome to the CAPTURE CABLE\\nCLUB.\\pWhich of our services do you wish\\nto use?",
+  "es": "Bienvenido al CLUB DE CABLE\\nDE CAPTURAS.\\p¿Qué servicio quieres usar?",
+  "sitios": [
+   "0x2F3C4B"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2FBD60",
+  "en": "Oh, hello! You were in a POKéMON\\nCONTEST, weren’t you?\\lIt’s easy to tell from your POKéMON.\\pI’m a reporter. I’m working on a story\\non POKéMON CONTESTS.\\pIf I may, would you be willing to answer\\na few questions?",
+  "es": "¡Hola! Tú has participado en un\\nCONCURSO POKéMON, ¿verdad?\\lSe ve por los POKéMON que tienes.\\pSoy reportero. Trabajo en una historia\\nsobre los CONCURSOS POKéMON.\\p¿Podría hacerte unas preguntas?",
+  "sitios": [
+   "0x3098C9"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x30D1D9",
+  "en": "Hi, I’m the BARD.\\nWould you like to hear my song?",
+  "es": "Hola, soy el BARDO.\\n¿Quieres oír mi canción?",
+  "sitios": [
+   "0x30AEF5"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x30AFFC",
+  "en": "Hi, I’m the TRADER.\\nWant to trade decorations with me?",
+  "es": "Hola, soy el CANJEADOR.\\n¿Quieres intercambiar objetos\\lde decoración conmigo?",
+  "sitios": [
+   "0x30B323"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x30B441",
+  "en": "I’m the STORYTELLER.\\nI’ll tell you tales of legendary\\lTRAINERS.\\pWill you hear my tale?",
+  "es": "Soy el CUENTALEYENDAS.\\nTe contaré historias sobre\\lENTRENADORES legendarios.\\p¿Quieres oír una?",
+  "sitios": [
+   "0x30CFAD"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x30D07A",
+  "en": "I’m GIDDY!\\nI have a scintillating story for you!\\pWould you like to hear my story?",
+  "es": "¡Soy CHARLATÁN!\\n¡Y tengo algo que contarte!\\p¿Quieres oírlo?",
+  "sitios": [
+   "0x30D145"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x30D5FC",
+  "en": "It’s a rugged rock, but a HAMMER\\nmay be able to smash it.",
+  "es": "Es una roca escarpada, pero con\\nun MARTILLO se podría romper.",
+  "sitios": [
+   "0x30D5F1"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x30D6B8",
+  "en": "It’s a big boulder, but it’s too heavy\\nto push it aside.",
+  "es": "Es una roca enorme, pero pesa demasiado\\npara apartarla.",
+  "sitios": [
+   "0x30D6A3"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x30D786",
+  "en": "A wall of water is crashing down with\\na mighty roar.",
+  "es": "Una pared de agua cae con\\nun rugido atronador.",
+  "sitios": [
+   "0x30D77E"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x30D8DD",
+  "en": "Looks like there’s nothing here…",
+  "es": "Parece que aquí no hay nada…",
+  "sitios": [
+   "0x30D8D6"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x30ECE3",
+  "en": "I’m the DAY-CARE MAN.\\pI help take care of your\\nCAPTURES.\\pIf you’d like me to raise your CAPTURES,\\nhave a word with the woman inside.",
+  "es": "Soy el DUEÑO de la GUARDERÍA.\\pMe encargo de cuidar tus CAPTURAS.\\pSi quieres que críe a tus CAPTURAS,\\nhabla con la señora de dentro.",
+  "sitios": [
+   "0x30E94F"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x23C584",
+  "en": "The clock is stopped…\\pBetter set it and start it!",
+  "es": "El reloj está parado…\\pSerá mejor ponerlo en hora.",
+  "sitios": [
+   "0x30F4EA"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x30FB76",
+  "en": "Oh? Did you want to make some {PO}{KE}{BL}{OC}{K}S\\nwith this old-timer?",
+  "es": "Dime, ¿quieres hacer algunos {PO}{KE}{BL}{OC}{K}S\\ncon este viejales?",
+  "sitios": [
+   "0x3109E1"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x321B2F",
+  "en": "Would you like to exit the SAFARI\\nZONE right now?",
+  "es": "¿Quieres salir de la ZONA SAFARI\\nahora mismo?",
+  "sitios": [
+   "0x321AAD"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x3259BD",
+  "en": "I’m the FAVOR LADY…",
+  "es": "Soy la SRTA. FAVOR…",
+  "sitios": [
+   "0x3252ED"
+  ],
+  "clase": "suelto",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x345369",
+  "en": "This is a test message.\\nThis is a signpost.",
+  "es": "Esto es un mensaje de prueba.\\nEsto es un cartel.",
+  "sitios": [
+   "0x345397"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x347A04",
+  "en": "Warp Castles! Enter in one spot, exit in\\nanother!\\pNOTE: We are not responsible for\\nconfused patrons.",
+  "es": "¡Castillos de teletransporte!\\n¡Entra por un sitio y sal por otro!\\pNOTA: No nos hacemos responsables de\\nlos clientes desorientados.",
+  "sitios": [
+   "0x34792A"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x34C80A",
+  "en": "B-but sire! If we just keep trying-",
+  "es": "¡P-pero, señor! Si\\nseguimos intentándolo…",
+  "sitios": [
+   "0x34B5EF"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x350A6C",
+  "en": "It seems like they’ll be going at it for\\na while…",
+  "es": "Parece que van a estar así un buen rato…",
+  "sitios": [
+   "0x34F665"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x352C0A",
+  "en": "PYORO and a few other species make\\ntheir home here, though you’d have to\\lget the JUNGLE KINGDOM’S approval in\\lthe form of the POWER GLOVES to be\\lallowed to get in.\\pIf you’re interested though, would you\\nlike to trade for my PYORO? Though I’d\\lneed a GUSHEN in return!",
+  "es": "PYORO y algunas especies más viven aquí,\\naunque para poder entrar necesitas\\lel permiso del REINO DE LA JUNGLA,\\len forma de GUANTES DE PODER.\\pPero si te interesa, ¿quieres cambiar\\nalgo por mi PYORO? ¡Eso sí, a cambio\\lnecesitaría un PULPICHORRO!",
+  "sitios": [
+   "0x3528A6"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x3560FB",
+  "en": "Hey MARIO! Keep yourself safe! It’s\\ndangerous out there!",
+  "es": "¡Hola, MARIO! ¡Ten cuidado! ¡Ahí fuera\\nes peligroso!",
+  "sitios": [
+   "0x35608F"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x356A16",
+  "en": "Welcome! Would you like to heal your\\nparty?",
+  "es": "¡Bienvenido! ¿Quieres curar a tu equipo?",
+  "sitios": [
+   "0x3569C1"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x35B90A",
+  "en": "What? What did I say?",
+  "es": "¿Qué? ¿Qué he dicho?",
+  "sitios": [
+   "0x35B856"
+  ],
+  "clase": "suelto",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x35BBFF",
+  "en": "I think I’m in the wrong universe, my\\nspell isn’t working.\\pHop, step, jump-jump, poo!\\pLet us cooperate, yeah-yeah, woo!\\pMagical spell is Ei-Ei-Poo!\\pSee, nothing!",
+  "es": "Creo que estoy en el universo\\nequivocado, mi hechizo no funciona.\\p¡Salto, paso, brinco-brinco, pu!\\p¡Cooperemos, yeah-yeah, uh!\\p¡El hechizo mágico es Ei-Ei-Pu!\\p¿Ves? ¡Nada!",
+  "sitios": [
+   "0x35BBEB"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x360A75",
+  "en": "You ever see a group of PIANTAs take a\\nTOAD off the street in broad daylight,\\lstuff him into a sack, thrown into the\\lharbor, and no alarms are raised?\\pI’m telling you, don’t mess with LOAN\\nSHARKS.",
+  "es": "¿Alguna vez has visto a un grupo\\nde FORESTANOS llevarse a un TOAD\\lde la calle a plena luz del día,\\lmeterlo en un saco y tirarlo al puerto\\lsin que salte ninguna alarma?\\pTe lo digo yo: no te metas con\\nlos PRESTAMISTAS.",
+  "sitios": [
+   "0x35F489"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x360E19",
+  "en": "What’s that? How am I here safely?\\pWell, you don’t get to be guardian of\\nthe GOLDEN BANANA without earning such\\la position!\\pAfter I got launched by that\\nMAGIKOOPA, I snuck back in and hid out\\luntil everything blew over.\\pAlso got to dodge CRANKY KONG while I\\nwas at it, kekeke.",
+  "es": "¿Cómo? ¿Que cómo estoy aquí sano\\ny salvo?\\p¡Pues no te conviertes en guardián\\ndel PLÁTANO DE ORO sin ganarte\\lel puesto!\\pDespués de que ese MAGIKOOPA me mandara\\npor los aires, me colé de nuevo y\\lme escondí hasta que se calmó todo.\\pY de paso tuve que esquivar a CRANKY\\nKONG, jejeje.",
+  "sitios": [
+   "0x360BAA"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x36580A",
+  "en": "Are you ready to challenge me?",
+  "es": "¿Estás listo para desafiarme?",
+  "sitios": [
+   "0x364B7D"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x36B2A5",
+  "en": "I keep losing my bait in the lava... I\\ndon’t get it. Maybe I don’t have what it\\ltakes for LAVA FISHING?\\pHey, do you think you could help me? Try\\nfishing up a LAVA DROP around here. If\\lyou show it to me, I’ll give you\\lsomething nice!",
+  "es": "Siempre pierdo el cebo en la lava…\\nNo lo entiendo. ¿Será que no valgo para\\lla PESCA EN LAVA?\\pOye, ¿podrías ayudarme? Intenta\\npescar una GOTA DE LAVA por aquí.\\l¡Si me la enseñas, te daré algo bonito!",
+  "sitios": [
+   "0x36B18D"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x36E8CA",
+  "en": "You who is in pursuit of strength…\\nwelcome.\\pIf you offer me a BOTTLE CAP, I can\\nraise the potential of your CAPTURE.\\lWhat say you?",
+  "es": "Tú, que vas en busca de la fuerza…\\nbienvenido.\\pSi me ofreces una CHAPA, puedo\\naumentar el potencial de tu CAPTURA.\\l¿Qué me dices?",
+  "sitios": [
+   "0x36E6BD"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x372B64",
+  "en": "Oh! MARIO! Uh, sorry, but we’re not\\nreally in need of a plumber at the\\lmoment. The SEWERS are running great.",
+  "es": "¡Oh! ¡MARIO! Esto… perdona, pero ahora\\nmismo no necesitamos un fontanero.\\lLas ALCANTARILLAS funcionan\\lde maravilla.",
+  "sitios": [
+   "0x372B41"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x378797",
+  "en": "Welcome to the WARP ZONE! Please head\\ninto the room behind me to find the\\lWARP PIPES.",
+  "es": "¡Bienvenido a la ZONA DE TELETRANSPORTE!\\nPasa a la sala de detrás de mí para\\lencontrar las TUBERÍAS.",
+  "sitios": [
+   "0x378772"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37A363",
+  "en": "W-What’s that? You need to have your\\nparty healed?",
+  "es": "¿Q-qué? ¿Necesitas curar a tu equipo?",
+  "sitios": [
+   "0x37A317"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37BC29",
+  "en": "The KOOPA TROOP owns this building. And\\nwhen I say the TROOP owns it, I mean it!\\pWe’ve got more share here than LORD\\nBOWSER!",
+  "es": "Este edificio es de la KOOPA TROOP.\\n¡Y cuando digo que es de la TROOP,\\llo digo en serio!\\p¡Aquí tenemos más acciones que\\nel SEÑOR BOWSER!",
+  "sitios": [
+   "0x37BBEA"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37BEA9",
+  "en": "Back in my day we didn’t have CAPTURE\\nCENTERS! We had good old fashion 1-Ups!\\pIf you didn’t have an extra on you then\\nit’s game over and back to the start!",
+  "es": "¡En mis tiempos no había CENTROS DE\\nCAPTURAS! ¡Teníamos los Champiñones\\lvida extra de toda la vida!\\pSi no llevabas uno de sobra, ¡fin de\\nla partida y vuelta al principio!",
+  "sitios": [
+   "0x37BE8E"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37C2A4",
+  "en": "We’ve got waaaay too many boxes in this\\nbuilding. I doubt anyone would realize\\lif I just… took some for myself.",
+  "es": "En este edificio tenemos demasiadísimas\\ncajas. Dudo que alguien se diera cuenta\\lsi me llevara… unas cuantas.",
+  "sitios": [
+   "0x37C29B"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37D360",
+  "en": "I heard that the famous KOOPA,\\nKOOPLEY, came down here in search of a\\ldragon. I don’t see how he could have\\lpossibly made it past this darkness,\\lthough…",
+  "es": "He oído que el famoso KOOPA, KOOPLEY,\\nbajó aquí en busca de un dragón.\\lAunque no sé cómo pudo pasar por\\lesta oscuridad…",
+  "sitios": [
+   "0x37D357"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x380A0B",
+  "en": "Gotta be careful while karting around\\nRAINBOW ROAD, never know what maniac\\lwill try and throw a RED SHELL at you\\lnext.",
+  "es": "Hay que tener cuidado al ir en kart por\\nla SENDA ARCO IRIS: nunca sabes qué\\lloco te va a lanzar un CAPARAZÓN ROJO.",
+  "sitios": [
+   "0x3804AD"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x381C3E",
+  "en": "There seems to be a switch on the back\\nof this statue… Press it?",
+  "es": "Parece que hay un interruptor en la parte\\nde atrás de esta estatua… ¿Pulsarlo?",
+  "sitios": [
+   "0x381AFF"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x38240A",
+  "en": "Ohhh, too bad! It was this TOAD!",
+  "es": "¡Ooh, qué pena! ¡Era este TOAD!",
+  "sitios": [
+   "0x381EB2"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x383A0A",
+  "en": "This boost panel leads to the CHAMPION.\\nAre you ready?",
+  "es": "Este panel acelerador lleva hasta\\nel CAMPEÓN. ¿Estás listo?",
+  "sitios": [
+   "0x38365A"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x38700D",
+  "en": "Hey MARIO! Welcome to the LINKING\\nCLUB! Everything up here should work\\lwell enough, but please be aware of the\\lfollowing!:\\pWe are not responsible for any bugs\\nthat may occur while using the link\\ltrade or battle features while playing\\lSUPER MARIOMON. We hope everything\\lworks out and you’re able to have fun\\lwith it!",
+  "es": "¡Hola, MARIO! ¡Bienvenido al CLUB\\nDE CONEXIÓN! Todo lo de aquí arriba\\ldebería funcionar bastante bien,\\lpero ten en cuenta lo siguiente:\\pNo nos hacemos responsables\\nde los fallos que puedan surgir\\lal usar el intercambio o el combate\\lpor conexión en SUPER MARIOMON.\\l¡Esperamos que todo funcione bien y\\lque te diviertas!",
+  "sitios": [
+   "0x386FF7"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x238EDF",
+  "en": "… … … … … …\\n… … … … … Beep!\\pSCOTT: Hiya, {PLAYER}{KUN}, it’s me!\\pJust as I thought, you won at\\nthe FORTREE GYM.\\pYour strength…\\nPerhaps you really are the TRAINER\\lthat I’ve been searching for.\\pRemember, you have a fan in me.\\nI’ll be cheering from the sidelines.\\lKeep up the great work!\\p… … … … … …\\n… … … … … Click!",
+  "es": "¡Bip!\\pTRETO: ¡Hola, {PLAYER}{KUN}! ¡Soy yo!\\pComo pensaba, has ganado\\na la LÍDER de GIMNASIO\\lde CIUDAD ARBORADA.\\pTu fuerza es excepcional…\\nPuede que seas la persona\\la la que andaba buscando.\\pSoy un fan incondicional tuyo.\\nSeguiré apoyándote en todos los\\lcombates que libres. ¡Tú sigue así!\\p¡Clic!",
+  "sitios": [
+   "0x238913"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x23FD55",
+  "en": "… … … … … …\\n… … … … … Beep!\\pSCOTT: Hi, hi, {PLAYER}!\\nIt’s me, SCOTT.\\pI’m aboard the S.S. TIDAL now.\\nIt feels great to be on the sea!\\pBy the way…\\pThere’s this place that I’d like to\\ninvite you to for a visit.\\pIf you’re interested, board a ferry\\nat either SLATEPORT or LILYCOVE.\\pI’ll fill you in on the details when\\nwe meet. I’ll be waiting!\\p… … … … … …\\n… … … … … Click!",
+  "es": "¡Bip!\\pTRETO: ¡Hola, {PLAYER}!\\nSoy yo, TRETO.\\pEstoy a bordo del S.S. MAREA.\\n¡Nada como la brisa del mar abierto!\\pPor cierto…\\pHay un sitio al que querría\\ninvitarte.\\pSi te interesa, toma el ferry en\\nCIUDAD PORTUAL o en CALAGUA.\\pTe contaré más cuando nos veamos.\\n¡Te estaré esperando!\\p¡Clic!",
+  "sitios": [
+   "0x23E4CD"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x330815",
+  "en": "… … … … … …\\n… … … … … Beep!\\pMAY: Hi, {PLAYER}{KUN}!\\pI was just in PACIFIDLOG a little\\nwhile ago.\\pI saw a giant green POKéMON\\nflying high in the sky.\\pI…\\nI’ve never seen anything like it.\\pI wonder what it was.\\nIs this maybe a major discovery?\\p… … … … … …\\n… … … … … Click!",
+  "es": "¡Bip!\\pAURA: ¡Hola, {PLAYER}{KUN}!\\p¡Hace poco he estado en OROMAR!\\pAllí vi un POKéMON verde y enorme\\nsurcando el cielo.\\pOye…\\n¡Nunca había visto nada parecido!\\p¿Quién sabe? ¡Podría ser\\nun gran descubrimiento!\\p¡Clic!",
+  "sitios": [
+   "0x268133"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x33091A",
+  "en": "… … … … … …\\n… … … … … Beep!\\pBRENDAN: Hey, {PLAYER}!\\nI was in PACIFIDLOG just now.\\pI saw this huge green POKéMON\\nflying across the sky.\\pI’ve never seen anything that\\namazing before.\\pI wish you could’ve seen it,\\n{PLAYER}.\\p… … … … … …\\n… … … … … Click!",
+  "es": "¡Bip!\\pBRUNO: ¡Hola, {PLAYER}!\\p¡Hace poco he estado en OROMAR!\\pAllí vi un POKéMON verde y enorme\\nsurcando el cielo.\\p¡Nunca había visto nada parecido!\\pOjalá lo hubieras visto tú,\\n{PLAYER}.\\p¡Clic!",
+  "sitios": [
+   "0x26813A"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x37AC79",
+  "en": "Loser says what?\\p…\\pWhat?\\p{FONT 00}Bro, you said what!\\p… … … … … …\\n… … … … … … Click!",
+  "es": "¿Quién lo pregunta?\\p…\\p¿Qué?\\p{FONT 00}¡Tío, lo has preguntado tú!\\p… … … … … …\\n… … … … … … ¡Clic!",
+  "sitios": [
+   "0x37A5B5"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37ACC8",
+  "en": "Hello, hello?\\pUh, I wanted to record a message for\\nyou to help you get settled in on your\\lfirst night.\\pUm, I actually worked in that office\\nbefore you. I’m finishing up my last\\lweek now, as a matter of fact.\\pSo, I know it can be a bit\\noverwhelming, but I’m here to tell\\lyou there’s nothing to worry about.\\pUh, you’ll do fine. So, let’s just\\nfocus on getting you through your\\lfirst week. Okay?\\p… … …\\pThis is FRANKIE FUNBUNS PIZZAIOLO,\\nright?\\p… … … … … …\\n… … … … … … Click!",
+  "es": "¿Hola? ¿Hola?\\pEh, quería grabarte un mensaje\\npara ayudarte a instalarte en\\ltu primera noche.\\pVerás, yo trabajé en esa oficina antes\\nque tú. De hecho, estoy acabando\\lmi última semana.\\pSé que puede agobiar un poco,\\npero estoy aquí para decirte que no hay\\lnada de qué preocuparse.\\pEh, lo harás bien. Así que vamos a\\ncentrarnos en que superes tu primera\\lsemana, ¿vale?\\p… … …\\pEsto es FRANKIE FUNBUNS PIZZAIOLO,\\n¿verdad?\\p… … … … … … … … … … … … ¡Clic!",
+  "sitios": [
+   "0x37A5C3"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37AEA0",
+  "en": "… … … … … Beep!\\p\\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\\p\\l{FONT 00}Ok bro you got this.\\p\\l{FONT 01}Are you a Kong? Because I think you’re bananas!\\p\\l{FONT 00}Bro… NICE!\\p\\l… … … … … …\\n… … … … … … Click!",
+  "es": "… … … … … ¡Pip!\\p\\nHa llamado a NEW DONK COMPUTING\\lSOLUTIONS. Deje su mensaje.\\p\\l{FONT 00}Venga, tío, tú puedes.\\p\\l{FONT 01}¿Eres un Kong? ¡Porque me\\ntienes loquito como una banana!\\p\\l{FONT 00}Tío… ¡BIEN!\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
+  "sitios": [
+   "0x37A5D1"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37AF74",
+  "en": "… … … … … Beep!\\p\\nHello?\\nThis is ELVIN GADD.\\pI’m calling about that order of\\nlegally dubious C.A.P. material?\\p\\lOh! MARIO?! You didn’t happen\\nto hear that, did you?\\pIf you did, I might have to show you who’s boss in a battle!\\p\\lHahahaha! I jest! About all of it! Definitely!\\p\\l… … … … … …\\n… … … … … … Click!",
+  "es": "… … … … … ¡Pip!\\p\\n¿Hola?\\nSoy ELVIN GADD.\\pLe llamo por ese pedido de material\\nC.A.P. de dudosa legalidad…\\p\\l¡Oh! ¿¡MARIO!? No habrás oído\\neso, ¿verdad?\\pSi lo has oído, ¡quizá tenga que\\nenseñarte quién manda en un combate!\\p\\l¡Jajajaja! ¡Es broma! ¡Todo!\\n¡Totalmente!\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
+  "sitios": [
+   "0x37A5E3"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37B0A4",
+  "en": "… … … … … Beep!\\p\\nH-Hello? Is this the\\nNEW DONK THERAPY offices?\\pNo?\\nThis is MARIO?!\\p\\lBro… Why are you answering calls for\\nan office building?\\pWell, if you wanna take some calls,\\nyou could try picking up the phone\\lback home once in a while instead of letting\\lme do it all the time.\\p\\l… … … … … …\\n… … … … … … Click!",
+  "es": "… … … … … ¡Pip!\\p\\n¿H-hola? ¿Son las oficinas de\\nNEW DONK THERAPY?\\p¿No?\\n¿Eres MARIO?\\p\\lTío… ¿Por qué contestas llamadas\\nde un edificio de oficinas?\\pPues si tantas ganas tienes de\\ncontestar, podrías coger el teléfono\\len casa de vez en cuando en vez\\lde dejarme hacerlo siempre a mí.\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
+  "sitios": [
+   "0x37A5F5"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37B1DD",
+  "en": "… … … … … Beep!\\p\\nHello? Oh thank goodness, someone picked up!\\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\\p\\lI can?! Oh wonderful, I’ll wire the money to your account right away. Thanks so much!",
+  "es": "… … … … … ¡Pip!\\p\\n¿Hola? ¡Menos mal, alguien lo\\nha cogido!\\pSoy un príncipe de SOLTITLÁN y llamo\\npara guardar mi oro en un sitio\\lseguro. ¿Puedo confiar en ti?\\p\\l¿Sí? ¡Oh, estupendo! Ahora mismo\\nte hago una transferencia a tu\\lcuenta. ¡Muchísimas gracias!",
+  "sitios": [
+   "0x37A69D"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2757F8",
+  "en": "The rich atmosphere of the mountain\\nhas elevated my psychic power!\\pA mere child like you…\\nYou dream of winning?",
+  "es": "¡El fresco aire de la montaña\\nha potenciado mis poderes psíquicos!\\pAlguien tan pequeño como tú…\\nNo tienes ni medio movimiento…",
+  "sitios": [
+   "0x27576E"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x275C9A",
+  "en": "I love all things horrifying…\\nIt’s like a disease…\\pWhen I’m here…\\nI shiver with fear…",
+  "es": "Me encanta pasar miedo…\\nNo puedo evitarlo.\\pY estar en este lugar…\\n¡me pone la carne de gallina!",
+  "sitios": [
+   "0x275C89"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x275DC9",
+  "en": "When I’m here…\\nA curious power flows into me…",
+  "es": "Cuando estoy aquí…\\nsiento un extraño poder dentro de mí.",
+  "sitios": [
+   "0x275D56"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x277B22",
+  "en": "If you want to know the secret about\\nour HIDEOUT, you have me to beat!",
+  "es": "Si quieres conocer el secreto\\nde nuestra GUARIDA, ¡derrótame!",
+  "sitios": [
+   "0x277AAA"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x277EFC",
+  "en": "Hehehe…\\pGot here already, did you?\\nWe underestimated you!\\pBut this is it!\\pI’m a cut above the GRUNTS you’ve seen\\nso far.\\pI’m not stalling for time.\\nI’m going to pulverize you!",
+  "es": "Jo, jo, jo…\\p¿Has llegado hasta aquí?\\nCreo que te hemos subestimado.\\p¡Pero ya está bien de tonterías!\\pYo soy más fuerte que los SOLDADOS\\ncon los que has luchado hasta ahora.\\pNo voy a limitarme a hacerte perder\\ntiempo… ¡Te voy a pulverizar!",
+  "sitios": [
+   "0x277E2E"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x278839",
+  "en": "We don’t need a kid around!\\nGo on home already!",
+  "es": "¡No queremos enanos por aquí!\\n¡Vete a casita con mamá!",
+  "sitios": [
+   "0x278811"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x278985",
+  "en": "Ahahahaha!\\pHow did you manage to get here without\\na submarine?\\lWhat an impressive child!\\pBut… It won’t do to have you\\nmeddling about here.\\pAnd, I do want payback for what\\nhappened at the WEATHER INSTITUTE…\\pI’m going to give you a little taste\\nof pain! Resign yourself to it!",
+  "es": "¡Ja, ja, ja, ja!\\p¿Cómo has podido llegar hasta aquí\\nsin un submarino?\\l¡Estoy impresionada!\\p¡Pero ya has cotilleado bastante!\\p¡Y quiero tomarme la revancha por lo que\\npasó en el INSTITUTO METEOROLÓGICO!\\p¡Te voy a dar una buena tunda!\\n¡Ya te puedes ir preparando!",
+  "sitios": [
+   "0x27895D"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x278CE9",
+  "en": "Who are you?\\nWhere did you come in from?",
+  "es": "¿Quién eres?\\n¿De dónde vienes?",
+  "sitios": [
+   "0x278CC1"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27A577",
+  "en": "The thought that I’m getting closer to\\nthe POKéMON LEAGUE…\\pI’m getting stage fright…",
+  "es": "Pensar que estoy cada vez más cerca\\nde la LIGA POKéMON…\\pMe entra miedo escénico…",
+  "sitios": [
+   "0x27A50A"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27A97E",
+  "en": "I trained together with my whole family,\\nevery one of us!\\lI’m not losing to anyone!",
+  "es": "He entrenado con toda mi familia,\\ntoda enterita. ¡No voy a perder!",
+  "sitios": [
+   "0x27A8FA"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27B9F3",
+  "en": "What’s so funny about having my inner\\ntube aboard the ship?",
+  "es": "¿Qué? ¿Te hace gracia que lleve\\nflotador montado en el barco?",
+  "sitios": [
+   "0x27B9E2"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27BE58",
+  "en": "When we go out to sea, we SAILORS\\nalways bring our POKéMON.\\lHow about a quick battle?",
+  "es": "Cuando salimos al mar, los MARINEROS\\nsiempre llevamos nuestros POKéMON.\\l¿Te hace un combatito?",
+  "sitios": [
+   "0x27BE47"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27C1CB",
+  "en": "DAN: While searching for treasures,\\nwe discovered a TRAINER!",
+  "es": "FITO: ¡Estábamos buscando tesoros\\ny nos encontramos con un combate!",
+  "sitios": [
+   "0x27C0DB"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27D8F7",
+  "en": "When TEAM MAGMA has roll call, we get\\nimportant guarding assignments in\\lthe order that we line up.\\pThat’s why I’m stuck off in this corner.\\nI’m always late to roll call!",
+  "es": "Cuando el EQUIPO MAGMA pasa lista,\\nasignan las tareas más importantes\\la los que llegan primero.\\pPor eso estoy pringando aquí,\\n¡porque siempre llego tarde!",
+  "sitios": [
+   "0x27D8CF"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27DEA1",
+  "en": "I don’t have a bone to pick with you.\\nI’m just following orders!",
+  "es": "¡No es nada personal, pero\\ntengo órdenes que cumplir!",
+  "sitios": [
+   "0x27DE4B"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27E21E",
+  "en": "What did I do to deserve this guard\\nposting?\\pMy left ear is burning up!",
+  "es": "¿Qué he hecho yo para merecer\\neste puesto de guardia?\\p¡Tengo las orejas ardiendo!",
+  "sitios": [
+   "0x27E1F6"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x27E725",
+  "en": "I want to see GROUDON, too, but they\\nwon’t let me see even its tail…\\pIt’s got me feeling really frustrated.\\pOh, no!\\nI blabbed about GROUDON!",
+  "es": "Yo también quiero ver a GROUDON, pero\\nno me dejan ni acercarme a la cola…\\pQué frustración más grande…\\p¡Oh, no!\\n¡Se me ha escapado lo de GROUDON!",
+  "sitios": [
+   "0x27E6CF"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2808F7",
+  "en": "Arrrgh! I’m fed up and dog-tired of\\ncleaning this huge place!\\pLet’s have a quick battle!",
+  "es": "¡Aaaaargh! ¡Estoy hasta las narices\\nde no acabar nunca de limpiar esto!\\p¡Vamos a luchar para desfogarme!",
+  "sitios": [
+   "0x2808CF"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B3CF5",
+  "en": "The BOSS got interested in\\nthe research they have going here,\\lso he sent us out.\\pYou quit meddling!",
+  "es": "El JEFE está interesado en la\\ninvestigación que están realizando\\laquí, por eso nos ha enviado.\\p¡Quítate de en medio!",
+  "sitios": [
+   "0x2B3CCD"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B43AB",
+  "en": "The INSTITUTE created a type of\\nPOKéMON that has something to do with\\lthe weather. We’re here to take them!",
+  "es": "El INSTITUTO ha creado un tipo\\nde POKéMON que tiene algo que ver con\\lel tiempo. ¡Venimos a por unos cuantos!",
+  "sitios": [
+   "0x2B4159"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2C80E2",
+  "en": "Trainer 1",
+  "es": "Entrenador 1",
+  "sitios": [
+   "0x2C80C3"
+  ],
+  "clase": "suelto",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2C842A",
+  "en": "Quiet! You’re gonna scare away the\\nPODOBO!",
+  "es": "¡Silencio! ¡Vas a espantar al PODOBOO!",
+  "sitios": [
+   "0x2C840B"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CD427",
+  "en": "How do I know where to fall?",
+  "es": "¿Cómo sé dónde caer?",
+  "sitios": [
+   "0x2CD3CD"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CFC59",
+  "en": "Trying to depart so quickly?",
+  "es": "¿Intentas irte tan pronto?",
+  "sitios": [
+   "0x2CFC29"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2CFD22",
+  "en": "Scared of losing who you are?",
+  "es": "¿Miedo a perder quién eres?",
+  "sitios": [
+   "0x2CFD0D"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2E437E",
+  "en": "Woah there! Who let you in?",
+  "es": "¡Eh, eh! ¿Quién te ha dejado entrar?",
+  "sitios": [
+   "0x2E42F6"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x36C0AF",
+  "en": "Something isn’t right here! Engaging in\\nbattle!",
+  "es": "¡Aquí pasa algo raro! ¡Al combate!",
+  "sitios": [
+   "0x36C019"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2668D5",
+  "en": "STEVEN: {PLAYER}{KUN}…\\pAs you can see, there’s not much here,\\nbut this is my home.\\pThank you for all that you’ve done.\\pThis is my token of appreciation.\\nIt’s the HIDDEN MACHINE DIVE.\\pNo need to be shy--you’ve earned\\nthis HM.",
+  "es": "MÁXIMO: ¿{PLAYER}{KUN}? Anda…\\pPues sí, aquí vivo yo. Ya sé, parece\\nalgo frío, pero es que me gusta\\lla decoración minimalista…\\pTe agradezco todo lo que has hecho.\\pY quiero demostrártelo dándote esto.\\nEs la MÁQUINA OCULTA BUCEO.\\pAcéptala. Te la has ganado.",
+  "sitios": [
+   "0x26675C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2A6131",
+  "en": "…What’s that you want?\\pCan’t you see we’re kind of busy here?\\nCan’t your business wait till later?",
+  "es": "¿Y tú qué es lo que quieres?\\p¿No ves que estamos ocupados?\\n¿O es que no puedes esperar?",
+  "sitios": [
+   "0x2A6020"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2A7B72",
+  "en": "SCOTT: Well, hello and welcome!\\nHeheh… Sorry about the cramped space.\\pAnyway, {PLAYER}{KUN}, let me formally\\nwelcome you to the BATTLE FRONTIER.\\pThis is my dream come true.\\nIt took me years and years, but I’ve\\lfinally given shape to my dream.",
+  "es": "TRETO: ¡Hola, hola!\\nJe, je… Perdona por lo pequeño del sitio.\\pPero, en fin, {PLAYER}{KUN}, déjame darte\\nla bienvenida al FRENTE de BATALLA.\\pÉste es mi sueño.\\nMe ha llevado años, pero por fin\\lhe conseguido hacerlo realidad.",
+  "sitios": [
+   "0x2A7A78"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B078D",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER is coveted.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes lo más.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE46C"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B2597",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER is huggable.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes achuchable.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE510"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2CE8C3",
+  "en": "Welcome to the WARP ZONE!",
+  "es": "¡Bienvenido a la ZONA DE TELETRANSPORTE!",
+  "sitios": [
+   "0x2CE898"
+  ],
+  "clase": "dialogo",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x2F7BF2",
+  "en": "Hello!\\pThis is the reception counter for\\nPOKéMON CONTESTS.\\pOh? It appears that you don’t have\\na {PO}{KE}{BL}{OC}{K} CASE yet.\\pIn that case, we need to provide you\\nwith this!",
+  "es": "¡Hola!\\p¡Nos encargamos de organizar\\nlos CONCURSOS POKéMON!\\pVaya, parece que todavía no tienes\\nTUBO para los {PO}{KE}{BL}{OC}{K}S.\\p¡En ese caso, habrá que darte esto!",
+  "sitios": [
+   "0x2F6B40"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x322A4D",
+  "en": "The minimum wager at this table\\nis {STR_VAR_1}. Do you want to play?",
+  "es": "La apuesta mínima en esta mesa es de\\n{STR_VAR_1}. ¿Quieres jugar?",
+  "sitios": [
+   "0x1828A0",
+   "0x182990"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x32A0E8",
+  "en": "… … … … … …\\n… … … … … …\\lIt’s {STR_VAR_1}…\\p… … … … … …\\n… … … … … …\\lThat’s all today…",
+  "es": "(…)\\pSoy {STR_VAR_1}…\\p(…)\\nPues eso, adiós…",
+  "sitios": [
+   "0x8C2AD4"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x3621CA",
+  "en": "The sewers aren’t so bad! There’s space\\nto run around like I just don’t care!\\lWahoo!",
+  "es": "¡Las alcantarillas no están tan mal!\\n¡Hay sitio para correr por ahí sin\\lpreocuparme de nada! ¡Yuju!",
+  "sitios": [
+   "0x362128"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x3D9340",
+  "en": "{DYN_01}: Glad to have met you!{PAUSE 3C}",
+  "es": "{DYN_01}: ¡Me alegro de haberte conocido!{PAUSE 3C}",
+  "sitios": [
+   "0x3D937C"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x8674FA",
+  "en": "REFEREE: If nothing is decided in\\n3 turns, we will go to judging!",
+  "es": "ÁRBITRO: ¡Si no hay un ganador en 3\\nturnos, pasaremos a la valoración!",
+  "sitios": [
+   "0x8677B0"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x8CBE7C",
+  "en": "{STR_VAR_1}’s base points\\nwere all reset to zero!{PAUSE_UNTIL_PRESS}",
+  "es": "¡Los puntos base de {STR_VAR_1}\\nse han reiniciado a cero!{PAUSE_UNTIL_PRESS}",
+  "sitios": [
+   "0x1EFDA4"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x220ACF",
+  "en": "WALLY’S HOUSE",
+  "es": "CASA DE BLASCO",
+  "sitios": [
+   "0x22043F"
+  ],
+  "clase": "suelto",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x23A651",
+  "en": "HUNTER’S HOUSE",
+  "es": "CASA del BUSCATESOROS",
+  "sitios": [
+   "0x23A496"
+  ],
+  "clase": "suelto",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x25A095",
+  "en": "DEVON’s PRESIDENT likes to collect\\nrare stones.",
+  "es": "Al PRESIDENTE de DEVON le gusta\\ncoleccionar rocas poco comunes.",
+  "sitios": [
+   "0x25A085"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2637D2",
+  "en": "Welcome to LILYCOVE DEPARTMENT STORE.",
+  "es": "Hola. Éste es el CENTRO COMERCIAL\\nde CALAGUA.",
+  "sitios": [
+   "0x263601"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x264C37",
+  "en": "Yo, how’s it going, CHAMPION-bound\\n{PLAYER}?\\pThe GYM LEADERS here use\\nPSYCHIC-type POKéMON.\\pIf you go up against them with\\nFIGHTING- or POISON-type POKéMON,\\lthey’ll inflict horrible damage!\\pPlus, they’ll come at you with\\noutstanding combination attacks.\\pIf you want to win, you’ll need to show\\nthem how tight you are with your\\lPOKéMON. Go for it!",
+  "es": "Eh, ¿cómo lo llevas, {PLAYER}?\\n¿Camino del CAMPEONATO?\\pLos LÍDERES de este GIMNASIO usan\\nPOKéMON de tipo PSÍQUICO.\\pSi les atacas con POKéMON de los tipos\\nLUCHA o VENENO, te destrozarán.\\pAdemás, van a combatirte con ataques\\ncombinados realmente increíbles.\\pSi quieres ganar, tendrás que mostrar\\nque estás muy unido a tus POKéMON.\\l¡Adelante!",
+  "sitios": [
+   "0x264B80"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x278404",
+  "en": "“SUBMARINE EXPLORER 1” is painted\\non the hull.\\pThis is the submarine TEAM AQUA\\nstole in SLATEPORT!\\pTEAM AQUA must have gone\\nashore here.",
+  "es": "En el casco pone: “SUBMARINO\\nEXPLORADOR 1”.\\p¡Es el submarino que robó el EQUIPO\\nAQUA en CIUDAD PORTUAL!\\pEl EQUIPO AQUA debe de haber\\ndesembarcado aquí.",
+  "sitios": [
+   "0x2783FD"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x278563",
+  "en": "Hey!\\nI remember your face!\\pIf you’re here, it must mean that\\nyou’re about to mess with us again!\\pA punk like you, do you really think\\nyou can take on TEAM AQUA?\\pI’d say you’re too early by about\\na trillion years!\\pYou’re a perfect fit for the likes of\\nTEAM MAGMA!\\pSpeaking of TEAM MAGMA, I hear they\\nwere spotted near MOSSDEEP.\\pThat bunch of goons, they sure don’t\\nlook good near the sea!",
+  "es": "¡Eh!\\n¡Tu cara me suena!\\p¡Si estás por aquí, seguro que\\npretendes volver a fastidiarnos!\\pMequetrefe, ¿de veras piensas\\nque puedes vencer al EQUIPO AQUA?\\p¡Pues me parece a mí que no!\\p¡Tú flipas en colores, como los\\ndel EQUIPO MAGMA!\\pHablando del EQUIPO MAGMA, parece\\nque los han visto por CIUDAD ALGARIA.\\pMenuda panda de maleantes…\\n¡No deberían ni acercarse al mar!",
+  "sitios": [
+   "0x2784F9"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2E5DA6",
+  "en": "An unknown force pushed you away!",
+  "es": "¡Una fuerza desconocida te ha empujado!",
+  "sitios": [
+   "0x2E5BBF"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2E65E4",
+  "en": "You have a bad feeling about this…",
+  "es": "Esto te da muy mala espina…",
+  "sitios": [
+   "0x2E6505"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x2F1327",
+  "en": "It’s soft, loamy soil.",
+  "es": "Es un suelo blando y fértil.",
+  "sitios": [
+   "0x2F11A3"
+  ],
+  "clase": "suelto",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2F5A3C",
+  "en": "“DODRIO BERRY-PICKING”\\pCommand DODRIO’s three heads to\\ncatch falling BERRIES.\\pPress right, up, or left on the\\n{EXTRA_04} Control Pad to move the heads.\\pTo play this game, you must have\\na DODRIO.",
+  "es": "“DODRIO A POR BAYAS”\\pDile a DODRIO que pille las BAYAS\\nque pueda con los tres picos que\\ltiene.\\pPulsa derecha, izquierda o arriba\\nen el {EXTRA_04} Panel de Control para\\lque se mueva.\\pPara poder jugar a este juego,\\nhay que tener un DODRIO.",
+  "sitios": [
+   "0x2F4ACA"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x3526A1",
+  "en": "Why are you taking so long?\\pI know the rules say you have to\\nbeat a puzzle to challenge me, but...",
+  "es": "¿Por qué tardas tanto?\\pSé que las reglas dicen que tienes que\\nresolver un acertijo para desafiarme,\\lpero…",
+  "sitios": [
+   "0x351CE5"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x361A05",
+  "en": "Water came rushing in from the pipes!",
+  "es": "¡Ha salido agua a borbotones de\\nlas tuberías!",
+  "sitios": [
+   "0x361837"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x3685DB",
+  "en": "MARIO found the SECRET INGREDIENT for\\nFELONIUS!",
+  "es": "¡MARIO ha encontrado el INGREDIENTE\\nSECRETO para FELONIUS!",
+  "sitios": [
+   "0x3685CA"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x23226D",
+  "en": "… … … … … …\\n… … … … … Beep!\\pDAD: Oh, {PLAYER}?\\p… … … … … …\\nWhere are you now?\\lIt sounds windy wherever you are.\\pI just heard from DEVON’s MR. STONE\\nabout your POKéNAV, so I decided\\lto give you a call.\\pIt sounds like you’re doing fine,\\nso that’s fine with me.\\pYou take care now.\\p… … … … … …\\n… … … … … Click!",
+  "es": "¡Bip!\\pPAPÁ: ¿{PLAYER}?\\pDime…\\n¿Dónde estás ahora?\\lCuánto viento hace, ¿no?\\pEl SR. PEÑAS, de DEVON,\\nme ha contado lo de tu POKéNAV,\\lasí que he decidido llamarte.\\pParece que te va bien,\\ny me alegro por ello.\\pCuídate mucho.\\p¡Clic!",
+  "sitios": [
+   "0x23104A"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2C8219",
+  "en": "How are we commanders, you may ask?",
+  "es": "¿Que cómo somos comandantes,\\npreguntas?",
+  "sitios": [
+   "0x2C816F"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x36AD18",
+  "en": "Did I scare you?",
+  "es": "¿Te he asustado?",
+  "sitios": [
+   "0x36AC2A"
+  ],
+  "clase": "suelto",
+  "fuente": "nuevo_1111"
+ },
+ {
+  "id": "0x37FACC",
+  "en": "STEEL BEAM",
+  "es": "METALÁSER",
+  "sitios": [
+   "0x37F67A"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FAD7",
+  "en": "SCALE SHOT",
+  "es": "RÁFAGA ESCAMAS",
+  "sitios": [
+   "0x37F68A"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FAE2",
+  "en": "METEOR BEAM",
+  "es": "RAYO METEÓRICO",
+  "sitios": [
+   "0x37F69A"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FAEE",
+  "en": "FLIP TURN",
+  "es": "VIRAJE",
+  "sitios": [
+   "0x37F6AA"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FAF8",
+  "en": "DUAL WINGBEAT",
+  "es": "ALA BIS",
+  "sitios": [
+   "0x37F6BA"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FB06",
+  "en": "SCORCHING SANDS",
+  "es": "ARENAS ARDIENTES",
+  "sitios": [
+   "0x37F6CA"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FB16",
+  "en": "LASH OUT",
+  "es": "DESAHOGO",
+  "sitios": [
+   "0x37F6DA"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FB1F",
+  "en": "TERRAIN PULSE",
+  "es": "PULSO DE CAMPO",
+  "sitios": [
+   "0x37F6EA"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FB46",
+  "en": "BURNING JEALOUSY",
+  "es": "ENVIDIA ARDIENTE",
+  "sitios": [
+   "0x37F71A"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FB57",
+  "en": "SKITTER SMACK",
+  "es": "GOLPE RASTRERO",
+  "sitios": [
+   "0x37F72A"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FB65",
+  "en": "SEED BOMB",
+  "es": "BOMBA GERMEN",
+  "sitios": [
+   "0x37F73A"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FB6F",
+  "en": "HEAT WAVE",
+  "es": "ONDA ÍGNEA",
+  "sitios": [
+   "0x37F74A"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FB79",
+  "en": "IRON HEAD",
+  "es": "CABEZA DE HIERRO",
+  "sitios": [
+   "0x37F75A"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FB83",
+  "en": "SUCKER PUNCH",
+  "es": "GOLPE BAJO",
+  "sitios": [
+   "0x37F76A"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FB90",
+  "en": "DRAGON PULSE",
+  "es": "PULSO DRAGÓN",
+  "sitios": [
+   "0x37F77A"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FBBB",
+  "en": "NIGHT SLASH",
+  "es": "TAJO UMBRÍO",
+  "sitios": [
+   "0x37F7BA"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FBC7",
+  "en": "BITTER MALICE",
+  "es": "RENCOR REPRIMIDO",
+  "sitios": [
+   "0x37F7CA"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FBD5",
+  "en": "PLAY ROUGH",
+  "es": "CARANTOÑA",
+  "sitios": [
+   "0x37F7DA"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FBEB",
+  "en": "BATON PASS",
+  "es": "RELEVO",
+  "sitios": [
+   "0x37F7FA"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x37FBF6",
+  "en": "CALM MIND",
+  "es": "PAZ MENTAL",
+  "sitios": [
+   "0x37F80A"
+  ],
+  "clase": "suelto",
+  "fuente": "duplicado_1111"
+ },
+ {
+  "id": "0x260E6C",
+  "en": "Oh, wow!\\nIt’s {PLAYER}!",
+  "es": "¡Oh, vaya!\\n¡Si es {PLAYER}!",
+  "sitios": [
+   "0x260713"
+  ],
+  "clase": "suelto",
+  "fuente": "nuevo_1111b"
+ },
+ {
+  "id": "0x2B5D28",
+  "en": "You have no Pokémon nor Eggs.",
+  "es": "No tienes Pokémon ni huevos.",
+  "sitios": [
+   "0x2B5D16"
+  ],
+  "clase": "suelto",
+  "fuente": "nuevo_1111b"
+ },
+ {
+  "id": "0x3219F8",
+  "en": "REPEL’s effect wore off…",
+  "es": "El REPELENTE ha dejado de hacer\\nefecto.",
+  "sitios": [
+   "0x3218E5"
+  ],
+  "clase": "suelto",
+  "fuente": "nuevo_1111b"
+ },
+ {
+  "id": "0x888A2B",
+  "en": "No. {DYN_00}",
+  "es": "N.º {DYN_00}",
+  "sitios": [
+   "0x207330"
+  ],
+  "clase": "suelto",
+  "fuente": "nuevo_1111b"
+ },
+ {
+  "id": "0x2FB857",
+  "en": "{STR_VAR_1}\\n{STR_VAR_2}’s {STR_VAR_3}",
+  "es": "{STR_VAR_1}\\n{STR_VAR_3} de {STR_VAR_2}",
+  "sitios": [
+   "0x1623FC"
+  ],
+  "clase": "suelto",
+  "fuente": "nuevo_1111b"
+ },
+ {
+  "id": "0x368744",
+  "en": "egg",
+  "es": "huevo",
+  "sitios": [
+   "0x368696"
+  ],
+  "clase": "suelto",
+  "fuente": "nuevo_1111b"
+ },
+ {
+  "id": "0x368748",
+  "en": "meow",
+  "es": "miau",
+  "sitios": [
+   "0x3686AA"
+  ],
+  "clase": "suelto",
+  "fuente": "nuevo_1111b"
  }
 ]

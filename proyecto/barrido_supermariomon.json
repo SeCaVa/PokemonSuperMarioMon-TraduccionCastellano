@@ -148,7 +148,22 @@
   "tras_movimientos:#6a8a6a9c": "nombre de hablante (setspeaker E3) igual en castellano: PAULINE",
   "tras_movimientos:#9d171b5f": "nombre de hablante (setspeaker E3) igual en castellano: DAISY",
   "tras_movimientos:#0ffbff31": "nombre de hablante (setspeaker E3) igual en castellano: WALUIGI",
-  "tras_movimientos:#9c6774f8": "nombre de hablante (setspeaker E3) igual en castellano: ASHLEY"
+  "tras_movimientos:#9c6774f8": "nombre de hablante (setspeaker E3) igual en castellano: ASHLEY",
+  "texto_vanilla:#c96fa25e": "el barrido empareja mal: «Oh, darn. I’ve gone and lost.» no es «Perdida en el mar»",
+  "texto_vanilla:#3c11833c": "el barrido empareja mal: «Which CONTEST MODE…» no es «¿Qué tipo de CONEXIÓN…?»",
+  "ancla_reubicada:#4f255848": "el ldr de 0x31A10 es el argumento de StringExpandPlaceholders, no base de tabla (comprobado)",
+  "texto_crecido:#41be33de": "categoría de la TATTLEDEX: celda de 13 bytes, «Tintero» cabe",
+  "bloque_sin_traducir:#30d55303": "«Punk Rock» es el nombre oficial castellano de la habilidad",
+  "bloque_sin_traducir:#210dd62a": "«Swap» sin puntero ni uso en menús (no se ve)",
+  "mayusculas_rotulo:#f977c147": "CLASIFICACIÓN: rótulo oficial del Esmeralda ES",
+  "mayusculas_rotulo:#c8e74a30": "el inglés también va en mayúsculas (POKéCENTER)",
+  "mayusculas_rotulo:#257135e8": "el inglés también va en mayúsculas (KOOPAs)",
+  "mayusculas_rotulo:#b4674ceb": "el inglés también va en mayúsculas (GOOMBAs)",
+  "sin_puntero:#775a5fd0": "basura «EAR\\pQBAERB» dentro de datos, no es texto",
+  "glifo_alterado:#56a0093c": "código vanilla de Esmeralda (mismos bytes en la vanilla inglesa, desplazados): no es el hack chino",
+  "grafico_vanilla_ingles:#b8132898": "copyright de Nintendo/Creatures/GAME FREAK en la pantalla final de créditos; la ES pone «FIN» con otro mapa que el hack ha cambiado: se respeta el final del autor",
+  "ingles:0x222A1B": "copia vieja sin uso: el texto va traducido y reubicado; la única «referencia» es un dato de sonido de 0x1FB3A00 que coincide por azar",
+  "ram_vieja:0x1FB7844": "EWRAM libre a propósito (a cero en campo, menú y combate en gbarun)"
  },
  "reglas_apagadas": [],
  "genero": [
@@ -173,5 +188,6 @@
   "STR_VAR_3": 60
  },
  "rotulos_graficos": {},
- "ventanas_fijas": {}
+ "ventanas_fijas": {},
+ "mote_expandido": true
 }

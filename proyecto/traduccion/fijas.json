@@ -1906,5 +1906,56 @@
    "1071": "BOWSER",
    "1072": "BOWSER"
   }
+ ],
+ "clima": [
+  21036692,
+  24,
+  24,
+  {
+   "0": "NINGUNO",
+   "1": "SOL Y NUBES",
+   "2": "SOLEADO",
+   "3": "LLUVIA",
+   "4": "NIEVE",
+   "5": "TORMENTA ELÉCTRICA",
+   "6": "NIEBLA HORIZONTAL",
+   "7": "CENIZA VOLCÁNICA",
+   "8": "TORMENTA DE ARENA",
+   "9": "NIEBLA DIAGONAL",
+   "10": "BAJO EL AGUA",
+   "11": "NUBLADO",
+   "12": "SEQUÍA",
+   "13": "DILUVIO",
+   "14": "BURBUJAS SUBACUÁTICAS",
+   "15": "ANÓMALO (NO VA)",
+   "20": "CICLO RUTA 119",
+   "21": "CICLO RUTA 123"
+  }
+ ],
+ "tipo_mov": [
+  8810899,
+  17,
+  17,
+  {
+   "0": "un mov. NORMAL",
+   "1": "un mov. LUCHA",
+   "2": "un mov. VOLADOR",
+   "3": "un mov. VENENO",
+   "4": "un mov. TIERRA",
+   "5": "un mov. ROCA",
+   "6": "un mov. BICHO",
+   "7": "un mov. FANTASMA",
+   "8": "un mov. ACERO",
+   "9": "un mov. (?)",
+   "10": "un mov. FUEGO",
+   "11": "un mov. AGUA",
+   "12": "un mov. PLANTA",
+   "13": "un mov. ELÉCTR.",
+   "14": "un mov. PSÍQUICO",
+   "15": "un mov. HIELO",
+   "16": "un mov. DRAGÓN",
+   "17": "un mov. SINIEST.",
+   "18": "un mov. HADA"
+  }
  ]
 }

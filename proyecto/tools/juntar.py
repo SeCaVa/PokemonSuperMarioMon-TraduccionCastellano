@@ -1,6 +1,6 @@
 """Junta textos.json (oficial) + lotes Haiku finales con 0 ERROR → traduccion/textos_build.json."""
 import glob, json, os
-P = '/home/user/supermariomon/traduccion/'
+P = 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/traduccion/'
 t = json.load(open(P + 'textos.json', encoding='utf-8'))
 idx = {e['id']: e for e in t}
 n = 0
@@ -13,10 +13,10 @@ import re
 MOD = json.load(open(P + 'modernos.json', encoding='utf-8'))
 RX = re.compile(r'(?<![A-ZÁÉÍÓÚÑé])(' + '|'.join(re.escape(k) for k in sorted(MOD, key=len, reverse=True)) + r')(?![A-ZÁÉÍÓÚÑé])')
 import sys
-sys.path.insert(0, '/home/user/barrido-traducciones'); sys.path.insert(0, '/home/user/barrido-traducciones/plantilla_gen3')
+sys.path.insert(0, 'C:/Users/SeCaVa/Desktop/Proyectos/github/barrido-traducciones'); sys.path.insert(0, 'C:/Users/SeCaVa/Desktop/Proyectos/github/barrido-traducciones/plantilla_gen3')
 from gba import Rom
 from repartir import repartir
-_rom = Rom('/home/user/supermariomon/build/supermariomon_en.gba'); _tab = _rom.tabla_normal()
+_rom = Rom('C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/build/supermariomon_en.gba'); _tab = _rom.tabla_normal()
 nm = 0
 for e in t:
     if e['es'] and e['clase'] in ('dialogo', 'combate') and e.get('fuente') != 'oficial_easychat' and not 0x82D000 <= int(e['id'], 16) < 0x833000:  # Easy Chat: oficial por puesto

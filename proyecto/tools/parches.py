@@ -10,10 +10,10 @@
 """
 import json, struct
 import sys
-sys.path.insert(0, '/home/user/barrido-traducciones')
+sys.path.insert(0, 'C:/Users/SeCaVa/Desktop/Proyectos/github/barrido-traducciones')
 from gba import Rom, BYTE
-VEN = '/home/user/roms/Pokemon - Emerald Version (USA, Europe).gba'
-VES = '/home/user/roms/Pokemon - Edicion Esmeralda (Spain).gba'
+VEN = 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/roms/Pokemon - Emerald Version (USA, Europe).gba'
+VES = 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/roms/Pokemon - Edicion Esmeralda (Spain).gba'
 G = 0x40
 
 
@@ -62,7 +62,7 @@ def main():
     #     la N y la v de la misma fuente (glifos 0x34 {LV} y 0x105 {LV_2}; ancho en la tabla de +0x8000).
     #     Tablas sacadas del código de DecompressGlyph_* (0x80066E8, 0x80067D0, 0x80068B8): el recuadro de PS, el
     #     equipo y la ficha usan la fuente 0 (0x8F0708).
-    sys.path.insert(0, '/home/user/supermariomon/tools')
+    sys.path.insert(0, 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/tools')
     from glifos import componer
     for base in (0x8E8508, 0x8F0708, 0x8F8908, 0x929308):
         for c in (0x34, 0x105):
@@ -72,7 +72,7 @@ def main():
     print('Nv compuesto en 4 fuentes')
     pos = 0x1F00000
     n = 0
-    for p in json.load(open('/home/user/supermariomon/build/graf_pares.json')):
+    for p in json.load(open('C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/build/graf_pares.json')):
         h, e = p['hack'], p['ves']
         th = d[h + 1] | d[h + 2] << 8 | d[h + 3] << 16
         te = ves.d[e + 1] | ves.d[e + 2] << 8 | ves.d[e + 3] << 16
@@ -96,9 +96,9 @@ def main():
     # 3. Gráficos del hack que son la vanilla inglesa retocada (build/graf_mezcla.json, revisados en mosaico): pieza a
     #    pieza, la que sigue igual que una pieza de texto de la inglesa (en su sitio o movida) se cambia por la
     #    española de esa posición; las piezas propias del hack se quedan.
-    sys.path.insert(0, '/home/user/barrido-traducciones/plantilla_gen3')
+    sys.path.insert(0, 'C:/Users/SeCaVa/Desktop/Proyectos/github/barrido-traducciones/plantilla_gen3')
     from lz77 import descomprimir, comprimir
-    for p in json.load(open('/home/user/supermariomon/build/graf_mezcla.json')):
+    for p in json.load(open('C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/build/graf_mezcla.json')):
         h, e, s = p['hack'], p['ven'], p['ves']
         gh, _ = descomprimir(d, h); ge, _ = descomprimir(ven.d, e); gs, _ = descomprimir(ves.d, s)
         th = [bytes(gh[k:k + 32]) for k in range(0, len(gh), 32)]
@@ -140,6 +140,26 @@ def main():
             k += 1
         print('mezcla %X (%s): %d piezas ES → %X (%d punteros)' % (h, p['que'], cambiadas, pos, sit))
         pos = (pos + len(blo) + 3) & ~3
+    # 3b. Gráficos (y su mapa) iguales a la vanilla inglesa cuya versión ES tiene otro tamaño u otro mapa: se copian
+    #     enteros desde la ES (barrido 11-nov, comprobados en mosaico; sus mapas ya van en graf_pares.json).
+    for h, s, que in [(0x1339324, 0xD9BBE4, 'etiqueta de baya: sabores'),
+                      (0x1389378, 0xDC8358, 'PokéNav: PERFIL'),
+                      (0x3E6FC8, 0xDE47E8, 'rótulos ACEPTABLE/BIEN… +50')]:
+        largo = largo_lz(ves.d, s)
+        blo = ves.d[s:s + largo]
+        assert d[pos:pos + largo] == b'\xff' * largo, 'espacio libre ocupado'
+        d[pos:pos + largo] = blo
+        viejo = struct.pack('<I', 0x08000000 + h); nuevo = struct.pack('<I', 0x08000000 + pos)
+        sit = 0; k = 0
+        while True:
+            k = d.find(viejo, k)
+            if k == -1: break
+            if k % 4 == 0:
+                d[k:k + 4] = nuevo; sit += 1
+            k += 1
+        assert sit, 'sin punteros a %X' % h
+        print('entero ES %s %X → %X (%d punteros)' % (que, h, pos, sit))
+        pos = (pos + largo + 3) & ~3
     # 4. Hojas que el hack redibujó con otros colores (tools/rotulos.py): rótulo a rótulo desde la vanilla ES; si el
     #    castellano es más largo, piezas libres de la hoja en lugar del relleno de la barra (se tocan los mapas).
     from rotulos import reescribir
@@ -175,6 +195,10 @@ def main():
         for a, m, m0 in zip(hoja['mapas'], mapas, antes):
             if m != m0:
                 meter(struct.pack('<%dH' % len(m), *m), a, 'mapa')
+    # 5. Pokédex del hack: botones del buscador (hoja propia) y lista («Seen/Own», SELECT/START…), barrido 11-nov
+    import dex_botones, dex_lista
+    pos = dex_botones.aplicar(d, pos)
+    pos = dex_lista.aplicar(d, ven.d, ves.d, pos)
     open(ruta, 'wb').write(d)
 
 

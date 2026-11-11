@@ -9,7 +9,7 @@ juego/PASO_NNNNNNN.png. Siempre sobre copias de la ROM (juego/rom_es.gba, juego/
 """
 import os, shutil, subprocess, sys, glob
 from PIL import Image
-J = os.environ.get('JUEGO', '/home/user/supermariomon/juego/')
+J = os.environ.get('JUEGO', 'C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/../../juego/')
 VIGIA = os.path.expanduser('~/gbarun2/vigia')
 a = sys.argv[1:]
 cada = a[a.index('--cada') + 1] if '--cada' in a else None
@@ -18,7 +18,7 @@ args = [x for i, x in enumerate(a) if x not in ('--cada', '--rom') and (i == 0 o
 paso, total, ordenes = args[0], int(args[1]), args[2:]
 r = J + 'rom_%s.gba' % rom
 if not os.path.exists(r):
-    shutil.copy('/home/user/supermariomon/build/supermariomon_%s.gba' % rom, r)
+    shutil.copy('C:/Users/SeCaVa/Desktop/Proyectos/supermariomon/publicar/proyecto/build/supermariomon_%s.gba' % rom, r)
 pre = J + 'h/' + paso
 os.makedirs(J + 'h', exist_ok=True)
 # historial: guarda el estado de antes del tramo para poder rehacerlo
