@@ -1,6 +1,6 @@
 # Barrido automático
 
-- ROM supermariomon_es.gba (BPEE, EM): 20537 textos apuntados; emparejado con el inglés: sí (23887 sitios comunes)
+- ROM supermariomon_es.gba (BPEE, EM): 20543 textos apuntados; emparejado con el inglés: sí (23887 sitios comunes)
 - Términos oficiales: lugar 178, concurso 5
 - Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 26, listados aparte y sin contar
 - Motor: em
@@ -12,7 +12,7 @@
 - Textos de la vanilla emparejados inglés → castellano: 3372
 - Gráficos LZ77 que cambian entre vanilla EN y ES: 66
 
-**0 ERROR · 215 AVISO · 133 aceptados en excepciones** (· 25 dudosos, no cuentan)
+**0 ERROR · 209 AVISO · 133 aceptados en excepciones** (· 25 dudosos, no cuentan)
 
 Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la huella va tras la dirección.
 
@@ -23,8 +23,9 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | grafico_ingles | 7 | Buscador de la Pokédex, DexNav y «TUNING» de SoulGold (smol); Casino: «CREDIT», «A:FLAP», «PRESS A» y el fondo del Pachinko sin comprimir («CREDITS») |
 | AVISO | grafico_ingles_pantalla | 1 | Derby del Casino de SoulGold: rótulos que solo se forman con el tilemap (BET, PAYOUT, SPECIES…); fondos montados de los minijuegos |
 | AVISO | hijo_genero | 4 | «hija/hijo» al revés en boca de los padres del rival de otro sexo (SoulGold: comodín de género invertido) |
-| AVISO | ingles | 16 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
+| AVISO | ingles | 13 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
 | AVISO | ingles_literal | 4 | Lazarus 0.995: « was made!» de la Licuadora en inglés (literal de ldr 0xD7974, texto corto que no ve «ingles») |
+| AVISO | interjeccion_ingles | 4 | «Guh», «Nah», «Ack» (Ghost Grey), «Huah», «Yeehaw» (Unbound), 11-nov |
 | AVISO | llegada_directa | 1 | Rojo Fuego 0x1324E2: « is selected.» en inglés (ldr a 0x4162FF + 2, texto ya movido por la traducción) |
 | AVISO | nombre_en_ingles | 47 | SoulGold v0.76: «Wellspring Mask» en inglés dentro de su descripción (la tabla dice Máscara Fuente); Unbound «Magnolia Cafe» |
 | AVISO | pegados | 2 | «rivalaudino», «hundidCharmander» |
@@ -34,7 +35,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | rotulo_tabla | 79 |  |
 | AVISO | tabla_ancho | 5 | Rótulos de menú y ficha que no caben («Guardar partic…», Mandíb. Fuerte) |
 | AVISO | tabla_entrada | 2 | Primera entrada sin traducir (Destructor, Master Ball, Sala Unión en RR) |
-| AVISO | texto_huerfano | 8 | Hyper Emerald v0.3: «Courtney: … … Dragon messenger…» en inglés (texto pegado tras un guion, 0x1827BFD) |
+| AVISO | texto_huerfano | 1 | Hyper Emerald v0.3: «Courtney: … … Dragon messenger…» en inglés (texto pegado tras un guion, 0x1827BFD) |
 | AVISO | unidades | 2 |  |
 | DUDOSO | espacios | 1 | Dobles espacios y palabras repetidas en RR |
 | DUDOSO | flecha | 1 | Flecha cortada / cajas que no caben (todas las traducciones) |
@@ -143,11 +144,9 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x15F0ED0` `#3838f975` «hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
   ES: ¿Reconoces a {STR_VAR_1}? Es el que ni tú\nni LUIGI escogisteis en el 1-1. Bueno,\lsu hijo, para ser exactos. Anda, cógelo,\l¡que te ayude en tu viaje!\pAhora t  
   EN: Recognize that {STR_VAR_1}? It’s\nthe one neither you nor LUIGI choose\lback at 1-1! Well, their child, to be\lprecise. Go ahead and take it, let it\lhelp you o
-### ingles (16)
+### ingles (13)
 - `0x23D4BA` `#fa4201cb` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
   ES: Huh?\nWho… Who are you?\p… … … … … … … …\n… … … … … … … …\pOh, you’re {PLAYER}{KUN}.\nSo your move was today.\pUm… I’m MAY.\nGlad to meet you!\pI…\nI have this 
-- `0x36C39B` `#97690328` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
-  ES: You’ve already unlocked this door.
 - `0x8866A5` `#87cd6778` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
   ES: {STR_VAR_1} turned friendly.\nThe base {STR_VAR_2} can’t fall!{PAUSE_UNTIL_PRESS}
 - `0x312B33` `#0b594336` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
@@ -168,10 +167,6 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: I beg your pardon?\nYou’re looking for a ship?\pI’m sorry, the ferry service isn’t\navailable at present…
 - `0x27D43A` `#dc9add8d` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
   ES: The door is closed.
-- `0x280BBC` `#3432640f` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
-  ES: There’s a bed…\nLet’s take a rest.
-- `0x369E1E` `#97690328` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
-  ES: You’ve already unlocked this door.
 - `0x372F4D` `#f9d4440f` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
   ES: This brick seems breakable, but not by\nyour HAMMER.
 - `0x361039` `#24522a54` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
@@ -185,6 +180,19 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: \nDon’t you agree?
 - `0x8C8FDD` `#1b30108c` texto corto en inglés al que llega el literal de ldr 0x1E60B0 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
   ES: Sort items how?
+### interjeccion_ingles (4)
+- `0x15D5014` `#0770dc0c` interjección inglesa sin adaptar: «Ugh»  
+  ES: Ugh…  
+  EN: Urk…
+- `0x158544E` `#5f5b8249` interjección inglesa sin adaptar: «GAH»  
+  ES: ¡GAH! ¡MARIO! ¿¡Tú también estás aquí!?\pMira, no hemos venido a causar problemas.\nNo es que necesite más líos con\lel PRÍNCIPE cerca.\pYa es bastante ayudar a  
+  EN: GAH! MARIO! You’re here too?!\pLook, we’re not here to cause.\nany trouble. Not that I need any\lmore trouble with the PRINCE around.\pIt’s already a lot to hel
+- `0x15DD616` `#ef2642f8` interjección inglesa sin adaptar: «GAH»  
+  ES: ¡GAH!  
+  EN: GAH!
+- `0x15ED49E` `#65b9e584` interjección inglesa sin adaptar: «GAH»  
+  ES: ¡GAH! ¡¿MARIO?! Espera, se supone que\ndebo estar aquí, cálmate…\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\nen lugar del SEÑOR BOWSER. La PRINCESA\llo invitó o  
+  EN: GAH! MARIO?! Wait, I’m supposed to be\nhere, calm down…\pAhem! I, the honorable KAMEK, am here in\nLORD BOWSER’S place. He was officially\linvited by the PRINCE
 ### llegada_directa (1)
 - `0x8854DA` `#956dd8b5` el texto 0x8854D8 se movió al traducirlo, pero el ldr de 0x2164BC (literal 0x216538) sigue llegando a su dirección original + 2 y ahí queda el inglés: reapuntar ese literal a la traducción (con el mismo desplazamiento) o traducir en su sitio  
   ES:  is\nselected.
@@ -560,23 +568,9 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: CLOUD CAP
 - `0x34539E` `#627c54f2` entrada 0 de una tabla traducida igual que el inglés (tabla en 0x8C6768, paso 4)  
   ES: Har har har har har!\nStay down, pincushion!
-### texto_huerfano (8)
-- `0x265F71` `#946bfdea` texto pegado tras un guion (msgbox de 0x265F3E) que sigue igual que en inglés («your»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo  
-  ES: Hmm!\nYour {STR_VAR_1}…
-- `0x280072` `#d3486ae9` texto pegado tras un guion (msgbox de 0x280069) que sigue igual que en inglés («hello»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo  
-  ES: Hello world!
-- `0x2CB59F` `#3c6ad13d` texto pegado tras un guion (msgbox de 0x2CB56C) que sigue igual que en inglés («boss»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo (guion fuera del grafo de mapas: comprobar que se usa)  
-  ES: Shroob Boss
-- `0x37FB2D` `#8f8098df` texto pegado tras un guion (msgbox de 0x37F6FA) que sigue igual que en inglés («steel»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo  
-  ES: STEEL ROLLER
-- `0x37FB3A` `#a704383a` texto pegado tras un guion (msgbox de 0x37F70A) que sigue igual que en inglés («triple»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo  
+### texto_huerfano (1)
+- `0x37FB3A` `#a704383a` texto al que apunta el operando de guion de 0x37F70A (arranca con código o signo, corto o en minúscula) y que sigue igual que en inglés con el mismo puntero: traducirlo  
   ES: TRIPLE AXEL
-- `0x37FB9D` `#0fda6ae8` texto pegado tras un guion (msgbox de 0x37F78A) que sigue igual que en inglés («energy»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo  
-  ES: ENERGY BALL
-- `0x37FBA9` `#6a3b1b95` texto pegado tras un guion (msgbox de 0x37F79A) que sigue igual que en inglés («buzz»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo  
-  ES: BUG BUZZ
-- `0x37FC00` `#2e8de1de` texto pegado tras un guion (msgbox de 0x37F81A) que sigue igual que en inglés («nasty»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo  
-  ES: NASTY PLOT
 ### unidades (2)
 - `0x884DAB` `#4f5f8d91` unidades imperiales de la Pokédex: la ES oficial usa «??,? m» (coma decimal, m y kg); mirar también el código que pinta los valores reales  
   ES: ??’??”
@@ -646,9 +640,9 @@ Los niveles originales se conservan. Un riesgo visual o de acceso requiere su ev
 
 | categoría | casos |
 |---|---:|
-| acceso_dudoso | 47 |
+| acceso_dudoso | 44 |
 | editorial | 28 |
-| funcional | 148 |
+| funcional | 145 |
 | visual | 17 |
 
 Procedencia y cobertura: `barrido_procedencia.json`; detalle: `barrido_clasificado.json`.

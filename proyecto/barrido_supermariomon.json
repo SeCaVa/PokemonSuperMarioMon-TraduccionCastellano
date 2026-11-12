@@ -163,7 +163,9 @@
   "glifo_alterado:#56a0093c": "código vanilla de Esmeralda (mismos bytes en la vanilla inglesa, desplazados): no es el hack chino",
   "grafico_vanilla_ingles:#b8132898": "copyright de Nintendo/Creatures/GAME FREAK en la pantalla final de créditos; la ES pone «FIN» con otro mapa que el hack ha cambiado: se respeta el final del autor",
   "ingles:0x222A1B": "copia vieja sin uso: el texto va traducido y reubicado; la única «referencia» es un dato de sonido de 0x1FB3A00 que coincide por azar",
-  "ram_vieja:0x1FB7844": "EWRAM libre a propósito (a cero en campo, menú y combate en gbarun)"
+  "ram_vieja:0x1FB7844": "EWRAM libre a propósito (a cero en campo, menú y combate en gbarun)",
+  "grafico_ingles_pantalla:#4ba47394": "OCR falso: «sTaTe» leído en las rocas del mapa de lava (igual en la inglesa)",
+  "texto_huerfano:0x37FB3A": "TRIPLE AXEL es el nombre oficial en castellano"
  },
  "reglas_apagadas": [],
  "genero": [

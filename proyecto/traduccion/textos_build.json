@@ -145706,5 +145706,295 @@
   ],
   "clase": "suelto",
   "fuente": "nuevo_1111b"
+ },
+ {
+  "id": "0x22BC8F",
+  "en": "ENTERING VICTORY ROAD",
+  "es": "ENTRADA A LA CALLE VICTORIA",
+  "sitios": [
+   "0x22BC6D"
+  ],
+  "clase": "letrero",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x31B790",
+  "en": "… … … … … …\\n… … … … … …\\lI’ll try harder…",
+  "es": "… … … … … …\\n… … … … … …\\lMe esforzaré más…",
+  "sitios": [
+   "0x2397BA"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x265F71",
+  "en": "Hmm!\\nYour {STR_VAR_1}…",
+  "es": "¡Mmm!\\nTu {STR_VAR_1}…",
+  "sitios": [
+   "0x265F3E"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x277198",
+  "en": "MAXIE: {PLAYER}…\\p… … … … … …\\n… … … … … …",
+  "es": "MAGNO: {PLAYER}…\\p… … … … … …\\n… … … … … …",
+  "sitios": [
+   "0x276290"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x280072",
+  "en": "Hello world!",
+  "es": "¡Hola, mundo!",
+  "sitios": [
+   "0x280069"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x280BBC",
+  "en": "There’s a bed…\\nLet’s take a rest.",
+  "es": "Es una cama.\\nVoy a descansar un poco.",
+  "sitios": [
+   "0x280AF6"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x29F357",
+  "en": "Hey, hey!\\nGet a move on!",
+  "es": "¡Eh, eh!\\n¡Muévete!",
+  "sitios": [
+   "0x29EFB2"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x2AE5F8",
+  "en": "You’re being watched…",
+  "es": "Te están observando…",
+  "sitios": [
+   "0x2AE57F"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x2BD600",
+  "en": "{LEFT_ARROW} CLOUD CAP {EXTRA_D1} PEACH’S CASTLE {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} CLOUD CAP {EXTRA_D1} CASTILLO de PEACH {RIGHT_ARROW}",
+  "sitios": [
+   "0x2BCA67"
+  ],
+  "clase": "letrero",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x2BD620",
+  "en": "{LEFT_ARROW} COMET OBSERVATORY {EXTRA_D1} CLOUD CAP {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} PLANETARIO COMETA {EXTRA_D1} CLOUD CAP {RIGHT_ARROW}",
+  "sitios": [
+   "0x2BCA73"
+  ],
+  "clase": "letrero",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x30D557",
+  "en": "{PLAYER} used the AXE!",
+  "es": "¡{PLAYER} ha usado el HACHA!",
+  "sitios": [
+   "0x30D51E"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x369E1E",
+  "en": "You’ve already unlocked this door.",
+  "es": "Ya has abierto esta puerta.",
+  "sitios": [
+   "0x369D13"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x36A224",
+  "en": "Launch a BULLET BILL?",
+  "es": "¿Quieres lanzar un BILL BALA?",
+  "sitios": [
+   "0x36A070"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x36C39B",
+  "en": "You’ve already unlocked this door.",
+  "es": "Ya has abierto esta puerta.",
+  "sitios": [
+   "0x36C308"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x36ED28",
+  "en": "I love SUPER MARIO BROS. 3!",
+  "es": "¡Me encanta SUPER MARIO BROS. 3!",
+  "sitios": [
+   "0x36ED1A"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x223B42",
+  "en": "WALLY: … … … … … … …\\p… … … … … … … …\\pI lost…",
+  "es": "BLASCO: … … … … … … …\\p… … … … … … … …\\pHe perdido…",
+  "sitios": [
+   "0x2235F4"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x2B7A7D",
+  "en": "lost",
+  "es": "He perdido.",
+  "sitios": [
+   "0x2B7988"
+  ],
+  "clase": "dialogo",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x2EAECA",
+  "en": "Single",
+  "es": "Individual",
+  "sitios": [
+   "0x2E93C1"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x2EAED1",
+  "en": "Double",
+  "es": "Doble",
+  "sitios": [
+   "0x2E93D6"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x2F141C",
+  "en": "prettily",
+  "es": "hermosamente",
+  "sitios": [
+   "0x2F1245"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x2F1415",
+  "en": "cutely",
+  "es": "graciosamente",
+  "sitios": [
+   "0x2F1253"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x37FB2D",
+  "en": "STEEL ROLLER",
+  "es": "ALLANADOR FÉRREO",
+  "sitios": [
+   "0x37F6FA"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x37FB3A",
+  "en": "TRIPLE AXEL",
+  "es": "TRIPLE AXEL",
+  "sitios": [
+   "0x37F70A"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x37FB9D",
+  "en": "ENERGY BALL",
+  "es": "ENERGIBOLA",
+  "sitios": [
+   "0x37F78A"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x37FBA9",
+  "en": "BUG BUZZ",
+  "es": "ZUMBIDO",
+  "sitios": [
+   "0x37F79A"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x37FBB2",
+  "en": "MEGAHORN",
+  "es": "MEGACUERNO",
+  "sitios": [
+   "0x37F7AA"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x37FBE0",
+  "en": "SUPERPOWER",
+  "es": "FUERZA BRUTA",
+  "sitios": [
+   "0x37F7EA"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x37FC00",
+  "en": "NASTY PLOT",
+  "es": "MAQUINACIÓN",
+  "sitios": [
+   "0x37F81A"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x2CB59F",
+  "en": "Shroob Boss",
+  "es": "Jefe Shroob",
+  "sitios": [
+   "0x2CB56C"
+  ],
+  "clase": "suelto",
+  "fuente": "huerfano_1112"
  }
 ]

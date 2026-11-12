@@ -73,15 +73,6 @@
 },
 {
 "nivel": "AVISO",
-"regla": "ingles",
-"dir": "0x36C39B",
-"huella": "#97690328",
-"es": "You’ve already unlocked this door.",
-"en": "You’ve already unlocked this door.",
-"detalle": "sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)"
-},
-{
-"nivel": "AVISO",
 "regla": "hijo_genero",
 "dir": "0x15F3610",
 "huella": "#22aeee7d",
@@ -133,6 +124,15 @@
 "es": "Har har har har har!\\nStay down, pincushion!",
 "en": "Har har har har har!\\nStay down, pincushion!",
 "detalle": "palabra repetida: «Har har»"
+},
+{
+"nivel": "AVISO",
+"regla": "interjeccion_ingles",
+"dir": "0x15D5014",
+"huella": "#0770dc0c",
+"es": "Ugh…",
+"en": "Urk…",
+"detalle": "interjección inglesa sin adaptar: «Ugh»"
 },
 {
 "nivel": "AVISO",
@@ -487,15 +487,6 @@
 },
 {
 "nivel": "AVISO",
-"regla": "ingles",
-"dir": "0x280BBC",
-"huella": "#3432640f",
-"es": "There’s a bed…\\nLet’s take a rest.",
-"en": "There’s a bed…\\nLet’s take a rest.",
-"detalle": "sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)"
-},
-{
-"nivel": "AVISO",
 "regla": "hijo_genero",
 "dir": "0x1541154",
 "huella": "#a9615d7b",
@@ -568,6 +559,15 @@
 },
 {
 "nivel": "AVISO",
+"regla": "interjeccion_ingles",
+"dir": "0x158544E",
+"huella": "#5f5b8249",
+"es": "¡GAH! ¡MARIO! ¿¡Tú también estás aquí!?\\pMira, no hemos venido a causar problemas.\\nNo es que necesite más líos con\\lel PRÍNCIPE cerca.\\pYa es bastante ayudar a mi alteza,\\nasí que valoro esos momentos en los que\\lsolo puedo ser cuidadora.\\pToma, algo para que no atraiga\\nla atención de JUNIOR.",
+"en": "GAH! MARIO! You’re here too?!\\pLook, we’re not here to cause.\\nany trouble. Not that I need any\\lmore trouble with the PRINCE around.\\pIt’s already a lot to help my\\nhighness, so I cherish the times\\lthat I can just be a caretaker.\\pHere, something to not attract.\\nJUNIOR’s attention.",
+"detalle": "interjección inglesa sin adaptar: «GAH»"
+},
+{
+"nivel": "AVISO",
 "regla": "flecha",
 "dir": "0x164002C",
 "huella": "#cd25ff6a",
@@ -586,12 +586,21 @@
 },
 {
 "nivel": "AVISO",
-"regla": "ingles",
-"dir": "0x369E1E",
-"huella": "#97690328",
-"es": "You’ve already unlocked this door.",
-"en": "You’ve already unlocked this door.",
-"detalle": "sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)"
+"regla": "interjeccion_ingles",
+"dir": "0x15DD616",
+"huella": "#ef2642f8",
+"es": "¡GAH!",
+"en": "GAH!",
+"detalle": "interjección inglesa sin adaptar: «GAH»"
+},
+{
+"nivel": "AVISO",
+"regla": "interjeccion_ingles",
+"dir": "0x15ED49E",
+"huella": "#65b9e584",
+"es": "¡GAH! ¡¿MARIO?! Espera, se supone que\\ndebo estar aquí, cálmate…\\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\\nen lugar del SEÑOR BOWSER. La PRINCESA\\llo invitó oficialmente a formar parte\\lde este llamado ’ALTO MANDO’, pero\\lestá siendo un tanto mal perdedor…\\l¡QUIERO DECIR, NO SE ENCUENTRA BIEN!\\p¡Y así! ¡Por eso estoy aquí!\\n¡Mis magistrales estrategias y yo\\lte derrotaremos por fin, MARIO!",
+"en": "GAH! MARIO?! Wait, I’m supposed to be\\nhere, calm down…\\pAhem! I, the honorable KAMEK, am here in\\nLORD BOWSER’S place. He was officially\\linvited by the PRINCESS to be a part of\\lthis so-called ’ELITE FOUR’, but he’s\\lbeing somewhat of a sore loser-I MEAN\\lHE’S NOT FEELING WELL!\\pAnd so! That is why I am here! Me and my\\nmasterful stratagems shall finally\\ldefeat you, MARIO!",
+"detalle": "interjección inglesa sin adaptar: «GAH»"
 },
 {
 "nivel": "AVISO",
@@ -2027,74 +2036,11 @@
 {
 "nivel": "AVISO",
 "regla": "texto_huerfano",
-"dir": "0x265F71",
-"huella": "#946bfdea",
-"es": "Hmm!\\nYour {STR_VAR_1}…",
-"en": "Hmm!\\nYour {STR_VAR_1}…",
-"detalle": "texto pegado tras un guion (msgbox de 0x265F3E) que sigue igual que en inglés («your»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo"
-},
-{
-"nivel": "AVISO",
-"regla": "texto_huerfano",
-"dir": "0x280072",
-"huella": "#d3486ae9",
-"es": "Hello world!",
-"en": "Hello world!",
-"detalle": "texto pegado tras un guion (msgbox de 0x280069) que sigue igual que en inglés («hello»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo"
-},
-{
-"nivel": "AVISO",
-"regla": "texto_huerfano",
-"dir": "0x2CB59F",
-"huella": "#3c6ad13d",
-"es": "Shroob Boss",
-"en": "Shroob Boss",
-"detalle": "texto pegado tras un guion (msgbox de 0x2CB56C) que sigue igual que en inglés («boss»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo (guion fuera del grafo de mapas: comprobar que se usa)"
-},
-{
-"nivel": "AVISO",
-"regla": "texto_huerfano",
-"dir": "0x37FB2D",
-"huella": "#8f8098df",
-"es": "STEEL ROLLER",
-"en": "STEEL ROLLER",
-"detalle": "texto pegado tras un guion (msgbox de 0x37F6FA) que sigue igual que en inglés («steel»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo"
-},
-{
-"nivel": "AVISO",
-"regla": "texto_huerfano",
 "dir": "0x37FB3A",
 "huella": "#a704383a",
 "es": "TRIPLE AXEL",
 "en": "TRIPLE AXEL",
-"detalle": "texto pegado tras un guion (msgbox de 0x37F70A) que sigue igual que en inglés («triple»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo"
-},
-{
-"nivel": "AVISO",
-"regla": "texto_huerfano",
-"dir": "0x37FB9D",
-"huella": "#0fda6ae8",
-"es": "ENERGY BALL",
-"en": "ENERGY BALL",
-"detalle": "texto pegado tras un guion (msgbox de 0x37F78A) que sigue igual que en inglés («energy»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo"
-},
-{
-"nivel": "AVISO",
-"regla": "texto_huerfano",
-"dir": "0x37FBA9",
-"huella": "#6a3b1b95",
-"es": "BUG BUZZ",
-"en": "BUG BUZZ",
-"detalle": "texto pegado tras un guion (msgbox de 0x37F79A) que sigue igual que en inglés («buzz»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo"
-},
-{
-"nivel": "AVISO",
-"regla": "texto_huerfano",
-"dir": "0x37FC00",
-"huella": "#2e8de1de",
-"es": "NASTY PLOT",
-"en": "NASTY PLOT",
-"detalle": "texto pegado tras un guion (msgbox de 0x37F81A) que sigue igual que en inglés («nasty»): el inventario lo tiene, pero «ingles» no lo ve por corto; traducirlo"
+"detalle": "texto al que apunta el operando de guion de 0x37F70A (arranca con código o signo, corto o en minúscula) y que sigue igual que en inglés con el mismo puntero: traducirlo"
 },
 {
 "nivel": "AVISO",
