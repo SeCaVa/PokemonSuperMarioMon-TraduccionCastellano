@@ -49,6 +49,12 @@ def main():
     libre = int(a[a.index('--libre') + 1], 16) if '--libre' in a else 0x1500000
     d = bytearray(open(rom_en, 'rb').read())
     sitios = {e['id']: e['sitios'] for e in json.load(open(inv, encoding='utf-8'))}
+    # traduccion/sitios_extra.json (13-nov): sitios de guion que el inventario no vio; se suman
+    import os
+    se = os.path.join(os.path.dirname(os.path.abspath(textos)), 'sitios_extra.json')
+    if os.path.exists(se):
+        for k, v in json.load(open(se, encoding='utf-8')).items():
+            if not k.startswith('_'): sitios[k] = list(dict.fromkeys(sitios.get(k, []) + v))
     pos = libre
     n_reub = n_sitio = 0
     errores = []

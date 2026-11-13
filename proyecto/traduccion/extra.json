@@ -843,7 +843,7 @@
  {
   "id": "0x2E4CC9",
   "en": "Oh, hello there! Are you looking for the\\nCASINO?\\pI’m sorry to say, but that’s not in this\\nbuilding. You gotta head on down to the\\lfar end of MAIN STREET if you wanna\\lfind it.",
-  "es": "¡Oh, hola! ¿Buscas el CASINO?\\pSiento decirte que no está en este\\nedificio. Si quieres encontrarlo,\\ltienes que ir hasta el otro extremo de\\lMAIN STREET.",
+  "es": "¡Oh, hola! ¿Buscas el CASINO?\\pSiento decirte que no está en este\\nedificio. Si quieres encontrarlo,\\ltienes que ir hasta el otro extremo de\\lCALLE PRINCIPAL.",
   "sitios": [
    "0x2E4CB4"
   ],
@@ -893,7 +893,7 @@
  {
   "id": "0x359FEB",
   "en": "Hello! I can speak Mushroomish good! I\\nlike KONG KAPITAL!",
-  "es": "¡Hola! ¡Yo hablar champiñonés muy bien!\\n¡Gustar KONG KAPITAL!",
+  "es": "¡Hola! ¡Yo hablar champiñonés muy bien!\\n¡Gustar KAPITAL KONG!",
   "sitios": [
    "0x359FC8"
   ],
@@ -2796,7 +2796,7 @@
  {
   "id": "0x2E4B0A",
   "en": "Oh! Sorry, I didn’t notice you.\\pI’m just so worried about my son, I\\nhaven’t been able to focus lately.\\pYou see, he went out east to work at\\nGLITTERING CAVE a while back, and fell\\linto these nightmares shortly after…\\pHe hasn’t woke up since and I’ve been\\nworried sick! Please, you have to do\\lsomething!",
-  "es": "¡Oh! Perdona, no te había visto.\\pEs que estoy muy preocupada por mi hijo,\\núltimamente no consigo concentrarme.\\pVerás, hace tiempo se fue al este a\\ntrabajar en GLITTERING CAVE y, poco\\ldespués, empezó a tener pesadillas…\\p¡No se ha despertado desde entonces\\ny estoy muerta de preocupación!\\l¡Por favor, tienes que hacer algo!",
+  "es": "¡Oh! Perdona, no te había visto.\\pEs que estoy muy preocupada por mi hijo,\\núltimamente no consigo concentrarme.\\pVerás, hace tiempo se fue al este a\\ntrabajar en CUEVA RELUCIENTE y, poco\\ldespués, empezó a tener pesadillas…\\p¡No se ha despertado desde entonces\\ny estoy muerta de preocupación!\\l¡Por favor, tienes que hacer algo!",
   "sitios": [
    "0x2E48AB"
   ],
@@ -2806,7 +2806,7 @@
  {
   "id": "0x2E4FF4",
   "en": "I only recently moved to MAIN STREET\\nafter I heard about the brand-new\\lCASINO.\\pI’m gonna strike it out and get rich\\nquick! As soon as I take out a small\\lloan from the guy on this floor, that\\lis…",
-  "es": "Me mudé hace poco a MAIN STREET,\\ncuando me enteré del nuevo CASINO.\\p¡Voy a dar el pelotazo y hacerme rico en\\nun momento! En cuanto pida un pequeño\\lpréstamo al tipo de esta planta, claro…",
+  "es": "Me mudé hace poco a CALLE PRINCIPAL,\\ncuando me enteré del nuevo CASINO.\\p¡Voy a dar el pelotazo y hacerme rico en\\nun momento! En cuanto pida un pequeño\\lpréstamo al tipo de esta planta, claro…",
   "sitios": [
    "0x2E4E53"
   ],
@@ -2826,7 +2826,7 @@
  {
   "id": "0x2E595D",
   "en": "I hope WALUIGI ends up paying us what\\nwe’re owed for the work in GLITTERING\\lCAVE. We need our PURPLE COINS!",
-  "es": "Espero que WALUIGI acabe pagándonos\\nlo que nos debe por el trabajo en\\lGLITTERING CAVE. ¡Necesitamos\\lnuestras MONEDAS MORADAS!",
+  "es": "Espero que WALUIGI acabe pagándonos\\nlo que nos debe por el trabajo en\\lCUEVA RELUCIENTE. ¡Necesitamos\\lnuestras MONEDAS MORADAS!",
   "sitios": [
    "0x2E593A"
   ],
@@ -3196,7 +3196,7 @@
  {
   "id": "0x37BC29",
   "en": "The KOOPA TROOP owns this building. And\\nwhen I say the TROOP owns it, I mean it!\\pWe’ve got more share here than LORD\\nBOWSER!",
-  "es": "Este edificio es de la KOOPA TROOP.\\n¡Y cuando digo que es de la TROOP,\\llo digo en serio!\\p¡Aquí tenemos más acciones que\\nel SEÑOR BOWSER!",
+  "es": "Este edificio es del EJÉRCITO DE BOWSER.\\n¡Y cuando digo que es del EJÉRCITO,\\llo digo en serio!\\p¡Aquí tenemos más acciones que\\nel SEÑOR BOWSER!",
   "sitios": [
    "0x37BBEA"
   ],
@@ -4307,7 +4307,7 @@
  {
   "id": "0x2BD600",
   "en": "{LEFT_ARROW} CLOUD CAP {EXTRA_D1} PEACH’S CASTLE {RIGHT_ARROW}",
-  "es": "{LEFT_ARROW} CLOUD CAP {EXTRA_D1} CASTILLO de PEACH {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} SETANUBE {EXTRA_D1} CASTILLO de PEACH {RIGHT_ARROW}",
   "sitios": [
    "0x2BCA67"
   ],
@@ -4317,7 +4317,7 @@
  {
   "id": "0x2BD620",
   "en": "{LEFT_ARROW} COMET OBSERVATORY {EXTRA_D1} CLOUD CAP {RIGHT_ARROW}",
-  "es": "{LEFT_ARROW} PLANETARIO COMETA {EXTRA_D1} CLOUD CAP {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} PLANETARIO COMETA {EXTRA_D1} SETANUBE {RIGHT_ARROW}",
   "sitios": [
    "0x2BCA73"
   ],
@@ -4513,5 +4513,86 @@
   ],
   "clase": "suelto",
   "fuente": "huerfano_1112"
+ },
+ {
+  "id": "0x1414A2B",
+  "en": "FASTER",
+  "es": "TURBO",
+  "sitios": [
+   "0x1414A48"
+  ],
+  "clase": "suelto",
+  "fuente": "capturas_1113"
+ },
+ {
+  "id": "0x82F0FD",
+  "en": "I",
+  "es": "YO",
+  "sitios": [
+   "0x82F2C4"
+  ],
+  "clase": "tabla",
+  "fuente": "capturas_1113"
+ },
+ {
+  "id": "0x83674E",
+  "en": "TOAD TOWN",
+  "es": "VILLA TOAD",
+  "sitios": [
+   "0x837064"
+  ],
+  "clase": "tabla"
+ },
+ {
+  "id": "0x23D4BA",
+  "en": "Huh?\\nWho… Who are you?\\p… … … … … … … …\\n… … … … … … … …\\pOh, you’re {PLAYER}{KUN}.\\nSo your move was today.\\pUm… I’m MAY.\\nGlad to meet you!\\pI…\\nI have this dream of becoming friends\\lwith POKéMON all over the world.\\pI… I heard about you, {PLAYER}{KUN}, from\\nmy dad, PROF. BIRCH.\\pI was hoping that you would be nice,\\n{PLAYER}{KUN}, and that we could be friends.\\pOh, this is silly, isn’t it?\\nI… I’ve just met you, {PLAYER}{KUN}.\\pEheheh…\\pOh, no! I forgot!\\pI was supposed to go help Dad catch\\nsome wild POKéMON!\\p{PLAYER}{KUN}, I’ll catch you later!",
+  "es": "¿Eh? ¿Quién… quién eres tú?\\p… … … … … … … … … … … … … … … …\\pAh… Eres {PLAYER}{KUN}. Acabas de mudarte,\\n¿no?\\pMmm… Yo me llamo AURA. ¡Encantada!\\pYo… sueño con hacerme amiga de POKéMON\\nde todo el mundo.\\pHe… oído hablar de ti, {PLAYER}{KUN},\\npor mi padre, el PROF. ABEDUL.\\pEsperaba que fueras amable, {PLAYER}{KUN},\\ny que pudiéramos hacer amistad.\\pQué tontería, ¿verdad? Si acabo de\\nconocerte, {PLAYER}{KUN}…\\pJi, ji…\\p¡Ay, no! ¡Se me había olvidado!\\p¡Tenía que ayudar a mi padre a atrapar\\nPOKéMON salvajes!\\p{PLAYER}{KUN}, ¡nos vemos luego!",
+  "sitios": [
+   "0x23D2EE",
+   "0x23D31D",
+   "0x23D34C",
+   "0x23D374"
+  ],
+  "clase": "dialogo"
+ },
+ {
+  "id": "0x250E3C",
+  "en": "I beg your pardon?\\nYou’re looking for a ship?\\pI’m sorry, the ferry service isn’t\\navailable at present…",
+  "es": "Disculpa, ¿estás buscando el barco?\\pLo siento, pero el servicio de ferry\\ntodavía no está en funcionamiento…",
+  "sitios": [
+   "0x250B1A"
+  ],
+  "clase": "dialogo"
+ },
+ {
+  "id": "0x372F4D",
+  "en": "This brick seems breakable, but not by\\nyour HAMMER.",
+  "es": "Este ladrillo parece que se puede romper,\\npero no con tu MARTILLO.",
+  "sitios": [
+   "0x372F32"
+  ],
+  "clase": "dialogo"
+ },
+ {
+  "id": "0xE97B3F",
+  "en": "OFF",
+  "es": "NO",
+  "clase": "suelto",
+  "sitios": [
+   "0x219AE8",
+   "0x219B4C",
+   "0x219C5C",
+   "0x219CE0",
+   "0x219D98",
+   "0x21A0E4",
+   "0x21A160",
+   "0x21A1D8",
+   "0x21A37C",
+   "0x21A3B4",
+   "0x21A4C0",
+   "0x21A530",
+   "0xE97B98",
+   "0xE97C08"
+  ]
  }
 ]

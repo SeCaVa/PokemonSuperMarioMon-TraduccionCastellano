@@ -165,7 +165,8 @@
   "ingles:0x222A1B": "copia vieja sin uso: el texto va traducido y reubicado; la única «referencia» es un dato de sonido de 0x1FB3A00 que coincide por azar",
   "ram_vieja:0x1FB7844": "EWRAM libre a propósito (a cero en campo, menú y combate en gbarun)",
   "grafico_ingles_pantalla:#4ba47394": "OCR falso: «sTaTe» leído en las rocas del mapa de lava (igual en la inglesa)",
-  "texto_huerfano:0x37FB3A": "TRIPLE AXEL es el nombre oficial en castellano"
+  "texto_huerfano:0x37FB3A": "TRIPLE AXEL es el nombre oficial en castellano",
+  "reapuntado_falso:0x2B862C": "msgbox real: 0F 00 + puntero 0x082BA541 («Which one do you think you’re gonna pick, MARIO?»); el 41 es el primer byte del puntero, no una orden de combate"
  },
  "reglas_apagadas": [],
  "genero": [

@@ -215,12 +215,6 @@
   "motivo": "descripción de opciones: cabe en la caja (≤196 px)"
  },
  {
-  "id": "0x2EDB3E",
-  "de": "cógelas",
-  "a": "cógelos",
-  "motivo": "concordancia con CHAMPIÑONES"
- },
- {
   "id": "0x3453E4",
   "de": "Gonzales",
   "a": "GONZÁLEZ",
@@ -231,12 +225,6 @@
   "de": "suelen ser de las hostiles",
   "a": "suelen ser hostiles",
   "motivo": "calco"
- },
- {
-  "id": "0x2EDB3E",
-  "de": "de las que",
-  "a": "de los que",
-  "motivo": "concordancia con CHAMPIÑONES"
  },
  {
   "id": "0x2B950C",
@@ -911,5 +899,3059 @@
   "de": "Lanza\\nSpiny Eggs para atacar",
   "a": "Lanza\\nhuevos de Pinchón para atacar",
   "motivo": "barrido 11-nov"
+ },
+ {
+  "id": "0x387149",
+  "de": "Pero la declararon ilegal y\\lse divorció.",
+  "a": "Pero la declararon ilegal y\\lla disolvieron.",
+  "motivo": "frases_v02"
+ },
+ {
+  "id": "0x8626BE",
+  "es": "¿Quieres ponerle un mote\\na {PH_39}?",
+  "motivo": "frases_v02"
+ },
+ {
+  "id": "0x2EDB3E",
+  "es": "¡Toma! Compré unos CHAMPIÑONES\\nde más.\\p¡Por favor, cógelos! Por ser\\nun gran amigo.",
+  "motivo": "frases_v02 (concordancia con CHAMPIÑONES)"
+ },
+ {
+  "id": "0x23E8EB",
+  "de": "un apodo",
+  "a": "un mote",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x281E7A",
+  "de": "del BATTLE PIKE",
+  "a": "de la SIERPE BATALLA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x281EAD",
+  "de": "del BATTLE PIKE",
+  "a": "de la SIERPE BATALLA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2824A0",
+  "de": "El DOME ACE",
+  "a": "El ASTRO de la CÚPULA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x285883",
+  "de": "El BATTLE SALON",
+  "a": "El SALÓN BATALLA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x29513D",
+  "de": "un EXPLORER PACK",
+  "a": "un PACK EXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x29513D",
+  "de": "EXPLORER\\lPACK",
+  "a": "PACK\\lEXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x29561D",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x29565D",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2956D1",
+  "de": "EXPLORER\\nPACK",
+  "a": "PACK\\nEXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x29571B",
+  "de": "EXPLORER PACK",
+  "a": "PACK EXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x295748",
+  "de": "EXPLORER PACK",
+  "a": "PACK EXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x295777",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2959B5",
+  "de": "EXPLORER PACK",
+  "a": "PACK EXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x295A00",
+  "de": "EXPLORER PACK",
+  "a": "PACK EXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x295ABE",
+  "de": "EXPLORER PACK",
+  "a": "PACK EXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x295B3E",
+  "de": "EXPLORER PACK",
+  "a": "PACK EXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x296A79",
+  "de": "EXPLORER PACK",
+  "a": "PACK EXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x296DF5",
+  "de": "BATTLE PIT",
+  "a": "FOSO BATALLA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x296E45",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x297EDC",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x297F14",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x297F4C",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x297F82",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x297FB9",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x297FF0",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x298028",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x29805E",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x298092",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2B669A",
+  "de": "DIAMOND ACADEMY",
+  "a": "ACADEMIA DIAMANTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2B669A",
+  "de": "una nueva BATTLE FACTORY",
+  "a": "una nueva FÁBRICA BATALLA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2B697D",
+  "de": "hablar de GLITTERING CAVE",
+  "a": "hablar de la CUEVA RELUCIENTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2B6D48",
+  "de": "un apodo",
+  "a": "un mote",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2B91E3",
+  "de": "el MOLTEN KINGDOM",
+  "a": "el REINO VOLCÁNICO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2B9C09",
+  "de": "y lo ha\\napodado",
+  "a": "y\\nle ha puesto de mote",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2B9CDB",
+  "de": "y la ha apodado",
+  "a": "y le ha puesto de mote",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2B9D40",
+  "de": "y lo ha\\napodado",
+  "a": "y\\nle ha puesto de mote",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2BA0C1",
+  "de": "un apodo",
+  "a": "un mote",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2BA0E5",
+  "de": "un apodo",
+  "a": "un mote",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2BA373",
+  "de": "el MOLTEN KINGDOM",
+  "a": "el REINO VOLCÁNICO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2BF72D",
+  "de": "KONG KAPITAL",
+  "a": "KAPITAL KONG",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2BFDD1",
+  "de": "KONG KAPITAL",
+  "a": "KAPITAL KONG",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2C3AB4",
+  "de": "el WARP al",
+  "a": "el acceso al",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2C3F7F",
+  "de": "los BIDDYBUDDYs",
+  "a": "las MARCHIMOTAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2C5508",
+  "de": "muy PURPLE",
+  "a": "muy MORADO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2CBDE5",
+  "de": "desafío STAR LEADER",
+  "a": "desafío de LÍDER ESTRELLA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2CC8FA",
+  "de": ", GRUNT.",
+  "a": ", RECLUTA.",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2CDE3D",
+  "de": "500 COINS",
+  "a": "500 MONEDAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2CDFE5",
+  "de": "500 COINS",
+  "a": "500 MONEDAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2D1017",
+  "de": "zonas PURPLE",
+  "a": "zonas MORADAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2D23C5",
+  "de": "500 COINS",
+  "a": "500 MONEDAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2D411E",
+  "de": "DIAMOND ACADEMY",
+  "a": "ACADEMIA DIAMANTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2D97C7",
+  "de": "en DIAMOND ACADEMY",
+  "a": "en la ACADEMIA DIAMANTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DA916",
+  "de": "TOADs",
+  "a": "TOADS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DAEC8",
+  "de": "en DIAMOND ACADEMY",
+  "a": "en la ACADEMIA DIAMANTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DC38B",
+  "de": "en MAIN STREET",
+  "a": "en la CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DCACA",
+  "de": "SMILE SQUARE",
+  "a": "PLAZA SONRISA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DCB84",
+  "de": "en MAIN STREET",
+  "a": "en la CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DCC57",
+  "de": "en MAIN STREET",
+  "a": "en la CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DCCA6",
+  "de": "de MAIN STREET",
+  "a": "de la CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DCCA6",
+  "de": "SMILE SQUARE",
+  "a": "PLAZA SONRISA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DCD7C",
+  "de": "KOOPAs",
+  "a": "KOOPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DCE06",
+  "de": "GOOMBAs",
+  "a": "GOOMBAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DCE06",
+  "de": "KOOPAs",
+  "a": "KOOPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DCE64",
+  "de": "KOOPAs",
+  "a": "KOOPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DCF01",
+  "de": "KOOPAs",
+  "a": "KOOPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DD244",
+  "de": "KOOPAs",
+  "a": "KOOPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DD2BB",
+  "de": "GOOMBAs",
+  "a": "GOOMBAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DD33B",
+  "de": "KOOPAs",
+  "a": "KOOPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DD36A",
+  "de": "GOOMBAs",
+  "a": "GOOMBAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DD4B0",
+  "de": "KOOPAs",
+  "a": "KOOPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DD530",
+  "de": "KOOPAs",
+  "a": "KOOPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DD64C",
+  "de": "GOOMBAs",
+  "a": "GOOMBAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DD6C5",
+  "de": "KOOPAs",
+  "a": "KOOPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DD6C5",
+  "de": "GOOMBAs",
+  "a": "GOOMBAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DD863",
+  "de": "KOOPAs",
+  "a": "KOOPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DD863",
+  "de": "GOOMBAs",
+  "a": "GOOMBAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DDB9A",
+  "de": "en MAIN STREET",
+  "a": "en la CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DDD53",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DE090",
+  "de": "de CASINO KINGDOM",
+  "a": "del REINO CASINO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DE0EF",
+  "de": "CASINO KINGDOM",
+  "a": "REINO CASINO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DE141",
+  "de": "de MAIN STREET",
+  "a": "de la CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DE6EB",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DE714",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DE7CA",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DE9F8",
+  "de": "en MAIN\\lSTREET",
+  "a": "en\\lla CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DEBCA",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DEE72",
+  "de": "GLITTERING CAVE",
+  "a": "CUEVA RELUCIENTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2DF0AF",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E1190",
+  "de": "TOADs",
+  "a": "TOADS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E1716",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E1A81",
+  "de": "de MAIN STREET",
+  "a": "de la CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E2BA7",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E3441",
+  "de": "de CASINO KINGDOM",
+  "a": "del REINO CASINO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E348B",
+  "de": "POLVO WARP",
+  "a": "POLVO TELETRANSPORTADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E3A35",
+  "de": "GLITTERING CAVE",
+  "a": "CUEVA RELUCIENTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E3D16",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E3E2B",
+  "de": "MAIN\\lSTREET",
+  "a": "CALLE\\lPRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E3FFC",
+  "de": "GLITTERING\\nCAVE",
+  "a": "CUEVA\\nRELUCIENTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E3FFC",
+  "de": "BANDITs",
+  "a": "BANDIDOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E4C38",
+  "de": "GLITTERING CAVE",
+  "a": "CUEVA RELUCIENTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E529B",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E529B",
+  "de": "BANDITs",
+  "a": "BANDIDOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E59C9",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E964D",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E973F",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E97AE",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E97F3",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E9A0F",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E9BD0",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E9C95",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E9D8D",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E9E06",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2E9FB1",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EA325",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EA3D9",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EA487",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EA5BD",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EA645",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EA799",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EA82B",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EA890",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EA920",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EA994",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EA9D1",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EAA76",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EAB33",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EABAF",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EB2C8",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EDE91",
+  "de": "CLOUD CAP",
+  "a": "SETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EEECC",
+  "de": "FRANKs",
+  "a": "FRANKS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x2EEEF1",
+  "de": "FRANKs",
+  "a": "FRANKS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x348660",
+  "de": "CLOUD CAP",
+  "a": "SETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3487F4",
+  "de": "CLOUD CAP",
+  "a": "SETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x348A4E",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x348B0E",
+  "de": "CLOUD CAP",
+  "a": "SETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x348EFC",
+  "de": "CLOUD CAP",
+  "a": "SETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x348F14",
+  "de": "CLOUD CAP",
+  "a": "SETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x349F98",
+  "de": "la KOOPA TROOP",
+  "a": "el EJÉRCITO DE BOWSER",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x34C1FE",
+  "de": "CLOUD CAP",
+  "a": "SETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x34E590",
+  "de": " CLOUD\\lCAP",
+  "a": "\\lSETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x34E731",
+  "de": "CLOUD CAP",
+  "a": "SETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3508FF",
+  "de": "KONG KAPITAL",
+  "a": "KAPITAL KONG",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3509FD",
+  "de": "GOOMBAs",
+  "a": "GOOMBAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3509FD",
+  "de": "KOOPAs",
+  "a": "KOOPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x350C44",
+  "de": "MAIN STREET",
+  "a": "CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x350E7A",
+  "de": "GORRA EXPLORER",
+  "a": "GORRA de EXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x350E9C",
+  "de": "GORRAS EXPLORER",
+  "a": "GORRAS de EXPLORADOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x351B5B",
+  "de": "la KOOPA TROOP",
+  "a": "el EJÉRCITO DE BOWSER",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x353762",
+  "de": "a la KOOPA TROOP",
+  "a": "al EJÉRCITO DE BOWSER",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x353804",
+  "de": "KONG KAPITAL",
+  "a": "KAPITAL KONG",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x353966",
+  "de": "KONG KAPITAL",
+  "a": "KAPITAL KONG",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x35418F",
+  "de": "la KOOPA TROOP",
+  "a": "el EJÉRCITO DE BOWSER",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3541BE",
+  "de": "la KOOPA TROOP",
+  "a": "el EJÉRCITO DE BOWSER",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3542AB",
+  "de": "YOSHIs",
+  "a": "YOSHIS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x354797",
+  "de": "KONG\\nKAPITAL",
+  "a": "KAPITAL\\nKONG",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x355CF3",
+  "de": "TOADs",
+  "a": "TOADS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x35630F",
+  "de": "GORRAS\\nde PLUMBER",
+  "a": "GORRAS\\nDE FONTANERO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x356383",
+  "de": "¿Tampoco hay SYRUPs",
+  "a": "¿Tampoco hay JARABES",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x35669F",
+  "de": "MOCHILAS de CAPTAIN",
+  "a": "MOCHILAS de CAPITÁN",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3568EC",
+  "de": "MOCHILA de CAPTAIN",
+  "a": "MOCHILA de CAPITÁN",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x357774",
+  "de": "ayuda de CAPTAIN.",
+  "a": "ayuda de CAPITÁN TOAD.",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x357CD0",
+  "de": "KONG KAPITAL",
+  "a": "KAPITAL KONG",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x357D54",
+  "de": "KONG KAPITAL",
+  "a": "KAPITAL KONG",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x35B16D",
+  "de": "CASINO KINGDOM",
+  "a": "REINO CASINO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x35C68C",
+  "de": "KONGs",
+  "a": "KONGS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x35DA0B",
+  "de": "GOOMBAs",
+  "a": "GOOMBAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3602E6",
+  "de": "KARTs",
+  "a": "KARTS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x360341",
+  "de": "KARTs",
+  "a": "KARTS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3603FC",
+  "de": "KARTs",
+  "a": "KARTS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x361B4A",
+  "de": "de la KOOPA TROOP",
+  "a": "del EJÉRCITO DE BOWSER",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3646C8",
+  "de": "la KOOPA TROOP",
+  "a": "el EJÉRCITO DE BOWSER",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x364873",
+  "de": "de la KOOPA TROOP",
+  "a": "del EJÉRCITO DE BOWSER",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x365387",
+  "de": "LUMAs",
+  "a": "DESTELLOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36540D",
+  "de": "LUMAs",
+  "a": "DESTELLOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x365749",
+  "de": "el MOLTEN KINGDOM",
+  "a": "el REINO VOLCÁNICO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x365985",
+  "de": "el MOLTEN KINGDOM",
+  "a": "el REINO VOLCÁNICO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x365ADC",
+  "de": "LUMAs",
+  "a": "DESTELLOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x365C9A",
+  "de": "LUMAs",
+  "a": "DESTELLOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x365D83",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x365E5E",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x365EF3",
+  "de": "MOLTEN KINGDOM",
+  "a": "REINO VOLCÁNICO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x366338",
+  "de": "LIGHTNING LORD",
+  "a": "SEÑOR DEL RAYO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x366759",
+  "de": "LIGHTNING LORD",
+  "a": "SEÑOR DEL RAYO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x366A2D",
+  "de": "LIGHTNING LORD",
+  "a": "SEÑOR DEL RAYO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36764D",
+  "de": "LUMAs",
+  "a": "DESTELLOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x368505",
+  "de": "LUMAs",
+  "a": "DESTELLOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36854E",
+  "de": "LUMAs",
+  "a": "DESTELLOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36A30E",
+  "de": "de\\lKOOPA TROOP",
+  "a": "del\\lEJÉRCITO DE BOWSER",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36A418",
+  "de": "de KOOPA TROOP",
+  "a": "del EJÉRCITO DE BOWSER",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36A53C",
+  "de": "BULLET KEY",
+  "a": "LLAVE BALA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36C409",
+  "de": "BURBUJA KEY",
+  "a": "LLAVE BURBUJA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36D1EB",
+  "de": "BOTTLE CAPs",
+  "a": "CHAPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36D585",
+  "de": "BOTTLE CAPs",
+  "a": "CHAPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36EC73",
+  "de": "BOTTLE CAPs",
+  "a": "CHAPAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36F060",
+  "de": "MUSHROOM HILL",
+  "a": "COLINA DEL CHAMPIÑÓN",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36F0F9",
+  "de": "MUSHROOM HILL",
+  "a": "COLINA DEL CHAMPIÑÓN",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36F192",
+  "de": "MUSHROOM HILL",
+  "a": "COLINA DEL CHAMPIÑÓN",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36F229",
+  "de": "MUSHROOM HILL",
+  "a": "COLINA DEL CHAMPIÑÓN",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x36F2C0",
+  "de": "MUSHROOM HILL",
+  "a": "COLINA DEL CHAMPIÑÓN",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x372413",
+  "de": "el MOLTEN KINGDOM",
+  "a": "el REINO VOLCÁNICO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x37247F",
+  "de": "el MOLTEN KINGDOM",
+  "a": "el REINO VOLCÁNICO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x373647",
+  "de": "el MOLTEN KINGDOM",
+  "a": "el REINO VOLCÁNICO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3769FB",
+  "de": "MINION shiny",
+  "a": "MINION variocolor",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x379EEA",
+  "de": "CLOUD CAP",
+  "a": "SETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x379F27",
+  "de": "CLOUD CAP",
+  "a": "SETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x37BCA6",
+  "de": "en MAIN STREET",
+  "a": "en la CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x37E0F1",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x37E13F",
+  "de": "LUMAs",
+  "a": "DESTELLOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x37E28E",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x37E3E9",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x37E516",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x7D6DE5",
+  "de": "GOOMBAs",
+  "a": "GOOMBAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x7D7E36",
+  "de": "YOSHIs",
+  "a": "YOSHIS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x8086B6",
+  "de": "GOOMBAs",
+  "a": "GOOMBAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x80CAF0",
+  "de": "KONGs",
+  "a": "KONGS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x8657F0",
+  "de": "STAR LEADER",
+  "a": "LÍDER ESTRELLA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x887EC5",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x887ED2",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x887EE1",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x8885A6",
+  "de": "de BOXES",
+  "a": "de las CAJAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x8885D3",
+  "de": "en BOXES",
+  "a": "en las CAJAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x8885FA",
+  "de": "en BOXES",
+  "a": "en las CAJAS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88CD18",
+  "de": "EVOs",
+  "a": "EVOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88CD33",
+  "de": "EVOs",
+  "a": "EVOS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88CF84",
+  "de": "SMILE SQUARE",
+  "a": "PLAZA SONRISA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88D36B",
+  "de": "YOSHIs",
+  "a": "YOSHIS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88D3D4",
+  "de": "en DIAMOND ACADEMY",
+  "a": "en la ACADEMIA DIAMANTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88D43C",
+  "de": "DIAMOND ACADEMY",
+  "a": "ACADEMIA DIAMANTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88D4AC",
+  "de": "SMILE\\nSQUARE",
+  "a": "PLAZA\\nSONRISA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88D510",
+  "de": "de MAIN STREET",
+  "a": "de la CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88D510",
+  "de": "GLITTERING CAVE",
+  "a": "CUEVA RELUCIENTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88D576",
+  "de": "de MAIN STREET",
+  "a": "de la CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88D5DF",
+  "de": "CLOUD CAP",
+  "a": "SETANUBE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88D679",
+  "de": "TOADs",
+  "a": "TOADS",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88D97E",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88DBAD",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88DF53",
+  "de": "SMILE SQUARE",
+  "a": "PLAZA SONRISA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88DFC0",
+  "de": "de MAIN STREET",
+  "a": "de la CALLE PRINCIPAL",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88E276",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88E32D",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88E500",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88E683",
+  "de": "SHINY GALAXY",
+  "a": "GALAXIA VARIOCOLOR",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88EBFE",
+  "de": "en DIAMOND ACADEMY",
+  "a": "en la ACADEMIA DIAMANTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88EC80",
+  "de": "en DIAMOND ACADEMY",
+  "a": "en la ACADEMIA DIAMANTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88ECFD",
+  "de": "en DIAMOND ACADEMY",
+  "a": "en la ACADEMIA DIAMANTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88EF6E",
+  "de": "GLITTERING CAVE",
+  "a": "CUEVA RELUCIENTE",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88F015",
+  "de": "PIT",
+  "a": "FOSO",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88F05D",
+  "de": "BULLET KEY",
+  "a": "LLAVE BALA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88F0D3",
+  "de": "BURBUJA KEY",
+  "a": "LLAVE BURBUJA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88F0DE",
+  "de": "BUBBLE KEY",
+  "a": "LLAVE BURBUJA",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x88F15A",
+  "de": "BOWSER KEY",
+  "a": "LLAVE BOWSER",
+  "motivo": "terminos_v02"
+ },
+ {
+  "id": "0x3529F4",
+  "de": "la NATURE RESERVE",
+  "a": "la RESERVA NATURAL",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x352A7B",
+  "de": "la NATURE RESERVE",
+  "a": "la RESERVA NATURAL",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x352B6C",
+  "de": "la NATURE RESERVE",
+  "a": "la RESERVA NATURAL",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x35360F",
+  "de": "la JUNGLE VILLAGE",
+  "a": "la ALDEA DE LA JUNGLA",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x3536B3",
+  "de": "la JUNGLE VILLAGE",
+  "a": "la ALDEA DE LA JUNGLA",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x353706",
+  "de": "la JUNGLE VILLAGE",
+  "a": "la ALDEA DE LA JUNGLA",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x35388F",
+  "de": "la JUNGLE VILLAGE",
+  "a": "la ALDEA DE LA JUNGLA",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x3658AC",
+  "es": "Rosa derrotada",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x81A8E9",
+  "es": "ACADEMIA DIAMANTE",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x836767",
+  "es": "SETANUBE",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x83678A",
+  "es": "KAPITAL KONG",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x8367C6",
+  "es": "CALLE PRINCIPAL",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x8367E0",
+  "es": "ALDEA DE LA JUNGLA",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x8368E9",
+  "es": "RESERVA NATURAL",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x836BE6",
+  "es": "GAL. VARIOCOLOR",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x836CAF",
+  "es": "TEMPLO BANANA",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x836CCC",
+  "es": "CUEVA RELUCIENTE",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88D03F",
+  "es": "GALAXIA VARIOCOLOR",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88E5BE",
+  "es": "ACADEMIA DIAMANTE",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88E5E5",
+  "es": "CALLE PRINCIPAL",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88E5FC",
+  "es": "SETANUBE",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88E606",
+  "es": "KAPITAL KONG",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88E6E2",
+  "es": "GALAXIA VARIOCOLOR",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88EC62",
+  "es": "ACADEMIA DIAMANTE",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88ECE0",
+  "es": "ACADEMIA DIAMANTE",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88ED62",
+  "es": "ACADEMIA DIAMANTE",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88EFAF",
+  "es": "CUEVA RELUCIENTE",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88F00C",
+  "es": "Zombaba",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88F015",
+  "de": "de la FOSO",
+  "a": "del FOSO",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88F04A",
+  "es": "EL FOSO",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88F052",
+  "es": "LLAVE BALA",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88F14F",
+  "es": "LLAVE BOWSER",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x88F3A9",
+  "es": "CALLE PRINCIPAL",
+  "motivo": "lugares_v02"
+ },
+ {
+  "id": "0x804801",
+  "es": "Aumenta la\\nVelocidad base de\\nuna CAPTURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809825",
+  "es": "Si el portador\\nataca tras el rival,\\nsube la precisión.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80C826",
+  "es": "Gimmighoul acumula\\ny atesora estas\\ncuriosas monedas.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8090E3",
+  "es": "Alarga la duración\\nde Danza Lluvia que\\nusa el portador.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A917",
+  "es": "Objeto equipable\\nque sube el Ataque\\nen apuros.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804918",
+  "es": "Objeto que aumenta\\nel Ataque Esp. base\\nde una CAPTURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80911B",
+  "es": "Alarga la duración\\nde Día Soleado si lo\\nusa el portador.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80B927",
+  "es": "Aumenta la prob. de\\nencontrar huevos\\nen la guardería.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A942",
+  "es": "Objeto equipable\\nque sube la Defensa\\nen apuros.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809189",
+  "es": "Alarga la duración\\nde Granizo que usa\\nel portador.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805991",
+  "es": "Una pulsera\\nantigua. Se vende a\\nbuen precio.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A998",
+  "es": "Objeto equipable\\nque sube Atq. Esp.\\nen apuros.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80C19D",
+  "es": "Paquete que\\ncontiene piezas de\\nmáquina de Devon.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8059BC",
+  "es": "Una estatua\\nantigua. Se vende a\\nbuen precio.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A9C4",
+  "es": "Objeto equipable\\nque sube Def. Esp.\\nen apuros.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8089C8",
+  "es": "Objeto equipable\\nque ayuda a repeler\\nCAPTURAS salvajes.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805A0D",
+  "es": "Adorno con forma de\\nuna CAPTURA de\\nAlola.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80B23C",
+  "es": "Destruye barreras\\ncomo Pantalla de\\nLuz y causa daño.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805253",
+  "es": "Sube mucho la\\nDefensa Esp.\\ndurante un combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80AA8E",
+  "es": "Al equiparlo, sube\\nla precisión de un\\nataque en apuros.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805A9B",
+  "es": "Piedra con los\\ngenes de una\\nCAPTURA antigua.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808A9F",
+  "es": "Objeto equipable\\nque aumenta DUREZA\\nen los CONCURSOS.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80CAC8",
+  "es": "Ver las misiones que\\nestán aceptadas\\nactualmente.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805ACF",
+  "es": "Fósil de una\\nCAPTURA antigua del\\nfondo marino.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804AD3",
+  "es": "Huele fuerte. Sube\\nla Defensa, pero\\nbaja el Ataque.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8042FF",
+  "es": "Cura a una CAPTURA\\nenvenenada.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805B03",
+  "es": "Fósil de una\\nCAPTURA antigua del\\nfondo marino.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804B07",
+  "es": "Huele fuerte. Sube\\nla Defensa, pero\\nbaja el Ataque Esp.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804B71",
+  "es": "Huele fuerte. Sube\\nla Defensa, pero\\nbaja la Velocidad.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809BB7",
+  "es": "Los movimientos sin\\nefecto caerán\\nsobre el portador.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803BC9",
+  "es": "La mejor GORRA, que\\nrecluta una\\nCAPTURA sin fallar.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805C13",
+  "es": "Trozo de vela de\\npiel de una CAPTURA\\nprehistórica.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808C19",
+  "es": "Objeto equipable\\nque sube la Vel.,\\npero la baja.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80CC43",
+  "es": "Invento de GADD\\nSCIENCE que impide\\nlos combates.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803C61",
+  "es": "Una GORRA eficaz\\ncon CAPTURAS de\\ntipo Agua y Bicho.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805C71",
+  "es": "Fósil de una\\nCAPTURA antigua\\nque habitaba el mar.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804C75",
+  "es": "Huele fuerte. Sube\\nla Defensa Esp.,\\npero baja el Ataque.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809478",
+  "es": "Libera a las\\nCAPTURAS de\\nefectos de atadura.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803C98",
+  "es": "Una GORRA que rinde\\nmás con CAPTURAS\\nde nivel bajo.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803CCB",
+  "es": "Una GORRA que rinde\\nmás con CAPTURAS\\nen el agua.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805CCF",
+  "es": "Fósil de una\\nCAPTURA antigua\\nque habitaba el mar.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8044E9",
+  "es": "Revive a una\\nCAPTURA debilitada\\ncon todos sus PS.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809510",
+  "es": "Objeto equipable\\nque ayuda a repeler\\nCAPTURAS salvajes.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80BD23",
+  "es": "Caña aceptable\\npara atrapar\\nCAPTURAS salvajes.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80652D",
+  "es": "Tetera rota que\\nhace evolucionar a\\nciertos POKéMON.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x806561",
+  "es": "Brazal de GALAR que\\nhace evolucionar a\\nciertos POKéMON.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8085E6",
+  "es": "Objeto equipable\\nque sube el crítico\\nde FARFETCH’D.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803E2B",
+  "es": "Una Ball que\\nfunciona bien con\\nCAPTURAS pescadas.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805E40",
+  "es": "Un abono que\\nacelera el secado\\nde la tierra blanda.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80566D",
+  "es": "Fragmento de\\ncometa. Se vendería\\na buen precio.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80BE78",
+  "es": "Da acceso al\\nSistema de\\nalmacenamiento {PK}{MN}.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80BEAC",
+  "es": "Estuche que guarda\\nhasta 9.999\\nMONEDAS MORADAS.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80C6B3",
+  "es": "Impide que bajen\\nlas estadísticas\\ndel portador.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8056CD",
+  "es": "Concha hallada en\\nlo más profundo de\\nla CUEVA CARDUMEN.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80BED8",
+  "es": "Guarda polvo de\\nbaya hecho con un\\nMachacabayas.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803F27",
+  "es": "Una Ball que\\nfunciona bien con\\nCAPTURAS dormidas.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808F34",
+  "es": "Objeto equipable\\nque potencia mov.\\ntipo Dragón.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809746",
+  "es": "Alarga la duración\\nde las barreras que\\nusa el portador.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808F6C",
+  "es": "Objeto equipable\\nque potencia mov.\\ntipo Siniestro.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80878B",
+  "es": "Potencia\\nmovimientos Dragón\\ny Acero de DIALGA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808FA2",
+  "es": "Objeto equipable\\nque potencia mov.\\ntipo Acero.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8097B9",
+  "es": "Permite usar ya un\\nmovimiento de\\ncarga.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8087C5",
+  "es": "Potencia\\nmovimientos Dragón\\ny Agua de PALKIA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8057F3",
+  "es": "Miel dulce que atrae\\na CAPTURAS\\nsalvajes al usarla.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808832",
+  "es": "Al llevarlo, forta-\\nlece algo los\\nataques tipo AGUA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80B882",
+  "es": "Ataque demoledor\\nque puede bajar\\nla DEFENSA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80B093",
+  "es": "Golpea con un gran\\ncoletazo y puede\\nbajar la DEFENSA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80889A",
+  "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo PSÍQUICO.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8088C7",
+  "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo ROCA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80892C",
+  "es": "Al llevarlo, forta-\\nlece algo los\\nataques tipo AGUA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A157",
+  "es": "En suelo fértil da\\nFRAMBU. Sirve para\\nhacer {PO}{KE}{BL}{OC}{K}S.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80895F",
+  "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo PLANTA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A96E",
+  "es": "Al llevarla, subirá\\nla VELOCIDAD en un\\nmomento de apuro.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80B19F",
+  "es": "1.{SUPER_ER} turno: cava.\\n2.º turno: ataca.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A1BF",
+  "es": "En suelo fértil da\\nLATANO. Sirve para\\nhacer {PO}{KE}{BL}{OC}{K}S.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8089F4",
+  "es": "Al llevarlo en los\\nCONCURSOS,\\nsube el CARISMA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A1F4",
+  "es": "En suelo fértil da \\nPERAGU. Sirve para\\nhacer {PO}{KE}{BL}{OC}{K}S.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80B208",
+  "es": "Lanza una bola\\nnegra que puede\\nbajar la DEF. ESP.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808A1E",
+  "es": "Al llevarlo en los\\nCONCURSOS,\\nsube la BELLEZA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808A4A",
+  "es": "Al llevarlo en los\\nCONCURSOS,\\nsube la DULZURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808A74",
+  "es": "Al llevarlo en los\\nCONCURSOS,\\nsube el INGENIO.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808ACA",
+  "es": "Al llevarla, se\\ncrece rápido, pero\\nbaja la VELOCIDAD.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A3B8",
+  "es": "En suelo fértil da\\nAOSTAN. Sirve para\\nhacer {PO}{KE}{BL}{OC}{K}S.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A3EE",
+  "es": "En suelo fértil da\\nRAUTAN. Sirve para\\nhacer {PO}{KE}{BL}{OC}{K}S.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808C50",
+  "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo NORMAL.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A459",
+  "es": "En suelo fértil da\\nWIKANO. Sirve para\\nhacer {PO}{KE}{BL}{OC}{K}S.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80B476",
+  "es": "Sube el ATAQUE al\\nestar quemado, \\nparaliz. o enven.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808C88",
+  "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo FUEGO.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80ACB3",
+  "es": "Se concentra para\\nsubir el AT. ESP.\\ny la DEF. ESP.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808CBE",
+  "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo AGUA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A4C5",
+  "es": "En suelo fértil da\\nSAMBIA. Sirve para\\nhacer {PO}{KE}{BL}{OC}{K}S.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808CF5",
+  "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo ELÉCTRIC.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A4FB",
+  "es": "En suelo fértil da\\nRUDION. Sirve para\\nhacer {PO}{KE}{BL}{OC}{K}S.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808D23",
+  "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo PLANTA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A530",
+  "es": "En suelo fértil da\\nANDANO. Sirve para\\nhacer {PO}{KE}{BL}{OC}{K}S.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80C548",
+  "es": "Dispositivo de\\nSILPH S.A. para ver\\nPOKéMON invisibles.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80AD53",
+  "es": "Tormenta de gra-\\nnizo dañina salvo\\npara el tipo HIELO.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808D5A",
+  "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo HIELO.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80C57A",
+  "es": "Ticket del ferry\\nde ISLA PRIMA,\\nSECUNDA y TERA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808D8F",
+  "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo LUCHA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8095A2",
+  "es": "Al llevarlo, ganarás\\nmuchos más puntos\\nde EXP. en combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808DBD",
+  "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo VENENO.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80BDEB",
+  "es": "Indica qué ENTRE-\\nNADORES quieren\\nluchar. Se recarga.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808DF5",
+  "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo TIERRA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80861F",
+  "es": "Al llevarlo, CUBONE\\no MAROWAK tendrán\\nmejor ATAQUE.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808E2D",
+  "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo VOLADOR.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808654",
+  "es": "Al llevarlo, CHANSEY\\ndará posiblemente\\nun golpe crítico.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808E65",
+  "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo PSÍQUICO.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808E92",
+  "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo BICHO.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808EC7",
+  "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo ROCA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8086EE",
+  "es": "Al llevarla, sube la\\nDEF. ESP. de\\nCLAMPERL.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808EFD",
+  "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo FANTASMA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80871F",
+  "es": "Al llevarlo, sube el\\nAT. ESP. de\\nCLAMPERL.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805007",
+  "es": "Flauta de cristal\\nque cura el\\nenamoramiento.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80900C",
+  "es": "Sube el Atq. Esp.,\\npero solo deja usar\\nun movimiento.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A80E",
+  "es": "Debilita un ataque\\nde tipo Fantasma\\nsupereficaz.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807829",
+  "es": "Permite a SABLEYE\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80985E",
+  "es": "Potencia un\\nmovimiento si se\\nusa seguido.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809074",
+  "es": "Orbe extraño que\\nquema a quien lo\\nlleva en combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A879",
+  "es": "Debilita un ataque\\nde tipo Siniestro\\nsupereficaz.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8090AC",
+  "es": "Orbe extraño que\\nenvenena mucho a\\nquien lo lleva.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8078C6",
+  "es": "Permite a MEDICHAM\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8070CA",
+  "es": "Disco de tipo\\nPsíquico. Cambia el\\ntipo de SILVALLY.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8098CA",
+  "es": "Hace que quien lo\\nlleve actúe más\\ntarde.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8040DD",
+  "es": "Oro gourmet. Cura\\nPS y problemas\\nde estado.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8088FD",
+  "es": "Hace que quien lo\\nlleve actúe más\\ntarde.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809928",
+  "es": "Cura PS poco a poco\\nal tipo Veneno. Daña\\na los demás.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807933",
+  "es": "Permite a SHARPEDO\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804147",
+  "es": "Experimento\\ndelicioso. Revive\\ncon todos los PS.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80494C",
+  "es": "Sube la Def. Esp.\\nbase de una\\nCAPTURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809152",
+  "es": "Alarga la Tormenta\\nde Arena que cause\\nquien lo lleva.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80B959",
+  "es": "Amuleto que hace\\nmás probables las\\nCAPT. variocolor.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80995F",
+  "es": "Sus movimientos\\nde atadura duran\\n7 turnos.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807969",
+  "es": "Permite a CAMERUPT\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80B98F",
+  "es": "Amuleto que hace\\nmás probables las\\ncapturas críticas.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80C98F",
+  "es": "Brote de bambú\\npequeño y raro.\\nLo pagan bien.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80799F",
+  "es": "Permite a ALTARIA\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80B9C4",
+  "es": "Amuleto que\\naumenta la EXP.\\nganada en combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8079D4",
+  "es": "Permite a BANETTE\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809A06",
+  "es": "Potencia los\\nataques que roban\\nPS.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80BA27",
+  "es": "Sus ramos se\\nregalan en señal\\nde gratitud.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80AA5B",
+  "es": "Cura PS si recibe un\\nmovimiento\\nsupereficaz.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80BA62",
+  "es": "Cristal que\\ndevuelve a una\\nCAPTURA a su forma.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809AB0",
+  "es": "Sube Def. y Def.\\nEsp. si la CAPTURA\\npuede evolucionar.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80AAC3",
+  "es": "En apuros, deja a\\nuna CAPTURA atacar\\nprimero una vez.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80AAFB",
+  "es": "Si recibe un ataque\\nfísico, hiere un\\npoco al atacante.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808AFF",
+  "es": "Favorece ganar PS,\\npero baja la\\nVelocidad.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80BB27",
+  "es": "Fusiona y separa\\na Necrozma y\\nSolgaleo.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80CB28",
+  "es": "Pulsa el BOTÓN R en\\nel menú del equipo\\npara usarlo.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808B35",
+  "es": "Favorece ganar\\nAtaque, pero baja la\\nVelocidad.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80AB37",
+  "es": "Si recibe un ataque\\nespecial, hiere un\\npoco al atacante.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804B3C",
+  "es": "Huele fuerte. Sube\\nla Defensa, pero\\nbaja la Def. Esp.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80533D",
+  "es": "Sirve para huir de\\ncombates contra\\nCAPTURAS salvajes.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807B46",
+  "es": "Permite a LOPUNNY\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809B4C",
+  "es": "Hace levitar a quien\\nlo lleva. Si lo\\ngolpean, estalla.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807351",
+  "es": "Permite a VENUSAUR\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803B57",
+  "es": "GORRA buena: atrapa\\nmejor que una Gorra\\nfontanero.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80BB5D",
+  "es": "Aparato que\\nfusiona y separa a\\nNecrozma y Lunala.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808B6C",
+  "es": "Favorece ganar\\nDefensa, pero baja\\nla Velocidad.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80536E",
+  "es": "Sirve para huir de\\ncombates contra\\nCAPTURAS salvajes.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807B7B",
+  "es": "Permite a GARCHOMP\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804384",
+  "es": "Cura cualquier\\nproblema de estado\\nde una CAPTURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803B8F",
+  "es": "GORRA aún mejor:\\natrapa más que una\\nGorra fontanero.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808390",
+  "es": "Mov. Z de ARIA\\nBURBUJA de\\nPRIMARINA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80539F",
+  "es": "Sirve para huir de\\ncombates contra\\nCAPTURAS salvajes.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808BA3",
+  "es": "Favorece ganar Atq.\\nEsp., pero baja la\\nVelocidad.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80CBA9",
+  "es": "Del CASTILLO de\\nBOWSER. Forma de\\nBILL BALA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807BB1",
+  "es": "Permite a LUCARIO\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8083C2",
+  "es": "Convierte ROCA\\nAFILADA de\\nLYCANROC en mov. Z.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8093DB",
+  "es": "Reparte EXP. a los\\ndemás miembros del\\nequipo.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808BDE",
+  "es": "Favorece ganar Def.\\nEsp., pero baja la\\nVelocidad.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80CBDE",
+  "es": "Del CASTILLO de\\nBOWSER. ¿Forma de\\nburbuja?",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8073F5",
+  "es": "Permite a BEEDRILL\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804C0D",
+  "es": "Huele fuerte. Sube\\nel Atq. Esp., pero\\nbaja la Def. Esp.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80CC0E",
+  "es": "Del CASTILLO de\\nBOWSER. Forma de\\ncabeza de BOWSER.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807C1D",
+  "es": "Permite a GALLADE\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80742B",
+  "es": "Permite a PIDGEOT\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803C30",
+  "es": "GORRA reparadora:\\nrestaura CAPTURAS\\nreclutadas.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805C43",
+  "es": "Fósil de una\\nantigua CAPTURA\\nvoladora.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809C51",
+  "es": "Si recibe un ataque\\nsupereficaz, sube\\nAtq. y Atq. Esp.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807460",
+  "es": "Permite a ALAKAZAM\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80847F",
+  "es": "Convierte\\nMETEOIMPACTO de\\nSOLGALEO en mov. Z.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807C86",
+  "es": "Permite a DIANCIE\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80648E",
+  "es": "Manzana muy dulce.\\nHace evolucionar a\\nalgunas CAPTURAS.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807496",
+  "es": "Permite a SLOWBRO\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805CA0",
+  "es": "Fósil de una\\nantigua CAPTURA\\nterrestre.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804CA9",
+  "es": "Huele fuerte. Sube\\nla Def. Esp., pero\\nbaja la Defensa.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809CBD",
+  "es": "Protege del daño\\ndel clima y de los\\nmovimientos polvo.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8064C4",
+  "es": "Manzana muy ácida.\\nHace evolucionar a\\nalgunas CAPTURAS.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804CDE",
+  "es": "Huele fuerte. Sube\\nla Def. Esp., pero\\nbaja el Atq. Esp.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8064F9",
+  "es": "Tetera agrietada.\\nHace evolucionar a\\nalgunas CAPTURAS.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804D13",
+  "es": "Huele fuerte. Sube\\nla Def. Esp., pero\\nbaja la Velocidad.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804514",
+  "es": "Cura cualquier\\nproblema de estado\\nde una CAPTURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80953C",
+  "es": "Garantiza la huida\\nde combates contra\\nCAPTURAS salvajes.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804542",
+  "es": "Cura cualquier\\nproblema de estado\\nde una CAPTURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80756B",
+  "es": "Permite a GYARADOS\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8085B3",
+  "es": "Si se lanza,\\nparaliza al\\nobjetivo.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x805DD4",
+  "es": "Fertilizante que\\naumenta las BAYAS\\ncosechadas.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804DDE",
+  "es": "Huele fuerte. Sube\\nla Velocidad, pero\\nbaja la Def. Esp.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x806DDF",
+  "es": "Tabla de piedra\\nque potencia los\\nataques tipo Hada.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809DEF",
+  "es": "Botas que evitan\\nlos efectos de las\\ntrampas del campo.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A5F6",
+  "es": "Debilita un ataque\\nde tipo Eléctrico\\nsupereficaz.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803DFC",
+  "es": "Ball que va bien\\ncon CAPTURAS de\\nnivel bajo.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80760D",
+  "es": "Permite a AMPHAROS\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807643",
+  "es": "Permite a STEELIX\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804645",
+  "es": "Cura cualquier\\nproblema de estado\\nde una CAPTURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80966F",
+  "es": "Lupa que aumenta la\\nprecisión de los\\nmovimientos.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804673",
+  "es": "Cura cualquier\\nproblema de estado\\nde una CAPTURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803E84",
+  "es": "Una Ball que hace\\namistosa a la\\nCAPTURA atrapada.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8046A1",
+  "es": "Cura cualquier\\nproblema de estado\\nde una CAPTURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8096A4",
+  "es": "Cinta que potencia\\nlos movimientos\\nfísicos.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8046CF",
+  "es": "Cura cualquier\\nproblema de estado\\nde una CAPTURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809ED8",
+  "es": "Despierta en\\ncombate a la\\nCAPTURA portadora.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8076E3",
+  "es": "Permite a HOUNDOOM\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8046FD",
+  "es": "Cura cualquier\\nproblema de estado\\nde una CAPTURA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x806729",
+  "es": "Escama misteriosa\\ny brillante que hace\\nevolucionar.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80C74C",
+  "es": "Saca números altos:\\nlos golpes múltiples\\naciertan más.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807750",
+  "es": "Permite a SCEPTILE\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x808750",
+  "es": "Potencia ataques\\nPsíquico y Dragón\\nde LATIOS y LATIAS.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x809F5A",
+  "es": "Descongela en\\ncombate a la\\nCAPTURA portadora.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80A770",
+  "es": "Debilita un ataque\\nde tipo Psíquico\\nsupereficaz.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x807786",
+  "es": "Permite a BLAZIKEN\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8077BC",
+  "es": "Permite a SWAMPERT\\nmegaevolucionar\\nen combate.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x804FD3",
+  "es": "Flauta de cristal\\nque cura la\\nconfusión.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x80C7EF",
+  "es": "Brote de bambú\\ngrande y raro.\\nLo pagan bien.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x803FF3",
+  "es": "GORRA rara hecha\\npara conmemorar\\nalgún evento.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x8087FF",
+  "es": "Potencia ataques\\nDragón y Fantasma\\nde GIRATINA.",
+  "motivo": "objetos_v02"
+ },
+ {
+  "id": "0x88B0DC",
+  "es": "NO",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0xE97B43",
+  "es": "SÍ",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0xE97B7E",
+  "es": "SÍ",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0xE97BC3",
+  "es": "SÍ",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88B0CB",
+  "es": "LENTA",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88B0D0",
+  "es": "MEDIA",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88B0D4",
+  "es": "RÁP.",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x1414A54",
+  "es": "VEL.",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x14149DC",
+  "es": "{KEY_03}SIGUIENTE",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x14149EF",
+  "es": "{KEY_02}ANTERIOR",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0xE97B66",
+  "es": "TUMBA",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0xE9648F",
+  "es": "MOTES",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0xE96DB5",
+  "es": "Los motes son opcionales.",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C8EE",
+  "es": "PASOS HUEVO:",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C908",
+  "es": "CREC.:",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C90F",
+  "es": "AMISTAD:",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C927",
+  "es": "MEDIO",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C931",
+  "es": "ERRÁTICO",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C939",
+  "es": "FLUCTUANTE",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C945",
+  "es": "PARABÓLICO",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C954",
+  "es": "LENTO",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C96B",
+  "es": "MONSTRUO",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C987",
+  "es": "CAMPO",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C98D",
+  "es": "HADA",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C999",
+  "es": "HUMANOIDE",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C9B1",
+  "es": "AMORFO",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88C9FE",
+  "es": "{KEY_0A}EVOS  {KEY_00}VER  {KEY_04}FORMAS",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x82DE33",
+  "es": "TATTLEDEX",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x887BE9",
+  "es": "TATTLEDEX",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x8899A0",
+  "es": "TATTLEDEX",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88A758",
+  "es": "TATTLEDEX",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88B824",
+  "es": "TATTLEDEX",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x14146D4",
+  "es": "Elige la velocidad de los combates.\\nMantén {KEY_02} para ir a velocidad normal.",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0xE967AC",
+  "es": "CAPTURAS sustituidas por similares,\\nsegún su BST y etapa evolutiva.",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x1414301",
+  "es": "Muestra las animaciones de\\nlas CAPTURAS en combate.",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x1414325",
+  "es": "Omite las animaciones de\\nlas CAPTURAS en combate.",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x1414589",
+  "es": "Mantener {KEY_00}/{KEY_01} y {KEY_07} ABAJO\\nacelera los cuadros de texto.",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x14145D6",
+  "es": "Guarda la partida automáticamente\\ntras eventos importantes.",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x14148D3",
+  "es": "Elige no recibir aviso para enseñar\\nmovimientos al subir de nivel.",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0xE9795C",
+  "es": "Solo con CAPTURAS iniciales al azar,\\nde ENTRENADOR, salvajes o fijas.",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88CA5F",
+  "de": "friendship",
+  "a": "amistad",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88CA76",
+  "de": "friendship",
+  "a": "amistad",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x88CA92",
+  "de": "friendship",
+  "a": "amistad",
+  "motivo": "menus_v02"
  }
 ]

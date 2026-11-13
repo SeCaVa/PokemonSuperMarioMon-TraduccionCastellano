@@ -160,6 +160,13 @@ def main():
         assert sit, 'sin punteros a %X' % h
         print('entero ES %s %X → %X (%d punteros)' % (que, h, pos, sit))
         pos = (pos + largo + 3) & ~3
+    # 3c. Gráficos SIN comprimir iguales byte a byte a la vanilla inglesa (capturas 13-nov): teclado de nombres
+    #     (botones «lower/UPPER/OTHERS», «BACK», «OK»): hack 0x1390FF8 = EN 0xDD3A04 = ES 0xDD3BBC, mismo orden y
+    #     tamaño; solo cambia el tramo +0x280..+0x800. Se copia en su sitio desde la ES.
+    for h, e, s, a, b, que in [(0x1390FF8, 0xDD3A04, 0xDD3BBC, 0x280, 0x800, 'teclado de nombres')]:
+        assert d[h + a:h + b] == ven.d[e + a:e + b], '%s: el hack ya no es la vanilla inglesa' % que
+        d[h + a:h + b] = ves.d[s + a:s + b]
+        print('crudo ES %s %X (+%X..+%X)' % (que, h, a, b))
     # 4. Hojas que el hack redibujó con otros colores (tools/rotulos.py): rótulo a rótulo desde la vanilla ES; si el
     #    castellano es más largo, piezas libres de la hoja en lugar del relleno de la barra (se tocan los mapas).
     from rotulos import reescribir
@@ -196,9 +203,13 @@ def main():
             if m != m0:
                 meter(struct.pack('<%dH' % len(m), *m), a, 'mapa')
     # 5. Pokédex del hack: botones del buscador (hoja propia) y lista («Seen/Own», SELECT/START…), barrido 11-nov
-    import dex_botones, dex_lista
+    import dex_botones, dex_lista, dex_pestanas, tattledex
     pos = dex_botones.aplicar(d, pos)
     pos = dex_lista.aplicar(d, ven.d, ves.d, pos)
+    # 6. Ficha de la Pokédex del hack: barra de pestañas (INFO ÁREA CARAC. EVO GRIT. TAM.), capturas 13-nov
+    pos = dex_pestanas.aplicar(d, pos)
+    # 7. Lista del Tattledex: MENÚ / BUSCAR y el menú de START (VER LA LISTA, IR AL INICIO, IR AL FINAL, CERRAR)
+    pos = tattledex.aplicar(d, pos)
     open(ruta, 'wb').write(d)
 
 
