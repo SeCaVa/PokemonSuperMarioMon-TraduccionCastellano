@@ -3897,6 +3897,21 @@
   "motivo": "menus_v02"
  },
  {
+  "id": "0x8886B9",
+  "es": "CAJA ",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x8886BD",
+  "es": "CAJA CPT",
+  "motivo": "menus_v02"
+ },
+ {
+  "id": "0x2ED226",
+  "es": "La CAJA “{STR_VAR_3}” del PC del\\nPROF. FESOR estaba llena.\\p{STR_VAR_2} fue enviado a la CAJA\\n“{STR_VAR_1}”.",
+  "motivo": "menus_v02"
+ },
+ {
   "id": "0x14146D4",
   "es": "Elige la velocidad de los combates.\\nMantén {KEY_02} para ir a velocidad normal.",
   "motivo": "menus_v02"
@@ -3934,24 +3949,6 @@
  {
   "id": "0xE9795C",
   "es": "Solo con CAPTURAS iniciales al azar,\\nde ENTRENADOR, salvajes o fijas.",
-  "motivo": "menus_v02"
- },
- {
-  "id": "0x88CA5F",
-  "de": "friendship",
-  "a": "amistad",
-  "motivo": "menus_v02"
- },
- {
-  "id": "0x88CA76",
-  "de": "friendship",
-  "a": "amistad",
-  "motivo": "menus_v02"
- },
- {
-  "id": "0x88CA92",
-  "de": "friendship",
-  "a": "amistad",
   "motivo": "menus_v02"
  }
 ]

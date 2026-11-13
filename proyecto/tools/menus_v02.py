@@ -23,6 +23,10 @@ ES = {
     # TATTLEDEX entero, como el inglés (menú START y demás); 0x88B183 ya es TATTLDEX en el inglés (pantalla CONTINUAR)
     '0x82DE33': 'TATTLEDEX', '0x887BE9': 'TATTLEDEX', '0x8899A0': 'TATTLEDEX', '0x88A758': 'TATTLEDEX',
     '0x88B824': 'TATTLEDEX',
+    # PC: nombres de caja por defecto (StringCopy + número; la 14.ª se llama «CPT BOX»), oficial «CAJA »; ≤ 8
+    '0x8886B9': 'CAJA ', '0x8886BD': 'CAJA CPT',
+    # «PC de PROFESOR / FESOR»: nombre partido y sin artículo
+    '0x2ED226': 'La CAJA “{STR_VAR_3}” del PC del\\nPROF. FESOR estaba llena.\\p{STR_VAR_2} fue enviado a la CAJA\\n“{STR_VAR_1}”.',
     # descripciones de opciones/Nuzlocke: caja de 2 líneas sin desplazamiento (\l sacaba la flecha), ≤ 200 px
     '0x14146D4': 'Elige la velocidad de los combates.\\nMantén {KEY_02} para ir a velocidad normal.',
     '0xE967AC': 'CAPTURAS sustituidas por similares,\\nsegún su BST y etapa evolutiva.',

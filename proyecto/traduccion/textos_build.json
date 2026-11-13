@@ -40590,7 +40590,7 @@
   "id": "0x2ED226",
   "clase": "dialogo",
   "en": "BOX “{STR_VAR_3}” on\\nE. GADD’S PC was full.\\p{STR_VAR_2} was transferred to\\nBOX “{STR_VAR_1}.”",
-  "es": "La CAJA “{STR_VAR_3}” del PC de PROFESOR\\nFESOR está llena.\\p{STR_VAR_2} se ha transferido a\\nla CAJA “{STR_VAR_1}.”",
+  "es": "La CAJA “{STR_VAR_3}” del PC del\\nPROF. FESOR estaba llena.\\p{STR_VAR_2} fue enviado a la CAJA\\n“{STR_VAR_1}”.",
   "fuente": "nuevo"
  },
  {
@@ -116647,7 +116647,7 @@
   "id": "0x8886B9",
   "clase": "suelto",
   "en": "BOX",
-  "es": "BOX",
+  "es": "CAJA ",
   "fuente": "vanilla_sin_par",
   "sugerencia": "CAJA "
  },
@@ -116655,7 +116655,7 @@
   "id": "0x8886BD",
   "clase": "suelto",
   "en": "CPT BOX",
-  "es": "CPT BOX",
+  "es": "CAJA CPT",
   "fuente": "nuevo"
  },
  {
@@ -122256,21 +122256,21 @@
   "id": "0x88CA5F",
   "clase": "suelto",
   "en": "LvlUp, high friendship",
-  "es": "Subir nivel, mucha amistad",
+  "es": "Subir nivel, mucha friendship",
   "fuente": "nuevo"
  },
  {
   "id": "0x88CA76",
   "clase": "suelto",
   "en": "LvlUp, high friendship, day",
-  "es": "Subida de nivel, mucha amistad, de día",
+  "es": "Subida de nivel, mucha friendship, de día",
   "fuente": "nuevo"
  },
  {
   "id": "0x88CA92",
   "clase": "suelto",
   "en": "Lvlup, high friendship, night",
-  "es": "Subida de nivel, mucha amistad, de noche",
+  "es": "Subida de nivel, mucha friendship, de noche",
   "fuente": "nuevo"
  },
  {
