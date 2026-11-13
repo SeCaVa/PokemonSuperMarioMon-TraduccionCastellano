@@ -748,33 +748,6 @@
 },
 {
 "nivel": "AVISO",
-"regla": "pieza_pisada",
-"dir": "0x1F14998",
-"huella": "#f8f65043",
-"es": "(mapa 0x140532C)",
-"en": "(mapa)",
-"detalle": "mapa traducido (puntero 0x140532C) usa 1 piezas que el inglés no usaba (0x76…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
-},
-{
-"nivel": "AVISO",
-"regla": "pieza_pisada",
-"dir": "0x1F14F0C",
-"huella": "#6cf4e72b",
-"es": "(mapa 0x140534C)",
-"en": "(mapa)",
-"detalle": "mapa traducido (puntero 0x140534C) usa 1 piezas que el inglés no usaba (0x47…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
-},
-{
-"nivel": "AVISO",
-"regla": "pieza_pisada",
-"dir": "0x1F15070",
-"huella": "#ae0487c3",
-"es": "(mapa 0x140536C)",
-"en": "(mapa)",
-"detalle": "mapa traducido (puntero 0x140536C) usa 1 piezas que el inglés no usaba (0x47…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)"
-},
-{
-"nivel": "AVISO",
 "regla": "rotulo_tabla",
 "dir": "0x8848DD",
 "huella": "#1eff4dcb",
@@ -1321,6 +1294,15 @@
 "es": "Seth",
 "en": "",
 "detalle": "gráfico LZ77 0x102EB74 igual al inglés; el OCR lee: Seth (mirar a ojo)"
+},
+{
+"nivel": "AVISO",
+"regla": "grafico_ingles",
+"dir": "0x137F364",
+"huella": "#5ce9c4df",
+"es": "hill",
+"en": "",
+"detalle": "gráfico LZ77 0x137F364 igual al inglés; el OCR lee: hill (mirar a ojo)"
 },
 {
 "nivel": "AVISO",

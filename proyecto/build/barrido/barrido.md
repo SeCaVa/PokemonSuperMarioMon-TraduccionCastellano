@@ -12,7 +12,7 @@
 - Textos de la vanilla emparejados inglés → castellano: 3372
 - Gráficos LZ77 que cambian entre vanilla EN y ES: 66
 
-**0 ERROR · 153 AVISO · 132 aceptados en excepciones** (· 27 dudosos, no cuentan)
+**0 ERROR · 151 AVISO · 132 aceptados en excepciones** (· 27 dudosos, no cuentan)
 
 Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la huella va tras la dirección.
 
@@ -22,7 +22,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | easychat | 1 | ~880 palabras del Easy Chat en inglés (Lazarus) |
 | AVISO | espacios | 5 | Dobles espacios y palabras repetidas en RR |
 | AVISO | flecha | 22 | Flecha cortada / cajas que no caben (todas las traducciones) |
-| AVISO | grafico_ingles | 5 | Buscador de la Pokédex, DexNav y «TUNING» de SoulGold (smol); Casino: «CREDIT», «A:FLAP», «PRESS A» y el fondo del Pachinko sin comprimir («CREDITS») |
+| AVISO | grafico_ingles | 6 | Buscador de la Pokédex, DexNav y «TUNING» de SoulGold (smol); Casino: «CREDIT», «A:FLAP», «PRESS A» y el fondo del Pachinko sin comprimir («CREDITS») |
 | AVISO | grafico_ingles_pantalla | 1 | Derby del Casino de SoulGold: rótulos que solo se forman con el tilemap (BET, PAYOUT, SPECIES…); fondos montados de los minijuegos |
 | AVISO | hijo_genero | 4 | «hija/hijo» al revés en boca de los padres del rival de otro sexo (SoulGold: comodín de género invertido) |
 | AVISO | ingles | 10 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
@@ -31,7 +31,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | llegada_directa | 1 | Rojo Fuego 0x1324E2: « is selected.» en inglés (ldr a 0x4162FF + 2, texto ya movido por la traducción) |
 | AVISO | nombre_en_ingles | 8 | SoulGold v0.76: «Wellspring Mask» en inglés dentro de su descripción (la tabla dice Máscara Fuente); Unbound «Magnolia Cafe» |
 | AVISO | pegados | 2 | «rivalaudino», «hundidCharmander» |
-| AVISO | pieza_pisada | 7 | «MEDALL» con basura en la tarjeta de Ghost Grey: piezas 0xC0-0xCF que pisan las medallas |
+| AVISO | pieza_pisada | 4 | «MEDALL» con basura en la tarjeta de Ghost Grey: piezas 0xC0-0xCF que pisan las medallas |
 | AVISO | poke_sin_tilde | 2 | «Poke Ball» sin tilde en Ghost Grey |
 | AVISO | reapuntado_falso | 8 | Odyssey: título con teselas rotas, código de combate, sonido y movimientos pisados al reapuntar textos movidos (118 sitios) |
 | AVISO | rotulo_tabla | 57 |  |
@@ -133,7 +133,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x16419B9` `#0927baeb` línea que acaba en «tu» (corte tras artículo/pronombre)  
   ES: … … … … … ¡Pip!\p\n¿Hola? ¡Menos mal, alguien lo\nha cogido!\pSoy un príncipe de SOLTITLÁN y llamo\npara guardar mi oro en un sitio\lseguro. ¿Puedo confiar en t  
   EN: … … … … … Beep!\p\nHello? Oh thank goodness, someone picked up!\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\p\l
-### grafico_ingles (5)
+### grafico_ingles (6)
 - `0x49F3C0` `#12b2b710` gráfico LZ77 0x49F3C0 igual al inglés; el OCR lee: MAIN (mirar a ojo)  
   ES: MAIN
 - `0x4A3628` `#8497561d` gráfico LZ77 0x4A3628 igual al inglés; el OCR lee: HAAT (mirar a ojo)  
@@ -142,6 +142,8 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: DONK CITY, QONK CITY
 - `0x102EB74` `#0c3aae57` gráfico LZ77 0x102EB74 igual al inglés; el OCR lee: Seth (mirar a ojo)  
   ES: Seth
+- `0x137F364` `#5ce9c4df` gráfico LZ77 0x137F364 igual al inglés; el OCR lee: hill (mirar a ojo)  
+  ES: hill
 - `0x13801EC` `#6bd06e66` gráfico LZ77 0x13801EC igual al inglés; el OCR lee: Many, Productions (mirar a ojo)  
   ES: Many, Productions
 ### grafico_ingles_pantalla (1)
@@ -236,7 +238,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: SaveBlock1 size: {STR_VAR_1}b/{STR_VAR_2}b.\nFree space: {STR_VAR_3}b.
 - `0x88CF42` `#0d5514b4` palabras pegadas (¿marca de género o prefijo del motor?): «WarioWare»  
   ES: WarioWare Inc.
-### pieza_pisada (7)
+### pieza_pisada (4)
 - `0x1F0FA6C` `#41213224` mapa traducido (puntero 0x1E87E8) usa 3 piezas que el inglés no usaba (0x1DE, 0x1DF, 0x2EE…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)  
   ES: (mapa 0x1E87E8)  
   EN: (mapa)
@@ -248,15 +250,6 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   EN: (mapa)
 - `0x1F0F088` `#043bc414` mapa traducido (puntero 0x8CBD64) usa 2 piezas que el inglés no usaba (0x82, 0x228…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)  
   ES: (mapa 0x8CBD64)  
-  EN: (mapa)
-- `0x1F14998` `#f8f65043` mapa traducido (puntero 0x140532C) usa 1 piezas que el inglés no usaba (0x76…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)  
-  ES: (mapa 0x140532C)  
-  EN: (mapa)
-- `0x1F14F0C` `#6cf4e72b` mapa traducido (puntero 0x140534C) usa 1 piezas que el inglés no usaba (0x47…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)  
-  ES: (mapa 0x140534C)  
-  EN: (mapa)
-- `0x1F15070` `#ae0487c3` mapa traducido (puntero 0x140536C) usa 1 piezas que el inglés no usaba (0x47…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)  
-  ES: (mapa 0x140536C)  
   EN: (mapa)
 ### poke_sin_tilde (2)
 - `0x157EE47` `#c1cdeb59` «POKEY» sin tilde: va «Poké…»  
@@ -509,6 +502,6 @@ Los niveles originales se conservan. Un riesgo visual o de acceso requiere su ev
 | acceso_dudoso | 42 |
 | editorial | 32 |
 | funcional | 85 |
-| visual | 21 |
+| visual | 19 |
 
 Procedencia y cobertura: `barrido_procedencia.json`; detalle: `barrido_clasificado.json`.

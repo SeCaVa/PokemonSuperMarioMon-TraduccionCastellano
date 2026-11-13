@@ -15,6 +15,14 @@ HOJAS = {0x137CE10: (0x137F1C0, 0x137F364), 0x137D534: (0x137F6C0, 0x137F820), 0
 # (inglés, castellano, columna central de la palabra inglesa)
 PALABRAS = [('INFO', 'INFO', None), ('AREA', 'ÁREA', None), ('STATS', 'CARAC.', None),
             ('EVO', 'EVO', None), ('CRY', 'GRIT.', None), ('SIZE', 'TAM.', None)]
+# pestaña ÁREA activa (pantalla del mapa de la zona): sin mapa propio, piezas puestas por código (volcado de VRAM
+# 13-nov): mapa base y {posición del mapa: pieza}
+CODIGO = {0x137CE10: (0x137F1C0, dict(zip([2, 3, 4, 5, 7, 8, 9, 10, 34, 35, 36, 37, 39, 40, 41, 42],
+                                          [0x71, 0x72, 0x73, 0x74, 0x75, 0x76, 0x77, 0x78,
+                                           0x79, 0x7A, 0x7B, 0x7C, 0x7D, 0x7E, 0x7F, 0x80])))}
+DEPURAR = False
+# CARAC. es más ancha que STATS: centrada pisaba la pieza 0x24 (hueco tras STATS), que se repite entre INFO y AREA
+DESPLAZA = {'CARAC.': -2}
 FONDO, NORMAL, ACTIVA = 7, (6, 9), (1, 15)
 X0, X1, Y0, Y1 = 18, 223, 0, 13          # zona de la barra que se repinta (el resto: flechas y borde)
 
@@ -100,7 +108,7 @@ def _fuente(d):
 def _pintar(scr, x0, x1, texto, act, F):
     rel, bor = ACTIVA if act else NORMAL
     ancho = sum(len(F[c][0]) for c in texto) + len(texto) - 1
-    x = (x0 + x1 + 1 - ancho) // 2
+    x = (x0 + x1 + 1 - ancho) // 2 + DESPLAZA.get(texto, 0)
     trazo = set()
     for c in texto:
         g = F[c]
@@ -127,6 +135,40 @@ def aplicar(d, pos):
         viejo = _hoja(descomprimir(d, hoja)[0])
         mapas = {a: list(struct.unpack('<%dH' % (len(descomprimir(d, a)[0]) // 2), bytes(descomprimir(d, a)[0])))
                  for a in mapas_dir}
+        # ÁREA activa: no tiene mapa; el código pone las piezas 0x71-0x80 en las columnas 2-10 (la 6 es la normal) del
+        # mapa de la ficha. Se monta un mapa virtual igual para pintarla y esas piezas no se mueven de sitio
+        if hoja in CODIGO:
+            base, piezas = CODIGO[hoja]
+            V = list(mapas[base])
+            for k, t in piezas.items():
+                V[k] = (V[k] & ~0x3FF) | t
+            mapas['codigo'] = V
+            # la hoja no tiene huecos libres aparte de esas piezas: se juntan piezas repetidas (también volteadas)
+            # de los dos mapas de la hoja (no las del código), y quedan libres sus índices
+            fuera = set(piezas.values())
+            vistas = {}
+            for a in mapas_dir:
+                M = mapas[a]
+                for k in range(len(M)):
+                    t = M[k] & 0x3FF
+                    if t in fuera or t >= len(viejo):
+                        continue
+                    for hf in (0, 1):
+                        for vf in (0, 1):
+                            cc = tuple(tuple(viejo[t][7 - y if vf else y][7 - x if hf else x] for x in range(8))
+                                       for y in range(8))
+                            if cc in vistas and vistas[cc] != t:
+                                u = vistas[cc]
+                                for b in mapas_dir:
+                                    mapas[b] = [((w & ~0x3FF) | u) ^ (hf << 10) ^ (vf << 11) if w & 0x3FF == t
+                                                else w for w in mapas[b]]
+                                break
+                        else:
+                            continue
+                        break
+                    else:
+                        vistas.setdefault(tuple(map(tuple, viejo[t])), t)
+            mapas['codigo'] = [V[k] if k in piezas else mapas[base][k] for k in range(len(V))]
         usadas = {v & 0x3FF for M in mapas.values() for v in M}
         libres = [t for t in range(len(viejo)) if t not in usadas]
         deseo = {}
@@ -145,22 +187,47 @@ def aplicar(d, pos):
                 for y in range(8):
                     for x in range(8):
                         c[7 - y if vf else y][7 - x if hf else x] = scr[cy + y][cx + x]
+                if a == 'codigo' and k not in CODIGO[hoja][1]:
+                    continue            # fuera de las piezas del código se ve el mapa normal
                 deseo.setdefault(t, {}).setdefault(tuple(map(tuple, c)), []).append((a, k))
         T = [[f[:] for f in t] for t in viejo]
-        nuevas = 0
+        nuevas = reusadas = 0
+        resto = []
         for t, conts in deseo.items():
-            orden = sorted(conts, key=lambda c: -len(conts[c]))
+            # lo que pide el mapa virtual (piezas fijas del código) se queda en su índice
+            orden = sorted(conts, key=lambda c: (not any(a == 'codigo' for a, _ in conts[c]), -len(conts[c])))
+            assert sum(any(a == 'codigo' for a, _ in conts[c]) for c in conts) <= 1, 'pieza fija %X con dos dibujos' % t
             T[t] = [list(f) for f in orden[0]]
-            for c in orden[1:]:
-                assert libres, 'hoja %X sin teselas libres' % hoja
-                n = libres.pop(0); T[n] = [list(f) for f in c]; nuevas += 1
-                for a, k in conts[c]:
-                    mapas[a][k] = (mapas[a][k] & ~0x3FF) | n
+            resto += [(c, conts[c]) for c in orden[1:]]
+            if len(orden) > 1 and DEPURAR: print('conflicto %X' % t, [(hex(a) if a != 'codigo' else a, k) for c in orden for a, k in conts[c][:3]])
+        # las que sobran: primero una pieza que ya tenga ese dibujo (también volteada); si no, un hueco libre
+        fijas = {}
+        for j in deseo:
+            fijas.setdefault(tuple(map(tuple, T[j])), j)
+        for c, quien in resto:
+            hecho = None
+            for hf in (0, 1):
+                for vf in (0, 1):
+                    cc = tuple(tuple(c[7 - y if vf else y][7 - x if hf else x] for x in range(8)) for y in range(8))
+                    if cc in fijas and hecho is None:
+                        hecho = (fijas[cc], hf, vf)
+            if hecho:
+                n, hf, vf = hecho; reusadas += 1
+            else:
+                assert libres, 'hoja %X sin teselas libres (faltan %d)' % (hoja, sum(1 for c2, _ in resto) - nuevas - reusadas)
+                n, hf, vf = libres.pop(0), 0, 0; T[n] = [list(f) for f in c]; nuevas += 1
+                fijas[c] = n
+            for a, k in quien:
+                if a == 'codigo':
+                    continue
+                mapas[a][k] = ((mapas[a][k] & ~0x3FF) | n) ^ (hf << 10) ^ (vf << 11)
+        nuevas += reusadas
         pos = _poner(d, pos, _bytes(T), hoja)
         if nuevas:
             for a, M in mapas.items():
-                pos = _poner(d, pos, struct.pack('<%dH' % len(M), *M), a)
-        print('pestañas de la Pokédex %X: %d teselas libres usadas' % (hoja, nuevas))
+                if a != 'codigo':
+                    pos = _poner(d, pos, struct.pack('<%dH' % len(M), *M), a)
+        print('pestañas de la Pokédex %X: %d piezas recolocadas (%d reusadas)' % (hoja, nuevas, reusadas))
     return pos
 
 
