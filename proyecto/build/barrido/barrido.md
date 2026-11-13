@@ -1,8 +1,8 @@
 # Barrido automático
 
-- ROM supermariomon_es.gba (BPEE, EM): 20542 textos apuntados; emparejado con el inglés: sí (23905 sitios comunes)
+- ROM supermariomon_es.gba (BPEE, EM): 20543 textos apuntados; emparejado con el inglés: sí (23900 sitios comunes)
 - Términos oficiales: lugar 178, concurso 5
-- Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 27, listados aparte y sin contar
+- Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 28, listados aparte y sin contar
 - Motor: em
 - descripcion_mochila: no se encontró la tabla de objetos
 - Iconos de objetos: 791 entradas; cobertura completa; 0 cambios autorizados
@@ -12,7 +12,7 @@
 - Textos de la vanilla emparejados inglés → castellano: 3372
 - Gráficos LZ77 que cambian entre vanilla EN y ES: 66
 
-**0 ERROR · 153 AVISO · 132 aceptados en excepciones** (· 26 dudosos, no cuentan)
+**0 ERROR · 153 AVISO · 132 aceptados en excepciones** (· 27 dudosos, no cuentan)
 
 Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la huella va tras la dirección.
 
@@ -39,7 +39,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | tabla_entrada | 1 | Primera entrada sin traducir (Destructor, Master Ball, Sala Unión en RR) |
 | AVISO | unidades | 2 |  |
 | DUDOSO | espacios | 1 | Dobles espacios y palabras repetidas en RR |
-| DUDOSO | flecha | 2 | Flecha cortada / cajas que no caben (todas las traducciones) |
+| DUDOSO | flecha | 3 | Flecha cortada / cajas que no caben (todas las traducciones) |
 | DUDOSO | ingles | 23 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
 
 ## ERROR
@@ -55,82 +55,82 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x82DF54` `#1bcfda09` palabra del Easy Chat exclusiva del hack igual que el inglés: traducir o confirmar que se dice igual en castellano  
   ES: TATTLEDEX
 ### espacios (5)
-- `0x16354B0` `#78f3054b` doble espacio  
+- `0x16354A3` `#78f3054b` doble espacio  
   ES: Ésta es la FICHA de ENTRENADOR\nde {DYN_00} {DYN_01}…\l{DYN_02}\pPOKéDEX: {DYN_03}\nTIEMPO J.:    {DYN_04}:{DYN_05}\p  
   EN: This is {DYN_00} {DYN_01}’s\nTRAINER CARD…\l{DYN_02}\pPOKéDEX: {DYN_03}\nTIME:    {DYN_04}:{DYN_05}\p
 - `0x34539E` `#627c54f2` palabra repetida: «Har har»  
   ES: Har har har har har!\nStay down, pincushion!
-- `0x16231C0` `#95403b2c` doble espacio  
+- `0x16231B3` `#95403b2c` doble espacio  
   ES: {KEY_0A}EVOS  {KEY_00}VER  {KEY_04}FORMAS  
   EN: {KEY_0A}EVOs  {KEY_00}CHECK  {KEY_04}FORMs
-- `0x16235C4` `#dc58e35c` doble espacio  
+- `0x16235B7` `#dc58e35c` doble espacio  
   ES: {KEY_00}MODO FORMA  {KEY_04}EVOS  
   EN: {KEY_00}FORM MODE  {KEY_04}EVOs
 - `0x15F34CE` `#7d95f7a5` espacio antes de signo  
   ES: ¡Dato curioso número 4!\pAlgunos sprites shiny tienen referencias\no detalles secretos.\p¿Oh, esperas que te diga cuáles son?\nEso le quita la gracia.\p¿No me c  
   EN: Fun Fact Number 4!\pSome shiny sprites have references or\nsecret details!\pOh, do you expect me to say what they\nare? That takes away the fun of it\pDon’t bel
 ### flecha (22)
-- `0x1638BC0` `#6f7eb44a` línea que acaba en «los» (corte tras artículo/pronombre)  
+- `0x1638BB3` `#6f7eb44a` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: Éste es el archiconocido\nHALL de las CLASIFICACIONES.\pAquí es donde inmortalizamos a los\nENTRENADORES que dejan récords\linolvidables en el FRENTE de BATALLA  
   EN: This is the RANKING HALL.\pThis is where we recognize the immortal\nTRAINERS who left great records in\lBATTLE FRONTIER events.
 - `0x2B5C62` `#756d9ebb` línea de 230 px > 216 (caja): «SaveBlock1 size: ·b/·b.» (el inglés tampoco cabe con el comodín estimado: seguramente es un número o nombre corto; mirar en pantalla)  
   ES: SaveBlock1 size: {STR_VAR_1}b/{STR_VAR_2}b.\nFree space: {STR_VAR_3}b.
 - `0x1FB762C` `#dd10111f` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¿Eh? ¿Me hablas a mí?\nSoy el PROGRAMADOR.\pMe pregunto cómo serán las\nTRAGAPERRAS por aquí…\pPor cierto, la traducción al castellano\nes obra de {STR_VAR_1}.
-- `0x1639A25` `#4cd0b917` línea que acaba en «del» (corte tras artículo/pronombre)  
+- `0x1639A18` `#4cd0b917` línea que acaba en «del» (corte tras artículo/pronombre)  
   ES: ¿Qué pasa, qué pasa?\pHe visto a un tipo muy sospechoso\nmerodeando por el LABORATORIO del\lPROF. COZMO…  
   EN: Something’s happening,\nand I don’t like it!\pI’ve seen shady characters wandering\nin and out of PROF. COZMO’s home…
-- `0x163A7DC` `#11624ac0` línea que acaba en «la» (corte tras artículo/pronombre)  
+- `0x163A7CF` `#11624ac0` línea que acaba en «la» (corte tras artículo/pronombre)  
   ES: ¿Qué es lo que está de moda? ¡Pues\n“{STR_VAR_1}”, claro!\p¡No puedo imaginarme lo que sería la\nvida sin “{STR_VAR_1}”!  
   EN: What’s in vogue? Why, it has to be\n“{STR_VAR_1}”!\pI can’t imagine what life would be like\nwithout “{STR_VAR_1}”!
-- `0x163B99A` `#487526ee` palabra suelta en la última línea: «equilibrada.»  
+- `0x163B98D` `#487526ee` palabra suelta en la última línea: «equilibrada.»  
   ES: ¿Quieres un consejo?\pDebes entrenar POKéMON\nde distintos tipos de manera\lequilibrada.\pNo es buena idea tener un único\nPOKéMON fuerte.\pSi su tipo le pone e  
   EN: Want a tip for battling?\pI’d say it’s raising different kinds\nof POKéMON in a balanced manner.\pIt’s no good to make just one\nPOKéMON strong.\pIf it has a ty
-- `0x163BB9B` `#e405d3b6` palabra suelta en la última línea: «fuertes.»  
+- `0x163BB8E` `#e405d3b6` palabra suelta en la última línea: «fuertes.»  
   ES: ¡Chubidubidú!\pAlgunos me llaman el “MACHACARROCAS”,\npero me parece que no es respetuoso.\pMerezco más consideración. Algo así\ncomo el “MAESTRO GOLPE ROCA”.\p  
   EN: Woohoo!\pI hear people call me the ROCK SMASH\nGUY, but I find that sort of degrading.\pI think I deserve a bit more respect,\nlike maybe the ROCK SMASH DUDE.\p
-- `0x163BD37` `#28f184f5` línea que acaba en «un» (corte tras artículo/pronombre)  
+- `0x163BD2A` `#28f184f5` línea que acaba en «un» (corte tras artículo/pronombre)  
   ES: ¿Sabes que puedes luchar contra un\namigo en el COLISEO?\pCuando consigues un récord, lo ponen\nen la pared para que lo vean todos.\pImagínate el papelón si pie  
   EN: Did you know that you can link battle\nat the COLOSSEUM here?\pThey put up your record on the wall\nfor everyone to see.\pIt’s embarrassing if you lose more\nof
-- `0x163D8AB` `#c5a99a64` línea que acaba en «del» (corte tras artículo/pronombre)  
+- `0x163D89E` `#c5a99a64` línea que acaba en «del» (corte tras artículo/pronombre)  
   ES: ¡Je, je, je!\pCon este METEORITO, lo del \nMONTE CENIZO va a…  
   EN: Hehehe!\pWith this METEORITE, that thing in\nMT. CHIMNEY will…
-- `0x1642B2D` `#ee4a5b2d` línea que acaba en «los» (corte tras artículo/pronombre)  
+- `0x1642B20` `#ee4a5b2d` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: ¡Eh!\n¡Tu cara me suena!\p¡Si estás por aquí, seguro que\npretendes volver a fastidiarnos!\pMequetrefe, ¿de veras piensas\nque puedes vencer al EQUIPO AQUA?\p¡P
-- `0x163E22C` `#4ad19ba2` línea que acaba en «las» (corte tras artículo/pronombre)  
+- `0x163E21F` `#4ad19ba2` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¡Aquí ponemos a prueba la valentía\nde los ENTRENADORES!\p¡Te doy la bienvenida\na la PIRÁMIDE BATALLA!\pYo soy el guía de las\nEXPEDICIONES de COMBATES.  
   EN: Where the courage of TRAINERS\nis put to the test!\pWelcome to the BATTLE PYRAMID!\pI am your guide to\nthe Battle Quest.
-- `0x163E5F7` `#4c4e24f2` línea que acaba en «las» (corte tras artículo/pronombre)  
+- `0x163E5EA` `#4c4e24f2` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¡Eh, qué tal! Si quieres saber algo sobre\nel FRENTE de BATALLA, yo soy tu hombre.\pSe puede decir que soy\nel FOROFO del FRENTE.\pSólo para asegurarme,\ntú ent  
   EN: Howdy! When it comes to news about\nthe BATTLE FRONTIER, I’m no. 1.\pYou can think of me as\nthe FRONTIER MANIAC.\pJust checking, but you are a TRAINER,\nisn’t 
-- `0x163E72D` `#53940c3f` línea que acaba en «los» (corte tras artículo/pronombre)  
+- `0x163E720` `#53940c3f` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: ¡Je, je, je!\n¡Yo puedo decirte lo que piensan los\lPOKéMON sobre esto de los combates!\pPorfa, ¿me dejas ver tus POKéMON?  
   EN: Ehehe!\nI can tell what POKéMON are thinking!\pPlease!\nCan I see your POKéMON?
-- `0x163EACD` `#dbbd5cf1` línea que acaba en «un» (corte tras artículo/pronombre)  
+- `0x163EAC0` `#dbbd5cf1` línea que acaba en «un» (corte tras artículo/pronombre)  
   ES: ¡Antes ha estado aquí alguien con un \nPOKéMON que no había visto nunca!\pPor lo menos nadie me habló de él\nen la ESCUELA de ENTRENADORES.\pYa me gustaría sabe  
   EN: There was someone here using a \nPOKéMON I’ve never seen before.\pI never learned about it at\nTRAINER’S SCHOOL at least.\pI wonder where you can catch POKéMON\
-- `0x163EDD3` `#e6c04716` línea que acaba en «las» (corte tras artículo/pronombre)  
+- `0x163EDC6` `#e6c04716` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¡Soy el BUSCATESOROS MARINOS!\pSoy ese increíble tipo que bucea en las\nprofundidades oceánicas en busca de\lfabulosos tesoros sumergidos.  
   EN: I’m the DIVING TREASURE HUNTER!\pI’m the awesome dude who makes\ndeep-sea dives to gather treasures\lresting at the bottom.
-- `0x163EE7E` `#7e59ad7d` línea que acaba en «os» (corte tras artículo/pronombre)  
+- `0x163EE71` `#7e59ad7d` línea que acaba en «os» (corte tras artículo/pronombre)  
   ES: Hay una copia de SUPER MARIO BROS. 3\nen la NES.\pAl lado hay otra copia de\nSUPER MARIO BROS. 3 con una nota.\p“¡Enhorabuena, CAMPEÓN C.A.P. LUIGI!\n¡Espero qu  
   EN: There’s a copy of SUPER MARIO BROS. 3\nin the NES.\pThere’s another copy of SUPER MARIO\nBROS. 3 next to it with a note attached.\p’Congratulations C.A.P. CHAMP
 - `0x1584974` `#fd413678` palabra suelta en la última línea: «SETANUBE.»  
   ES: ¡Uuuuh, porque mola! Y es que no\ntengo tanta distancia con la TIENDA\lSETANUBE.\p¡Asúmelo, no voy a parar! Mejor\ninstala un tragaluz en vez de arreglar\lel ag  
   EN: Uuuuh, because it’s awesome?\nAnd I don’t have that kind of\ldistance with the CLOUD CAP MART.\pJust face it, I’m not going to stop.\nYou should just install th
-- `0x163FFFE` `#cd25ff6a` línea que acaba en «mi» (corte tras artículo/pronombre)  
+- `0x163FFF1` `#cd25ff6a` línea que acaba en «mi» (corte tras artículo/pronombre)  
   ES: ¿Qué es esto?\n¿Qué he hecho?\p¡Anda, qué guay! Me he construido mi\npropio cuartel general aquí gracias a\lun movimiento POKéMON.\p¡Tengo una idea! Te daré est  
   EN: What’s that?\nWhat am I doing?\pI’m thinking about making my own room\nhere using a POKéMON move.\pI know! I’ll give you this TM.\nWill you use it to make your 
-- `0x164010E` `#4352997d` línea que acaba en «un» (corte tras artículo/pronombre)  
+- `0x1640101` `#4352997d` línea que acaba en «un» (corte tras artículo/pronombre)  
   ES: ¡Hola! Tú has participado en un\nCONCURSO POKéMON, ¿verdad?\lSe ve por los POKéMON que tienes.\pSoy reportero. Trabajo en una historia\nsobre los CONCURSOS POKé  
   EN: Oh, hello! You were in a POKéMON\nCONTEST, weren’t you?\lIt’s easy to tell from your POKéMON.\pI’m a reporter. I’m working on a story\non POKéMON CONTESTS.\pIf 
-- `0x1641694` `#6f3abfe4` línea que acaba en «me» (corte tras artículo/pronombre)  
+- `0x1641687` `#6f3abfe4` línea que acaba en «me» (corte tras artículo/pronombre)  
   ES: … … … … … ¡Pip!\p\nHa llamado a NEW DONK COMPUTING\lSOLUTIONS. Deje su mensaje.\p\l{FONT 00}Venga, tío, tú puedes.\p\l{FONT 01}¿Eres un Kong? ¡Porque me\ntienes  
   EN: … … … … … Beep!\p\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\p\l{FONT 00}Ok bro you got this.\p\l{FONT 01}Are you a Kong? Because I
-- `0x16419C6` `#0927baeb` línea que acaba en «lo» (corte tras artículo/pronombre)  
+- `0x16419B9` `#0927baeb` línea que acaba en «lo» (corte tras artículo/pronombre)  
   ES: … … … … … ¡Pip!\p\n¿Hola? ¡Menos mal, alguien lo\nha cogido!\pSoy un príncipe de SOLTITLÁN y llamo\npara guardar mi oro en un sitio\lseguro. ¿Puedo confiar en t  
   EN: … … … … … Beep!\p\nHello? Oh thank goodness, someone picked up!\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\p\l
-- `0x16419C6` `#0927baeb` línea que acaba en «tu» (corte tras artículo/pronombre)  
+- `0x16419B9` `#0927baeb` línea que acaba en «tu» (corte tras artículo/pronombre)  
   ES: … … … … … ¡Pip!\p\n¿Hola? ¡Menos mal, alguien lo\nha cogido!\pSoy un príncipe de SOLTITLÁN y llamo\npara guardar mi oro en un sitio\lseguro. ¿Puedo confiar en t  
   EN: … … … … … Beep!\p\nHello? Oh thank goodness, someone picked up!\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\p\l
 ### grafico_ingles (5)
@@ -207,7 +207,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x8854DA` `#956dd8b5` el texto 0x8854D8 se movió al traducirlo, pero el ldr de 0x2164BC (literal 0x216538) sigue llegando a su dirección original + 2 y ahí queda el inglés: reapuntar ese literal a la traducción (con el mismo desplazamiento) o traducir en su sitio  
   ES:  is\nselected.
 ### nombre_en_ingles (8)
-- `0x161BFC9` `#48920336` «MYSTERY GIFT» se queda en inglés; la tabla del juego dice «REGALO MIST.» [nombre_en_ingles:MYSTERY GIFT]  
+- `0x161BFBC` `#48920336` «MYSTERY GIFT» se queda en inglés; la tabla del juego dice «REGALO MIST.» [nombre_en_ingles:MYSTERY GIFT]  
   ES: MYSTERY GIFT no se puede usar mientras\nel Adaptador inalámbrico esté conectado.  
   EN: MYSTERY GIFT can’t be used while\nthe Wireless Adapter is attached.
 - `0x153F4AC` `#d4bc4a52` «BATTLE SALON» se queda en inglés; la tabla del juego dice «SALÓN BATALLA» [nombre_en_ingles:BATTLE SALON]  
@@ -225,10 +225,10 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x15DCCEF` `#8c58173d` «Captain Toad» se queda en inglés; la tabla del juego dice «Capitán Toad» [nombre_en_ingles:Captain Toad]  
   ES: ¡¿Has conseguido sacar a Captain Toad\ndel Mundo 5?!?!?\pPor favor, informa de este error en\nel servidor de Discord de Too Many\lProductions, con los pasos que  
   EN: You managed to get Captain Toad out of\nWorld 5?!?!?\pPlease report this bug to the Too Many\nProductions discord server with steps\lon how you accomplished it.
-- `0x1641694` `#6f3abfe4` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
+- `0x1641687` `#6f3abfe4` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
   ES: … … … … … ¡Pip!\p\nHa llamado a NEW DONK COMPUTING\lSOLUTIONS. Deje su mensaje.\p\l{FONT 00}Venga, tío, tú puedes.\p\l{FONT 01}¿Eres un Kong? ¡Porque me\ntienes  
   EN: … … … … … Beep!\p\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\p\l{FONT 00}Ok bro you got this.\p\l{FONT 01}Are you a Kong? Because I
-- `0x1641890` `#8db7e760` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
+- `0x1641883` `#8db7e760` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
   ES: … … … … … ¡Pip!\p\n¿H-hola? ¿Son las oficinas de\nNEW DONK THERAPY?\p¿No?\n¿Eres MARIO?\p\lTío… ¿Por qué contestas llamadas\nde un edificio de oficinas?\pPues s  
   EN: … … … … … Beep!\p\nH-Hello? Is this the\nNEW DONK THERAPY offices?\pNo?\nThis is MARIO?!\p\lBro… Why are you answering calls for\nan office building?\pWell, if 
 ### pegados (2)
@@ -278,8 +278,8 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x3825DC` `#f716c74a` palabra B5 28 38 08 → 8F A0 5F 09 cambiada como si fuera puntero al texto movido «Second Object...»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses  
   ES: (palabra B5 28 38 08 → 8F A0 5F 09 cambiada como si fuera puntero al texto movido)  
   EN: Second Object...
-- `0x801A88` `#fe51450a` palabra DD 88 88 08 → 58 F7 61 09 cambiada como si fuera puntero al texto movido «ZOOM {KEY_01}CANCEL»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses  
-  ES: (palabra DD 88 88 08 → 58 F7 61 09 cambiada como si fuera puntero al texto movido)  
+- `0x801A88` `#1ff48580` palabra DD 88 88 08 → 4B F7 61 09 cambiada como si fuera puntero al texto movido «ZOOM {KEY_01}CANCEL»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses  
+  ES: (palabra DD 88 88 08 → 4B F7 61 09 cambiada como si fuera puntero al texto movido)  
   EN: ZOOM {KEY_01}CANCEL
 - `0x868C08` `#a71b8c43` palabra 61 69 19 08 → 00 00 50 09 cambiada como si fuera puntero al texto movido «♂\lüC\p»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses  
   ES: (palabra 61 69 19 08 → 00 00 50 09 cambiada como si fuera puntero al texto movido)  
@@ -421,10 +421,10 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x1602D31` `#ef086387` 247 px y el inglés más ancho de su tabla mide 231 (tabla 0x7EA918): medir en pantalla  
   ES: Tortuga que cabalga sobre una nube. Lanza\nhuevos de Pinchón para atacar; al eclosionar se\nconvierten en Pinchones. En gran número,\nabruman rápido a sus enemi  
   EN: A turtle riding a cloud. It throws\nSpiny Eggs to attack, which eventually\nhatch and turn into Spinies; in large\nnumbers, they quickly overwhelm foes.
-- `0x161F463` `#bedc9e15` 212 px y el inglés más ancho de su tabla mide 207 (tabla 0x7EFC94): medir en pantalla  
+- `0x161F456` `#bedc9e15` 212 px y el inglés más ancho de su tabla mide 207 (tabla 0x7EFC94): medir en pantalla  
   ES: Guarda CAPTURAS del equipo en las CAJAS.  
   EN: Store CAPTURES in your party in BOXES.
-- `0x161EE19` `#134689a2` 102 px y el inglés más ancho de su tabla mide 96 (tabla 0x81996C): medir en pantalla  
+- `0x161EE0C` `#134689a2` 102 px y el inglés más ancho de su tabla mide 96 (tabla 0x81996C): medir en pantalla  
   ES: FOSO: EXPLORADORES  
   EN: PIT: EXPLORERS
 - `0x161063A` `#adb741a7` 99 px y el inglés más ancho de su tabla mide 93 (tabla 0x81A930): medir en pantalla  
@@ -445,9 +445,11 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x80E204` `#10323160` doble espacio  
   ES: ì   Pokéseñuelo  
   EN: ì   Poké Toy
-### flecha (2)
+### flecha (3)
 - `0xD68B1` `#2c02fa84` palabra suelta en la última línea: «X{DYN_F3}»  
   ES: ♂t{DYN_8B}\lX{DYN_F3}
+- `0x1637F09` `#dbcc8812` palabra suelta en la última línea: «derrotarme!»  
+  ES: el gran experto en los POKéMON DRAGÓN.\pEn su estado natural, los POKéMON son\nseres salvajes que viven en libertad.\pA veces pueden ser un estorbo,\npero mucha
 - `0x1532000` `#f478b677` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: ¿Del MUSEO de CIUDAD PORTUAL?\pAsí que te llamas {PLAYER}.\pEntonces creía que eras de los\nimpresentables del EQUIPO MAGMA.\pMmmm…\nDebo reconocer que eres sin
 ### ingles (23)
@@ -504,7 +506,7 @@ Los niveles originales se conservan. Un riesgo visual o de acceso requiere su ev
 
 | categoría | casos |
 |---|---:|
-| acceso_dudoso | 41 |
+| acceso_dudoso | 42 |
 | editorial | 32 |
 | funcional | 85 |
 | visual | 21 |
