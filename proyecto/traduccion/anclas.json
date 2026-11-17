@@ -1,5 +1,5 @@
 {
- "_comentario": "Barrido 11-nov: _vetar = palabras que el inventario tomó por punteros a texto (dentro de LZ77/sonido) y literales que el código usa de base de tabla; vuelven al inglés. _ancla = texto de la entrada 0 de esas tablas traducido en su celda (máx. bytes con FF).",
+ "_comentario": "Barrido 11-nov: _vetar = palabras que el inventario tomó por punteros a texto (dentro de LZ77/sonido) y literales que el código usa de base de tabla; vuelven al inglés. _ancla = texto de la entrada 0 de esas tablas traducido en su celda (máx. bytes con FF). 17-nov (v0.3): +8 datos que el inventario tomó por punteros a texto: 0x432DE0 Garra Metal en gBattleMoves (efecto 1671 → cuelgue al usarla), 0x868C08 tabla de funciones del intérprete de IA, 0x3A88C4 guion de animación de Puño Hielo, y 5 gráficos (0x4C2EF4, 0x801A88, 0x8E3508, 0xCEB08C, 0xD91684).",
  "_vetar": [
   "0x18784",
   "0x22508",
@@ -68,7 +68,15 @@
   "0x13FC800",
   "0x9A5300",
   "0x9A9C64",
-  "0xA67FD8"
+  "0xA67FD8",
+  "0x432DE0",
+  "0x868C08",
+  "0x3A88C4",
+  "0x4C2EF4",
+  "0x801A88",
+  "0x8E3508",
+  "0xCEB08C",
+  "0xD91684"
  ],
  "_ancla": {
   "0x41739C": [
