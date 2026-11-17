@@ -1,9 +1,11 @@
 # Barrido automático
 
-- ROM supermariomon_es.gba (BPEE, EM): 20542 textos apuntados; emparejado con el inglés: sí (23905 sitios comunes)
+- ROM barrida: supermariomon_es.gba, CRC32 F0C6C71C
+- ROM supermariomon_es.gba (BPEE, EM): 20541 textos apuntados; emparejado con el inglés: sí (23903 sitios comunes)
 - Términos oficiales: lugar 178, concurso 5
-- Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 27, listados aparte y sin contar
+- Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 31, listados aparte y sin contar
 - Motor: em
+- Combate con nombres reales: especie «Kangaskhan» 60 px, habilidad «LOACA NUEVA DONK» 90 px, movimiento «Envidia Ardiente» 86 px
 - descripcion_mochila: no se encontró la tabla de objetos
 - Iconos de objetos: 791 entradas; cobertura completa; 0 cambios autorizados
 - Nombres oficiales: especie 0, movimiento 351, habilidad 77, objeto 247
@@ -12,35 +14,39 @@
 - Textos de la vanilla emparejados inglés → castellano: 3372
 - Gráficos LZ77 que cambian entre vanilla EN y ES: 66
 
-**0 ERROR · 153 AVISO · 132 aceptados en excepciones** (· 26 dudosos, no cuentan)
+**0 ERROR · 294 AVISO · 133 aceptados en excepciones** (· 30 dudosos, no cuentan)
 
 Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la huella va tras la dirección.
 
 | nivel | regla | casos | origen |
 |---|---|---|---|
 | AVISO | codigos | 1 | Comodines perdidos, color inicial no repuesto |
+| AVISO | combate_real | 50 |  |
 | AVISO | easychat | 1 | ~880 palabras del Easy Chat en inglés (Lazarus) |
 | AVISO | espacios | 5 | Dobles espacios y palabras repetidas en RR |
 | AVISO | flecha | 24 | Flecha cortada / cajas que no caben (todas las traducciones) |
-| AVISO | grafico_ingles | 6 | Buscador de la Pokédex, DexNav y «TUNING» de SoulGold (smol); Casino: «CREDIT», «A:FLAP», «PRESS A» y el fondo del Pachinko sin comprimir («CREDITS») |
+| AVISO | frase_variantes | 1 |  |
+| AVISO | genero_jugador | 74 | «¡Bienvenido!» ×15 en SoulGold, «¿Estás loco?» de Nyx (Odyssey), 13-nov |
+| AVISO | grafico_ingles | 9 | Buscador de la Pokédex, DexNav y «TUNING» de SoulGold (smol); Casino: «CREDIT», «A:FLAP», «PRESS A» y el fondo del Pachinko sin comprimir («CREDITS») |
 | AVISO | grafico_ingles_pantalla | 1 | Derby del Casino de SoulGold: rótulos que solo se forman con el tilemap (BET, PAYOUT, SPECIES…); fondos montados de los minijuegos |
 | AVISO | hijo_genero | 4 | «hija/hijo» al revés en boca de los padres del rival de otro sexo (SoulGold: comodín de género invertido) |
-| AVISO | ingles | 10 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
-| AVISO | ingles_literal | 4 | Lazarus 0.995: « was made!» de la Licuadora en inglés (literal de ldr 0xD7974, texto corto que no ve «ingles») |
+| AVISO | ingles | 11 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
+| AVISO | ingles_literal | 13 | Lazarus 0.995: « was made!» de la Licuadora en inglés (literal de ldr 0xD7974, texto corto que no ve «ingles») |
 | AVISO | interjeccion_ingles | 4 | «Guh», «Nah», «Ack» (Ghost Grey), «Huah», «Yeehaw» (Unbound), 11-nov |
 | AVISO | llegada_directa | 1 | Rojo Fuego 0x1324E2: « is selected.» en inglés (ldr a 0x4162FF + 2, texto ya movido por la traducción) |
 | AVISO | nombre_en_ingles | 8 | SoulGold v0.76: «Wellspring Mask» en inglés dentro de su descripción (la tabla dice Máscara Fuente); Unbound «Magnolia Cafe» |
 | AVISO | pegados | 2 | «rivalaudino», «hundidCharmander» |
 | AVISO | pieza_pisada | 4 | «MEDALL» con basura en la tarjeta de Ghost Grey: piezas 0xC0-0xCF que pisan las medallas |
 | AVISO | poke_sin_tilde | 2 | «Poke Ball» sin tilde en Ghost Grey |
-| AVISO | reapuntado_falso | 8 | Odyssey: título con teselas rotas, código de combate, sonido y movimientos pisados al reapuntar textos movidos (118 sitios) |
-| AVISO | rotulo_tabla | 57 |  |
+| AVISO | reapuntado_falso | 4 | Odyssey: título con teselas rotas, código de combate, sonido y movimientos pisados al reapuntar textos movidos (118 sitios) |
+| AVISO | rotulo_tabla | 56 |  |
 | AVISO | tabla_ancho | 8 | Rótulos de menú y ficha que no caben («Guardar partic…», Mandíb. Fuerte) |
 | AVISO | tabla_entrada | 1 | Primera entrada sin traducir (Destructor, Master Ball, Sala Unión en RR) |
+| AVISO | tabla_ingles_suelta | 8 | Hyper Emerald v0.41: «Twinleaf», «Cool move», «Cleared the Dark Tower» en inglés (entradas de tablas traducidas, sin FF delante) |
 | AVISO | unidades | 2 |  |
 | DUDOSO | espacios | 1 | Dobles espacios y palabras repetidas en RR |
-| DUDOSO | flecha | 2 | Flecha cortada / cajas que no caben (todas las traducciones) |
-| DUDOSO | ingles | 23 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
+| DUDOSO | flecha | 3 | Flecha cortada / cajas que no caben (todas las traducciones) |
+| DUDOSO | ingles | 26 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
 
 ## ERROR
 
@@ -51,11 +57,162 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x160D4F0` `#6a528133` comodines distintos al inglés: faltan [], sobran ['SUPER_ER']  
   ES: 1.{SUPER_ER} turno: cava.\n2.º turno: ataca.  
   EN: Digs underground\nthe 1st turn, then\nstrikes next turn.
+### combate_real (50)
+- `0x16153D8` `#5d0db854` línea de 224 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 186 px): «¡· está concentrándose!»  
+  ES: ¡{PH_10} está concentrándose!  
+  EN: {PH_10} is getting\npumped!
+- `0x16155A4` `#4d243dc4` línea de 289 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 189 px): «¡· ha acumulado RESERVA ·!»  
+  ES: ¡{PH_0F} ha acumulado RESERVA {PH_00}!  
+  EN: {PH_0F} stockpiled\n{PH_00}!
+- `0x161599D` `#7fd6af29` línea de 236 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 169 px): «¡· sufre daño por las PÚAS!»  
+  ES: ¡{PH_13} sufre daño por las PÚAS!  
+  EN: {PH_13} is hurt\nby spikes!
+- `0x1615AB6` `#2fa0e7c5` línea de 223 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 182 px): «¡· ha eliminado las PÚAS!»  
+  ES: ¡{PH_0F} ha eliminado las PÚAS!  
+  EN: {PH_0F} blew away\nspikes!
+- `0x1615B42` `#dfd9ef03` línea de 212 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 190 px): «¡· se ha convertido en»  
+  ES: ¡{PH_10} se ha convertido en\nel centro de atención!  
+  EN: {PH_10} became the\ncenter of attention!
+- `0x1615C22` `#c0b96d5d` línea de 214 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 173 px): «¡· ha caído en la MOFA!»  
+  ES: ¡{PH_10} ha caído en la MOFA!  
+  EN: {PH_10} fell for\nthe Taunt!
+- `0x1616306` `#1222422a` línea de 274 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 206 px): «¡· ha sufrido daño por ·»  
+  ES: ¡{PH_0F} ha sufrido daño por {PH_00}\nde {PH_10}!  
+  EN: {PH_0F} was hurt by\n{PH_10}’s {PH_00}!
+- `0x16176E7` `#026c5a61` línea de 223 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 174 px): «¡· ha aguantado el golpe»  
+  ES: ¡{PH_10} ha aguantado el golpe\nusando {PH_19}!  
+  EN: {PH_10} endured\nthe hit using {PH_19}!
+- `0x1617755` `#b6561318` línea de 209 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 182 px): «¡· ha sido gravemente»  
+  ES: ¡{PH_11} ha sido gravemente\nenvenenado por {PH_16}!  
+  EN: {PH_11} was badly\npoisoned by the {PH_16}!
+- `0x16177D2` `#9c899471` línea de 220 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 151 px): «¡· ha sido identificado!»  
+  ES: ¡{PH_10} ha sido identificado!  
+  EN: {PH_10} was\nidentified!
+- `0x1617B5B` `#ad015b65` línea de 237 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 169 px): «¡· ha quedado atrapado por»  
+  ES: ¡{PH_10} ha quedado atrapado por\nun remolino de magma!  
+  EN: {PH_10} became\ntrapped by swirling magma!
+- `0x1617BCD` `#0e35d935` línea de 239 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 187 px): «¡· ha compartido su guardia»  
+  ES: ¡{PH_0F} ha compartido su guardia\ncon el objetivo!  
+  EN: {PH_0F} shared its\nguard with the target!
+- `0x1617BFB` `#2fe160a0` línea de 229 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 187 px): «¡· ha compartido su poder»  
+  ES: ¡{PH_0F} ha compartido su poder\ncon el objetivo!  
+  EN: {PH_0F} shared its\npower with the target!
+- `0x1617C88` `#ad847784` línea de 231 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 187 px): «¡· ha sido lanzado al aire!»  
+  ES: ¡{PH_10} ha sido lanzado al aire!  
+  EN: {PH_10} was hurled\ninto the air!
+- `0x1617CF0` `#b70b882f` línea de 211 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 153 px): «¡· ha caído en picado!»  
+  ES: ¡{PH_10} ha caído en picado!  
+  EN: {PH_10} fell\nstraight down!
+- `0x1617D08` `#b41527f7` línea de 225 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 197 px): «¡· se ha transformado en»  
+  ES: ¡{PH_10} se ha transformado en\ntipo {PH_00}!  
+  EN: {PH_10} transformed\ninto the {PH_00} type!
+- `0x1617D2B` `#617ef9f3` línea de 213 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 178 px): «¡· ha adquirido Simple!»  
+  ES: ¡{PH_10} ha adquirido Simple!  
+  EN: {PH_10} acquired\nSimple!
+- `0x1617ED1` `#9699a2a4` línea de 264 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 202 px): «¡· de · se ha agotado!»  
+  ES: ¡{PH_00} de {PH_0F} se ha agotado!  
+  EN: {PH_0F}’s {PH_00}\nwore off!
+- `0x1618342` `#133a7365` línea de 215 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 190 px): «¡· por fin se ha puesto»  
+  ES: ¡{PH_0F} por fin se ha puesto\nlas pilas!  
+  EN: {PH_0F} finally got\nits act together!
+- `0x16185A0` `#773386e6` línea de 214 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 204 px): «¡· ha sido envenenado!»  
+  ES: ¡{PH_13} ha sido envenenado!  
+  EN: {PH_13} was poisoned!
+- `0x16185B8` `#0d581019` línea de 232 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 151 px): «¡· ha quedado atrapado en»  
+  ES: ¡{PH_13} ha quedado atrapado en\nuna RED VISCOSA!  
+  EN: {PH_13} was\ncaught in a Sticky Web!
+- `0x1618694` `#20fcba3b` línea de 288 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 202 px): «¡· de · no puede subir más!»  
+  ES: ¡{PH_00} de {PH_10} no puede subir más!  
+  EN: {PH_10}’s {PH_00}\nwon’t go higher!
+- `0x1618C4D` `#f9db754c` línea de 220 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 173 px): «¡· ha caído en el AMAGO!»  
+  ES: ¡{PH_10} ha caído en el AMAGO!  
+  EN: {PH_10} fell for\nthe feint!
+- `0x1618D81` `#bf2fe1ff` línea de 236 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 180 px): «¡· se cura gracias al CAMPO»  
+  ES: ¡{PH_0F} se cura gracias al CAMPO\nDE HIERBA!  
+  EN: {PH_0F} is healed\nby the grassy terrain!
+- `0x1618E8B` `#0c142bff` línea de 227 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 205 px): «¡· ha usado el movimiento»  
+  ES: ¡{PH_0F} ha usado el movimiento\nindicado por {PH_00}!  
+  EN: {PH_0F} used the move\ninstructed by {PH_00}!
+- `0x1617EEA` `#dcdd4c03` línea de 211 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 155 px): «¡· puede volver a usar»  
+  ES: ¡{PH_0F} puede volver a usar\nmovimientos de sonido!  
+  EN: {PH_0F} can\nuse sound-based moves again!
+- `0x1618FD2` `#92db0658` línea de 221 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 185 px): «¡· ha curado el problema»  
+  ES: ¡{PH_0F} ha curado el problema\nde {PH_10}!  
+  EN: {PH_0F} cured\n{PH_10}’s problem!
+- `0x16190AD` `#d942f41e` línea de 235 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 191 px): «¡· se ha enamorado gracias»  
+  ES: ¡{PH_13} se ha enamorado gracias\na {PH_16}!  
+  EN: {PH_13} fell in love\nfrom the {PH_16}!
+- `0x16190F5` `#cfefbc97` línea de 257 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 202 px): «¡· de · no ha bajado!»  
+  ES: ¡{PH_00} de {PH_10} no ha bajado!  
+  EN: {PH_10}’s {PH_00}\nwas not lowered!
+- `0x1619175` `#adcb2e1f` línea de 229 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· irradia un aura oscura!»  
+  ES: ¡{PH_13} irradia un aura oscura!  
+  EN: {PH_13} is radiating\na dark aura!
+- `0x1619191` `#d9536c6e` línea de 233 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· irradia un aura feérica!»  
+  ES: ¡{PH_13} irradia un aura feérica!  
+  EN: {PH_13} is radiating\na fairy aura!
+- `0x16191AE` `#d228f2a7` línea de 240 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 196 px): «¡· ha invertido las auras de»  
+  ES: ¡{PH_13} ha invertido las auras de\ntodas las demás CAPTURAS!  
+  EN: {PH_13} reversed all\nother Pokémon’s auras!
+- `0x16191E6` `#ab11cd60` línea de 217 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· se está adormilando!»  
+  ES: ¡{PH_13} se está adormilando!  
+  EN: {PH_13} is drowsing!
+- `0x161939B` `#66b888f7` línea de 236 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 184 px): «¡· se ha librado de la MOFA!»  
+  ES: ¡{PH_13} se ha librado de la MOFA!  
+  EN: {PH_13} shook off\nthe taunt!
+- `0x1619615` `#19a7b390` línea de 238 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 192 px): «¡· sale del combate gracias»  
+  ES: ¡{PH_13} sale del combate gracias\na {PH_16}!  
+  EN: {PH_13} is switched\nout with the {PH_16}!
+- `0x161965A` `#e6710483` línea de 213 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 143 px): «¡· ya no está sometido»  
+  ES: ¡{PH_0F} ya no está sometido\na TORMENTO!  
+  EN: {PH_0F} is\ntormented no more!
+- `0x1619ADD` `#141157af` línea de 224 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 166 px): «¡El tipo de · ha cambiado»  
+  ES: ¡El tipo de {PH_13} ha cambiado\na {PH_00}!  
+  EN: {PH_13}’s type\nchanged to {PH_00}!
+- `0x1619B53` `#ab1602a1` línea de 224 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 169 px): «¡· se ha vuelto más débil»  
+  ES: ¡{PH_10} se ha vuelto más débil\nal fuego!  
+  EN: {PH_10} became\nweaker to fire!
+- `0x1619B78` `#4b787835` línea de 230 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 179 px): «¡· está a punto de recibir»  
+  ES: ¡{PH_10} está a punto de recibir\nel ataque de su {PH_00}!  
+  EN: {PH_10} is about\nto be attacked by its {PH_00}!
+- `0x16152BB` `#98639cec` línea de 232 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· ha quedado atrapado en»  
+  ES: ¡{PH_10} ha quedado atrapado en\nun CEPO!  
+  EN: {PH_10} got trapped\nby a snap trap!
+- `0x1619C8F` `#37db8208` línea de 230 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 174 px): «¡· ha empezado a calentar»  
+  ES: ¡{PH_0F} ha empezado a calentar\nsu pico!  
+  EN: {PH_0F} started\nheating up its beak!
+- `0x16193DB` `#23e0a3d4` línea de 232 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 185 px): «¡· se rodea de su Z-Power!»  
+  ES: ¡{PH_0F} se rodea de su Z-Power!  
+  EN: {PH_0F} surrounds\nitself with its Z-Power!
+- `0x16193F7` `#80018e88` línea de 229 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 185 px): «¡· desata su movimiento Z»  
+  ES: ¡{PH_0F} desata su movimiento Z\ncon toda su fuerza!  
+  EN: {PH_0F} unleashes\nits full-force Z-Move!
+- `0x16194FD` `#4ad3d3cb` línea de 219 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 198 px): «¡· ha restaurado sus PS»  
+  ES: ¡{PH_13} ha restaurado sus PS\ngracias a su Z-Power!  
+  EN: {PH_13} restored its\nHP using its Z-Power!
+- `0x1619CF9` `#b0270a5b` línea de 231 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 190 px): «¡· ha conseguido expulsar»  
+  ES: ¡{PH_0F} ha conseguido expulsar\nel veneno!  
+  EN: {PH_0F} managed to\nexpel the poison!
+- `0x161A036` `#1b96a15f` línea de 234 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 198 px): «¡El efecto de RESERVA de ·»  
+  ES: ¡El efecto de RESERVA de {PH_0F}\nse ha agotado!  
+  EN: {PH_0F}’s stockpiled\neffect wore off!
+- `0x16174B0` `#fc580c84` línea de 244 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 208 px): «¡· de · ha curado»  
+  ES: ¡{PH_16} de {PH_13} ha curado\nsu congelación!  
+  EN: {PH_13}’s {PH_16}\nhealed its frostbite!
+- `0x161A264` `#a555023f` línea de 242 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 186 px): «¡· ha copiado los cambios de»  
+  ES: ¡{PH_13} ha copiado los cambios de\nestadísticas de su rival!  
+  EN: {PH_13} copied its\nopponent’s stat changes!
+- `0x161A32F` `#11212821` línea de 213 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 204 px): «· espera el movimiento»  
+  ES: {PH_0F} espera el movimiento\nde {PH_0E}…{PAUSE 10}  
+  EN: {PH_0F} is waiting for\n{PH_0E}’s move…{PAUSE 10}
+- `0x161A3ED` `#7d19a0b2` línea de 244 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 177 px): «¡· ha sufrido daño por el mar»  
+  ES: ¡{PH_0F} ha sufrido daño por el mar\nde fuego!  
+  EN: {PH_0F} was hurt\nby the sea of fire!
 ### easychat (1)
 - `0x82DF54` `#1bcfda09` palabra del Easy Chat exclusiva del hack igual que el inglés: traducir o confirmar que se dice igual en castellano  
   ES: TATTLEDEX
 ### espacios (5)
-- `0x16354B5` `#78f3054b` doble espacio  
+- `0x16354B4` `#78f3054b` doble espacio  
   ES: Ésta es la FICHA de ENTRENADOR\nde {DYN_00} {DYN_01}…\l{DYN_02}\pPOKéDEX: {DYN_03}\nTIEMPO J.:    {DYN_04}:{DYN_05}\p  
   EN: This is {DYN_00} {DYN_01}’s\nTRAINER CARD…\l{DYN_02}\pPOKéDEX: {DYN_03}\nTIME:    {DYN_04}:{DYN_05}\p
 - `0x34539E` `#627c54f2` palabra repetida: «Har har»  
@@ -70,10 +227,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: ¡Dato curioso número 4!\pAlgunos sprites shiny tienen referencias\no detalles secretos.\p¿Oh, esperas que te diga cuáles son?\nEso le quita la gracia.\p¿No me c  
   EN: Fun Fact Number 4!\pSome shiny sprites have references or\nsecret details!\pOh, do you expect me to say what they\nare? That takes away the fun of it\pDon’t bel
 ### flecha (24)
-- `0x1640003` `#cd25ff6a` línea que acaba en «mi» (corte tras artículo/pronombre)  
-  ES: ¿Qué es esto?\n¿Qué he hecho?\p¡Anda, qué guay! Me he construido mi\npropio cuartel general aquí gracias a\lun movimiento POKéMON.\p¡Tengo una idea! Te daré est  
-  EN: What’s that?\nWhat am I doing?\pI’m thinking about making my own room\nhere using a POKéMON move.\pI know! I’ll give you this TM.\nWill you use it to make your 
-- `0x1638BC5` `#6f7eb44a` línea que acaba en «los» (corte tras artículo/pronombre)  
+- `0x1638BC4` `#6f7eb44a` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: Éste es el archiconocido\nHALL de las CLASIFICACIONES.\pAquí es donde inmortalizamos a los\nENTRENADORES que dejan récords\linolvidables en el FRENTE de BATALLA  
   EN: This is the RANKING HALL.\pThis is where we recognize the immortal\nTRAINERS who left great records in\lBATTLE FRONTIER events.
 - `0x2B5C62` `#756d9ebb` línea de 230 px > 216 (caja): «SaveBlock1 size: ·b/·b.» (el inglés tampoco cabe con el comodín estimado: seguramente es un número o nombre corto; mirar en pantalla)  
@@ -86,68 +240,304 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   EN: BOX “{STR_VAR_3}” on\nE. GADD’S PC was full.\p{STR_VAR_2} was transferred to\nBOX “{STR_VAR_1}.”
 - `0x1FB762C` `#dd10111f` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¿Eh? ¿Me hablas a mí?\nSoy el PROGRAMADOR.\pMe pregunto cómo serán las\nTRAGAPERRAS por aquí…\pPor cierto, la traducción al castellano\nes obra de {STR_VAR_1}.
-- `0x1639A2A` `#4cd0b917` línea que acaba en «del» (corte tras artículo/pronombre)  
+- `0x1639A29` `#4cd0b917` línea que acaba en «del» (corte tras artículo/pronombre)  
   ES: ¿Qué pasa, qué pasa?\pHe visto a un tipo muy sospechoso\nmerodeando por el LABORATORIO del\lPROF. COZMO…  
   EN: Something’s happening,\nand I don’t like it!\pI’ve seen shady characters wandering\nin and out of PROF. COZMO’s home…
-- `0x163A7E1` `#11624ac0` línea que acaba en «la» (corte tras artículo/pronombre)  
+- `0x163A7E0` `#11624ac0` línea que acaba en «la» (corte tras artículo/pronombre)  
   ES: ¿Qué es lo que está de moda? ¡Pues\n“{STR_VAR_1}”, claro!\p¡No puedo imaginarme lo que sería la\nvida sin “{STR_VAR_1}”!  
   EN: What’s in vogue? Why, it has to be\n“{STR_VAR_1}”!\pI can’t imagine what life would be like\nwithout “{STR_VAR_1}”!
-- `0x163B99F` `#487526ee` palabra suelta en la última línea: «equilibrada.»  
+- `0x163B99E` `#487526ee` palabra suelta en la última línea: «equilibrada.»  
   ES: ¿Quieres un consejo?\pDebes entrenar POKéMON\nde distintos tipos de manera\lequilibrada.\pNo es buena idea tener un único\nPOKéMON fuerte.\pSi su tipo le pone e  
   EN: Want a tip for battling?\pI’d say it’s raising different kinds\nof POKéMON in a balanced manner.\pIt’s no good to make just one\nPOKéMON strong.\pIf it has a ty
-- `0x163BBA0` `#e405d3b6` palabra suelta en la última línea: «fuertes.»  
+- `0x163BB9F` `#e405d3b6` palabra suelta en la última línea: «fuertes.»  
   ES: ¡Chubidubidú!\pAlgunos me llaman el “MACHACARROCAS”,\npero me parece que no es respetuoso.\pMerezco más consideración. Algo así\ncomo el “MAESTRO GOLPE ROCA”.\p  
   EN: Woohoo!\pI hear people call me the ROCK SMASH\nGUY, but I find that sort of degrading.\pI think I deserve a bit more respect,\nlike maybe the ROCK SMASH DUDE.\p
-- `0x163BD3C` `#28f184f5` línea que acaba en «un» (corte tras artículo/pronombre)  
+- `0x163BD3B` `#28f184f5` línea que acaba en «un» (corte tras artículo/pronombre)  
   ES: ¿Sabes que puedes luchar contra un\namigo en el COLISEO?\pCuando consigues un récord, lo ponen\nen la pared para que lo vean todos.\pImagínate el papelón si pie  
   EN: Did you know that you can link battle\nat the COLOSSEUM here?\pThey put up your record on the wall\nfor everyone to see.\pIt’s embarrassing if you lose more\nof
-- `0x163D8B0` `#c5a99a64` línea que acaba en «del» (corte tras artículo/pronombre)  
+- `0x163D8AF` `#c5a99a64` línea que acaba en «del» (corte tras artículo/pronombre)  
   ES: ¡Je, je, je!\pCon este METEORITO, lo del \nMONTE CENIZO va a…  
   EN: Hehehe!\pWith this METEORITE, that thing in\nMT. CHIMNEY will…
-- `0x1642B32` `#ee4a5b2d` línea que acaba en «los» (corte tras artículo/pronombre)  
+- `0x1642B31` `#ee4a5b2d` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: ¡Eh!\n¡Tu cara me suena!\p¡Si estás por aquí, seguro que\npretendes volver a fastidiarnos!\pMequetrefe, ¿de veras piensas\nque puedes vencer al EQUIPO AQUA?\p¡P
-- `0x163E231` `#4ad19ba2` línea que acaba en «las» (corte tras artículo/pronombre)  
+- `0x163E230` `#4ad19ba2` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¡Aquí ponemos a prueba la valentía\nde los ENTRENADORES!\p¡Te doy la bienvenida\na la PIRÁMIDE BATALLA!\pYo soy el guía de las\nEXPEDICIONES de COMBATES.  
   EN: Where the courage of TRAINERS\nis put to the test!\pWelcome to the BATTLE PYRAMID!\pI am your guide to\nthe Battle Quest.
-- `0x163E5FC` `#4c4e24f2` línea que acaba en «las» (corte tras artículo/pronombre)  
+- `0x163E5FB` `#4c4e24f2` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¡Eh, qué tal! Si quieres saber algo sobre\nel FRENTE de BATALLA, yo soy tu hombre.\pSe puede decir que soy\nel FOROFO del FRENTE.\pSólo para asegurarme,\ntú ent  
   EN: Howdy! When it comes to news about\nthe BATTLE FRONTIER, I’m no. 1.\pYou can think of me as\nthe FRONTIER MANIAC.\pJust checking, but you are a TRAINER,\nisn’t 
-- `0x163E732` `#53940c3f` línea que acaba en «los» (corte tras artículo/pronombre)  
+- `0x163E731` `#53940c3f` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: ¡Je, je, je!\n¡Yo puedo decirte lo que piensan los\lPOKéMON sobre esto de los combates!\pPorfa, ¿me dejas ver tus POKéMON?  
   EN: Ehehe!\nI can tell what POKéMON are thinking!\pPlease!\nCan I see your POKéMON?
-- `0x163EAD2` `#dbbd5cf1` línea que acaba en «un» (corte tras artículo/pronombre)  
+- `0x163EAD1` `#dbbd5cf1` línea que acaba en «un» (corte tras artículo/pronombre)  
   ES: ¡Antes ha estado aquí alguien con un \nPOKéMON que no había visto nunca!\pPor lo menos nadie me habló de él\nen la ESCUELA de ENTRENADORES.\pYa me gustaría sabe  
   EN: There was someone here using a \nPOKéMON I’ve never seen before.\pI never learned about it at\nTRAINER’S SCHOOL at least.\pI wonder where you can catch POKéMON\
-- `0x163EDD8` `#e6c04716` línea que acaba en «las» (corte tras artículo/pronombre)  
+- `0x163EDD7` `#e6c04716` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¡Soy el BUSCATESOROS MARINOS!\pSoy ese increíble tipo que bucea en las\nprofundidades oceánicas en busca de\lfabulosos tesoros sumergidos.  
   EN: I’m the DIVING TREASURE HUNTER!\pI’m the awesome dude who makes\ndeep-sea dives to gather treasures\lresting at the bottom.
-- `0x163EE83` `#7e59ad7d` línea que acaba en «os» (corte tras artículo/pronombre)  
+- `0x163EE82` `#7e59ad7d` línea que acaba en «os» (corte tras artículo/pronombre)  
   ES: Hay una copia de SUPER MARIO BROS. 3\nen la NES.\pAl lado hay otra copia de\nSUPER MARIO BROS. 3 con una nota.\p“¡Enhorabuena, CAMPEÓN C.A.P. LUIGI!\n¡Espero qu  
   EN: There’s a copy of SUPER MARIO BROS. 3\nin the NES.\pThere’s another copy of SUPER MARIO\nBROS. 3 next to it with a note attached.\p’Congratulations C.A.P. CHAMP
 - `0x158496E` `#fd413678` palabra suelta en la última línea: «SETANUBE.»  
   ES: ¡Uuuuh, porque mola! Y es que no\ntengo tanta distancia con la TIENDA\lSETANUBE.\p¡Asúmelo, no voy a parar! Mejor\ninstala un tragaluz en vez de arreglar\lel ag  
   EN: Uuuuh, because it’s awesome?\nAnd I don’t have that kind of\ldistance with the CLOUD CAP MART.\pJust face it, I’m not going to stop.\nYou should just install th
-- `0x1640113` `#4352997d` línea que acaba en «un» (corte tras artículo/pronombre)  
+- `0x1640002` `#cd25ff6a` línea que acaba en «mi» (corte tras artículo/pronombre)  
+  ES: ¿Qué es esto?\n¿Qué he hecho?\p¡Anda, qué guay! Me he construido mi\npropio cuartel general aquí gracias a\lun movimiento POKéMON.\p¡Tengo una idea! Te daré est  
+  EN: What’s that?\nWhat am I doing?\pI’m thinking about making my own room\nhere using a POKéMON move.\pI know! I’ll give you this TM.\nWill you use it to make your 
+- `0x1640112` `#4352997d` línea que acaba en «un» (corte tras artículo/pronombre)  
   ES: ¡Hola! Tú has participado en un\nCONCURSO POKéMON, ¿verdad?\lSe ve por los POKéMON que tienes.\pSoy reportero. Trabajo en una historia\nsobre los CONCURSOS POKé  
   EN: Oh, hello! You were in a POKéMON\nCONTEST, weren’t you?\lIt’s easy to tell from your POKéMON.\pI’m a reporter. I’m working on a story\non POKéMON CONTESTS.\pIf 
-- `0x1641699` `#6f3abfe4` línea que acaba en «me» (corte tras artículo/pronombre)  
+- `0x1641698` `#6f3abfe4` línea que acaba en «me» (corte tras artículo/pronombre)  
   ES: … … … … … ¡Pip!\p\nHa llamado a NEW DONK COMPUTING\lSOLUTIONS. Deje su mensaje.\p\l{FONT 00}Venga, tío, tú puedes.\p\l{FONT 01}¿Eres un Kong? ¡Porque me\ntienes  
   EN: … … … … … Beep!\p\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\p\l{FONT 00}Ok bro you got this.\p\l{FONT 01}Are you a Kong? Because I
-- `0x16419CB` `#0927baeb` línea que acaba en «lo» (corte tras artículo/pronombre)  
+- `0x16419CA` `#0927baeb` línea que acaba en «lo» (corte tras artículo/pronombre)  
   ES: … … … … … ¡Pip!\p\n¿Hola? ¡Menos mal, alguien lo\nha cogido!\pSoy un príncipe de SOLTITLÁN y llamo\npara guardar mi oro en un sitio\lseguro. ¿Puedo confiar en t  
   EN: … … … … … Beep!\p\nHello? Oh thank goodness, someone picked up!\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\p\l
-- `0x16419CB` `#0927baeb` línea que acaba en «tu» (corte tras artículo/pronombre)  
+- `0x16419CA` `#0927baeb` línea que acaba en «tu» (corte tras artículo/pronombre)  
   ES: … … … … … ¡Pip!\p\n¿Hola? ¡Menos mal, alguien lo\nha cogido!\pSoy un príncipe de SOLTITLÁN y llamo\npara guardar mi oro en un sitio\lseguro. ¿Puedo confiar en t  
   EN: … … … … … Beep!\p\nHello? Oh thank goodness, someone picked up!\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\p\l
-### grafico_ingles (6)
+### frase_variantes (1)
+- `0x1616F71` `#f19b1256` «{PH_20} sent out\n{RIVAL}!» tiene 3 traducciones: «¡{PH_20} envió\na {RIVAL}!» ×3 (0x1616F71, 0x1616FC6, 0x1616FB6); «¡{RIVAL} es la CAPTURA enviada \npor {PH_1C} {PH_1D}!» ×2 (0x1616F13, 0x161B92C); «¡{PH_1C} {PH_1D} ha sacado\na {PH_00}!» ×1 (0x1616F5A)  
+  ES: ¡{PH_20} envió\na {RIVAL}!  
+  EN: {PH_20} sent out\n{RIVAL}!
+### genero_jugador (74)
+- `0x15D2BB7` `#884e4559` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido al CENTRO DE ALQUILER de\nCIUDAD DIAMANTE!\pSoy tu guía del torneo de INTERCAMBIO\nDE COMBATE.  
+  EN: Welcome to the DIAMOND CITY\nRENTAL FACILITY!\pI am your guide to the Battle Swap\nTournament.
+- `0x1564FC2` `#3417eb5f` masculino fijo dirigido al jugador «estás ocupado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Antes de irte, debo avisarte de que\nla TUBERÍA no funciona bien.\pEn lugar de llevarte al REINO URBANO,\nahora te lleva al REINO DE LAS ARENAS.\lYa he mandado   
+  EN: Before you go, I should let you know\nthat the WARP PIPE isn’t working\lproperly.\pInstead of going to the METRO KINGDOM,\nit’s currently going to the SAND\lKIN
+- `0x1566C37` `#b56a33ff` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido. ¿Quieres algunos objetos de\nCOMBATE SALVAJE?  
+  EN: Welcome. Would you like some WILD\nBATTLE items?
+- `0x156E219` `#73479ec6` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido al duro desierto!  
+  EN: Welcome to the harsh desert!
+- `0x156E64A` `#67aae18d` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a nuestra tienda general!\n¿Quieres comprar algo?  
+  EN: Welcome to our general store! Would you\nlike to buy something?
+- `0x1638F1E` `#2affa6d0` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido al HOTEL GRAN ESTRELLA.\nLo siento, pero ahora mismo\lestamos completos.  
+  EN: Welcome to the GRAND STAR HOTEL. I’m\nsorry, but we’re currently fully booked.
+- `0x157135C` `#aac9a0c0` masculino fijo dirigido al jugador «estás seguro» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Sé cómo va esto, pero ¿estás seguro de\nque quieres luchar?\pPuedo darte la contraseña y\nseguir adelante.\p¿Y bien? ¿Quieres pelear?  
+  EN: I know how this goes, but are you sure\nyou want to fight?\pI can give you the passcode and we can\nmove on.\pWell? Wanna fight?
+- `0x1578E34` `#b70e0749` masculino fijo dirigido al jugador «Eres alumno» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¿Eres alumno aquí? Toma,\ncoge unos caramelos y asegúrate de\lestudiar mucho.  
+  EN: Are you a student here? Here, have some\ncandy and make sure to study hard!
+- `0x1581102` `#b788dd4a` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido al FOSO de NUEVA DONK!\p¿Estás dispuesto a afrontar\nlas profundidades del FOSO y a cosechar\llas recompensas que hay dentro?  
+  EN: Welcome to the NEW DONK CITY PIT!\pAre you willing to brave the depths of\nthe PIT, and reap the rewards within?
+- `0x15815FE` `#b1d2acb3` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido al FOSO de NUEVA DONK!\nPor desgracia, todavía no estamos\llistos para abrir.\pComo consuelo, puedo llevarte\ndirectamente al nivel más profundo.\p¿  
+  EN: Welcome to the NEW DONK PIT!\nUnfortunately, we’re not quite ready to\lopen yet.\pAs consolation, I can take you straight\nto the deepest level.\pWell? Ready to
+- `0x1583372` `#f3040c5f` masculino fijo dirigido al jugador «bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Hola, bienvenido al CENTRO DE CAPTURAS.\pRestauramos a tus CAPTURAS cansadas\nhasta dejarlas en plena forma.\p¿Quieres…?  
+  EN: Hello, and welcome to\nthe CAPTURE CENTER.\pWe restore your tired POKéMON\nto full health.\pWould you like to…
+- `0x15DB0BF` `#9112ae13` masculino fijo dirigido al jugador «estabas concentrado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡RECLUTA GOOMBILÓN! ¡No estabas concentrado!  
+  EN: GOOMP! You weren’t locked in!
+- `0x15DE856` `#69bc885c` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido, MARIO! ¿Qué te pongo?  
+  EN: Welcome, MARIO! What can I get for you?
+- `0x15E7D49` `#3784cf44` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido al PLANETARIUM DEL COMETA!  
+  EN: Welcome to the COMET OBSERVATORY!
+- `0x16394F4` `#58a77c3f` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a la segunda planta!\n¡Esperamos que tu estancia sea horrible!  
+  EN: Welcome to the second floor! We hope\nyour stay is awful!
+- `0x15F89C2` `#7e0f7aeb` masculino fijo dirigido al jugador «Estás listo» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Este panel de impulso lleva al ALTO MANDO.\n¿Estás listo?  
+  EN: This boost panel leads to the ELITE\nFOUR. Are you ready?
+- `0x15F9E95` `#7068f97f` masculino fijo dirigido al jugador «Estás preparado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¿Estás preparado?  
+  EN: Are you prepared?
+- `0x15FB88A` `#effcf4fc` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a la ARENA DOJO! ¿Es\ntu primera vez, eh? ¡MARIO! Quiero decir,\l¡el GRAN GONZÁLEZ! ¡Has vuelto!\l¡Simplemente DEBES volver a competir en\lla ARENA   
+  EN: Welcome to the GLITZ PIT! First time,\neh-? MARIO! I mean, the GREAT\lGONZALES! You’ve returned! You simply\lMUST compete in the GLITZ PIT again, I\linsist!\pHe
+- `0x161AEAE` `#505b2902` masculino fijo dirigido al jugador «Estás listo» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¿Estás listo para\nun combate SUPERESTRELLA?\p  
+  EN: Are you ready for a\nSUPER STAR battle?\p
+- `0x15AA25A` `#51e4292e` masculino fijo dirigido al jugador «estás ocupado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Entrenar POKéMON no es fácil cuando\nestás ocupado pescándolos…\p¿Habré pecado de hacer las cosas\na medias?  
+  EN: I couldn’t win by training POKéMON\nwhile I fished…\pWas I doing things in half measures?
+- `0x1523F75` `#ebb04c2d` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Sí, sí, cómo mola!\p¡Bienvenido, {STR_VAR_1}!\n¡Y tú cuida de {STR_VAR_2}!  
+  EN: Oh, yeah, right on!\p{STR_VAR_1}, welcome!\n{STR_VAR_2}, you take care!
+- `0x15836CA` `#5b64e7e7` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido a los GRANDES ALMACENES.\p¿A qué planta quieres ir?  
+  EN: Welcome to the DEPARTMENT STORE.\pWhich floor would you like?
+- `0x1582DB8` `#84a4b01a` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡MARIO! ¡Bienvenido a un área de\ndescanso del FOSO! Este lugar marca\luna especie de punto de control\len el FOSO, y empezarás desde aquí\lla próxima vez que d  
+  EN: MARIO! Welcome to a PIT rest stop! This\nmarks a checkpoint of sorts in the PIT,\land you’ll start from here next time you\lchoose to proceed.\pFor now, your CA
+- `0x1560FF5` `#ba4353e0` masculino fijo dirigido al jugador «estás un poco aturdido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¿Todavía estás un poco aturdido?  
+  EN: Still a little groggy?
+- `0x1561134` `#4fdb8f64` masculino fijo dirigido al jugador «Pareces atontado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Pareces atontado. ¡Coge el CHAMPIÑÓN\npara que podamos empezar el día!  
+  EN: You look groggy. Grab the MUSHROOM so\nwe can start the day!
+- `0x1564A2B` `#1dc07e83` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a la ZONA DE TELETRANSPORTE!\nConsulta los carteles junto a\llas tuberías para saber a dónde llevan.  
+  EN: Welcome to the WARP ZONE! Please see\nthe signs next to the pipes for\linformation on where they lead.
+- `0x15652E3` `#b05315ef` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a la Escuela de Combate!\p¿Quieres afrontar el desafío actual\nde TOADETTE?  
+  EN: Welcome to the Battle School!\pWould you like to take on TOADETTE’s\ncurrent challenge?
+- `0x15695AA` `#f9ef09d8` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido, MARIO!\pEspero que el viaje desde tu casa no haya\nsido demasiado largo.  
+  EN: Welcome MARIO!\pI hope the trip from your house wasn’t\ntoo long.
+- `0x156BDDB` `#0db4a199` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a la ZONA DE TELETRANSPORTE!  
+  EN: Welcome to the WARP ZONE!
+- `0x156BF47` `#a14fb736` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a la ZONA DE\nTELETRANSPORTE del CASTILLO de PEACH!\l¿Te puedo ofrecer algo de beber?\lTambién tenemos GORRAS.  
+  EN: Welcome to the PEACH’S CASTLE WARP\nZONE! Can I offer you some\lrefreshments? We also offer CAPs.
+- `0x156D6CC` `#77169bcb` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a SOLTITLÁN!\nPerdona por el problema con la tubería,\launque todavía puedes llegar a REINO\lURBANO a través del cuadro de la TORRE.  
+  EN: Welcome to TOSTARENA! Sorry about the\nPIPE issue, although you can still get\lto METRO KINGDOM through the painting\lin the TOWER!
+- `0x156F435` `#672d990d` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido al Castillo de Daisy…\n¿o Pueblo?\pDa igual, ¡aquí es un paraíso!  
+  EN: Welcome to Daisy’s Castle…Town?\pIt doesn’t matter, it’s paradise here!
+- `0x156F85F` `#9abb835b` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a SASARALAND! Espero que\nte guste lo que he hecho con el lugar;\lhacía falta animarlo con algo de hierba.\pDe todas formas, ¡espero que estés listo  
+  EN: Welcome to SARASALAND! Hope you like\nwhat I’ve done to the place, really\lneeded to liven it up with some grass!\pAnyway, I hope you’re ready for a\nchallenge!
+- `0x1571183` `#14dbb310` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido, viajero. Si necesitas\ndescansar antes del camino que\lte espera, te sugiero que lo hagas en\lesta cama. No te preocupes, velaré por\lti mientras de  
+  EN: Welcome, wanderer. If you need to rest\nfor the journey ahead, I suggest you do\lso in this bed. Don’t worry, I’ll watch\lover you during your respite.
+- `0x157163D` `#e352d437` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a CIUDAD DIAMANTE!  
+  EN: Welcome to DIAMOND CITY!
+- `0x1572D61` `#042593fd` masculino fijo dirigido al jugador «Te sientes perdido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: (¡Eh, hola! ¿Te sientes perdido en\nla gran ciudad?)\p(No te preocupes, ¡te ofrecemos paseos\ngratis a lomos! ¿Te animas a subirte?)  
+  EN: (Hey there! Feeling lost in the big\ncity?)\p(Well don’t worry, we’re offering free\nrides on our backs! Wanna hop on?)
+- `0x163F4F4` `#2699f557` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido al CENTRO COMERCIAL de\nCIUDAD DIAMANTE.  
+  EN: Welcome to the DIAMOND CITY\nDepartment Store.
+- `0x157CAE3` `#89f82ba0` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido al CASINO.  
+  EN: Welcome to the CASINO.
+- `0x157CB4C` `#7a9c3dda` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido. Aquí puedes cambiar\ntus monedas por premios.  
+  EN: Welcome. You can exchange your coins\nfor prizes here.
+- `0x157CBEB` `#aa7eeb66` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido al Casino de\nla CALLE PRINCIPAL!  
+  EN: Welcome to MAIN STREET Casino!
+- `0x1580746` `#20515bb3` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido! ¿A qué ventajas del CREADOR\nDE CONTENIDO quieres acceder?  
+  EN: Welcome! What CONTENT CREATOR perks\nwould you like to access?
+- `0x15815B4` `#30d05363` masculino fijo dirigido al jugador «Estás seguro» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¿Estás seguro de que quieres quedarte\ncon esta CAPTURA?  
+  EN: Are you sure you want to keep this\nCAPTURE?
+- `0x1581536` `#a96a568a` masculino fijo dirigido al jugador «Estás seguro» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¿Estás seguro de que no quieres\nquedarte con ninguna de tus CAPTURAS?  
+  EN: Are you sure you wish to not keep any\nof your CAPTURES?
+- `0x15816DF` `#df8439e1` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido…\p¿Quieres saber qué te espera en\nlos siguientes niveles del FOSO?  
+  EN: Welcome…\pWould you like to know what awaits you\nin the next levels of the PIT?
+- `0x158271F` `#1f9b7855` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido de nuevo, MARIO!\nDesde que te convertiste en campeón,\lPENNY se ha dedicado a poner a\lpunto las instalaciones de alquiler.\l¡Ahora somos la FÁBRIC  
+  EN: Welcome back, MARIO! Since you became\nchampion, PENNY has been really busy\lgetting the rental facility into shape.\lWe’re now the BATTLE FACTORY! You\lsimply 
+- `0x1582947` `#463f85e2` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Muy bien! ¡Bienvenido a la FÁBRICA\nDE COMBATE!  
+  EN: Very well! Welcome to the BATTLE\nFACTORY!
+- `0x158298B` `#af602a9f` masculino fijo dirigido al jugador «quedarás descalificado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: El Torneo de Intercambio de Combate es\nuna competición que solo usa CAPTURAS\lde alquiler. Primero, se te prestarán\lCAPTURAS específicamente para este\levento  
+  EN: The Battle Swap Tournament is a\ncompetition using only rental CAPTURES.\lFirst, you will be loaned CAPTURES\lspecifically for this event. Using the\lsupplied r
+- `0x158324B` `#91e6b058` masculino fijo dirigido al jugador «bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Hola, bienvenido al CENTRO DE CAPTURAS.\pRestauramos a tus CAPTURAS cansadas\nhasta dejarlas en plena forma.\p¿Quieres que tus CAPTURAS descansen?  
+  EN: Hello, and welcome to\nthe CAPTURE CENTER.\pWe restore your tired CAPTURES\nto full health.\pWould you like to rest your CAPTURES?
+- `0x16400CD` `#238429ed` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido al CLUB DE CABLE\nDE CAPTURAS.\p¿Qué servicio quieres usar?  
+  EN: Welcome to the CAPTURE CABLE\nCLUB.\pWhich of our services do you wish\nto use?
+- `0x15D6C32` `#a85c3bd8` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Oye, eres MARIO! Bienvenido a\nla bulliciosa plaza de SETANUBE.\lBueno, aquí no pasa gran cosa,\laparte de un montón de debates.  
+  EN: Hey, you’re MARIO! Welcome to CLOUD\nCAP’s bustling square. Well, there’s not\lmuch actually going on here besides a\lwhole lotta debate.
+- `0x15D978E` `#450d1a41` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡MARIO! ¡Ya era hora de que aparecieras!\p¡Bienvenido a bordo del Cloudcutter,\nmi dirigible y el Striker Stadium!\p¡Vamos a pasarlo en grande luchando por\ntu   
+  EN: MARIO! It’s about time you showed up!\pWelcome aboard the Cloudcutter, my\nairship and Striker Stadium!\pWe’re going to have lots of fun fighting\nfor your POWE
+- `0x1640708` `#8430eb7d` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido! ¿Quieres curar a tu equipo?  
+  EN: Welcome! Would you like to heal your\nparty?
+- `0x15E289E` `#f35e8dbb` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido! ¿Es tu primera vez en\nNUEVA DONK?\pVe al AYUNTAMIENTO, que siempre pasa\nalgo divertido por allí.  
+  EN: Welcome! Is this your first time in NEW\nDONK CITY?\pHead to the CITY HALL, there’s usually\nsomething fun happening there!
+- `0x16409E3` `#0ce356e3` masculino fijo dirigido al jugador «Estás listo» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¿Estás listo para desafiarme?  
+  EN: Are you ready to challenge me?
+- `0x15E95CC` `#8fd0a3c8` masculino fijo dirigido al jugador «Estás bien preparado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Debo advertirte, eso sí, que esta prueba\nes distinta a las que has afrontado.\pAdemás, podrás intentar capturar a esta.\n¿Estás bien preparado?  
+  EN: I should warn you though, this trial is\nunlike the other ones you’ve faced!\pAlso, you’ll be allowed to try and catch\nthis one! Are you properly prepared?
+- `0x15EC85E` `#a67ef44e` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a la tienda de combate!  
+  EN: Welcome to the battle shop!
+- `0x15EC882` `#13fc1e75` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a la tienda de MT!  
+  EN: Welcome to the TM shop!
+- `0x15EC8A1` `#96f5ad86` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Yoshi! (¡Bienvenido a la tienda\nde tentempiés!)  
+  EN: Yoshi! (Welcome to the tasty snack\nshop!)
+- `0x15ECC63` `#c28b6242` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido, MARIO. Estás en COLINA\nDEL CHAMPIÑÓN, donde se reúnen\llos fuertes.  
+  EN: Welcome, MARIO. You stand on MUSHROOM\nHILL, where the strong gather.
+- `0x1640AC8` `#f98ab6db` masculino fijo dirigido al jugador «bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Tú, que vas en busca de la fuerza…\nbienvenido.\pSi me ofreces una CHAPA, puedo\naumentar el potencial de tu CAPTURA.\l¿Qué me dices?  
+  EN: You who is in pursuit of strength…\nwelcome.\pIf you offer me a BOTTLE CAP, I can\nraise the potential of your CAPTURE.\lWhat say you?
+- `0x15F1968` `#54bf512d` masculino fijo dirigido al jugador «estás pasado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Sigues tan fuerte como siempre, veo!\nBueno, a estas alturas estás pasado de\lnivel, de todos modos.\pVuelve si alguna vez quieres desafiarme\nde nuevo.  
+  EN: Still as strong as ever, I see! Well, by\nthis point you’re like overleveled\lanyways.\pCome back if you ever want to challenge\nme again!
+- `0x15F5105` `#ffe15d09` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a la ZONA DE TELETRANSPORTE!\nPor desgracia, ahora mismo estamos\len mantenimiento.\pSi quieres ir al CASTILLO de PEACH,\nsal del pueblo por la sali  
+  EN: Welcome to the WARP ZONE!\nUnfortunately, we’re currently\lundergoing maintenance.\pIf you’d like to go to PEACH’S CASTLE,\nplease exit the town using the east\
+- `0x1640BBE` `#72f89022` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a la ZONA DE TELETRANSPORTE!\nPasa a la sala de detrás de mí para\lencontrar las TUBERÍAS.  
+  EN: Welcome to the WARP ZONE! Please head\ninto the room behind me to find the\lWARP PIPES.
+- `0x15F5298` `#a9e4cbb2` masculino fijo dirigido al jugador «estás ocupado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Antes de que te vayas, debo avisarte de\nque la TUBERÍA no funciona bien.\pEn lugar de ir al REINO URBANO,\nahora mismo va al REINO DE LAS ARENAS.\lTengo a otro  
+  EN: Before you go, I should let you know\nthat the WARP PIPE isn’t working\lproperly.\pInstead of going to the METRO KINGDOM,\nit’s currently going to the SAND\lKIN
+- `0x15F5C55` `#cbc7b00c` masculino fijo dirigido al jugador «eres tonto» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Pero mira que eres tonto! ¡Nos largamos!\n¡Ni se te ocurra contarle nada de esto\lal jefe!  
+  EN: You dolt! We bail! Never tell da boss any\nof this!
+- `0x1640F4A` `#3acb7589` masculino fijo dirigido al jugador «Estás listo» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Este panel acelerador lleva hasta\nel CAMPEÓN. ¿Estás listo?  
+  EN: This boost panel leads to the CHAMPION.\nAre you ready?
+- `0x15FB419` `#bfee2acd` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a la ARENA DOJO! ¡Oh,\nno me lo creo! ¡Eres el GRAN GONZÁLEZ!\l¿Por fin vuelves a la lucha?  
+  EN: Welcome to the GLITZ PIT!\nOh, no way! You’re the GREAT GONZALES!\lAre you finally making your comeback?
+- `0x15FB7D1` `#96f5ad86` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Yoshi! (¡Bienvenido a la tienda\nde tentempiés!)  
+  EN: Yoshi! (Welcome to the tasty snack\nshop!)
+- `0x15FBA1F` `#c06f5510` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Bienvenido de nuevo a la ARENA DOJO,\nMARIO… quiero decir, el GRAN GONZÁLEZ.  
+  EN: Welcome back to the GLITZ PIT, MARIO-I\nmean the GREAT GONZALES.
+- `0x1640F86` `#1a7fc18d` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Hola, MARIO! ¡Bienvenido al CLUB\nDE CONEXIÓN! Todo lo de aquí arriba\ldebería funcionar bastante bien,\lpero ten en cuenta lo siguiente:\pNo nos hacemos respo  
+  EN: Hey MARIO! Welcome to the LINKING\nCLUB! Everything up here should work\lwell enough, but please be aware of the\lfollowing!:\pWe are not responsible for any bu
+- `0x15A40BB` `#6f6c024f` masculino fijo dirigido al jugador «vas muy rápido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¿No vas muy rápido?\nPara un rato y lucha conmigo.  
+  EN: Aren’t you going a little too fast?\nTake it easy and let’s battle.
+- `0x15AAC9E` `#1cf65cb2` masculino fijo dirigido al jugador «vas preparado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: Las cosas malas pasan cuando no vas\npreparado para cualquier eventualidad.  
+  EN: Accidents happen when you’re not\nprepared!
+- `0x1567883` `#9b8719ef` masculino fijo dirigido al jugador «estás preparado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¿Crees que estás preparado?\n¡Ya veremos!  
+  EN: Think you’re prepared? We’ll see!
+- `0x156EBA0` `#850bc7ae` masculino fijo dirigido al jugador «Estás preparado» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¿Estás preparado para aguantar\nla TORMENTA DE ARENA?  
+  EN: Are you prepared to weather the\nSANDSTORM?
+### grafico_ingles (9)
 - `0x49F3C0` `#12b2b710` gráfico LZ77 0x49F3C0 igual al inglés; el OCR lee: MAIN (mirar a ojo)  
   ES: MAIN
 - `0x4A3628` `#8497561d` gráfico LZ77 0x4A3628 igual al inglés; el OCR lee: HAAT (mirar a ojo)  
   ES: HAAT
 - `0x7F1290` `#c6ed0211` gráfico LZ77 0x7F1290 igual al inglés; el OCR lee: DONK CITY, QONK CITY (mirar a ojo)  
   ES: DONK CITY, QONK CITY
+- `0x81B5C8` `#657704ce` gráfico LZ77 0x81B5C8 igual al inglés; el OCR lee: P.COINS (mirar a ojo)  
+  ES: P.COINS
+- `0xE94590` `#c2b6b521` gráfico LZ77 0xE94590 igual al inglés; el OCR lee: POWER (mirar a ojo)  
+  ES: POWER
 - `0x102EB74` `#0c3aae57` gráfico LZ77 0x102EB74 igual al inglés; el OCR lee: Seth (mirar a ojo)  
   ES: Seth
+- `0x1333F3C` `#91d2d608` gráfico LZ77 0x1333F3C igual al inglés; el OCR lee: BEAUTY, TOUGH (mirar a ojo)  
+  ES: BEAUTY, TOUGH
 - `0x137F364` `#5ce9c4df` gráfico LZ77 0x137F364 igual al inglés; el OCR lee: hill (mirar a ojo)  
   ES: hill
 - `0x13801EC` `#6bd06e66` gráfico LZ77 0x13801EC igual al inglés; el OCR lee: Many, Productions (mirar a ojo)  
@@ -168,7 +558,9 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x15F1084` `#3838f975` «hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
   ES: ¿Reconoces a {STR_VAR_1}? Es el que ni tú\nni LUIGI escogisteis en el 1-1. Bueno,\lsu hijo, para ser exactos. Anda, cógelo,\l¡que te ayude en tu viaje!\pAhora t  
   EN: Recognize that {STR_VAR_1}? It’s\nthe one neither you nor LUIGI choose\lback at 1-1! Well, their child, to be\lprecise. Go ahead and take it, let it\lhelp you o
-### ingles (10)
+### ingles (11)
+- `0x320088` `#643a4c40` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
+  ES: Your eyes have that look of someone\nwho’s experienced harsh challenges\land won. It suits you well!
 - `0x8866A5` `#87cd6778` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
   ES: {STR_VAR_1} turned friendly.\nThe base {STR_VAR_2} can’t fall!{PAUSE_UNTIL_PRESS}
 - `0x312B33` `#0b594336` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
@@ -189,15 +581,33 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: The door is closed.
 - `0x361039` `#24522a54` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
   ES: AFTER YOU
-### ingles_literal (4)
+### ingles_literal (13)
+- `0x889D3D` `#4d74eb69` texto corto en inglés al que llega el literal de ldr 0x1F86C (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
+  ES: {DYN_00} joined the chat!
 - `0x889D51` `#26411fa8` texto corto en inglés al que llega el literal de ldr 0x1F8D0 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
   ES: {DYN_00} left the chat.
+- `0x88A2E4` `#923fdda5` texto corto en inglés al que llega el literal de ldr 0x22814 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
+  ES:  Times/sec.
+- `0x42F760` `#c411c5d0` texto corto en inglés al que llega el literal de ldr 0x5F234 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
+  ES: Reset Lowered Stats
 - `0x49D2B5` `#1a612aa1` texto corto en inglés al que llega el literal de ldr 0xA785C (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
   ES:  was made!
+- `0x889567` `#3c72d419` texto corto en inglés al que llega el literal de ldr 0x11ECE4 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
+  ES: jackpot
 - `0x311089` `#a210539a` texto corto en inglés al que llega el literal de ldr 0x151FD8 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
   ES: \nDon’t you agree?
+- `0x887F71` `#3e441fc5` texto corto en inglés al que llega el literal de ldr 0x177238 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
+  ES:  seconds
+- `0x8876BF` `#24ad57f1` texto corto en inglés al que llega el literal de ldr 0x17AF7C (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
+  ES: PHOEBE
+- `0x8876C6` `#34fde6e6` texto corto en inglés al que llega el literal de ldr 0x17AF90 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
+  ES: GLACIA
 - `0x8C8FDD` `#1b30108c` texto corto en inglés al que llega el literal de ldr 0x1E60B0 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
   ES: Sort items how?
+- `0x140EE90` `#fddf1df7` texto corto en inglés al que llega el literal de ldr 0x13FCD34 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
+  ES: TRUE
+- `0x88C904` `#ee98e013` texto corto en inglés al que llega el literal de ldr 0x1406DEC (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
+  ES: {DYN_F7}{DYN_FF}GROW: 
 ### interjeccion_ingles (4)
 - `0x15D5110` `#0770dc0c` interjección inglesa sin adaptar: «Ugh»  
   ES: Ugh…  
@@ -233,10 +643,10 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x15DCCE9` `#8c58173d` «Captain Toad» se queda en inglés; la tabla del juego dice «Capitán Toad» [nombre_en_ingles:Captain Toad]  
   ES: ¡¿Has conseguido sacar a Captain Toad\ndel Mundo 5?!?!?\pPor favor, informa de este error en\nel servidor de Discord de Too Many\lProductions, con los pasos que  
   EN: You managed to get Captain Toad out of\nWorld 5?!?!?\pPlease report this bug to the Too Many\nProductions discord server with steps\lon how you accomplished it.
-- `0x1641699` `#6f3abfe4` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
+- `0x1641698` `#6f3abfe4` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
   ES: … … … … … ¡Pip!\p\nHa llamado a NEW DONK COMPUTING\lSOLUTIONS. Deje su mensaje.\p\l{FONT 00}Venga, tío, tú puedes.\p\l{FONT 01}¿Eres un Kong? ¡Porque me\ntienes  
   EN: … … … … … Beep!\p\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\p\l{FONT 00}Ok bro you got this.\p\l{FONT 01}Are you a Kong? Because I
-- `0x1641895` `#8db7e760` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
+- `0x1641894` `#8db7e760` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
   ES: … … … … … ¡Pip!\p\n¿H-hola? ¿Son las oficinas de\nNEW DONK THERAPY?\p¿No?\n¿Eres MARIO?\p\lTío… ¿Por qué contestas llamadas\nde un edificio de oficinas?\pPues s  
   EN: … … … … … Beep!\p\nH-Hello? Is this the\nNEW DONK THERAPY offices?\pNo?\nThis is MARIO?!\p\lBro… Why are you answering calls for\nan office building?\pWell, if 
 ### pegados (2)
@@ -264,7 +674,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x157EEEB` `#6f4c5ccb` «POKEY» sin tilde: va «Poké…»  
   ES: MARIO examina el arbusto…\pEl POKEY SALVAJE ha saltado para atacar.  
   EN: MARIO inspects the bush…\pThe WILD POKEY leaped out to attack!
-### reapuntado_falso (8)
+### reapuntado_falso (4)
 - `0x34FF74` `#79cc7397` palabra 7E 03 35 08 → 4A AE 5D 09 cambiada como si fuera puntero al texto movido «CAPTAIN TOAD»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses  
   ES: (palabra 7E 03 35 08 → 4A AE 5D 09 cambiada como si fuera puntero al texto movido)  
   EN: CAPTAIN TOAD
@@ -277,19 +687,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x3825DC` `#f1cd169e` palabra B5 28 38 08 → 89 A0 5F 09 cambiada como si fuera puntero al texto movido «Second Object...»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses  
   ES: (palabra B5 28 38 08 → 89 A0 5F 09 cambiada como si fuera puntero al texto movido)  
   EN: Second Object...
-- `0x801A88` `#24d36516` palabra DD 88 88 08 → 54 F7 61 09 cambiada como si fuera puntero al texto movido «ZOOM {KEY_01}CANCEL»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses  
-  ES: (palabra DD 88 88 08 → 54 F7 61 09 cambiada como si fuera puntero al texto movido)  
-  EN: ZOOM {KEY_01}CANCEL
-- `0x868C08` `#a71b8c43` palabra 61 69 19 08 → 00 00 50 09 cambiada como si fuera puntero al texto movido «♂\lüC\p»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses  
-  ES: (palabra 61 69 19 08 → 00 00 50 09 cambiada como si fuera puntero al texto movido)  
-  EN: ♂\lüC\p
-- `0xCEB08C` `#176d5c8a` palabra 77 77 30 08 → 83 95 59 09 cambiada como si fuera puntero al texto movido «Á’s {STR_VAR_2}\nby only a sma»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses  
-  ES: (palabra 77 77 30 08 → 83 95 59 09 cambiada como si fuera puntero al texto movido)  
-  EN: Á’s {STR_VAR_2}\nby only a small margin.\pIt must be heartbreaking to come\nso close to victory only to fail.\pI wouldn’t be surprised if {STR_VAR_3}\nwere weep
-- `0xD91684` `#140ac04f` palabra 77 8C 26 08 → 3A D7 52 09 cambiada como si fuera puntero al texto movido «Could I ask you to keep it dow»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses  
-  ES: (palabra 77 8C 26 08 → 3A D7 52 09 cambiada como si fuera puntero al texto movido)  
-  EN: Could I ask you to keep it down to\na 3-on-3 match?
-### rotulo_tabla (57)
+### rotulo_tabla (56)
 - `0x8848DD` `#1eff4dcb` rótulo en inglés en una lista de punteros (0x941C) cuyo vecino ya está traducido: texto sin FF delante que el inventario no vio  
   ES: AQUA
 - `0x8848E2` `#f857e4e1` rótulo en inglés en una lista de punteros (0x9424) cuyo vecino ya está traducido: texto sin FF delante que el inventario no vio  
@@ -324,8 +722,6 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: CHAT
 - `0x884C74` `#cdac8365` rótulo en inglés en una lista de punteros (0x3E8F68) cuyo vecino ya está traducido: texto sin FF delante que el inventario no vio  
   ES: MARIO
-- `0x888880` `#3b6fdd89` rótulo en inglés en una lista de punteros (0x4C2EF8) cuyo vecino ya está traducido: texto sin FF delante que el inventario no vio  
-  ES: ETAIL
 - `0x88B183` `#8f774334` rótulo en inglés en una lista de punteros (0x76FBBC) cuyo vecino ya está traducido: texto sin FF delante que el inventario no vio  
   ES: TATTLDEX
 - `0x88B1A5` `#cdac8365` rótulo en inglés en una lista de punteros (0x76FBDC) cuyo vecino ya está traducido: texto sin FF delante que el inventario no vio  
@@ -432,6 +828,23 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 ### tabla_entrada (1)
 - `0x34539E` `#627c54f2` entrada 0 de una tabla traducida igual que el inglés (tabla en 0x8C6768, paso 4)  
   ES: Har har har har har!\nStay down, pincushion!
+### tabla_ingles_suelta (8)
+- `0x7D889B` `#3c205858` entrada de la tabla 0x7EA0F0 (puntero 0x7EA8F4, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
+  ES: \nWhy is it looking at me like that?
+- `0x888208` `#65c40bd0` entrada de la tabla 0x7F0D70 (puntero 0x7F0D50, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
+  ES: {DYN_00} was deposited.
+- `0x888241` `#122415f8` entrada de la tabla 0x7F0D70 (puntero 0x7F0D68, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
+  ES: {DYN_00} was released.
+- `0x888305` `#e036b47a` entrada de la tabla 0x7F0D70 (puntero 0x7F0DB0, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
+  ES: {DYN_00} came back!
+- `0x31104E` `#a4effd59` entrada de la tabla 0x834AA8 (puntero 0x834A98, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
+  ES:  so desirable!
+- `0x31105D` `#eb3b2ddf` entrada de la tabla 0x834AA8 (puntero 0x834A9C, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
+  ES:  so exciting!
+- `0x31106B` `#76cf3c32` entrada de la tabla 0x834AA8 (puntero 0x834AA0, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
+  ES:  so amusing!
+- `0x311078` `#2d798c76` entrada de la tabla 0x834AA8 (puntero 0x834AA4, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
+  ES:  so magical!
 ### unidades (2)
 - `0x884DAB` `#4f5f8d91` unidades imperiales de la Pokédex: la ES oficial usa «??,? m» (coma decimal, m y kg); mirar también el código que pinta los valores reales  
   ES: ??’??”
@@ -444,12 +857,14 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x80E204` `#10323160` doble espacio  
   ES: ì   Pokéseñuelo  
   EN: ì   Poké Toy
-### flecha (2)
+### flecha (3)
 - `0xD68B1` `#2c02fa84` palabra suelta en la última línea: «X{DYN_F3}»  
   ES: ♂t{DYN_8B}\lX{DYN_F3}
+- `0x196961` `#8b4d11c3` palabra suelta en la última línea: «üC»  
+  ES: ♂\lüC\p
 - `0x1532000` `#f478b677` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: ¿Del MUSEO de CIUDAD PORTUAL?\pAsí que te llamas {PLAYER}.\pEntonces creía que eras de los\nimpresentables del EQUIPO MAGMA.\pMmmm…\nDebo reconocer que eres sin
-### ingles (23)
+### ingles (26)
 - `0x866F80` `#a56eaa11` sin traducir  
   ES: What?\n{STR_VAR_1} is evolving!
 - `0x299A88` `#cd48de4f` sin traducir  
@@ -458,8 +873,14 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: Greetings!\nIt’s time for POKéMON NEWS.\pSLATEPORT’s most popular kind of guy,\nthe ENERGY GURU, is in the news again!\pHe promises to, “Stupendously go for\nit
 - `0x343314` `#e62de8a5` sin traducir  
   ES: Another POKéMON may prefer to protect\nitself from any harm.\pYet another may enjoy vexing or\nconfounding its foes.\pDepending on its nature, a POKéMON\nwill h
+- `0x2C2C30` `#b95a9a2f` sin traducir  
+  ES: those!\nPretty neat, huh?\pWell then, now that I’ve done my\nbrotherly duty, I’ll be heading onto\lTOAD TOWN.\pOh, and don’t forget to use your HAMMER\non QUEST
 - `0x252D54` `#4e78067a` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
   ES: Well, well, what have we here?\nA most energetic customer!\pMe? You may call me RYDEL.\nI’m the owner of this cycle shop.
+- `0x307777` `#3b41015f` sin traducir  
+  ES: Á’s {STR_VAR_2}\nby only a small margin.\pIt must be heartbreaking to come\nso close to victory only to fail.\pI wouldn’t be surprised if {STR_VAR_3}\nwere weep
+- `0x268C77` `#23a96bc0` sin traducir  
+  ES: Could I ask you to keep it down to\na 3-on-3 match?
 - `0x223030` `#0eec4acb` sin traducir  
   ES: If not, my name’s SCOTT.\pI just saw TEAM AQUA run away from\nhere like they were stung.\pLet me guess--you drove them away?
 - `0x231BEA` `#53d09220` sin traducir  
@@ -503,9 +924,9 @@ Los niveles originales se conservan. Un riesgo visual o de acceso requiere su ev
 
 | categoría | casos |
 |---|---:|
-| acceso_dudoso | 41 |
+| acceso_dudoso | 55 |
 | editorial | 34 |
-| funcional | 85 |
-| visual | 19 |
+| funcional | 213 |
+| visual | 22 |
 
 Procedencia y cobertura: `barrido_procedencia.json`; detalle: `barrido_clasificado.json`.
