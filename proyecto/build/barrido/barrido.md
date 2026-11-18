@@ -1,6 +1,6 @@
 # Barrido automático
 
-- ROM barrida: supermariomon_es.gba, CRC32 3A2B76B5
+- ROM barrida: supermariomon_es.gba, CRC32 C5873E9F
 - ROM supermariomon_es.gba (BPEE, EM): 20549 textos apuntados; emparejado con el inglés: sí (23903 sitios comunes)
 - Términos oficiales: lugar 178, concurso 5
 - Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 29, listados aparte y sin contar
@@ -16,7 +16,7 @@
 - Textos de la vanilla emparejados inglés → castellano: 3372
 - Gráficos LZ77 que cambian entre vanilla EN y ES: 66
 
-**0 ERROR · 278 AVISO · 133 aceptados en excepciones** (· 28 dudosos, no cuentan)
+**0 ERROR · 277 AVISO · 133 aceptados en excepciones** (· 28 dudosos, no cuentan)
 
 Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la huella va tras la dirección.
 
@@ -29,7 +29,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | flecha | 25 | Flecha cortada / cajas que no caben (todas las traducciones) |
 | AVISO | frase_variantes | 1 |  |
 | AVISO | genero_jugador | 74 | «¡Bienvenido!» ×15 en SoulGold, «¿Estás loco?» de Nyx (Odyssey), 13-nov |
-| AVISO | grafico_ingles | 9 | Buscador de la Pokédex, DexNav y «TUNING» de SoulGold (smol); Casino: «CREDIT», «A:FLAP», «PRESS A» y el fondo del Pachinko sin comprimir («CREDITS») |
+| AVISO | grafico_ingles | 8 | Buscador de la Pokédex, DexNav y «TUNING» de SoulGold (smol); Casino: «CREDIT», «A:FLAP», «PRESS A» y el fondo del Pachinko sin comprimir («CREDITS») |
 | AVISO | grafico_ingles_pantalla | 1 | Derby del Casino de SoulGold: rótulos que solo se forman con el tilemap (BET, PAYOUT, SPECIES…); fondos montados de los minijuegos |
 | AVISO | hijo_genero | 4 | «hija/hijo» al revés en boca de los padres del rival de otro sexo (SoulGold: comodín de género invertido) |
 | AVISO | ingles | 9 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
@@ -524,7 +524,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x156EBA0` `#850bc7ae` masculino fijo dirigido al jugador «Estás preparado» y el inglés es neutro: comodín de género o frase neutra  
   ES: ¿Estás preparado para aguantar\nla TORMENTA DE ARENA?  
   EN: Are you prepared to weather the\nSANDSTORM?
-### grafico_ingles (9)
+### grafico_ingles (8)
 - `0x49F3C0` `#12b2b710` gráfico LZ77 0x49F3C0 igual al inglés; el OCR lee: MAIN (mirar a ojo)  
   ES: MAIN
 - `0x4A3628` `#8497561d` gráfico LZ77 0x4A3628 igual al inglés; el OCR lee: HAAT (mirar a ojo)  
@@ -537,8 +537,6 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: POWER
 - `0x102EB74` `#0c3aae57` gráfico LZ77 0x102EB74 igual al inglés; el OCR lee: Seth (mirar a ojo)  
   ES: Seth
-- `0x1333F3C` `#91d2d608` gráfico LZ77 0x1333F3C igual al inglés; el OCR lee: BEAUTY, TOUGH (mirar a ojo)  
-  ES: BEAUTY, TOUGH
 - `0x137F364` `#5ce9c4df` gráfico LZ77 0x137F364 igual al inglés; el OCR lee: hill (mirar a ojo)  
   ES: hill
 - `0x13801EC` `#6bd06e66` gráfico LZ77 0x13801EC igual al inglés; el OCR lee: Many, Productions (mirar a ojo)  
@@ -890,6 +888,6 @@ Los niveles originales se conservan. Un riesgo visual o de acceso requiere su ev
 | acceso_dudoso | 45 |
 | editorial | 34 |
 | funcional | 205 |
-| visual | 22 |
+| visual | 21 |
 
 Procedencia y cobertura: `barrido_procedencia.json`; detalle: `barrido_clasificado.json`.

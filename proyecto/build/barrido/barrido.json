@@ -1991,15 +1991,6 @@
 {
 "nivel": "AVISO",
 "regla": "grafico_ingles",
-"dir": "0x1333F3C",
-"huella": "#91d2d608",
-"es": "BEAUTY, TOUGH",
-"en": "",
-"detalle": "gráfico LZ77 0x1333F3C igual al inglés; el OCR lee: BEAUTY, TOUGH (mirar a ojo)"
-},
-{
-"nivel": "AVISO",
-"regla": "grafico_ingles",
 "dir": "0x137F364",
 "huella": "#5ce9c4df",
 "es": "hill",
