@@ -123,7 +123,7 @@
   "id": "0x2CD6EF",
   "clase": "dialogo",
   "en": "Welcome to SARASALAND! Hope you like\\nwhat I’ve done to the place, really\\lneeded to liven it up with some grass!\\pAnyway, I hope you’re ready for a\\nchallenge!\\pWhat? Oh, we’re not battling right now!\\nYou’ll need to pass through my dungeon\\lfirst! Head towards the door over there\\lto enter.\\pI’ll see you at the bottom!",
-  "es": "¡Bienvenido a SASARALAND! Espero que te guste lo que he hecho con el lugar; hacía falta animarlo con algo de hierba.\\pDe todas formas, ¡espero que estés listo para un desafío!\\p¿Qué? ¡Ah, que ahora no vamos a combatir! Antes tienes que atravesar mi mazmorra. Dirígete a la puerta de allí para entrar.\\p¡Nos vemos abajo!"
+  "es": "¡Bienvenido a SARASALAND! Espero que te guste lo que he hecho con el lugar; hacía falta animarlo con algo de hierba.\\pDe todas formas, ¡espero que estés listo para un desafío!\\p¿Qué? ¡Ah, que ahora no vamos a combatir! Antes tienes que atravesar mi mazmorra. Dirígete a la puerta de allí para entrar.\\p¡Nos vemos abajo!"
  },
  {
   "id": "0x2CD829",
@@ -153,7 +153,7 @@
   "id": "0x2CDA15",
   "clase": "dialogo",
   "en": "Well well well! Took you long enough!\\pNo more games, let’s get going!\\pMy name is PRINCESS DAISY, beholder of\\nthe SARASALAND POWER STAR, and I\\laccept your challenge!",
-  "es": "¡Vaya, vaya, vaya! ¡Has tardado lo tuyo!\\p¡Basta de juegos, vamos a ello!\\pMi nombre es PRINCESA DAISY, poseedora de la ESTRELLA DE PODER de SASARALAND, ¡y acepto tu desafío!"
+  "es": "¡Vaya, vaya, vaya! ¡Has tardado lo tuyo!\\p¡Basta de juegos, vamos a ello!\\pMi nombre es PRINCESA DAISY, poseedora de la ESTRELLA DE PODER de SARASALAND, ¡y acepto tu desafío!"
  },
  {
   "id": "0x2CDABA",
@@ -171,7 +171,7 @@
   "id": "0x2CDB76",
   "clase": "dialogo",
   "en": "MARIO received the SARASALAND POWER\\nSTAR!",
-  "es": "¡MARIO ha recibido la ESTRELLA DE PODER de SASARALAND!"
+  "es": "¡MARIO ha recibido la ESTRELLA DE PODER de SARASALAND!"
  },
  {
   "id": "0x2CDBA0",
@@ -249,7 +249,7 @@
   "id": "0x2CE141",
   "clase": "dialogo",
   "en": "Full? Already? A lot of people must’ve\\ntraveled to SARASALAND now that the\\lC.A.P. CHALLENGE is under way and\\lprincess DAISY is participating.",
-  "es": "¿Lleno? ¿Ya? Debe de haber viajado mucha gente a SASARALAND ahora que el DESAFÍO C.A.P. está en marcha y la princesa DAISY participa."
+  "es": "¿Lleno? ¿Ya? Debe de haber viajado mucha gente a SARASALAND ahora que el DESAFÍO C.A.P. está en marcha y la princesa DAISY participa."
  },
  {
   "id": "0x2CE2F9",
@@ -273,7 +273,7 @@
   "id": "0x2CE4EF",
   "clase": "dialogo",
   "en": "SARASALAND is just perfect for fishing,\\ndon’t you agree? Personally I like to\\luse a LURE to aid in my fishing. Why\\ldon’t you take some?",
-  "es": "SASARALAND es perfecto para pescar, ¿no te parece? Personalmente me gusta usar un CEBO para ayudarme a pescar. ¿Por qué no coges unos?"
+  "es": "SARASALAND es perfecto para pescar, ¿no te parece? Personalmente me gusta usar un CEBO para ayudarme a pescar. ¿Por qué no coges unos?"
  },
  {
   "id": "0x2CE577",
@@ -285,7 +285,7 @@
   "id": "0x2CE5CC",
   "clase": "dialogo",
   "en": "Yup… Fishing in SARASALAND is just\\nperfect.",
-  "es": "Sí… Pescar en SASARALAND es perfecto."
+  "es": "Sí… Pescar en SARASALAND es perfecto."
  },
  {
   "id": "0x2CE667",

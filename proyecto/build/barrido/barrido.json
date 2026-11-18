@@ -921,8 +921,8 @@
 "nivel": "AVISO",
 "regla": "genero_jugador",
 "dir": "0x156F85F",
-"huella": "#9abb835b",
-"es": "¡Bienvenido a SASARALAND! Espero que\\nte guste lo que he hecho con el lugar;\\lhacía falta animarlo con algo de hierba.\\pDe todas formas, ¡espero que estés listo\\npara un desafío!\\p¿Qué? ¡Ah, que ahora no vamos a combatir!\\nAntes tienes que atravesar mi mazmorra.\\lDirígete a la puerta de allí\\lpara entrar.\\p¡Nos vemos abajo!",
+"huella": "#597042aa",
+"es": "¡Bienvenido a SARASALAND! Espero que\\nte guste lo que he hecho con el lugar;\\lhacía falta animarlo con algo de hierba.\\pDe todas formas, ¡espero que estés listo\\npara un desafío!\\p¿Qué? ¡Ah, que ahora no vamos a combatir!\\nAntes tienes que atravesar mi mazmorra.\\lDirígete a la puerta de allí\\lpara entrar.\\p¡Nos vemos abajo!",
 "en": "Welcome to SARASALAND! Hope you like\\nwhat I’ve done to the place, really\\lneeded to liven it up with some grass!\\pAnyway, I hope you’re ready for a\\nchallenge!\\pWhat? Oh, we’re not battling right now!\\nYou’ll need to pass through my dungeon\\lfirst! Head towards the door over there\\lto enter.\\pI’ll see you at the bottom!",
 "detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
 },

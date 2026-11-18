@@ -1,12 +1,14 @@
 # Barrido automático
 
-- ROM barrida: supermariomon_es.gba, CRC32 F0C6C71C
+- ROM barrida: supermariomon_es.gba, CRC32 1C8D148F
 - ROM supermariomon_es.gba (BPEE, EM): 20541 textos apuntados; emparejado con el inglés: sí (23903 sitios comunes)
 - Términos oficiales: lugar 178, concurso 5
 - Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 31, listados aparte y sin contar
 - Motor: em
 - Combate con nombres reales: especie «Kangaskhan» 60 px, habilidad «LOACA NUEVA DONK» 90 px, movimiento «Envidia Ardiente» 86 px
 - descripcion_mochila: no se encontró la tabla de objetos
+- lz77_desbordado: 0 flujos LZ77 desbordados
+- habilidades: tabla 0x42D016 (paso 17, 301 ids)
 - Iconos de objetos: 791 entradas; cobertura completa; 0 cambios autorizados
 - Nombres oficiales: especie 0, movimiento 351, habilidad 77, objeto 247
 - Easy Chat: 18 listas, 998 palabras, 1008 puestos con oficial de la vanilla ES
@@ -397,8 +399,8 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x156F435` `#672d990d` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
   ES: Bienvenido al Castillo de Daisy…\n¿o Pueblo?\pDa igual, ¡aquí es un paraíso!  
   EN: Welcome to Daisy’s Castle…Town?\pIt doesn’t matter, it’s paradise here!
-- `0x156F85F` `#9abb835b` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
-  ES: ¡Bienvenido a SASARALAND! Espero que\nte guste lo que he hecho con el lugar;\lhacía falta animarlo con algo de hierba.\pDe todas formas, ¡espero que estés listo  
+- `0x156F85F` `#597042aa` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
+  ES: ¡Bienvenido a SARASALAND! Espero que\nte guste lo que he hecho con el lugar;\lhacía falta animarlo con algo de hierba.\pDe todas formas, ¡espero que estés listo  
   EN: Welcome to SARASALAND! Hope you like\nwhat I’ve done to the place, really\lneeded to liven it up with some grass!\pAnyway, I hope you’re ready for a\nchallenge!
 - `0x1571183` `#14dbb310` masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra  
   ES: Bienvenido, viajero. Si necesitas\ndescansar antes del camino que\lte espera, te sugiero que lo hagas en\lesta cama. No te preocupes, velaré por\lti mientras de  

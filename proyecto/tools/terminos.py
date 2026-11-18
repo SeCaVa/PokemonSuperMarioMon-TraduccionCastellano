@@ -25,7 +25,7 @@ T = [
     (r'TOAD TOWN', 'VILLA TOAD', 'f'),
     (r'TOSTARENAN', 'SOLTITLECO', None),
     (r'TOSTARENA', 'SOLTITLÁN', None),
-    (r'SARASALAND', 'SASARALAND', None),
+    (r'SARASALAND', 'SARASALAND', None),     # SeCaVa 18-nov: la forma conocida, no «Sasaraland» del manual de SML
     (r'CLUB SUGAR', 'CLUB AZÚCAR', 'm'),
     (r'GLITZ PIT', 'ARENA DOJO', 'f'),
     (r'COMET OBSERVATORY', 'PLANETARIUM DEL COMETA', 'm'),

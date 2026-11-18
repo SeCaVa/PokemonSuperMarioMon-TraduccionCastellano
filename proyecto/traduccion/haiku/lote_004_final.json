@@ -771,7 +771,7 @@
   "id": "0x2CA6A4",
   "clase": "dialogo",
   "en": "Sorry, we can’t let you pass MARIO.\\pThe sandstorm between TOSTARENA and\\nSARASALAND makes traveling too\\lchallenging.\\pMaybe come back in, say, months from\\nnow once the dust has settled?",
-  "es": "Lo siento, MARIO, pero no podemos\\ndejarte pasar.\\pLa tormenta de arena entre SOLTITLÁN\\ny SASARALAND hace que viajar sea\\ldemasiado complicado.\\pQuizá vuelvas dentro de unos meses,\\ncuando se haya asentado el polvo, ¿vale?"
+  "es": "Lo siento, MARIO, pero no podemos\\ndejarte pasar.\\pLa tormenta de arena entre SOLTITLÁN\\ny SARASALAND hace que viajar sea\\ldemasiado complicado.\\pQuizá vuelvas dentro de unos meses,\\ncuando se haya asentado el polvo, ¿vale?"
  },
  {
   "id": "0x2CA75C",
@@ -1197,7 +1197,7 @@
   "id": "0x2CBDE5",
   "clase": "dialogo",
   "en": "PRINCESS DAISY was asked earlier to\\nhave her STAR LEADER challenge in\\lTOSTARENA and SARASALAND, but she\\lcouldn’t stay grounded! Get it!",
-  "es": "¡La PRINCESA DAISY tenía que celebrar\\nsu desafío STAR LEADER en SOLTITLÁN\\ly SASARALAND, pero no supo mantener\\llos pies en la tierra! ¡Lo pillas!"
+  "es": "¡La PRINCESA DAISY tenía que celebrar\\nsu desafío STAR LEADER en SOLTITLÁN\\ly SARASALAND, pero no supo mantener\\llos pies en la tierra! ¡Lo pillas!"
  },
  {
   "id": "0x2CBEFA",
@@ -1455,7 +1455,7 @@
   "id": "0x2CCCF4",
   "clase": "dialogo",
   "en": "BWAHAHA! The SARASALAND POWER STAR\\nwill be mine!",
-  "es": "¡BUAJAJA! ¡La ESTRELLA DE PODER de\\nSASARALAND será mía!"
+  "es": "¡BUAJAJA! ¡La ESTRELLA DE PODER de\\nSARASALAND será mía!"
  },
  {
   "id": "0x2CCD25",
@@ -1473,7 +1473,7 @@
   "id": "0x2CCDD8",
   "clase": "dialogo",
   "en": "BWAHAHA! WHATEVER!\\pThat was just a taste of my true power!\\pYou can have the SARASALAND POWER\\nSTAR!\\pI’m going straight to the next one!",
-  "es": "¡BUAJAJA! ¡BAH, DA IGUAL!\\p¡Eso era solo una muestra de\\nmi verdadero poder!\\p¡Puedes quedarte con la ESTRELLA DE\\nPODER de SASARALAND!\\p¡Voy directo a por la siguiente!"
+  "es": "¡BUAJAJA! ¡BAH, DA IGUAL!\\p¡Eso era solo una muestra de\\nmi verdadero poder!\\p¡Puedes quedarte con la ESTRELLA DE\\nPODER de SARASALAND!\\p¡Voy directo a por la siguiente!"
  },
  {
   "id": "0x2CCE63",
