@@ -203,7 +203,7 @@ def main():
             if m != m0:
                 meter(struct.pack('<%dH' % len(m), *m), a, 'mapa')
     # 5. Pokédex del hack: botones del buscador (hoja propia) y lista («Seen/Own», SELECT/START…), barrido 11-nov
-    import dex_botones, dex_lista, dex_pestanas, tattledex, dex_stats, pc_caja, menu_info
+    import dex_botones, dex_lista, dex_pestanas, tattledex, dex_stats, pc_caja, menu_info, estados_combate
     pos = dex_botones.aplicar(d, pos)
     pos = dex_lista.aplicar(d, ven.d, ves.d, pos)
     # 6. Ficha de la Pokédex del hack: barra de pestañas (INFO ÁREA CARAC. EVO GRIT. TAM.), capturas 13-nov
@@ -215,6 +215,8 @@ def main():
     pos = pc_caja.aplicar(d, ven.d, ves.d, pos)
     # 9. menu_info (tipos y TIPO/POTENCIA/PRECISIÓN del estuche de MT), regla menu_info_ingles 13-nov
     pos = menu_info.aplicar(d, ven.d, ves.d, pos)
+    # 10. estados de las cajas de combate (BRN → QUE…), captura de SeCaVa 18-nov
+    pos = estados_combate.aplicar(d, pos)
     open(ruta, 'wb').write(d)
 
 

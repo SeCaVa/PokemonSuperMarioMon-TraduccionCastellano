@@ -1,9 +1,9 @@
 # Barrido automático
 
-- ROM barrida: supermariomon_es.gba, CRC32 1C8D148F
-- ROM supermariomon_es.gba (BPEE, EM): 20541 textos apuntados; emparejado con el inglés: sí (23903 sitios comunes)
+- ROM barrida: supermariomon_es.gba, CRC32 3A2B76B5
+- ROM supermariomon_es.gba (BPEE, EM): 20549 textos apuntados; emparejado con el inglés: sí (23903 sitios comunes)
 - Términos oficiales: lugar 178, concurso 5
-- Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 31, listados aparte y sin contar
+- Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 29, listados aparte y sin contar
 - Motor: em
 - Combate con nombres reales: especie «Kangaskhan» 60 px, habilidad «LOACA NUEVA DONK» 90 px, movimiento «Envidia Ardiente» 86 px
 - descripcion_mochila: no se encontró la tabla de objetos
@@ -16,7 +16,7 @@
 - Textos de la vanilla emparejados inglés → castellano: 3372
 - Gráficos LZ77 que cambian entre vanilla EN y ES: 66
 
-**0 ERROR · 294 AVISO · 133 aceptados en excepciones** (· 30 dudosos, no cuentan)
+**0 ERROR · 278 AVISO · 133 aceptados en excepciones** (· 28 dudosos, no cuentan)
 
 Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la huella va tras la dirección.
 
@@ -25,17 +25,16 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | codigos | 1 | Comodines perdidos, color inicial no repuesto |
 | AVISO | combate_real | 50 |  |
 | AVISO | easychat | 1 | ~880 palabras del Easy Chat en inglés (Lazarus) |
-| AVISO | espacios | 5 | Dobles espacios y palabras repetidas en RR |
-| AVISO | flecha | 24 | Flecha cortada / cajas que no caben (todas las traducciones) |
+| AVISO | espacios | 4 | Dobles espacios y palabras repetidas en RR |
+| AVISO | flecha | 25 | Flecha cortada / cajas que no caben (todas las traducciones) |
 | AVISO | frase_variantes | 1 |  |
 | AVISO | genero_jugador | 74 | «¡Bienvenido!» ×15 en SoulGold, «¿Estás loco?» de Nyx (Odyssey), 13-nov |
 | AVISO | grafico_ingles | 9 | Buscador de la Pokédex, DexNav y «TUNING» de SoulGold (smol); Casino: «CREDIT», «A:FLAP», «PRESS A» y el fondo del Pachinko sin comprimir («CREDITS») |
 | AVISO | grafico_ingles_pantalla | 1 | Derby del Casino de SoulGold: rótulos que solo se forman con el tilemap (BET, PAYOUT, SPECIES…); fondos montados de los minijuegos |
 | AVISO | hijo_genero | 4 | «hija/hijo» al revés en boca de los padres del rival de otro sexo (SoulGold: comodín de género invertido) |
-| AVISO | ingles | 11 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
-| AVISO | ingles_literal | 13 | Lazarus 0.995: « was made!» de la Licuadora en inglés (literal de ldr 0xD7974, texto corto que no ve «ingles») |
+| AVISO | ingles | 9 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
+| AVISO | ingles_literal | 8 | Lazarus 0.995: « was made!» de la Licuadora en inglés (literal de ldr 0xD7974, texto corto que no ve «ingles») |
 | AVISO | interjeccion_ingles | 4 | «Guh», «Nah», «Ack» (Ghost Grey), «Huah», «Yeehaw» (Unbound), 11-nov |
-| AVISO | llegada_directa | 1 | Rojo Fuego 0x1324E2: « is selected.» en inglés (ldr a 0x4162FF + 2, texto ya movido por la traducción) |
 | AVISO | nombre_en_ingles | 8 | SoulGold v0.76: «Wellspring Mask» en inglés dentro de su descripción (la tabla dice Máscara Fuente); Unbound «Magnolia Cafe» |
 | AVISO | pegados | 2 | «rivalaudino», «hundidCharmander» |
 | AVISO | pieza_pisada | 4 | «MEDALL» con basura en la tarjeta de Ghost Grey: piezas 0xC0-0xCF que pisan las medallas |
@@ -43,12 +42,11 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | reapuntado_falso | 4 | Odyssey: título con teselas rotas, código de combate, sonido y movimientos pisados al reapuntar textos movidos (118 sitios) |
 | AVISO | rotulo_tabla | 56 |  |
 | AVISO | tabla_ancho | 8 | Rótulos de menú y ficha que no caben («Guardar partic…», Mandíb. Fuerte) |
-| AVISO | tabla_entrada | 1 | Primera entrada sin traducir (Destructor, Master Ball, Sala Unión en RR) |
-| AVISO | tabla_ingles_suelta | 8 | Hyper Emerald v0.41: «Twinleaf», «Cool move», «Cleared the Dark Tower» en inglés (entradas de tablas traducidas, sin FF delante) |
+| AVISO | tabla_ingles_suelta | 1 | Hyper Emerald v0.41: «Twinleaf», «Cool move», «Cleared the Dark Tower» en inglés (entradas de tablas traducidas, sin FF delante) |
 | AVISO | unidades | 2 |  |
 | DUDOSO | espacios | 1 | Dobles espacios y palabras repetidas en RR |
 | DUDOSO | flecha | 3 | Flecha cortada / cajas que no caben (todas las traducciones) |
-| DUDOSO | ingles | 26 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
+| DUDOSO | ingles | 24 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
 
 ## ERROR
 
@@ -213,12 +211,10 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 ### easychat (1)
 - `0x82DF54` `#1bcfda09` palabra del Easy Chat exclusiva del hack igual que el inglés: traducir o confirmar que se dice igual en castellano  
   ES: TATTLEDEX
-### espacios (5)
+### espacios (4)
 - `0x16354B4` `#78f3054b` doble espacio  
   ES: Ésta es la FICHA de ENTRENADOR\nde {DYN_00} {DYN_01}…\l{DYN_02}\pPOKéDEX: {DYN_03}\nTIEMPO J.:    {DYN_04}:{DYN_05}\p  
   EN: This is {DYN_00} {DYN_01}’s\nTRAINER CARD…\l{DYN_02}\pPOKéDEX: {DYN_03}\nTIME:    {DYN_04}:{DYN_05}\p
-- `0x34539E` `#627c54f2` palabra repetida: «Har har»  
-  ES: Har har har har har!\nStay down, pincushion!
 - `0x16231BC` `#95403b2c` doble espacio  
   ES: {KEY_0A}EVOS  {KEY_00}VER  {KEY_04}FORMAS  
   EN: {KEY_0A}EVOs  {KEY_00}CHECK  {KEY_04}FORMs
@@ -228,7 +224,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x15F34C8` `#7d95f7a5` espacio antes de signo  
   ES: ¡Dato curioso número 4!\pAlgunos sprites shiny tienen referencias\no detalles secretos.\p¿Oh, esperas que te diga cuáles son?\nEso le quita la gracia.\p¿No me c  
   EN: Fun Fact Number 4!\pSome shiny sprites have references or\nsecret details!\pOh, do you expect me to say what they\nare? That takes away the fun of it\pDon’t bel
-### flecha (24)
+### flecha (25)
 - `0x1638BC4` `#6f7eb44a` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: Éste es el archiconocido\nHALL de las CLASIFICACIONES.\pAquí es donde inmortalizamos a los\nENTRENADORES que dejan récords\linolvidables en el FRENTE de BATALLA  
   EN: This is the RANKING HALL.\pThis is where we recognize the immortal\nTRAINERS who left great records in\lBATTLE FRONTIER events.
@@ -240,6 +236,9 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x1583D71` `#c45376aa` palabra suelta en la última línea: «“{STR_VAR_1}”.»  
   ES: La CAJA “{STR_VAR_3}” del PC del\nPROF. FESOR estaba llena.\p{STR_VAR_2} fue enviado a la CAJA\n“{STR_VAR_1}”.  
   EN: BOX “{STR_VAR_3}” on\nE. GADD’S PC was full.\p{STR_VAR_2} was transferred to\nBOX “{STR_VAR_1}.”
+- `0x164389D` `#2601b46c` palabra suelta en la última línea: «POKéMON.»  
+  ES: ¡Saludos a nuestros telespectadores!\nEs la hora de las NOTICIAS POKéMON.\pEl chico más famoso de CIUDAD\nPORTUAL, el gran CURRO,\lvuelve a estar en portada.\pA  
+  EN: Greetings!\nIt’s time for POKéMON NEWS.\pSLATEPORT’s most popular kind of guy,\nthe ENERGY GURU, is in the news again!\pHe promises to, “Stupendously go for\nit
 - `0x1FB762C` `#dd10111f` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¿Eh? ¿Me hablas a mí?\nSoy el PROGRAMADOR.\pMe pregunto cómo serán las\nTRAGAPERRAS por aquí…\pPor cierto, la traducción al castellano\nes obra de {STR_VAR_1}.
 - `0x1639A29` `#4cd0b917` línea que acaba en «del» (corte tras artículo/pronombre)  
@@ -560,7 +559,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x15F1084` `#3838f975` «hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
   ES: ¿Reconoces a {STR_VAR_1}? Es el que ni tú\nni LUIGI escogisteis en el 1-1. Bueno,\lsu hijo, para ser exactos. Anda, cógelo,\l¡que te ayude en tu viaje!\pAhora t  
   EN: Recognize that {STR_VAR_1}? It’s\nthe one neither you nor LUIGI choose\lback at 1-1! Well, their child, to be\lprecise. Go ahead and take it, let it\lhelp you o
-### ingles (11)
+### ingles (9)
 - `0x320088` `#643a4c40` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
   ES: Your eyes have that look of someone\nwho’s experienced harsh challenges\land won. It suits you well!
 - `0x8866A5` `#87cd6778` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
@@ -579,25 +578,11 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: Ah, let me see… There is something\nabout the path on the right…
 - `0x288BBC` `#6614a051` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
   ES: This is what {STR_VAR_3} recommended.\nOne {STR_VAR_1}-using {STR_VAR_2}
-- `0x27D43A` `#dc9add8d` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
-  ES: The door is closed.
-- `0x361039` `#24522a54` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
-  ES: AFTER YOU
-### ingles_literal (13)
-- `0x889D3D` `#4d74eb69` texto corto en inglés al que llega el literal de ldr 0x1F86C (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
-  ES: {DYN_00} joined the chat!
-- `0x889D51` `#26411fa8` texto corto en inglés al que llega el literal de ldr 0x1F8D0 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
-  ES: {DYN_00} left the chat.
+### ingles_literal (8)
 - `0x88A2E4` `#923fdda5` texto corto en inglés al que llega el literal de ldr 0x22814 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
   ES:  Times/sec.
-- `0x42F760` `#c411c5d0` texto corto en inglés al que llega el literal de ldr 0x5F234 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
-  ES: Reset Lowered Stats
-- `0x49D2B5` `#1a612aa1` texto corto en inglés al que llega el literal de ldr 0xA785C (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
-  ES:  was made!
 - `0x889567` `#3c72d419` texto corto en inglés al que llega el literal de ldr 0x11ECE4 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
   ES: jackpot
-- `0x311089` `#a210539a` texto corto en inglés al que llega el literal de ldr 0x151FD8 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
-  ES: \nDon’t you agree?
 - `0x887F71` `#3e441fc5` texto corto en inglés al que llega el literal de ldr 0x177238 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
   ES:  seconds
 - `0x8876BF` `#24ad57f1` texto corto en inglés al que llega el literal de ldr 0x17AF7C (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
@@ -623,9 +608,6 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x15ED631` `#65b9e584` interjección inglesa sin adaptar: «GAH»  
   ES: ¡GAH! ¡¿MARIO?! Espera, se supone que\ndebo estar aquí, cálmate…\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\nen lugar del SEÑOR BOWSER. La PRINCESA\llo invitó o  
   EN: GAH! MARIO?! Wait, I’m supposed to be\nhere, calm down…\pAhem! I, the honorable KAMEK, am here in\nLORD BOWSER’S place. He was officially\linvited by the PRINCE
-### llegada_directa (1)
-- `0x8854DA` `#956dd8b5` el texto 0x8854D8 se movió al traducirlo, pero el ldr de 0x2164BC (literal 0x216538) sigue llegando a su dirección original + 2 y ahí queda el inglés: reapuntar ese literal a la traducción (con el mismo desplazamiento) o traducir en su sitio  
-  ES:  is\nselected.
 ### nombre_en_ingles (8)
 - `0x161BFB6` `#48920336` «MYSTERY GIFT» se queda en inglés; la tabla del juego dice «REGALO MIST.» [nombre_en_ingles:MYSTERY GIFT]  
   ES: MYSTERY GIFT no se puede usar mientras\nel Adaptador inalámbrico esté conectado.  
@@ -827,26 +809,9 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x1610634` `#adb741a7` 99 px y el inglés más ancho de su tabla mide 93 (tabla 0x81A930): medir en pantalla  
   ES: ACADEMIA DIAMANTE  
   EN: DIAMOND ACADEMY
-### tabla_entrada (1)
-- `0x34539E` `#627c54f2` entrada 0 de una tabla traducida igual que el inglés (tabla en 0x8C6768, paso 4)  
-  ES: Har har har har har!\nStay down, pincushion!
-### tabla_ingles_suelta (8)
+### tabla_ingles_suelta (1)
 - `0x7D889B` `#3c205858` entrada de la tabla 0x7EA0F0 (puntero 0x7EA8F4, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
   ES: \nWhy is it looking at me like that?
-- `0x888208` `#65c40bd0` entrada de la tabla 0x7F0D70 (puntero 0x7F0D50, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
-  ES: {DYN_00} was deposited.
-- `0x888241` `#122415f8` entrada de la tabla 0x7F0D70 (puntero 0x7F0D68, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
-  ES: {DYN_00} was released.
-- `0x888305` `#e036b47a` entrada de la tabla 0x7F0D70 (puntero 0x7F0DB0, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
-  ES: {DYN_00} came back!
-- `0x31104E` `#a4effd59` entrada de la tabla 0x834AA8 (puntero 0x834A98, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
-  ES:  so desirable!
-- `0x31105D` `#eb3b2ddf` entrada de la tabla 0x834AA8 (puntero 0x834A9C, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
-  ES:  so exciting!
-- `0x31106B` `#76cf3c32` entrada de la tabla 0x834AA8 (puntero 0x834AA0, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
-  ES:  so amusing!
-- `0x311078` `#2d798c76` entrada de la tabla 0x834AA8 (puntero 0x834AA4, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
-  ES:  so magical!
 ### unidades (2)
 - `0x884DAB` `#4f5f8d91` unidades imperiales de la Pokédex: la ES oficial usa «??,? m» (coma decimal, m y kg); mirar también el código que pinta los valores reales  
   ES: ??’??”
@@ -866,13 +831,9 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: ♂\lüC\p
 - `0x1532000` `#f478b677` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: ¿Del MUSEO de CIUDAD PORTUAL?\pAsí que te llamas {PLAYER}.\pEntonces creía que eras de los\nimpresentables del EQUIPO MAGMA.\pMmmm…\nDebo reconocer que eres sin
-### ingles (26)
-- `0x866F80` `#a56eaa11` sin traducir  
-  ES: What?\n{STR_VAR_1} is evolving!
+### ingles (24)
 - `0x299A88` `#cd48de4f` sin traducir  
   ES: young explorer…\pYour love of adventure seems to come\ndeep from within your heart…\pYes… You are exactly as I was in\nmy own youth…\p… … …Ah…\pThe passionate!\
-- `0x309F43` `#196ee03c` sin traducir  
-  ES: Greetings!\nIt’s time for POKéMON NEWS.\pSLATEPORT’s most popular kind of guy,\nthe ENERGY GURU, is in the news again!\pHe promises to, “Stupendously go for\nit
 - `0x343314` `#e62de8a5` sin traducir  
   ES: Another POKéMON may prefer to protect\nitself from any harm.\pYet another may enjoy vexing or\nconfounding its foes.\pDepending on its nature, a POKéMON\nwill h
 - `0x2C2C30` `#b95a9a2f` sin traducir  
@@ -926,9 +887,9 @@ Los niveles originales se conservan. Un riesgo visual o de acceso requiere su ev
 
 | categoría | casos |
 |---|---:|
-| acceso_dudoso | 55 |
+| acceso_dudoso | 45 |
 | editorial | 34 |
-| funcional | 213 |
+| funcional | 205 |
 | visual | 22 |
 
 Procedencia y cobertura: `barrido_procedencia.json`; detalle: `barrido_clasificado.json`.

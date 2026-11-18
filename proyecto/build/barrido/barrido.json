@@ -18,15 +18,6 @@
 "detalle": "palabra suelta en la última línea: «X{DYN_F3}»"
 },
 {
-"nivel": "DUDOSO",
-"regla": "ingles",
-"dir": "0x866F80",
-"huella": "#a56eaa11",
-"es": "What?\\n{STR_VAR_1} is evolving!",
-"en": "What?\\n{STR_VAR_1} is evolving!",
-"detalle": "sin traducir"
-},
-{
 "nivel": "AVISO",
 "regla": "genero_jugador",
 "dir": "0x15D2BB7",
@@ -288,13 +279,13 @@
 "detalle": "palabra suelta en la última línea: «“{STR_VAR_1}”.»"
 },
 {
-"nivel": "DUDOSO",
-"regla": "ingles",
-"dir": "0x309F43",
-"huella": "#196ee03c",
-"es": "Greetings!\\nIt’s time for POKéMON NEWS.\\pSLATEPORT’s most popular kind of guy,\\nthe ENERGY GURU, is in the news again!\\pHe promises to, “Stupendously go for\\nit in just this many days: {STR_VAR_1}!”\\pWhile he refused to elaborate on what\\nhe will stupendously go for, the\\lENERGY GURU advised, “Save up your\\lmoney. That’ll be good…”\\pIt sounds like a trip to SLATEPORT\\nwould be well worth your while that day.\\pThat’s the news on POKéMON NEWS.",
+"nivel": "AVISO",
+"regla": "flecha",
+"dir": "0x164389D",
+"huella": "#2601b46c",
+"es": "¡Saludos a nuestros telespectadores!\\nEs la hora de las NOTICIAS POKéMON.\\pEl chico más famoso de CIUDAD\\nPORTUAL, el gran CURRO,\\lvuelve a estar en portada.\\pAseguró que “se le irá la olla\\ndentro de estos días: ¡{STR_VAR_1}!”.\\pLo que ya no dijo es la razón, pero\\nnos aconsejó que ahorráramos bastante\\ldinero “por si acaso”.\\pSe diría que valdría la pena viajar\\na CIUDAD PORTUAL ese día.\\pY esto es lo último de las NOTICIAS\\nPOKéMON.",
 "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pSLATEPORT’s most popular kind of guy,\\nthe ENERGY GURU, is in the news again!\\pHe promises to, “Stupendously go for\\nit in just this many days: {STR_VAR_1}!”\\pWhile he refused to elaborate on what\\nhe will stupendously go for, the\\lENERGY GURU advised, “Save up your\\lmoney. That’ll be good…”\\pIt sounds like a trip to SLATEPORT\\nwould be well worth your while that day.\\pThat’s the news on POKéMON NEWS.",
-"detalle": "sin traducir"
+"detalle": "palabra suelta en la última línea: «POKéMON.»"
 },
 {
 "nivel": "AVISO",
@@ -322,15 +313,6 @@
 "es": "Another POKéMON may prefer to protect\\nitself from any harm.\\pYet another may enjoy vexing or\\nconfounding its foes.\\pDepending on its nature, a POKéMON\\nwill have favorite moves that it is good\\lat using.\\pIt may also dislike certain moves that\\nit has trouble using.",
 "en": "Another POKéMON may prefer to protect\\nitself from any harm.\\pYet another may enjoy vexing or\\nconfounding its foes.\\pDepending on its nature, a POKéMON\\nwill have favorite moves that it is good\\lat using.\\pIt may also dislike certain moves that\\nit has trouble using.",
 "detalle": "sin traducir"
-},
-{
-"nivel": "AVISO",
-"regla": "espacios",
-"dir": "0x34539E",
-"huella": "#627c54f2",
-"es": "Har har har har har!\\nStay down, pincushion!",
-"en": "Har har har har har!\\nStay down, pincushion!",
-"detalle": "palabra repetida: «Har har»"
 },
 {
 "nivel": "AVISO",
@@ -754,15 +736,6 @@
 "es": "¡Eh!\\n¡Tu cara me suena!\\p¡Si estás por aquí, seguro que\\npretendes volver a fastidiarnos!\\pMequetrefe, ¿de veras piensas\\nque puedes vencer al EQUIPO AQUA?\\p¡Pues me parece a mí que no!\\p¡Tú flipas en colores, como los\\ndel EQUIPO MAGMA!\\pHablando del EQUIPO MAGMA, parece\\nque los han visto por CIUDAD ALGARIA.\\pMenuda panda de maleantes…\\n¡No deberían ni acercarse al mar!",
 "en": null,
 "detalle": "línea que acaba en «los» (corte tras artículo/pronombre)"
-},
-{
-"nivel": "AVISO",
-"regla": "ingles",
-"dir": "0x27D43A",
-"huella": "#dc9add8d",
-"es": "The door is closed.",
-"en": "The door is closed.",
-"detalle": "sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)"
 },
 {
 "nivel": "AVISO",
@@ -1402,15 +1375,6 @@
 "es": "¿Estás preparado para aguantar\\nla TORMENTA DE ARENA?",
 "en": "Are you prepared to weather the\\nSANDSTORM?",
 "detalle": "masculino fijo dirigido al jugador «Estás preparado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "ingles",
-"dir": "0x361039",
-"huella": "#24522a54",
-"es": "AFTER YOU",
-"en": "AFTER YOU",
-"detalle": "sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)"
 },
 {
 "nivel": "AVISO",
@@ -2630,24 +2594,6 @@
 {
 "nivel": "AVISO",
 "regla": "ingles_literal",
-"dir": "0x889D3D",
-"huella": "#4d74eb69",
-"es": "{DYN_00} joined the chat!",
-"en": "{DYN_00} joined the chat!",
-"detalle": "texto corto en inglés al que llega el literal de ldr 0x1F86C (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal"
-},
-{
-"nivel": "AVISO",
-"regla": "ingles_literal",
-"dir": "0x889D51",
-"huella": "#26411fa8",
-"es": "{DYN_00} left the chat.",
-"en": "{DYN_00} left the chat.",
-"detalle": "texto corto en inglés al que llega el literal de ldr 0x1F8D0 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal"
-},
-{
-"nivel": "AVISO",
-"regla": "ingles_literal",
 "dir": "0x88A2E4",
 "huella": "#923fdda5",
 "es": " Times/sec.",
@@ -2657,38 +2603,11 @@
 {
 "nivel": "AVISO",
 "regla": "ingles_literal",
-"dir": "0x42F760",
-"huella": "#c411c5d0",
-"es": "Reset Lowered Stats",
-"en": "Reset Lowered Stats",
-"detalle": "texto corto en inglés al que llega el literal de ldr 0x5F234 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal"
-},
-{
-"nivel": "AVISO",
-"regla": "ingles_literal",
-"dir": "0x49D2B5",
-"huella": "#1a612aa1",
-"es": " was made!",
-"en": " was made!",
-"detalle": "texto corto en inglés al que llega el literal de ldr 0xA785C (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal"
-},
-{
-"nivel": "AVISO",
-"regla": "ingles_literal",
 "dir": "0x889567",
 "huella": "#3c72d419",
 "es": "jackpot",
 "en": "jackpot",
 "detalle": "texto corto en inglés al que llega el literal de ldr 0x11ECE4 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal"
-},
-{
-"nivel": "AVISO",
-"regla": "ingles_literal",
-"dir": "0x311089",
-"huella": "#a210539a",
-"es": "\\nDon’t you agree?",
-"en": "\\nDon’t you agree?",
-"detalle": "texto corto en inglés al que llega el literal de ldr 0x151FD8 (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal"
 },
 {
 "nivel": "AVISO",
@@ -2743,15 +2662,6 @@
 "es": "{DYN_F7}{DYN_FF}GROW: ",
 "en": "{DYN_F7}{DYN_FF}GROW: ",
 "detalle": "texto corto en inglés al que llega el literal de ldr 0x1406DEC (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal"
-},
-{
-"nivel": "AVISO",
-"regla": "llegada_directa",
-"dir": "0x8854DA",
-"huella": "#956dd8b5",
-"es": " is\\nselected.",
-"en": " is\\nselected.",
-"detalle": "el texto 0x8854D8 se movió al traducirlo, pero el ldr de 0x2164BC (literal 0x216538) sigue llegando a su dirección original + 2 y ahí queda el inglés: reapuntar ese literal a la traducción (con el mismo desplazamiento) o traducir en su sitio"
 },
 {
 "nivel": "AVISO",
@@ -2827,84 +2737,12 @@
 },
 {
 "nivel": "AVISO",
-"regla": "tabla_entrada",
-"dir": "0x34539E",
-"huella": "#627c54f2",
-"es": "Har har har har har!\\nStay down, pincushion!",
-"en": "Har har har har har!\\nStay down, pincushion!",
-"detalle": "entrada 0 de una tabla traducida igual que el inglés (tabla en 0x8C6768, paso 4)"
-},
-{
-"nivel": "AVISO",
 "regla": "tabla_ingles_suelta",
 "dir": "0x7D889B",
 "huella": "#3c205858",
 "es": "\\nWhy is it looking at me like that?",
 "en": "\\nWhy is it looking at me like that?",
 "detalle": "entrada de la tabla 0x7EA0F0 (puntero 0x7EA8F4, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero"
-},
-{
-"nivel": "AVISO",
-"regla": "tabla_ingles_suelta",
-"dir": "0x888208",
-"huella": "#65c40bd0",
-"es": "{DYN_00} was deposited.",
-"en": "{DYN_00} was deposited.",
-"detalle": "entrada de la tabla 0x7F0D70 (puntero 0x7F0D50, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero"
-},
-{
-"nivel": "AVISO",
-"regla": "tabla_ingles_suelta",
-"dir": "0x888241",
-"huella": "#122415f8",
-"es": "{DYN_00} was released.",
-"en": "{DYN_00} was released.",
-"detalle": "entrada de la tabla 0x7F0D70 (puntero 0x7F0D68, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero"
-},
-{
-"nivel": "AVISO",
-"regla": "tabla_ingles_suelta",
-"dir": "0x888305",
-"huella": "#e036b47a",
-"es": "{DYN_00} came back!",
-"en": "{DYN_00} came back!",
-"detalle": "entrada de la tabla 0x7F0D70 (puntero 0x7F0DB0, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero"
-},
-{
-"nivel": "AVISO",
-"regla": "tabla_ingles_suelta",
-"dir": "0x31104E",
-"huella": "#a4effd59",
-"es": " so desirable!",
-"en": " so desirable!",
-"detalle": "entrada de la tabla 0x834AA8 (puntero 0x834A98, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero"
-},
-{
-"nivel": "AVISO",
-"regla": "tabla_ingles_suelta",
-"dir": "0x31105D",
-"huella": "#eb3b2ddf",
-"es": " so exciting!",
-"en": " so exciting!",
-"detalle": "entrada de la tabla 0x834AA8 (puntero 0x834A9C, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero"
-},
-{
-"nivel": "AVISO",
-"regla": "tabla_ingles_suelta",
-"dir": "0x31106B",
-"huella": "#76cf3c32",
-"es": " so amusing!",
-"en": " so amusing!",
-"detalle": "entrada de la tabla 0x834AA8 (puntero 0x834AA0, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero"
-},
-{
-"nivel": "AVISO",
-"regla": "tabla_ingles_suelta",
-"dir": "0x311078",
-"huella": "#2d798c76",
-"es": " so magical!",
-"en": " so magical!",
-"detalle": "entrada de la tabla 0x834AA8 (puntero 0x834AA4, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero"
 },
 {
 "nivel": "AVISO",

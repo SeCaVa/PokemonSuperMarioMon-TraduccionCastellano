@@ -146077,5 +146077,606 @@
    "0xE97B98",
    "0xE97C08"
   ]
+ },
+ {
+  "id": "0x866F80",
+  "en": "What?\\n{STR_VAR_1} is evolving!",
+  "es": "¡Anda!\\n¡{STR_VAR_1} está evolucionando!",
+  "clase": "suelto",
+  "sitios": [
+   "0x17E534",
+   "0x17F0A8"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x8854DA",
+  "en": " is\\nselected.",
+  "es": "\\nseleccionada.",
+  "clase": "suelto",
+  "sitios": [
+   "0x216538"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x8881CF",
+  "en": "{DYN_00} is selected.",
+  "es": "Seleccionado:{CLEAR 01}{DYN_00}",
+  "clase": "suelto",
+  "sitios": [
+   "0x7F0D38",
+   "0x7F0DD0"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x888208",
+  "en": "{DYN_00} was deposited.",
+  "es": "{DYN_00} guardado.",
+  "clase": "suelto",
+  "sitios": [
+   "0x7F0D50"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x888241",
+  "en": "{DYN_00} was released.",
+  "es": "Has soltado a {DYN_00}.",
+  "clase": "suelto",
+  "sitios": [
+   "0x7F0D68"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x888305",
+  "en": "{DYN_00} came back!",
+  "es": "{DYN_00} regresó.",
+  "clase": "suelto",
+  "sitios": [
+   "0x7F0DB0"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x8883A5",
+  "en": "{DYN_00} is now held.",
+  "es": "Lleva: {DYN_00}",
+  "clase": "suelto",
+  "sitios": [
+   "0x7F0DF8"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x8890AA",
+  "en": "{DYN_00}’s quiz",
+  "es": "Pregunta hecha por {DYN_00}",
+  "clase": "suelto",
+  "sitios": [
+   "0x14D564"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x889D3D",
+  "en": "{DYN_00} joined the chat!",
+  "es": "¡{DYN_00} se une al grupo!",
+  "clase": "suelto",
+  "sitios": [
+   "0x1F86C"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x889D51",
+  "en": "{DYN_00} left the chat.",
+  "es": "{DYN_00} se ha salido\\ndel chat.",
+  "clase": "suelto",
+  "sitios": [
+   "0x1F8D0"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x889E59",
+  "en": "{DYN_00} saved the game.",
+  "es": "{DYN_00} guardó la partida.",
+  "clase": "suelto",
+  "sitios": [
+   "0x3DC720"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x88B8A2",
+  "en": "{DYN_00} players",
+  "es": "{DYN_00} JUGAD.",
+  "clase": "suelto",
+  "sitios": [
+   "0x88B8D0"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x88B8AD",
+  "en": "{DYN_01} players",
+  "es": "{DYN_01} JUGAD.",
+  "clase": "suelto",
+  "sitios": [
+   "0x88B8D4"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x88B8B8",
+  "en": "{DYN_02} players",
+  "es": "{DYN_02} JUGAD.",
+  "clase": "suelto",
+  "sitios": [
+   "0x88B8D8"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x88B8C3",
+  "en": "{DYN_03} players",
+  "es": "{DYN_03} JUGAD.",
+  "clase": "suelto",
+  "sitios": [
+   "0x88B8DC"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x311029",
+  "en": " so darling!",
+  "es": " dulzura.",
+  "clase": "suelto",
+  "sitios": [
+   "0x834A8C"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x311036",
+  "en": " so relaxed!",
+  "es": " serenidad.",
+  "clase": "suelto",
+  "sitios": [
+   "0x834A90"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x311043",
+  "en": " so sunny!",
+  "es": " alegría.",
+  "clase": "suelto",
+  "sitios": [
+   "0x834A94"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x31104E",
+  "en": " so desirable!",
+  "es": " atractivo.",
+  "clase": "suelto",
+  "sitios": [
+   "0x834A98"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x31105D",
+  "en": " so exciting!",
+  "es": " emoción.",
+  "clase": "suelto",
+  "sitios": [
+   "0x834A9C"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x31106B",
+  "en": " so amusing!",
+  "es": " diversión.",
+  "clase": "suelto",
+  "sitios": [
+   "0x834AA0"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x311078",
+  "en": " so magical!",
+  "es": " magia.",
+  "clase": "suelto",
+  "sitios": [
+   "0x834AA4"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x311085",
+  "en": " is",
+  "es": " sugiere",
+  "clase": "suelto",
+  "sitios": [
+   "0x151FD0"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x311089",
+  "en": "\\nDon’t you agree?",
+  "es": "\\n¿No crees?",
+  "clase": "suelto",
+  "sitios": [
+   "0x151FD8"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x49D3C8",
+  "en": " has no BERRIES to put in\\nthe BERRY BLENDER.",
+  "es": " no tiene BAYAS para echar\\nen la LICUABAYAS.",
+  "clase": "suelto",
+  "sitios": [
+   "0xA6660"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x49D2B5",
+  "en": " was made!",
+  "es": " creado.",
+  "clase": "suelto",
+  "sitios": [
+   "0xA785C"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x8174CF",
+  "en": "You don’t have enough PURPLE COINS.{PAUSE_UNTIL_PRESS}",
+  "es": "No tienes bastantes MONEDAS MORADAS.{PAUSE_UNTIL_PRESS}",
+  "clase": "suelto",
+  "sitios": [
+   "0x10AB38"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x82268E",
+  "en": "Cannot throw a cap!\\nThere are two CAPTURES out there!\\p",
+  "es": "¡No puedes lanzar una GORRA!\\n¡Hay dos CAPTURAS en combate!\\p",
+  "clase": "suelto",
+  "sitios": [
+   "0x129CB8",
+   "0x129CC0",
+   "0x12A084"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x30F425",
+  "en": "{PLAYER} used the LANTERN!",
+  "es": "¡{PLAYER} usó la LINTERNA!",
+  "clase": "suelto",
+  "sitios": [
+   "0x30F418"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x42F760",
+  "en": "Reset Lowered Stats",
+  "es": "Restaura estadísticas bajadas",
+  "clase": "suelto",
+  "sitios": [
+   "0x5F234"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x817554",
+  "en": "Blooms with delicate pretty flowers.",
+  "es": "Florece con bellas y delicadas flores.",
+  "clase": "suelto",
+  "sitios": [
+   "0x8187F0"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x309F43",
+  "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pSLATEPORT’s most popular kind of guy,\\nthe ENERGY GURU, is in the news again!\\pHe promises to, “Stupendously go for\\nit in just this many days: {STR_VAR_1}!”\\pWhile he refused to elaborate on what\\nhe will stupendously go for, the\\lENERGY GURU advised, “Save up your\\lmoney. That’ll be good…”\\pIt sounds like a trip to SLATEPORT\\nwould be well worth your while that day.\\pThat’s the news on POKéMON NEWS.",
+  "es": "¡Saludos a nuestros telespectadores!\\nEs la hora de las NOTICIAS POKéMON.\\pEl chico más famoso de CIUDAD\\nPORTUAL, el gran CURRO,\\lvuelve a estar en portada.\\pAseguró que “se le irá la olla\\ndentro de estos días: ¡{STR_VAR_1}!”.\\pLo que ya no dijo es la razón, pero\\nnos aconsejó que ahorráramos bastante\\ldinero “por si acaso”.\\pSe diría que valdría la pena viajar\\na CIUDAD PORTUAL ese día.\\pY esto es lo último de las NOTICIAS\\nPOKéMON.",
+  "clase": "suelto",
+  "sitios": [
+   "0x81D404"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x34539E",
+  "en": "Har har har har har!\\nStay down, pincushion!",
+  "es": "¡Ja, ja, ja, ja, ja!\\n¡Quédate en el suelo, acerico!",
+  "clase": "suelto",
+  "sitios": [
+   "0x8C6768"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x27D43A",
+  "en": "The door is closed.",
+  "es": "La puerta está cerrada.",
+  "clase": "suelto",
+  "sitios": [
+   "0x27D433"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2C1176",
+  "en": "SUPER MARIO BROS 3. FAN CLUB",
+  "es": "CLUB de FANS de SUPER MARIO BROS. 3",
+  "clase": "suelto",
+  "sitios": [
+   "0x2C1137"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2BD438",
+  "en": "WORLD 3",
+  "es": "MUNDO 3",
+  "clase": "suelto",
+  "sitios": [
+   "0x2BC8D2",
+   "0x2BC9C1",
+   "0x2BCC8B"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x379A10",
+  "en": "WORLD 4",
+  "es": "MUNDO 4",
+  "clase": "suelto",
+  "sitios": [
+   "0x378B35",
+   "0x378B55",
+   "0x378DCB",
+   "0x378EC3"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x379A18",
+  "en": "WORLD 3",
+  "es": "MUNDO 3",
+  "clase": "suelto",
+  "sitios": [
+   "0x378B45",
+   "0x378DD1",
+   "0x378EBD"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x360FCD",
+  "en": "FIRE PLEDGE",
+  "es": "VOTO FUEGO",
+  "clase": "suelto",
+  "sitios": [
+   "0x360CED"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x360FD9",
+  "en": "GRASS PLEDGE",
+  "es": "VOTO PLANTA",
+  "clase": "suelto",
+  "sitios": [
+   "0x360CFD"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x360FE6",
+  "en": "WATER PLEDGE",
+  "es": "VOTO AGUA",
+  "clase": "suelto",
+  "sitios": [
+   "0x360D0D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x360FF3",
+  "en": "HELPING HAND",
+  "es": "REFUERZO",
+  "clase": "suelto",
+  "sitios": [
+   "0x360D1D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x361000",
+  "en": "PROTECT",
+  "es": "PROTECCIÓN",
+  "clase": "suelto",
+  "sitios": [
+   "0x360D2D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x361008",
+  "en": "COACHING",
+  "es": "MOTIVACIÓN",
+  "clase": "suelto",
+  "sitios": [
+   "0x360D3D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x361011",
+  "en": "EXPANDING FORCE",
+  "es": "VASTA FUERZA",
+  "clase": "suelto",
+  "sitios": [
+   "0x360D4D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x361021",
+  "en": "RISING VOLTAGE",
+  "es": "ALTO VOLTAJE",
+  "clase": "suelto",
+  "sitios": [
+   "0x360D5D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x361030",
+  "en": "TAILWIND",
+  "es": "VIENTO AFÍN",
+  "clase": "suelto",
+  "sitios": [
+   "0x360D6D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x361039",
+  "en": "AFTER YOU",
+  "es": "CEDE PASO",
+  "clase": "suelto",
+  "sitios": [
+   "0x360D7D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x361043",
+  "en": "TRICK",
+  "es": "TRUCO",
+  "clase": "suelto",
+  "sitios": [
+   "0x360D8D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x361049",
+  "en": "GRAVITY",
+  "es": "GRAVEDAD",
+  "clase": "suelto",
+  "sitios": [
+   "0x360D9D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x361051",
+  "en": "ALLY SWITCH",
+  "es": "CAMBIO DE BANDA",
+  "clase": "suelto",
+  "sitios": [
+   "0x360DAD"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x36105D",
+  "en": "POLLEN PUFF",
+  "es": "BOLA DE POLEN",
+  "clase": "suelto",
+  "sitios": [
+   "0x360DBD"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x361069",
+  "en": "LIFE DEW",
+  "es": "GOTA VITAL",
+  "clase": "suelto",
+  "sitios": [
+   "0x360DCD"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x361072",
+  "en": "ICE SPINNER",
+  "es": "PIRUETA HELADA",
+  "clase": "suelto",
+  "sitios": [
+   "0x360DDD"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x36107E",
+  "en": "DRAGON CHEER",
+  "es": "BRAMIDO DRAGÓN",
+  "clase": "suelto",
+  "sitios": [
+   "0x360DED"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x37EA17",
+  "en": "FRENZY PLANT",
+  "es": "PLANTA FEROZ",
+  "clase": "suelto",
+  "sitios": [
+   "0x37DFB3"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x37EA24",
+  "en": "HYDRO CANNON",
+  "es": "HIDROCAÑÓN",
+  "clase": "suelto",
+  "sitios": [
+   "0x37DFC3"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x37EA31",
+  "en": "BLAST BURN",
+  "es": "ANILLO ÍGNEO",
+  "clase": "suelto",
+  "sitios": [
+   "0x37DFD3"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x37EA3C",
+  "en": "DRACO METEOR",
+  "es": "COMETA DRACO",
+  "clase": "suelto",
+  "sitios": [
+   "0x37DFE3"
+  ],
+  "fuente": "textos_v04"
  }
 ]
