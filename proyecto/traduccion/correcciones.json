@@ -1193,12 +1193,6 @@
   "motivo": "terminos_v02"
  },
  {
-  "id": "0x2CBDE5",
-  "de": "desafío STAR LEADER",
-  "a": "desafío de LÍDER ESTRELLA",
-  "motivo": "terminos_v02"
- },
- {
   "id": "0x2CC8FA",
   "de": ", GRUNT.",
   "a": ", RECLUTA.",
@@ -1916,12 +1910,6 @@
   "id": "0x35C68C",
   "de": "KONGs",
   "a": "KONGS",
-  "motivo": "terminos_v02"
- },
- {
-  "id": "0x35DA0B",
-  "de": "GOOMBAs",
-  "a": "GOOMBAS",
   "motivo": "terminos_v02"
  },
  {
@@ -3956,5 +3944,45 @@
   "id": "0xE9795C",
   "es": "Solo con CAPTURAS iniciales al azar,\\nde ENTRENADOR, salvajes o fijas.",
   "motivo": "menus_v02"
+ },
+ {
+  "id": "0x34A3B2",
+  "es": "Jejeje… Hace bastante frío aquí fuera,\\n¿verdad, MARIO? ¡Se podría decir que\\lhace un frío… que pincha!",
+  "motivo": "chistes y frases revisados (SeCaVa 19-nov, «con todos»)"
+ },
+ {
+  "id": "0x34A400",
+  "es": "¿Lo pillas? Pincha… Frío…\\nHe usado PINCHONES…",
+  "motivo": "chistes y frases revisados (SeCaVa 19-nov, «con todos»)"
+ },
+ {
+  "id": "0x35DA0B",
+  "es": "A mi hermano mayor y a mí nos encanta\\nvenir a REINO URBANO cuando hemos\\lahorrado lo suficiente.\\pTiene autismo, así que a veces\\nse agobia con tanta luz y tanto ruido.\\lSiempre nos gusta visitar un parque,\\ly se pone los cascos para relajarse.\\pLe encanta ver jugar a estos GOOMBAS.",
+  "motivo": "chistes y frases revisados (SeCaVa 19-nov, «con todos»)"
+ },
+ {
+  "id": "0x2CBDE5",
+  "es": "¡La PRINCESA DAISY tenía que celebrar\\nsu desafío de LÍDER ESTRELLA en\\lSOLTITLÁN y SARASALAND, pero no supo\\lmantener los pies en la tierra!\\l¿Lo pillas?",
+  "motivo": "chistes y frases revisados (SeCaVa 19-nov, «con todos»)"
+ },
+ {
+  "id": "0x36BBF3",
+  "es": "¿Piensas subir al segundo piso?\\nUn consejo: no tengas miedo de caerte.\\p¡Ah! Y siempre puedes HUIR de vuelta\\na esta zona de descanso, tú ya me\\lentiendes.",
+  "motivo": "chistes y frases revisados (SeCaVa 19-nov, «con todos»)"
+ },
+ {
+  "id": "0x372C30",
+  "es": "¡Estas rocas! ¡Llenas de tesoros!\\n¡Me dejan de piedra!",
+  "motivo": "chistes y frases revisados (SeCaVa 19-nov, «con todos»)"
+ },
+ {
+  "id": "0x37AAD2",
+  "es": "… … … … … ¡Bip!\\p\\n{FONT 00}’Risita’ Madre mía, esto va a ser genial.\\n¡Tío! ¡Alguien lo ha cogido! ¡Ay, mier-\\p\\l{FONT 01}Han llamado de 1981 y dicen…\\lehhhh… ¡¿que tu PRINCESA está en\\lotro castillo?!\\p\\l{FONT 00}¡Tío, te lo has cargado!\\l¡Cuelga el teléfono!\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
+  "motivo": "chistes y frases revisados (SeCaVa 19-nov, «con todos»)"
+ },
+ {
+  "id": "0x381293",
+  "es": "Muchos corredores se quejan de que\\nla SENDA ARCO IRIS es demasiado larga y\\lno hay dónde parar a curar a su equipo o\\lreparar su KART.\\pYo a eso lo llamo ser manco. Si has\\nllegado hasta aquí, seguro que tienes\\lmontones de MONEDAS que podrías haber\\lusado para abastecerte.",
+  "motivo": "chistes y frases revisados (SeCaVa 19-nov, «con todos»)"
  }
 ]

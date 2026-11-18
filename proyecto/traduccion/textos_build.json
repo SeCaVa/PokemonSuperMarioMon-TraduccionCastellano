@@ -33114,7 +33114,7 @@
   "id": "0x2CBDE5",
   "clase": "dialogo",
   "en": "PRINCESS DAISY was asked earlier to\\nhave her STAR LEADER challenge in\\lTOSTARENA and SARASALAND, but she\\lcouldn’t stay grounded! Get it!",
-  "es": "¡La PRINCESA DAISY tenía que celebrar\\nsu desafío de LÍDER ESTRELLA en\\lSOLTITLÁN y SARASALAND, pero no supo\\lmantener los pies en la tierra! ¡Lo pillas!",
+  "es": "¡La PRINCESA DAISY tenía que celebrar\\nsu desafío de LÍDER ESTRELLA en\\lSOLTITLÁN y SARASALAND, pero no supo\\lmantener los pies en la tierra!\\l¿Lo pillas?",
   "fuente": "nuevo"
  },
  {
@@ -65887,14 +65887,14 @@
   "id": "0x34A3B2",
   "clase": "dialogo",
   "en": "Hehehe… It’s quite cold out here, isn’t\\nit, MARIO? One could say it’s… spiky!",
-  "es": "Jejeje… Hace bastante frío aquí fuera,\\n¿verdad, MARIO? ¡Se podría decir que\\lestá… espinoso!",
+  "es": "Jejeje… Hace bastante frío aquí fuera,\\n¿verdad, MARIO? ¡Se podría decir que\\lhace un frío… que pincha!",
   "fuente": "nuevo"
  },
  {
   "id": "0x34A400",
   "clase": "dialogo",
   "en": "Get it…Spiky…Icy…I used Spinies…",
-  "es": "¿Lo pillas? Espinoso… Helado…\\nHe usado Spiny…",
+  "es": "¿Lo pillas? Pincha… Frío…\\nHe usado PINCHONES…",
   "fuente": "nuevo"
  },
  {
@@ -70507,7 +70507,7 @@
   "id": "0x35DA0B",
   "clase": "dialogo",
   "en": "My big bro and I love coming to the\\nMETRO KINGDOM when we have enough\\lsaved up.\\pHe’s autistic, so sometimes he gets a\\nlittle overwhelmed with all the lights\\land noise. We always like to visit a\\lpark, and he’ll wear his headphones to\\lrelax.\\pHe really likes watching these GOOMBAs\\nplay.",
-  "es": "A mi PIBE y a mí nos encanta venir a\\nREINO URBANO cuando hemos ahorrado\\llo suficiente.\\pTiene autismo, así que a veces\\nse agobia con tanta luz y tanto ruido.\\lSiempre nos gusta visitar un parque,\\ly se pone los cascos para relajarse.\\pLe encanta ver jugar a estos GOOMBAS.",
+  "es": "A mi hermano mayor y a mí nos encanta\\nvenir a REINO URBANO cuando hemos\\lahorrado lo suficiente.\\pTiene autismo, así que a veces\\nse agobia con tanta luz y tanto ruido.\\lSiempre nos gusta visitar un parque,\\ly se pone los cascos para relajarse.\\pLe encanta ver jugar a estos GOOMBAS.",
   "fuente": "nuevo"
  },
  {
@@ -73993,7 +73993,7 @@
   "id": "0x36BBF3",
   "clase": "dialogo",
   "en": "You thinking of proceeding to the\\nsecond floor? A word of advice: don’t\\lbe afraid to fall down.\\pOh, and you can also always ESCAPE back\\nto this rest area, if you know what I\\lmean.",
-  "es": "¿Piensas subir al segundo piso?\\nUn consejo: no tengas miedo de caerte.\\p¡Ah! Y siempre puedes ESCAPAR de vuelta\\na esta zona de descanso, si me entiendes.",
+  "es": "¿Piensas subir al segundo piso?\\nUn consejo: no tengas miedo de caerte.\\p¡Ah! Y siempre puedes HUIR de vuelta\\na esta zona de descanso, tú ya me\\lentiendes.",
   "fuente": "nuevo"
  },
  {
@@ -75785,7 +75785,7 @@
   "id": "0x372C30",
   "clase": "dialogo",
   "en": "These rocks! Full of treasures! It\\nrocks!",
-  "es": "¡Estas rocas! ¡Llenas de tesoros!\\n¡Menudas rocas!",
+  "es": "¡Estas rocas! ¡Llenas de tesoros!\\n¡Me dejan de piedra!",
   "fuente": "nuevo"
  },
  {
@@ -76996,7 +76996,7 @@
   "id": "0x37AAD2",
   "clase": "dialogo",
   "en": "… … … … … Beep!\\p\\n{FONT 00}’snicker’ oh man this is gonna be great.\\nDude! Somebody picked up! Oh sh-\\p\\l{FONT 01}1981 just called, they said… uhhhhh… your PRINCESS is in another castle?!\\p\\l{FONT 00}Bro you butchered it! Hang up the phone!\\p\\l… … … … … …\\n… … … … … … Click!",
-  "es": "… … … … … ¡Bip!\\p\\n{FONT 00}’Je, je’, madre mía,\\nesto va a ser genial.\\nTío, ¡alguien ha cogido! ¡Oh, ostras-\\p\\l{FONT 01}¡¿Ha llamado el 1981, dicen… uhhh…\\lque tu PRINCESA está\\len otro castillo?!\\p\\l{FONT 00}¡Tío, lo has destrozado!\\l¡Cuelga el teléfono!\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
+  "es": "… … … … … ¡Bip!\\p\\n{FONT 00}’Risita’ Madre mía, esto va a ser genial.\\n¡Tío! ¡Alguien lo ha cogido! ¡Ay, mier-\\p\\l{FONT 01}Han llamado de 1981 y dicen…\\lehhhh… ¡¿que tu PRINCESA está en\\lotro castillo?!\\p\\l{FONT 00}¡Tío, te lo has cargado!\\l¡Cuelga el teléfono!\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
   "fuente": "nuevo"
  },
  {
@@ -78207,7 +78207,7 @@
   "id": "0x381293",
   "clase": "dialogo",
   "en": "A lot of racers complain that RAINBOW\\nROAD is too long with nowhere to stop\\land heal up their team or repair their\\lkart.\\pI say that’s a skill issue. If you’ve\\nmade it this far, you’re probably\\lsitting on tons of coins you could’ve\\lused to stock up on supplies.",
-  "es": "Muchos corredores se quejan de que\\nla SENDA ARCO IRIS es demasiado larga y\\lno hay dónde parar a curar a su equipo o\\lreparar su KART.\\pYo digo que eso es un problema de\\nhabilidad. Si has llegado hasta aquí,\\lseguro que tienes montones de\\lMONEDAS que podrías haber usado\\lpara abastecerte.",
+  "es": "Muchos corredores se quejan de que\\nla SENDA ARCO IRIS es demasiado larga y\\lno hay dónde parar a curar a su equipo o\\lreparar su KART.\\pYo a eso lo llamo ser manco. Si has\\nllegado hasta aquí, seguro que tienes\\lmontones de MONEDAS que podrías haber\\lusado para abastecerte.",
   "fuente": "nuevo"
  },
  {

@@ -2,7 +2,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x16354B4",
+"dir": "0x16354C0",
 "huella": "#78f3054b",
 "es": "Ésta es la FICHA de ENTRENADOR\\nde {DYN_00} {DYN_01}…\\l{DYN_02}\\pPOKéDEX: {DYN_03}\\nTIEMPO J.:    {DYN_04}:{DYN_05}\\p",
 "en": "This is {DYN_00} {DYN_01}’s\\nTRAINER CARD…\\l{DYN_02}\\pPOKéDEX: {DYN_03}\\nTIME:    {DYN_04}:{DYN_05}\\p",
@@ -29,7 +29,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1638BC4",
+"dir": "0x1638BD0",
 "huella": "#6f7eb44a",
 "es": "Éste es el archiconocido\\nHALL de las CLASIFICACIONES.\\pAquí es donde inmortalizamos a los\\nENTRENADORES que dejan récords\\linolvidables en el FRENTE de BATALLA.",
 "en": "This is the RANKING HALL.\\pThis is where we recognize the immortal\\nTRAINERS who left great records in\\lBATTLE FRONTIER events.",
@@ -92,7 +92,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x1638F1E",
+"dir": "0x1638F2A",
 "huella": "#2affa6d0",
 "es": "Bienvenido al HOTEL GRAN ESTRELLA.\\nLo siento, pero ahora mismo\\lestamos completos.",
 "en": "Welcome to the GRAND STAR HOTEL. I’m\\nsorry, but we’re currently fully booked.",
@@ -155,7 +155,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15DB0BF",
+"dir": "0x15DB0C9",
 "huella": "#9112ae13",
 "es": "¡RECLUTA GOOMBILÓN! ¡No estabas concentrado!",
 "en": "GOOMP! You weren’t locked in!",
@@ -164,7 +164,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15DE856",
+"dir": "0x15DE860",
 "huella": "#69bc885c",
 "es": "¡Bienvenido, MARIO! ¿Qué te pongo?",
 "en": "Welcome, MARIO! What can I get for you?",
@@ -173,7 +173,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15E7D49",
+"dir": "0x15E7D5C",
 "huella": "#3784cf44",
 "es": "¡Bienvenido al PLANETARIUM DEL COMETA!",
 "en": "Welcome to the COMET OBSERVATORY!",
@@ -182,7 +182,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x16394F4",
+"dir": "0x1639500",
 "huella": "#58a77c3f",
 "es": "¡Bienvenido a la segunda planta!\\n¡Esperamos que tu estancia sea horrible!",
 "en": "Welcome to the second floor! We hope\\nyour stay is awful!",
@@ -191,7 +191,7 @@
 {
 "nivel": "AVISO",
 "regla": "hijo_genero",
-"dir": "0x15F37C9",
+"dir": "0x15F37E1",
 "huella": "#22aeee7d",
 "es": "¡Dato curioso número 6!\\pMi CAPTURA favorita es HEAVE-HO\\n(mi amado) y mi POKéMON favorito es\\lGRAFAIAI (mi hijo).",
 "en": "Fun Fact Number 6!\\pMy favorite CAPTURE is HEAVE-HO (my\\nbeloved) and my favorite POKéMON is\\lGRAFAIAI (my child).",
@@ -200,7 +200,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15F89C2",
+"dir": "0x15F89DE",
 "huella": "#7e0f7aeb",
 "es": "Este panel de impulso lleva al ALTO MANDO.\\n¿Estás listo?",
 "en": "This boost panel leads to the ELITE\\nFOUR. Are you ready?",
@@ -209,7 +209,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15F9E95",
+"dir": "0x15F9EA1",
 "huella": "#7068f97f",
 "es": "¿Estás preparado?",
 "en": "Are you prepared?",
@@ -218,7 +218,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15FB88A",
+"dir": "0x15FB896",
 "huella": "#effcf4fc",
 "es": "¡Bienvenido a la ARENA DOJO! ¿Es\\ntu primera vez, eh? ¡MARIO! Quiero decir,\\l¡el GRAN GONZÁLEZ! ¡Has vuelto!\\l¡Simplemente DEBES volver a competir en\\lla ARENA DOJO, insisto!\\pToma, ¡quédate con esta CÁMARA LUCHA!",
 "en": "Welcome to the GLITZ PIT! First time,\\neh-? MARIO! I mean, the GREAT\\lGONZALES! You’ve returned! You simply\\lMUST compete in the GLITZ PIT again, I\\linsist!\\pHere, take this Vs. Recorder!",
@@ -254,7 +254,7 @@
 {
 "nivel": "AVISO",
 "regla": "codigos",
-"dir": "0x160D4F0",
+"dir": "0x160D4FC",
 "huella": "#6a528133",
 "es": "1.{SUPER_ER} turno: cava.\\n2.º turno: ataca.",
 "en": "Digs underground\\nthe 1st turn, then\\nstrikes next turn.",
@@ -281,7 +281,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x164389D",
+"dir": "0x16438A9",
 "huella": "#2601b46c",
 "es": "¡Saludos a nuestros telespectadores!\\nEs la hora de las NOTICIAS POKéMON.\\pEl chico más famoso de CIUDAD\\nPORTUAL, el gran CURRO,\\lvuelve a estar en portada.\\pAseguró que “se le irá la olla\\ndentro de estos días: ¡{STR_VAR_1}!”.\\pLo que ya no dijo es la razón, pero\\nnos aconsejó que ahorráramos bastante\\ldinero “por si acaso”.\\pSe diría que valdría la pena viajar\\na CIUDAD PORTUAL ese día.\\pY esto es lo último de las NOTICIAS\\nPOKéMON.",
 "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pSLATEPORT’s most popular kind of guy,\\nthe ENERGY GURU, is in the news again!\\pHe promises to, “Stupendously go for\\nit in just this many days: {STR_VAR_1}!”\\pWhile he refused to elaborate on what\\nhe will stupendously go for, the\\lENERGY GURU advised, “Save up your\\lmoney. That’ll be good…”\\pIt sounds like a trip to SLATEPORT\\nwould be well worth your while that day.\\pThat’s the news on POKéMON NEWS.",
@@ -290,7 +290,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x161AEAE",
+"dir": "0x161AEBA",
 "huella": "#505b2902",
 "es": "¿Estás listo para\\nun combate SUPERESTRELLA?\\p",
 "en": "Are you ready for a\\nSUPER STAR battle?\\p",
@@ -605,7 +605,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x16231BC",
+"dir": "0x16231C8",
 "huella": "#95403b2c",
 "es": "{KEY_0A}EVOS  {KEY_00}VER  {KEY_04}FORMAS",
 "en": "{KEY_0A}EVOs  {KEY_00}CHECK  {KEY_04}FORMs",
@@ -614,7 +614,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x16235C9",
+"dir": "0x16235D5",
 "huella": "#dc58e35c",
 "es": "{KEY_00}MODO FORMA  {KEY_04}EVOS",
 "en": "{KEY_00}FORM MODE  {KEY_04}EVOs",
@@ -641,7 +641,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1639A29",
+"dir": "0x1639A35",
 "huella": "#4cd0b917",
 "es": "¿Qué pasa, qué pasa?\\pHe visto a un tipo muy sospechoso\\nmerodeando por el LABORATORIO del\\lPROF. COZMO…",
 "en": "Something’s happening,\\nand I don’t like it!\\pI’ve seen shady characters wandering\\nin and out of PROF. COZMO’s home…",
@@ -659,7 +659,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163A7E0",
+"dir": "0x163A7EC",
 "huella": "#11624ac0",
 "es": "¿Qué es lo que está de moda? ¡Pues\\n“{STR_VAR_1}”, claro!\\p¡No puedo imaginarme lo que sería la\\nvida sin “{STR_VAR_1}”!",
 "en": "What’s in vogue? Why, it has to be\\n“{STR_VAR_1}”!\\pI can’t imagine what life would be like\\nwithout “{STR_VAR_1}”!",
@@ -668,7 +668,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163B99E",
+"dir": "0x163B9AA",
 "huella": "#487526ee",
 "es": "¿Quieres un consejo?\\pDebes entrenar POKéMON\\nde distintos tipos de manera\\lequilibrada.\\pNo es buena idea tener un único\\nPOKéMON fuerte.\\pSi su tipo le pone en desventaja\\nen un combate, no tendrá\\lninguna oportunidad.",
 "en": "Want a tip for battling?\\pI’d say it’s raising different kinds\\nof POKéMON in a balanced manner.\\pIt’s no good to make just one\\nPOKéMON strong.\\pIf it has a type disadvantage,\\nit might not stand a chance.",
@@ -677,7 +677,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163BB9F",
+"dir": "0x163BBAB",
 "huella": "#e405d3b6",
 "es": "¡Chubidubidú!\\pAlgunos me llaman el “MACHACARROCAS”,\\npero me parece que no es respetuoso.\\pMerezco más consideración. Algo así\\ncomo el “MAESTRO GOLPE ROCA”.\\p¡Chubidubidú!\\pGuau, tus POKéMON parecen bastante\\nfuertes.\\p¡Así me gusta! ¡Como premio te doy\\nesta MÁQUINA OCULTA!",
 "en": "Woohoo!\\pI hear people call me the ROCK SMASH\\nGUY, but I find that sort of degrading.\\pI think I deserve a bit more respect,\\nlike maybe the ROCK SMASH DUDE.\\pWoohoo!\\pAnyways, your POKéMON look pretty\\nstrong.\\pI like that!\\nHere, take this HIDDEN MACHINE!",
@@ -686,7 +686,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163BD3B",
+"dir": "0x163BD47",
 "huella": "#28f184f5",
 "es": "¿Sabes que puedes luchar contra un\\namigo en el COLISEO?\\pCuando consigues un récord, lo ponen\\nen la pared para que lo vean todos.\\pImagínate el papelón si pierdes muchas\\nmás veces de las que ganas…",
 "en": "Did you know that you can link battle\\nat the COLOSSEUM here?\\pThey put up your record on the wall\\nfor everyone to see.\\pIt’s embarrassing if you lose more\\noften than you win…",
@@ -722,7 +722,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163D8AF",
+"dir": "0x163D8BB",
 "huella": "#c5a99a64",
 "es": "¡Je, je, je!\\pCon este METEORITO, lo del \\nMONTE CENIZO va a…",
 "en": "Hehehe!\\pWith this METEORITE, that thing in\\nMT. CHIMNEY will…",
@@ -731,7 +731,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1642B31",
+"dir": "0x1642B3D",
 "huella": "#ee4a5b2d",
 "es": "¡Eh!\\n¡Tu cara me suena!\\p¡Si estás por aquí, seguro que\\npretendes volver a fastidiarnos!\\pMequetrefe, ¿de veras piensas\\nque puedes vencer al EQUIPO AQUA?\\p¡Pues me parece a mí que no!\\p¡Tú flipas en colores, como los\\ndel EQUIPO MAGMA!\\pHablando del EQUIPO MAGMA, parece\\nque los han visto por CIUDAD ALGARIA.\\pMenuda panda de maleantes…\\n¡No deberían ni acercarse al mar!",
 "en": null,
@@ -749,7 +749,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163E230",
+"dir": "0x163E23C",
 "huella": "#4ad19ba2",
 "es": "¡Aquí ponemos a prueba la valentía\\nde los ENTRENADORES!\\p¡Te doy la bienvenida\\na la PIRÁMIDE BATALLA!\\pYo soy el guía de las\\nEXPEDICIONES de COMBATES.",
 "en": "Where the courage of TRAINERS\\nis put to the test!\\pWelcome to the BATTLE PYRAMID!\\pI am your guide to\\nthe Battle Quest.",
@@ -767,7 +767,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163E5FB",
+"dir": "0x163E607",
 "huella": "#4c4e24f2",
 "es": "¡Eh, qué tal! Si quieres saber algo sobre\\nel FRENTE de BATALLA, yo soy tu hombre.\\pSe puede decir que soy\\nel FOROFO del FRENTE.\\pSólo para asegurarme,\\ntú entrenas POKéMON, ¿verdad?\\pPues estaré encantado de contarte las\\núltimas noticias del FRENTE de BATALLA.",
 "en": "Howdy! When it comes to news about\\nthe BATTLE FRONTIER, I’m no. 1.\\pYou can think of me as\\nthe FRONTIER MANIAC.\\pJust checking, but you are a TRAINER,\\nisn’t that right?\\pI’ll happily share the hottest news\\nI gathered about the BATTLE FRONTIER.",
@@ -776,7 +776,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163E731",
+"dir": "0x163E73D",
 "huella": "#53940c3f",
 "es": "¡Je, je, je!\\n¡Yo puedo decirte lo que piensan los\\lPOKéMON sobre esto de los combates!\\pPorfa, ¿me dejas ver tus POKéMON?",
 "en": "Ehehe!\\nI can tell what POKéMON are thinking!\\pPlease!\\nCan I see your POKéMON?",
@@ -785,7 +785,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163EAD1",
+"dir": "0x163EADD",
 "huella": "#dbbd5cf1",
 "es": "¡Antes ha estado aquí alguien con un \\nPOKéMON que no había visto nunca!\\pPor lo menos nadie me habló de él\\nen la ESCUELA de ENTRENADORES.\\pYa me gustaría saber dónde se pueden\\npillar POKéMON como ése…",
 "en": "There was someone here using a \\nPOKéMON I’ve never seen before.\\pI never learned about it at\\nTRAINER’S SCHOOL at least.\\pI wonder where you can catch POKéMON\\nlike that.",
@@ -794,7 +794,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163EDD7",
+"dir": "0x163EDE3",
 "huella": "#e6c04716",
 "es": "¡Soy el BUSCATESOROS MARINOS!\\pSoy ese increíble tipo que bucea en las\\nprofundidades oceánicas en busca de\\lfabulosos tesoros sumergidos.",
 "en": "I’m the DIVING TREASURE HUNTER!\\pI’m the awesome dude who makes\\ndeep-sea dives to gather treasures\\lresting at the bottom.",
@@ -821,7 +821,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163EE82",
+"dir": "0x163EE8E",
 "huella": "#7e59ad7d",
 "es": "Hay una copia de SUPER MARIO BROS. 3\\nen la NES.\\pAl lado hay otra copia de\\nSUPER MARIO BROS. 3 con una nota.\\p“¡Enhorabuena, CAMPEÓN C.A.P. LUIGI!\\n¡Espero que tu hermano y tú os\\ldivirtáis mucho con vuestro DESEO!”\\p- PRINCESA PEACH",
 "en": "There’s a copy of SUPER MARIO BROS. 3\\nin the NES.\\pThere’s another copy of SUPER MARIO\\nBROS. 3 next to it with a note attached.\\p’Congratulations C.A.P. CHAMPION LUIGI!\\nI hope you and your brother have lots\\lof fun with your WISH!’\\p- PRINCESS PEACH",
@@ -929,7 +929,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x163F4F4",
+"dir": "0x163F500",
 "huella": "#2699f557",
 "es": "Bienvenido al CENTRO COMERCIAL de\\nCIUDAD DIAMANTE.",
 "en": "Welcome to the DIAMOND CITY\\nDepartment Store.",
@@ -1064,7 +1064,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1640002",
+"dir": "0x164000E",
 "huella": "#cd25ff6a",
 "es": "¿Qué es esto?\\n¿Qué he hecho?\\p¡Anda, qué guay! Me he construido mi\\npropio cuartel general aquí gracias a\\lun movimiento POKéMON.\\p¡Tengo una idea! Te daré esta MT para\\nque tú también te construyas el tuyo.",
 "en": "What’s that?\\nWhat am I doing?\\pI’m thinking about making my own room\\nhere using a POKéMON move.\\pI know! I’ll give you this TM.\\nWill you use it to make your own room?",
@@ -1073,7 +1073,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x16400CD",
+"dir": "0x16400D9",
 "huella": "#238429ed",
 "es": "Bienvenido al CLUB DE CABLE\\nDE CAPTURAS.\\p¿Qué servicio quieres usar?",
 "en": "Welcome to the CAPTURE CABLE\\nCLUB.\\pWhich of our services do you wish\\nto use?",
@@ -1082,7 +1082,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1640112",
+"dir": "0x164011E",
 "huella": "#4352997d",
 "es": "¡Hola! Tú has participado en un\\nCONCURSO POKéMON, ¿verdad?\\lSe ve por los POKéMON que tienes.\\pSoy reportero. Trabajo en una historia\\nsobre los CONCURSOS POKéMON.\\p¿Podría hacerte unas preguntas?",
 "en": "Oh, hello! You were in a POKéMON\\nCONTEST, weren’t you?\\lIt’s easy to tell from your POKéMON.\\pI’m a reporter. I’m working on a story\\non POKéMON CONTESTS.\\pIf I may, would you be willing to answer\\na few questions?",
@@ -1100,7 +1100,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15D978E",
+"dir": "0x15D9798",
 "huella": "#450d1a41",
 "es": "¡MARIO! ¡Ya era hora de que aparecieras!\\p¡Bienvenido a bordo del Cloudcutter,\\nmi dirigible y el Striker Stadium!\\p¡Vamos a pasarlo en grande luchando por\\ntu ESTRELLA DE PODER!\\pBien, pues…",
 "en": "MARIO! It’s about time you showed up!\\pWelcome aboard the Cloudcutter, my\\nairship and Striker Stadium!\\pWe’re going to have lots of fun fighting\\nfor your POWER STAR!\\pNow then…",
@@ -1109,7 +1109,7 @@
 {
 "nivel": "AVISO",
 "regla": "interjeccion_ingles",
-"dir": "0x15DD750",
+"dir": "0x15DD75A",
 "huella": "#ef2642f8",
 "es": "¡GAH!",
 "en": "GAH!",
@@ -1118,7 +1118,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x1640708",
+"dir": "0x1640714",
 "huella": "#8430eb7d",
 "es": "¡Bienvenido! ¿Quieres curar a tu equipo?",
 "en": "Welcome! Would you like to heal your\\nparty?",
@@ -1127,7 +1127,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15E289E",
+"dir": "0x15E28B1",
 "huella": "#f35e8dbb",
 "es": "¡Bienvenido! ¿Es tu primera vez en\\nNUEVA DONK?\\pVe al AYUNTAMIENTO, que siempre pasa\\nalgo divertido por allí.",
 "en": "Welcome! Is this your first time in NEW\\nDONK CITY?\\pHead to the CITY HALL, there’s usually\\nsomething fun happening there!",
@@ -1136,7 +1136,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x16409E3",
+"dir": "0x16409EF",
 "huella": "#0ce356e3",
 "es": "¿Estás listo para desafiarme?",
 "en": "Are you ready to challenge me?",
@@ -1145,7 +1145,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15E95CC",
+"dir": "0x15E95DF",
 "huella": "#8fd0a3c8",
 "es": "Debo advertirte, eso sí, que esta prueba\\nes distinta a las que has afrontado.\\pAdemás, podrás intentar capturar a esta.\\n¿Estás bien preparado?",
 "en": "I should warn you though, this trial is\\nunlike the other ones you’ve faced!\\pAlso, you’ll be allowed to try and catch\\nthis one! Are you properly prepared?",
@@ -1153,8 +1153,26 @@
 },
 {
 "nivel": "AVISO",
+"regla": "flecha",
+"dir": "0x15EBEC3",
+"huella": "#02bf161f",
+"es": "¿Piensas subir al segundo piso?\\nUn consejo: no tengas miedo de caerte.\\p¡Ah! Y siempre puedes HUIR de vuelta\\na esta zona de descanso, tú ya me\\lentiendes.",
+"en": "You thinking of proceeding to the\\nsecond floor? A word of advice: don’t\\lbe afraid to fall down.\\pOh, and you can also always ESCAPE back\\nto this rest area, if you know what I\\lmean.",
+"detalle": "palabra suelta en la última línea: «entiendes.»"
+},
+{
+"nivel": "AVISO",
+"regla": "flecha",
+"dir": "0x15EBEC3",
+"huella": "#02bf161f",
+"es": "¿Piensas subir al segundo piso?\\nUn consejo: no tengas miedo de caerte.\\p¡Ah! Y siempre puedes HUIR de vuelta\\na esta zona de descanso, tú ya me\\lentiendes.",
+"en": "You thinking of proceeding to the\\nsecond floor? A word of advice: don’t\\lbe afraid to fall down.\\pOh, and you can also always ESCAPE back\\nto this rest area, if you know what I\\lmean.",
+"detalle": "línea que acaba en «me» (corte tras artículo/pronombre)"
+},
+{
+"nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15EC85E",
+"dir": "0x15EC871",
 "huella": "#a67ef44e",
 "es": "¡Bienvenido a la tienda de combate!",
 "en": "Welcome to the battle shop!",
@@ -1163,7 +1181,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15EC882",
+"dir": "0x15EC895",
 "huella": "#13fc1e75",
 "es": "¡Bienvenido a la tienda de MT!",
 "en": "Welcome to the TM shop!",
@@ -1172,7 +1190,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15EC8A1",
+"dir": "0x15EC8B4",
 "huella": "#96f5ad86",
 "es": "¡Yoshi! (¡Bienvenido a la tienda\\nde tentempiés!)",
 "en": "Yoshi! (Welcome to the tasty snack\\nshop!)",
@@ -1181,7 +1199,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15ECC63",
+"dir": "0x15ECC76",
 "huella": "#c28b6242",
 "es": "Bienvenido, MARIO. Estás en COLINA\\nDEL CHAMPIÑÓN, donde se reúnen\\llos fuertes.",
 "en": "Welcome, MARIO. You stand on MUSHROOM\\nHILL, where the strong gather.",
@@ -1190,7 +1208,7 @@
 {
 "nivel": "AVISO",
 "regla": "interjeccion_ingles",
-"dir": "0x15ED631",
+"dir": "0x15ED644",
 "huella": "#65b9e584",
 "es": "¡GAH! ¡¿MARIO?! Espera, se supone que\\ndebo estar aquí, cálmate…\\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\\nen lugar del SEÑOR BOWSER. La PRINCESA\\llo invitó oficialmente a formar parte\\lde este llamado ’ALTO MANDO’, pero\\lestá siendo un tanto mal perdedor…\\l¡QUIERO DECIR, NO SE ENCUENTRA BIEN!\\p¡Y así! ¡Por eso estoy aquí!\\n¡Mis magistrales estrategias y yo\\lte derrotaremos por fin, MARIO!",
 "en": "GAH! MARIO?! Wait, I’m supposed to be\\nhere, calm down…\\pAhem! I, the honorable KAMEK, am here in\\nLORD BOWSER’S place. He was officially\\linvited by the PRINCESS to be a part of\\lthis so-called ’ELITE FOUR’, but he’s\\lbeing somewhat of a sore loser-I MEAN\\lHE’S NOT FEELING WELL!\\pAnd so! That is why I am here! Me and my\\nmasterful stratagems shall finally\\ldefeat you, MARIO!",
@@ -1199,7 +1217,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x1640AC8",
+"dir": "0x1640AD4",
 "huella": "#f98ab6db",
 "es": "Tú, que vas en busca de la fuerza…\\nbienvenido.\\pSi me ofreces una CHAPA, puedo\\naumentar el potencial de tu CAPTURA.\\l¿Qué me dices?",
 "en": "You who is in pursuit of strength…\\nwelcome.\\pIf you offer me a BOTTLE CAP, I can\\nraise the potential of your CAPTURE.\\lWhat say you?",
@@ -1208,7 +1226,7 @@
 {
 "nivel": "AVISO",
 "regla": "hijo_genero",
-"dir": "0x15F1084",
+"dir": "0x15F109C",
 "huella": "#3838f975",
 "es": "¿Reconoces a {STR_VAR_1}? Es el que ni tú\\nni LUIGI escogisteis en el 1-1. Bueno,\\lsu hijo, para ser exactos. Anda, cógelo,\\l¡que te ayude en tu viaje!\\pAhora tengo que volver a\\nmis investigaciones. ¡Vuelve cuando\\lhayas conseguido las 151 CAPTURAS\\ldel REINO CHAMPIÑÓN!",
 "en": "Recognize that {STR_VAR_1}? It’s\\nthe one neither you nor LUIGI choose\\lback at 1-1! Well, their child, to be\\lprecise. Go ahead and take it, let it\\lhelp you on your journey!\\pNow then, I really must be returning to\\nmy research. Come back once you’ve\\lobtained all 151 CAPTURES of the\\lMUSHROOM KINGDOM!",
@@ -1217,7 +1235,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15F1968",
+"dir": "0x15F1980",
 "huella": "#54bf512d",
 "es": "¡Sigues tan fuerte como siempre, veo!\\nBueno, a estas alturas estás pasado de\\lnivel, de todos modos.\\pVuelve si alguna vez quieres desafiarme\\nde nuevo.",
 "en": "Still as strong as ever, I see! Well, by\\nthis point you’re like overleveled\\lanyways.\\pCome back if you ever want to challenge\\nme again!",
@@ -1226,7 +1244,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x15F34C8",
+"dir": "0x15F34E0",
 "huella": "#7d95f7a5",
 "es": "¡Dato curioso número 4!\\pAlgunos sprites shiny tienen referencias\\no detalles secretos.\\p¿Oh, esperas que te diga cuáles son?\\nEso le quita la gracia.\\p¿No me crees? Consigues un MINION\\nvariocolor tras completar cierta misión\\lsecundaria de Despicable.\\p¡Buena suerte! :)",
 "en": "Fun Fact Number 4!\\pSome shiny sprites have references or\\nsecret details!\\pOh, do you expect me to say what they\\nare? That takes away the fun of it\\pDon’t believe me? You get a shiny\\nMINION after finishing a certain\\lDespicable sidequest.\\pGood Luck :)",
@@ -1235,7 +1253,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15F5105",
+"dir": "0x15F511D",
 "huella": "#ffe15d09",
 "es": "¡Bienvenido a la ZONA DE TELETRANSPORTE!\\nPor desgracia, ahora mismo estamos\\len mantenimiento.\\pSi quieres ir al CASTILLO de PEACH,\\nsal del pueblo por la salida este.",
 "en": "Welcome to the WARP ZONE!\\nUnfortunately, we’re currently\\lundergoing maintenance.\\pIf you’d like to go to PEACH’S CASTLE,\\nplease exit the town using the east\\lexit.",
@@ -1244,7 +1262,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x1640BBE",
+"dir": "0x1640BCA",
 "huella": "#72f89022",
 "es": "¡Bienvenido a la ZONA DE TELETRANSPORTE!\\nPasa a la sala de detrás de mí para\\lencontrar las TUBERÍAS.",
 "en": "Welcome to the WARP ZONE! Please head\\ninto the room behind me to find the\\lWARP PIPES.",
@@ -1253,7 +1271,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15F5298",
+"dir": "0x15F52B0",
 "huella": "#a9e4cbb2",
 "es": "Antes de que te vayas, debo avisarte de\\nque la TUBERÍA no funciona bien.\\pEn lugar de ir al REINO URBANO,\\nahora mismo va al REINO DE LAS ARENAS.\\lTengo a otros fontaneros que vienen a\\larreglarla, porque sé que estás ocupado\\lcon el DESAFÍO C.A.P.\\pSigues pudiendo llegar al REINO URBANO\\npasando por el REINO DE LAS ARENAS,\\lpero tendrás que cruzar antes\\lel desierto.\\p¡Buena suerte!",
 "en": "Before you go, I should let you know\\nthat the WARP PIPE isn’t working\\lproperly.\\pInstead of going to the METRO KINGDOM,\\nit’s currently going to the SAND\\lKINGDOM. I have some other plumbers\\lcoming over to fix it because I know\\lyou’re busy with the C.A.P. CHALLENGE.\\pYou can still get to the METRO KINGDOM\\nby passing through SAND KINGDOM, but\\lyou’ll have to cross the desert first.\\pGood luck!",
@@ -1262,7 +1280,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15F5C55",
+"dir": "0x15F5C6D",
 "huella": "#cbc7b00c",
 "es": "¡Pero mira que eres tonto! ¡Nos largamos!\\n¡Ni se te ocurra contarle nada de esto\\lal jefe!",
 "en": "You dolt! We bail! Never tell da boss any\\nof this!",
@@ -1271,7 +1289,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x1640F4A",
+"dir": "0x1640F56",
 "huella": "#3acb7589",
 "es": "Este panel acelerador lleva hasta\\nel CAMPEÓN. ¿Estás listo?",
 "en": "This boost panel leads to the CHAMPION.\\nAre you ready?",
@@ -1280,7 +1298,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15FB419",
+"dir": "0x15FB425",
 "huella": "#bfee2acd",
 "es": "¡Bienvenido a la ARENA DOJO! ¡Oh,\\nno me lo creo! ¡Eres el GRAN GONZÁLEZ!\\l¿Por fin vuelves a la lucha?",
 "en": "Welcome to the GLITZ PIT!\\nOh, no way! You’re the GREAT GONZALES!\\lAre you finally making your comeback?",
@@ -1289,7 +1307,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15FB7D1",
+"dir": "0x15FB7DD",
 "huella": "#96f5ad86",
 "es": "¡Yoshi! (¡Bienvenido a la tienda\\nde tentempiés!)",
 "en": "Yoshi! (Welcome to the tasty snack\\nshop!)",
@@ -1298,7 +1316,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x15FBA1F",
+"dir": "0x15FBA2B",
 "huella": "#c06f5510",
 "es": "Bienvenido de nuevo a la ARENA DOJO,\\nMARIO… quiero decir, el GRAN GONZÁLEZ.",
 "en": "Welcome back to the GLITZ PIT, MARIO-I\\nmean the GREAT GONZALES.",
@@ -1307,7 +1325,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_jugador",
-"dir": "0x1640F86",
+"dir": "0x1640F92",
 "huella": "#1a7fc18d",
 "es": "¡Hola, MARIO! ¡Bienvenido al CLUB\\nDE CONEXIÓN! Todo lo de aquí arriba\\ldebería funcionar bastante bien,\\lpero ten en cuenta lo siguiente:\\pNo nos hacemos responsables\\nde los fallos que puedan surgir\\lal usar el intercambio o el combate\\lpor conexión en SUPER MARIOMON.\\l¡Esperamos que todo funcione bien y\\lque te diviertas!",
 "en": "Hey MARIO! Welcome to the LINKING\\nCLUB! Everything up here should work\\lwell enough, but please be aware of the\\lfollowing!:\\pWe are not responsible for any bugs\\nthat may occur while using the link\\ltrade or battle features while playing\\lSUPER MARIOMON. We hope everything\\lworks out and you’re able to have fun\\lwith it!",
@@ -1316,7 +1334,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1641698",
+"dir": "0x16416A4",
 "huella": "#6f3abfe4",
 "es": "… … … … … ¡Pip!\\p\\nHa llamado a NEW DONK COMPUTING\\lSOLUTIONS. Deje su mensaje.\\p\\l{FONT 00}Venga, tío, tú puedes.\\p\\l{FONT 01}¿Eres un Kong? ¡Porque me\\ntienes loquito como una banana!\\p\\l{FONT 00}Tío… ¡BIEN!\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
 "en": "… … … … … Beep!\\p\\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\\p\\l{FONT 00}Ok bro you got this.\\p\\l{FONT 01}Are you a Kong? Because I think you’re bananas!\\p\\l{FONT 00}Bro… NICE!\\p\\l… … … … … …\\n… … … … … … Click!",
@@ -1325,7 +1343,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x16419CA",
+"dir": "0x16419D6",
 "huella": "#0927baeb",
 "es": "… … … … … ¡Pip!\\p\\n¿Hola? ¡Menos mal, alguien lo\\nha cogido!\\pSoy un príncipe de SOLTITLÁN y llamo\\npara guardar mi oro en un sitio\\lseguro. ¿Puedo confiar en ti?\\p\\l¿Sí? ¡Oh, estupendo! Ahora mismo\\nte hago una transferencia a tu\\lcuenta. ¡Muchísimas gracias!",
 "en": "… … … … … Beep!\\p\\nHello? Oh thank goodness, someone picked up!\\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\\p\\lI can?! Oh wonderful, I’ll wire the money to your account right away. Thanks so much!",
@@ -1334,7 +1352,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x16419CA",
+"dir": "0x16419D6",
 "huella": "#0927baeb",
 "es": "… … … … … ¡Pip!\\p\\n¿Hola? ¡Menos mal, alguien lo\\nha cogido!\\pSoy un príncipe de SOLTITLÁN y llamo\\npara guardar mi oro en un sitio\\lseguro. ¿Puedo confiar en ti?\\p\\l¿Sí? ¡Oh, estupendo! Ahora mismo\\nte hago una transferencia a tu\\lcuenta. ¡Muchísimas gracias!",
 "en": "… … … … … Beep!\\p\\nHello? Oh thank goodness, someone picked up!\\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\\p\\lI can?! Oh wonderful, I’ll wire the money to your account right away. Thanks so much!",
@@ -2018,7 +2036,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x161BFB6",
+"dir": "0x161BFC2",
 "huella": "#48920336",
 "es": "MYSTERY GIFT no se puede usar mientras\\nel Adaptador inalámbrico esté conectado.",
 "en": "MYSTERY GIFT can’t be used while\\nthe Wireless Adapter is attached.",
@@ -2054,7 +2072,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x15D94C3",
+"dir": "0x15D94CD",
 "huella": "#4f5da63a",
 "es": "¡UF! Sigo sin estar a tu altura,\\nMARIO. ¡Es de lo más frustrante!\\lParece que nunca voy a poder plantarle\\lcara al CHAMPION, pero supongo que\\llas reglas son las reglas. Toma, aun así\\ldebería darte algo por haberme ganado.",
 "en": "UGH! I’m still no match for you, MARIO.\\nWhich is really frustrating! It feels\\llike I’m never gonna be able to stand up\\lto the CHAMPION, but I suppose rules\\lare rules. Here, I should still give you\\lsomething for beating me.",
@@ -2063,7 +2081,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x15DCCE9",
+"dir": "0x15DCCF3",
 "huella": "#8c58173d",
 "es": "¡¿Has conseguido sacar a Captain Toad\\ndel Mundo 5?!?!?\\pPor favor, informa de este error en\\nel servidor de Discord de Too Many\\lProductions, con los pasos que\\lseguiste para lograrlo.\\pTe devuelvo al 5-1…",
 "en": "You managed to get Captain Toad out of\\nWorld 5?!?!?\\pPlease report this bug to the Too Many\\nProductions discord server with steps\\lon how you accomplished it.\\pWarping you back 5-1…",
@@ -2072,7 +2090,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x1641698",
+"dir": "0x16416A4",
 "huella": "#6f3abfe4",
 "es": "… … … … … ¡Pip!\\p\\nHa llamado a NEW DONK COMPUTING\\lSOLUTIONS. Deje su mensaje.\\p\\l{FONT 00}Venga, tío, tú puedes.\\p\\l{FONT 01}¿Eres un Kong? ¡Porque me\\ntienes loquito como una banana!\\p\\l{FONT 00}Tío… ¡BIEN!\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
 "en": "… … … … … Beep!\\p\\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\\p\\l{FONT 00}Ok bro you got this.\\p\\l{FONT 01}Are you a Kong? Because I think you’re bananas!\\p\\l{FONT 00}Bro… NICE!\\p\\l… … … … … …\\n… … … … … … Click!",
@@ -2081,7 +2099,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x1641894",
+"dir": "0x16418A0",
 "huella": "#8db7e760",
 "es": "… … … … … ¡Pip!\\p\\n¿H-hola? ¿Son las oficinas de\\nNEW DONK THERAPY?\\p¿No?\\n¿Eres MARIO?\\p\\lTío… ¿Por qué contestas llamadas\\nde un edificio de oficinas?\\pPues si tantas ganas tienes de\\ncontestar, podrías coger el teléfono\\len casa de vez en cuando en vez\\lde dejarme hacerlo siempre a mí.\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
 "en": "… … … … … Beep!\\p\\nH-Hello? Is this the\\nNEW DONK THERAPY offices?\\pNo?\\nThis is MARIO?!\\p\\lBro… Why are you answering calls for\\nan office building?\\pWell, if you wanna take some calls,\\nyou could try picking up the phone\\lback home once in a while instead of letting\\lme do it all the time.\\p\\l… … … … … …\\n… … … … … … Click!",
@@ -2090,7 +2108,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16153D8",
+"dir": "0x16153E4",
 "huella": "#5d0db854",
 "es": "¡{PH_10} está concentrándose!",
 "en": "{PH_10} is getting\\npumped!",
@@ -2099,7 +2117,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16155A4",
+"dir": "0x16155B0",
 "huella": "#4d243dc4",
 "es": "¡{PH_0F} ha acumulado RESERVA {PH_00}!",
 "en": "{PH_0F} stockpiled\\n{PH_00}!",
@@ -2108,7 +2126,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161599D",
+"dir": "0x16159A9",
 "huella": "#7fd6af29",
 "es": "¡{PH_13} sufre daño por las PÚAS!",
 "en": "{PH_13} is hurt\\nby spikes!",
@@ -2117,7 +2135,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615AB6",
+"dir": "0x1615AC2",
 "huella": "#2fa0e7c5",
 "es": "¡{PH_0F} ha eliminado las PÚAS!",
 "en": "{PH_0F} blew away\\nspikes!",
@@ -2126,7 +2144,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615B42",
+"dir": "0x1615B4E",
 "huella": "#dfd9ef03",
 "es": "¡{PH_10} se ha convertido en\\nel centro de atención!",
 "en": "{PH_10} became the\\ncenter of attention!",
@@ -2135,7 +2153,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615C22",
+"dir": "0x1615C2E",
 "huella": "#c0b96d5d",
 "es": "¡{PH_10} ha caído en la MOFA!",
 "en": "{PH_10} fell for\\nthe Taunt!",
@@ -2144,7 +2162,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1616306",
+"dir": "0x1616312",
 "huella": "#1222422a",
 "es": "¡{PH_0F} ha sufrido daño por {PH_00}\\nde {PH_10}!",
 "en": "{PH_0F} was hurt by\\n{PH_10}’s {PH_00}!",
@@ -2153,7 +2171,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16176E7",
+"dir": "0x16176F3",
 "huella": "#026c5a61",
 "es": "¡{PH_10} ha aguantado el golpe\\nusando {PH_19}!",
 "en": "{PH_10} endured\\nthe hit using {PH_19}!",
@@ -2162,7 +2180,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617755",
+"dir": "0x1617761",
 "huella": "#b6561318",
 "es": "¡{PH_11} ha sido gravemente\\nenvenenado por {PH_16}!",
 "en": "{PH_11} was badly\\npoisoned by the {PH_16}!",
@@ -2171,7 +2189,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16177D2",
+"dir": "0x16177DE",
 "huella": "#9c899471",
 "es": "¡{PH_10} ha sido identificado!",
 "en": "{PH_10} was\\nidentified!",
@@ -2180,7 +2198,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617B5B",
+"dir": "0x1617B67",
 "huella": "#ad015b65",
 "es": "¡{PH_10} ha quedado atrapado por\\nun remolino de magma!",
 "en": "{PH_10} became\\ntrapped by swirling magma!",
@@ -2189,7 +2207,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617BCD",
+"dir": "0x1617BD9",
 "huella": "#0e35d935",
 "es": "¡{PH_0F} ha compartido su guardia\\ncon el objetivo!",
 "en": "{PH_0F} shared its\\nguard with the target!",
@@ -2198,7 +2216,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617BFB",
+"dir": "0x1617C07",
 "huella": "#2fe160a0",
 "es": "¡{PH_0F} ha compartido su poder\\ncon el objetivo!",
 "en": "{PH_0F} shared its\\npower with the target!",
@@ -2207,7 +2225,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617C88",
+"dir": "0x1617C94",
 "huella": "#ad847784",
 "es": "¡{PH_10} ha sido lanzado al aire!",
 "en": "{PH_10} was hurled\\ninto the air!",
@@ -2216,7 +2234,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617CF0",
+"dir": "0x1617CFC",
 "huella": "#b70b882f",
 "es": "¡{PH_10} ha caído en picado!",
 "en": "{PH_10} fell\\nstraight down!",
@@ -2225,7 +2243,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617D08",
+"dir": "0x1617D14",
 "huella": "#b41527f7",
 "es": "¡{PH_10} se ha transformado en\\ntipo {PH_00}!",
 "en": "{PH_10} transformed\\ninto the {PH_00} type!",
@@ -2234,7 +2252,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617D2B",
+"dir": "0x1617D37",
 "huella": "#617ef9f3",
 "es": "¡{PH_10} ha adquirido Simple!",
 "en": "{PH_10} acquired\\nSimple!",
@@ -2243,7 +2261,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617ED1",
+"dir": "0x1617EDD",
 "huella": "#9699a2a4",
 "es": "¡{PH_00} de {PH_0F} se ha agotado!",
 "en": "{PH_0F}’s {PH_00}\\nwore off!",
@@ -2252,7 +2270,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618342",
+"dir": "0x161834E",
 "huella": "#133a7365",
 "es": "¡{PH_0F} por fin se ha puesto\\nlas pilas!",
 "en": "{PH_0F} finally got\\nits act together!",
@@ -2261,7 +2279,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16185A0",
+"dir": "0x16185AC",
 "huella": "#773386e6",
 "es": "¡{PH_13} ha sido envenenado!",
 "en": "{PH_13} was poisoned!",
@@ -2270,7 +2288,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16185B8",
+"dir": "0x16185C4",
 "huella": "#0d581019",
 "es": "¡{PH_13} ha quedado atrapado en\\nuna RED VISCOSA!",
 "en": "{PH_13} was\\ncaught in a Sticky Web!",
@@ -2279,7 +2297,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618694",
+"dir": "0x16186A0",
 "huella": "#20fcba3b",
 "es": "¡{PH_00} de {PH_10} no puede subir más!",
 "en": "{PH_10}’s {PH_00}\\nwon’t go higher!",
@@ -2288,7 +2306,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618C4D",
+"dir": "0x1618C59",
 "huella": "#f9db754c",
 "es": "¡{PH_10} ha caído en el AMAGO!",
 "en": "{PH_10} fell for\\nthe feint!",
@@ -2297,7 +2315,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618D81",
+"dir": "0x1618D8D",
 "huella": "#bf2fe1ff",
 "es": "¡{PH_0F} se cura gracias al CAMPO\\nDE HIERBA!",
 "en": "{PH_0F} is healed\\nby the grassy terrain!",
@@ -2306,7 +2324,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618E8B",
+"dir": "0x1618E97",
 "huella": "#0c142bff",
 "es": "¡{PH_0F} ha usado el movimiento\\nindicado por {PH_00}!",
 "en": "{PH_0F} used the move\\ninstructed by {PH_00}!",
@@ -2315,7 +2333,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617EEA",
+"dir": "0x1617EF6",
 "huella": "#dcdd4c03",
 "es": "¡{PH_0F} puede volver a usar\\nmovimientos de sonido!",
 "en": "{PH_0F} can\\nuse sound-based moves again!",
@@ -2324,7 +2342,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618FD2",
+"dir": "0x1618FDE",
 "huella": "#92db0658",
 "es": "¡{PH_0F} ha curado el problema\\nde {PH_10}!",
 "en": "{PH_0F} cured\\n{PH_10}’s problem!",
@@ -2333,7 +2351,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16190AD",
+"dir": "0x16190B9",
 "huella": "#d942f41e",
 "es": "¡{PH_13} se ha enamorado gracias\\na {PH_16}!",
 "en": "{PH_13} fell in love\\nfrom the {PH_16}!",
@@ -2342,7 +2360,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16190F5",
+"dir": "0x1619101",
 "huella": "#cfefbc97",
 "es": "¡{PH_00} de {PH_10} no ha bajado!",
 "en": "{PH_10}’s {PH_00}\\nwas not lowered!",
@@ -2351,7 +2369,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619175",
+"dir": "0x1619181",
 "huella": "#adcb2e1f",
 "es": "¡{PH_13} irradia un aura oscura!",
 "en": "{PH_13} is radiating\\na dark aura!",
@@ -2360,7 +2378,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619191",
+"dir": "0x161919D",
 "huella": "#d9536c6e",
 "es": "¡{PH_13} irradia un aura feérica!",
 "en": "{PH_13} is radiating\\na fairy aura!",
@@ -2369,7 +2387,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16191AE",
+"dir": "0x16191BA",
 "huella": "#d228f2a7",
 "es": "¡{PH_13} ha invertido las auras de\\ntodas las demás CAPTURAS!",
 "en": "{PH_13} reversed all\\nother Pokémon’s auras!",
@@ -2378,7 +2396,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16191E6",
+"dir": "0x16191F2",
 "huella": "#ab11cd60",
 "es": "¡{PH_13} se está adormilando!",
 "en": "{PH_13} is drowsing!",
@@ -2387,7 +2405,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161939B",
+"dir": "0x16193A7",
 "huella": "#66b888f7",
 "es": "¡{PH_13} se ha librado de la MOFA!",
 "en": "{PH_13} shook off\\nthe taunt!",
@@ -2396,7 +2414,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619615",
+"dir": "0x1619621",
 "huella": "#19a7b390",
 "es": "¡{PH_13} sale del combate gracias\\na {PH_16}!",
 "en": "{PH_13} is switched\\nout with the {PH_16}!",
@@ -2405,7 +2423,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161965A",
+"dir": "0x1619666",
 "huella": "#e6710483",
 "es": "¡{PH_0F} ya no está sometido\\na TORMENTO!",
 "en": "{PH_0F} is\\ntormented no more!",
@@ -2414,7 +2432,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619ADD",
+"dir": "0x1619AE9",
 "huella": "#141157af",
 "es": "¡El tipo de {PH_13} ha cambiado\\na {PH_00}!",
 "en": "{PH_13}’s type\\nchanged to {PH_00}!",
@@ -2423,7 +2441,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619B53",
+"dir": "0x1619B5F",
 "huella": "#ab1602a1",
 "es": "¡{PH_10} se ha vuelto más débil\\nal fuego!",
 "en": "{PH_10} became\\nweaker to fire!",
@@ -2432,7 +2450,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619B78",
+"dir": "0x1619B84",
 "huella": "#4b787835",
 "es": "¡{PH_10} está a punto de recibir\\nel ataque de su {PH_00}!",
 "en": "{PH_10} is about\\nto be attacked by its {PH_00}!",
@@ -2441,7 +2459,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16152BB",
+"dir": "0x16152C7",
 "huella": "#98639cec",
 "es": "¡{PH_10} ha quedado atrapado en\\nun CEPO!",
 "en": "{PH_10} got trapped\\nby a snap trap!",
@@ -2450,7 +2468,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619C8F",
+"dir": "0x1619C9B",
 "huella": "#37db8208",
 "es": "¡{PH_0F} ha empezado a calentar\\nsu pico!",
 "en": "{PH_0F} started\\nheating up its beak!",
@@ -2459,7 +2477,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16193DB",
+"dir": "0x16193E7",
 "huella": "#23e0a3d4",
 "es": "¡{PH_0F} se rodea de su Z-Power!",
 "en": "{PH_0F} surrounds\\nitself with its Z-Power!",
@@ -2468,7 +2486,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16193F7",
+"dir": "0x1619403",
 "huella": "#80018e88",
 "es": "¡{PH_0F} desata su movimiento Z\\ncon toda su fuerza!",
 "en": "{PH_0F} unleashes\\nits full-force Z-Move!",
@@ -2477,7 +2495,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16194FD",
+"dir": "0x1619509",
 "huella": "#4ad3d3cb",
 "es": "¡{PH_13} ha restaurado sus PS\\ngracias a su Z-Power!",
 "en": "{PH_13} restored its\\nHP using its Z-Power!",
@@ -2486,7 +2504,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619CF9",
+"dir": "0x1619D05",
 "huella": "#b0270a5b",
 "es": "¡{PH_0F} ha conseguido expulsar\\nel veneno!",
 "en": "{PH_0F} managed to\\nexpel the poison!",
@@ -2495,7 +2513,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A036",
+"dir": "0x161A042",
 "huella": "#1b96a15f",
 "es": "¡El efecto de RESERVA de {PH_0F}\\nse ha agotado!",
 "en": "{PH_0F}’s stockpiled\\neffect wore off!",
@@ -2504,7 +2522,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16174B0",
+"dir": "0x16174BC",
 "huella": "#fc580c84",
 "es": "¡{PH_16} de {PH_13} ha curado\\nsu congelación!",
 "en": "{PH_13}’s {PH_16}\\nhealed its frostbite!",
@@ -2513,7 +2531,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A264",
+"dir": "0x161A270",
 "huella": "#a555023f",
 "es": "¡{PH_13} ha copiado los cambios de\\nestadísticas de su rival!",
 "en": "{PH_13} copied its\\nopponent’s stat changes!",
@@ -2522,7 +2540,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A32F",
+"dir": "0x161A33B",
 "huella": "#11212821",
 "es": "{PH_0F} espera el movimiento\\nde {PH_0E}…{PAUSE 10}",
 "en": "{PH_0F} is waiting for\\n{PH_0E}’s move…{PAUSE 10}",
@@ -2531,7 +2549,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A3ED",
+"dir": "0x161A3F9",
 "huella": "#7d19a0b2",
 "es": "¡{PH_0F} ha sufrido daño por el mar\\nde fuego!",
 "en": "{PH_0F} was hurt\\nby the sea of fire!",
@@ -2540,47 +2558,47 @@
 {
 "nivel": "AVISO",
 "regla": "frase_variantes",
-"dir": "0x1616F71",
+"dir": "0x1616F7D",
 "huella": "#f19b1256",
 "es": "¡{PH_20} envió\\na {RIVAL}!",
 "en": "{PH_20} sent out\\n{RIVAL}!",
-"detalle": "«{PH_20} sent out\\n{RIVAL}!» tiene 3 traducciones: «¡{PH_20} envió\\na {RIVAL}!» ×3 (0x1616F71, 0x1616FC6, 0x1616FB6); «¡{RIVAL} es la CAPTURA enviada \\npor {PH_1C} {PH_1D}!» ×2 (0x1616F13, 0x161B92C); «¡{PH_1C} {PH_1D} ha sacado\\na {PH_00}!» ×1 (0x1616F5A)"
+"detalle": "«{PH_20} sent out\\n{RIVAL}!» tiene 3 traducciones: «¡{PH_20} envió\\na {RIVAL}!» ×3 (0x1616F7D, 0x1616FD2, 0x1616FC2); «¡{RIVAL} es la CAPTURA enviada \\npor {PH_1C} {PH_1D}!» ×2 (0x1616F1F, 0x161B938); «¡{PH_1C} {PH_1D} ha sacado\\na {PH_00}!» ×1 (0x1616F66)"
 },
 {
 "nivel": "AVISO",
 "regla": "reapuntado_falso",
 "dir": "0x34FF74",
-"huella": "#79cc7397",
-"es": "(palabra 7E 03 35 08 → 4A AE 5D 09 cambiada como si fuera puntero al texto movido)",
+"huella": "#32c55685",
+"es": "(palabra 7E 03 35 08 → 54 AE 5D 09 cambiada como si fuera puntero al texto movido)",
 "en": "CAPTAIN TOAD",
-"detalle": "palabra 7E 03 35 08 → 4A AE 5D 09 cambiada como si fuera puntero al texto movido «CAPTAIN TOAD»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
+"detalle": "palabra 7E 03 35 08 → 54 AE 5D 09 cambiada como si fuera puntero al texto movido «CAPTAIN TOAD»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
 },
 {
 "nivel": "AVISO",
 "regla": "reapuntado_falso",
 "dir": "0x373ABC",
-"huella": "#2d0ee61a",
-"es": "(palabra 47 43 37 08 → 69 0C 5F 09 cambiada como si fuera puntero al texto movido)",
+"huella": "#57322c76",
+"es": "(palabra 47 43 37 08 → 81 0C 5F 09 cambiada como si fuera puntero al texto movido)",
 "en": "E. GADD",
-"detalle": "palabra 47 43 37 08 → 69 0C 5F 09 cambiada como si fuera puntero al texto movido «E. GADD»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
+"detalle": "palabra 47 43 37 08 → 81 0C 5F 09 cambiada como si fuera puntero al texto movido «E. GADD»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
 },
 {
 "nivel": "AVISO",
 "regla": "reapuntado_falso",
 "dir": "0x3821D8",
-"huella": "#550b3169",
-"es": "(palabra A1 24 38 08 → CA 9F 5F 09 cambiada como si fuera puntero al texto movido)",
+"huella": "#6926f421",
+"es": "(palabra A1 24 38 08 → D6 9F 5F 09 cambiada como si fuera puntero al texto movido)",
 "en": "Right -> Left",
-"detalle": "palabra A1 24 38 08 → CA 9F 5F 09 cambiada como si fuera puntero al texto movido «Right -> Left»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
+"detalle": "palabra A1 24 38 08 → D6 9F 5F 09 cambiada como si fuera puntero al texto movido «Right -> Left»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
 },
 {
 "nivel": "AVISO",
 "regla": "reapuntado_falso",
 "dir": "0x3825DC",
-"huella": "#f1cd169e",
-"es": "(palabra B5 28 38 08 → 89 A0 5F 09 cambiada como si fuera puntero al texto movido)",
+"huella": "#35d77fd2",
+"es": "(palabra B5 28 38 08 → 95 A0 5F 09 cambiada como si fuera puntero al texto movido)",
 "en": "Second Object...",
-"detalle": "palabra B5 28 38 08 → 89 A0 5F 09 cambiada como si fuera puntero al texto movido «Second Object...»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
+"detalle": "palabra B5 28 38 08 → 95 A0 5F 09 cambiada como si fuera puntero al texto movido «Second Object...»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
 },
 {
 "nivel": "AVISO",
@@ -2657,7 +2675,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE1BF",
+"dir": "0x15FE1CB",
 "huella": "#4149481f",
 "es": "Volador",
 "en": "Flying",
@@ -2666,7 +2684,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE1E0",
+"dir": "0x15FE1EC",
 "huella": "#80e9a56c",
 "es": "Fantasma",
 "en": "Ghost",
@@ -2675,7 +2693,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE21C",
+"dir": "0x15FE228",
 "huella": "#a572b0af",
 "es": "Siniestro",
 "en": "Dark",
@@ -2684,7 +2702,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE185",
+"dir": "0x15FE191",
 "huella": "#9c8fd814",
 "es": "Fotodestrucción Apocalíptica",
 "en": "Light That Burns The Sky",
@@ -2693,7 +2711,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x1602D2B",
+"dir": "0x1602D37",
 "huella": "#ef086387",
 "es": "Tortuga que cabalga sobre una nube. Lanza\\nhuevos de Pinchón para atacar; al eclosionar se\\nconvierten en Pinchones. En gran número,\\nabruman rápido a sus enemigos.",
 "en": "A turtle riding a cloud. It throws\\nSpiny Eggs to attack, which eventually\\nhatch and turn into Spinies; in large\\nnumbers, they quickly overwhelm foes.",
@@ -2702,7 +2720,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x161F450",
+"dir": "0x161F45C",
 "huella": "#bedc9e15",
 "es": "Guarda CAPTURAS del equipo en las CAJAS.",
 "en": "Store CAPTURES in your party in BOXES.",
@@ -2711,7 +2729,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x161EE06",
+"dir": "0x161EE12",
 "huella": "#134689a2",
 "es": "FOSO: EXPLORADORES",
 "en": "PIT: EXPLORERS",
@@ -2720,7 +2738,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x1610634",
+"dir": "0x1610640",
 "huella": "#adb741a7",
 "es": "ACADEMIA DIAMANTE",
 "en": "DIAMOND ACADEMY",
