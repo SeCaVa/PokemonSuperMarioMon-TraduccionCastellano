@@ -27,14 +27,14 @@ body:
     attributes:
       label: Versión de la traducción
       description: Sale en el nombre del parche o de la release que descargaste.
-      placeholder: "v0.4"
+      placeholder: "v0.41"
     validations:
       required: true
   - type: dropdown
     id: parcheo
     attributes:
       label: ¿Cómo aplicaste el parche?
-      description: "El parche va sobre Pokémon - Emerald Version (USA, Europe) (CRC32 1F1C08FB). La ROM resultante de la v0.4 tiene CRC32 C5873E9F."
+      description: "El parche va sobre Pokémon - Emerald Version (USA, Europe) (CRC32 1F1C08FB). La ROM resultante de la v0.41 tiene CRC32 25F7E9B3."
       options:
         - "Parcheador web de SeCaVa (secava.github.io/secava-parcheador)"
         - "Rom Patcher JS"
@@ -54,7 +54,7 @@ body:
     attributes:
       label: CRC32 de tu ROM parcheada (si lo sabes)
       description: El parcheador web y Rom Patcher JS lo enseñan. Ayuda a saber si la ROM está bien.
-      placeholder: "C5873E9F"
+      placeholder: "25F7E9B3"
   - type: dropdown
     id: emulador
     attributes:
