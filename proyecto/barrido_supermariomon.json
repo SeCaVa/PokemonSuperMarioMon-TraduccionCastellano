@@ -1,5 +1,7 @@
 {
  "_comentario": "Pokémon SuperMarioMon 1.5.2 (Esmeralda, motor em). ROM EN = Esmeralda USA + super-mariomon-v1.5.2-Anniversary.bps, CRC32 6B1D4A0F.",
+ "_protagonista": "Mario, siempre chico (SeCaVa 22-nov-2026): vocativo_jugador y genero_jugador no miran el masculino al jugador",
+ "protagonista": "chico",
  "excepciones": {
   "ingles:#1a74a44a": "0x888890 «Can’t call opponent here.»: texto del PokéNav sin uso, en inglés también en la Esmeralda ES oficial; solo lo «apuntaba» un falso puntero dentro de un gráfico (0x4C2EF4, vetado en v0.3)",
   "haber:#07990b21": "oficial Esmeralda ES: «había» = existían, «construidas» es adjetivo, no participio de haber",
