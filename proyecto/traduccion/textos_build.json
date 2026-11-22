@@ -3453,7 +3453,7 @@
   "id": "0x234598",
   "clase": "dialogo",
   "en": "This is CYCLING ROAD.\\pIf you were to ride from MAUVILLE to\\nSLATEPORT on a MACH BIKE, you would\\lbe rated for the number of collisions\\land your total time.",
-  "es": "Esto es CYCLING ROAD.\\pSi fueras de CIUDAD MALVALONA a\\nCIUDAD PORTUAL en BICI CARRERA,\\lte valorarían según el número de\\lchoques y el tiempo total.",
+  "es": "Esto es el PASEO BICI.\\pSi fueras de CIUDAD MALVALONA a\\nCIUDAD PORTUAL en BICI CARRERA,\\lte valorarían según el número de\\lchoques y el tiempo total.",
   "fuente": "nuevo"
  },
  {
@@ -16514,7 +16514,7 @@
   "id": "0x280BDE",
   "clase": "dialogo",
   "en": "Sorry, you are playing with\\nthe POKéCENTER challenge!",
-  "es": "¡Lo siento, estás jugando al desafío\\ndel CENTRO POKéMON!",
+  "es": "¡Lo siento, estás jugando con el desafío\\ndel CENTRO POKéMON!",
   "fuente": "nuevo"
  },
  {
@@ -17228,7 +17228,7 @@
   "id": "0x284C3D",
   "clase": "dialogo",
   "en": "The BATTLE TOWER’s MULTI BATTLE\\nROOMS are facilities for conducting\\lMULTI BATTLES.\\pFor MULTI BATTLES, you must partner\\nwith a TRAINER in the TOWER and enter\\lwith two CAPTURES each.\\pInside the TOWER is a room named\\nthe BATTLE SALON where you may meet\\lother TRAINERS.\\pThere, you must find a TRAINER to act\\nas your partner in MULTI BATTLES.\\pOnce you have partnered up, you will\\nbe shown to a MULTI BATTLE ROOM.\\pIn the MULTI BATTLE ROOM, seven\\ntag teams await your challenge.\\pIf you manage to defeat all seven\\nteams, you will earn Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
-  "es": "Las SALAS BATALLA de COMBATE MÚLTIPLE\\nde la TORRE BATALLA son instalaciones\\lpara combates múltiples.\\pPara los COMBATES MÚLTIPLES debes\\nformar pareja con un ENTRENADOR de\\lla TORRE y entrar con dos CAPTURAS\\lcada uno.\\pDentro de la TORRE hay una sala llamada\\nBATTLE SALON, donde puedes conocer a\\lotros ENTRENADORES.\\pAllí tienes que encontrar\\nun ENTRENADOR que sea tu compañero en\\llos COMBATES MÚLTIPLES.\\pUna vez formada la pareja, te llevarán a\\nuna SALA BATALLA de COMBATE MÚLTIPLE.\\pEn esa SALA BATALLA de COMBATE\\nMÚLTIPLE te esperan siete equipos\\lpara desafiarte.\\pSi logras vencer a los siete equipos,\\nganarás puntos batalla.\\pSi quieres interrumpir tu desafío,\\nguarda la partida.\\pSi no guardas antes de interrumpirlo,\\ntu desafío quedará descalificado.",
+  "es": "Las SALAS BATALLA de COMBATE MÚLTIPLE\\nde la TORRE BATALLA son instalaciones\\lpara combates múltiples.\\pPara los COMBATES MÚLTIPLES debes\\nformar pareja con un ENTRENADOR de\\lla TORRE y entrar con dos CAPTURAS\\lcada uno.\\pDentro de la TORRE hay una sala llamada\\nSALÓN BATALLA, donde puedes conocer a\\lotros ENTRENADORES.\\pAllí tienes que encontrar\\nun ENTRENADOR que sea tu compañero en\\llos COMBATES MÚLTIPLES.\\pUna vez formada la pareja, te llevarán a\\nuna SALA BATALLA de COMBATE MÚLTIPLE.\\pEn esa SALA BATALLA de COMBATE\\nMÚLTIPLE te esperan siete equipos\\lpara desafiarte.\\pSi logras vencer a los siete equipos,\\nganarás puntos batalla.\\pSi quieres interrumpir tu desafío,\\nguarda la partida.\\pSi no guardas antes de interrumpirlo,\\ntu desafío quedará descalificado.",
   "fuente": "nuevo"
  },
  {
@@ -17424,7 +17424,7 @@
   "id": "0x2864DB",
   "clase": "dialogo",
   "en": "MARIO’s battle was recorded\\non the Vs. Recorder.",
-  "es": "El combate de MARIO se ha grabado en\\nel Vs. Recorder.",
+  "es": "El combate de MARIO se ha grabado en\\nel CÁMARA LUCHA.",
   "fuente": "nuevo"
  },
  {
@@ -23276,7 +23276,7 @@
   "id": "0x29D4A0",
   "clase": "dialogo",
   "en": "Would you like to record your last\\nBATTLE FACTORY match on your\\lVs. Recorder?",
-  "es": "¿Quieres grabar tu último combate de\\nBATTLE FACTORY en tu Vs. Recorder?",
+  "es": "¿Quieres grabar tu último combate de\\nFÁBRICA BATALLA en tu CÁMARA LUCHA?",
   "fuente": "nuevo"
  },
  {
@@ -23661,7 +23661,7 @@
   "id": "0x29ED45",
   "clase": "dialogo",
   "en": "Would you like to record your latest\\nbattle on your Vs. Recorder?",
-  "es": "¿Quieres grabar tu último combate en\\nel Vs. Recorder?",
+  "es": "¿Quieres grabar tu último combate en\\nel CÁMARA LUCHA?",
   "fuente": "nuevo"
  },
  {
@@ -27772,7 +27772,7 @@
   "id": "0x2B40BC",
   "clase": "dialogo",
   "en": "Sorry, you are playing with\\nthe POKéCENTER challenge!",
-  "es": "¡Lo siento, estás jugando al desafío\\ndel CENTRO POKéMON!",
+  "es": "¡Lo siento, estás jugando con el desafío\\ndel CENTRO POKéMON!",
   "fuente": "nuevo"
  },
  {
@@ -28473,7 +28473,7 @@
   "id": "0x2B938C",
   "clase": "dialogo",
   "en": "Bring us to MUSHROOM HILL, young sailor.\\nPosthaste!",
-  "es": "Llevadnos a COLINA DEL CHAMPIÑÓN,\\njoven marinero. ¡Sin demora!",
+  "es": "Llevadnos a la COLINA DEL CHAMPIÑÓN,\\njoven marinero. ¡Sin demora!",
   "fuente": "nuevo"
  },
  {
@@ -28487,14 +28487,14 @@
   "id": "0x2B93EC",
   "clase": "dialogo",
   "en": "I get it, you want to prepare before\\ntaking on MUSHROOM HILL. Don’t worry,\\lwe understand.",
-  "es": "Ya entiendo, queréis prepararos antes\\nde enfrentaros a COLINA DEL CHAMPIÑÓN.\\lNo os preocupéis, lo entendemos.",
+  "es": "Ya entiendo, queréis prepararos antes de\\nenfrentaros a la COLINA DEL CHAMPIÑÓN.\\lNo os preocupéis, lo entendemos.",
   "fuente": "nuevo"
  },
  {
   "id": "0x2B9446",
   "clase": "dialogo",
   "en": "Quite! MASTER MARIO, when you want to\\ngo to MUSHROOM HILL, just head to the\\lwest side of town.\\pThere, a ship will be waiting for you. We\\nshall await your arrival there!",
-  "es": "¡Exacto! MAESTRO MARIO, cuando\\nquieras ir a COLINA DEL CHAMPIÑÓN,\\ldirígete al lado oeste de la ciudad.\\pAllí te espera un barco.\\n¡Te esperaremos allí!",
+  "es": "¡Exacto! MAESTRO MARIO, cuando\\nquieras ir a la COLINA DEL CHAMPIÑÓN,\\ldirígete al lado oeste de la ciudad.\\pAllí te espera un barco.\\n¡Te esperaremos allí!",
   "fuente": "nuevo"
  },
  {
@@ -29229,7 +29229,7 @@
   "id": "0x2BBCB6",
   "clase": "dialogo",
   "en": "MARIO! Did you hear? You’ve been\\ninvited to the prestigious GLITZ PIT!\\lYou have absoltely GOT to check it out!\\lI’ll take you there right away!",
-  "es": "¡MARIO! ¿Lo has oído? ¡Te han\\ninvitado al prestigioso ARENA DOJO!\\l¡Tienes que echarle un vistazo!\\l¡Te llevo allí ahora mismo!",
+  "es": "¡MARIO! ¿Lo has oído? ¡Te han\\ninvitado a la prestigiosa ARENA DOJO!\\l¡Tienes que echarle un vistazo!\\l¡Te llevo allí ahora mismo!",
   "fuente": "nuevo"
  },
  {
@@ -29446,7 +29446,7 @@
   "id": "0x2BD50E",
   "clase": "dialogo",
   "en": "Destroy this warp pipe!",
-  "es": "¡Destruye esta tubería warp!",
+  "es": "¡Destruye esta tubería!",
   "fuente": "nuevo"
  },
  {
@@ -29558,7 +29558,7 @@
   "id": "0x2BD88D",
   "clase": "dialogo",
   "en": "Sorry, the warp is closed for now.",
-  "es": "Lo siento, el warp está cerrado\\nde momento.",
+  "es": "Lo siento, el teletransporte está\\ncerrado de momento.",
   "fuente": "nuevo"
  },
  {
@@ -29572,7 +29572,7 @@
   "id": "0x2BD925",
   "clase": "dialogo",
   "en": "Hey MARIO. We’re trying to get the warp\\nto {STR_VAR_2} fixed, but it may\\ltake a while… Why don’t you go explore\\lthe other world and we’ll hopefully be\\ldone when you get back.",
-  "es": "Eh, MARIO. Estamos intentando arreglar\\nel warp a {STR_VAR_2}, pero puede\\lque tarde un poco… ¿Por qué no vas a\\lexplorar el otro mundo? Con suerte,\\lhabremos terminado cuando vuelvas.",
+  "es": "Eh, MARIO. Estamos intentando arreglar\\nel teletransporte a {STR_VAR_2},\\lpero puede que tarde un poco… ¿Por\\lqué no vas a explorar el otro mundo?\\lCon suerte, habremos terminado\\lcuando vuelvas.",
   "fuente": "nuevo"
  },
  {
@@ -29593,7 +29593,7 @@
   "id": "0x2BD9ED",
   "clase": "dialogo",
   "en": "I, KAMEK, can’t allow you to do that!\\pLORD BOWSER has tasked me with\\nensuring you don’t repair this warp\\lpipe, and I won’t let HIS BURLINESS\\ldown!",
-  "es": "¡Yo, KAMEK, no puedo permitir que\\nhagas eso!\\pEl SEÑOR BOWSER me ha encargado que\\nme asegure de que no reparéis esta\\ltubería warp, ¡y no voy a decepcionar a\\lSU CORPULENCIA!",
+  "es": "¡Yo, KAMEK, no puedo permitir que\\nhagas eso!\\pEl SEÑOR BOWSER me ha encargado que\\nme asegure de que no reparéis esta\\ltubería, ¡y no voy a decepcionar a\\lSU CORPULENCIA!",
   "fuente": "nuevo"
  },
  {
@@ -29628,14 +29628,14 @@
   "id": "0x2BDB5C",
   "clase": "dialogo",
   "en": "Let me just get this warp pipe all fixed\\nup then.",
-  "es": "Bueno, voy a arreglar esta tubería warp\\ndel todo.",
+  "es": "Bueno, voy a arreglar esta tubería\\ndel todo.",
   "fuente": "nuevo"
  },
  {
   "id": "0x2BDB8E",
   "clase": "dialogo",
   "en": "There you go, MARIO! That warp pipe\\nshould be all fixed up. Good luck out\\lthere!",
-  "es": "¡Listo, MARIO! Esa tubería warp ya\\ndebería estar arreglada. ¡Buena suerte\\lahí fuera!",
+  "es": "¡Listo, MARIO! Esa tubería ya\\ndebería estar arreglada. ¡Buena suerte\\lahí fuera!",
   "fuente": "nuevo"
  },
  {
@@ -30699,7 +30699,7 @@
   "id": "0x2C2E71",
   "clase": "dialogo",
   "en": "Seems like this warp pipe isn’t working.",
-  "es": "Parece que esta tubería warp\\nno funciona.",
+  "es": "Parece que esta tubería\\nno funciona.",
   "fuente": "nuevo"
  },
  {
@@ -30874,7 +30874,7 @@
   "id": "0x2C3D2D",
   "clase": "dialogo",
   "en": "I came from SARASALAND to ask\\nPRINCESS PEACH where PRINCESS DAISY\\lwent?\\pEver since the game started, she hasn’t\\nbeen in her castle.",
-  "es": "Vine desde SARASALAND para preguntarle\\na la PRINCESA PEACH ¿adónde se fue\\lla PRINCESA DAISY?\\pDesde que empezó el juego, ella no ha\\nestado en su castillo.",
+  "es": "Vine desde SARASALAND para preguntarle\\na la PRINCESA PEACH adónde ha ido\\lla PRINCESA DAISY.\\pDesde que empezó el juego, ella no ha\\nestado en su castillo.",
   "fuente": "nuevo"
  },
  {
@@ -30902,7 +30902,7 @@
   "id": "0x2C3EFB",
   "clase": "dialogo",
   "en": "I wanna go to every WORLD I can, but I\\nneed to beat the STAR LEADER before\\ldoing so.\\pThat means I need to defeat the\\nPRINCESS soon!",
-  "es": "Quiero visitar todos los MUNDOS que\\npueda, pero antes tengo que vencer\\lal LÍDER ESTRELLA.\\pEso significa que tengo que derrotar a\\nla PRINCESA ¡pronto!",
+  "es": "Quiero visitar todos los MUNDOS que\\npueda, pero antes tengo que vencer\\lal LÍDER ESTRELLA.\\pEso significa que tengo que derrotar\\npronto a la PRINCESA.",
   "fuente": "nuevo"
  },
  {
@@ -31399,7 +31399,7 @@
   "id": "0x2C5D49",
   "clase": "dialogo",
   "en": "AWW DID\\nI WIN",
-  "es": "¡AY, PERO ¿HE GANADO?!",
+  "es": "AY… ¿HE GANADO?",
   "fuente": "nuevo"
  },
  {
@@ -32134,7 +32134,7 @@
   "id": "0x2C837D",
   "clase": "dialogo",
   "en": "The exit to the warp pipe is just up\\nahead, you’re in the home stretch!",
-  "es": "La salida de la tubería warp está justo\\nahí delante, ¡ya estás en la recta final!",
+  "es": "La salida de la tubería está justo\\nahí delante, ¡ya estás en la recta final!",
   "fuente": "nuevo"
  },
  {
@@ -33100,7 +33100,7 @@
   "id": "0x2CBD0F",
   "clase": "dialogo",
   "en": "Better make sure I’m prepared for the\\nharsh desert. Some FRESH WATER would\\lbe nice, but all they seem to sell here\\lare NUTS?",
-  "es": "Mejor me aseguro de estar preparado\\npara el duro desierto. Un poco de AGUA\\lFRESCA estaría bien, pero ¿aquí solo\\lvenden NUECES?",
+  "es": "Mejor me aseguro de estar preparado\\npara el duro desierto. Un poco de AGUA\\lFRESCA estaría bien, pero ¿aquí solo\\lvenden FRUTOS?",
   "fuente": "nuevo"
  },
  {
@@ -33828,7 +33828,7 @@
   "id": "0x2CE8DD",
   "clase": "dialogo",
   "en": "Would you like to warp to TOAD TOWN?",
-  "es": "¿Quieres usar el warp para ir a\\nVILLA TOAD?",
+  "es": "¿Quieres teletransportarte a\\nVILLA TOAD?",
   "fuente": "nuevo"
  },
  {
@@ -34262,7 +34262,7 @@
   "id": "0x2D0F95",
   "clase": "dialogo",
   "en": "DIAMOND CITY - DOWNTOWN\\nYou are at the {COLOR 04}RED square{COLOR 02}.\\pTourists should check out the PURPLE\\nareas{COLOR 02}, or {COLOR 05}WARIOWARE, INC.{COLOR 02}!",
-  "es": "CIUDAD DIAMANTE - CENTRO Estás en\\nel cuadrado {COLOR 04}ROJO{COLOR 02}.\\p¡Los turistas deberían visitar las zonas\\nPURPLE{COLOR 02}, o {COLOR 05}WARIOWARE, INC.{COLOR 02}!",
+  "es": "CIUDAD DIAMANTE - CENTRO Estás en\\nel cuadrado {COLOR 04}ROJO{COLOR 02}.\\p¡Los turistas deberían visitar las zonas\\nMORADAS{COLOR 02}, o {COLOR 05}WARIOWARE, INC.{COLOR 02}!",
   "fuente": "nuevo"
  },
  {
@@ -34675,7 +34675,7 @@
   "id": "0x2D1D14",
   "clase": "dialogo",
   "en": "The DIAMOND COAST has beautifully soft\\nsand. Take your shoes off and relish in\\lit.",
-  "es": "La COSTA DIAMOND tiene una arena\\npreciosamente suave. Quítate\\llos zapatos y disfrútala.",
+  "es": "La COSTA DIAMANTE tiene una arena\\nmuy suave. Quítate\\llos zapatos y disfrútala.",
   "fuente": "nuevo"
  },
  {
@@ -34829,7 +34829,7 @@
   "id": "0x2D245C",
   "clase": "dialogo",
   "en": "Hey! You don’t have enough COINS!",
-  "es": "¡Eh! ¡No tienes suficientes COINS!",
+  "es": "¡Eh! ¡No tienes suficientes MONEDAS!",
   "fuente": "nuevo"
  },
  {
@@ -34934,14 +34934,14 @@
   "id": "0x2D29E2",
   "clase": "dialogo",
   "en": "Hey, pal! Do ya know hows to get to\\nWARIOWARE, INC?\\pWARIO owes da boss a great debt of\\nPURPLE, and I’m here to collect!",
-  "es": "¡Eh, colega! ¿Sabes cómo llegar a\\nWARIOWARE, INC?\\pWARIO le debe al jefe una gran deuda de\\nPURPLE, ¡y he venido a cobrarla!",
+  "es": "¡Eh, colega! ¿Sabes cómo llegar a\\nWARIOWARE, INC?\\pWARIO le debe al jefe una gran deuda de\\nMONEDAS MORADAS, ¡y he venido a cobrarla!",
   "fuente": "nuevo"
  },
  {
   "id": "0x2D2A5A",
   "clase": "dialogo",
   "en": "{FONT 00}Shhh! Do you want that PIANTA GOON\\nover there to see us?\\pListen, whatever you do, DON’T invest in\\nPURPLE, you hear me? It’s a scam!",
-  "es": "{FONT 00}¡Chsss! ¿Quieres que nos vea\\nese matón FORESTANO de ahí?\\p¡Escucha! Pase lo que pase, NO\\ninviertas en PURPLE, ¡es una estafa!",
+  "es": "{FONT 00}¡Chsss! ¿Quieres que nos vea\\nese matón FORESTANO de ahí?\\p¡Escucha! Pase lo que pase, NO\\ninviertas en MORADAS, ¡es una estafa!",
   "fuente": "nuevo"
  },
  {
@@ -34962,7 +34962,7 @@
   "id": "0x2D2DF8",
   "clase": "dialogo",
   "en": "DIAMOND CITY - SOUTH AREA\\nYou are at the {COLOR 04}RED square{COLOR 02}.\\pTourists should check out the PURPLE\\nareas{COLOR 02}, or the northen half of the CITY!",
-  "es": "CIUDAD DIAMANTE - ZONA SUR Estás en\\nel cuadrado {COLOR 04}ROJO{COLOR 02}.\\p¡Los turistas deberían visitar las zonas\\nPURPLE{COLOR 02}, o la mitad norte de la CIUDAD!",
+  "es": "CIUDAD DIAMANTE - ZONA SUR Estás en\\nel cuadrado {COLOR 04}ROJO{COLOR 02}.\\p¡Los turistas deberían visitar las zonas\\nMORADAS{COLOR 02}, o la mitad norte de la CIUDAD!",
   "fuente": "nuevo"
  },
  {
@@ -34976,7 +34976,7 @@
   "id": "0x2D2EB6",
   "clase": "dialogo",
   "en": "We’re the PURPLE square!",
-  "es": "¡Somos el cuadrado PURPLE!",
+  "es": "¡Somos el cuadrado MORADO!",
   "fuente": "nuevo"
  },
  {
@@ -35305,7 +35305,7 @@
   "id": "0x2D411E",
   "clase": "dialogo",
   "en": "You a new student at DIAMOND ACADEMY?\\pIf so, you should head over to the door\\non the left. That’s where the\\lclassrooms are.",
-  "es": "¿Eres un nuevo estudiante en\\nACADEMIA DIAMANTE?\\pSi es así, ve por la puerta de\\nla izquierda. Ahí están las aulas.",
+  "es": "¿Eres un nuevo estudiante de\\nla ACADEMIA DIAMANTE?\\pSi es así, ve por la puerta de\\nla izquierda. Ahí están las aulas.",
   "fuente": "nuevo"
  },
  {
@@ -35368,14 +35368,14 @@
   "id": "0x2D45E8",
   "clase": "dialogo",
   "en": "Hmm…do I get MUSHROOMs here, or head\\nonto the roof to get NUTs from the\\lvending machine?",
-  "es": "Hmmm… ¿Aquí me dan CHAMPIÑONES,\\no subo a la azotea a por NUECES de\\lla máquina expendedora?",
+  "es": "Hmmm… ¿Aquí me dan CHAMPIÑONES,\\no subo a la azotea a por FRUTOS de\\lla máquina expendedora?",
   "fuente": "nuevo"
  },
  {
   "id": "0x2D4641",
   "clase": "dialogo",
   "en": "I like to stock up on ANTIDOTES and\\nPARALYZE HEAL to use in the middle of\\lbattles, but some people have been\\ltelling me that’s against the rules and\\lI should be banned for it?\\pI thought they made these items to be\\nused in battle, plus, who are others to\\ltell me how I should play the game,\\lother than the PRINCESS and PROFESSOR\\lof course!",
-  "es": "Me gusta tener muchos ANTÍDOTOS y\\nCURA PARÁLISIS para usarlos en mitad\\lde los combates, pero algunos me dicen\\lque eso va contra las reglas y que\\lme deberían expulsar por ello.\\pPensaba que estos objetos se hicieron\\npara usarse en combate. Además,\\l¿quiénes son los demás para decirme\\lcómo debo jugar, aparte de la PRINCESA\\ly el PROFESOR, claro?",
+  "es": "Me gusta tener muchos ANTÍDOTOS y\\nANTIPARALIZADORES para usarlos en\\lmitad de los combates, pero algunos\\lme dicen que eso va contra las reglas y\\lque me deberían expulsar por ello.\\pPensaba que estos objetos se hicieron\\npara usarse en combate. Además,\\l¿quiénes son los demás para decirme\\lcómo debo jugar, aparte de la PRINCESA\\ly el PROFESOR, claro?",
   "fuente": "nuevo"
  },
  {
@@ -35431,14 +35431,14 @@
   "id": "0x2D4CFB",
   "clase": "dialogo",
   "en": "Here, I’ll also hand you some {FONT 00}yawn{FONT 01} some\\nof my favorite snack.",
-  "es": "Toma, también te doy un poco de {FONT 00}bostezo{FONT 01},\\nun poco de mi tentempié favorito.",
+  "es": "Toma, también te doy … {FONT 00}(bostezo){FONT 01}…\\nun poco de mi tentempié favorito.",
   "fuente": "nuevo"
  },
  {
   "id": "0x2D4D3F",
   "clase": "dialogo",
   "en": "That TM contains {FONT 00}yawn{FONT 01} REST, something\\nI {FONT 00}yawn{FONT 01} need more of.",
-  "es": "Esa MT contiene {FONT 00}bostezo{FONT 01} DESCANSO, algo\\nde lo que {FONT 00}bostezo{FONT 01} necesito más.",
+  "es": "Esa MT contiene … {FONT 00}(bostezo){FONT 01}… DESCANSO,\\nalgo que… {FONT 00}(bostezo){FONT 01}… me hace falta.",
   "fuente": "nuevo"
  },
  {
@@ -35501,7 +35501,7 @@
   "id": "0x2D51B0",
   "clase": "dialogo",
   "en": "I love DIAMOND CITY but I don’t think I\\ncan say the same about DIAMOND\\lSUBURBS.\\pCities are engines of creativity and\\nwealth creation, and low-density\\lsuburbs and exurbs exist to extract\\lthat wealth then use it to support\\lwasteful, inefficient, and\\lenvironmentally harmful lifestyles.\\pRead it up.",
-  "es": "Me encanta CIUDAD DIAMANTE,\\npero no puedo decir lo mismo de\\llos DIAMOND SUBURBS.\\pLas ciudades son motores de\\ncreatividad y de creación de riqueza,\\ly los suburbios y las zonas periurbanas\\lde baja densidad existen para\\lextraer esa riqueza y luego usarla\\lpara mantener estilos de vida\\lderrochadores, ineficientes y dañinos\\lpara el medio ambiente.\\pDocuméntate.",
+  "es": "Me encanta CIUDAD DIAMANTE,\\npero no puedo decir lo mismo de\\llas AFUERAS DIAMANTE.\\pLas ciudades son motores de\\ncreatividad y de creación de riqueza,\\ly los suburbios y las zonas periurbanas\\lde baja densidad existen para\\lextraer esa riqueza y luego usarla\\lpara mantener estilos de vida\\lderrochadores, ineficientes y dañinos\\lpara el medio ambiente.\\pDocuméntate.",
   "fuente": "nuevo"
  },
  {
@@ -35977,7 +35977,7 @@
   "id": "0x2D7568",
   "clase": "dialogo",
   "en": "BAH! This isn’t worth my time! I’m going\\nback to MUSHROOM HILL where WALUIGI\\lwill help me cook up my next scheme!",
-  "es": "¡BAH! ¡Esto no merece mi tiempo! Vuelvo\\na COLINA DEL CHAMPIÑÓN, donde WALUIGI\\lme ayudará a tramar mi próximo plan.",
+  "es": "¡BAH! ¡Esto no merece mi tiempo! Vuelvo a\\nla COLINA DEL CHAMPIÑÓN, donde WALUIGI\\lme ayudará a tramar mi próximo plan.",
   "fuente": "nuevo"
  },
  {
@@ -36159,14 +36159,14 @@
   "id": "0x2D81BE",
   "clase": "dialogo",
   "en": "We on that KOOPA TROOPA, explicitly\\ntrying to make them an endangered\\lspecies.",
-  "es": "Vamos a por ese KOOPA, intentando\\na propósito que se conviertan en\\luna especie en peligro de extinción.",
+  "es": "Vamos a por los KOOPA, intentando\\na propósito que se conviertan en\\luna especie en peligro de extinción.",
   "fuente": "nuevo"
  },
  {
   "id": "0x2D820D",
   "clase": "dialogo",
   "en": "We riding that RAINBOW ROAD,\\nfrontrunning with a SUPER HORN in my\\lleft hand and a BULLET BILL in my right.",
-  "es": "Vamos conduciendo por SENDA ARCO\\nIRIS, liderando la carrera con\\lun SUPERBOCINA en la mano izquierda y\\lun BILL BALA en la derecha.",
+  "es": "Vamos conduciendo por SENDA ARCO\\nIRIS, liderando la carrera con\\luna SUPERBOCINA en la mano izquierda y\\lun BILL BALA en la derecha.",
   "fuente": "nuevo"
  },
  {
@@ -37629,7 +37629,7 @@
   "id": "0x2DED22",
   "clase": "dialogo",
   "en": "Huff puff…huff puff…\\pHey there…huff puff…huff puff…\\pWant some MAX NUT?\\nI’ll cut you a deal for a dozen.",
-  "es": "Uf… puf… uf… puf…\\p¡Eh, tú!… uf… puf… uf… puf…\\p¿Quieres una FRUTO MILAGROSO?\\nTe hago precio por docena.",
+  "es": "Uf… puf… uf… puf…\\p¡Eh, tú!… uf… puf… uf… puf…\\p¿Quieres un FRUTO MILAGROSO?\\nTe hago precio por docena.",
   "fuente": "nuevo"
  },
  {
@@ -37664,7 +37664,7 @@
   "id": "0x2DEE32",
   "clase": "dialogo",
   "en": "Here’s your dozen MAX NUTs\\n…huff…puff…straight from the source.",
-  "es": "Aquí tienes tu docena de MAX NUTs… uf…\\npuf… ¡directamente de la fuente!",
+  "es": "Aquí tienes tu docena de FRUTOS\\nMILAGROSOS… uf… puf… ¡directamente de\\lla fuente!",
   "fuente": "nuevo"
  },
  {
@@ -37713,7 +37713,7 @@
   "id": "0x2DEFEA",
   "clase": "dialogo",
   "en": "Come back when you got the PURPLE.",
-  "es": "Vuelve cuando tengas las PURPLE.",
+  "es": "Vuelve cuando tengas las MORADAS.",
   "fuente": "nuevo"
  },
  {
@@ -37755,7 +37755,7 @@
   "id": "0x2DF2D9",
   "clase": "dialogo",
   "en": "I don’t trust some of the products sold\\nhere. I keep seeing this weird\\lingredient called MSG.\\pI think it stands for mushroom-sodium\\nglutamate.",
-  "es": "No me fío de algunos productos\\nque venden aquí. Siempre veo este\\lingrediente raro llamado MSG.\\pCreo que significa\\n“seta-sodio glutamato”.",
+  "es": "No me fío de algunos productos\\nque venden aquí. Siempre veo este\\lingrediente raro llamado GMS.\\pCreo que significa\\n“glutamato mono-setódico”.",
   "fuente": "nuevo"
  },
  {
@@ -38756,7 +38756,7 @@
   "id": "0x2E372C",
   "clase": "dialogo",
   "en": "The screen shows confusing charts and\\ngraphs with words like ’PURPLE TO THE\\lMOON’ written in various places.",
-  "es": "La pantalla muestra gráficos confusos,\\ncon palabras como ’PURPLE TO THE MOON’\\lescritas por todas partes.",
+  "es": "La pantalla muestra gráficos confusos,\\ncon palabras como “¡MORADAS A\\lLA LUNA!” escritas por todas partes.",
   "fuente": "nuevo"
  },
  {
@@ -39330,7 +39330,7 @@
   "id": "0x2E6120",
   "clase": "dialogo",
   "en": "Well, MARIO has up and left again,\\nleaving me here all alone while he goes\\lon another adventure of his. Maybe I\\lshould go on my own adventure for\\lonce… I did get a strange letter about\\lsome sort of Waffle Kingdom? I don’t\\lknow how trustworthy it is, but it seems\\llike it could be fun. Then again, I have\\la bit of a ghost problem that needs\\ldealing with as well. I don’t like leaving\\lthe house unattended, but I’ll make\\lsure to leave a letter for MARIO in the\\l{COLOR 08}{SHADOW 09}cabinet.",
-  "es": "Bueno, MARIO se ha vuelto a ir y me deja\\naquí solo mientras emprende otra de\\lsus aventuras. Quizá yo debería tener\\luna aventura propia por una vez…\\lHace poco recibí una carta extraña\\lsobre algo llamado WAFFLE KINGDOM. No\\lsé lo fiable que será, pero parece que\\lpodría ser divertido. Aunque, también\\ltengo un problemilla de fantasmas que\\lresolver. No me gusta dejar la casa sin\\lvigilancia, así que me aseguraré de\\ldejarle una carta a MARIO en el {COLOR 08}{SHADOW 09}armario.",
+  "es": "Bueno, MARIO se ha vuelto a ir y me deja\\naquí solo mientras emprende otra de\\lsus aventuras. Quizá yo debería tener\\luna aventura propia por una vez…\\lHace poco recibí una carta extraña\\lsobre algo llamado REINO GOFRE. No\\lsé lo fiable que será, pero parece que\\lpodría ser divertido. Aunque, también\\ltengo un problemilla de fantasmas que\\lresolver. No me gusta dejar la casa sin\\lvigilancia, así que me aseguraré de\\ldejarle una carta a MARIO en el {COLOR 08}{SHADOW 09}armario.",
   "fuente": "nuevo"
  },
  {
@@ -39456,7 +39456,7 @@
   "id": "0x2E7F61",
   "clase": "dialogo",
   "en": "Even with all of this in mind, would you\\nlike to enable CONTENT CREATOR MODE?",
-  "es": "Con todo esto en cuenta, ¿quieres\\nactivar el MODO CREADOR DE CONTENIDO?",
+  "es": "Teniendo todo esto en cuenta, ¿quieres\\nactivar el MODO CREADOR DE CONTENIDO?",
   "fuente": "nuevo"
  },
  {
@@ -39519,7 +39519,7 @@
   "id": "0x2E813C",
   "clase": "dialogo",
   "en": "The Bill Blaster changed directions!",
-  "es": "¡El Bill Blaster ha cambiado de dirección!",
+  "es": "¡El CAÑÓN BILL ha cambiado de dirección!",
   "fuente": "nuevo"
  },
  {
@@ -39554,7 +39554,7 @@
   "id": "0x2E82DD",
   "clase": "dialogo",
   "en": "It’s a LAUNCH STAR.\\pWould like to take it?",
-  "es": "Es un ANILLO ESTELAR.\\p¿Quieres cogerla?",
+  "es": "Es un ANILLO ESTELAR.\\p¿Quieres cogerlo?",
   "fuente": "nuevo"
  },
  {
@@ -39582,7 +39582,7 @@
   "id": "0x2E83AD",
   "clase": "dialogo",
   "en": "You should head to E. GADD and show him!",
-  "es": "Deberías ir a ver a PROFESOR FESOR\\ny enseñárselo.",
+  "es": "Deberías ir a ver al PROFESOR FESOR\\ny enseñárselo.",
   "fuente": "nuevo"
  },
  {
@@ -39736,7 +39736,7 @@
   "id": "0x2E97F3",
   "clase": "dialogo",
   "en": "The trials of the PIT is a quest in which\\nyou explore the depths of the PIT and\\ltry to reach the deepest levels.\\pIn the PIT are seven floors of mazes,\\nall of them filled with not only skilled\\lbattlers, but also wild CAPTURES.\\pYou must enter with three of our\\ncertified CAPTURES, none of your own.\\pOn your descent, you will be provided\\nwith a special EXPLORERS PACK for your\\litems.\\pIf you fail at any point, any items will\\nbe discarded.\\pOnce you start your journey into the\\nPIT, there can be no rest until you make\\lit to the next REST AREA.",
-  "es": "Las pruebas del FOSO son una misión\\nen la que exploras sus profundidades\\le intentas llegar a los niveles\\lmás hondos.\\pEn el FOSO hay siete plantas de\\nlaberintos, llenas no solo de\\lentrenadores expertos, sino también de\\lCAPTURAS salvajes.\\pDebes entrar con tres de nuestras\\nCAPTURAS certificadas, ninguna tuya.\\pDurante el descenso, se te proporcionará\\nun KIT de EXPLORADOR especial para\\ltus objetos.\\pSi fracasas en cualquier momento,\\ntodos los objetos se perderán.\\pUna vez que empieces tu viaje por\\nel FOSO, no habrá descanso hasta que\\lllegues a la siguiente ÁREA DE DESCANSO.",
+  "es": "Las pruebas del FOSO son una misión\\nen la que exploras sus profundidades\\le intentas llegar a los niveles\\lmás hondos.\\pEn el FOSO hay siete plantas de\\nlaberintos, llenas no solo de\\lentrenadores expertos, sino también de\\lCAPTURAS salvajes.\\pDebes entrar con tres de nuestras\\nCAPTURAS certificadas, ninguna tuya.\\pDurante el descenso, se te proporcionará\\nun PACK EXPLORADOR especial para\\ltus objetos.\\pSi fracasas en cualquier momento,\\ntodos los objetos se perderán.\\pUna vez que empieces tu viaje por\\nel FOSO, no habrá descanso hasta que\\lllegues a la siguiente ÁREA DE DESCANSO.",
   "fuente": "nuevo"
  },
  {
@@ -40058,28 +40058,28 @@
   "id": "0x2EABAF",
   "clase": "dialogo",
   "en": "The EXPLORER PACK serves as your bag\\nwhile in the PIT.\\pThis BAG can hold up to 99 pieces of ten\\nkinds of items.\\pThe contents of the BAG will be lost if\\nyou fail in your exploration.",
-  "es": "El KIT de EXPLORADOR hace de tu MOCHILA\\nmientras estés en el FOSO.\\pEsta MOCHILA puede contener hasta 99\\nobjetos de diez tipos distintos.\\pEl contenido de la MOCHILA se perderá si\\nfracasas en tu exploración.",
+  "es": "El PACK EXPLORADOR hace de tu MOCHILA\\nmientras estés en el FOSO.\\pEsta MOCHILA puede contener hasta 99\\nobjetos de diez tipos distintos.\\pEl contenido de la MOCHILA se perderá si\\nfracasas en tu exploración.",
   "fuente": "nuevo"
  },
  {
   "id": "0x2EAC65",
   "clase": "dialogo",
   "en": "Welcome back, MARIO! Since you became\\nchampion, PENNY has been really busy\\lgetting the rental facility into shape.\\lWe’re now the BATTLE FACTORY! You\\lsimply must compete sometime!\\pAnd if you do so, here, take this!",
-  "es": "¡Bienvenido de nuevo, MARIO!\\nDesde que te convertiste en campeón,\\lPENNY se ha dedicado a poner a\\lpunto las instalaciones de alquiler.\\l¡Ahora somos la FÁBRICA DE COMBATE!\\l¡Tienes que competir alguna vez!\\p¡Y si lo haces, toma esto!",
+  "es": "¡Bienvenido de nuevo, MARIO!\\nDesde que te convertiste en campeón,\\lPENNY se ha dedicado a poner a\\lpunto las instalaciones de alquiler.\\l¡Ahora somos la FÁBRICA BATALLA!\\l¡Tienes que competir alguna vez!\\p¡Y si lo haces, toma esto!",
   "fuente": "nuevo"
  },
  {
   "id": "0x2EAD3B",
   "clase": "dialogo",
   "en": "This item allows you to record matches\\nyou fight in the GLITZ PIT so you can\\lview them back later. Though, it can\\lonly hold one recorded match at a time.\\pTalk to me again if you want to take on\\nthe BATTLE FACTORY!",
-  "es": "Este objeto te permite grabar\\nlos combates que libres en la ARENA\\lDOJO para verlos más tarde. Eso sí, solo\\lpuede guardar una grabación a la vez.\\pVuelve a hablar conmigo si quieres\\nenfrentarte a la FÁBRICA DE COMBATE.",
+  "es": "Este objeto te permite grabar\\nlos combates que libres en la ARENA\\lDOJO para verlos más tarde. Eso sí, solo\\lpuede guardar una grabación a la vez.\\pVuelve a hablar conmigo si quieres\\nenfrentarte a la FÁBRICA BATALLA.",
   "fuente": "nuevo"
  },
  {
   "id": "0x2EAE11",
   "clase": "dialogo",
   "en": "Greetings, Champion! Would you like to\\nattempt the new and improved Battle\\lFactory instead of the normal\\lchallenge?",
-  "es": "¡Saludos, campeón! ¿Quieres intentar\\nla nueva y mejorada FÁBRICA DE COMBATE\\len lugar del desafío normal?",
+  "es": "¡Saludos, campeón! ¿Quieres intentar\\nla nueva y mejorada FÁBRICA BATALLA\\len lugar del desafío normal?",
   "fuente": "nuevo"
  },
  {
@@ -40128,14 +40128,14 @@
   "id": "0x2EB177",
   "clase": "dialogo",
   "en": "The results for the BATTLE FACTORY and\\ninformation are listed here.",
-  "es": "Aquí se listan los resultados y\\nla información de la FÁBRICA DE COMBATE.",
+  "es": "Aquí se listan los resultados y\\nla información de la FÁBRICA BATALLA.",
   "fuente": "nuevo"
  },
  {
   "id": "0x2EB1BB",
   "clase": "dialogo",
   "en": "Mister MARIO! I’m so glad you decided\\nto take on the BATTLE FACTORY!\\lI’ve had a look at all the data you’ve\\lgiven us through your battles, and you\\lreally seem to have the hang of this.\\lI’ll be sure to battle you under\\lthe same conditions, and use rental\\lCAPTURES, too!",
-  "es": "¡Señor MARIO! ¡Me alegra mucho que\\nte hayas decidido a enfrentarte a\\lla FÁBRICA DE COMBATE! He revisado\\ltodos los datos que nos has dado a\\ltravés de tus combates, y de verdad\\lparece que le has cogido el truco.\\l¡Me aseguraré de combatir contra ti\\len las mismas condiciones y de usar\\ltambién CAPTURAS de alquiler!",
+  "es": "¡Señor MARIO! ¡Me alegra mucho que\\nte hayas decidido a enfrentarte a\\lla FÁBRICA BATALLA! He revisado\\ltodos los datos que nos has dado a\\ltravés de tus combates, y de verdad\\lparece que le has cogido el truco.\\l¡Me aseguraré de combatir contra ti\\len las mismas condiciones y de usar\\ltambién CAPTURAS de alquiler!",
   "fuente": "nuevo"
  },
  {
@@ -40177,7 +40177,7 @@
   "id": "0x2EB5C2",
   "clase": "dialogo",
   "en": "MARIO defeated PENNY and the first\\nchallenge of the BATTLE FACTORY!",
-  "es": "¡MARIO ha derrotado a PENNY y el primer\\ndesafío de la FÁBRICA DE COMBATE!",
+  "es": "¡MARIO ha derrotado a PENNY y el primer\\ndesafío de la FÁBRICA BATALLA!",
   "fuente": "nuevo"
  },
  {
@@ -42469,7 +42469,7 @@
   "id": "0x2F6495",
   "clase": "dialogo",
   "en": "Hello!\\nMy name is TEALA.\\pThis must be your first time\\nup here.\\pI’ll show you how the Wireless\\nCommunication System works.\\pFirst, I need to show you this\\nfloor of our CAPTURE CENTER.\\pRight this way, please.",
-  "es": "¡Hola! Me llamo TEALA.\\pDebe de ser tu primera vez aquí arriba.\\pTe mostraré cómo funciona el Sistema de\\nComunicación Inalámbrica.\\pPrimero, tengo que enseñarte esta planta\\nde nuestro CENTRO CAPTURA.\\pPor aquí, por favor.",
+  "es": "¡Hola! Me llamo TEALA.\\pDebe de ser tu primera vez aquí arriba.\\pTe mostraré cómo funciona el Sistema de\\nComunicación Inalámbrica.\\pPrimero, tengo que enseñarte esta planta\\nde nuestro CENTRO DE CAPTURAS.\\pPor aquí, por favor.",
   "fuente": "nuevo"
  },
  {
@@ -42483,7 +42483,7 @@
   "id": "0x2F6782",
   "clase": "dialogo",
   "en": "Hello, {PLAYER}!\\pIt’s me, TEALA, the CAPTURE\\nCENTER 2F attendant.\\pIs there something you needed to\\nask me about linking?",
-  "es": "¡Hola, {PLAYER}!\\pSoy yo, TEALA, la encargada de la planta\\n2 del CENTRO CAPTURA.\\p¿Necesitas preguntarme algo sobre\\nlas conexiones?",
+  "es": "¡Hola, {PLAYER}!\\pSoy yo, TEALA, la encargada de la planta\\n2 del CENTRO DE CAPTURAS.\\p¿Necesitas preguntarme algo sobre\\nlas conexiones?",
   "fuente": "nuevo"
  },
  {
@@ -65201,7 +65201,7 @@
   "id": "0x346F41",
   "clase": "dialogo",
   "en": "Careful not to stay in front when it’s\\nfiring though, you’ll have a nasty\\lencounter with a BULLET BILL!",
-  "es": "Eso sí, ten cuidado de no quedarte\\ndelante cuando disparen, o te toparás\\lcon un BILL BALA de las feas.",
+  "es": "Eso sí, ten cuidado de no quedarte\\ndelante cuando disparen, o te toparás\\lcon un BILL BALA de los feos.",
   "fuente": "nuevo"
  },
  {
@@ -65285,7 +65285,7 @@
   "id": "0x347309",
   "clase": "dialogo",
   "en": "If a BULLET BILL is coming at you, you\\ncan still battle it with your own party\\lmembers! You can even catch one, like I\\ldid.",
-  "es": "Si un BILL BALA viene directa hacia ti,\\n¡aún puedes combatirla con tus propias\\lCAPTURAS! Incluso puedes capturar una,\\lcomo hice yo.",
+  "es": "Si un BILL BALA viene directo hacia ti,\\n¡aún puedes combatirlo con tus propias\\lCAPTURAS! Incluso puedes capturar uno,\\lcomo hice yo.",
   "fuente": "nuevo"
  },
  {
@@ -65313,7 +65313,7 @@
   "id": "0x347446",
   "clase": "dialogo",
   "en": "You’re in the home stretch now! Take\\ncare not to get hit by any BULLET\\lBILLS!",
-  "es": "¡Ya estás en la recta final! ¡Ten cuidado\\nde que no te alcance ninguna BILL BALA!",
+  "es": "¡Ya estás en la recta final! ¡Ten cuidado\\nde que no te alcance ningún BILL BALA!",
   "fuente": "nuevo"
  },
  {
@@ -65705,7 +65705,7 @@
   "id": "0x349D44",
   "clase": "dialogo",
   "en": "MARIO, you know the deal.\\pYou can do the one-space jump for the\\nraw NUT, or you can attempt the\\lone-space diagonal jump for the SUPER\\lNUT.",
-  "es": "MARIO, ya sabes cómo va.\\pPuedes hacer el salto de una casilla\\npor la NUT normal, o intentar\\lel salto diagonal de una casilla por\\lla SUPERFRUTO.",
+  "es": "MARIO, ya sabes cómo va.\\pPuedes hacer el salto de una casilla\\npor el FRUTO normal, o intentar\\lel salto diagonal de una casilla por\\lel SUPERFRUTO.",
   "fuente": "nuevo"
  },
  {
@@ -65733,7 +65733,7 @@
   "id": "0x349E3B",
   "clase": "dialogo",
   "en": "Bro, you NEED to stop telling people to\\nmake that jump, it’s literally\\limpossible.\\pHere in CLOUD KINGDOM, no one chooses\\nto jump for the SUPER NUT.\\pIt’s better to be safe and do the\\none-space jump for the NUT rather than\\lrisk 1500 COINS for just 20 HP more.",
-  "es": "¡Tío, TIENES que dejar de decirle\\na la gente que haga ese salto,\\les literalmente imposible!\\pAquí, en el REINO CÚMULO, nadie elige\\nsaltar por la SUPERFRUTO.\\pEs mejor no arriesgar y hacer el salto de\\nuna casilla por la NUT que jugarse 1500\\lMONEDAS por solo 20 PS más.",
+  "es": "¡Tío, TIENES que dejar de decirle\\na la gente que haga ese salto,\\les literalmente imposible!\\pAquí, en el REINO CÚMULO, nadie elige\\nsaltar por el SUPERFRUTO.\\pEs mejor no arriesgar y hacer el salto de\\nuna casilla por la NUT que jugarse 1500\\lMONEDAS por solo 20 PS más.",
   "fuente": "nuevo"
  },
  {
@@ -65838,7 +65838,7 @@
   "id": "0x34A1CE",
   "clase": "dialogo",
   "en": "Sorry MARIO! But you can’t disable\\nthese BILL BLASTERS! Honestly, we\\lcouldn’t even stop them if we wanted\\lto. They’re completely supercharged.",
-  "es": "¡Lo siento, MARIO! ¡Pero no puedes\\ndesactivar estos CAÑÓN BILL!\\lSinceramente, ni siquiera podríamos\\lpararlos aunque quisiéramos.\\lEstán completamente sobrecargados.",
+  "es": "¡Lo siento, MARIO! ¡Pero no puedes\\ndesactivar estos CAÑONES BILL!\\lSinceramente, ni siquiera podríamos\\lpararlos aunque quisiéramos.\\lEstán completamente sobrecargados.",
   "fuente": "nuevo"
  },
  {
@@ -66216,14 +66216,14 @@
   "id": "0x34BE0F",
   "clase": "dialogo",
   "en": "EE ee aa! (You’re gonna have to win WILD\\nBATTLES if you wanna get anywhere in\\lthis kingdom.\\pOh and if you can’t move a boulder, hit\\nthe ! block to reset it!)",
-  "es": "EE ee aa! (¡Vas a tener que ganar\\nCOMBATES SALVAJES si quieres llegar a\\lalgún sitio en este reino.\\p¡Y si no puedes mover una roca,\\ngolpea el bloque “!” para restablecerla!)",
+  "es": "¡EE ee aa! (Vas a tener que ganar\\nCOMBATES SALVAJES si quieres llegar a\\lalgún sitio en este reino.\\p¡Y si no puedes mover una roca,\\ngolpea el bloque “!” para restablecerla!)",
   "fuente": "nuevo"
  },
  {
   "id": "0x34BEAD",
   "clase": "dialogo",
   "en": "EE aa ee?! Aa oo! (Aren’t wild battles\\nfun?! Here, have these!)",
-  "es": "EE aa ee?! Aa oo! (¿No son divertidos\\nlos combates salvajes?! ¡Toma,\\lquédate con estos!)",
+  "es": "EE aa ee?! Aa oo! (¡¿No son divertidos\\nlos COMBATES SALVAJES?! ¡Toma,\\lquédate con estos!)",
   "fuente": "nuevo"
  },
  {
@@ -66867,7 +66867,7 @@
   "id": "0x34E059",
   "clase": "dialogo",
   "en": "Daisy loves battling with GROUND-type\\nCAPTURES!\\pI’ve seen people bring nearby FOO to hit\\nit with super effective moves and\\lTOADY to dodge her attacks!",
-  "es": "¡A DAISY le encantan los combates con\\nCAPTURAS de tipo TIERRA!\\p¡He visto a gente traer FOO cercanos\\npara golpearla con movimientos\\lsupereficaces, y TOADY para esquivar\\lsus ataques!",
+  "es": "¡A DAISY le encantan los combates con\\nCAPTURAS de tipo TIERRA!\\p¡He visto a gente traer NÉBULOS cercanos\\npara golpearla con movimientos\\lsupereficaces, y TOADY para esquivar\\lsus ataques!",
   "fuente": "nuevo"
  },
  {
@@ -67406,7 +67406,7 @@
   "id": "0x350B24",
   "clase": "dialogo",
   "en": "I can’t let you pass, LORD BOWSER’s\\norders.\\pAlthough, to be honest, the pay I’ve\\nbeen getting lately hasn’t been that\\lgood.\\pDoesn’t help that the PURPLE COIN\\neconomy recently crashed.\\pTell you what, help reimburse me for my\\nloss, and I’ll let you through!\\pJust need a measly 5,000 COINS!",
-  "es": "No puedo dejarte pasar, son órdenes\\ndel SEÑOR BOWSER.\\pAunque, para ser sincero, la paga que\\nhe cobrado últimamente no ha sido\\lmuy buena.\\pEncima, la economía de las MONEDA MORADA\\nse ha desplomado hace poco.\\p¿Sabes qué? Ayúdame a compensar\\nmis pérdidas y te dejo pasar.\\p¡Solo necesito unas miserables\\n5.000 MONEDAS!",
+  "es": "No puedo dejarte pasar, son órdenes\\ndel SEÑOR BOWSER.\\pAunque, para ser sincero, la paga que\\nhe cobrado últimamente no ha sido\\lmuy buena.\\pEncima, la economía de las MONEDAS\\nMORADAS se ha desplomado hace poco.\\p¿Sabes qué? Ayúdame a compensar\\nmis pérdidas y te dejo pasar.\\p¡Solo necesito unas miserables\\n5.000 MONEDAS!",
   "fuente": "nuevo"
  },
  {
@@ -68008,7 +68008,7 @@
   "id": "0x3529F4",
   "clase": "dialogo",
   "en": "A visitor? And you have the POWER\\nGLOVES! Then you’ve earned our people’s\\lapproval. Feel free to enter the NATURE\\lRESERVE as you wish.",
-  "es": "¿Una visita? ¡Y tienes los POWER GLOVES!\\nEntonces te has ganado la aprobación\\lde nuestra gente. Siéntete libre\\lde entrar en la RESERVA NATURAL\\lcuando quieras.",
+  "es": "¿Una visita? ¡Y tienes los GUANTES\\nDE PODER! Entonces te has ganado\\lla aprobación de nuestra gente.\\lSiéntete libre de entrar en la RESERVA\\lNATURAL cuando quieras.",
   "fuente": "nuevo"
  },
  {
@@ -68631,7 +68631,7 @@
   "id": "0x355DC8",
   "clase": "dialogo",
   "en": "What’s that? You’re NOT with the\\nKOOPATROL?",
-  "es": "¿Qué? ¿NO estás con los KOOPATRULLERO?",
+  "es": "¿Qué? ¿NO estás con\\nlos KOOPATRULLEROS?",
   "fuente": "nuevo"
  },
  {
@@ -68799,7 +68799,7 @@
   "id": "0x356716",
   "clase": "dialogo",
   "en": "Ooo? Aaa eee! Ooooo!\\p(Hey, shorty! Is that a CAPTAIN’S BAG?\\nTalk to the guy at the right counter\\land he can help you fill that thing up!)",
-  "es": "¿Ooo? ¡Aaa eee! ¡Ooooo!\\p(¡Eh, bajito! ¿Eso es una MOCHILA\\nde CAPTAIN? Habla con el tipo\\ldel mostrador de la derecha,\\l¡que te ayudará a llenar ese trasto!)",
+  "es": "¿Ooo? ¡Aaa eee! ¡Ooooo!\\p(¡Eh, bajito! ¿Eso es una MOCHILA\\nde CAPITÁN? Habla con el tipo\\ldel mostrador de la derecha,\\l¡que te ayudará a llenar ese trasto!)",
   "fuente": "nuevo"
  },
  {
@@ -68876,7 +68876,7 @@
   "id": "0x356A5C",
   "clase": "dialogo",
   "en": "Thank goodness SOMEONE here speaks\\nsomething other than Monkeese. I feel\\llike I’ve been going insane trying to\\lunderstand the Kongs and their WILD\\lBATTLES…",
-  "es": "¡Menos mal que ALGUIEN por aquí\\nhabla algo que no sea MONKEESE!\\lSiento que me estoy volviendo loco\\lintentando entender a los KONGS y\\lsus COMBATES SALVAJES…",
+  "es": "¡Menos mal que ALGUIEN por aquí\\nhabla algo que no sea SIMIÉS!\\lSiento que me estoy volviendo loco\\lintentando entender a los KONGS y\\lsus COMBATES SALVAJES…",
   "fuente": "nuevo"
  },
  {
@@ -70472,7 +70472,7 @@
   "id": "0x35D8B4",
   "clase": "dialogo",
   "en": "MAYOR PAULINE does so much for the\\ncity. She manages, battles, sings,\\lraces. Ah…what I’d do to go on a date\\lwith her.\\pAsk her out? But I don’t have anything\\nto give her!\\pWait, MARIO! Do you have a HEART SCALE?",
-  "es": "La ALCALDESA PAULINE hace muchísimo\\npor la ciudad. Gestiona, lucha, canta,\\lcorre carreras. Ay… lo que daría por\\lsalir con ella.\\p¿Pedirle una cita? ¡Pero no tengo nada\\nque darle!\\p¡Espera, MARIO! ¿Tienes una ESC.\\nCORAZÓN?",
+  "es": "La ALCALDESA PAULINE hace muchísimo\\npor la ciudad. Gestiona, lucha, canta,\\lcorre carreras. Ay… lo que daría por\\lsalir con ella.\\p¿Pedirle una cita? ¡Pero no tengo nada\\nque darle!\\p¡Espera, MARIO! ¿Tienes\\nuna ESCAMA CORAZÓN?",
   "fuente": "nuevo"
  },
  {
@@ -70528,7 +70528,7 @@
   "id": "0x35DBF5",
   "clase": "dialogo",
   "en": "Considering all the big places you can\\ngo to, NEW DONK CITY is probably the\\lmost tame.\\pIt’s nothing like scam-CITY or\\ncrypto-KINGDOM.",
-  "es": "Teniendo en cuenta todos los lugares\\ngrandes a los que puedes ir, NUEVA DONK\\les probablemente el más tranquilo.\\pNo tiene nada que ver con scam-CITY ni\\ncon crypto-KINGDOM.",
+  "es": "Teniendo en cuenta todos los lugares\\ngrandes a los que puedes ir, NUEVA DONK\\les probablemente el más tranquilo.\\pNo tiene nada que ver con ESTAFA-CIUDAD\\nni con CRIPTO-REINO.",
   "fuente": "nuevo"
  },
  {
@@ -70871,7 +70871,7 @@
   "id": "0x35E921",
   "clase": "dialogo",
   "en": "JUMP UP\\nSUPER STAR",
-  "es": "JUMP UP SUPERESTRELLA",
+  "es": "JUMP UP, SUPER STAR!",
   "fuente": "nuevo"
  },
  {
@@ -71319,7 +71319,7 @@
   "id": "0x3606D0",
   "clase": "dialogo",
   "en": "Das right! Pay back your PURPLE debt!\\n5000 PURPLE, now!",
-  "es": "¡Eso es! ¡Paga tu deuda PURPLE!\\n¡5000 PURPLE, ya!",
+  "es": "¡Eso es! ¡Paga tu deuda MORADA!\\n¡5000 MORADAS, ya!",
   "fuente": "nuevo"
  },
  {
@@ -71333,7 +71333,7 @@
   "id": "0x360725",
   "clase": "dialogo",
   "en": "Not enough PURPLE, eh? Then your GOLD\\nis ours.",
-  "es": "¿No tienes suficiente PURPLE, eh?\\nEntonces tu ORO es nuestro.",
+  "es": "¿No tienes suficientes MORADAS, eh?\\nEntonces tu ORO es nuestro.",
   "fuente": "nuevo"
  },
  {
@@ -72033,7 +72033,7 @@
   "id": "0x3632B2",
   "clase": "dialogo",
   "en": "LORD BOWSER is so good at the piano… I\\ncould listen forever…",
-  "es": "SEÑOR BOWSER toca el piano de maravilla…\\n¡podría escucharle para siempre…!",
+  "es": "El SEÑOR BOWSER toca el piano de\\nmaravilla… ¡podría escucharle\\lpara siempre…!",
   "fuente": "nuevo"
  },
  {
@@ -72215,7 +72215,7 @@
   "id": "0x364307",
   "clase": "dialogo",
   "en": "Hey MARIO, how did ROSALINA treat you\\nat the OBSERVATORY?",
-  "es": "Oye, MARIO, ¿qué tal te trató ESTELA en\\nel OBSERVATORIO?",
+  "es": "Oye, MARIO, ¿qué tal te trató ESTELA en\\nel PLANETARIUM DEL COMETA?",
   "fuente": "nuevo"
  },
  {
@@ -72264,7 +72264,7 @@
   "id": "0x3644FB",
   "clase": "dialogo",
   "en": "Mister MARIO! Are you here to challenge\\nLADY PAULINE? Good luck!",
-  "es": "¡Señor MARIO! ¿Has venido a desafiar a\\nLADY PAULINE? ¡Buena suerte!",
+  "es": "¡Señor MARIO! ¿Has venido a desafiar a\\nla SEÑORA PAULINE? ¡Buena suerte!",
   "fuente": "nuevo"
  },
  {
@@ -72278,21 +72278,21 @@
   "id": "0x3645FB",
   "clase": "dialogo",
   "en": "Isn’t LADY PAULINE’s singing just the\\nbest? I could stay here and listen to\\lher forever.",
-  "es": "¿No es el canto de LADY PAULINE\\nlo mejor del mundo? Me quedaría aquí\\lescuchándola para siempre.",
+  "es": "¿No es el canto de la SEÑORA PAULINE\\nlo mejor del mundo? Me quedaría aquí\\lescuchándola para siempre.",
   "fuente": "nuevo"
  },
  {
   "id": "0x364654",
   "clase": "dialogo",
   "en": "Yeah! You go LADY PAULINE! Woooo!",
-  "es": "¡Sí! ¡Vamos, LADY PAULINE! ¡Uuuuh!",
+  "es": "¡Sí! ¡Vamos, SEÑORA PAULINE! ¡Uuuuh!",
   "fuente": "nuevo"
  },
  {
   "id": "0x364676",
   "clase": "dialogo",
   "en": "I’ve really gotten hooked on NEW DONK\\nCITY! Nothing beats LADY PAULINE’s\\lsinging!",
-  "es": "¡Me he enganchado de verdad a NUEVA\\nDONK! ¡Nada supera el canto de\\lLADY PAULINE!",
+  "es": "¡Me he enganchado de verdad a NUEVA\\nDONK! ¡Nada supera el canto de\\lla SEÑORA PAULINE!",
   "fuente": "nuevo"
  },
  {
@@ -72306,14 +72306,14 @@
   "id": "0x36472D",
   "clase": "dialogo",
   "en": "LADY PAULINE usually conducts her\\nbattles inside of the TOWN HALL, but\\lshe’s been having some of them outside\\llately.\\pAnd who can blame her? NEW DONK CITY is\\nwonderful this time of year.",
-  "es": "LADY PAULINE suele dirigir sus combates\\ndentro del AYUNTAMIENTO, pero\\lúltimamente ha tenido algunos fuera.\\p¿Y quién puede culparla? NUEVA DONK es\\nmaravillosa en esta época del año.",
+  "es": "La SEÑORA PAULINE suele dirigir\\nsus combates dentro del AYUNTAMIENTO,\\lpero últimamente ha tenido\\lalgunos fuera.\\p¿Y quién puede culparla? NUEVA DONK es\\nmaravillosa en esta época del año.",
   "fuente": "nuevo"
  },
  {
   "id": "0x3647E8",
   "clase": "dialogo",
   "en": "Welcome, this is NEW DONK CITY HALL.\\nLADY PAULINE is just up ahead.\\pIf you plan on challenging her, be aware\\nshe uses STEEL-type CAPTURES.",
-  "es": "Bienvenido, este es el AYUNTAMIENTO de\\nNUEVA DONK. LADY PAULINE está justo\\lmás adelante.\\pSi piensas desafiarla, ten en cuenta que\\nusa CAPTURAS de tipo ACERO.",
+  "es": "Bienvenido, este es el AYUNTAMIENTO\\nde NUEVA DONK. La SEÑORA PAULINE está\\ljusto más adelante.\\pSi piensas desafiarla, ten en cuenta que\\nusa CAPTURAS de tipo ACERO.",
   "fuente": "nuevo"
  },
  {
@@ -72383,7 +72383,7 @@
   "id": "0x36540D",
   "clase": "dialogo",
   "en": "When you get 5 SILVER STARS, come back\\nhere to make it into a WARP STAR,\\lshooting you to the top of the SPIRE\\lwhere you can challenge me…\\pBut don’t feel pressure to complete my\\nquest so soon. Feel free to explore\\laround and talk to my LUMAs. They love\\lthe company…",
-  "es": "Cuando consigáis 5 ESTRELLAS DE PLATA,\\nvolved aquí para convertirlas en\\luna WARP STAR, que os lanzará a lo alto\\lde la AGUJA, donde podréis desafiarme…\\pPero no os sintáis presionados por\\ncompletar mi misión tan pronto.\\lPodéis explorar por ahí y hablar con\\lmis DESTELLOS. Les encanta la compañía…",
+  "es": "Cuando consigáis 5 ESTRELLAS\\nDE PLATA, volved aquí para\\lconvertirlas en una ESTRELLA WARP,\\lque os lanzará a lo alto de la AGUJA,\\ldonde podréis desafiarme…\\pPero no os sintáis presionados por\\ncompletar mi misión tan pronto.\\lPodéis explorar por ahí y hablar con\\lmis DESTELLOS. Les encanta la compañía…",
   "fuente": "nuevo"
  },
  {
@@ -72418,7 +72418,7 @@
   "id": "0x36564B",
   "clase": "dialogo",
   "en": "Ah, MARIO. I heard from your brother\\nthat you’ve become the C.A.P. CHAMPION\\lin the time since you’ve left the\\lOBSERVATORY. I’d like to witness this\\lstrength of yours for myself. What say\\lyou?",
-  "es": "Ah, MARIO. Tu hermano me ha contado\\nque te has convertido en CAMPEÓN C.A.P.\\ldesde que saliste del OBSERVATORIO.\\lMe gustaría presenciar esa fuerza tuya\\lcon mis propios ojos. ¿Qué dices?",
+  "es": "Ah, MARIO. Tu hermano me ha contado\\nque te has convertido en CAMPEÓN C.A.P.\\ldesde que saliste del PLANETARIUM\\lDEL COMETA. Me gustaría presenciar\\lesa fuerza tuya con mis propios ojos.\\l¿Qué dices?",
   "fuente": "nuevo"
  },
  {
@@ -72530,7 +72530,7 @@
   "id": "0x365CED",
   "clase": "dialogo",
   "en": "The library here in the OBSERVATORY has\\nall sorts of information!\\pWhether or not that information is\\nuseful to you is a whole different\\lstory though.",
-  "es": "¡La biblioteca del OBSERVATORIO tiene\\ntoda clase de información!\\pSi esa información te resulta útil o no,\\nes otra historia.",
+  "es": "¡La biblioteca del PLANETARIUM tiene\\ntoda clase de información!\\pSi esa información te resulta útil o no,\\nes otra historia.",
   "fuente": "nuevo"
  },
  {
@@ -72558,7 +72558,7 @@
   "id": "0x365E7C",
   "clase": "dialogo",
   "en": "Looking to take on my trial? Hmmm I\\ndunno.\\pCome back once you’ve collected all 8\\nPOWER STARs and PEACH’s WISH!",
-  "es": "¿Quieres enfrentarte a mi prueba? Hmmm,\\nno sé…\\pVuelve cuando hayas reunido las 8 POWER\\nSTARs y el DESEO de PEACH.",
+  "es": "¿Quieres enfrentarte a mi prueba? Hmmm,\\nno sé…\\pVuelve cuando hayas reunido las 8\\nESTRELLAS DE PODER y el DESEO de PEACH.",
   "fuente": "nuevo"
  },
  {
@@ -72684,14 +72684,14 @@
   "id": "0x366566",
   "clase": "dialogo",
   "en": "One more time the vault lights up with\\ncarnival paint.\\pI endeavor to watch the panic, but I\\nworry that I will faint.\\pAnd from the LORD’S electric snare, one\\ngoes in his electric chair.\\pHis electric trap has electric cyanide.\\pThe luckless hostage has been\\nthoroughly fried.\\pAnd as the cadaver lay static with open\\ncrusted eyes, the smoking corpse began\\lto twitch at my great surprise.\\pThen the figure sprung up and at once\\nit caught alight, and the creature\\lknown as BALROG was born that very\\lnight.",
-  "es": "Una vez más, la bóveda se ilumina\\ncon pintura de carnaval.\\pIntento observar el pánico, pero\\ntemo que me voy a desmayar.\\pY de la trampa eléctrica del LORD,\\nuno acaba en su silla eléctrica.\\pSu trampa eléctrica: cianuro eléctrico.\\pEl infeliz rehén ha quedado\\ncompletamente frito.\\pY el cadáver yacía inmóvil, con\\nlos ojos abiertos, costrosos; humeando\\lse retorció, ¡qué sorpresa!\\pEntonces la figura se alzó de un salto\\ny al instante prendió: la criatura\\lconocida como BALROG, nacida\\laquella noche.",
+  "es": "Una vez más, la bóveda se ilumina\\ncon pintura de carnaval.\\pIntento observar el pánico, pero\\ntemo que me voy a desmayar.\\pY de la trampa eléctrica del SEÑOR,\\nuno acaba en su silla eléctrica.\\pSu trampa eléctrica: cianuro eléctrico.\\pEl infeliz rehén ha quedado\\ncompletamente frito.\\pY el cadáver yacía inmóvil, con\\nlos ojos abiertos, costrosos; humeando\\lse retorció, ¡qué sorpresa!\\pEntonces la figura se alzó de un salto\\ny al instante prendió: la criatura\\lconocida como BALROG, nacida\\laquella noche.",
   "fuente": "nuevo"
  },
  {
   "id": "0x366759",
   "clase": "dialogo",
   "en": "BALROG fears not the LIGHTNING LORD.\\nHe’s fixed on us, has him ignored.\\pI build the bravery to sneak a glimpse\\nat its expression.\\pAnd beyond the flames I see him smirk\\nat our present depression.\\pI fear that MAMA’s a chef and she’s\\nthrown us into a great pot.\\pHe is here, fully formed, and glowing red\\nand lapis hot.\\pFor them, the future was as laid out as\\nthe burnt path he swathe.\\pAnd so the damned remaining lot knelt\\nbefore the red behemoth.\\pAnd as they prepared for afterlife,\\nthere appeared the endemic\\lmonstrosity.\\pThe LIGHTNING LORD is back and charged\\nthe BALROG with animosity.\\pFurious, he pummeled his breast, and a\\nblaze alit the heavens.\\pThe stage was set for war, and to the\\nBALROG, the LORD’s finger beckoned.",
-  "es": "BALROG no teme al SEÑOR DEL RAYO.\\nEstá atento a nosotros, lo ignora.\\pReúno valor para echar un vistazo\\na su expresión.\\pY tras las llamas lo veo sonreír\\nante nuestra desgracia actual.\\pTemo que MAMÁ sea cocinera y nos haya\\nechado a una gran olla.\\pAquí está, formado del todo, rojo\\ny candente como piedra ardiente.\\pPara ellos, el futuro estaba escrito\\ncomo el sendero que él quemó.\\pAsí, los condenados que quedaban\\nse postraron ante el behemot rojo.\\pY, mientras se preparaban para morir,\\napareció la monstruosidad\\lendémica y cruel.\\pEl SEÑOR DEL RAYO ha vuelto y carga\\ncontra el BALROG con animosidad.\\pFurioso, se golpeó el pecho, y el cielo\\nse encendió en llamas.\\pLa guerra estaba servida, y el dedo\\ndel LORD llamó al BALROG.",
+  "es": "BALROG no teme al SEÑOR DEL RAYO.\\nEstá atento a nosotros, lo ignora.\\pReúno valor para echar un vistazo\\na su expresión.\\pY tras las llamas lo veo sonreír\\nante nuestra desgracia actual.\\pTemo que MAMÁ sea cocinera y nos haya\\nechado a una gran olla.\\pAquí está, formado del todo, rojo\\ny candente como piedra ardiente.\\pPara ellos, el futuro estaba escrito\\ncomo el sendero que él quemó.\\pAsí, los condenados que quedaban\\nse postraron ante el behemot rojo.\\pY, mientras se preparaban para morir,\\napareció la monstruosidad\\lendémica y cruel.\\pEl SEÑOR DEL RAYO ha vuelto y carga\\ncontra el BALROG con animosidad.\\pFurioso, se golpeó el pecho, y el cielo\\nse encendió en llamas.\\pLa guerra estaba servida, y el dedo\\ndel SEÑOR llamó al BALROG.",
   "fuente": "nuevo"
  },
  {
@@ -72740,7 +72740,7 @@
   "id": "0x366D93",
   "clase": "dialogo",
   "en": "MARIO! Sorry, but that warp is currently\\nout of order while the WARP ZONE does\\lrepairs on our WARP PIPE. I hope you\\lunderstand!",
-  "es": "¡MARIO! Lo siento, pero ese warp está\\nfuera de servicio mientras la ZONA\\lDE TELETRANSPORTE repara nuestra\\lTUBERÍA. ¡Espero que lo entiendas!",
+  "es": "¡MARIO! Lo siento, pero ese\\nteletransporte está fuera de servicio\\lmientras la ZONA DE TELETRANSPORTE\\lrepara nuestra TUBERÍA. ¡Espero que\\llo entiendas!",
   "fuente": "nuevo"
  },
  {
@@ -73118,7 +73118,7 @@
   "id": "0x369064",
   "clase": "dialogo",
   "en": "LORD BOWSER may be evil, but he hosts\\nthe hardest of ragers I’ve ever seen.",
-  "es": "SEÑOR BOWSER puede ser malvado,\\npero organiza las fiestas más salvajes\\lque he visto nunca.",
+  "es": "El SEÑOR BOWSER puede ser malvado,\\npero organiza las fiestas más salvajes\\lque he visto nunca.",
   "fuente": "nuevo"
  },
  {
@@ -73146,7 +73146,7 @@
   "id": "0x369235",
   "clase": "dialogo",
   "en": "Hey, hey, hey! Isn’t it hot, hot, hot!\\pYou know what else is hot, hot, hot?\\nSALES, SALES, SALES!\\pSo why don’t you buy, buy, buy!",
-  "es": "¡Eh, eh, eh! ¿Verdad que hace calor, calor,\\ncalor?\\p¿Y sabes qué más está de calor, calor,\\ncalor? ¡REBAJAS, REBAJAS, REBAJAS!\\p¿Y a qué esperas? ¡Compra, compra,\\ncompra!",
+  "es": "¡Eh, eh, eh! ¿Verdad que hace calor, calor,\\ncalor?\\p¿Y sabes qué más está que arde, que arde,\\nque arde? ¡REBAJAS, REBAJAS, REBAJAS!\\p¿Y a qué esperas? ¡Compra, compra,\\ncompra!",
   "fuente": "nuevo"
  },
  {
@@ -73398,7 +73398,7 @@
   "id": "0x369E92",
   "clase": "dialogo",
   "en": "Use the BULLET KEY?",
-  "es": "¿Usar la LLAVE BULLET?",
+  "es": "¿Usar la LLAVE BALA?",
   "fuente": "nuevo"
  },
  {
@@ -73496,7 +73496,7 @@
   "id": "0x36A267",
   "clase": "dialogo",
   "en": "LORD BOWSER has instructed me to spin\\nin place!",
-  "es": "¡SEÑOR BOWSER me ha ordenado girar sobre\\nmí mismo!",
+  "es": "¡El SEÑOR BOWSER me ha ordenado girar\\nsobre mí mismo!",
   "fuente": "nuevo"
  },
  {
@@ -73531,7 +73531,7 @@
   "id": "0x36A3A2",
   "clase": "dialogo",
   "en": "Not all is as it seems in LORD BOWSER’s\\ncastle! Little areas like this that you\\lcan poke out of are actually tunnels!",
-  "es": "¡No todo es lo que parece en el CASTILLO\\nde SEÑOR BOWSER! Las pequeñas zonas\\lcomo esta por las que puedes asomarte\\l¡son en realidad túneles!",
+  "es": "¡No todo es lo que parece en el CASTILLO\\ndel SEÑOR BOWSER! Las pequeñas zonas\\lcomo esta por las que puedes asomarte\\l¡son en realidad túneles!",
   "fuente": "nuevo"
  },
  {
@@ -74168,7 +74168,7 @@
   "id": "0x36C3BE",
   "clase": "dialogo",
   "en": "The door appears to be locked. The\\nkeyhole is kind of shaped like BUBBLES…",
-  "es": "La puerta parece cerrada con llave.\\nLa cerradura tiene forma de BUBBLES…",
+  "es": "La puerta parece cerrada con llave.\\nLa cerradura tiene forma de BURBUJA…",
   "fuente": "nuevo"
  },
  {
@@ -74203,7 +74203,7 @@
   "id": "0x36C45A",
   "clase": "dialogo",
   "en": "No, I don’t think 4 BLASTERS is\\nexcessive.",
-  "es": "No, no creo que 4 BLASTERS sea excesivo.",
+  "es": "No, no creo que 4 CAÑONES BILL\\nsea excesivo.",
   "fuente": "nuevo"
  },
  {
@@ -74280,7 +74280,7 @@
   "id": "0x36C73C",
   "clase": "dialogo",
   "en": "Nah, I’m not gonna fight you. Not as\\nlong as LORD BOWSER keeps stationing\\lus directly in front of BULLET BILL\\lblasters.",
-  "es": "Ni hablar, no voy a pelear contigo.\\nMientras el SEÑOR BOWSER nos siga\\lponiendo justo delante de los BILL\\lBALA BLASTERS.",
+  "es": "Ni hablar, no voy a pelear contigo.\\nMientras el SEÑOR BOWSER nos siga\\lponiendo justo delante\\lde los CAÑONES BILL.",
   "fuente": "nuevo"
  },
  {
@@ -74497,7 +74497,7 @@
   "id": "0x36D763",
   "clase": "dialogo",
   "en": "MASTER MARIO, you’ve returned. The\\nPRINCESS told me that our duties here\\lat MUSHROOM HILL were not over, and\\lthat we must fight once more.\\pHonestly, this outcome pleases me. I am\\never ready to serve the PRINCESS, and\\lequally as ready to prove myself!",
-  "es": "MAESTRO MARIO, has vuelto. La PRINCESA\\nme dijo que nuestras obligaciones aquí,\\len COLINA DEL CHAMPIÑÓN, no habían\\lterminado y que debíamos luchar\\luna vez más.\\pSinceramente, este resultado\\nme complace. Siempre estoy preparado\\lpara servir a la PRINCESA, ¡y también\\lpara demostrar mi valía!",
+  "es": "MAESTRO MARIO, has vuelto. La PRINCESA\\nme dijo que nuestras obligaciones aquí,\\len la COLINA DEL CHAMPIÑÓN,\\lno habían terminado y que debíamos\\lluchar una vez más.\\pSinceramente, este resultado\\nme complace. Siempre estoy preparado\\lpara servir a la PRINCESA, ¡y también\\lpara demostrar mi valía!",
   "fuente": "nuevo"
  },
  {
@@ -74651,7 +74651,7 @@
   "id": "0x36E4B9",
   "clase": "dialogo",
   "en": "MARIO, you’ve returned! Everyone\\nrushed back to MUSHROOM HILL when your\\lbrother told us about wanting a\\lrematch.\\pIt seems my game has made us all rather\\ncompetitive, and that includes me!",
-  "es": "¡MARIO, has vuelto! Todos regresamos\\ncorriendo a COLINA DEL CHAMPIÑÓN\\lcuando tu hermano nos contó que quería\\luna revancha.\\pParece que mi juego nos ha vuelto a todos\\nbastante competitivos, ¡y yo incluido!",
+  "es": "¡MARIO, has vuelto! Todos regresamos\\ncorriendo a la COLINA DEL CHAMPIÑÓN\\lcuando tu hermano nos contó que quería\\luna revancha.\\pParece que mi juego nos ha vuelto a todos\\nbastante competitivos, ¡y yo incluido!",
   "fuente": "nuevo"
  },
  {
@@ -74686,7 +74686,7 @@
   "id": "0x36E94D",
   "clase": "dialogo",
   "en": "Oh? That glitter… You have a GOLD\\nBOTTLE CAP? Would you like to use that\\lto raise all of your CAPTURE’s\\lpotential?",
-  "es": "¿Oh? Ese brillo… ¿Tienes una GOLD CHAPA\\nPLATEADA? ¿Quieres usarla para elevar\\ltodo el potencial de tu CAPTURA?",
+  "es": "¿Oh? Ese brillo… ¿Tienes una CHAPA\\nDORADA? ¿Quieres usarla para elevar\\ltodo el potencial de tu CAPTURA?",
   "fuente": "nuevo"
  },
  {
@@ -74756,7 +74756,7 @@
   "id": "0x36EF92",
   "clase": "dialogo",
   "en": "Sorry, but participants are not\\npermitted to leave until they have\\leither completed or failed the\\lchallenge.",
-  "es": "Lo siento, pero los participantes\\nno pueden marcharse hasta haber\\lcompletado o fracasado en el desafío.",
+  "es": "Lo siento, pero los participantes no\\npueden marcharse hasta haber superado\\lel desafío o fracasado en él.",
   "fuente": "nuevo"
  },
  {
@@ -74812,7 +74812,7 @@
   "id": "0x36F35B",
   "clase": "dialogo",
   "en": "You have not yet defeated each ARENA.\\nPlease return once you have.",
-  "es": "Aún no has derrotado a cada ARENA.\\nVuelve cuando lo hayas hecho.",
+  "es": "Aún no has superado todas las ARENAS.\\nVuelve cuando lo hayas hecho.",
   "fuente": "nuevo"
  },
  {
@@ -76625,7 +76625,7 @@
   "id": "0x379A95",
   "clase": "dialogo",
   "en": "Hey MARIO. We’re trying to get the warp\\nto {STR_VAR_2} fixed, but it may\\ltake a while… Why don’t you go explore\\lthe other world and we’ll hopefully be\\ldone when you get back.",
-  "es": "Oye, MARIO. Estamos intentando\\narreglar el warp a {STR_VAR_2},\\lpero puede que tarde un poco… ¿Por\\lqué no vas a explorar el otro mundo?\\lEsperamos terminar cuando vuelvas.",
+  "es": "Oye, MARIO. Estamos intentando arreglar\\nel teletransporte a {STR_VAR_2},\\lpero puede que tarde un poco… ¿Por\\lqué no vas a explorar el otro mundo?\\lEsperamos terminar cuando vuelvas.",
   "fuente": "nuevo"
  },
  {
@@ -76842,7 +76842,7 @@
   "id": "0x37A11F",
   "clase": "dialogo",
   "en": "Yeah! 1000 PURPLE COINS! Or if you\\ndon’t have da PURPLE, we’ll take da\\lGOLD! 10,000 of ’em!",
-  "es": "¡Sí! ¡1.000 MONEDAS MORADAS! ¡O, si no\\ntienes de las PURPLE, nos llevaremos\\llas de ORO! ¡10.000 de ellas!",
+  "es": "¡Sí! ¡1.000 MONEDAS MORADAS! ¡O, si no\\ntienes MORADAS, nos llevaremos\\llas de ORO! ¡10.000 de ellas!",
   "fuente": "nuevo"
  },
  {
@@ -77164,7 +77164,7 @@
   "id": "0x37BDCB",
   "clase": "dialogo",
   "en": "The others don’t know it, but we’re\\nactually in massive debt. Turns out\\lPURPLE COINS weren’t the most reliable\\lmethod of purchasing this land, and now\\lthe CITY is after us on fraud charges.",
-  "es": "Los demás no lo saben, pero en realidad\\nestamos hasta el cuello de deudas.\\lResulta que las MONEDAS MORADAS\\lno eran el método más fiable para\\lcomprar este terreno, y ahora la CITY\\lnos persigue por cargos de fraude.",
+  "es": "Los demás no lo saben, pero en realidad\\nestamos hasta el cuello de deudas.\\lResulta que las MONEDAS MORADAS\\lno eran el método más fiable para\\lcomprar este terreno, y ahora\\lel AYUNTAMIENTO nos acusa de fraude.",
   "fuente": "nuevo"
  },
  {
@@ -78144,7 +78144,7 @@
   "id": "0x380C2A",
   "clase": "dialogo",
   "en": "You’re not supposed to beat up the ref!",
-  "es": "¡No se supone que le pegues al árbitro!",
+  "es": "¡No puedes pegarle al árbitro!",
   "fuente": "nuevo"
  },
  {
@@ -78256,7 +78256,7 @@
   "id": "0x3815C2",
   "clase": "dialogo",
   "en": "The reason there’s no item boxes over\\nhere is cause I’m bagging! I may be last\\lnow, but that won’t be for long once I\\lpull a BULLET BILL!",
-  "es": "La razón por la que no hay cajas\\nde objetos aquí es porque estoy\\lacaparando. Puede que vaya el último\\lahora, pero no durará mucho cuando\\lsaque un BILL BALA.",
+  "es": "Si no hay cajas de objetos aquí,\\n¡es porque las estoy acaparando!\\lPuede que vaya el último\\lahora, pero no durará mucho cuando\\lsaque un BILL BALA.",
   "fuente": "nuevo"
  },
  {
@@ -78326,7 +78326,7 @@
   "id": "0x3819BD",
   "clase": "dialogo",
   "en": "I think the stars on the left side of\\nthe ROAD read something, MARIO?\\pThink you can make it out?",
-  "es": "¿Crees que las estrellas del lado\\nizquierdo de la ROAD dicen algo, MARIO?\\p¿Crees que puedes descifrarlo?",
+  "es": "¿Crees que las estrellas del lado\\nizquierdo de la SENDA dicen algo, MARIO?\\p¿Crees que puedes descifrarlo?",
   "fuente": "nuevo"
  },
  {
@@ -78578,7 +78578,7 @@
   "id": "0x383224",
   "clase": "dialogo",
   "en": "The BLASTER is locked in place.",
-  "es": "El BLASTER está bloqueado en su sitio.",
+  "es": "El CAÑÓN BILL está bloqueado en su sitio.",
   "fuente": "nuevo"
  },
  {
@@ -78613,7 +78613,7 @@
   "id": "0x3837F9",
   "clase": "dialogo",
   "en": "MARIO peered into the abyss below…\\p…and sees a planet with a castle of\\nancient bricks. Jump into the hole?",
-  "es": "MARIO miró al abismo que había debajo…\\p…y ve un planeta con un castillo de\\nladrillos antiguos. ¿Saltar al agujero?",
+  "es": "MARIO mira al abismo que hay debajo…\\p…y ve un planeta con un castillo de\\nladrillos antiguos. ¿Saltar al agujero?",
   "fuente": "nuevo"
  },
  {
@@ -78627,7 +78627,7 @@
   "id": "0x383883",
   "clase": "dialogo",
   "en": "MARIO peered into the abyss below…\\p…and sees a planet with a castle of\\nPEACH’S visage. Jump into the hole?",
-  "es": "MARIO miró al abismo que había debajo…\\p…y ve un planeta con un castillo con\\nel rostro de PEACH. ¿Saltar al agujero?",
+  "es": "MARIO mira al abismo que hay debajo…\\p…y ve un planeta con un castillo con\\nel rostro de PEACH. ¿Saltar al agujero?",
   "fuente": "nuevo"
  },
  {
@@ -78641,21 +78641,21 @@
   "id": "0x38390D",
   "clase": "dialogo",
   "en": "MARIO peered into the abyss below…\\p…and sees a planet with a castle of lava\\nand magic. Jump into the hole?",
-  "es": "MARIO miró al abismo que había debajo…\\p…y ve un planeta con un castillo de lava\\ny magia. ¿Saltar al agujero?",
+  "es": "MARIO mira al abismo que hay debajo…\\p…y ve un planeta con un castillo de lava\\ny magia. ¿Saltar al agujero?",
   "fuente": "nuevo"
  },
  {
   "id": "0x383978",
   "clase": "dialogo",
   "en": "You’ve already defeated E. GADD.",
-  "es": "Ya has derrotado a PROFESOR FESOR.",
+  "es": "Ya has derrotado al PROFESOR FESOR.",
   "fuente": "nuevo"
  },
  {
   "id": "0x383999",
   "clase": "dialogo",
   "en": "MARIO peered into the abyss below…\\p…and sees a planet with a castle of\\nsupernatural science. Jump into the\\lhole?",
-  "es": "MARIO miró al abismo que había debajo…\\p…y ve un planeta con un castillo de\\nciencia sobrenatural. ¿Saltar al agujero?",
+  "es": "MARIO mira al abismo que hay debajo…\\p…y ve un planeta con un castillo de\\nciencia sobrenatural. ¿Saltar al agujero?",
   "fuente": "nuevo"
  },
  {
@@ -78669,7 +78669,7 @@
   "id": "0x383B67",
   "clase": "dialogo",
   "en": "What’s happened to that GOLD BOTTLE\\nCAP over there?\\pI think a FREEZIE took it without me\\nlooking.",
-  "es": "¿Qué le ha pasado a esa GOLD CHAPA\\nPLATEADA de allí?\\pCreo que un TEMPANITO se la llevó sin que\\nme diera cuenta.",
+  "es": "¿Qué le ha pasado a esa CHAPA\\nDORADA de allí?\\pCreo que un TEMPANITO se la llevó sin que\\nme diera cuenta.",
   "fuente": "nuevo"
  },
  {
@@ -79082,28 +79082,28 @@
   "id": "0x385B1A",
   "clase": "dialogo",
   "en": "Would you like to register for the\\nBattle Challenge?",
-  "es": "¿Quieres inscribirte en\\nel Battle Challenge?",
+  "es": "¿Quieres inscribirte en el DESAFÍO\\nDE COMBATE?",
   "fuente": "nuevo"
  },
  {
   "id": "0x385B4F",
   "clase": "suelto",
   "en": "Single",
-  "es": "Sencillo",
+  "es": "Individual",
   "fuente": "nuevo"
  },
  {
   "id": "0x385B56",
   "clase": "suelto",
   "en": "Double",
-  "es": "Dobles",
+  "es": "Doble",
   "fuente": "nuevo"
  },
  {
   "id": "0x385B5D",
   "clase": "dialogo",
   "en": "The GLITZ PIT’s Battle Challenge\\nis a facility for conducting CAPTURE\\lBATTLES with three CAPTURES.\\lCAPTURES above level 50 will have their\\llevel lowered to 50.\\lThere are many different challengers\\lin the GLITZ PIT, each wanting to climb\\ltheir way through the ranks and attain\\la high win streak.\\lSeven fighters await your challenge per\\lround, and if you manage to defeat all\\lseven of them, you will earn rewards.\\lIf you want to interrupt your\\lchallenge, please save the game.\\lIf you don’t save before interrupting,\\lyou will be disqualified.",
-  "es": "El Battle Challenge de la ARENA DOJO es\\nuna instalación para celebrar COMBATES\\lDE CAPTURAS con tres CAPTURAS.\\lLas CAPTURAS por encima del nivel 50\\lbajan su nivel a 50. En la ARENA DOJO\\lhay muchos retadores distintos, cada\\luno con ganas de subir en el ranking y\\lconseguir una gran racha de victorias.\\lSiete luchadores esperan tu desafío\\lpor ronda, y si logras derrotarlos\\la los siete, recibirás recompensas.\\lSi quieres interrumpir tu desafío,\\lguarda la partida. Si no guardas antes\\lde interrumpirlo, quedarás descalificado.",
+  "es": "El DESAFÍO DE COMBATE de la ARENA\\nDOJO es una instalación para celebrar\\lCOMBATES DE CAPTURAS con tres\\lCAPTURAS. Las CAPTURAS por encima\\ldel nivel 50 bajan su nivel a 50.\\lEn la ARENA DOJO hay muchos retadores\\ldistintos, cada uno con ganas de subir\\len el ranking y conseguir una gran\\lracha de victorias. Siete luchadores\\lesperan tu desafío por ronda,\\ly si logras derrotarlos a los siete,\\lrecibirás recompensas.\\lSi quieres interrumpir tu desafío,\\lguarda la partida. Si no guardas antes\\lde interrumpirlo, quedarás descalificado.",
   "fuente": "nuevo"
  },
  {
@@ -79152,14 +79152,14 @@
   "id": "0x385EA1",
   "clase": "dialogo",
   "en": "Obtained 5 1-Up DX and Max Beans!",
-  "es": "¡Has obtenido 5 CHAMPIÑONES CURA y\\nMax Beans!",
+  "es": "¡Has obtenido 5 CHAMPIÑONES CURA y\\nJUDÍAS MÁXIMAS!",
   "fuente": "nuevo"
  },
  {
   "id": "0x385EC3",
   "clase": "dialogo",
   "en": "Obtained a set of 5 of each Bean!",
-  "es": "¡Has obtenido un juego de 5 de cada Bean!",
+  "es": "¡Has obtenido un juego de 5 JUDÍAS de\\ncada tipo!",
   "fuente": "nuevo"
  },
  {
@@ -79180,7 +79180,7 @@
   "id": "0x385F5D",
   "clase": "dialogo",
   "en": "Obtained a Sturdy Shell and Goomba\\nBoots!",
-  "es": "¡Has obtenido un Sturdy Shell y\\nunas Goomba Boots!",
+  "es": "¡Has obtenido un CAPARAZÓN DURO y\\nunas BOTAS GOOMBA!",
   "fuente": "nuevo"
  },
  {
@@ -79222,7 +79222,7 @@
   "id": "0x3869F9",
   "clase": "dialogo",
   "en": "Entering the GLITZ PIT, it’s the\\nmerciless executioner…\\pTHE GREAT GOOOOOOONZALES!",
-  "es": "Entrando en la ARENA DOJO,\\n¡es el verdugo despiadado…!\\p¡El GRAN GOOOOOOONZALES!",
+  "es": "Entrando en la ARENA DOJO,\\n¡es el verdugo despiadado…!\\p¡El GRAN GOOOOOOONZÁLEZ!",
   "fuente": "nuevo"
  },
  {
@@ -79264,7 +79264,7 @@
   "id": "0x386C07",
   "clase": "dialogo",
   "en": "Finally making his entrance, we\\nhave the Golden Grandstander…\\lRAWK HAWK!",
-  "es": "Por fin hace su entrada: ¡el Golden\\nGrandstander… HAWK HOGAN!",
+  "es": "Por fin hace su entrada: ¡el Gran\\nCampeón… HAWK HOGAN!",
   "fuente": "nuevo"
  },
  {
@@ -79334,7 +79334,7 @@
   "id": "0x387149",
   "clase": "dialogo",
   "en": "There used to be something here called\\na UNION ROOM. But it was ruled unlawful\\land divorced.\\pShame.",
-  "es": "Antes había aquí algo llamado SALA\\nUNIÓN. Pero la declararon ilegal y\\lla disolvieron.\\pQué pena.",
+  "es": "Antes había aquí algo llamado SALA\\nUNIÓN. Pero la declararon ilegal y acabó\\len divorcio.\\pQué pena.",
   "fuente": "nuevo"
  },
  {
@@ -85617,7 +85617,7 @@
   "id": "0x7D851E",
   "clase": "tabla",
   "en": "A living bullet. It is simple-minded,\\nand it rarely changes its ways. It does\\nnot usually reproduce; instead, new\\nones are born from a Bill Blaster.",
-  "es": "Bala viviente. Es simplona y rara vez\\ncambia sus costumbres. Por lo general no\\nse reproduce; en su lugar, nacen nuevas\\nde un Bill Blaster.",
+  "es": "Bala viviente. Es simplona y rara vez\\ncambia sus costumbres. Por lo general no\\nse reproduce; en su lugar, nacen nuevas\\nde un CAÑÓN BILL.",
   "fuente": "nuevo"
  },
  {
@@ -91522,7 +91522,7 @@
   "id": "0x80CAF0",
   "clase": "tabla",
   "en": "MONKEESE translator\\nso that MARIO can\\nunderstand KONGs.",
-  "es": "Traductor MONKEESE\\npara que MARIO\\nentienda a KONGS.",
+  "es": "Traductor de SIMIÉS\\npara que MARIO\\nentienda a KONGS.",
   "fuente": "nuevo"
  },
  {
@@ -144109,7 +144109,7 @@
  {
   "id": "0x2D480D",
   "en": "I’m sorry, you seem to have CONTENT\\nCREATOR mode enabled. With that in mind,\\lI can’t sell you these items yet. It\\lwould simply be too strong.",
-  "es": "Lo siento, parece que tienes activado\\nel modo CONTENT CREATOR. Por eso,\\ltodavía no puedo venderte estos\\lobjetos. Serían demasiado potentes.",
+  "es": "Lo siento, parece que tienes activado\\nel MODO CREADOR DE CONTENIDO. Por eso,\\ltodavía no puedo venderte estos\\lobjetos. Serían demasiado potentes.",
   "sitios": [
    "0x2D47B2"
   ],
@@ -144119,7 +144119,7 @@
  {
   "id": "0x2D4C98",
   "en": "My friend got me this {FONT 00}yawn{FONT 01} TM to help\\nwith my sleep, but it’s {FONT 00}yawn{FONT 01} not really\\lworking.",
-  "es": "Un amigo me regaló esta MT de\\n{FONT 00}bostezo{FONT 01} para ayudarme a dormir,\\lpero {FONT 00}bostezo{FONT 01} no me funciona.",
+  "es": "Un amigo me regaló esta MT…\\n{FONT 00}(bostezo){FONT 01}… para ayudarme a dormir,\\lpero… {FONT 00}(bostezo){FONT 01}… no me funciona.",
   "sitios": [
    "0x2D4C53"
   ],
@@ -144459,7 +144459,7 @@
  {
   "id": "0x30ECE3",
   "en": "I’m the DAY-CARE MAN.\\pI help take care of your\\nCAPTURES.\\pIf you’d like me to raise your CAPTURES,\\nhave a word with the woman inside.",
-  "es": "Soy el DUEÑO de la GUARDERÍA.\\pMe encargo de cuidar tus CAPTURAS.\\pSi quieres que críe a tus CAPTURAS,\\nhabla con la señora de dentro.",
+  "es": "Soy el ENCARGADO de la GUARDERÍA.\\pMe encargo de cuidar tus CAPTURAS.\\pSi quieres que críe a tus CAPTURAS,\\nhabla con la señora de dentro.",
   "sitios": [
    "0x30E94F"
   ],
@@ -146440,7 +146440,8 @@
   "sitios": [
    "0x2BC8D2",
    "0x2BC9C1",
-   "0x2BCC8B"
+   "0x2BCC8B",
+   "0x2BCC43"
   ],
   "fuente": "textos_v04"
  },
@@ -146465,7 +146466,109 @@
   "sitios": [
    "0x378B45",
    "0x378DD1",
-   "0x378EBD"
+   "0x378EBD",
+   "0x378AFD"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2BD643",
+  "en": "{LEFT_ARROW} WORLD 2 {EXTRA_D1} WORLD 3 {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} MUNDO 2 {EXTRA_D1} MUNDO 3 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x2BCA7F"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2BD65A",
+  "en": "{LEFT_ARROW} WORLD 3 {EXTRA_D1} WORLD 4 {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} MUNDO 3 {EXTRA_D1} MUNDO 4 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x2BCA8B"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2BD671",
+  "en": "{LEFT_ARROW} WORLD 4 {EXTRA_D1} WORLD 5 {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} MUNDO 4 {EXTRA_D1} MUNDO 5 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x2BCA97"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2BD688",
+  "en": "{LEFT_ARROW} WORLD 5 {EXTRA_D1} WORLD 6 {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} MUNDO 5 {EXTRA_D1} MUNDO 6 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x2BCAA3"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x379EA6",
+  "en": "{LEFT_ARROW} WORLD 1 & 2 {EXTRA_D1}",
+  "es": "{LEFT_ARROW} MUNDOS 1 y 2 {EXTRA_D1}",
+  "clase": "suelto",
+  "sitios": [
+   "0x378F2D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x379EB7",
+  "en": "{EXTRA_D1} WORLD 3 & 4 {RIGHT_ARROW}",
+  "es": "{EXTRA_D1} MUNDOS 3 y 4 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x378F39"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x379EC8",
+  "en": "{LEFT_ARROW} WORLD 5 & 6 {EXTRA_D1}",
+  "es": "{LEFT_ARROW} MUNDOS 5 y 6 {EXTRA_D1}",
+  "clase": "suelto",
+  "sitios": [
+   "0x378F45"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x379ED9",
+  "en": "{EXTRA_D1} WORLD 7 & 8 {RIGHT_ARROW}",
+  "es": "{EXTRA_D1} MUNDOS 7 y 8 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x378F51"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x37B2CE",
+  "en": "Got 10,000 COINS!!!",
+  "es": "¡Has conseguido 10.000 MONEDAS!",
+  "clase": "suelto",
+  "sitios": [
+   "0x37A6A7"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2F8D37",
+  "en": "Transmitting…",
+  "es": "Transmitiendo…",
+  "clase": "suelto",
+  "sitios": [
+   "0x25E9FB",
+   "0x25EBAA"
   ],
   "fuente": "textos_v04"
  },

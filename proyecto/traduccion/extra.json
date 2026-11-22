@@ -2626,7 +2626,7 @@
  {
   "id": "0x2D480D",
   "en": "I’m sorry, you seem to have CONTENT\\nCREATOR mode enabled. With that in mind,\\lI can’t sell you these items yet. It\\lwould simply be too strong.",
-  "es": "Lo siento, parece que tienes activado\\nel modo CONTENT CREATOR. Por eso,\\ltodavía no puedo venderte estos\\lobjetos. Serían demasiado potentes.",
+  "es": "Lo siento, parece que tienes activado\\nel MODO CREADOR DE CONTENIDO. Por eso,\\ltodavía no puedo venderte estos\\lobjetos. Serían demasiado potentes.",
   "sitios": [
    "0x2D47B2"
   ],
@@ -2636,7 +2636,7 @@
  {
   "id": "0x2D4C98",
   "en": "My friend got me this {FONT 00}yawn{FONT 01} TM to help\\nwith my sleep, but it’s {FONT 00}yawn{FONT 01} not really\\lworking.",
-  "es": "Un amigo me regaló esta MT de\\n{FONT 00}bostezo{FONT 01} para ayudarme a dormir,\\lpero {FONT 00}bostezo{FONT 01} no me funciona.",
+  "es": "Un amigo me regaló esta MT…\\n{FONT 00}(bostezo){FONT 01}… para ayudarme a dormir,\\lpero… {FONT 00}(bostezo){FONT 01}… no me funciona.",
   "sitios": [
    "0x2D4C53"
   ],
@@ -2976,7 +2976,7 @@
  {
   "id": "0x30ECE3",
   "en": "I’m the DAY-CARE MAN.\\pI help take care of your\\nCAPTURES.\\pIf you’d like me to raise your CAPTURES,\\nhave a word with the woman inside.",
-  "es": "Soy el DUEÑO de la GUARDERÍA.\\pMe encargo de cuidar tus CAPTURAS.\\pSi quieres que críe a tus CAPTURAS,\\nhabla con la señora de dentro.",
+  "es": "Soy el ENCARGADO de la GUARDERÍA.\\pMe encargo de cuidar tus CAPTURAS.\\pSi quieres que críe a tus CAPTURAS,\\nhabla con la señora de dentro.",
   "sitios": [
    "0x30E94F"
   ],
@@ -4957,7 +4957,8 @@
   "sitios": [
    "0x2BC8D2",
    "0x2BC9C1",
-   "0x2BCC8B"
+   "0x2BCC8B",
+   "0x2BCC43"
   ],
   "fuente": "textos_v04"
  },
@@ -4982,7 +4983,109 @@
   "sitios": [
    "0x378B45",
    "0x378DD1",
-   "0x378EBD"
+   "0x378EBD",
+   "0x378AFD"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2BD643",
+  "en": "{LEFT_ARROW} WORLD 2 {EXTRA_D1} WORLD 3 {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} MUNDO 2 {EXTRA_D1} MUNDO 3 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x2BCA7F"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2BD65A",
+  "en": "{LEFT_ARROW} WORLD 3 {EXTRA_D1} WORLD 4 {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} MUNDO 3 {EXTRA_D1} MUNDO 4 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x2BCA8B"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2BD671",
+  "en": "{LEFT_ARROW} WORLD 4 {EXTRA_D1} WORLD 5 {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} MUNDO 4 {EXTRA_D1} MUNDO 5 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x2BCA97"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2BD688",
+  "en": "{LEFT_ARROW} WORLD 5 {EXTRA_D1} WORLD 6 {RIGHT_ARROW}",
+  "es": "{LEFT_ARROW} MUNDO 5 {EXTRA_D1} MUNDO 6 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x2BCAA3"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x379EA6",
+  "en": "{LEFT_ARROW} WORLD 1 & 2 {EXTRA_D1}",
+  "es": "{LEFT_ARROW} MUNDOS 1 y 2 {EXTRA_D1}",
+  "clase": "suelto",
+  "sitios": [
+   "0x378F2D"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x379EB7",
+  "en": "{EXTRA_D1} WORLD 3 & 4 {RIGHT_ARROW}",
+  "es": "{EXTRA_D1} MUNDOS 3 y 4 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x378F39"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x379EC8",
+  "en": "{LEFT_ARROW} WORLD 5 & 6 {EXTRA_D1}",
+  "es": "{LEFT_ARROW} MUNDOS 5 y 6 {EXTRA_D1}",
+  "clase": "suelto",
+  "sitios": [
+   "0x378F45"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x379ED9",
+  "en": "{EXTRA_D1} WORLD 7 & 8 {RIGHT_ARROW}",
+  "es": "{EXTRA_D1} MUNDOS 7 y 8 {RIGHT_ARROW}",
+  "clase": "suelto",
+  "sitios": [
+   "0x378F51"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x37B2CE",
+  "en": "Got 10,000 COINS!!!",
+  "es": "¡Has conseguido 10.000 MONEDAS!",
+  "clase": "suelto",
+  "sitios": [
+   "0x37A6A7"
+  ],
+  "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2F8D37",
+  "en": "Transmitting…",
+  "es": "Transmitiendo…",
+  "clase": "suelto",
+  "sitios": [
+   "0x25E9FB",
+   "0x25EBAA"
   ],
   "fuente": "textos_v04"
  },

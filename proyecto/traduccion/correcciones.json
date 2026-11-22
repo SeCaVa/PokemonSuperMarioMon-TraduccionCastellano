@@ -3984,5 +3984,821 @@
   "id": "0x381293",
   "es": "Muchos corredores se quejan de que\\nla SENDA ARCO IRIS es demasiado larga y\\lno hay dónde parar a curar a su equipo o\\lreparar su KART.\\pYo a eso lo llamo ser manco. Si has\\nllegado hasta aquí, seguro que tienes\\lmontones de MONEDAS que podrías haber\\lusado para abastecerte.",
   "motivo": "chistes y frases revisados (SeCaVa 19-nov, «con todos»)"
+ },
+ {
+  "id": "0x2BD50E",
+  "de": "tubería warp",
+  "a": "tubería",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2BD9ED",
+  "de": "tubería warp",
+  "a": "tubería",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2BDB5C",
+  "de": "tubería warp",
+  "a": "tubería",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2BDB8E",
+  "de": "tubería warp",
+  "a": "tubería",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2C2E71",
+  "de": "tubería warp",
+  "a": "tubería",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2C837D",
+  "de": "tubería warp",
+  "a": "tubería",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2BD925",
+  "de": "el warp a {STR_VAR_2}",
+  "a": "el teletransporte a {STR_VAR_2}",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x379A95",
+  "de": "el warp a {STR_VAR_2}",
+  "a": "el teletransporte a {STR_VAR_2}",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2BD88D",
+  "de": "el warp está cerrado",
+  "a": "el teletransporte está cerrado",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x366D93",
+  "de": "ese warp está",
+  "a": "ese teletransporte está",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2CE8DD",
+  "de": "¿Quieres usar el warp para ir a\\nVILLA TOAD?",
+  "a": "¿Quieres teletransportarte a\\nVILLA TOAD?",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36540D",
+  "de": "una WARP STAR",
+  "a": "una ESTRELLA WARP",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2BBCB6",
+  "de": "invitado al prestigioso ARENA DOJO",
+  "a": "invitado a la prestigiosa ARENA DOJO",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36E94D",
+  "de": "GOLD CHAPA\\nPLATEADA",
+  "a": "CHAPA\\nDORADA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x383B67",
+  "de": "GOLD CHAPA\\nPLATEADA",
+  "a": "CHAPA\\nDORADA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D0F95",
+  "de": "zonas\\nPURPLE",
+  "a": "zonas\\nMORADAS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D2DF8",
+  "de": "zonas\\nPURPLE",
+  "a": "zonas\\nMORADAS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D29E2",
+  "de": "deuda de\\nPURPLE",
+  "a": "deuda de\\nMONEDAS MORADAS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D2A5A",
+  "de": "NO\\ninviertas en PURPLE",
+  "a": "NO\\ninviertas en MORADAS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D2EB6",
+  "de": "cuadrado PURPLE",
+  "a": "cuadrado MORADO",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2DEFEA",
+  "de": "tengas las PURPLE",
+  "a": "tengas las MORADAS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2E372C",
+  "de": "’PURPLE TO THE MOON’",
+  "a": "“¡MORADAS A LA LUNA!”",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x3606D0",
+  "de": "deuda PURPLE!\\n¡5000 PURPLE, ya!",
+  "a": "deuda MORADA!\\n¡5000 MORADAS, ya!",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x360725",
+  "de": "suficiente PURPLE, eh?",
+  "a": "suficientes MORADAS, eh?",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x37A11F",
+  "de": "si no\\ntienes de las PURPLE",
+  "a": "si no\\ntienes MORADAS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x349D44",
+  "de": "por la NUT normal",
+  "a": "por el FRUTO normal",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x349D44",
+  "de": "por\\lla SUPERFRUTO",
+  "a": "por\\lel SUPERFRUTO",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x349E3B",
+  "de": "por la SUPERFRUTO",
+  "a": "por el SUPERFRUTO",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2CBD0F",
+  "de": "venden NUECES",
+  "a": "venden FRUTOS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D45E8",
+  "de": "a por NUECES",
+  "a": "a por FRUTOS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2DED22",
+  "de": "una FRUTO MILAGROSO",
+  "a": "un FRUTO MILAGROSO",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2DEE32",
+  "de": "docena de MAX NUTs",
+  "a": "docena de FRUTOS MILAGROSOS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x34E059",
+  "de": "traer FOO cercanos",
+  "a": "traer NÉBULOS cercanos",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x347309",
+  "de": "viene directa hacia ti,\\n¡aún puedes combatirla",
+  "a": "viene directo hacia ti,\\n¡aún puedes combatirlo",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x347309",
+  "de": "capturar una,",
+  "a": "capturar uno,",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x347446",
+  "de": "ninguna BILL BALA",
+  "a": "ningún BILL BALA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x346F41",
+  "de": "BILL BALA de las feas",
+  "a": "BILL BALA de los feos",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2E813C",
+  "de": "El Bill Blaster ha cambiado",
+  "a": "El CAÑÓN BILL ha cambiado",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x34A1CE",
+  "de": "estos CAÑÓN BILL",
+  "a": "estos CAÑONES BILL",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36C45A",
+  "de": "4 BLASTERS",
+  "a": "4 CAÑONES BILL",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36C73C",
+  "de": "poniendo justo delante de los BILL\\lBALA BLASTERS",
+  "a": "poniendo justo delante\\lde los CAÑONES BILL",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x383224",
+  "de": "El BLASTER está",
+  "a": "El CAÑÓN BILL está",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x7D851E",
+  "de": "de un Bill Blaster",
+  "a": "de un CAÑÓN BILL",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D245C",
+  "de": "suficientes COINS",
+  "a": "suficientes MONEDAS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D1D14",
+  "de": "COSTA DIAMOND tiene una arena\\npreciosamente suave",
+  "a": "COSTA DIAMANTE tiene una arena\\nmuy suave",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x385EA1",
+  "de": "CHAMPIÑONES CURA y\\nMax Beans!",
+  "a": "CHAMPIÑONES CURA y\\nJUDÍAS MÁXIMAS!",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x385EC3",
+  "de": "un juego de 5 de cada Bean!",
+  "a": "un juego de 5 JUDÍAS de cada tipo!",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x385F5D",
+  "de": "un Sturdy Shell y\\nunas Goomba Boots!",
+  "a": "un CAPARAZÓN DURO y\\nunas BOTAS GOOMBA!",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2864DB",
+  "de": "Vs. Recorder",
+  "a": "CÁMARA LUCHA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x29D4A0",
+  "de": "Vs. Recorder",
+  "a": "CÁMARA LUCHA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x29ED45",
+  "de": "Vs. Recorder",
+  "a": "CÁMARA LUCHA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x29D4A0",
+  "de": "BATTLE FACTORY",
+  "a": "FÁBRICA BATALLA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2EAC65",
+  "de": "FÁBRICA DE COMBATE",
+  "a": "FÁBRICA BATALLA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2EAD3B",
+  "de": "FÁBRICA DE COMBATE",
+  "a": "FÁBRICA BATALLA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2EAE11",
+  "de": "FÁBRICA DE COMBATE",
+  "a": "FÁBRICA BATALLA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2EB177",
+  "de": "FÁBRICA DE COMBATE",
+  "a": "FÁBRICA BATALLA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2EB1BB",
+  "de": "FÁBRICA DE COMBATE",
+  "a": "FÁBRICA BATALLA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2EB5C2",
+  "de": "FÁBRICA DE COMBATE",
+  "a": "FÁBRICA BATALLA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D4641",
+  "de": "CURA PARÁLISIS",
+  "a": "ANTIPARALIZADORES",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D51B0",
+  "de": "los DIAMOND SUBURBS",
+  "a": "las AFUERAS DIAMANTE",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x3529F4",
+  "de": "POWER GLOVES",
+  "a": "GUANTES DE PODER",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D820D",
+  "de": "un SUPERBOCINA",
+  "a": "una SUPERBOCINA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D4CFB",
+  "de": "un poco de {FONT 00}bostezo{FONT 01},",
+  "a": "… {FONT 00}(bostezo){FONT 01}…",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D4D3F",
+  "de": "{FONT 00}bostezo{FONT 01} DESCANSO, algo\\nde lo que {FONT 00}bostezo{FONT 01} necesito más.",
+  "a": "… {FONT 00}(bostezo){FONT 01}… DESCANSO,\\nalgo que… {FONT 00}(bostezo){FONT 01}… me hace falta.",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x350B24",
+  "de": "las MONEDA MORADA\\n",
+  "a": "las MONEDAS MORADAS\\n",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x355DC8",
+  "de": "con los KOOPATRULLERO?",
+  "a": "con los KOOPATRULLEROS?",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x356716",
+  "de": "MOCHILA\\nde CAPTAIN",
+  "a": "MOCHILA\\nde CAPITÁN",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x356A5C",
+  "de": "sea MONKEESE",
+  "a": "sea SIMIÉS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x80CAF0",
+  "de": "Traductor MONKEESE",
+  "a": "Traductor de SIMIÉS",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x3644FB",
+  "de": "desafiar a\\nLADY PAULINE",
+  "a": "desafiar a la\\nSEÑORA PAULINE",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x3645FB",
+  "de": "canto de LADY PAULINE",
+  "a": "canto de la SEÑORA PAULINE",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x364676",
+  "de": "canto de\\lLADY PAULINE",
+  "a": "canto de\\lla SEÑORA PAULINE",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x364654",
+  "de": "Vamos, LADY PAULINE",
+  "a": "Vamos, SEÑORA PAULINE",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36472D",
+  "de": "LADY PAULINE suele",
+  "a": "La SEÑORA PAULINE suele",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x3647E8",
+  "de": "NUEVA DONK. LADY PAULINE",
+  "a": "NUEVA DONK. La SEÑORA PAULINE",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x364307",
+  "de": "en\\nel OBSERVATORIO?",
+  "a": "en\\nel PLANETARIUM DEL COMETA?",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36564B",
+  "de": "saliste del OBSERVATORIO.",
+  "a": "saliste del PLANETARIUM DEL COMETA.",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x365CED",
+  "de": "La biblioteca del OBSERVATORIO",
+  "a": "La biblioteca del PLANETARIUM",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x35DBF5",
+  "de": "scam-CITY ni\\ncon crypto-KINGDOM",
+  "a": "ESTAFA-CIUDAD ni\\ncon CRIPTO-REINO",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x37BDCB",
+  "de": "para\\lcomprar este terreno, y ahora la CITY\\lnos persigue por cargos de fraude",
+  "a": "para\\lcomprar este terreno, y ahora\\lel AYUNTAMIENTO nos acusa de fraude",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x365E7C",
+  "de": "las 8 POWER\\nSTARs",
+  "a": "las 8 ESTRELLAS\\nDE PODER",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x369E92",
+  "de": "LLAVE BULLET",
+  "a": "LLAVE BALA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x35D8B4",
+  "de": "una ESC.\\nCORAZÓN?",
+  "a": "una ESCAMA\\nCORAZÓN?",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x3869F9",
+  "de": "GOOOOOOONZALES",
+  "a": "GOOOOOOONZÁLEZ",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2E82DD",
+  "de": "¿Quieres cogerla?",
+  "a": "¿Quieres cogerlo?",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36C3BE",
+  "de": "forma de BUBBLES",
+  "a": "forma de BURBUJA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x385B1A",
+  "de": "el Battle Challenge",
+  "a": "el DESAFÍO DE COMBATE",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x385B5D",
+  "de": "El Battle Challenge",
+  "a": "El DESAFÍO DE COMBATE",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x386C07",
+  "de": "¡el Golden\\nGrandstander… HAWK HOGAN!",
+  "a": "¡el Gran\\nCampeón… HAWK HOGAN!",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x3819BD",
+  "de": "de la ROAD dicen",
+  "a": "de la SENDA dicen",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2E6120",
+  "de": "WAFFLE KINGDOM",
+  "a": "REINO GOFRE",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x284C3D",
+  "de": "llamada\\nBATTLE SALON",
+  "a": "llamada\\nSALÓN BATALLA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x234598",
+  "de": "Esto es CYCLING ROAD.",
+  "a": "Esto es el PASEO BICI.",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2B9446",
+  "de": "ir a COLINA DEL",
+  "a": "ir a la COLINA DEL",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2B938C",
+  "de": "Llevadnos a COLINA DEL",
+  "a": "Llevadnos a la COLINA DEL",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2B93EC",
+  "de": "enfrentaros a COLINA DEL",
+  "a": "enfrentaros a la COLINA DEL",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D7568",
+  "de": "Vuelvo\\na COLINA DEL",
+  "a": "Vuelvo\\na la COLINA DEL",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36D763",
+  "de": "en COLINA DEL CHAMPIÑÓN, no",
+  "a": "en la COLINA DEL CHAMPIÑÓN, no",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36E4B9",
+  "de": "corriendo a COLINA DEL",
+  "a": "corriendo a la COLINA DEL",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2E7F61",
+  "de": "Con todo esto en cuenta",
+  "a": "Teniendo todo esto en cuenta",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x280BDE",
+  "de": "estás jugando al desafío",
+  "a": "estás jugando con el desafío",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2B40BC",
+  "de": "estás jugando al desafío",
+  "a": "estás jugando con el desafío",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x387149",
+  "de": "ilegal y\\lla disolvieron.",
+  "a": "ilegal y\\lacabó en divorcio.",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2C3EFB",
+  "de": "derrotar a\\nla PRINCESA ¡pronto!",
+  "a": "derrotar\\npronto a la PRINCESA.",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2C3D2D",
+  "de": "PEACH ¿adónde se fue\\lla PRINCESA DAISY?",
+  "a": "PEACH adónde ha ido\\lla PRINCESA DAISY.",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2C5D49",
+  "de": "¡AY, PERO ¿HE GANADO?!",
+  "a": "AY… ¿HE GANADO?",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D411E",
+  "de": "nuevo estudiante en\\nACADEMIA",
+  "a": "nuevo estudiante de la\\nACADEMIA",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2D81BE",
+  "de": "Vamos a por ese KOOPA,",
+  "a": "Vamos a por los KOOPA,",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x34BE0F",
+  "de": "EE ee aa! (¡Vas a tener que ganar",
+  "a": "¡EE ee aa! (Vas a tener que ganar",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x34BEAD",
+  "de": "(¿No son divertidos\\nlos combates salvajes?!",
+  "a": "(¡¿No son divertidos\\nlos COMBATES SALVAJES?!",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2DF2D9",
+  "de": "llamado MSG.",
+  "a": "llamado GMS.",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2DF2D9",
+  "de": "“seta-sodio glutamato”",
+  "a": "“glutamato mono-setódico”",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x35E921",
+  "de": "JUMP UP SUPERESTRELLA",
+  "a": "JUMP UP, SUPER STAR!",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x366566",
+  "de": "eléctrica del LORD,",
+  "a": "eléctrica del SEÑOR,",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x366759",
+  "de": "del LORD llamó",
+  "a": "del SEÑOR llamó",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36A3A2",
+  "de": "CASTILLO\\nde SEÑOR BOWSER",
+  "a": "CASTILLO\\ndel SEÑOR BOWSER",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x369064",
+  "de": "SEÑOR BOWSER puede",
+  "a": "El SEÑOR BOWSER puede",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x3632B2",
+  "de": "SEÑOR BOWSER toca",
+  "a": "El SEÑOR BOWSER toca",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36A267",
+  "de": "¡SEÑOR BOWSER me ha",
+  "a": "¡El SEÑOR BOWSER me ha",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x369235",
+  "de": "está de calor, calor,\\ncalor?",
+  "a": "está que arde, que arde,\\nque arde?",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36EF92",
+  "de": "haber\\lcompletado o fracasado en el desafío.",
+  "a": "haber\\lsuperado el desafío o fracasado en él.",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x36F35B",
+  "de": "Aún no has derrotado a cada ARENA.",
+  "a": "Aún no has superado todas las ARENAS.",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x380C2A",
+  "de": "¡No se supone que le pegues al árbitro!",
+  "a": "¡No puedes pegarle al árbitro!",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x3815C2",
+  "de": "La razón por la que no hay cajas\\nde objetos aquí es porque estoy\\lacaparando. Puede",
+  "a": "Si no hay cajas de objetos aquí,\\n¡es porque las estoy acaparando!\\lPuede",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x385B4F",
+  "de": "Sencillo",
+  "a": "Individual",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x385B56",
+  "de": "Dobles",
+  "a": "Doble",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x3837F9",
+  "de": "MARIO miró al abismo que había debajo…",
+  "a": "MARIO mira al abismo que hay debajo…",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x383883",
+  "de": "MARIO miró al abismo que había debajo…",
+  "a": "MARIO mira al abismo que hay debajo…",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x38390D",
+  "de": "MARIO miró al abismo que había debajo…",
+  "a": "MARIO mira al abismo que hay debajo…",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x383999",
+  "de": "MARIO miró al abismo que había debajo…",
+  "a": "MARIO mira al abismo que hay debajo…",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2E83AD",
+  "de": "a ver a PROFESOR FESOR",
+  "a": "a ver al PROFESOR FESOR",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x383978",
+  "de": "derrotado a PROFESOR FESOR",
+  "a": "derrotado al PROFESOR FESOR",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2E97F3",
+  "de": "un KIT de EXPLORADOR especial",
+  "a": "un PACK EXPLORADOR especial",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2EABAF",
+  "de": "El KIT de EXPLORADOR",
+  "a": "El PACK EXPLORADOR",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2F6495",
+  "de": "de nuestro CENTRO CAPTURA.",
+  "a": "de nuestro CENTRO DE CAPTURAS.",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2F6782",
+  "de": "2 del CENTRO CAPTURA.",
+  "a": "2 del CENTRO DE CAPTURAS.",
+  "motivo": "revisión de calidad 22-nov (v0.42)"
  }
 ]

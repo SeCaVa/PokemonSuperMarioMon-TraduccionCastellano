@@ -70,9 +70,20 @@ T = [
     ('0x34539E', '¡Ja, ja, ja, ja, ja!\\n¡Quédate en el suelo, acerico!', ['0x8C6768']),
     ('0x27D43A', 'La puerta está cerrada.', ['0x27D433']),
     ('0x2C1176', 'CLUB de FANS de SUPER MARIO BROS. 3', ['0x2C1137']),
-    ('0x2BD438', 'MUNDO 3', ['0x2BC8D2', '0x2BC9C1', '0x2BCC8B']),
+    ('0x2BD438', 'MUNDO 3', ['0x2BC8D2', '0x2BC9C1', '0x2BCC8B', '0x2BCC43']),
     ('0x379A10', 'MUNDO 4', ['0x378B35', '0x378B55', '0x378DCB', '0x378EC3']),
-    ('0x379A18', 'MUNDO 3', ['0x378B45', '0x378DD1', '0x378EBD']),
+    ('0x379A18', 'MUNDO 3', ['0x378B45', '0x378DD1', '0x378EBD', '0x378AFD']),
+    # v0.42 (revisión de calidad 22-nov): carteles de la ZONA DE TELETRANSPORTE de VILLA TOAD y otros sin inventariar
+    ('0x2BD643', '{LEFT_ARROW} MUNDO 2 {EXTRA_D1} MUNDO 3 {RIGHT_ARROW}', ['0x2BCA7F']),
+    ('0x2BD65A', '{LEFT_ARROW} MUNDO 3 {EXTRA_D1} MUNDO 4 {RIGHT_ARROW}', ['0x2BCA8B']),
+    ('0x2BD671', '{LEFT_ARROW} MUNDO 4 {EXTRA_D1} MUNDO 5 {RIGHT_ARROW}', ['0x2BCA97']),
+    ('0x2BD688', '{LEFT_ARROW} MUNDO 5 {EXTRA_D1} MUNDO 6 {RIGHT_ARROW}', ['0x2BCAA3']),
+    ('0x379EA6', '{LEFT_ARROW} MUNDOS 1 y 2 {EXTRA_D1}', ['0x378F2D']),
+    ('0x379EB7', '{EXTRA_D1} MUNDOS 3 y 4 {RIGHT_ARROW}', ['0x378F39']),
+    ('0x379EC8', '{LEFT_ARROW} MUNDOS 5 y 6 {EXTRA_D1}', ['0x378F45']),
+    ('0x379ED9', '{EXTRA_D1} MUNDOS 7 y 8 {RIGHT_ARROW}', ['0x378F51']),
+    ('0x37B2CE', '¡Has conseguido 10.000 MONEDAS!', ['0x37A6A7']),     # llamada del príncipe de SOLTITLÁN
+    ('0x2F8D37', 'Transmitiendo…', ['0x25E9FB', '0x25EBAA']),          # oficial (concursos)
 ]
 TUTORES = [('0x360FCD', '0x360CED'), ('0x360FD9', '0x360CFD'), ('0x360FE6', '0x360D0D'), ('0x360FF3', '0x360D1D'),
            ('0x361000', '0x360D2D'), ('0x361008', '0x360D3D'), ('0x361011', '0x360D4D'), ('0x361021', '0x360D5D'),
