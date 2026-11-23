@@ -4800,5 +4800,101 @@
   "de": "2 del CENTRO CAPTURA.",
   "a": "2 del CENTRO DE CAPTURAS.",
   "motivo": "revisión de calidad 22-nov (v0.42)"
+ },
+ {
+  "id": "0x2CE332",
+  "de": "¡No hay forma de que DAISY",
+  "a": "¡Es imposible que DAISY",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos"
+ },
+ {
+  "id": "0x35F965",
+  "de": "¡No hay forma de que pierdas",
+  "a": "¡Es imposible que pierdas",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos"
+ },
+ {
+  "id": "0x360660",
+  "de": "¿A dónde vas",
+  "a": "¿Adónde vas",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos"
+ },
+ {
+  "id": "0x361D6A",
+  "de": "¿a dónde vas",
+  "a": "¿adónde vas",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos"
+ },
+ {
+  "id": "0x2BBC7C",
+  "de": "¿A dónde quieres",
+  "a": "¿Adónde quieres",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos"
+ },
+ {
+  "id": "0x2BD59B",
+  "de": "a dónde llevan",
+  "a": "adónde llevan",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos"
+ },
+ {
+  "id": "0x8853CD",
+  "de": "¿Warp a dónde?",
+  "a": "¿Teletransportarse adónde?",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos"
+ },
+ {
+  "id": "0x36C45A",
+  "de": "sea excesivo.",
+  "a": "sean excesivos.",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos"
+ },
+ {
+  "id": "0x2CDA15",
+  "de": "Mi nombre es PRINCESA DAISY",
+  "a": "Soy la PRINCESA DAISY",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos (regla calcos)"
+ },
+ {
+  "id": "0x35F98E",
+  "de": "PAULINE no será rival para ti!",
+  "a": "PAULINE no tiene nada que hacer contigo!",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos (regla calcos)"
+ },
+ {
+  "id": "0x35FEEF",
+  "de": "encontrarte aquí,",
+  "a": "encontrarte justo",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos (regla calcos)"
+ },
+ {
+  "id": "0x35FEEF",
+  "de": "de todos los sitios, eh!",
+  "a": "aquí, eh!",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos (regla calcos)"
+ },
+ {
+  "id": "0x366BF4",
+  "de": "Mi nombre es FRANK OTTO",
+  "a": "Me llamo FRANK OTTO",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos (regla calcos)"
+ },
+ {
+  "id": "0x369AB1",
+  "de": "Mi nombre es FRANK OTTO",
+  "a": "Me llamo FRANK OTTO",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos (regla calcos)"
+ },
+ {
+  "id": "0x375309",
+  "de": "¿Supongo que te debemos",
+  "a": "Supongo que te debemos",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos (regla calcos)"
+ },
+ {
+  "id": "0x375309",
+  "de": "no? Toma, coge esto.",
+  "a": "¿no? Toma, coge esto.",
+  "motivo": "revisión de calidad 23-nov (v0.43): calcos (regla calcos)"
  }
 ]
