@@ -29208,7 +29208,7 @@
   "id": "0x2BBC7C",
   "clase": "dialogo",
   "en": "Hey MARIO! Where would you like to go?",
-  "es": "¡Eh, MARIO! ¿A dónde quieres ir?",
+  "es": "¡Eh, MARIO! ¿Adónde quieres ir?",
   "fuente": "nuevo"
  },
  {
@@ -29502,7 +29502,7 @@
   "id": "0x2BD59B",
   "clase": "dialogo",
   "en": "Welcome to the WARP ZONE! Please see\\nthe signs next to the pipes for\\linformation on where they lead.",
-  "es": "¡Bienvenido a la ZONA DE TELETRANSPORTE!\\nConsulta los carteles junto a\\llas tuberías para saber a dónde llevan.",
+  "es": "¡Bienvenido a la ZONA DE TELETRANSPORTE!\\nConsulta los carteles junto a\\llas tuberías para saber adónde llevan.",
   "fuente": "nuevo"
  },
  {
@@ -33646,7 +33646,7 @@
   "id": "0x2CDA15",
   "clase": "dialogo",
   "en": "Well well well! Took you long enough!\\pNo more games, let’s get going!\\pMy name is PRINCESS DAISY, beholder of\\nthe SARASALAND POWER STAR, and I\\laccept your challenge!",
-  "es": "¡Vaya, vaya, vaya! ¡Has tardado lo tuyo!\\p¡Basta de juegos, vamos a ello!\\pMi nombre es PRINCESA DAISY, poseedora\\nde la ESTRELLA DE PODER de SARASALAND,\\l¡y acepto tu desafío!",
+  "es": "¡Vaya, vaya, vaya! ¡Has tardado lo tuyo!\\p¡Basta de juegos, vamos a ello!\\pSoy la PRINCESA DAISY, poseedora\\nde la ESTRELLA DE PODER de SARASALAND,\\l¡y acepto tu desafío!",
   "fuente": "nuevo"
  },
  {
@@ -33772,7 +33772,7 @@
   "id": "0x2CE332",
   "clase": "dialogo",
   "en": "My sister worries too much. There’s no\\nway DAISY would let BOWSER anywhere\\lnear us!",
-  "es": "Mi hermana se preocupa demasiado.\\n¡No hay forma de que DAISY deje que\\lBOWSER se acerque a nosotros!",
+  "es": "Mi hermana se preocupa demasiado.\\n¡Es imposible que DAISY deje que\\lBOWSER se acerque a nosotros!",
   "fuente": "nuevo"
  },
  {
@@ -70983,14 +70983,14 @@
   "id": "0x35F965",
   "clase": "dialogo",
   "en": "Bro!\\nThere’s no way you lose to PAULINE!",
-  "es": "¡Tío! ¡No hay forma de que pierdas\\ncontra PAULINE!",
+  "es": "¡Tío! ¡Es imposible que pierdas\\ncontra PAULINE!",
   "fuente": "nuevo"
  },
  {
   "id": "0x35F98E",
   "clase": "dialogo",
   "en": "Wow bro, you sure are strong! MISS\\nPAULINE is going to be no match for\\lyou!\\pSay, have you seen BOWSER around? I\\ngot to NEW DONK CITY and haven’t seen\\lhim anywhere, but I’m sure he’s not up to\\lany trouble.\\pI’ve been teaching him the power of\\nfriendship!\\pLiterally, I taught him the move RETURN!\\pAnyway, NEW DONK CITY is really big, so\\nI’m going to explore a bit before moving\\lon to WORLD 7. Later bro!",
-  "es": "¡Guau, tío, qué fuerte eres! ¡SEÑORITA\\nPAULINE no será rival para ti!\\pOye, ¿has visto a BOWSER por ahí?\\nHe llegado a NUEVA DONK y no lo he visto\\lpor ninguna parte, pero seguro que no\\landa metido en líos.\\pLe he estado enseñando el poder de\\nla amistad.\\p¡Literalmente, le enseñé\\nel movimiento RETROCESO!\\pBueno, NUEVA DONK es enorme, así que\\nvoy a explorar un poco antes de pasar\\lal MUNDO 7. ¡Hasta luego, tío!",
+  "es": "¡Guau, tío, qué fuerte eres!\\n¡SEÑORITA PAULINE no tiene nada que\\lhacer contigo!\\pOye, ¿has visto a BOWSER por ahí?\\nHe llegado a NUEVA DONK y no lo he visto\\lpor ninguna parte, pero seguro que no\\landa metido en líos.\\pLe he estado enseñando el poder de\\nla amistad.\\p¡Literalmente, le enseñé\\nel movimiento RETROCESO!\\pBueno, NUEVA DONK es enorme, así que\\nvoy a explorar un poco antes de pasar\\lal MUNDO 7. ¡Hasta luego, tío!",
   "fuente": "nuevo"
  },
  {
@@ -71095,7 +71095,7 @@
   "id": "0x35FEEF",
   "clase": "dialogo",
   "en": "MARIO! It’s me! CAPTAIN TOAD! Fancy\\nmeeting you here of all places, huh?\\lHere, have a little something from me to\\lyou.",
-  "es": "¡MARIO! ¡Soy yo, CAPITÁN TOAD!\\n¡Qué casualidad encontrarte aquí,\\lde todos los sitios, eh! Toma,\\lun detallito de mi parte para ti.",
+  "es": "¡MARIO! ¡Soy yo, CAPITÁN TOAD!\\n¡Qué casualidad encontrarte justo\\laquí, eh! Toma,\\lun detallito de mi parte para ti.",
   "fuente": "nuevo"
  },
  {
@@ -71298,7 +71298,7 @@
   "id": "0x360660",
   "clase": "dialogo",
   "en": "Going somewhere, chum?",
-  "es": "¿A dónde vas, amigo?",
+  "es": "¿Adónde vas, amigo?",
   "fuente": "nuevo"
  },
  {
@@ -71655,7 +71655,7 @@
   "id": "0x361D6A",
   "clase": "dialogo",
   "en": "Kehehehe, going somewhere?",
-  "es": "Kehehehe, ¿a dónde vas?",
+  "es": "Kehehehe, ¿adónde vas?",
   "fuente": "nuevo"
  },
  {
@@ -72719,7 +72719,7 @@
   "id": "0x366BF4",
   "clase": "dialogo",
   "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?",
-  "es": "¡Eh, es MARIO!\\p¿Me conoces? ¡Todavía no, pero estás a\\npunto de hacerlo!\\pMi nombre es FRANK OTTO, pero puedes\\nllamarme FOTTO. ¡Me gusta fotografiar a\\lla gente que juega al DESAFÍO C.A.P.!\\p¿Puedo hacerte una foto y subirla\\na internet?",
+  "es": "¡Eh, es MARIO!\\p¿Me conoces? ¡Todavía no, pero estás a\\npunto de hacerlo!\\pMe llamo FRANK OTTO, pero puedes\\nllamarme FOTTO. ¡Me gusta fotografiar a\\lla gente que juega al DESAFÍO C.A.P.!\\p¿Puedo hacerte una foto y subirla\\na internet?",
   "fuente": "nuevo"
  },
  {
@@ -73349,7 +73349,7 @@
   "id": "0x369AB1",
   "clase": "dialogo",
   "en": "Hey, it’s MARIO!\\pDo you know me? Not yet but you’re\\nabout to!\\pMy name is FRANK OTTO, but you can call\\nme FOTTO! I like to take pictures of\\lpeople playing the C.A.P. CHALLENGE!\\pMay I take a photo of you and upload it\\nonline?",
-  "es": "¡Eh, es MARIO!\\p¿Me conoces? ¡Todavía no, pero estás a\\npunto de hacerlo!\\pMi nombre es FRANK OTTO, pero puedes\\nllamarme FOTTO. ¡Me gusta fotografiar a\\lla gente que juega al DESAFÍO C.A.P.!\\p¿Puedo hacerte una foto y subirla\\na internet?",
+  "es": "¡Eh, es MARIO!\\p¿Me conoces? ¡Todavía no, pero estás a\\npunto de hacerlo!\\pMe llamo FRANK OTTO, pero puedes\\nllamarme FOTTO. ¡Me gusta fotografiar a\\lla gente que juega al DESAFÍO C.A.P.!\\p¿Puedo hacerte una foto y subirla\\na internet?",
   "fuente": "nuevo"
  },
  {
@@ -74203,7 +74203,7 @@
   "id": "0x36C45A",
   "clase": "dialogo",
   "en": "No, I don’t think 4 BLASTERS is\\nexcessive.",
-  "es": "No, no creo que 4 CAÑONES BILL\\nsea excesivo.",
+  "es": "No, no creo que 4 CAÑONES BILL\\nsean excesivos.",
   "fuente": "nuevo"
  },
  {
@@ -76128,7 +76128,7 @@
   "id": "0x375309",
   "clase": "dialogo",
   "en": "Man, I really thought we’d be able to\\npull that off!\\pGuess we owe you a reward, huh? Here,\\ntake this.",
-  "es": "¡Hombre, de verdad creía que íbamos\\na conseguirlo!\\p¿Supongo que te debemos una recompensa,\\nno? Toma, coge esto.",
+  "es": "¡Hombre, de verdad creía que íbamos\\na conseguirlo!\\pSupongo que te debemos una recompensa,\\n¿no? Toma, coge esto.",
   "fuente": "nuevo"
  },
  {
@@ -111957,7 +111957,7 @@
   "id": "0x8853CD",
   "clase": "suelto",
   "en": "WARP to where?",
-  "es": "¿Warp a dónde?",
+  "es": "¿Teletransportarse adónde?",
   "fuente": "nuevo"
  },
  {

@@ -2,7 +2,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x1635522",
+"dir": "0x1635513",
 "huella": "#78f3054b",
 "es": "Ésta es la FICHA de ENTRENADOR\\nde {DYN_00} {DYN_01}…\\l{DYN_02}\\pPOKéDEX: {DYN_03}\\nTIEMPO J.:    {DYN_04}:{DYN_05}\\p",
 "en": "This is {DYN_00} {DYN_01}’s\\nTRAINER CARD…\\l{DYN_02}\\pPOKéDEX: {DYN_03}\\nTIME:    {DYN_04}:{DYN_05}\\p",
@@ -19,17 +19,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15D2BC4",
-"huella": "#884e4559",
-"es": "¡Bienvenido al CENTRO DE ALQUILER de\\nCIUDAD DIAMANTE!\\pSoy tu guía del torneo de INTERCAMBIO\\nDE COMBATE.",
-"en": "Welcome to the DIAMOND CITY\\nRENTAL FACILITY!\\pI am your guide to the Battle Swap\\nTournament.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1638C32",
+"dir": "0x1638C23",
 "huella": "#6f7eb44a",
 "es": "Éste es el archiconocido\\nHALL de las CLASIFICACIONES.\\pAquí es donde inmortalizamos a los\\nENTRENADORES que dejan récords\\linolvidables en el FRENTE de BATALLA.",
 "en": "This is the RANKING HALL.\\pThis is where we recognize the immortal\\nTRAINERS who left great records in\\lBATTLE FRONTIER events.",
@@ -55,71 +46,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1564FD8",
-"huella": "#3417eb5f",
-"es": "Antes de irte, debo avisarte de que\\nla TUBERÍA no funciona bien.\\pEn lugar de llevarte al REINO URBANO,\\nahora te lleva al REINO DE LAS ARENAS.\\lYa he mandado a otros fontaneros para\\larreglarla, porque sé que estás ocupado\\lcon el DESAFÍO C.A.P.\\pAun así, puedes llegar al REINO URBANO\\npasando por el REINO DE LAS ARENAS,\\lpero primero tendrás que cruzar\\lel desierto.\\p¡Buena suerte!",
-"en": "Before you go, I should let you know\\nthat the WARP PIPE isn’t working\\lproperly.\\pInstead of going to the METRO KINGDOM,\\nit’s currently going to the SAND\\lKINGDOM. I have some other plumbers\\lcoming over to fix it because I know\\lyou’re busy with the C.A.P. CHALLENGE.\\pYou can still get to the METRO KINGDOM\\nby passing through SAND KINGDOM, but\\lyou’ll have to cross the desert first.\\pGood luck!",
-"detalle": "masculino fijo dirigido al jugador «estás ocupado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1566C4D",
-"huella": "#b56a33ff",
-"es": "Bienvenido. ¿Quieres algunos objetos de\\nCOMBATE SALVAJE?",
-"en": "Welcome. Would you like some WILD\\nBATTLE items?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x156E21C",
-"huella": "#73479ec6",
-"es": "¡Bienvenido al duro desierto!",
-"en": "Welcome to the harsh desert!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x156E64D",
-"huella": "#67aae18d",
-"es": "¡Bienvenido a nuestra tienda general!\\n¿Quieres comprar algo?",
-"en": "Welcome to our general store! Would you\\nlike to buy something?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1638F8C",
-"huella": "#2affa6d0",
-"es": "Bienvenido al HOTEL GRAN ESTRELLA.\\nLo siento, pero ahora mismo\\lestamos completos.",
-"en": "Welcome to the GRAND STAR HOTEL. I’m\\nsorry, but we’re currently fully booked.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x157135C",
-"huella": "#aac9a0c0",
-"es": "Sé cómo va esto, pero ¿estás seguro de\\nque quieres luchar?\\pPuedo darte la contraseña y\\nseguir adelante.\\p¿Y bien? ¿Quieres pelear?",
-"en": "I know how this goes, but are you sure\\nyou want to fight?\\pI can give you the passcode and we can\\nmove on.\\pWell? Wanna fight?",
-"detalle": "masculino fijo dirigido al jugador «estás seguro» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1578E41",
-"huella": "#b70e0749",
-"es": "¿Eres alumno aquí? Toma,\\ncoge unos caramelos y asegúrate de\\lestudiar mucho.",
-"en": "Are you a student here? Here, have some\\ncandy and make sure to study hard!",
-"detalle": "masculino fijo dirigido al jugador «Eres alumno» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "poke_sin_tilde",
-"dir": "0x157EE61",
+"dir": "0x157EE56",
 "huella": "#c1cdeb59",
 "es": "¡Debí imaginarlo, había un POKEY\\nescondido ahí dentro!\\pEn fin, gracias de todos modos por\\nencargarte de él. Ahora mi arbusto por\\lfin se podrá podar como es debido.",
 "en": "I should have known a POKEY was hiding\\nin there!\\pWell, thanks anyway for taking care of\\nit. Now my bush can be trimmed properly.",
@@ -127,102 +55,12 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x158111D",
-"huella": "#b788dd4a",
-"es": "¡Bienvenido al FOSO de NUEVA DONK!\\p¿Estás dispuesto a afrontar\\nlas profundidades del FOSO y a cosechar\\llas recompensas que hay dentro?",
-"en": "Welcome to the NEW DONK CITY PIT!\\pAre you willing to brave the depths of\\nthe PIT, and reap the rewards within?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1581617",
-"huella": "#b1d2acb3",
-"es": "¡Bienvenido al FOSO de NUEVA DONK!\\nPor desgracia, todavía no estamos\\llistos para abrir.\\pComo consuelo, puedo llevarte\\ndirectamente al nivel más profundo.\\p¿Y bien? ¿Listo para aventurarte hasta\\nel nivel más profundo del FOSO?",
-"en": "Welcome to the NEW DONK PIT!\\nUnfortunately, we’re not quite ready to\\lopen yet.\\pAs consolation, I can take you straight\\nto the deepest level.\\pWell? Ready to venture to the deepest\\nlevel of the PIT?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1583377",
-"huella": "#f3040c5f",
-"es": "Hola, bienvenido al CENTRO DE CAPTURAS.\\pRestauramos a tus CAPTURAS cansadas\\nhasta dejarlas en plena forma.\\p¿Quieres…?",
-"en": "Hello, and welcome to\\nthe CAPTURE CENTER.\\pWe restore your tired POKéMON\\nto full health.\\pWould you like to…",
-"detalle": "masculino fijo dirigido al jugador «bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15DB0DE",
-"huella": "#9112ae13",
-"es": "¡RECLUTA GOOMBILÓN! ¡No estabas concentrado!",
-"en": "GOOMP! You weren’t locked in!",
-"detalle": "masculino fijo dirigido al jugador «estabas concentrado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15DE87C",
-"huella": "#69bc885c",
-"es": "¡Bienvenido, MARIO! ¿Qué te pongo?",
-"en": "Welcome, MARIO! What can I get for you?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15E7DB8",
-"huella": "#3784cf44",
-"es": "¡Bienvenido al PLANETARIUM DEL COMETA!",
-"en": "Welcome to the COMET OBSERVATORY!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1639562",
-"huella": "#58a77c3f",
-"es": "¡Bienvenido a la segunda planta!\\n¡Esperamos que tu estancia sea horrible!",
-"en": "Welcome to the second floor! We hope\\nyour stay is awful!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "hijo_genero",
-"dir": "0x15F3855",
+"dir": "0x15F383A",
 "huella": "#22aeee7d",
 "es": "¡Dato curioso número 6!\\pMi CAPTURA favorita es HEAVE-HO\\n(mi amado) y mi POKéMON favorito es\\lGRAFAIAI (mi hijo).",
 "en": "Fun Fact Number 6!\\pMy favorite CAPTURE is HEAVE-HO (my\\nbeloved) and my favorite POKéMON is\\lGRAFAIAI (my child).",
 "detalle": "«hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15F8A50",
-"huella": "#7e0f7aeb",
-"es": "Este panel de impulso lleva al ALTO MANDO.\\n¿Estás listo?",
-"en": "This boost panel leads to the ELITE\\nFOUR. Are you ready?",
-"detalle": "masculino fijo dirigido al jugador «Estás listo» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15F9F00",
-"huella": "#7068f97f",
-"es": "¿Estás preparado?",
-"en": "Are you prepared?",
-"detalle": "masculino fijo dirigido al jugador «Estás preparado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15FB8EA",
-"huella": "#effcf4fc",
-"es": "¡Bienvenido a la ARENA DOJO! ¿Es\\ntu primera vez, eh? ¡MARIO! Quiero decir,\\l¡el GRAN GONZÁLEZ! ¡Has vuelto!\\l¡Simplemente DEBES volver a competir en\\lla ARENA DOJO, insisto!\\pToma, ¡quédate con esta CÁMARA LUCHA!",
-"en": "Welcome to the GLITZ PIT! First time,\\neh-? MARIO! I mean, the GREAT\\lGONZALES! You’ve returned! You simply\\lMUST compete in the GLITZ PIT again, I\\linsist!\\pHere, take this Vs. Recorder!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
 },
 {
 "nivel": "AVISO",
@@ -254,7 +92,7 @@
 {
 "nivel": "AVISO",
 "regla": "codigos",
-"dir": "0x160D55D",
+"dir": "0x160D542",
 "huella": "#6a528133",
 "es": "1.{SUPER_ER} turno: cava.\\n2.º turno: ataca.",
 "en": "Digs underground\\nthe 1st turn, then\\nstrikes next turn.",
@@ -263,7 +101,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1583D76",
+"dir": "0x1583D6B",
 "huella": "#c45376aa",
 "es": "La CAJA “{STR_VAR_3}” del PC del\\nPROF. FESOR estaba llena.\\p{STR_VAR_2} fue enviado a la CAJA\\n“{STR_VAR_1}”.",
 "en": "BOX “{STR_VAR_3}” on\\nE. GADD’S PC was full.\\p{STR_VAR_2} was transferred to\\nBOX “{STR_VAR_1}.”",
@@ -272,7 +110,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1583D76",
+"dir": "0x1583D6B",
 "huella": "#c45376aa",
 "es": "La CAJA “{STR_VAR_3}” del PC del\\nPROF. FESOR estaba llena.\\p{STR_VAR_2} fue enviado a la CAJA\\n“{STR_VAR_1}”.",
 "en": "BOX “{STR_VAR_3}” on\\nE. GADD’S PC was full.\\p{STR_VAR_2} was transferred to\\nBOX “{STR_VAR_1}.”",
@@ -281,20 +119,11 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1643919",
+"dir": "0x164390A",
 "huella": "#2601b46c",
 "es": "¡Saludos a nuestros telespectadores!\\nEs la hora de las NOTICIAS POKéMON.\\pEl chico más famoso de CIUDAD\\nPORTUAL, el gran CURRO,\\lvuelve a estar en portada.\\pAseguró que “se le irá la olla\\ndentro de estos días: ¡{STR_VAR_1}!”.\\pLo que ya no dijo es la razón, pero\\nnos aconsejó que ahorráramos bastante\\ldinero “por si acaso”.\\pSe diría que valdría la pena viajar\\na CIUDAD PORTUAL ese día.\\pY esto es lo último de las NOTICIAS\\nPOKéMON.",
 "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pSLATEPORT’s most popular kind of guy,\\nthe ENERGY GURU, is in the news again!\\pHe promises to, “Stupendously go for\\nit in just this many days: {STR_VAR_1}!”\\pWhile he refused to elaborate on what\\nhe will stupendously go for, the\\lENERGY GURU advised, “Save up your\\lmoney. That’ll be good…”\\pIt sounds like a trip to SLATEPORT\\nwould be well worth your while that day.\\pThat’s the news on POKéMON NEWS.",
 "detalle": "palabra suelta en la última línea: «POKéMON.»"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x161AF1C",
-"huella": "#505b2902",
-"es": "¿Estás listo para\\nun combate SUPERESTRELLA?\\p",
-"en": "Are you ready for a\\nSUPER STAR battle?\\p",
-"detalle": "masculino fijo dirigido al jugador «Estás listo» y el inglés es neutro: comodín de género o frase neutra"
 },
 {
 "nivel": "DUDOSO",
@@ -317,7 +146,7 @@
 {
 "nivel": "AVISO",
 "regla": "interjeccion_ingles",
-"dir": "0x15D511D",
+"dir": "0x15D5112",
 "huella": "#0770dc0c",
 "es": "Ugh…",
 "en": "Urk…",
@@ -367,6 +196,15 @@
 "es": "Well, well, what have we here?\\nA most energetic customer!\\pMe? You may call me RYDEL.\\nI’m the owner of this cycle shop.",
 "en": "Well, well, what have we here?\\nA most energetic customer!\\pMe? You may call me RYDEL.\\nI’m the owner of this cycle shop.",
 "detalle": "sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)"
+},
+{
+"nivel": "DUDOSO",
+"regla": "flecha",
+"dir": "0x15947D5",
+"huella": "#c84fa120",
+"es": "Han demostrado que {STR_VAR_1} les\\nha entrenado con enorme dureza.\\pHasta hemos visto que {STR_VAR_2}\\nconocía el movimiento {STR_VAR_3}…\\pTodo ello muestra la categoría\\nde {STR_VAR_1} para entrenar.\\p¡Ha sido toda una lección!",
+"en": null,
+"detalle": "línea que acaba en «les» (corte tras artículo/pronombre)"
 },
 {
 "nivel": "DUDOSO",
@@ -596,7 +434,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x162322A",
+"dir": "0x162321B",
 "huella": "#95403b2c",
 "es": "{KEY_0A}EVOS  {KEY_00}VER  {KEY_04}FORMAS",
 "en": "{KEY_0A}EVOs  {KEY_00}CHECK  {KEY_04}FORMs",
@@ -605,7 +443,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x1623637",
+"dir": "0x1623628",
 "huella": "#dc58e35c",
 "es": "{KEY_00}MODO FORMA  {KEY_04}EVOS",
 "en": "{KEY_00}FORM MODE  {KEY_04}EVOs",
@@ -632,7 +470,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1639A97",
+"dir": "0x1639A88",
 "huella": "#4cd0b917",
 "es": "¿Qué pasa, qué pasa?\\pHe visto a un tipo muy sospechoso\\nmerodeando por el LABORATORIO del\\lPROF. COZMO…",
 "en": "Something’s happening,\\nand I don’t like it!\\pI’ve seen shady characters wandering\\nin and out of PROF. COZMO’s home…",
@@ -640,17 +478,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15AA267",
-"huella": "#51e4292e",
-"es": "Entrenar POKéMON no es fácil cuando\\nestás ocupado pescándolos…\\p¿Habré pecado de hacer las cosas\\na medias?",
-"en": "I couldn’t win by training POKéMON\\nwhile I fished…\\pWas I doing things in half measures?",
-"detalle": "masculino fijo dirigido al jugador «estás ocupado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163A84E",
+"dir": "0x163A83F",
 "huella": "#11624ac0",
 "es": "¿Qué es lo que está de moda? ¡Pues\\n“{STR_VAR_1}”, claro!\\p¡No puedo imaginarme lo que sería la\\nvida sin “{STR_VAR_1}”!",
 "en": "What’s in vogue? Why, it has to be\\n“{STR_VAR_1}”!\\pI can’t imagine what life would be like\\nwithout “{STR_VAR_1}”!",
@@ -659,7 +488,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163BA0C",
+"dir": "0x163B9FD",
 "huella": "#487526ee",
 "es": "¿Quieres un consejo?\\pDebes entrenar POKéMON\\nde distintos tipos de manera\\lequilibrada.\\pNo es buena idea tener un único\\nPOKéMON fuerte.\\pSi su tipo le pone en desventaja\\nen un combate, no tendrá\\lninguna oportunidad.",
 "en": "Want a tip for battling?\\pI’d say it’s raising different kinds\\nof POKéMON in a balanced manner.\\pIt’s no good to make just one\\nPOKéMON strong.\\pIf it has a type disadvantage,\\nit might not stand a chance.",
@@ -668,7 +497,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163BC0D",
+"dir": "0x163BBFE",
 "huella": "#e405d3b6",
 "es": "¡Chubidubidú!\\pAlgunos me llaman el “MACHACARROCAS”,\\npero me parece que no es respetuoso.\\pMerezco más consideración. Algo así\\ncomo el “MAESTRO GOLPE ROCA”.\\p¡Chubidubidú!\\pGuau, tus POKéMON parecen bastante\\nfuertes.\\p¡Así me gusta! ¡Como premio te doy\\nesta MÁQUINA OCULTA!",
 "en": "Woohoo!\\pI hear people call me the ROCK SMASH\\nGUY, but I find that sort of degrading.\\pI think I deserve a bit more respect,\\nlike maybe the ROCK SMASH DUDE.\\pWoohoo!\\pAnyways, your POKéMON look pretty\\nstrong.\\pI like that!\\nHere, take this HIDDEN MACHINE!",
@@ -677,20 +506,11 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163BDA9",
+"dir": "0x163BD9A",
 "huella": "#28f184f5",
 "es": "¿Sabes que puedes luchar contra un\\namigo en el COLISEO?\\pCuando consigues un récord, lo ponen\\nen la pared para que lo vean todos.\\pImagínate el papelón si pierdes muchas\\nmás veces de las que ganas…",
 "en": "Did you know that you can link battle\\nat the COLOSSEUM here?\\pThey put up your record on the wall\\nfor everyone to see.\\pIt’s embarrassing if you lose more\\noften than you win…",
 "detalle": "línea que acaba en «un» (corte tras artículo/pronombre)"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1523F76",
-"huella": "#ebb04c2d",
-"es": "¡Sí, sí, cómo mola!\\p¡Bienvenido, {STR_VAR_1}!\\n¡Y tú cuida de {STR_VAR_2}!",
-"en": "Oh, yeah, right on!\\p{STR_VAR_1}, welcome!\\n{STR_VAR_2}, you take care!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
 },
 {
 "nivel": "AVISO",
@@ -703,17 +523,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15836CF",
-"huella": "#5b64e7e7",
-"es": "Bienvenido a los GRANDES ALMACENES.\\p¿A qué planta quieres ir?",
-"en": "Welcome to the DEPARTMENT STORE.\\pWhich floor would you like?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163D91D",
+"dir": "0x163D90E",
 "huella": "#c5a99a64",
 "es": "¡Je, je, je!\\pCon este METEORITO, lo del \\nMONTE CENIZO va a…",
 "en": "Hehehe!\\pWith this METEORITE, that thing in\\nMT. CHIMNEY will…",
@@ -722,7 +533,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1642BAD",
+"dir": "0x1642B9E",
 "huella": "#ee4a5b2d",
 "es": "¡Eh!\\n¡Tu cara me suena!\\p¡Si estás por aquí, seguro que\\npretendes volver a fastidiarnos!\\pMequetrefe, ¿de veras piensas\\nque puedes vencer al EQUIPO AQUA?\\p¡Pues me parece a mí que no!\\p¡Tú flipas en colores, como los\\ndel EQUIPO MAGMA!\\pHablando del EQUIPO MAGMA, parece\\nque los han visto por CIUDAD ALGARIA.\\pMenuda panda de maleantes…\\n¡No deberían ni acercarse al mar!",
 "en": null,
@@ -740,7 +551,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163E29E",
+"dir": "0x163E28F",
 "huella": "#4ad19ba2",
 "es": "¡Aquí ponemos a prueba la valentía\\nde los ENTRENADORES!\\p¡Te doy la bienvenida\\na la PIRÁMIDE BATALLA!\\pYo soy el guía de las\\nEXPEDICIONES de COMBATES.",
 "en": "Where the courage of TRAINERS\\nis put to the test!\\pWelcome to the BATTLE PYRAMID!\\pI am your guide to\\nthe Battle Quest.",
@@ -748,17 +559,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1582DC0",
-"huella": "#84a4b01a",
-"es": "¡MARIO! ¡Bienvenido a un área de\\ndescanso del FOSO! Este lugar marca\\luna especie de punto de control\\len el FOSO, y empezarás desde aquí\\lla próxima vez que decidas seguir.\\pDe momento, tus CAPTURAS están\\nagotadas. Van a necesitar un buen\\ldescanso antes de seguir, así que\\lvolvamos a NUEVA DONK en cuanto\\lestés listo.",
-"en": "MARIO! Welcome to a PIT rest stop! This\\nmarks a checkpoint of sorts in the PIT,\\land you’ll start from here next time you\\lchoose to proceed.\\pFor now, your CAPTURES must be\\nexhausted. They’re gonna need a\\lsignificant break before they continue\\lon, so let’s go back to NEW DONK CITY as\\lsoon as you’re ready.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163E669",
+"dir": "0x163E65A",
 "huella": "#4c4e24f2",
 "es": "¡Eh, qué tal! Si quieres saber algo sobre\\nel FRENTE de BATALLA, yo soy tu hombre.\\pSe puede decir que soy\\nel FOROFO del FRENTE.\\pSólo para asegurarme,\\ntú entrenas POKéMON, ¿verdad?\\pPues estaré encantado de contarte las\\núltimas noticias del FRENTE de BATALLA.",
 "en": "Howdy! When it comes to news about\\nthe BATTLE FRONTIER, I’m no. 1.\\pYou can think of me as\\nthe FRONTIER MANIAC.\\pJust checking, but you are a TRAINER,\\nisn’t that right?\\pI’ll happily share the hottest news\\nI gathered about the BATTLE FRONTIER.",
@@ -767,7 +569,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163E79F",
+"dir": "0x163E790",
 "huella": "#53940c3f",
 "es": "¡Je, je, je!\\n¡Yo puedo decirte lo que piensan los\\lPOKéMON sobre esto de los combates!\\pPorfa, ¿me dejas ver tus POKéMON?",
 "en": "Ehehe!\\nI can tell what POKéMON are thinking!\\pPlease!\\nCan I see your POKéMON?",
@@ -776,7 +578,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163EB3F",
+"dir": "0x163EB30",
 "huella": "#dbbd5cf1",
 "es": "¡Antes ha estado aquí alguien con un \\nPOKéMON que no había visto nunca!\\pPor lo menos nadie me habló de él\\nen la ESCUELA de ENTRENADORES.\\pYa me gustaría saber dónde se pueden\\npillar POKéMON como ése…",
 "en": "There was someone here using a \\nPOKéMON I’ve never seen before.\\pI never learned about it at\\nTRAINER’S SCHOOL at least.\\pI wonder where you can catch POKéMON\\nlike that.",
@@ -785,7 +587,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163EE45",
+"dir": "0x163EE36",
 "huella": "#e6c04716",
 "es": "¡Soy el BUSCATESOROS MARINOS!\\pSoy ese increíble tipo que bucea en las\\nprofundidades oceánicas en busca de\\lfabulosos tesoros sumergidos.",
 "en": "I’m the DIVING TREASURE HUNTER!\\pI’m the awesome dude who makes\\ndeep-sea dives to gather treasures\\lresting at the bottom.",
@@ -793,26 +595,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1561000",
-"huella": "#ba4353e0",
-"es": "¿Todavía estás un poco aturdido?",
-"en": "Still a little groggy?",
-"detalle": "masculino fijo dirigido al jugador «estás un poco aturdido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x156113F",
-"huella": "#4fdb8f64",
-"es": "Pareces atontado. ¡Coge el CHAMPIÑÓN\\npara que podamos empezar el día!",
-"en": "You look groggy. Grab the MUSHROOM so\\nwe can start the day!",
-"detalle": "masculino fijo dirigido al jugador «Pareces atontado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163EEF0",
+"dir": "0x163EEE1",
 "huella": "#7e59ad7d",
 "es": "Hay una copia de SUPER MARIO BROS. 3\\nen la NES.\\pAl lado hay otra copia de\\nSUPER MARIO BROS. 3 con una nota.\\p“¡Enhorabuena, CAMPEÓN C.A.P. LUIGI!\\n¡Espero que tu hermano y tú os\\ldivirtáis mucho con vuestro DESEO!”\\p- PRINCESA PEACH",
 "en": "There’s a copy of SUPER MARIO BROS. 3\\nin the NES.\\pThere’s another copy of SUPER MARIO\\nBROS. 3 next to it with a note attached.\\p’Congratulations C.A.P. CHAMPION LUIGI!\\nI hope you and your brother have lots\\lof fun with your WISH!’\\p- PRINCESS PEACH",
@@ -820,143 +604,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1564A3C",
-"huella": "#1dc07e83",
-"es": "¡Bienvenido a la ZONA DE TELETRANSPORTE!\\nConsulta los carteles junto a\\llas tuberías para saber a dónde llevan.",
-"en": "Welcome to the WARP ZONE! Please see\\nthe signs next to the pipes for\\linformation on where they lead.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15652F9",
-"huella": "#b05315ef",
-"es": "¡Bienvenido a la Escuela de Combate!\\p¿Quieres afrontar el desafío actual\\nde TOADETTE?",
-"en": "Welcome to the Battle School!\\pWould you like to take on TOADETTE’s\\ncurrent challenge?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15695B9",
-"huella": "#f9ef09d8",
-"es": "¡Bienvenido, MARIO!\\pEspero que el viaje desde tu casa no haya\\nsido demasiado largo.",
-"en": "Welcome MARIO!\\pI hope the trip from your house wasn’t\\ntoo long.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x156BDE3",
-"huella": "#0db4a199",
-"es": "¡Bienvenido a la ZONA DE TELETRANSPORTE!",
-"en": "Welcome to the WARP ZONE!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x156BF4F",
-"huella": "#a14fb736",
-"es": "¡Bienvenido a la ZONA DE\\nTELETRANSPORTE del CASTILLO de PEACH!\\l¿Te puedo ofrecer algo de beber?\\lTambién tenemos GORRAS.",
-"en": "Welcome to the PEACH’S CASTLE WARP\\nZONE! Can I offer you some\\lrefreshments? We also offer CAPs.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x156D6CF",
-"huella": "#77169bcb",
-"es": "¡Bienvenido a SOLTITLÁN!\\nPerdona por el problema con la tubería,\\launque todavía puedes llegar a REINO\\lURBANO a través del cuadro de la TORRE.",
-"en": "Welcome to TOSTARENA! Sorry about the\\nPIPE issue, although you can still get\\lto METRO KINGDOM through the painting\\lin the TOWER!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x156F438",
-"huella": "#672d990d",
-"es": "Bienvenido al Castillo de Daisy…\\n¿o Pueblo?\\pDa igual, ¡aquí es un paraíso!",
-"en": "Welcome to Daisy’s Castle…Town?\\pIt doesn’t matter, it’s paradise here!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x156F862",
-"huella": "#597042aa",
-"es": "¡Bienvenido a SARASALAND! Espero que\\nte guste lo que he hecho con el lugar;\\lhacía falta animarlo con algo de hierba.\\pDe todas formas, ¡espero que estés listo\\npara un desafío!\\p¿Qué? ¡Ah, que ahora no vamos a combatir!\\nAntes tienes que atravesar mi mazmorra.\\lDirígete a la puerta de allí\\lpara entrar.\\p¡Nos vemos abajo!",
-"en": "Welcome to SARASALAND! Hope you like\\nwhat I’ve done to the place, really\\lneeded to liven it up with some grass!\\pAnyway, I hope you’re ready for a\\nchallenge!\\pWhat? Oh, we’re not battling right now!\\nYou’ll need to pass through my dungeon\\lfirst! Head towards the door over there\\lto enter.\\pI’ll see you at the bottom!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1571183",
-"huella": "#14dbb310",
-"es": "Bienvenido, viajero. Si necesitas\\ndescansar antes del camino que\\lte espera, te sugiero que lo hagas en\\lesta cama. No te preocupes, velaré por\\lti mientras descansas.",
-"en": "Welcome, wanderer. If you need to rest\\nfor the journey ahead, I suggest you do\\lso in this bed. Don’t worry, I’ll watch\\lover you during your respite.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x157163E",
-"huella": "#e352d437",
-"es": "¡Bienvenido a CIUDAD DIAMANTE!",
-"en": "Welcome to DIAMOND CITY!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1572D5B",
-"huella": "#042593fd",
-"es": "(¡Eh, hola! ¿Te sientes perdido en\\nla gran ciudad?)\\p(No te preocupes, ¡te ofrecemos paseos\\ngratis a lomos! ¿Te animas a subirte?)",
-"en": "(Hey there! Feeling lost in the big\\ncity?)\\p(Well don’t worry, we’re offering free\\nrides on our backs! Wanna hop on?)",
-"detalle": "masculino fijo dirigido al jugador «Te sientes perdido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x163F562",
-"huella": "#2699f557",
-"es": "Bienvenido al CENTRO COMERCIAL de\\nCIUDAD DIAMANTE.",
-"en": "Welcome to the DIAMOND CITY\\nDepartment Store.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x157CAFC",
-"huella": "#89f82ba0",
-"es": "Bienvenido al CASINO.",
-"en": "Welcome to the CASINO.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x157CB65",
-"huella": "#7a9c3dda",
-"es": "Bienvenido. Aquí puedes cambiar\\ntus monedas por premios.",
-"en": "Welcome. You can exchange your coins\\nfor prizes here.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x157CC04",
-"huella": "#aa7eeb66",
-"es": "¡Bienvenido al Casino de\\nla CALLE PRINCIPAL!",
-"en": "Welcome to MAIN STREET Casino!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "poke_sin_tilde",
-"dir": "0x157EF05",
+"dir": "0x157EEFA",
 "huella": "#6f4c5ccb",
 "es": "MARIO examina el arbusto…\\pEl POKEY SALVAJE ha saltado para atacar.",
 "en": "MARIO inspects the bush…\\pThe WILD POKEY leaped out to attack!",
@@ -964,80 +613,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1580762",
-"huella": "#20515bb3",
-"es": "¡Bienvenido! ¿A qué ventajas del CREADOR\\nDE CONTENIDO quieres acceder?",
-"en": "Welcome! What CONTENT CREATOR perks\\nwould you like to access?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15815CD",
-"huella": "#30d05363",
-"es": "¿Estás seguro de que quieres quedarte\\ncon esta CAPTURA?",
-"en": "Are you sure you want to keep this\\nCAPTURE?",
-"detalle": "masculino fijo dirigido al jugador «Estás seguro» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x158154F",
-"huella": "#a96a568a",
-"es": "¿Estás seguro de que no quieres\\nquedarte con ninguna de tus CAPTURAS?",
-"en": "Are you sure you wish to not keep any\\nof your CAPTURES?",
-"detalle": "masculino fijo dirigido al jugador «Estás seguro» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15816F8",
-"huella": "#df8439e1",
-"es": "Bienvenido…\\p¿Quieres saber qué te espera en\\nlos siguientes niveles del FOSO?",
-"en": "Welcome…\\pWould you like to know what awaits you\\nin the next levels of the PIT?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1582736",
-"huella": "#522234e8",
-"es": "¡Bienvenido de nuevo, MARIO!\\nDesde que te convertiste en campeón,\\lPENNY se ha dedicado a poner a\\lpunto las instalaciones de alquiler.\\l¡Ahora somos la FÁBRICA BATALLA!\\l¡Tienes que competir alguna vez!\\p¡Y si lo haces, toma esto!",
-"en": "Welcome back, MARIO! Since you became\\nchampion, PENNY has been really busy\\lgetting the rental facility into shape.\\lWe’re now the BATTLE FACTORY! You\\lsimply must compete sometime!\\pAnd if you do so, here, take this!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1582955",
-"huella": "#463f85e2",
-"es": "¡Muy bien! ¡Bienvenido a la FÁBRICA\\nDE COMBATE!",
-"en": "Very well! Welcome to the BATTLE\\nFACTORY!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1582999",
-"huella": "#af602a9f",
-"es": "El Torneo de Intercambio de Combate es\\nuna competición que solo usa CAPTURAS\\lde alquiler. Primero, se te prestarán\\lCAPTURAS específicamente para este\\levento. Con las CAPTURAS de alquiler\\lprestadas, debes participar en\\lun combate según las reglas que hayas\\lelegido. Si ganas, puedes intercambiar\\luna de tus CAPTURAS de alquiler. Repite\\leste ciclo de combatir e intercambiar:\\lsi ganas siete veces seguidas,\\lobtendrás distintas recompensas.\\lSi quieres interrumpir tu desafío,\\lguarda la partida. Si no guardas,\\lquedarás descalificado de tu desafío.",
-"en": "The Battle Swap Tournament is a\\ncompetition using only rental CAPTURES.\\lFirst, you will be loaned CAPTURES\\lspecifically for this event. Using the\\lsupplied rental CAPTURES, you must\\lparticipate in a battle based on the\\lrules you selected. If you win, you are\\lpermitted to trade one of your rental\\lCAPTURES.\\lRepeat this cycle of battling and\\ltrading--if you win seven times in\\la row, you will earn various rewards.\\lIf you want to interrupt your\\lchallenge, please save the game.\\lIf you don’t save, you will be\\ldisqualified from your challenge.",
-"detalle": "masculino fijo dirigido al jugador «quedarás descalificado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1583250",
-"huella": "#91e6b058",
-"es": "Hola, bienvenido al CENTRO DE CAPTURAS.\\pRestauramos a tus CAPTURAS cansadas\\nhasta dejarlas en plena forma.\\p¿Quieres que tus CAPTURAS descansen?",
-"en": "Hello, and welcome to\\nthe CAPTURE CENTER.\\pWe restore your tired CAPTURES\\nto full health.\\pWould you like to rest your CAPTURES?",
-"detalle": "masculino fijo dirigido al jugador «bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1584973",
+"dir": "0x1584968",
 "huella": "#fd413678",
 "es": "¡Uuuuh, porque mola! Y es que no\\ntengo tanta distancia con la TIENDA\\lSETANUBE.\\p¡Asúmelo, no voy a parar! Mejor\\ninstala un tragaluz en vez de arreglar\\lel agujero esta vez.\\pBueno, ¿tienes listo mi pedido?",
 "en": "Uuuuh, because it’s awesome?\\nAnd I don’t have that kind of\\ldistance with the CLOUD CAP MART.\\pJust face it, I’m not going to stop.\\nYou should just install that skylight\\linstead of fixing the hole this time.\\pAnyway, do you have my order ready?",
@@ -1046,7 +623,7 @@
 {
 "nivel": "AVISO",
 "regla": "interjeccion_ingles",
-"dir": "0x158554F",
+"dir": "0x1585544",
 "huella": "#5f5b8249",
 "es": "¡GAH! ¡MARIO! ¿¡Tú también estás aquí!?\\pMira, no hemos venido a causar problemas.\\nNo es que necesite más líos con\\lel PRÍNCIPE cerca.\\pYa es bastante ayudar a mi alteza,\\nasí que valoro esos momentos en los que\\lsolo puedo ser cuidadora.\\pToma, algo para que no atraiga\\nla atención de JUNIOR.",
 "en": "GAH! MARIO! You’re here too?!\\pLook, we’re not here to cause.\\nany trouble. Not that I need any\\lmore trouble with the PRINCE around.\\pIt’s already a lot to help my\\nhighness, so I cherish the times\\lthat I can just be a caretaker.\\pHere, something to not attract.\\nJUNIOR’s attention.",
@@ -1055,7 +632,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x164007A",
+"dir": "0x164006B",
 "huella": "#cd25ff6a",
 "es": "¿Qué es esto?\\n¿Qué he hecho?\\p¡Anda, qué guay! Me he construido mi\\npropio cuartel general aquí gracias a\\lun movimiento POKéMON.\\p¡Tengo una idea! Te daré esta MT para\\nque tú también te construyas el tuyo.",
 "en": "What’s that?\\nWhat am I doing?\\pI’m thinking about making my own room\\nhere using a POKéMON move.\\pI know! I’ll give you this TM.\\nWill you use it to make your own room?",
@@ -1063,17 +640,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1640145",
-"huella": "#238429ed",
-"es": "Bienvenido al CLUB DE CABLE\\nDE CAPTURAS.\\p¿Qué servicio quieres usar?",
-"en": "Welcome to the CAPTURE CABLE\\nCLUB.\\pWhich of our services do you wish\\nto use?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x164018A",
+"dir": "0x164017B",
 "huella": "#4352997d",
 "es": "¡Hola! Tú has participado en un\\nCONCURSO POKéMON, ¿verdad?\\lSe ve por los POKéMON que tienes.\\pSoy reportero. Trabajo en una historia\\nsobre los CONCURSOS POKéMON.\\p¿Podría hacerte unas preguntas?",
 "en": "Oh, hello! You were in a POKéMON\\nCONTEST, weren’t you?\\lIt’s easy to tell from your POKéMON.\\pI’m a reporter. I’m working on a story\\non POKéMON CONTESTS.\\pIf I may, would you be willing to answer\\na few questions?",
@@ -1081,17 +649,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15D6C3E",
-"huella": "#a85c3bd8",
-"es": "¡Oye, eres MARIO! Bienvenido a\\nla bulliciosa plaza de SETANUBE.\\lBueno, aquí no pasa gran cosa,\\laparte de un montón de debates.",
-"en": "Hey, you’re MARIO! Welcome to CLOUD\\nCAP’s bustling square. Well, there’s not\\lmuch actually going on here besides a\\lwhole lotta debate.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x15D83D9",
+"dir": "0x15D83CE",
 "huella": "#fee4347d",
 "es": "¡EE ee aa! (Vas a tener que ganar\\nCOMBATES SALVAJES si quieres llegar a\\lalgún sitio en este reino.\\p¡Y si no puedes mover una roca,\\ngolpea el bloque “!” para restablecerla!)",
 "en": "EE ee aa! (You’re gonna have to win WILD\\nBATTLES if you wanna get anywhere in\\lthis kingdom.\\pOh and if you can’t move a boulder, hit\\nthe ! block to reset it!)",
@@ -1099,17 +658,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15D97A9",
-"huella": "#450d1a41",
-"es": "¡MARIO! ¡Ya era hora de que aparecieras!\\p¡Bienvenido a bordo del Cloudcutter,\\nmi dirigible y el Striker Stadium!\\p¡Vamos a pasarlo en grande luchando por\\ntu ESTRELLA DE PODER!\\pBien, pues…",
-"en": "MARIO! It’s about time you showed up!\\pWelcome aboard the Cloudcutter, my\\nairship and Striker Stadium!\\pWe’re going to have lots of fun fighting\\nfor your POWER STAR!\\pNow then…",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "interjeccion_ingles",
-"dir": "0x15DD775",
+"dir": "0x15DD76A",
 "huella": "#ef2642f8",
 "es": "¡GAH!",
 "en": "GAH!",
@@ -1117,44 +667,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1640784",
-"huella": "#8430eb7d",
-"es": "¡Bienvenido! ¿Quieres curar a tu equipo?",
-"en": "Welcome! Would you like to heal your\\nparty?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15E28CF",
-"huella": "#f35e8dbb",
-"es": "¡Bienvenido! ¿Es tu primera vez en\\nNUEVA DONK?\\pVe al AYUNTAMIENTO, que siempre pasa\\nalgo divertido por allí.",
-"en": "Welcome! Is this your first time in NEW\\nDONK CITY?\\pHead to the CITY HALL, there’s usually\\nsomething fun happening there!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1640A5F",
-"huella": "#0ce356e3",
-"es": "¿Estás listo para desafiarme?",
-"en": "Are you ready to challenge me?",
-"detalle": "masculino fijo dirigido al jugador «Estás listo» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15E9647",
-"huella": "#8fd0a3c8",
-"es": "Debo advertirte, eso sí, que esta prueba\\nes distinta a las que has afrontado.\\pAdemás, podrás intentar capturar a esta.\\n¿Estás bien preparado?",
-"en": "I should warn you though, this trial is\\nunlike the other ones you’ve faced!\\pAlso, you’ll be allowed to try and catch\\nthis one! Are you properly prepared?",
-"detalle": "masculino fijo dirigido al jugador «Estás bien preparado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x15EBF36",
+"dir": "0x15EBF19",
 "huella": "#02bf161f",
 "es": "¿Piensas subir al segundo piso?\\nUn consejo: no tengas miedo de caerte.\\p¡Ah! Y siempre puedes HUIR de vuelta\\na esta zona de descanso, tú ya me\\lentiendes.",
 "en": "You thinking of proceeding to the\\nsecond floor? A word of advice: don’t\\lbe afraid to fall down.\\pOh, and you can also always ESCAPE back\\nto this rest area, if you know what I\\lmean.",
@@ -1163,7 +677,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x15EBF36",
+"dir": "0x15EBF19",
 "huella": "#02bf161f",
 "es": "¿Piensas subir al segundo piso?\\nUn consejo: no tengas miedo de caerte.\\p¡Ah! Y siempre puedes HUIR de vuelta\\na esta zona de descanso, tú ya me\\lentiendes.",
 "en": "You thinking of proceeding to the\\nsecond floor? A word of advice: don’t\\lbe afraid to fall down.\\pOh, and you can also always ESCAPE back\\nto this rest area, if you know what I\\lmean.",
@@ -1171,44 +685,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15EC8E2",
-"huella": "#a67ef44e",
-"es": "¡Bienvenido a la tienda de combate!",
-"en": "Welcome to the battle shop!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15EC906",
-"huella": "#13fc1e75",
-"es": "¡Bienvenido a la tienda de MT!",
-"en": "Welcome to the TM shop!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15EC925",
-"huella": "#96f5ad86",
-"es": "¡Yoshi! (¡Bienvenido a la tienda\\nde tentempiés!)",
-"en": "Yoshi! (Welcome to the tasty snack\\nshop!)",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15ECCE7",
-"huella": "#c28b6242",
-"es": "Bienvenido, MARIO. Estás en COLINA\\nDEL CHAMPIÑÓN, donde se reúnen\\llos fuertes.",
-"en": "Welcome, MARIO. You stand on MUSHROOM\\nHILL, where the strong gather.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "interjeccion_ingles",
-"dir": "0x15ED6B8",
+"dir": "0x15ED69D",
 "huella": "#65b9e584",
 "es": "¡GAH! ¡¿MARIO?! Espera, se supone que\\ndebo estar aquí, cálmate…\\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\\nen lugar del SEÑOR BOWSER. La PRINCESA\\llo invitó oficialmente a formar parte\\lde este llamado ’ALTO MANDO’, pero\\lestá siendo un tanto mal perdedor…\\l¡QUIERO DECIR, NO SE ENCUENTRA BIEN!\\p¡Y así! ¡Por eso estoy aquí!\\n¡Mis magistrales estrategias y yo\\lte derrotaremos por fin, MARIO!",
 "en": "GAH! MARIO?! Wait, I’m supposed to be\\nhere, calm down…\\pAhem! I, the honorable KAMEK, am here in\\nLORD BOWSER’S place. He was officially\\linvited by the PRINCESS to be a part of\\lthis so-called ’ELITE FOUR’, but he’s\\lbeing somewhat of a sore loser-I MEAN\\lHE’S NOT FEELING WELL!\\pAnd so! That is why I am here! Me and my\\nmasterful stratagems shall finally\\ldefeat you, MARIO!",
@@ -1216,17 +694,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1640B44",
-"huella": "#f98ab6db",
-"es": "Tú, que vas en busca de la fuerza…\\nbienvenido.\\pSi me ofreces una CHAPA, puedo\\naumentar el potencial de tu CAPTURA.\\l¿Qué me dices?",
-"en": "You who is in pursuit of strength…\\nwelcome.\\pIf you offer me a BOTTLE CAP, I can\\nraise the potential of your CAPTURE.\\lWhat say you?",
-"detalle": "masculino fijo dirigido al jugador «bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "hijo_genero",
-"dir": "0x15F1110",
+"dir": "0x15F10F5",
 "huella": "#3838f975",
 "es": "¿Reconoces a {STR_VAR_1}? Es el que ni tú\\nni LUIGI escogisteis en el 1-1. Bueno,\\lsu hijo, para ser exactos. Anda, cógelo,\\l¡que te ayude en tu viaje!\\pAhora tengo que volver a\\nmis investigaciones. ¡Vuelve cuando\\lhayas conseguido las 151 CAPTURAS\\ldel REINO CHAMPIÑÓN!",
 "en": "Recognize that {STR_VAR_1}? It’s\\nthe one neither you nor LUIGI choose\\lback at 1-1! Well, their child, to be\\lprecise. Go ahead and take it, let it\\lhelp you on your journey!\\pNow then, I really must be returning to\\nmy research. Come back once you’ve\\lobtained all 151 CAPTURES of the\\lMUSHROOM KINGDOM!",
@@ -1234,17 +703,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15F19F4",
-"huella": "#54bf512d",
-"es": "¡Sigues tan fuerte como siempre, veo!\\nBueno, a estas alturas estás pasado de\\lnivel, de todos modos.\\pVuelve si alguna vez quieres desafiarme\\nde nuevo.",
-"en": "Still as strong as ever, I see! Well, by\\nthis point you’re like overleveled\\lanyways.\\pCome back if you ever want to challenge\\nme again!",
-"detalle": "masculino fijo dirigido al jugador «estás pasado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x15F3554",
+"dir": "0x15F3539",
 "huella": "#7d95f7a5",
 "es": "¡Dato curioso número 4!\\pAlgunos sprites shiny tienen referencias\\no detalles secretos.\\p¿Oh, esperas que te diga cuáles son?\\nEso le quita la gracia.\\p¿No me crees? Consigues un MINION\\nvariocolor tras completar cierta misión\\lsecundaria de Despicable.\\p¡Buena suerte! :)",
 "en": "Fun Fact Number 4!\\pSome shiny sprites have references or\\nsecret details!\\pOh, do you expect me to say what they\\nare? That takes away the fun of it\\pDon’t believe me? You get a shiny\\nMINION after finishing a certain\\lDespicable sidequest.\\pGood Luck :)",
@@ -1252,89 +712,8 @@
 },
 {
 "nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15F5191",
-"huella": "#ffe15d09",
-"es": "¡Bienvenido a la ZONA DE TELETRANSPORTE!\\nPor desgracia, ahora mismo estamos\\len mantenimiento.\\pSi quieres ir al CASTILLO de PEACH,\\nsal del pueblo por la salida este.",
-"en": "Welcome to the WARP ZONE!\\nUnfortunately, we’re currently\\lundergoing maintenance.\\pIf you’d like to go to PEACH’S CASTLE,\\nplease exit the town using the east\\lexit.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1640C3A",
-"huella": "#72f89022",
-"es": "¡Bienvenido a la ZONA DE TELETRANSPORTE!\\nPasa a la sala de detrás de mí para\\lencontrar las TUBERÍAS.",
-"en": "Welcome to the WARP ZONE! Please head\\ninto the room behind me to find the\\lWARP PIPES.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15F5324",
-"huella": "#a9e4cbb2",
-"es": "Antes de que te vayas, debo avisarte de\\nque la TUBERÍA no funciona bien.\\pEn lugar de ir al REINO URBANO,\\nahora mismo va al REINO DE LAS ARENAS.\\lTengo a otros fontaneros que vienen a\\larreglarla, porque sé que estás ocupado\\lcon el DESAFÍO C.A.P.\\pSigues pudiendo llegar al REINO URBANO\\npasando por el REINO DE LAS ARENAS,\\lpero tendrás que cruzar antes\\lel desierto.\\p¡Buena suerte!",
-"en": "Before you go, I should let you know\\nthat the WARP PIPE isn’t working\\lproperly.\\pInstead of going to the METRO KINGDOM,\\nit’s currently going to the SAND\\lKINGDOM. I have some other plumbers\\lcoming over to fix it because I know\\lyou’re busy with the C.A.P. CHALLENGE.\\pYou can still get to the METRO KINGDOM\\nby passing through SAND KINGDOM, but\\lyou’ll have to cross the desert first.\\pGood luck!",
-"detalle": "masculino fijo dirigido al jugador «estás ocupado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15F5CE5",
-"huella": "#cbc7b00c",
-"es": "¡Pero mira que eres tonto! ¡Nos largamos!\\n¡Ni se te ocurra contarle nada de esto\\lal jefe!",
-"en": "You dolt! We bail! Never tell da boss any\\nof this!",
-"detalle": "masculino fijo dirigido al jugador «eres tonto» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1640FC6",
-"huella": "#3acb7589",
-"es": "Este panel acelerador lleva hasta\\nel CAMPEÓN. ¿Estás listo?",
-"en": "This boost panel leads to the CHAMPION.\\nAre you ready?",
-"detalle": "masculino fijo dirigido al jugador «Estás listo» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15FB479",
-"huella": "#bfee2acd",
-"es": "¡Bienvenido a la ARENA DOJO! ¡Oh,\\nno me lo creo! ¡Eres el GRAN GONZÁLEZ!\\l¿Por fin vuelves a la lucha?",
-"en": "Welcome to the GLITZ PIT!\\nOh, no way! You’re the GREAT GONZALES!\\lAre you finally making your comeback?",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15FB831",
-"huella": "#96f5ad86",
-"es": "¡Yoshi! (¡Bienvenido a la tienda\\nde tentempiés!)",
-"en": "Yoshi! (Welcome to the tasty snack\\nshop!)",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15FBA7F",
-"huella": "#c06f5510",
-"es": "Bienvenido de nuevo a la ARENA DOJO,\\nMARIO… quiero decir, el GRAN GONZÁLEZ.",
-"en": "Welcome back to the GLITZ PIT, MARIO-I\\nmean the GREAT GONZALES.",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1641002",
-"huella": "#1a7fc18d",
-"es": "¡Hola, MARIO! ¡Bienvenido al CLUB\\nDE CONEXIÓN! Todo lo de aquí arriba\\ldebería funcionar bastante bien,\\lpero ten en cuenta lo siguiente:\\pNo nos hacemos responsables\\nde los fallos que puedan surgir\\lal usar el intercambio o el combate\\lpor conexión en SUPER MARIOMON.\\l¡Esperamos que todo funcione bien y\\lque te diviertas!",
-"en": "Hey MARIO! Welcome to the LINKING\\nCLUB! Everything up here should work\\lwell enough, but please be aware of the\\lfollowing!:\\pWe are not responsible for any bugs\\nthat may occur while using the link\\ltrade or battle features while playing\\lSUPER MARIOMON. We hope everything\\lworks out and you’re able to have fun\\lwith it!",
-"detalle": "masculino fijo dirigido al jugador «Bienvenido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1641714",
+"dir": "0x1641705",
 "huella": "#6f3abfe4",
 "es": "… … … … … ¡Pip!\\p\\nHa llamado a NEW DONK COMPUTING\\lSOLUTIONS. Deje su mensaje.\\p\\l{FONT 00}Venga, tío, tú puedes.\\p\\l{FONT 01}¿Eres un Kong? ¡Porque me\\ntienes loquito como una banana!\\p\\l{FONT 00}Tío… ¡BIEN!\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
 "en": "… … … … … Beep!\\p\\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\\p\\l{FONT 00}Ok bro you got this.\\p\\l{FONT 01}Are you a Kong? Because I think you’re bananas!\\p\\l{FONT 00}Bro… NICE!\\p\\l… … … … … …\\n… … … … … … Click!",
@@ -1343,7 +722,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1641A46",
+"dir": "0x1641A37",
 "huella": "#0927baeb",
 "es": "… … … … … ¡Pip!\\p\\n¿Hola? ¡Menos mal, alguien lo\\nha cogido!\\pSoy un príncipe de SOLTITLÁN y llamo\\npara guardar mi oro en un sitio\\lseguro. ¿Puedo confiar en ti?\\p\\l¿Sí? ¡Oh, estupendo! Ahora mismo\\nte hago una transferencia a tu\\lcuenta. ¡Muchísimas gracias!",
 "en": "… … … … … Beep!\\p\\nHello? Oh thank goodness, someone picked up!\\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\\p\\lI can?! Oh wonderful, I’ll wire the money to your account right away. Thanks so much!",
@@ -1352,47 +731,11 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1641A46",
+"dir": "0x1641A37",
 "huella": "#0927baeb",
 "es": "… … … … … ¡Pip!\\p\\n¿Hola? ¡Menos mal, alguien lo\\nha cogido!\\pSoy un príncipe de SOLTITLÁN y llamo\\npara guardar mi oro en un sitio\\lseguro. ¿Puedo confiar en ti?\\p\\l¿Sí? ¡Oh, estupendo! Ahora mismo\\nte hago una transferencia a tu\\lcuenta. ¡Muchísimas gracias!",
 "en": "… … … … … Beep!\\p\\nHello? Oh thank goodness, someone picked up!\\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\\p\\lI can?! Oh wonderful, I’ll wire the money to your account right away. Thanks so much!",
 "detalle": "línea que acaba en «tu» (corte tras artículo/pronombre)"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15A40C8",
-"huella": "#6f6c024f",
-"es": "¿No vas muy rápido?\\nPara un rato y lucha conmigo.",
-"en": "Aren’t you going a little too fast?\\nTake it easy and let’s battle.",
-"detalle": "masculino fijo dirigido al jugador «vas muy rápido» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x15AACAB",
-"huella": "#1cf65cb2",
-"es": "Las cosas malas pasan cuando no vas\\npreparado para cualquier eventualidad.",
-"en": "Accidents happen when you’re not\\nprepared!",
-"detalle": "masculino fijo dirigido al jugador «vas preparado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x1567899",
-"huella": "#9b8719ef",
-"es": "¿Crees que estás preparado?\\n¡Ya veremos!",
-"en": "Think you’re prepared? We’ll see!",
-"detalle": "masculino fijo dirigido al jugador «estás preparado» y el inglés es neutro: comodín de género o frase neutra"
-},
-{
-"nivel": "AVISO",
-"regla": "genero_jugador",
-"dir": "0x156EBA3",
-"huella": "#850bc7ae",
-"es": "¿Estás preparado para aguantar\\nla TORMENTA DE ARENA?",
-"en": "Are you prepared to weather the\\nSANDSTORM?",
-"detalle": "masculino fijo dirigido al jugador «Estás preparado» y el inglés es neutro: comodín de género o frase neutra"
 },
 {
 "nivel": "AVISO",
@@ -2036,7 +1379,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x161C024",
+"dir": "0x161C009",
 "huella": "#48920336",
 "es": "MYSTERY GIFT no se puede usar mientras\\nel Adaptador inalámbrico esté conectado.",
 "en": "MYSTERY GIFT can’t be used while\\nthe Wireless Adapter is attached.",
@@ -2045,7 +1388,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x156AC72",
+"dir": "0x156AC70",
 "huella": "#3f0cf4cf",
 "es": "Ya me encargo yo.\\pTOADSWORTH envió un folleto explicando\\ncómo se juega todo.\\pSe lo he estado leyendo al PRÍNCIPE a\\nla hora de dormir.",
 "en": "No need, I’m already on it.\\pTOADSWORTH sent out a pamphlet\\nexplaining how everything plays.\\pI’ve been reading it to the PRINCE for\\nbedtime.",
@@ -2054,7 +1397,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x15D94DE",
+"dir": "0x15D94D3",
 "huella": "#4f5da63a",
 "es": "¡UF! Sigo sin estar a tu altura,\\nMARIO. ¡Es de lo más frustrante!\\lParece que nunca voy a poder plantarle\\lcara al CHAMPION, pero supongo que\\llas reglas son las reglas. Toma, aun así\\ldebería darte algo por haberme ganado.",
 "en": "UGH! I’m still no match for you, MARIO.\\nWhich is really frustrating! It feels\\llike I’m never gonna be able to stand up\\lto the CHAMPION, but I suppose rules\\lare rules. Here, I should still give you\\lsomething for beating me.",
@@ -2063,7 +1406,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x15DCD0E",
+"dir": "0x15DCD03",
 "huella": "#8c58173d",
 "es": "¡¿Has conseguido sacar a Captain Toad\\ndel Mundo 5?!?!?\\pPor favor, informa de este error en\\nel servidor de Discord de Too Many\\lProductions, con los pasos que\\lseguiste para lograrlo.\\pTe devuelvo al 5-1…",
 "en": "You managed to get Captain Toad out of\\nWorld 5?!?!?\\pPlease report this bug to the Too Many\\nProductions discord server with steps\\lon how you accomplished it.\\pWarping you back 5-1…",
@@ -2072,7 +1415,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x1641714",
+"dir": "0x1641705",
 "huella": "#6f3abfe4",
 "es": "… … … … … ¡Pip!\\p\\nHa llamado a NEW DONK COMPUTING\\lSOLUTIONS. Deje su mensaje.\\p\\l{FONT 00}Venga, tío, tú puedes.\\p\\l{FONT 01}¿Eres un Kong? ¡Porque me\\ntienes loquito como una banana!\\p\\l{FONT 00}Tío… ¡BIEN!\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
 "en": "… … … … … Beep!\\p\\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\\p\\l{FONT 00}Ok bro you got this.\\p\\l{FONT 01}Are you a Kong? Because I think you’re bananas!\\p\\l{FONT 00}Bro… NICE!\\p\\l… … … … … …\\n… … … … … … Click!",
@@ -2081,7 +1424,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x1641910",
+"dir": "0x1641901",
 "huella": "#8db7e760",
 "es": "… … … … … ¡Pip!\\p\\n¿H-hola? ¿Son las oficinas de\\nNEW DONK THERAPY?\\p¿No?\\n¿Eres MARIO?\\p\\lTío… ¿Por qué contestas llamadas\\nde un edificio de oficinas?\\pPues si tantas ganas tienes de\\ncontestar, podrías coger el teléfono\\len casa de vez en cuando en vez\\lde dejarme hacerlo siempre a mí.\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
 "en": "… … … … … Beep!\\p\\nH-Hello? Is this the\\nNEW DONK THERAPY offices?\\pNo?\\nThis is MARIO?!\\p\\lBro… Why are you answering calls for\\nan office building?\\pWell, if you wanna take some calls,\\nyou could try picking up the phone\\lback home once in a while instead of letting\\lme do it all the time.\\p\\l… … … … … …\\n… … … … … … Click!",
@@ -2090,7 +1433,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615446",
+"dir": "0x161542B",
 "huella": "#5d0db854",
 "es": "¡{PH_10} está concentrándose!",
 "en": "{PH_10} is getting\\npumped!",
@@ -2099,7 +1442,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615612",
+"dir": "0x16155F7",
 "huella": "#4d243dc4",
 "es": "¡{PH_0F} ha acumulado RESERVA {PH_00}!",
 "en": "{PH_0F} stockpiled\\n{PH_00}!",
@@ -2108,7 +1451,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615A0B",
+"dir": "0x16159F0",
 "huella": "#7fd6af29",
 "es": "¡{PH_13} sufre daño por las PÚAS!",
 "en": "{PH_13} is hurt\\nby spikes!",
@@ -2117,7 +1460,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615B24",
+"dir": "0x1615B09",
 "huella": "#2fa0e7c5",
 "es": "¡{PH_0F} ha eliminado las PÚAS!",
 "en": "{PH_0F} blew away\\nspikes!",
@@ -2126,7 +1469,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615BB0",
+"dir": "0x1615B95",
 "huella": "#dfd9ef03",
 "es": "¡{PH_10} se ha convertido en\\nel centro de atención!",
 "en": "{PH_10} became the\\ncenter of attention!",
@@ -2135,7 +1478,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615C90",
+"dir": "0x1615C75",
 "huella": "#c0b96d5d",
 "es": "¡{PH_10} ha caído en la MOFA!",
 "en": "{PH_10} fell for\\nthe Taunt!",
@@ -2144,7 +1487,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1616374",
+"dir": "0x1616359",
 "huella": "#1222422a",
 "es": "¡{PH_0F} ha sufrido daño por {PH_00}\\nde {PH_10}!",
 "en": "{PH_0F} was hurt by\\n{PH_10}’s {PH_00}!",
@@ -2153,7 +1496,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617755",
+"dir": "0x161773A",
 "huella": "#026c5a61",
 "es": "¡{PH_10} ha aguantado el golpe\\nusando {PH_19}!",
 "en": "{PH_10} endured\\nthe hit using {PH_19}!",
@@ -2162,7 +1505,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16177C3",
+"dir": "0x16177A8",
 "huella": "#b6561318",
 "es": "¡{PH_11} ha sido gravemente\\nenvenenado por {PH_16}!",
 "en": "{PH_11} was badly\\npoisoned by the {PH_16}!",
@@ -2171,7 +1514,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617840",
+"dir": "0x1617825",
 "huella": "#9c899471",
 "es": "¡{PH_10} ha sido identificado!",
 "en": "{PH_10} was\\nidentified!",
@@ -2180,7 +1523,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617BC9",
+"dir": "0x1617BAE",
 "huella": "#ad015b65",
 "es": "¡{PH_10} ha quedado atrapado por\\nun remolino de magma!",
 "en": "{PH_10} became\\ntrapped by swirling magma!",
@@ -2189,7 +1532,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617C3B",
+"dir": "0x1617C20",
 "huella": "#0e35d935",
 "es": "¡{PH_0F} ha compartido su guardia\\ncon el objetivo!",
 "en": "{PH_0F} shared its\\nguard with the target!",
@@ -2198,7 +1541,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617C69",
+"dir": "0x1617C4E",
 "huella": "#2fe160a0",
 "es": "¡{PH_0F} ha compartido su poder\\ncon el objetivo!",
 "en": "{PH_0F} shared its\\npower with the target!",
@@ -2207,7 +1550,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617CF6",
+"dir": "0x1617CDB",
 "huella": "#ad847784",
 "es": "¡{PH_10} ha sido lanzado al aire!",
 "en": "{PH_10} was hurled\\ninto the air!",
@@ -2216,7 +1559,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617D5E",
+"dir": "0x1617D43",
 "huella": "#b70b882f",
 "es": "¡{PH_10} ha caído en picado!",
 "en": "{PH_10} fell\\nstraight down!",
@@ -2225,7 +1568,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617D76",
+"dir": "0x1617D5B",
 "huella": "#b41527f7",
 "es": "¡{PH_10} se ha transformado en\\ntipo {PH_00}!",
 "en": "{PH_10} transformed\\ninto the {PH_00} type!",
@@ -2234,7 +1577,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617D99",
+"dir": "0x1617D7E",
 "huella": "#617ef9f3",
 "es": "¡{PH_10} ha adquirido Simple!",
 "en": "{PH_10} acquired\\nSimple!",
@@ -2243,7 +1586,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617F3F",
+"dir": "0x1617F24",
 "huella": "#9699a2a4",
 "es": "¡{PH_00} de {PH_0F} se ha agotado!",
 "en": "{PH_0F}’s {PH_00}\\nwore off!",
@@ -2252,7 +1595,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16183B0",
+"dir": "0x1618395",
 "huella": "#133a7365",
 "es": "¡{PH_0F} por fin se ha puesto\\nlas pilas!",
 "en": "{PH_0F} finally got\\nits act together!",
@@ -2261,7 +1604,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161860E",
+"dir": "0x16185F3",
 "huella": "#773386e6",
 "es": "¡{PH_13} ha sido envenenado!",
 "en": "{PH_13} was poisoned!",
@@ -2270,7 +1613,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618626",
+"dir": "0x161860B",
 "huella": "#0d581019",
 "es": "¡{PH_13} ha quedado atrapado en\\nuna RED VISCOSA!",
 "en": "{PH_13} was\\ncaught in a Sticky Web!",
@@ -2279,7 +1622,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618702",
+"dir": "0x16186E7",
 "huella": "#20fcba3b",
 "es": "¡{PH_00} de {PH_10} no puede subir más!",
 "en": "{PH_10}’s {PH_00}\\nwon’t go higher!",
@@ -2288,7 +1631,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618CBB",
+"dir": "0x1618CA0",
 "huella": "#f9db754c",
 "es": "¡{PH_10} ha caído en el AMAGO!",
 "en": "{PH_10} fell for\\nthe feint!",
@@ -2297,7 +1640,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618DEF",
+"dir": "0x1618DD4",
 "huella": "#bf2fe1ff",
 "es": "¡{PH_0F} se cura gracias al CAMPO\\nDE HIERBA!",
 "en": "{PH_0F} is healed\\nby the grassy terrain!",
@@ -2306,7 +1649,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618EF9",
+"dir": "0x1618EDE",
 "huella": "#0c142bff",
 "es": "¡{PH_0F} ha usado el movimiento\\nindicado por {PH_00}!",
 "en": "{PH_0F} used the move\\ninstructed by {PH_00}!",
@@ -2315,7 +1658,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617F58",
+"dir": "0x1617F3D",
 "huella": "#dcdd4c03",
 "es": "¡{PH_0F} puede volver a usar\\nmovimientos de sonido!",
 "en": "{PH_0F} can\\nuse sound-based moves again!",
@@ -2324,7 +1667,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619040",
+"dir": "0x1619025",
 "huella": "#92db0658",
 "es": "¡{PH_0F} ha curado el problema\\nde {PH_10}!",
 "en": "{PH_0F} cured\\n{PH_10}’s problem!",
@@ -2333,7 +1676,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161911B",
+"dir": "0x1619100",
 "huella": "#d942f41e",
 "es": "¡{PH_13} se ha enamorado gracias\\na {PH_16}!",
 "en": "{PH_13} fell in love\\nfrom the {PH_16}!",
@@ -2342,7 +1685,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619163",
+"dir": "0x1619148",
 "huella": "#cfefbc97",
 "es": "¡{PH_00} de {PH_10} no ha bajado!",
 "en": "{PH_10}’s {PH_00}\\nwas not lowered!",
@@ -2351,7 +1694,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16191E3",
+"dir": "0x16191C8",
 "huella": "#adcb2e1f",
 "es": "¡{PH_13} irradia un aura oscura!",
 "en": "{PH_13} is radiating\\na dark aura!",
@@ -2360,7 +1703,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16191FF",
+"dir": "0x16191E4",
 "huella": "#d9536c6e",
 "es": "¡{PH_13} irradia un aura feérica!",
 "en": "{PH_13} is radiating\\na fairy aura!",
@@ -2369,7 +1712,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161921C",
+"dir": "0x1619201",
 "huella": "#d228f2a7",
 "es": "¡{PH_13} ha invertido las auras de\\ntodas las demás CAPTURAS!",
 "en": "{PH_13} reversed all\\nother Pokémon’s auras!",
@@ -2378,7 +1721,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619254",
+"dir": "0x1619239",
 "huella": "#ab11cd60",
 "es": "¡{PH_13} se está adormilando!",
 "en": "{PH_13} is drowsing!",
@@ -2387,7 +1730,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619409",
+"dir": "0x16193EE",
 "huella": "#66b888f7",
 "es": "¡{PH_13} se ha librado de la MOFA!",
 "en": "{PH_13} shook off\\nthe taunt!",
@@ -2396,7 +1739,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619683",
+"dir": "0x1619668",
 "huella": "#19a7b390",
 "es": "¡{PH_13} sale del combate gracias\\na {PH_16}!",
 "en": "{PH_13} is switched\\nout with the {PH_16}!",
@@ -2405,7 +1748,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16196C8",
+"dir": "0x16196AD",
 "huella": "#e6710483",
 "es": "¡{PH_0F} ya no está sometido\\na TORMENTO!",
 "en": "{PH_0F} is\\ntormented no more!",
@@ -2414,7 +1757,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619B4B",
+"dir": "0x1619B30",
 "huella": "#141157af",
 "es": "¡El tipo de {PH_13} ha cambiado\\na {PH_00}!",
 "en": "{PH_13}’s type\\nchanged to {PH_00}!",
@@ -2423,7 +1766,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619BC1",
+"dir": "0x1619BA6",
 "huella": "#ab1602a1",
 "es": "¡{PH_10} se ha vuelto más débil\\nal fuego!",
 "en": "{PH_10} became\\nweaker to fire!",
@@ -2432,7 +1775,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619BE6",
+"dir": "0x1619BCB",
 "huella": "#4b787835",
 "es": "¡{PH_10} está a punto de recibir\\nel ataque de su {PH_00}!",
 "en": "{PH_10} is about\\nto be attacked by its {PH_00}!",
@@ -2441,7 +1784,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615329",
+"dir": "0x161530E",
 "huella": "#98639cec",
 "es": "¡{PH_10} ha quedado atrapado en\\nun CEPO!",
 "en": "{PH_10} got trapped\\nby a snap trap!",
@@ -2450,7 +1793,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619CFD",
+"dir": "0x1619CE2",
 "huella": "#37db8208",
 "es": "¡{PH_0F} ha empezado a calentar\\nsu pico!",
 "en": "{PH_0F} started\\nheating up its beak!",
@@ -2459,7 +1802,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619449",
+"dir": "0x161942E",
 "huella": "#23e0a3d4",
 "es": "¡{PH_0F} se rodea de su Z-Power!",
 "en": "{PH_0F} surrounds\\nitself with its Z-Power!",
@@ -2468,7 +1811,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619465",
+"dir": "0x161944A",
 "huella": "#80018e88",
 "es": "¡{PH_0F} desata su movimiento Z\\ncon toda su fuerza!",
 "en": "{PH_0F} unleashes\\nits full-force Z-Move!",
@@ -2477,7 +1820,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161956B",
+"dir": "0x1619550",
 "huella": "#4ad3d3cb",
 "es": "¡{PH_13} ha restaurado sus PS\\ngracias a su Z-Power!",
 "en": "{PH_13} restored its\\nHP using its Z-Power!",
@@ -2486,7 +1829,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619D67",
+"dir": "0x1619D4C",
 "huella": "#b0270a5b",
 "es": "¡{PH_0F} ha conseguido expulsar\\nel veneno!",
 "en": "{PH_0F} managed to\\nexpel the poison!",
@@ -2495,7 +1838,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A0A4",
+"dir": "0x161A089",
 "huella": "#1b96a15f",
 "es": "¡El efecto de RESERVA de {PH_0F}\\nse ha agotado!",
 "en": "{PH_0F}’s stockpiled\\neffect wore off!",
@@ -2504,7 +1847,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161751E",
+"dir": "0x1617503",
 "huella": "#fc580c84",
 "es": "¡{PH_16} de {PH_13} ha curado\\nsu congelación!",
 "en": "{PH_13}’s {PH_16}\\nhealed its frostbite!",
@@ -2513,7 +1856,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A2D2",
+"dir": "0x161A2B7",
 "huella": "#a555023f",
 "es": "¡{PH_13} ha copiado los cambios de\\nestadísticas de su rival!",
 "en": "{PH_13} copied its\\nopponent’s stat changes!",
@@ -2522,7 +1865,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A39D",
+"dir": "0x161A382",
 "huella": "#11212821",
 "es": "{PH_0F} espera el movimiento\\nde {PH_0E}…{PAUSE 10}",
 "en": "{PH_0F} is waiting for\\n{PH_0E}’s move…{PAUSE 10}",
@@ -2531,7 +1874,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A45B",
+"dir": "0x161A440",
 "huella": "#7d19a0b2",
 "es": "¡{PH_0F} ha sufrido daño por el mar\\nde fuego!",
 "en": "{PH_0F} was hurt\\nby the sea of fire!",
@@ -2540,16 +1883,16 @@
 {
 "nivel": "AVISO",
 "regla": "frase_variantes",
-"dir": "0x1616FDF",
+"dir": "0x1616FC4",
 "huella": "#f19b1256",
 "es": "¡{PH_20} envió\\na {RIVAL}!",
 "en": "{PH_20} sent out\\n{RIVAL}!",
-"detalle": "«{PH_20} sent out\\n{RIVAL}!» tiene 3 traducciones: «¡{PH_20} envió\\na {RIVAL}!» ×3 (0x1616FDF, 0x1617034, 0x1617024); «¡{RIVAL} es la CAPTURA enviada \\npor {PH_1C} {PH_1D}!» ×2 (0x1616F81, 0x161B99A); «¡{PH_1C} {PH_1D} ha sacado\\na {PH_00}!» ×1 (0x1616FC8)"
+"detalle": "«{PH_20} sent out\\n{RIVAL}!» tiene 3 traducciones: «¡{PH_20} envió\\na {RIVAL}!» ×3 (0x1616FC4, 0x1617019, 0x1617009); «¡{RIVAL} es la CAPTURA enviada \\npor {PH_1C} {PH_1D}!» ×2 (0x1616F66, 0x161B97F); «¡{PH_1C} {PH_1D} ha sacado\\na {PH_00}!» ×1 (0x1616FAD)"
 },
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160ABEB",
+"dir": "0x160ABD0",
 "huella": "#43d97524",
 "es": "Al llevarlo, forta-\\nlece algo los\\nataques tipo AGUA.",
 "en": "A hold item that\\nslightly boosts\\nWater-type moves.",
@@ -2558,7 +1901,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160AC86",
+"dir": "0x160AC6B",
 "huella": "#fcd1c139",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo ROCA.",
 "en": "A hold item that\\nraises the power of\\nRock-type moves.",
@@ -2567,7 +1910,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160ACE2",
+"dir": "0x160ACC7",
 "huella": "#43d97524",
 "es": "Al llevarlo, forta-\\nlece algo los\\nataques tipo AGUA.",
 "en": "A hold item that\\nslightly boosts\\nWater-type moves.",
@@ -2576,7 +1919,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160AD17",
+"dir": "0x160ACFC",
 "huella": "#d310ce1b",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo PLANTA.",
 "en": "A hold item that\\nraises the power of\\nGrass-type moves.",
@@ -2585,7 +1928,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B003",
+"dir": "0x160AFE8",
 "huella": "#29da99dc",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo NORMAL.",
 "en": "A hold item that\\nraises the power of\\nNormal-type moves.",
@@ -2594,7 +1937,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B038",
+"dir": "0x160B01D",
 "huella": "#c6949c38",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo FUEGO.",
 "en": "A hold item that\\nraises the power of\\nFire-type moves.",
@@ -2603,7 +1946,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B06C",
+"dir": "0x160B051",
 "huella": "#3c2a4bb3",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo AGUA.",
 "en": "A hold item that\\nraises the power of\\nWater-type moves.",
@@ -2612,7 +1955,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B0D6",
+"dir": "0x160B0BB",
 "huella": "#d310ce1b",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo PLANTA.",
 "en": "A hold item that\\nraises the power of\\nGrass-type moves.",
@@ -2621,7 +1964,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B10B",
+"dir": "0x160B0F0",
 "huella": "#9fad4bb5",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo HIELO.",
 "en": "A hold item that\\nraises the power of\\nIce-type moves.",
@@ -2630,7 +1973,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B173",
+"dir": "0x160B158",
 "huella": "#3d347908",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo VENENO.",
 "en": "A hold item that\\nraises the power of\\nPoison-type moves.",
@@ -2639,7 +1982,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B1A8",
+"dir": "0x160B18D",
 "huella": "#9e96564b",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo TIERRA.",
 "en": "A hold item that\\nraises the power of\\nGround-type moves.",
@@ -2648,7 +1991,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B1DD",
+"dir": "0x160B1C2",
 "huella": "#e9ca5ce5",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo VOLADOR.",
 "en": "A hold item that\\nraises the power of\\nFlying-type moves.",
@@ -2657,7 +2000,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B24A",
+"dir": "0x160B22F",
 "huella": "#084da909",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo BICHO.",
 "en": "A hold item that\\nraises the power of\\nBug-type moves.",
@@ -2666,7 +2009,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B27E",
+"dir": "0x160B263",
 "huella": "#fcd1c139",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo ROCA.",
 "en": "A hold item that\\nraises the power of\\nRock-type moves.",
@@ -2675,7 +2018,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B2B1",
+"dir": "0x160B296",
 "huella": "#2839a196",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo FANTASMA.",
 "en": "A hold item that\\nraises the power of\\nGhost-type moves.",
@@ -2684,7 +2027,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B720",
+"dir": "0x160B705",
 "huella": "#5801c766",
 "es": "Al llevarlo, lanza\\nun destello que ba-\\nja la PRECISIÓN.",
 "en": "A hold item that\\ncasts a glare to\\nreduce accuracy.",
@@ -2693,7 +2036,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B758",
+"dir": "0x160B73D",
 "huella": "#367fc27c",
 "es": "Al llevarla, restau-\\nra características\\ndebilitadas.",
 "en": "A hold item that\\nrestores any\\nlowered stat.",
@@ -2702,7 +2045,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160D129",
+"dir": "0x160D10E",
 "huella": "#72291967",
 "es": "Tormenta de gra-\\nnizo dañina salvo\\npara el tipo HIELO.",
 "en": "Creates a hailstorm\\nthat damages all\\ntypes except Ice.",
@@ -2711,7 +2054,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160D492",
+"dir": "0x160D477",
 "huella": "#7040048e",
 "es": "Duro ataque eléc-\\ntrico que puede\\nparalizar al rival.",
 "en": "A powerful electric\\nattack that may\\ncause paralysis.",
@@ -2720,7 +2063,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160D79E",
+"dir": "0x160D783",
 "huella": "#3dd32096",
 "es": "Ataque tremen-\\ndamente rápido\\ne ineludible.",
 "en": "An extremely fast\\nattack that can’t\\nbe avoided.",
@@ -2729,7 +2072,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x1629D42",
+"dir": "0x1629D33",
 "huella": "#15fcbc2b",
 "es": "Afecta a rivales paraliza-\\ndos, pero también los cura.",
 "en": "Powerful against paralyzed\\nfoes, but also heals them.",
@@ -2738,7 +2081,7 @@
 {
 "nivel": "AVISO",
 "regla": "plural_cfru",
-"dir": "0x161C95E",
+"dir": "0x161C94F",
 "huella": "#00f3a581",
 "es": "Has tirado {STR_VAR_2}\\n{STR_VAR_1}(s).",
 "en": "Threw away {STR_VAR_2}\\n{STR_VAR_1}(s).",
@@ -2747,7 +2090,7 @@
 {
 "nivel": "AVISO",
 "regla": "plural_cfru",
-"dir": "0x161C973",
+"dir": "0x161C964",
 "huella": "#2f59a613",
 "es": "¿Seguro que quieres\\ntirar {STR_VAR_2}\\n{STR_VAR_1}(s)?",
 "en": "Is it okay to\\nthrow away {STR_VAR_2}\\n{STR_VAR_1}(s)?",
@@ -2756,7 +2099,7 @@
 {
 "nivel": "AVISO",
 "regla": "plural_cfru",
-"dir": "0x161C87E",
+"dir": "0x161C86F",
 "huella": "#97f3bc14",
 "es": "¿Cuántas unidades de\\n{STR_VAR_1}(s) quieres dejar?",
 "en": "Deposit how many\\n{STR_VAR_1}(s)?",
@@ -2765,7 +2108,7 @@
 {
 "nivel": "AVISO",
 "regla": "plural_cfru",
-"dir": "0x161C8A8",
+"dir": "0x161C899",
 "huella": "#caae56d6",
 "es": "Has depositado {STR_VAR_2}\\n{STR_VAR_1}(s).",
 "en": "Deposited {STR_VAR_2}\\n{STR_VAR_1}(s).",
@@ -2901,37 +2244,37 @@
 "nivel": "AVISO",
 "regla": "reapuntado_falso",
 "dir": "0x34FF74",
-"huella": "#59c2c5ff",
-"es": "(palabra 7E 03 35 08 → 69 AE 5D 09 cambiada como si fuera puntero al texto movido)",
+"huella": "#192e4add",
+"es": "(palabra 7E 03 35 08 → 5E AE 5D 09 cambiada como si fuera puntero al texto movido)",
 "en": "CAPTAIN TOAD",
-"detalle": "palabra 7E 03 35 08 → 69 AE 5D 09 cambiada como si fuera puntero al texto movido «CAPTAIN TOAD»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
+"detalle": "palabra 7E 03 35 08 → 5E AE 5D 09 cambiada como si fuera puntero al texto movido «CAPTAIN TOAD»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
 },
 {
 "nivel": "AVISO",
 "regla": "reapuntado_falso",
 "dir": "0x373ABC",
-"huella": "#c6968df4",
-"es": "(palabra 47 43 37 08 → F5 0C 5F 09 cambiada como si fuera puntero al texto movido)",
+"huella": "#6e00f9ff",
+"es": "(palabra 47 43 37 08 → DA 0C 5F 09 cambiada como si fuera puntero al texto movido)",
 "en": "E. GADD",
-"detalle": "palabra 47 43 37 08 → F5 0C 5F 09 cambiada como si fuera puntero al texto movido «E. GADD»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
+"detalle": "palabra 47 43 37 08 → DA 0C 5F 09 cambiada como si fuera puntero al texto movido «E. GADD»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
 },
 {
 "nivel": "AVISO",
 "regla": "reapuntado_falso",
 "dir": "0x3821D8",
-"huella": "#c9366739",
-"es": "(palabra A1 24 38 08 → 35 A0 5F 09 cambiada como si fuera puntero al texto movido)",
+"huella": "#55af3bb6",
+"es": "(palabra A1 24 38 08 → 1A A0 5F 09 cambiada como si fuera puntero al texto movido)",
 "en": "Right -> Left",
-"detalle": "palabra A1 24 38 08 → 35 A0 5F 09 cambiada como si fuera puntero al texto movido «Right -> Left»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
+"detalle": "palabra A1 24 38 08 → 1A A0 5F 09 cambiada como si fuera puntero al texto movido «Right -> Left»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
 },
 {
 "nivel": "AVISO",
 "regla": "reapuntado_falso",
 "dir": "0x3825DC",
-"huella": "#873210b3",
-"es": "(palabra B5 28 38 08 → F4 A0 5F 09 cambiada como si fuera puntero al texto movido)",
+"huella": "#61f56800",
+"es": "(palabra B5 28 38 08 → D9 A0 5F 09 cambiada como si fuera puntero al texto movido)",
 "en": "Second Object...",
-"detalle": "palabra B5 28 38 08 → F4 A0 5F 09 cambiada como si fuera puntero al texto movido «Second Object...»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
+"detalle": "palabra B5 28 38 08 → D9 A0 5F 09 cambiada como si fuera puntero al texto movido «Second Object...»: en datos sin punteros fiables alrededor (sonido, gráficos, guion: revisar); devolverle los bytes ingleses"
 },
 {
 "nivel": "AVISO",
@@ -3008,7 +2351,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE22E",
+"dir": "0x15FE213",
 "huella": "#4149481f",
 "es": "Volador",
 "en": "Flying",
@@ -3017,7 +2360,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE24F",
+"dir": "0x15FE234",
 "huella": "#80e9a56c",
 "es": "Fantasma",
 "en": "Ghost",
@@ -3026,7 +2369,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE28B",
+"dir": "0x15FE270",
 "huella": "#a572b0af",
 "es": "Siniestro",
 "en": "Dark",
@@ -3035,7 +2378,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE1F4",
+"dir": "0x15FE1D9",
 "huella": "#9c8fd814",
 "es": "Fotodestrucción Apocalíptica",
 "en": "Light That Burns The Sky",
@@ -3044,7 +2387,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x1602D98",
+"dir": "0x1602D7D",
 "huella": "#ef086387",
 "es": "Tortuga que cabalga sobre una nube. Lanza\\nhuevos de Pinchón para atacar; al eclosionar se\\nconvierten en Pinchones. En gran número,\\nabruman rápido a sus enemigos.",
 "en": "A turtle riding a cloud. It throws\\nSpiny Eggs to attack, which eventually\\nhatch and turn into Spinies; in large\\nnumbers, they quickly overwhelm foes.",
@@ -3053,7 +2396,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x161F4BE",
+"dir": "0x161F4AF",
 "huella": "#bedc9e15",
 "es": "Guarda CAPTURAS del equipo en las CAJAS.",
 "en": "Store CAPTURES in your party in BOXES.",
@@ -3062,7 +2405,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x161EE74",
+"dir": "0x161EE65",
 "huella": "#134689a2",
 "es": "FOSO: EXPLORADORES",
 "en": "PIT: EXPLORERS",
@@ -3071,7 +2414,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x16106A2",
+"dir": "0x1610687",
 "huella": "#adb741a7",
 "es": "ACADEMIA DIAMANTE",
 "en": "DIAMOND ACADEMY",
