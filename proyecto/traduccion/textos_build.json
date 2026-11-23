@@ -38070,7 +38070,7 @@
   "id": "0x2E1A1B",
   "clase": "dialogo",
   "en": "You’d like the {STR_VAR_2}, correct?",
-  "es": "¿Quieres {STR_VAR_2}, verdad?",
+  "es": "Así que quieres a {STR_VAR_2}, ¿verdad?",
   "fuente": "nuevo"
  },
  {
@@ -78011,7 +78011,7 @@
   "id": "0x37FF1C",
   "clase": "dialogo",
   "en": "Thank you so much for letting me take\\nyour picture through this photo\\ljourney.\\pYou know, I think I really ’CAPTURED’\\nyour essence! Get it!\\pUh, CRANKY KONG may have rubbed off on\\nme after I recorded his comedy show.\\pWell, your picture is uploading to\\nfottocap.bsky.social as we speak!\\pAnd you best know that I’m going to\\nkeep taking pictures of you and\\leveryone else playing in the C.A.P.\\lCHALLENGE!\\pThere’s so many wonderful people online\\nthat have made me want to keep taking\\lmore!",
-  "es": "¡Muchísimas gracias por dejarme sacarte\\nfotos en este viaje fotográfico!\\p¿Sabes? ¡Creo que he CAPTURADO de\\nverdad tu esencia! ¿Lo pillas?\\pEh, CRANKY KONG me habrá pegado\\nalgo de su humor después de grabar\\lsu espectáculo de comedia.\\pBueno, tu foto se está subiendo\\na fottocap.bsky.social\\lmientras hablamos.\\p¡Y más te vale saberlo, voy a seguir\\nfotografiándote a ti y a todos\\llos demás que jugáis al DESAFÍO C.A.P.!\\p¡Hay tanta gente maravillosa en internet\\nque me ha dado ganas de seguir haciendo\\lmás fotos!",
+  "es": "¡Muchísimas gracias por dejarme sacarte\\nfotos en este viaje fotográfico!\\p¿Sabes? ¡Creo que he CAPTURADO de\\nverdad tu esencia! ¿Lo pillas?\\pEh, CRANKY KONG me habrá pegado\\nalgo de su humor después de grabar\\lsu espectáculo de comedia.\\pBueno, ¡ahora mismo se está subiendo\\ntu foto a fottocap.bsky.social!\\p¡Y más te vale saberlo, voy a seguir\\nfotografiándote a ti y a todos\\llos demás que jugáis al DESAFÍO C.A.P.!\\p¡Hay tanta gente maravillosa en internet\\nque me ha dado ganas de seguir haciendo\\lmás fotos!",
   "fuente": "nuevo"
  },
  {

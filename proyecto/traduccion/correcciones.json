@@ -4896,5 +4896,17 @@
   "de": "no? Toma, coge esto.",
   "a": "¿no? Toma, coge esto.",
   "motivo": "revisión de calidad 23-nov (v0.43): calcos (regla calcos)"
+ },
+ {
+  "id": "0x37FF1C",
+  "de": "Bueno, tu foto se está subiendo\\na fottocap.bsky.social\\lmientras hablamos.",
+  "a": "Bueno, ¡ahora mismo se está subiendo\\ntu foto a fottocap.bsky.social!",
+  "motivo": "v0.44: barrido cola_pagina / pokemon_sin_articulo (SeCaVa 23-nov)"
+ },
+ {
+  "id": "0x2E1A1B",
+  "de": "¿Quieres {STR_VAR_2}, verdad?",
+  "a": "Así que quieres a {STR_VAR_2}, ¿verdad?",
+  "motivo": "v0.44: barrido cola_pagina / pokemon_sin_articulo (SeCaVa 23-nov)"
  }
 ]
