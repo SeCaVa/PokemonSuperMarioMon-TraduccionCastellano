@@ -4908,5 +4908,1007 @@
   "de": "¿Quieres {STR_VAR_2}, verdad?",
   "a": "Así que quieres a {STR_VAR_2}, ¿verdad?",
   "motivo": "v0.44: barrido cola_pagina / pokemon_sin_articulo (SeCaVa 23-nov)"
+ },
+ {
+  "id": "0x37FF1C",
+  "de": "CAPTURADO de\\nverdad tu esencia",
+  "a": "CAPTURADO\\nde verdad tu esencia",
+  "motivo": "v0.44: salto débil «de / verdad» (estilo_nuevo)"
+ },
+ {
+  "id": "0x8CEC2A",
+  "de": "Rocía un ácido que derrite la\\npiel. Puede bajar la Defensa.",
+  "a": "Rocía un ácido corrosivo.\\nPuede bajar la Defensa.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8CEE06",
+  "de": "Lanza burbujas con fuerza\\nque puede bajar la Velocidad.",
+  "a": "Lanza burbujas con fuerza.\\nPuede bajar la Velocidad.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8CF45A",
+  "de": "Potente ataque psíquico que\\npuede bajar la Defensa Esp.",
+  "a": "Potente ataque psíquico.\\nPuede bajar la Def. Esp.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8CF693",
+  "de": "Tensa los músculos del cuerpo\\npara subir la Defensa.",
+  "a": "Tensa los músculos\\npara subir la Defensa.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8CF749",
+  "de": "Se mete en su duro caparazón\\npara subir la Defensa.",
+  "a": "Se mete en su caparazón\\npara subir la Defensa.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8CF7E3",
+  "de": "Crea un muro de luz que reduce\\nel daño del Ataque Esp.",
+  "a": "Muro de luz que reduce el\\ndaño de ataques especiales.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8CF8E4",
+  "de": "Mueve un dedo para usar un\\nmovimiento de CAPTURA al azar.",
+  "a": "Mueve un dedo y usa un\\nmovimiento al azar.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D00BC",
+  "de": "Reduce el número de polígonos\\ny sube el Ataque.",
+  "a": "Reduce sus polígonos\\ny sube el Ataque.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D047E",
+  "de": "Las esporas se pegan al rival\\ny reducen mucho la Velocidad.",
+  "a": "Unas esporas se le pegan y\\nbajan mucho su Velocidad.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D07CD",
+  "de": "Toda CAPTURA que oiga esta\\ncanción se debilita en 3 turnos.",
+  "a": "Toda CAPTURA que la oiga se\\ndebilita en 3 turnos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D0EBF",
+  "de": "Ataca con una cola dura como\\nroca. Puede bajar la Defensa.",
+  "a": "Golpe con una cola dura.\\nPuede bajar la Defensa.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D0EF1",
+  "de": "Ataque con garras que puede\\nsubir el Ataque del usuario.",
+  "a": "Ataque con garras. Puede\\nsubir el Ataque del usuario.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D10A2",
+  "de": "Potencia los movimientos de\\ntipo Fuego durante 5 turnos.",
+  "a": "Durante 5 turnos, potencia\\nlos ataques de tipo Fuego.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D10D4",
+  "de": "Muerde con colmillos afilados.\\nPuede bajar la Defensa.",
+  "a": "Tritura con colmillos.\\nPuede bajar la Defensa.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D11B6",
+  "de": "Lanza una masa negra que puede\\nbajar la Defensa Esp. del rival.",
+  "a": "Lanza una masa negra. Puede\\nbajar la Def. Esp. del rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D1249",
+  "de": "Atrapa y daña al rival en un\\nremolino durante 4 o 5 turnos.",
+  "a": "Atrapa y daña al rival en un\\nremolino de 4 o 5 turnos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D1282",
+  "de": "Llama a las CAPTURAS del equipo\\npara unirse al ataque.",
+  "a": "Llama a las CAPTURAS del\\nequipo a unirse al ataque.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D14B7",
+  "de": "Sube el Ataque si sufre\\nquemadura, parálisis o veneno.",
+  "a": "Con quemadura, parálisis o\\nveneno, sube su Ataque.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D1B55",
+  "de": "Envuelve al rival en plumón\\npara reducir mucho el Ataque.",
+  "a": "Lo envuelve en plumón para\\nbajar mucho su Ataque.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D1D10",
+  "de": "Desgarra al rival con garras\\nafiladas. Puede bajar la Def.",
+  "a": "Ataca con garras afiladas.\\nPuede bajar la Defensa.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D1DB2",
+  "de": "Lanza un puñetazo meteórico.\\nPuede subir el Ataque.",
+  "a": "Puñetazo como un meteoro.\\nPuede subir el Ataque.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D1E74",
+  "de": "Finge llorar para bajar mucho\\nla Defensa Esp. del rival.",
+  "a": "Finge llorar para bajar\\nmucho la Def. Esp. del rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D1EDA",
+  "de": "Ataque a toda potencia, pero\\nbaja mucho el Ataque Esp.",
+  "a": "Ataca con toda su fuerza,\\npero baja mucho el Atq. Esp.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D2643",
+  "de": "Ataque a toda potencia, pero\\nbaja mucho el Ataque Esp.",
+  "a": "Ataca con toda su fuerza,\\npero baja mucho el Atq. Esp.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D1FA5",
+  "de": "Emite un chirrido horrible\\nque baja mucho la Defensa Esp.",
+  "a": "Chirrido horrible que baja\\nmucho la Defensa Especial.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D2161",
+  "de": "Atrapa y daña al rival en arenas\\nmovedizas durante 4 o 5 turnos.",
+  "a": "Atrapa en arenas movedizas.\\nDaña durante 4 o 5 turnos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D236A",
+  "de": "Engorda el cuerpo para subir\\nel Ataque y la Defensa.",
+  "a": "Fortalece el cuerpo y sube\\nel Ataque y la Defensa.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D24F4",
+  "de": "Sube el Ataque Esp. y la\\nDefensa Esp. al concentrarse.",
+  "a": "Se concentra y sube el\\nAtq. Esp. y la Def. Esp.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D2768",
+  "de": "Giro a gran velocidad que hace\\nmás daño a rivales rápidos.",
+  "a": "Giro veloz que hace más\\ndaño a rivales más rápidos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D2821",
+  "de": "Golpea a rivales que usan\\nmovimientos como Protección.",
+  "a": "Golpea a quien se proteja\\ncon Protección o similares.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D2882",
+  "de": "Levanta una brisa turbulenta\\nque sube la Velocidad.",
+  "a": "Levanta una brisa que\\nsube la Velocidad.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D292A",
+  "de": "Ataque potente, pero baja las\\nestadísticas defensivas.",
+  "a": "Ataque potente, pero baja\\nla Defensa y la Def. Esp.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D2B7A",
+  "de": "El usuario imita el último\\nmovimiento usado por un rival.",
+  "a": "Imita el último movimiento\\nque ha usado un rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D2BA7",
+  "de": "Intercambia los cambios de\\nAtaque y Atq. Esp. con el rival.",
+  "a": "Intercambia con el rival los\\ncambios de Atq. y Atq. Esp.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D2BD9",
+  "de": "Intercambia los cambios de\\nDefensa y Def. Esp. con el rival.",
+  "a": "Intercambia con el rival los\\ncambios de Def. y Def. Esp.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D2C38",
+  "de": "Solo se puede usar si se han\\nusado todos los demás ataques.",
+  "a": "Solo funciona si ha usado\\ntodos sus otros ataques.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D2CCA",
+  "de": "Coloca púas que envenenan al\\nrival que entra en combate.",
+  "a": "Esparce púas que envenenan\\nal rival que entra.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D2E8B",
+  "de": "Ataca antes que nadie.\\nAlta probabilidad de crítico.",
+  "a": "Ataca antes que nadie.\\nCrítico muy probable.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D3202",
+  "de": "Ataca con garra de sombra.\\nAlta probabilidad de crítico.",
+  "a": "Ataca con garra de sombra.\\nCrítico muy probable.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D3322",
+  "de": "Desgarra con hojas psíquicas.\\nAlta probabilidad de crítico.",
+  "a": "Corta con hojas psíquicas.\\nCrítico muy probable.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D33BE",
+  "de": "Libera un destello de luz\\nque puede bajar Defensa Esp.",
+  "a": "Destello de luz que puede\\nbajar la Defensa Esp.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D54F7",
+  "de": "Llamas escarlata que arrasan\\ntodo alrededor del usuario.",
+  "a": "Llamas que lo arrasan todo\\nalrededor del usuario.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D34DD",
+  "de": "Azota violentamente al rival\\ncon lianas o tentáculos.",
+  "a": "Azota al rival con\\nlianas o tentáculos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D35DA",
+  "de": "Apuñala al rival con piedras.\\nAlta probabilidad de crítico.",
+  "a": "Apuñala con piedras.\\nCrítico muy probable.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D37A3",
+  "de": "Sus secuaces golpean al rival.\\nAlta probabilidad de crítico.",
+  "a": "Sus secuaces golpean.\\nCrítico muy probable.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D38DA",
+  "de": "Desgarra al rival y al\\nespacio. Crítico muy probable.",
+  "a": "Desgarra rival y espacio.\\nCrítico muy probable.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D390D",
+  "de": "Atrapa al rival en un\\nvórtice de fuego 4-5 turnos.",
+  "a": "Lo atrapa en un remolino\\nde fuego 4 o 5 turnos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D39A9",
+  "de": "Ataque repulsivo que puede\\nsubir todas sus estadísticas.",
+  "a": "Golpe repulsivo. Puede subir\\ntodas sus estadísticas.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D3A68",
+  "de": "Promedia cambios de Defensa\\ny Defensa Esp. con el rival.",
+  "a": "Promedia con el rival los\\ncambios de Def. y Def. Esp.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D3AD3",
+  "de": "Intercambia Defensa y\\nDefensa Esp. durante 5 turnos.",
+  "a": "Cambia entre sí Defensa y\\nDef. Esp. durante 5 turnos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D3B06",
+  "de": "Ataca con una onda psíquica\\nque causa daño físico.",
+  "a": "Onda psíquica que causa\\ndaño físico.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D3BF7",
+  "de": "Hace flotar al rival. Es fácil\\nde golpear durante 3 turnos.",
+  "a": "Hace flotar al rival: es más\\nfácil de golpear 3 turnos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D3E3B",
+  "de": "Se enrosca para subir Ataque,\\nDefensa y Precisión.",
+  "a": "Se enrosca y sube Ataque,\\nDefensa y Precisión.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D3F8B",
+  "de": "Canción que causa daño.\\nOtros también pueden unirse.",
+  "a": "Canción que daña. Otros\\npueden unirse al canto.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D4010",
+  "de": "Ataca con neblina blanca que\\nelimina todos los cambios.",
+  "a": "Neblina blanca que elimina\\ntodos los cambios.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D407E",
+  "de": "Esquiva ataques prioritarios\\ndurante un turno.",
+  "a": "Esquiva los ataques con\\nprioridad durante un turno.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D4165",
+  "de": "Daño doble si el rival\\ntiene un problema de estado.",
+  "a": "Daño doble si el rival\\ntiene un estado alterado.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D4404",
+  "de": "Ataca con columna de hierba.\\nPuede crear un pantano.",
+  "a": "Columna de hierba que puede\\ncrear un pantano.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D4524",
+  "de": "Gira el cuerpo como un taladro.\\nAlta probabilidad de crítico.",
+  "a": "Gira como un taladro.\\nCrítico muy probable.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D465E",
+  "de": "Envuelve su cuerpo en algodón.\\nSube muchísimo la Defensa.",
+  "a": "Se envuelve en algodón.\\nSube muchísimo la Defensa.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D4735",
+  "de": "Lanza dos engranajes de\\nacero que golpean dos veces.",
+  "a": "Lanza dos engranajes que\\ngolpean dos veces.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D4824",
+  "de": "Golpea con mucha electricidad.\\nPuede paralizar.",
+  "a": "Gran descarga eléctrica.\\nPuede paralizar.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D4E28",
+  "de": "Electrifica al rival. Su\\nsiguiente ataque es eléctrico.",
+  "a": "Hace que el próximo ataque\\ndel rival sea Eléctrico.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D4F57",
+  "de": "Esquiva el daño y baja mucho\\nel Ataque si lo golpean.",
+  "a": "Esquiva el daño. Si le dan,\\nbaja mucho el Ataque rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5054",
+  "de": "Ataque de agujero de gusano\\nque no puede esquivarse.",
+  "a": "Ataca desde un agujero de\\ngusano. Es inevitable.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D516F",
+  "de": "Baja Ataque, Ataque Esp. y\\nVelocidad si está envenenado.",
+  "a": "Baja Atq., Atq. Esp. y Vel.\\nde un rival envenenado.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D51D4",
+  "de": "Sube Ataque Esp., Defensa Esp.\\ny Velocidad en el 2.º turno.",
+  "a": "Sube Atq. Esp., Def. Esp. y\\nVelocidad en el 2.º turno.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5207",
+  "de": "Sube las defensas de quienes\\ntengan Más o Menos.",
+  "a": "Sube las defensas de quien\\ntenga Más o Menos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5613",
+  "de": "Golpea agitando los brazos.\\nIgnora cambios de estadística.",
+  "a": "Golpea con los brazos.\\nIgnora cambios del rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5646",
+  "de": "Canta con burbujas. Cura las\\nquemaduras al contacto.",
+  "a": "Canta con burbujas. Cura\\nquemaduras al contacto.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5855",
+  "de": "Corta la garganta y anula\\nmovimientos sonoros un tiempo.",
+  "a": "Golpe a la garganta: impide\\nusar sonidos un tiempo.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5979",
+  "de": "Pega más fuerte cuantas más\\nmejoras tenga el usuario.",
+  "a": "Más fuerte cuantas más\\nmejoras tenga el usuario.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5A56",
+  "de": "Baila con poder místico.\\nToma el primer tipo del usuario.",
+  "a": "Danza mística. Su tipo es\\nel primer tipo del usuario.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5BDF",
+  "de": "Debilita todos los ataques,\\npero solo se usa con granizo.",
+  "a": "Debilita todos los ataques.\\nSolo se usa con granizo.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5D5C",
+  "de": "Láser potente que obliga\\na recargar el turno siguiente.",
+  "a": "Láser potente. Tiene que\\nrecargar el turno siguiente.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5ECD",
+  "de": "Explota la cabeza del usuario\\npara dañar lo que le rodea.",
+  "a": "Le explota la cabeza y\\ndaña a todo lo que le rodea.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5F06",
+  "de": "Golpea con puños eléctricos.\\nNormales pasan a eléctricos.",
+  "a": "Golpe con puños eléctricos.\\nLo Normal pasa a Eléctrico.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5F40",
+  "de": "El Ataque más alto del usuario\\ndetermina su categoría.",
+  "a": "Su categoría depende del\\nAtaque más alto del usuario.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5F74",
+  "de": "Ráfaga eléctrica que siempre\\nactúa primero y da crítico.",
+  "a": "Descarga que siempre actúa\\nprimero y da golpe crítico.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D5FAD",
+  "de": "Enorme ola electrificada que\\npuede paralizar al rival.",
+  "a": "Ola electrificada enorme.\\nPuede paralizar al rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D60EB",
+  "de": "Fuerza telequinética que\\ncrea muro: baja daño especial.",
+  "a": "Telequinesis. Crea un muro\\nque reduce el daño especial.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6126",
+  "de": "Actúa mal y ataca. Crea un\\nmuro que reduce daño físico.",
+  "a": "Actúa mal y ataca. Crea un\\nmuro contra daño físico.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6160",
+  "de": "Tallo gigante que esparce\\nsemillas que drenan PS/turno.",
+  "a": "Tallo gigante. Sus semillas\\nroban PS cada turno.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6195",
+  "de": "Cristal de niebla gélida.\\nQuita cambios de estadística.",
+  "a": "Cristal de niebla gélida.\\nElimina todos los cambios.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D623A",
+  "de": "Gira y golpea con sus brazos.\\nPuede causar retroceso.",
+  "a": "Golpea girando los brazos.\\nPuede causar retroceso.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D62AB",
+  "de": "El usuario ignora los efectos\\nque atraen movimientos.",
+  "a": "Ignora los efectos que\\natraen movimientos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D633C",
+  "de": "Sube todas sus estadísticas,\\npero impide escapar.",
+  "a": "Sube sus estadísticas,\\npero ya no puede huir.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D63D7",
+  "de": "El usuario ataca dos veces.\\nCada objetivo recibe 1 golpe.",
+  "a": "Ataca dos veces. Golpea\\nuna vez a cada objetivo.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D640E",
+  "de": "Todas las CAPTURAS hacen la\\nHora del Té y comen sus bayas.",
+  "a": "Todas las CAPTURAS toman\\nel té y comen sus bayas.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D643F",
+  "de": "Atrapa al rival. Baja Defensa\\ny Defensa Esp. cada turno.",
+  "a": "Lo atrapa y baja Defensa y\\nDef. Esp. cada turno.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6476",
+  "de": "Potencia doble si el usuario\\nactúa antes que el objetivo.",
+  "a": "Potencia doble si actúa\\nantes que el objetivo.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D64A8",
+  "de": "Potencia doble si el usuario\\nactúa antes que el objetivo.",
+  "a": "Potencia doble si actúa\\nantes que el objetivo.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D650E",
+  "de": "Usa parte de sus PS para\\nsubir todas sus estadísticas.",
+  "a": "Gasta PS para subir\\ntodas sus estadísticas.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D65D7",
+  "de": "Atrapa al objetivo en un cepo\\npor cuatro o cinco turnos.",
+  "a": "Lo atrapa en un cepo\\ndurante 4 o 5 turnos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6728",
+  "de": "El usuario pincha al objetivo\\ncon una rama puntiaguda.",
+  "a": "Pincha al objetivo\\ncon una rama puntiaguda.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6936",
+  "de": "Lo más potente de Eternatus.\\nLuego el usuario descansa.",
+  "a": "Lo más fuerte de Eternatus.\\nLuego tiene que descansar.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6A0B",
+  "de": "Dispara escamas 2 a 5 veces.\\nSube Velocidad, baja Defensa.",
+  "a": "Lanza escamas 2 a 5 veces.\\nSube Vel. y baja Defensa.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6A42",
+  "de": "Ataque de 2 turnos que sube\\nAtaque Esp. antes de atacar.",
+  "a": "Ataque de 2 turnos. Sube el\\nAtq. Esp. antes de atacar.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6A79",
+  "de": "Causa el mayor daño, físico o\\nespecial. Puede envenenar.",
+  "a": "Usa el daño mayor: físico o\\nespecial. Puede envenenar.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6BBE",
+  "de": "Quema a los rivales que suben\\nestadísticas en el turno.",
+  "a": "Quema a quien haya subido\\nestadísticas en el turno.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6BF5",
+  "de": "Si bajan estadísticas en el\\nturno, la potencia se duplica.",
+  "a": "Si le bajan estadísticas en\\nel turno, dobla su potencia.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6C62",
+  "de": "Gas ácido que derrite objetos\\nde CAPTURAS cercanas.",
+  "a": "Gas ácido que derrite los\\nobjetos de quien lo rodea.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6C9E",
+  "de": "Entrena bien a los aliados\\npara subir Ataque y Defensa.",
+  "a": "Entrena a los aliados para\\nsubir Ataque y Defensa.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6CD6",
+  "de": "Ataca y regresa para cambiar\\npor una CAPTURA del equipo.",
+  "a": "Ataca y vuelve para dar el\\nrelevo a otra CAPTURA.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6D0E",
+  "de": "Ataque de 3 patadas que gana\\npotencia con cada golpe.",
+  "a": "Tres patadas que ganan\\npotencia con cada golpe.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6D45",
+  "de": "Golpea con las alas al\\nobjetivo dos veces seguidas.",
+  "a": "Golpea al objetivo con las\\nalas dos veces seguidas.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6DEA",
+  "de": "Dominando el estilo Siniestro,\\ngolpea con crítico.",
+  "a": "Domina el estilo Siniestro.\\nSiempre da golpe crítico.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6EF7",
+  "de": "Ataque alimentado por tu ira.\\nPuede causar retroceso.",
+  "a": "Ataque movido por la ira.\\nPuede causar retroceso.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D6F2C",
+  "de": "Golpea con una patada como\\nun rayo. Baja la Defensa rival.",
+  "a": "Patada como un rayo que\\nbaja la Defensa del rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D7015",
+  "de": "Crítico alto. Puede paralizar,\\nenvenenar o dormir.",
+  "a": "Crítico alto. Paraliza,\\nenvenena o duerme a veces.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D704F",
+  "de": "Golpea con energía psíquica.\\nPuede subir Defensa.",
+  "a": "Golpe de energía psíquica.\\nPuede subir la Defensa.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D70AF",
+  "de": "Crítico alto. Coloca Splinters\\nque dañan al rival.",
+  "a": "Crítico alto. Deja esquirlas\\nque dañan al rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D73CB",
+  "de": "Crítico alto. Coloca Splinters\\nque dañan al rival.",
+  "a": "Crítico alto. Deja esquirlas\\nque dañan al rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D70EA",
+  "de": "Envuelve al rival con vientos\\nferoces. Varía con su forma.",
+  "a": "Vientos feroces envuelven\\nal rival. Varía con su forma.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D7286",
+  "de": "Puede envenenar al golpear.\\nPotencia contra envenenados.",
+  "a": "Puede envenenar. Pega más\\nfuerte a los envenenados.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D743F",
+  "de": "Golpea con tempestad brutal.\\nPuede causar parálisis.",
+  "a": "Golpea con una tempestad.\\nPuede paralizar.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D7472",
+  "de": "Golpea con arena abrasadora.\\nPuede causar quemadura.",
+  "a": "Golpea con arena ardiente.\\nPuede causar quemadura.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D76A2",
+  "de": "Esfuerza las patas con furia.\\nBaja mucho su Velocidad.",
+  "a": "Fuerza las patas con furia.\\nBaja mucho su Velocidad.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D770D",
+  "de": "Pies helados golpean al rival\\ny destruyen el terreno.",
+  "a": "Golpea con pies helados y\\ndestruye el terreno.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D7741",
+  "de": "Ataques rivales del siguiente\\nturno no fallan, doble daño.",
+  "a": "En el turno siguiente recibe\\ndaño doble y sin fallos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D7778",
+  "de": "Revive una {PK}{MN} debilitada\\ny restaura la mitad de sus PS.",
+  "a": "Revive a una {PK}{MN} debilitada\\ncon la mitad de sus PS.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D781D",
+  "de": "Borra trampas y Drenadoras.\\nEnvenena a rivales cercanos.",
+  "a": "Borra trampas y Drenadoras.\\nEnvenena a los rivales.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D7A82",
+  "de": "Electricidad futurista. Es más\\nfuerte si es muy eficaz.",
+  "a": "Electricidad futurista. Más\\nfuerte si es muy eficaz.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D7C28",
+  "de": "Una parte puntiaguda que gira\\nevita la Protección rival.",
+  "a": "Pieza puntiaguda que gira y\\nevita la Protección rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D7EE6",
+  "de": "Lanza bolas de fuego hasta 3\\nveces. Puede quemar rivales.",
+  "a": "Lanza bolas de fuego hasta\\n3 veces. Puede quemar.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D7F8B",
+  "de": "Baja Velocidad del rival\\ncada turno durante 3 turnos.",
+  "a": "Baja la Vel. del rival cada\\nturno durante 3 turnos.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D7FB9",
+  "de": "Sube el índice de crítico de\\naliados, sobre todo dragones.",
+  "a": "Aumenta el crítico aliado,\\nsobre todo de los dragones.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D7FF6",
+  "de": "Confunde al rival si subió sus\\nestadísticas este turno.",
+  "a": "Confunde al rival si este\\nturno subió estadísticas.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D8028",
+  "de": "Ataque desesperado. Duplica\\nsi el último movimiento falló.",
+  "a": "Ataque desesperado. Más\\nfuerte si el anterior falló.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8D8061",
+  "de": "Golpe electrificado. Si falla,\\nel usuario sufre daño.",
+  "a": "Golpe electrificado. Si\\nfalla, el usuario sufre daño.",
+  "motivo": "v0.44: desc. de movimiento >146 px (ventana del tutor), reescrita"
+ },
+ {
+  "id": "0x8CEB0F",
+  "de": "Gruñe con ternura para bajar\\nel Ataque del rival.",
+  "a": "Gruñe con ternura para\\nbajar el Ataque del rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D0646",
+  "de": "Maximiza el Ataque a costa de\\nPS.",
+  "a": "Maximiza el Ataque\\na costa de PS.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D1B8A",
+  "de": "Confunde a todas las CAPTURAS\\npresentes.",
+  "a": "Confunde a todas las\\nCAPTURAS presentes.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D26A9",
+  "de": "Aumenta la gravedad e impide\\nla levitación.",
+  "a": "Aumenta la gravedad\\ne impide la levitación.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D2739",
+  "de": "Puñetazo oscilante que también\\nbaja la Velocidad.",
+  "a": "Puñetazo oscilante que\\ntambién baja la Velocidad.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D28DB",
+  "de": "Devuelve cualquier golpe con\\nmás potencia.",
+  "a": "Devuelve cualquier\\ngolpe con más potencia.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D2A97",
+  "de": "Cuantos más PS tenga el rival,\\nmás daño causa.",
+  "a": "Cuantos más PS tenga el\\nrival, más daño causa.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D2C6C",
+  "de": "Planta una semilla en el rival\\nque le da Insomnio.",
+  "a": "Planta una semilla en el\\nrival que le da Insomnio.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D2EEE",
+  "de": "Lanza una ráfaga de semillas\\nduras al rival.",
+  "a": "Lanza una ráfaga de\\nsemillas duras al rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D3644",
+  "de": "Coloca piedras flotantes que\\ndañan a quien entra.",
+  "a": "Coloca piedras flotantes\\nque dañan a quien entra.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D36AD",
+  "de": "Ataca con ondas sonoras que\\ncausan confusión.",
+  "a": "Ataca con ondas sonoras\\nque causan confusión.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D3C2D",
+  "de": "Objetos equipados sin efecto\\ndurante 5 turnos.",
+  "a": "Objetos equipados sin\\nefecto durante 5 turnos.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D3D7A",
+  "de": "Onda extraña que solo daña a\\nrivales del mismo tipo.",
+  "a": "Onda extraña que solo daña\\na rivales del mismo tipo.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D430C",
+  "de": "Se debilita para causar daño\\nigual a sus PS.",
+  "a": "Se debilita para causar\\ndaño igual a sus PS.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D47BC",
+  "de": "Corta con un cuerno largo que\\ncausa daño físico.",
+  "a": "Corta con un cuerno largo\\nque causa daño físico.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D48BE",
+  "de": "Potente de 2 turnos que puede\\nparalizar al rival.",
+  "a": "Potente de 2 turnos que\\npuede paralizar al rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D48F0",
+  "de": "Potente de 2 turnos que puede\\nquemar al rival.",
+  "a": "Potente de 2 turnos que\\npuede quemar al rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D49EF",
+  "de": "Invoca un rayo.\\nVa bien con una bola de fuego.",
+  "a": "Invoca un rayo. Va bien\\ncon una bola de fuego.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D4A54",
+  "de": "Esquiva movimientos dañinos\\ndurante un turno.",
+  "a": "Esquiva movimientos\\ndañinos durante un turno.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D4C3F",
+  "de": "Tormenta violenta de pétalos\\npara atacar.",
+  "a": "Tormenta violenta de\\npétalos para atacar.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D4C6D",
+  "de": "Muy eficaz contra tipo Agua.\\nPuede congelar.",
+  "a": "Muy eficaz contra tipo\\nAgua. Puede congelar.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D4D38",
+  "de": "Ataque que absorbe más de la\\nmitad del daño causado.",
+  "a": "Ataque que absorbe más de\\nla mitad del daño causado.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D4D6F",
+  "de": "Esquiva movimientos de estado\\ndurante un turno.",
+  "a": "Esquiva movimientos de\\nestado durante un turno.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D4D91",
+  "de": "Sube la Defensa de CAPTURAS\\ntipo Planta.",
+  "a": "Sube la Defensa de\\nCAPTURAS tipo Planta.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D5298",
+  "de": "Daña a rivales con un destello\\nbrillante.",
+  "a": "Daña a rivales con un\\ndestello brillante.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D53D4",
+  "de": "Golpea a tipo Volador y luego\\nlos tira al suelo.",
+  "a": "Golpea a tipo Volador y\\nluego los tira al suelo.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D5409",
+  "de": "Los alcanzados por la onda ya\\nno pueden huir.",
+  "a": "Los alcanzados por la\\nonda ya no pueden huir.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D59DC",
+  "de": "Intercambia la Velocidad con\\nel objetivo.",
+  "a": "Intercambia la Velocidad\\ncon el objetivo.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D6832",
+  "de": "Emite vapor extraño que puede\\nconfundir al rival.",
+  "a": "Emite vapor extraño que\\npuede confundir al rival.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D69DA",
+  "de": "Destruye el terreno. Falla si\\nel suelo no es terreno.",
+  "a": "Destruye el terreno. Falla\\nsi el suelo no es terreno.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D6B53",
+  "de": "El tipo y la potencia cambian\\nsegún el terreno.",
+  "a": "El tipo y la potencia\\ncambian según el terreno.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D6F65",
+  "de": "Lanza carámbano cubierto de\\nventisca a los rivales.",
+  "a": "Lanza carámbano cubierto\\nde ventisca a los rivales.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D74A3",
+  "de": "Cura PS y estados del usuario\\ny de su aliado.",
+  "a": "Cura PS y estados del\\nusuario y de su aliado.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D7544",
+  "de": "Se protege y baja la Velocidad\\nal contacto.",
+  "a": "Se protege y baja la\\nVelocidad al contacto.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x8D7606",
+  "de": "Sube estadísticas del usuario\\nsegún Tatsugiri.",
+  "a": "Sube estadísticas del\\nusuario según Tatsugiri.",
+  "motivo": "v0.44: desc. de movimiento >146 px, salto recolocado"
+ },
+ {
+  "id": "0x886CE4",
+  "de": "PRECISIÓN",
+  "a": "PRECIS.",
+  "motivo": "v0.44: en la ficha (página de movimientos) PRECISIÓN se pega al 100 (1 px); como ACCURACY, deja hueco"
  }
 ]
