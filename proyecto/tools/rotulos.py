@@ -139,7 +139,7 @@ def reescribir(hack, ven, ves, mapas, etiquetas, ancho_t=32, fondo_v=7, texto_v=
     return informe
 
 
-def centrar(hack, mapas, ini, n, ciclo, centro, ancho_t=32, mascara=None):
+def centrar(hack, mapas, ini, n, ciclo, centro, ancho_t=32, mascara=None, izquierda=None):
     """Mueve un rótulo de n piezas (desde «ini») a otra x de su fila sin romper el fondo de la barra (SeCaVa 25-nov:
     «EXP.» centrado en la ficha). ciclo: piezas de relleno que se repiten en la fila (la barra ondulada); la letra es
     lo que difiere entre las piezas del rótulo y el relleno de su misma columna. Se pinta en copias del relleno
@@ -173,7 +173,8 @@ def centrar(hack, mapas, ini, n, ciclo, centro, ancho_t=32, mascara=None):
                 letra = {(x, y): (tinta if v == 2 else sombra) for x, col in enumerate(mascara)
                          for y, v in enumerate(col) if v in (2, 6)}
             xs = [x for x, _ in letra]
-            x0 = centro - (min(xs) + max(xs) + 1) // 2 - c0 * 8      # desplazamiento en px
+            # izquierda: x de pantalla donde empieza la letra (alineado con otro rótulo; SeCaVa 25-nov: como CARACTER)
+            x0 = (izquierda - min(xs) if izquierda is not None else centro - (min(xs) + max(xs) + 1) // 2) - c0 * 8
             nuevas = {}
             for (x, y), v in letra.items():
                 X = c0 * 8 + x + x0; c = X // 8
@@ -186,5 +187,5 @@ def centrar(hack, mapas, ini, n, ciclo, centro, ancho_t=32, mascara=None):
                 m[fila + c0 + j] = (m[fila + c0 + j] & 0xFC00) | relleno(c0 + j)
             for c, t in nuevas.items():
                 m[fila + c] = (m[fila + c] & 0xFC00) | t
-            informe.append('rótulo %d movido %+d px (centro %d), %d piezas nuevas' % (ini, x0, centro, len(nuevas)))
+            informe.append('rótulo %d movido %+d px (%s), %d piezas nuevas' % (ini, x0, 'x %d' % izquierda if izquierda is not None else 'centro %d' % centro, len(nuevas)))
     return informe

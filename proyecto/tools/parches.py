@@ -202,7 +202,8 @@ def main():
             # máscara armada con trozos de columnas de rótulos de la vanilla ES: (col, fila, ancho en piezas, x0, x1)
             from rotulos import tira
             mascara = [c for (vc, vf, vw, x0, x1) in trozos for c in tira(gs, 32, vc, vf, vw)[x0:x1]] if trozos else None
-            for linea in centrar(g, mapas, ini, n, ciclo, centro, mascara=mascara):
+            izq = centro[1] if isinstance(centro, tuple) else None
+            for linea in centrar(g, mapas, ini, n, ciclo, None if izq is not None else centro, mascara=mascara, izquierda=izq):
                 print('  ' + linea)
         meter(g, hoja['hack'], 'hoja')
         for a, m, m0 in zip(hoja['mapas'], mapas, antes):
@@ -235,8 +236,8 @@ ROTULOS = [
      'mapas': [0x1335F28, 0x1336534, 0x13360B0, 0x133622C, 0x1336394],
      # PERFIL, HABILIDAD, OBJETO, CINTAS, CARACTER, ESTADO, MOVIMIENTOS, EFECTO, DESCRIPCIÓN. El rótulo 185 (EXP.):
      # la vanilla ES lo corta en «EXPERIENC»; en la barra cabe entero (SeCaVa 25-nov): «EXPERIEN» + C y A de CARACTER
-     # + I de EXPERIENC, centrado en la barra sin romper la onda del fondo
-     'centrar': [(185, 3, [188, 189, 190, 191], 164,
+     # + I de EXPERIENC, alineado a la izquierda como CARACTER (x 96) sin romper la onda del fondo
+     'centrar': [(185, 3, [188, 189, 190, 191], ('izquierda', 96),
                   [(25, 5, 7, 0, 44), (9, 5, 7, 0, 6), (25, 5, 7, 30, 32), (9, 5, 7, 6, 12)])],
      'etiquetas': [((0, 4, 9), 122), ((16, 4, 9), 149, [149, 150, 151, 152, 224, 225]), ((9, 4, 7), 137), ((25, 4, 7), 153), ((9, 5, 7), 169),
                    ((16, 5, 9), 176), ((0, 6, 9), 192), ((10, 6, 6), 202), ((16, 6, 9), 208)]},
