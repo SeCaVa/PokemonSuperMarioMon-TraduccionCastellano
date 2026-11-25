@@ -776,7 +776,7 @@
 {
 "nivel": "AVISO",
 "regla": "pieza_pisada",
-"dir": "0x1F124CC",
+"dir": "0x1F124C8",
 "huella": "#92ea8e99",
 "es": "(mapa 0x1F7400)",
 "en": "(mapa)",
@@ -2167,87 +2167,6 @@
 "es": "(gráfico)",
 "en": "(gráfico)",
 "detalle": "pieza sin comprimir 0x1382160 igual que en la inglesa con la forma de la pieza traducida 0x1381D60 (otra variante del mismo rótulo: otra paleta, color o estado; Unbound v1.03 «HP» de la barra de vida); traducirla igual"
-},
-{
-"nivel": "AVISO",
-"regla": "nombre_oficial_abreviado",
-"dir": "0x42987D",
-"huella": "#b4e1e334",
-"es": "Cortina Plasm.",
-"en": "Ion Deluge",
-"detalle": "movimiento 569 «Cortina Plasm.» abreviado: el oficial «Cortina Plasma» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)"
-},
-{
-"nivel": "AVISO",
-"regla": "nombre_oficial_abreviado",
-"dir": "0x429927",
-"huella": "#3f2e7b6c",
-"es": "Defensa Flor.",
-"en": "Flower Shield",
-"detalle": "movimiento 579 «Defensa Flor.» abreviado: el oficial «Defensa Floral» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)"
-},
-{
-"nivel": "AVISO",
-"regla": "nombre_oficial_abreviado",
-"dir": "0x42997C",
-"huella": "#72e5b855",
-"es": "Viento Feér.",
-"en": "Fairy Wind",
-"detalle": "movimiento 584 «Viento Feér.» abreviado: el oficial «Viento Feérico» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)"
-},
-{
-"nivel": "AVISO",
-"regla": "nombre_oficial_abreviado",
-"dir": "0x429C9B",
-"huella": "#62d25679",
-"es": "Absorbefuer.",
-"en": "Strength Sap",
-"detalle": "movimiento 631 «Absorbefuer.» abreviado: el oficial «Absorbefuerza» cabe (14 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)"
-},
-{
-"nivel": "AVISO",
-"regla": "nombre_oficial_abreviado",
-"dir": "0x42A031",
-"huella": "#87e231a2",
-"es": "Leafitobomb.",
-"en": "Sappy Seed",
-"detalle": "movimiento 685 «Leafitobomb.» abreviado: el oficial «Leafitobombas» cabe (14 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)"
-},
-{
-"nivel": "AVISO",
-"regla": "nombre_oficial_abreviado",
-"dir": "0x42A581",
-"huella": "#9c56bb90",
-"es": "Danza Triunf.",
-"en": "Victory Dance",
-"detalle": "movimiento 765 «Danza Triunf.» abreviado: el oficial «Danza Triunfal» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)"
-},
-{
-"nivel": "AVISO",
-"regla": "nombre_oficial_abreviado",
-"dir": "0x42A719",
-"huella": "#0896fe4c",
-"es": "Pirueta Helad.",
-"en": "Ice Spinner",
-"detalle": "movimiento 789 «Pirueta Helad.» abreviado: el oficial «Pirueta Helada» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)"
-},
-{
-"nivel": "AVISO",
-"regla": "nombre_oficial_abreviado",
-"dir": "0x42A76E",
-"huella": "#541312c8",
-"es": "Giro Mortíf.",
-"en": "Mortal Spin",
-"detalle": "movimiento 794 «Giro Mortíf.» abreviado: el oficial «Giro Mortífero» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)"
-},
-{
-"nivel": "AVISO",
-"regla": "nombre_oficial_abreviado",
-"dir": "0x42A7A1",
-"huella": "#8508eb44",
-"es": "Genufendient.",
-"en": "Kowtow Cleave",
-"detalle": "movimiento 797 «Genufendient.» abreviado: el oficial «Genufendiente» cabe (14 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)"
 },
 {
 "nivel": "AVISO",

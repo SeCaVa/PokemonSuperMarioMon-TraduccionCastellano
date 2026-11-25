@@ -137,3 +137,46 @@ def reescribir(hack, ven, ves, mapas, etiquetas, ancho_t=32, fondo_v=7, texto_v=
                     m[j + k] = (m[j + k] & 0xFC00) | t
         informe.append('pieza %d: %d piezas + %d nuevas, %d mapas, %d px' % (ini, len(piezas), len(nuevas), len(tiras), len(cols)))
     return informe
+
+
+def centrar(hack, mapas, ini, n, ciclo, centro, ancho_t=32):
+    """Mueve un rótulo de n piezas (desde «ini») a otra x de su fila sin romper el fondo de la barra (SeCaVa 25-nov:
+    «EXP.» centrado en la ficha). ciclo: piezas de relleno que se repiten en la fila (la barra ondulada); la letra es
+    lo que difiere entre las piezas del rótulo y el relleno de su misma columna. Se pinta en copias del relleno
+    (piezas libres de la hoja) centrada en «centro» (px de pantalla) y las columnas viejas vuelven a ser relleno."""
+    usadas = set(e & 0x3FF for m in mapas for e in m)
+    libres = [t for t in range(len(hack) // 32 - 1, -1, -1) if t not in usadas and len(set(_tile(hack, t))) == 1]
+    informe = []
+    for m in mapas:
+        for i, e in enumerate(m):
+            if e & 0x3FF != ini or [x & 0x3FF for x in m[i:i + n]] != list(range(ini, ini + n)):
+                continue
+            fila, c0 = i - i % 32, i % 32
+            # relleno que toca en cada columna de la fila (el ciclo sigue al que hay justo antes del rótulo)
+            k0 = ciclo.index(m[i - 1] & 0x3FF)
+            relleno = lambda c: ciclo[(k0 + c - (c0 - 1)) % len(ciclo)]
+            # letra: píxeles distintos del relleno de su columna
+            letra = {}
+            for j in range(n):
+                t, r = ini + j, relleno(c0 + j)
+                for y in range(8):
+                    for x in range(8):
+                        v = pix(hack, ancho_t, (t % ancho_t) * 8 + x, (t // ancho_t) * 8 + y)
+                        if v != pix(hack, ancho_t, (r % ancho_t) * 8 + x, (r // ancho_t) * 8 + y):
+                            letra[(j * 8 + x, y)] = v
+            xs = [x for x, _ in letra]
+            x0 = centro - (min(xs) + max(xs) + 1) // 2 - c0 * 8      # desplazamiento en px
+            nuevas = {}
+            for (x, y), v in letra.items():
+                X = c0 * 8 + x + x0; c = X // 8
+                if c not in nuevas:
+                    t = libres.pop(0); r = relleno(c)
+                    hack[t * 32:(t + 1) * 32] = _tile(hack, r); nuevas[c] = t
+                t = nuevas[c]
+                poner(hack, ancho_t, (t % ancho_t) * 8 + X % 8, (t // ancho_t) * 8 + y, v)
+            for j in range(n):
+                m[fila + c0 + j] = (m[fila + c0 + j] & 0xFC00) | relleno(c0 + j)
+            for c, t in nuevas.items():
+                m[fila + c] = (m[fila + c] & 0xFC00) | t
+            informe.append('rótulo %d movido %+d px (centro %d), %d piezas nuevas' % (ini, x0, centro, len(nuevas)))
+    return informe

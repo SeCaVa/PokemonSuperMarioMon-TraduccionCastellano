@@ -78,9 +78,9 @@
   "en": "Self-Destruct",
   "es": "Autodestrucción",
   "ancho": 87,
-  "max_px": 75,
+  "max_px": 71,
   "max_lineas": 1,
-  "es_nuevo": "Autodestrucc.",
+  "es_nuevo": "Autodestruc.",
   "gen3_es": "AUTODESTRUC"
  },
  {
@@ -150,9 +150,9 @@
   "en": "Metal Burst",
   "es": "Represión Metal",
   "ancho": 82,
-  "max_px": 75,
+  "max_px": 71,
   "max_lineas": 1,
-  "es_nuevo": "Represión Met."
+  "es_nuevo": "Represión M."
  },
  {
   "id": "mov:385",
@@ -260,9 +260,9 @@
   "en": "Flying Press",
   "es": "Plancha Voladora",
   "ancho": 88,
-  "max_px": 75,
+  "max_px": 71,
   "max_lineas": 1,
-  "es_nuevo": "Plancha Volad."
+  "es_nuevo": "Plancha Vol."
  },
  {
   "id": "mov:566",
@@ -315,9 +315,9 @@
   "en": "Petal Blizzard",
   "es": "Tormenta Floral",
   "ancho": 81,
-  "max_px": 75,
+  "max_px": 71,
   "max_lineas": 1,
-  "es_nuevo": "Tormenta Flor."
+  "es_nuevo": "Tormenta Fl."
  },
  {
   "id": "mov:574",
@@ -601,9 +601,9 @@
   "en": "Core Enforcer",
   "es": "Núcleo Castigo",
   "ancho": 77,
-  "max_px": 75,
+  "max_px": 71,
   "max_lineas": 1,
-  "es_nuevo": "Núcleo Castig."
+  "es_nuevo": "Núcleo Cast."
  },
  {
   "id": "mov:651",
@@ -722,9 +722,9 @@
   "en": "Clangorous Soul",
   "es": "Estruendo Escama",
   "ancho": 92,
-  "max_px": 82,
+  "max_px": 71,
   "max_lineas": 1,
-  "es_nuevo": "Estruendo Esc."
+  "es_nuevo": "Estruendo Es."
  },
  {
   "id": "mov:704",
@@ -843,9 +843,9 @@
   "en": "Scorching Sands",
   "es": "Arenas Ardientes",
   "ancho": 89,
-  "max_px": 84,
+  "max_px": 71,
   "max_lineas": 1,
-  "es_nuevo": "Arenas Ardien."
+  "es_nuevo": "Arenas Ard."
  },
  {
   "id": "mov:744",
@@ -898,9 +898,9 @@
   "en": "Thunderous Kick",
   "es": "Patada Relámpago",
   "ancho": 91,
-  "max_px": 84,
+  "max_px": 71,
   "max_lineas": 1,
-  "es_nuevo": "Patada Relámp."
+  "es_nuevo": "Patada Rel."
  },
  {
   "id": "mov:753",
@@ -997,9 +997,9 @@
   "en": "Bitter Malice",
   "es": "Rencor Reprimido",
   "ancho": 87,
-  "max_px": 75,
+  "max_px": 71,
   "max_lineas": 1,
-  "es_nuevo": "Rencor Reprim."
+  "es_nuevo": "Rencor Repr."
  },
  {
   "id": "mov:772",
@@ -1008,9 +1008,9 @@
   "en": "Infernal Parade",
   "es": "Marcha Espectral",
   "ancho": 89,
-  "max_px": 83,
+  "max_px": 71,
   "max_lineas": 1,
-  "es_nuevo": "Marcha Espect."
+  "es_nuevo": "Marcha Esp."
  },
  {
   "id": "mov:782",
@@ -1019,9 +1019,9 @@
   "en": "Last Respects",
   "es": "Homenaje Póstumo",
   "ancho": 92,
-  "max_px": 75,
+  "max_px": 71,
   "max_lineas": 1,
-  "es_nuevo": "Homenaj. Póst."
+  "es_nuevo": "Homen. Póst."
  },
  {
   "id": "mov:786",
@@ -1231,5 +1231,291 @@
   "max_px": 75,
   "max_lineas": 1,
   "es_nuevo": "Plancha Volt."
+ },
+ {
+  "id": "mov:735",
+  "tabla": "movimiento",
+  "i": 735,
+  "en": "",
+  "es": "Envidia Ardiente",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Envidia Ard.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:649",
+  "tabla": "movimiento",
+  "i": 649,
+  "en": "",
+  "es": "Danza Despertar",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Danza Desp.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:759",
+  "tabla": "movimiento",
+  "i": 759,
+  "en": "",
+  "es": "Ciclón Primavera",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Ciclón Primav.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:689",
+  "tabla": "movimiento",
+  "i": 689,
+  "en": "",
+  "es": "Ferropuño Doble",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Ferropuño Do.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:621",
+  "tabla": "movimiento",
+  "i": 621,
+  "en": "",
+  "es": "Cerco Dimensión",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Cerco Dimens.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:604",
+  "tabla": "movimiento",
+  "i": 604,
+  "en": "",
+  "es": "Campo Eléctrico",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Campo Eléctr.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:774",
+  "tabla": "movimiento",
+  "i": 774,
+  "en": "",
+  "es": "Vendaval Gélido",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Vendaval Gél.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:654",
+  "tabla": "movimiento",
+  "i": 654,
+  "en": "",
+  "es": "Fragor Escamas",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Fragor Escam.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:641",
+  "tabla": "movimiento",
+  "i": 641,
+  "en": "",
+  "es": "Campo Psíquico",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Campo Psíq.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:570",
+  "tabla": "movimiento",
+  "i": 570,
+  "en": "",
+  "es": "Carga Parábola",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Carga Paráb.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:619",
+  "tabla": "movimiento",
+  "i": 619,
+  "en": "",
+  "es": "Filo del Abismo",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Filo Abismo",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:722",
+  "tabla": "movimiento",
+  "i": 722,
+  "en": "",
+  "es": "Asalto Estelar",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Asalto Estel.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:756",
+  "tabla": "movimiento",
+  "i": 756,
+  "en": "",
+  "es": "Asalto Barrera",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Asalto Barr.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:776",
+  "tabla": "movimiento",
+  "i": 776,
+  "en": "",
+  "es": "Simún de Arena",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Simún Arena",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:608",
+  "tabla": "movimiento",
+  "i": 608,
+  "en": "",
+  "es": "Ojitos Tiernos",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Ojitos Tiern.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:777",
+  "tabla": "movimiento",
+  "i": 777,
+  "en": "",
+  "es": "Plegaria Lunar",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Plegaria Lun.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:712",
+  "tabla": "movimiento",
+  "i": 712,
+  "en": "",
+  "es": "Vasto Impacto",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Vasto Impac.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:701",
+  "tabla": "movimiento",
+  "i": 701,
+  "en": "",
+  "es": "Branquibocado",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Branquiboc.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:687",
+  "tabla": "movimiento",
+  "i": 687,
+  "en": "",
+  "es": "Sylveotornado",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Sylveotorn.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:300",
+  "tabla": "movimiento",
+  "i": 300,
+  "en": "",
+  "es": "Chapoteo Lodo",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Chapot. Lodo",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:620",
+  "tabla": "movimiento",
+  "i": 620,
+  "en": "",
+  "es": "Ascenso Draco",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Ascenso Drac.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:578",
+  "tabla": "movimiento",
+  "i": 578,
+  "en": "",
+  "es": "Truco Defensa",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Truco Def.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:575",
+  "tabla": "movimiento",
+  "i": 575,
+  "en": "",
+  "es": "Última Palabra",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Última Palab.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:662",
+  "tabla": "movimiento",
+  "i": 662,
+  "en": "",
+  "es": "Hueso Sombrío",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Hueso Sombr.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:221",
+  "tabla": "movimiento",
+  "i": 221,
+  "en": "",
+  "es": "Fuego Sagrado",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Fuego Sagr.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
+ },
+ {
+  "id": "mov:484",
+  "tabla": "movimiento",
+  "i": 484,
+  "en": "",
+  "es": "Cuerpo Pesado",
+  "max_px": 71,
+  "max_lineas": 1,
+  "es_nuevo": "Cuerpo Pes.",
+  "motivo": "v0.45: ficha de movimientos, el nombre cabe hasta 71 px (x 120-191) antes de la columna PP"
  }
 ]

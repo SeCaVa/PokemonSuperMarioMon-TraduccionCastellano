@@ -1,11 +1,11 @@
 # Barrido automático
 
-- ROM barrida: supermariomon_es.gba, CRC32 0E33C484
-- ROM supermariomon_es.gba (BPEE, EM): 20554 textos apuntados; emparejado con el inglés: sí (23905 sitios comunes)
+- ROM barrida: supermariomon_es.gba, CRC32 7BBBA0CA
+- ROM supermariomon_es.gba (BPEE, EM): 20555 textos apuntados; emparejado con el inglés: sí (23905 sitios comunes)
 - Términos oficiales: lugar 178, concurso 5
 - Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 28, listados aparte y sin contar
 - Motor: em
-- Combate con nombres reales: especie «Kangaskhan» 60 px, habilidad «LOACA NUEVA DONK» 90 px, movimiento «Envidia Ardiente» 86 px
+- Combate con nombres reales: especie «Kangaskhan» 60 px, habilidad «LOACA NUEVA DONK» 90 px, movimiento «Ráf. Demoledora» 81 px
 - descripcion_mochila: no se encontró la tabla de objetos
 - lz77_desbordado: 0 flujos LZ77 desbordados
 - nombres en minúscula: 24 rótulos de estadística, 11 nombres de bolsillo, 0 objetos
@@ -14,7 +14,7 @@
 - variante_pieza_grafica: 3685 LZ77 ingleses, emparejados por sitio, 3610 sin tocar, 55 traducidos con piezas propias, 0 variantes sin traducir
 - variante_pieza_grafica (sin comprimir): 1485 ventanas gráficas cambiadas, 5 variantes sin traducir
 - bufer_descripcion_habilidad: EM imprime la descripción sin búfer, no aplica
-- nombre_oficial_abreviado: movimiento 879 nombres (campo 17 bytes, 76 px), 9 abreviados que caben
+- nombre_oficial_abreviado: movimiento 879 nombres (campo 17 bytes, 73 px), 0 abreviados que caben
 - nombre_oficial_abreviado: habilidad 301 nombres (campo 17 bytes, 87 px), 0 abreviados que caben
 - nombre_oficial_abreviado: especie 387 nombres (campo 11 bytes, 57 px), 0 abreviados que caben
 - puntero_en_direccion_inglesa: 12072 traslados, 52 punteros sin cambiar a ellos, 0 en bloque tocado
@@ -26,7 +26,7 @@
 - Textos de la vanilla emparejados inglés → castellano: 3372
 - Gráficos LZ77 que cambian entre vanilla EN y ES: 66
 
-**0 ERROR · 241 AVISO · 166 aceptados en excepciones** (· 27 dudosos, no cuentan)
+**0 ERROR · 232 AVISO · 166 aceptados en excepciones** (· 27 dudosos, no cuentan)
 
 Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la huella va tras la dirección.
 
@@ -46,7 +46,6 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | ingles_literal | 8 | Lazarus 0.995: « was made!» de la Licuadora en inglés (literal de ldr 0xD7974, texto corto que no ve «ingles») |
 | AVISO | interjeccion_ingles | 4 | «Guh», «Nah», «Ack» (Ghost Grey), «Huah», «Yeehaw» (Unbound), 11-nov |
 | AVISO | nombre_en_ingles | 6 | SoulGold v0.76: «Wellspring Mask» en inglés dentro de su descripción (la tabla dice Máscara Fuente); Unbound «Magnolia Cafe» |
-| AVISO | nombre_oficial_abreviado | 9 | Radical Red v1.01 «Tablilla Deb.» (Tablets of Ruin) con campo de 17 bytes: «Tablilla Debacle» cabía |
 | AVISO | palabra_partida_guion | 21 | SoulGold «eléc-/trico» 0x1FFDCEC, Odyssey v0.21: palabra partida con guion a final de línea |
 | AVISO | pegados | 2 | «rivalaudino», «hundidCharmander» |
 | AVISO | pieza_pisada | 4 | «MEDALL» con basura en la tarjeta de Ghost Grey: piezas 0xC0-0xCF que pisan las medallas |
@@ -431,34 +430,6 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x164163F` `#8db7e760` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
   ES: … … … … … ¡Pip!\p\n¿H-hola? ¿Son las oficinas de\nNEW DONK THERAPY?\p¿No?\n¿Eres MARIO?\p\lTío… ¿Por qué contestas llamadas\nde un edificio de oficinas?\pPues s  
   EN: … … … … … Beep!\p\nH-Hello? Is this the\nNEW DONK THERAPY offices?\pNo?\nThis is MARIO?!\p\lBro… Why are you answering calls for\nan office building?\pWell, if 
-### nombre_oficial_abreviado (9)
-- `0x42987D` `#b4e1e334` movimiento 569 «Cortina Plasm.» abreviado: el oficial «Cortina Plasma» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)  
-  ES: Cortina Plasm.  
-  EN: Ion Deluge
-- `0x429927` `#3f2e7b6c` movimiento 579 «Defensa Flor.» abreviado: el oficial «Defensa Floral» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)  
-  ES: Defensa Flor.  
-  EN: Flower Shield
-- `0x42997C` `#72e5b855` movimiento 584 «Viento Feér.» abreviado: el oficial «Viento Feérico» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)  
-  ES: Viento Feér.  
-  EN: Fairy Wind
-- `0x429C9B` `#62d25679` movimiento 631 «Absorbefuer.» abreviado: el oficial «Absorbefuerza» cabe (14 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)  
-  ES: Absorbefuer.  
-  EN: Strength Sap
-- `0x42A031` `#87e231a2` movimiento 685 «Leafitobomb.» abreviado: el oficial «Leafitobombas» cabe (14 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)  
-  ES: Leafitobomb.  
-  EN: Sappy Seed
-- `0x42A581` `#9c56bb90` movimiento 765 «Danza Triunf.» abreviado: el oficial «Danza Triunfal» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)  
-  ES: Danza Triunf.  
-  EN: Victory Dance
-- `0x42A719` `#0896fe4c` movimiento 789 «Pirueta Helad.» abreviado: el oficial «Pirueta Helada» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)  
-  ES: Pirueta Helad.  
-  EN: Ice Spinner
-- `0x42A76E` `#541312c8` movimiento 794 «Giro Mortíf.» abreviado: el oficial «Giro Mortífero» cabe (15 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)  
-  ES: Giro Mortíf.  
-  EN: Mortal Spin
-- `0x42A7A1` `#8508eb44` movimiento 797 «Genufendient.» abreviado: el oficial «Genufendiente» cabe (14 de 17 bytes; 76 px de 76, el nombre más ancho de la tabla)  
-  ES: Genufendient.  
-  EN: Kowtow Cleave
 ### palabra_partida_guion (21)
 - `0x160ABD5` `#43d97524` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarlo, forta-\nlece algo los\nataques tipo AGUA.  
@@ -532,7 +503,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x1F0FA6C` `#41213224` mapa traducido (puntero 0x1E87E8) usa 3 piezas que el inglés no usaba (0x1DE, 0x1DF, 0x2EE…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)  
   ES: (mapa 0x1E87E8)  
   EN: (mapa)
-- `0x1F124CC` `#92ea8e99` mapa traducido (puntero 0x1F7400) usa 2 piezas que el inglés no usaba (0xCF, 0xD9…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)  
+- `0x1F124C8` `#92ea8e99` mapa traducido (puntero 0x1F7400) usa 2 piezas que el inglés no usaba (0xCF, 0xD9…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)  
   ES: (mapa 0x1F7400)  
   EN: (mapa)
 - `0x1F0F8D0` `#2ef95190` mapa traducido (puntero 0x7B6F14) usa 6 piezas que el inglés no usaba (0x10, 0x110, 0x114, 0x233, 0x313, 0x332…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)  
@@ -788,7 +759,7 @@ Los niveles originales se conservan. Un riesgo visual o de acceso requiere su ev
 |---|---:|
 | acceso_dudoso | 44 |
 | editorial | 37 |
-| funcional | 166 |
+| funcional | 157 |
 | visual | 21 |
 
 Procedencia y cobertura: `barrido_procedencia.json`; detalle: `barrido_clasificado.json`.

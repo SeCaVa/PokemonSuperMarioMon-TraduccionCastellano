@@ -169,7 +169,7 @@ def main():
         print('crudo ES %s %X (+%X..+%X)' % (que, h, a, b))
     # 4. Hojas que el hack redibujó con otros colores (tools/rotulos.py): rótulo a rótulo desde la vanilla ES; si el
     #    castellano es más largo, piezas libres de la hoja en lugar del relleno de la barra (se tocan los mapas).
-    from rotulos import reescribir
+    from rotulos import reescribir, centrar
 
     def meter(datos, viejo_dir, que):
         nonlocal pos
@@ -198,6 +198,9 @@ def main():
         print('rótulos (%s):' % hoja['que'])
         for linea in reescribir(g, ge, gs, mapas, hoja['etiquetas']):
             print('  ' + linea)
+        for ini, n, ciclo, centro in hoja.get('centrar', []):
+            for linea in centrar(g, mapas, ini, n, ciclo, centro):
+                print('  ' + linea)
         meter(g, hoja['hack'], 'hoja')
         for a, m, m0 in zip(hoja['mapas'], mapas, antes):
             if m != m0:
@@ -227,9 +230,11 @@ def main():
 ROTULOS = [
     {'que': 'ficha de CAPTURA', 'hack': 0x1334E0C, 'ven': 0xD97D0C, 'ves': 0xD97CF0,
      'mapas': [0x1335F28, 0x1336534, 0x13360B0, 0x133622C, 0x1336394],
-     # PERFIL, HABILIDAD, OBJETO, CINTAS, CARACTER, ESTADO, EXPERIENC, MOVIMIENTOS, EFECTO, DESCRIPCIÓN
+     # PERFIL, HABILIDAD, OBJETO, CINTAS, CARACTER, ESTADO, MOVIMIENTOS, EFECTO, DESCRIPCIÓN. «EXP.» (185) se queda el del
+     # hack (la vanilla ES corta «EXPERIENC») y se centra en la barra (SeCaVa 25-nov)
+     'centrar': [(185, 3, [188, 189, 190, 191], 164)],
      'etiquetas': [((0, 4, 9), 122), ((16, 4, 9), 149, [149, 150, 151, 152, 224, 225]), ((9, 4, 7), 137), ((25, 4, 7), 153), ((9, 5, 7), 169),
-                   ((16, 5, 9), 176), ((25, 5, 7), 185), ((0, 6, 9), 192), ((10, 6, 6), 202), ((16, 6, 9), 208)]},
+                   ((16, 5, 9), 176), ((0, 6, 9), 192), ((10, 6, 6), 202), ((16, 6, 9), 208)]},
 ]
 
 
