@@ -139,11 +139,13 @@ def reescribir(hack, ven, ves, mapas, etiquetas, ancho_t=32, fondo_v=7, texto_v=
     return informe
 
 
-def centrar(hack, mapas, ini, n, ciclo, centro, ancho_t=32):
+def centrar(hack, mapas, ini, n, ciclo, centro, ancho_t=32, mascara=None):
     """Mueve un rótulo de n piezas (desde «ini») a otra x de su fila sin romper el fondo de la barra (SeCaVa 25-nov:
     «EXP.» centrado en la ficha). ciclo: piezas de relleno que se repiten en la fila (la barra ondulada); la letra es
     lo que difiere entre las piezas del rótulo y el relleno de su misma columna. Se pinta en copias del relleno
-    (piezas libres de la hoja) centrada en «centro» (px de pantalla) y las columnas viejas vuelven a ser relleno."""
+    (piezas libres de la hoja) centrada en «centro» (px de pantalla) y las columnas viejas vuelven a ser relleno.
+    mascara: columnas de 8 valores (2 = letra, 6 = sombra, como la vanilla) que se pintan EN LUGAR de las letras del
+    rótulo, con sus colores (SeCaVa 25-nov: «EXPERIENCIA» entero, que en la barra sí cabe)."""
     usadas = set(e & 0x3FF for m in mapas for e in m)
     libres = [t for t in range(len(hack) // 32 - 1, -1, -1) if t not in usadas and len(set(_tile(hack, t))) == 1]
     informe = []
@@ -164,6 +166,12 @@ def centrar(hack, mapas, ini, n, ciclo, centro, ancho_t=32):
                         v = pix(hack, ancho_t, (t % ancho_t) * 8 + x, (t // ancho_t) * 8 + y)
                         if v != pix(hack, ancho_t, (r % ancho_t) * 8 + x, (r // ancho_t) * 8 + y):
                             letra[(j * 8 + x, y)] = v
+            if mascara:
+                x_e = min(x for x, _ in letra)
+                ys = sorted(y for x, y in letra if x == x_e)
+                tinta, sombra = letra[(x_e, ys[0])], letra[(x_e, ys[-1])]
+                letra = {(x, y): (tinta if v == 2 else sombra) for x, col in enumerate(mascara)
+                         for y, v in enumerate(col) if v in (2, 6)}
             xs = [x for x, _ in letra]
             x0 = centro - (min(xs) + max(xs) + 1) // 2 - c0 * 8      # desplazamiento en px
             nuevas = {}
