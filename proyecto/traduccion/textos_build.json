@@ -8891,7 +8891,7 @@
   "id": "0x2579E1",
   "clase": "dialogo",
   "en": "… … … … … …\\n… … … … … Beep!\\pROXANNE: Oh, hello, {PLAYER}?\\nThis is ROXANNE of RUSTBORO CITY.\\pI heard from BRAWLY that you’re\\nmoving up through the ranks of\\lTRAINERS at an incredible clip.\\pWell, I’d rather not think that\\nI can’t beat you.\\pI promise, I will shape up my GYM\\nso that you may challenge us again.\\pI hope you’ll be looking forward to\\nthat occasion as much as me!\\p… … … … … …\\n… … … … … Click!",
-  "es": "… … … … … … … … … … … ¡Bip!\\pROXANNE: ¡Oh, hola, {PLAYER}! Soy ROXANNE,\\nde CIUDAD FÉRRICA.\\pBRAWLY me ha contado que estás subiendo\\nde rango entre los ENTRENADORES a\\lun ritmo increíble.\\pBueno, prefiero no pensar que no\\npuedo ganarte.\\pTe prometo que pondré a punto\\nmi GIMNASIO para que puedas volver\\la desafiarnos.\\p¡Espero que tengas tantas ganas como yo\\nde que llegue esa ocasión!\\p… … … … … … … … … … … ¡Clic!",
+  "es": "… … … … … … … … … … … ¡Bip!\\pPETRA: ¡Oh, hola, {PLAYER}! Soy PETRA,\\nde CIUDAD FÉRRICA.\\pMARCIAL me ha contado que estás\\nsubiendo de rango a un ritmo\\lincreíble entre los ENTRENADORES.\\pBueno, prefiero no pensar que no\\npuedo ganarte.\\pTe prometo que pondré a punto\\nmi GIMNASIO para que puedas volver\\la desafiarnos.\\p¡Espero que tengas tantas ganas\\ncomo yo de que llegue esa ocasión!\\p… … … … … … … … … … … ¡Clic!",
   "fuente": "nuevo"
  },
  {
@@ -144819,7 +144819,7 @@
  {
   "id": "0x37ACC8",
   "en": "Hello, hello?\\pUh, I wanted to record a message for\\nyou to help you get settled in on your\\lfirst night.\\pUm, I actually worked in that office\\nbefore you. I’m finishing up my last\\lweek now, as a matter of fact.\\pSo, I know it can be a bit\\noverwhelming, but I’m here to tell\\lyou there’s nothing to worry about.\\pUh, you’ll do fine. So, let’s just\\nfocus on getting you through your\\lfirst week. Okay?\\p… … …\\pThis is FRANKIE FUNBUNS PIZZAIOLO,\\nright?\\p… … … … … …\\n… … … … … … Click!",
-  "es": "¿Hola? ¿Hola?\\pEh, quería grabarte un mensaje\\npara ayudarte a instalarte en\\ltu primera noche.\\pVerás, yo trabajé en esa oficina antes\\nque tú. De hecho, estoy acabando\\lmi última semana.\\pSé que puede agobiar un poco,\\npero estoy aquí para decirte que no hay\\lnada de qué preocuparse.\\pEh, lo harás bien. Así que vamos a\\ncentrarnos en que superes tu primera\\lsemana, ¿vale?\\p… … …\\pEsto es FRANKIE FUNBUNS PIZZAIOLO,\\n¿verdad?\\p… … … … … … … … … … … … ¡Clic!",
+  "es": "¿Hola? ¿Hola?\\pEh, quería grabarte un mensaje\\npara ayudarte a instalarte en\\ltu primera noche.\\pVerás, yo trabajé en esa oficina\\nantes que tú. De hecho, estoy\\lacabando mi última semana.\\pSé que puede agobiar un poco,\\npero estoy aquí para decirte que\\lno hay nada de qué preocuparse.\\pEh, lo harás bien. Así que vamos\\na centrarnos en que superes\\ltu primera semana, ¿vale?\\p… … …\\pEsto es FRANKIE FUNBUNS PIZZAIOLO,\\n¿verdad?\\p… … … … … … … … … … … … ¡Clic!",
   "sitios": [
    "0x37A5C3"
   ],
