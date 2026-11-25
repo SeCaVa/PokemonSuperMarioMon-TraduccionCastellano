@@ -776,7 +776,7 @@
 {
 "nivel": "AVISO",
 "regla": "pieza_pisada",
-"dir": "0x1F12554",
+"dir": "0x1F1250C",
 "huella": "#92ea8e99",
 "es": "(mapa 0x1F7400)",
 "en": "(mapa)",
