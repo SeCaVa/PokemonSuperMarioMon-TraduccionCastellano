@@ -28662,7 +28662,7 @@
   "id": "0x2B9C82",
   "clase": "suelto",
   "en": "Wow MARIO, you’re already so good at\\nthis!",
-  "es": "¡Hala, MARIO, ya se te da genial\\nesto!",
+  "es": "¡Hala, MARIO, qué bien se te da\\nesto ya!",
   "fuente": "nuevo"
  },
  {
@@ -36852,7 +36852,7 @@
   "id": "0x2DC4C8",
   "clase": "dialogo",
   "en": "Awwww… Now I’m just full of\\nmud…",
-  "es": "Jooo… Ahora solo tengo barro por\\ntodas partes…",
+  "es": "Jooo… Ahora tengo barro\\npor todas partes…",
   "fuente": "nuevo"
  },
  {
@@ -41052,7 +41052,7 @@
   "id": "0x2EEA70",
   "clase": "dialogo",
   "en": "GAH! MARIO! You’re here too?!\\pLook, we’re not here to cause.\\nany trouble. Not that I need any\\lmore trouble with the PRINCE around.\\pIt’s already a lot to help my\\nhighness, so I cherish the times\\lthat I can just be a caretaker.\\pHere, something to not attract.\\nJUNIOR’s attention.",
-  "es": "¡AAH! ¡MARIO! ¿¡Tú también estás aquí!?\\pMira, no hemos venido a causar problemas.\\nNo es que necesite más líos con\\lel PRÍNCIPE cerca.\\pYa es bastante ayudar a mi alteza,\\nasí que valoro esos momentos en los que\\lsolo puedo ser cuidadora.\\pToma, algo para que no atraiga\\nla atención de JUNIOR.",
+  "es": "¡AAH! ¡MARIO! ¿¡Tú también estás aquí!?\\pMira, no hemos venido a causar problemas.\\nY menos con el PRÍNCIPE cerca, que ya\\lda bastantes líos.\\pYa es bastante ayudar a mi alteza,\\nasí que valoro mucho los momentos\\len los que solo soy cuidadora.\\pToma, algo para que no atraiga\\nla atención de JUNIOR.",
   "fuente": "nuevo"
  },
  {
@@ -74623,7 +74623,7 @@
   "id": "0x36E072",
   "clase": "dialogo",
   "en": "GAH! MARIO?! Wait, I’m supposed to be\\nhere, calm down…\\pAhem! I, the honorable KAMEK, am here in\\nLORD BOWSER’S place. He was officially\\linvited by the PRINCESS to be a part of\\lthis so-called ’ELITE FOUR’, but he’s\\lbeing somewhat of a sore loser-I MEAN\\lHE’S NOT FEELING WELL!\\pAnd so! That is why I am here! Me and my\\nmasterful stratagems shall finally\\ldefeat you, MARIO!",
-  "es": "¡AAH! ¡¿MARIO?! Espera, se supone que\\ndebo estar aquí, cálmate…\\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\\nen lugar del SEÑOR BOWSER. La PRINCESA\\llo invitó oficialmente a formar parte\\lde este llamado ’ALTO MANDO’, pero\\lestá siendo un tanto mal perdedor…\\l¡QUIERO DECIR, NO SE ENCUENTRA BIEN!\\p¡Y así! ¡Por eso estoy aquí!\\n¡Mis magistrales estrategias y yo\\lte derrotaremos por fin, MARIO!",
+  "es": "¡AAH! ¡¿MARIO?! Espera, cálmate,\\nse supone que debo estar aquí…\\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\\nen lugar del SEÑOR BOWSER. La PRINCESA\\llo invitó oficialmente a formar parte\\lde este llamado ’ALTO MANDO’, pero está\\lsiendo un tanto mal perdedor…\\l¡QUIERO DECIR, NO SE ENCUENTRA BIEN!\\p¡Y así! ¡Por eso estoy aquí!\\n¡Mis magistrales estrategias y yo\\lte derrotaremos por fin, MARIO!",
   "fuente": "nuevo"
  },
  {
@@ -144589,7 +144589,7 @@
  {
   "id": "0x35BBFF",
   "en": "I think I’m in the wrong universe, my\\nspell isn’t working.\\pHop, step, jump-jump, poo!\\pLet us cooperate, yeah-yeah, woo!\\pMagical spell is Ei-Ei-Poo!\\pSee, nothing!",
-  "es": "Creo que estoy en el universo\\nequivocado, mi hechizo no funciona.\\p¡Salto, paso, brinco-brinco, pu!\\p¡Cooperemos, ye-ye, uh!\\p¡El hechizo mágico es Ei-Ei-Pu!\\p¿Ves? ¡Nada!",
+  "es": "Creo que estoy en el universo\\nequivocado, mi hechizo no funciona.\\p¡Salto, paso, brinco-brinco, pum!\\p¡Cooperemos, ye-ye, uh!\\p¡El hechizo mágico es Ei-Ei-Pu!\\p¿Ves? ¡Nada!",
   "sitios": [
    "0x35BBEB"
   ],

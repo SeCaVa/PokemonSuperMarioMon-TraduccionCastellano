@@ -5943,27 +5943,9 @@
   "motivo": "v0.45: nombre en inglés (termino_juego_incoherente)"
  },
  {
-  "id": "0x2B9C82",
-  "de": "¡Wow,",
-  "a": "¡Hala,",
-  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
- },
- {
-  "id": "0x2DC4C8",
-  "de": "Awww…",
-  "a": "Jooo…",
-  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
- },
- {
   "id": "0x2DC717",
   "de": "Awww…",
   "a": "Jooo…",
-  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
- },
- {
-  "id": "0x2EEA70",
-  "de": "¡GAH!",
-  "a": "¡AAH!",
   "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
  },
  {
@@ -5997,9 +5979,23 @@
   "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
  },
  {
+  "id": "0x2B9C82",
+  "es": "¡Hala, MARIO, qué bien se te da\\nesto ya!",
+  "motivo": "v0.45: interjección inglesa adaptada y saltos sin cortes débiles"
+ },
+ {
+  "id": "0x2DC4C8",
+  "es": "Jooo… Ahora tengo barro\\npor todas partes…",
+  "motivo": "v0.45: interjección inglesa adaptada y saltos sin cortes débiles"
+ },
+ {
+  "id": "0x2EEA70",
+  "es": "¡AAH! ¡MARIO! ¿¡Tú también estás aquí!?\\pMira, no hemos venido a causar problemas.\\nY menos con el PRÍNCIPE cerca, que ya\\lda bastantes líos.\\pYa es bastante ayudar a mi alteza,\\nasí que valoro mucho los momentos\\len los que solo soy cuidadora.\\pToma, algo para que no atraiga\\nla atención de JUNIOR.",
+  "motivo": "v0.45: interjección inglesa adaptada y saltos sin cortes débiles"
+ },
+ {
   "id": "0x36E072",
-  "de": "¡GAH!",
-  "a": "¡AAH!",
-  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
+  "es": "¡AAH! ¡¿MARIO?! Espera, cálmate,\\nse supone que debo estar aquí…\\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\\nen lugar del SEÑOR BOWSER. La PRINCESA\\llo invitó oficialmente a formar parte\\lde este llamado ’ALTO MANDO’, pero está\\lsiendo un tanto mal perdedor…\\l¡QUIERO DECIR, NO SE ENCUENTRA BIEN!\\p¡Y así! ¡Por eso estoy aquí!\\n¡Mis magistrales estrategias y yo\\lte derrotaremos por fin, MARIO!",
+  "motivo": "v0.45: interjección inglesa adaptada y saltos sin cortes débiles"
  }
 ]
