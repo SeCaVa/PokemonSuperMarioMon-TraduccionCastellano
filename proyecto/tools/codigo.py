@@ -281,6 +281,41 @@ def main():
     esperar(0x982F4, 'b42008700131cd2a04d0e72a02d0e72008700131')
     d[0x982F4:0x982FA] = bytes.fromhex('ff20087008e0')
 
+    # 6. Cambio de estadística (ChangeStatBuffs): el motor escribe en gBattleTextBuff2 [adverbio][verbo]
+    #    («sharply » 0xD1/0xD3 o «drastically »/«severely » 0x1F8/0x1F9 + «rose!»/«fell!» 0xD2/0xD4). En castellano
+    #    el verbo va delante: las ramas de dos y tres niveles escriben UNA pieza («subió mucho», «bajó muchísimo»)
+    #    y cierran el búfer (FF en el byte 4), como Esmeralda ES; el «¡…!» lo ponen las plantillas 0x861A43…
+    #    Antes la pieza llevaba «!» y un color 0 para tapar el verbo repetido (barrido stat_concatenado, 30-nov).
+    #    Bajada: el «cmp r5,sb(-3)» de 5 instrucciones pasa a «cmp r5,r2(-2)» (r5 ≠ -2 ahí: equivale) y deja sitio
+    #    a «movs r4,#3; b» hacia el cierre «adds r4,#1; … strb FF» de 0x72ED4. Subida: el «cmp r2,#2» de 0x72F98
+    #    sobra (los flags del de 0x72F86 siguen valiendo tras el bne) y deja el mismo sitio; cierre en 0x72FBA.
+    esperar(0x72EA6, '0ae0')
+    esperar(0x72EAC, '494608060016854204dc5f70f9209870dc700424')
+    d[0x72EA6:0x72EA8] = asm('b 0x08072EB8', 0x72EA6)
+    b = asm('cmp r5, r2; bgt 0x08072EC0; strb r7, [r3, #1]; movs r0, #0xf9; strb r0, [r3, #2]; strb r4, [r3, #3];'
+            'movs r4, #3; b 0x08072ED4', 0x72EAC) + b'\xc0\x46\xc0\x46'
+    assert len(b) == 20
+    d[0x72EAC:0x72EC0] = b
+    esperar(0x72ED4, '0134e118ff200870')
+    esperar(0x72F92, '07e0')
+    esperar(0x72F98, '022a04dd5d70f8209870dc700424')
+    d[0x72F92:0x72F94] = asm('b 0x08072FA2', 0x72F92)
+    b = asm('ble 0x08072FA6; strb r5, [r3, #1]; movs r0, #0xf8; strb r0, [r3, #2]; strb r4, [r3, #3];'
+            'movs r4, #3; b 0x08072FBA', 0x72F98)
+    assert len(b) == 14
+    d[0x72F98:0x72FA6] = b
+    esperar(0x72FBA, '0134e118ff200870')
+
+    # 7. GetBerryCountString (0x100150): pega nombre + espacio + «BAYAS»/«BAYA» («2 Aranja BAYAS», barrido
+    #    orden_baya, como Monomyth v0.2). Ahora «BAYA(S)» + espacio + nombre: mismos literales (0x100170 plural,
+    #    0x100174 singular), misma regla (cuenta > 1), StringCopy 0x08008F08; r5 guarda el nombre.
+    esperar(0x100150, '10b5074c012a00d8064c08f7d5fe002101700130211c08f7cffe10bc01bc0047')
+    b = asm('push {r4, r5, lr}; adds r5, r1, #0; ldr r4, [pc, #0x18]; cmp r2, #1; bhi 0x0810015C;'
+            'ldr r4, [pc, #0x18]; adds r1, r4, #0; bl 0x08008F08; movs r1, #0; strb r1, [r0]; adds r0, #1;'
+            'adds r1, r5, #0; bl 0x08008F08; pop {r4, r5, pc}', 0x100150)
+    assert b[:14].hex() == '30b50d1c064c012a00d8064c211c' and len(b) == 32, b.hex()
+    d[0x100150:0x100170] = b
+
     open(ruta, 'wb').write(d)
     print('código: parches aplicados, zona %X-%X' % (ZONA, pos[0]))
 

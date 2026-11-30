@@ -415,23 +415,23 @@
  },
  {
   "id": "0x861A25",
-  "es": "subió mucho!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
-  "motivo": "el código pega intensidad + verbo («sharply »+«rose!»): la frase entera va aquí y el verbo que añade el código queda invisible (color 0)"
+  "es": "subió mucho",
+  "motivo": "v0.45: el código (codigo.py §6) escribe una sola pieza con verbo + adverbio, como Esmeralda ES; el «¡…!» va en las plantillas"
  },
  {
   "id": "0x861A34",
-  "es": "bajó mucho!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
-  "motivo": "el código pega intensidad + verbo («sharply »+«rose!»): la frase entera va aquí y el verbo que añade el código queda invisible (color 0)"
+  "es": "bajó mucho",
+  "motivo": "v0.45: el código (codigo.py §6) escribe una sola pieza con verbo + adverbio, como Esmeralda ES; el «¡…!» va en las plantillas"
  },
  {
   "id": "0x863AE4",
-  "es": "subió muchísimo!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
-  "motivo": "el código pega intensidad + verbo («sharply »+«rose!»): la frase entera va aquí y el verbo que añade el código queda invisible (color 0)"
+  "es": "subió muchísimo",
+  "motivo": "v0.45: el código (codigo.py §6) escribe una sola pieza con verbo + adverbio, como Esmeralda ES; el «¡…!» va en las plantillas"
  },
  {
   "id": "0x863AF1",
-  "es": "bajó muchísimo!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
-  "motivo": "el código pega intensidad + verbo («sharply »+«rose!»): la frase entera va aquí y el verbo que añade el código queda invisible (color 0)"
+  "es": "bajó muchísimo",
+  "motivo": "v0.45: el código (codigo.py §6) escribe una sola pieza con verbo + adverbio, como Esmeralda ES; el «¡…!» va en las plantillas"
  },
  {
   "id": "0x86248E",
@@ -5915,5 +5915,33 @@
   "id": "0x2579E1",
   "es": "… … … … … … … … … … … ¡Bip!\\pPETRA: ¡Oh, hola, {PLAYER}! Soy PETRA,\\nde CIUDAD FÉRRICA.\\pMARCIAL me ha contado que estás\\nsubiendo de rango a un ritmo\\lincreíble entre los ENTRENADORES.\\pBueno, prefiero no pensar que no\\npuedo ganarte.\\pTe prometo que pondré a punto\\nmi GIMNASIO para que puedas volver\\la desafiarnos.\\p¡Espero que tengas tantas ganas\\ncomo yo de que llegue esa ocasión!\\p… … … … … … … … … … … ¡Clic!",
   "motivo": "v0.45: llamada con icono >193 px (telefono_ancho); nombres oficiales PETRA y MARCIAL"
+ },
+ {
+  "id": "0x888512",
+  "es": "FONDO MARINO",
+  "motivo": "v0.45: un solo nombre (barrido nombre_recortado: el diálogo dice «fondo marino»)"
+ },
+ {
+  "id": "0x88F15A",
+  "de": "SARGENTO GUYDO",
+  "a": "SARGENTO GUY",
+  "motivo": "v0.45: el mismo nombre que el hablante (nombre_recortado)"
+ },
+ {
+  "id": "0x88C81C",
+  "es": "{KEY_00}ALTERNAR {KEY_0A}MOV.",
+  "motivo": "v0.45: ayuda de botones del Tubo MT-MO ≤99 px como el inglés (barra_teclas_ancho; 147 px se cortaba)"
+ },
+ {
+  "id": "0x3534C3",
+  "de": "¡¿Has conseguido sacar a Captain Toad",
+  "a": "¡¿Has sacado al CAPITÁN TOAD",
+  "motivo": "v0.45: nombre en inglés (termino_juego_incoherente; CAPITÁN TOAD como en el resto)"
+ },
+ {
+  "id": "0x88DE33",
+  "de": "YOSHI WHISTLE",
+  "a": "SILBATO YOSHI",
+  "motivo": "v0.45: nombre en inglés (termino_juego_incoherente)"
  }
 ]

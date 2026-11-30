@@ -68085,7 +68085,7 @@
   "id": "0x3534C3",
   "clase": "dialogo",
   "en": "You managed to get Captain Toad out of\\nWorld 5?!?!?\\pPlease report this bug to the Too Many\\nProductions discord server with steps\\lon how you accomplished it.\\pWarping you back 5-1…",
-  "es": "¡¿Has conseguido sacar a Captain Toad\\ndel Mundo 5?!?!?\\pPor favor, informa de este error en\\nel servidor de Discord de Too Many\\lProductions, con los pasos que\\lseguiste para lograrlo.\\pTe devuelvo al 5-1…",
+  "es": "¡¿Has sacado al CAPITÁN TOAD\\ndel Mundo 5?!?!?\\pPor favor, informa de este error en\\nel servidor de Discord de Too Many\\lProductions, con los pasos que\\lseguiste para lograrlo.\\pTe devuelvo al 5-1…",
   "fuente": "nuevo"
  },
  {
@@ -105578,7 +105578,7 @@
   "id": "0x861A25",
   "clase": "tabla",
   "en": "sharply ",
-  "es": "subió mucho!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
+  "es": "subió mucho",
   "fuente": "oficial"
  },
  {
@@ -105592,7 +105592,7 @@
   "id": "0x861A34",
   "clase": "tabla",
   "en": "harshly ",
-  "es": "bajó mucho!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
+  "es": "bajó mucho",
   "fuente": "oficial"
  },
  {
@@ -107641,14 +107641,14 @@
   "id": "0x863AE4",
   "clase": "tabla",
   "en": "drastically ",
-  "es": "subió muchísimo!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
+  "es": "subió muchísimo",
   "fuente": "nuevo"
  },
  {
   "id": "0x863AF1",
   "clase": "tabla",
   "en": "severely ",
-  "es": "bajó muchísimo!{COLOR_HIGHLIGHT_SHADOW 00 00 00}",
+  "es": "bajó muchísimo",
   "fuente": "nuevo"
  },
  {
@@ -116511,7 +116511,7 @@
   "id": "0x888512",
   "clase": "tabla",
   "en": "SEA FLOOR",
-  "es": "FONDO MAR",
+  "es": "FONDO MARINO",
   "fuente": "nuevo"
  },
  {
@@ -121980,7 +121980,7 @@
   "id": "0x88C81C",
   "clase": "suelto",
   "en": "{KEY_00}TOGGLE   {KEY_0A}MOVES",
-  "es": "{KEY_00}ALTERNAR   {KEY_0A}MOVIMIENTOS",
+  "es": "{KEY_00}ALTERNAR {KEY_0A}MOV.",
   "fuente": "nuevo"
  },
  {
@@ -123040,7 +123040,7 @@
   "id": "0x88DE33",
   "clase": "suelto",
   "en": "The TOAD gave you a magical YOSHI\\nWHISTLE! It lets you summon a\\nYOSHI no matter where you are!",
-  "es": "¡El TOAD te ha dado un YOSHI WHISTLE\\nmágico! ¡Te permite invocar a un YOSHI\\ndondequiera que estés!",
+  "es": "¡El TOAD te ha dado un SILBATO YOSHI\\nmágico! ¡Te permite invocar a un YOSHI\\ndondequiera que estés!",
   "fuente": "nuevo"
  },
  {
@@ -123957,7 +123957,7 @@
   "id": "0x88F15A",
   "clase": "suelto",
   "en": "SERGEANT GUY was guarding the\\nBOWSER KEY. This is it! Take the key\\nback to the start and defeat BOWSER!",
-  "es": "SARGENTO GUYDO custodiaba la\\nLLAVE BOWSER. ¡Es esta! Lleva la llave\\nal inicio y ¡derrota a BOWSER!",
+  "es": "SARGENTO GUY custodiaba la\\nLLAVE BOWSER. ¡Es esta! Lleva la llave\\nal inicio y ¡derrota a BOWSER!",
   "fuente": "nuevo"
  },
  {
@@ -146781,5 +146781,55 @@
    "0x37DFE3"
   ],
   "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2AFB11",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER is fabulous.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes fabuloso.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE41A"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2AFE3E",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER is smart.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes listo.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE443"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B0A47",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER is cool.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes guay.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE495"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B1FAA",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER is my life.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes mi inspiración.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE4E7"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B29E8",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER I love.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes amable.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE539"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
  }
 ]

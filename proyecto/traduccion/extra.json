@@ -5298,5 +5298,55 @@
    "0x37DFE3"
   ],
   "fuente": "textos_v04"
+ },
+ {
+  "id": "0x2AFB11",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER is fabulous.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes fabuloso.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE41A"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2AFE3E",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER is smart.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes listo.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE443"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B0A47",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER is cool.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes guay.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE495"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B1FAA",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER is my life.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes mi inspiración.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE4E7"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x2B29E8",
+  "en": "{PLAYER} wrote down the secret code\\non the door.\\p“TRICK MASTER I love.”\\n… … … … … … … …\\pThe lock clicked open!",
+  "es": "{PLAYER} escribió el código secreto\\nen la puerta.\\p“El MAESTRO TRETA\\nes amable.”\\lY…\\p¡la puerta se ha abierto!",
+  "sitios": [
+   "0x2AE539"
+  ],
+  "clase": "dialogo",
+  "fuente": "oficial_1111"
  }
 ]
