@@ -2062,12 +2062,12 @@
    "21": "USURERA",
    "22": "USURERA",
    "23": "USURERA",
-   "24": "KINOPIO",
-   "25": "KINOPIO",
+   "24": "M. KINOPIO",
+   "25": "M. KINOPIO",
    "36": "CAP. TOAD",
    "42": "ESTELA",
    "43": "BOWSY",
-   "46": "KINOPIO",
+   "46": "M. KINOPIO",
    "54": "FESOR",
    "55": "FESOR",
    "56": "FESOR",
@@ -2143,7 +2143,12 @@
    "224": "GOOMBILÓN",
    "264": "ESTELA",
    "308": "GOOMBILÓN",
-   "309": "PARATROOPI"
+   "309": "PARATROOPI",
+   "24": "M. KINOPIO",
+   "69": "M. KINOPIO",
+   "171": "M. KINOPIO",
+   "197": "M. KINOPIO",
+   "83": "M. KINOPIO"
   }
  ],
  "decoracion": [

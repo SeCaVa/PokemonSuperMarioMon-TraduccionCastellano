@@ -5997,5 +5997,10 @@
   "id": "0x36E072",
   "es": "¡AAH! ¡¿MARIO?! Espera, cálmate,\\nse supone que debo estar aquí…\\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\\nen lugar del SEÑOR BOWSER. La PRINCESA\\llo invitó oficialmente a formar parte\\lde este llamado ’ALTO MANDO’, pero está\\lsiendo un tanto mal perdedor…\\l¡QUIERO DECIR, NO SE ENCUENTRA BIEN!\\p¡Y así! ¡Por eso estoy aquí!\\n¡Mis magistrales estrategias y yo\\lte derrotaremos por fin, MARIO!",
   "motivo": "v0.45: interjección inglesa adaptada y saltos sin cortes débiles"
+ },
+ {
+  "id": "0x2C6D5B",
+  "es": "Ya me encargo yo.\\pMAESTRO KINOPIO envió un folleto\\nexplicando cómo se juega todo.\\pSe lo he estado leyendo al PRÍNCIPE\\na la hora de dormir.",
+  "motivo": "v0.45: TOADSWORTH → MAESTRO KINOPIO, como en el resto del juego"
  }
 ]
