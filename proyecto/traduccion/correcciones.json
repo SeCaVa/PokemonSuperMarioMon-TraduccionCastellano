@@ -5924,7 +5924,7 @@
  {
   "id": "0x88F15A",
   "motivo": "v0.45: el mismo nombre que el hablante (nombre_recortado); saltos repartidos sin cortes débiles",
-  "es": "SARGENTO GUY custodiaba\\nla LLAVE BOWSER. ¡Es esta!\\nLlévala al inicio y ¡derrota a BOWSER!"
+  "es": "La LLAVE BOWSER la custodiaba\\nSARGENTO GUY. ¡Es esta! Llévala\\nal inicio y ¡derrota a BOWSER!"
  },
  {
   "id": "0x88C81C",
@@ -5934,12 +5934,72 @@
  {
   "id": "0x3534C3",
   "motivo": "v0.45: nombre en inglés (termino_juego_incoherente; CAPITÁN TOAD como en el resto); saltos repartidos sin cortes débiles",
-  "es": "¡¿Has sacado al CAPITÁN TOAD\\ndel Mundo 5?!?!?\\pPor favor, informa de este error\\nen el servidor de Discord de\\lToo Many Productions y explica\\lcómo lo has conseguido.\\pTe devuelvo al 5-1…"
+  "es": "¡¿Has sacado al CAPITÁN TOAD\\ndel Mundo 5?!?!?\\pPor favor, informa de este error\\nen el Discord de Too Many Productions\\ly explica cómo lo has conseguido.\\pTe devuelvo al 5-1…"
  },
  {
   "id": "0x88DE33",
   "de": "YOSHI WHISTLE",
   "a": "SILBATO YOSHI",
   "motivo": "v0.45: nombre en inglés (termino_juego_incoherente)"
+ },
+ {
+  "id": "0x2B9C82",
+  "de": "¡Wow,",
+  "a": "¡Hala,",
+  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
+ },
+ {
+  "id": "0x2DC4C8",
+  "de": "Awww…",
+  "a": "Jooo…",
+  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
+ },
+ {
+  "id": "0x2DC717",
+  "de": "Awww…",
+  "a": "Jooo…",
+  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
+ },
+ {
+  "id": "0x2EEA70",
+  "de": "¡GAH!",
+  "a": "¡AAH!",
+  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
+ },
+ {
+  "id": "0x333FBE",
+  "de": "¡Eek!",
+  "a": "¡Ay!",
+  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
+ },
+ {
+  "id": "0x3455B8",
+  "de": "Ugh…",
+  "a": "Agh…",
+  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
+ },
+ {
+  "id": "0x354213",
+  "de": "¡Hmph!",
+  "a": "¡Hum!",
+  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
+ },
+ {
+  "id": "0x354254",
+  "de": "¡Hmph!",
+  "a": "¡Hum!",
+  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
+ },
+ {
+  "id": "0x3545B7",
+  "de": "¡GAH!",
+  "a": "¡AAH!",
+  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
+ },
+ {
+  "id": "0x36E072",
+  "de": "¡GAH!",
+  "a": "¡AAH!",
+  "motivo": "v0.45: interjección inglesa adaptada (barrido interjeccion_ingles)"
  }
 ]

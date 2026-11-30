@@ -28662,7 +28662,7 @@
   "id": "0x2B9C82",
   "clase": "suelto",
   "en": "Wow MARIO, you’re already so good at\\nthis!",
-  "es": "¡Wow, MARIO, ya se te da genial\\nesto!",
+  "es": "¡Hala, MARIO, ya se te da genial\\nesto!",
   "fuente": "nuevo"
  },
  {
@@ -36852,7 +36852,7 @@
   "id": "0x2DC4C8",
   "clase": "dialogo",
   "en": "Awwww… Now I’m just full of\\nmud…",
-  "es": "Awww… Ahora solo tengo barro por\\ntodas partes…",
+  "es": "Jooo… Ahora solo tengo barro por\\ntodas partes…",
   "fuente": "nuevo"
  },
  {
@@ -36908,7 +36908,7 @@
   "id": "0x2DC717",
   "clase": "dialogo",
   "en": "Awww…",
-  "es": "Awww…",
+  "es": "Jooo…",
   "fuente": "nuevo"
  },
  {
@@ -41052,7 +41052,7 @@
   "id": "0x2EEA70",
   "clase": "dialogo",
   "en": "GAH! MARIO! You’re here too?!\\pLook, we’re not here to cause.\\nany trouble. Not that I need any\\lmore trouble with the PRINCE around.\\pIt’s already a lot to help my\\nhighness, so I cherish the times\\lthat I can just be a caretaker.\\pHere, something to not attract.\\nJUNIOR’s attention.",
-  "es": "¡GAH! ¡MARIO! ¿¡Tú también estás aquí!?\\pMira, no hemos venido a causar problemas.\\nNo es que necesite más líos con\\lel PRÍNCIPE cerca.\\pYa es bastante ayudar a mi alteza,\\nasí que valoro esos momentos en los que\\lsolo puedo ser cuidadora.\\pToma, algo para que no atraiga\\nla atención de JUNIOR.",
+  "es": "¡AAH! ¡MARIO! ¿¡Tú también estás aquí!?\\pMira, no hemos venido a causar problemas.\\nNo es que necesite más líos con\\lel PRÍNCIPE cerca.\\pYa es bastante ayudar a mi alteza,\\nasí que valoro esos momentos en los que\\lsolo puedo ser cuidadora.\\pToma, algo para que no atraiga\\nla atención de JUNIOR.",
   "fuente": "nuevo"
  },
  {
@@ -61161,7 +61161,7 @@
   "id": "0x333FBE",
   "clase": "tabla",
   "en": "Eek! I’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice!\\nI’ll do my best!",
-  "es": "¡Eek! ¡Soy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}!\\n¡Haré lo que pueda!",
+  "es": "¡Ay! ¡Soy el aprendiz n.º {STR_VAR_2} de {STR_VAR_1}!\\n¡Haré lo que pueda!",
   "fuente": "vanilla_sin_par",
   "sugerencia": "¡Eh! ¡Soy la aprendiz n.º {STR_VAR_2} de {STR_VAR_1}!\\n¡Haré lo que pueda!"
  },
@@ -64861,7 +64861,7 @@
   "id": "0x3455B8",
   "clase": "tabla",
   "en": "Urk…",
-  "es": "Ugh…",
+  "es": "Agh…",
   "fuente": "vanilla_sin_par",
   "sugerencia": "Bah…"
  },
@@ -68085,7 +68085,7 @@
   "id": "0x3534C3",
   "clase": "dialogo",
   "en": "You managed to get Captain Toad out of\\nWorld 5?!?!?\\pPlease report this bug to the Too Many\\nProductions discord server with steps\\lon how you accomplished it.\\pWarping you back 5-1…",
-  "es": "¡¿Has sacado al CAPITÁN TOAD\\ndel Mundo 5?!?!?\\pPor favor, informa de este error\\nen el servidor de Discord de\\lToo Many Productions y explica\\lcómo lo has conseguido.\\pTe devuelvo al 5-1…",
+  "es": "¡¿Has sacado al CAPITÁN TOAD\\ndel Mundo 5?!?!?\\pPor favor, informa de este error\\nen el Discord de Too Many Productions\\ly explica cómo lo has conseguido.\\pTe devuelvo al 5-1…",
   "fuente": "nuevo"
  },
  {
@@ -68239,14 +68239,14 @@
   "id": "0x354213",
   "clase": "dialogo",
   "en": "Hmph! I didn’t really trust those\\nKOOPAs that were here earlier!",
-  "es": "¡Hmph! ¡No me fiaba demasiado de esos\\nKOOPAs que había aquí antes!",
+  "es": "¡Hum! ¡No me fiaba demasiado de esos\\nKOOPAs que había aquí antes!",
   "fuente": "nuevo"
  },
  {
   "id": "0x354254",
   "clase": "dialogo",
   "en": "Eeeeeee!!! Ooo aaa!\\p(Hmph! I didn’t really trust those\\nKOOPAs that were here earlier!)",
-  "es": "¡¡¡Eeeeeee!!! ¡Ooo aaa!\\p(¡Hmph! ¡No me fiaba demasiado de esos\\nKOOPAs que había aquí antes!)",
+  "es": "¡¡¡Eeeeeee!!! ¡Ooo aaa!\\p(¡Hum! ¡No me fiaba demasiado de esos\\nKOOPAs que había aquí antes!)",
   "fuente": "nuevo"
  },
  {
@@ -68372,7 +68372,7 @@
   "id": "0x3545B7",
   "clase": "dialogo",
   "en": "GAH!",
-  "es": "¡GAH!",
+  "es": "¡AAH!",
   "fuente": "nuevo"
  },
  {
@@ -74623,7 +74623,7 @@
   "id": "0x36E072",
   "clase": "dialogo",
   "en": "GAH! MARIO?! Wait, I’m supposed to be\\nhere, calm down…\\pAhem! I, the honorable KAMEK, am here in\\nLORD BOWSER’S place. He was officially\\linvited by the PRINCESS to be a part of\\lthis so-called ’ELITE FOUR’, but he’s\\lbeing somewhat of a sore loser-I MEAN\\lHE’S NOT FEELING WELL!\\pAnd so! That is why I am here! Me and my\\nmasterful stratagems shall finally\\ldefeat you, MARIO!",
-  "es": "¡GAH! ¡¿MARIO?! Espera, se supone que\\ndebo estar aquí, cálmate…\\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\\nen lugar del SEÑOR BOWSER. La PRINCESA\\llo invitó oficialmente a formar parte\\lde este llamado ’ALTO MANDO’, pero\\lestá siendo un tanto mal perdedor…\\l¡QUIERO DECIR, NO SE ENCUENTRA BIEN!\\p¡Y así! ¡Por eso estoy aquí!\\n¡Mis magistrales estrategias y yo\\lte derrotaremos por fin, MARIO!",
+  "es": "¡AAH! ¡¿MARIO?! Espera, se supone que\\ndebo estar aquí, cálmate…\\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\\nen lugar del SEÑOR BOWSER. La PRINCESA\\llo invitó oficialmente a formar parte\\lde este llamado ’ALTO MANDO’, pero\\lestá siendo un tanto mal perdedor…\\l¡QUIERO DECIR, NO SE ENCUENTRA BIEN!\\p¡Y así! ¡Por eso estoy aquí!\\n¡Mis magistrales estrategias y yo\\lte derrotaremos por fin, MARIO!",
   "fuente": "nuevo"
  },
  {
@@ -123957,7 +123957,7 @@
   "id": "0x88F15A",
   "clase": "suelto",
   "en": "SERGEANT GUY was guarding the\\nBOWSER KEY. This is it! Take the key\\nback to the start and defeat BOWSER!",
-  "es": "SARGENTO GUY custodiaba\\nla LLAVE BOWSER. ¡Es esta!\\nLlévala al inicio y ¡derrota a BOWSER!",
+  "es": "La LLAVE BOWSER la custodiaba\\nSARGENTO GUY. ¡Es esta! Llévala\\nal inicio y ¡derrota a BOWSER!",
   "fuente": "nuevo"
  },
  {
@@ -144589,7 +144589,7 @@
  {
   "id": "0x35BBFF",
   "en": "I think I’m in the wrong universe, my\\nspell isn’t working.\\pHop, step, jump-jump, poo!\\pLet us cooperate, yeah-yeah, woo!\\pMagical spell is Ei-Ei-Poo!\\pSee, nothing!",
-  "es": "Creo que estoy en el universo\\nequivocado, mi hechizo no funciona.\\p¡Salto, paso, brinco-brinco, pu!\\p¡Cooperemos, yeah-yeah, uh!\\p¡El hechizo mágico es Ei-Ei-Pu!\\p¿Ves? ¡Nada!",
+  "es": "Creo que estoy en el universo\\nequivocado, mi hechizo no funciona.\\p¡Salto, paso, brinco-brinco, pu!\\p¡Cooperemos, ye-ye, uh!\\p¡El hechizo mágico es Ei-Ei-Pu!\\p¿Ves? ¡Nada!",
   "sitios": [
    "0x35BBEB"
   ],
