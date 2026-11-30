@@ -17,9 +17,9 @@ con los personajes y el mundo de Super Mario.
 2. Aplica el parche [`SuperMarioMon_ES.bps`](https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/latest)
    con el [parcheador web](https://secava.github.io/secava-parcheador/), con
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o con Floating IPS (Flips).
-3. El resultado es una ROM con **CRC32 `5A7F5804`**. Juega con cualquier emulador de GBA (mGBA recomendado).
+3. El resultado es una ROM con **CRC32 `4629C0C3`**. Juega con cualquier emulador de GBA (mGBA recomendado).
 
-Versión actual: **v0.44**. SHA-256 del parche: `0f65c0d62f87fe71eb678b868d1163c0dbab0e6fa7dede5a56de5ba99278f21f`.
+Versión actual: **v0.45**. SHA-256 del parche: `8176a3e0f0ef2e4cde3e6070b452d50fb88b3ded9b343cda374ca243e11cd27d`.
 
 El parche se aplica **directamente a Pokémon Emerald USA**: no hace falta aplicar antes el parche del hack en inglés,
 porque ya lo incluye.
@@ -79,9 +79,9 @@ the world of Super Mario.
 2. Apply the patch [`SuperMarioMon_ES.bps`](https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/latest)
    with the [web patcher](https://secava.github.io/secava-parcheador/),
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Floating IPS (Flips).
-3. The result is a ROM with **CRC32 `5A7F5804`**. Play it on any GBA emulator (mGBA recommended).
+3. The result is a ROM with **CRC32 `4629C0C3`**. Play it on any GBA emulator (mGBA recommended).
 
-Current version: **v0.44**. Patch SHA-256: `0f65c0d62f87fe71eb678b868d1163c0dbab0e6fa7dede5a56de5ba99278f21f`.
+Current version: **v0.45**. Patch SHA-256: `8176a3e0f0ef2e4cde3e6070b452d50fb88b3ded9b343cda374ca243e11cd27d`.
 
 The patch applies **directly to Pokémon Emerald USA**: you don't need the English hack patch first, it is already
 included.
