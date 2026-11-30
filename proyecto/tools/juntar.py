@@ -68,6 +68,15 @@ print('correcciones', nc)
 # textos que el inventario no vio (punteros de script sin alinear a mitad de otro «texto»)
 if os.path.exists(P + 'extra.json'):
     t += json.load(open(P + 'extra.json', encoding='utf-8'))
+# saltos recolocados (herramientas/recolocar_saltos.py, v0.45): mismas palabras, otro reparto; al final de todo para que
+# ningún repartir() de arriba los deshaga. Solo se aplica si el texto sigue siendo exactamente el de «antes».
+if os.path.exists(P + 'saltos.json'):
+    ns = 0
+    sal = {c['antes']: c['despues'] for c in json.load(open(P + 'saltos.json', encoding='utf-8'))}
+    for e in t:
+        if e.get('es') in sal:
+            e['es'] = sal[e['es']]; ns += 1
+    print('saltos recolocados', ns)
 json.dump(t, open(P + 'textos_build.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('oficial %d + lotes %d' % (sum(1 for e in t if e['es']) - n, n))
 

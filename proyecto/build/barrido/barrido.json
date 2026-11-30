@@ -48,8 +48,8 @@
 "nivel": "AVISO",
 "regla": "poke_sin_tilde",
 "dir": "0x157EE61",
-"huella": "#c1cdeb59",
-"es": "¡Debí imaginarlo, había un POKEY\\nescondido ahí dentro!\\pEn fin, gracias de todos modos por\\nencargarte de él. Ahora mi arbusto por\\lfin se podrá podar como es debido.",
+"huella": "#a9fd40b7",
+"es": "¡Debí imaginarlo, había un POKEY\\nescondido ahí dentro!\\pEn fin, gracias de todos modos\\npor encargarte de él. Ahora mi arbusto\\lpor fin se podrá podar como es debido.",
 "en": "I should have known a POKEY was hiding\\nin there!\\pWell, thanks anyway for taking care of\\nit. Now my bush can be trimmed properly.",
 "detalle": "«POKEY» sin tilde: va «Poké…»"
 },
@@ -461,38 +461,11 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1639787",
-"huella": "#4cd0b917",
-"es": "¿Qué pasa, qué pasa?\\pHe visto a un tipo muy sospechoso\\nmerodeando por el LABORATORIO del\\lPROF. COZMO…",
-"en": "Something’s happening,\\nand I don’t like it!\\pI’ve seen shady characters wandering\\nin and out of PROF. COZMO’s home…",
-"detalle": "línea que acaba en «del» (corte tras artículo/pronombre)"
-},
-{
-"nivel": "AVISO",
-"regla": "flecha",
-"dir": "0x163A53E",
-"huella": "#11624ac0",
-"es": "¿Qué es lo que está de moda? ¡Pues\\n“{STR_VAR_1}”, claro!\\p¡No puedo imaginarme lo que sería la\\nvida sin “{STR_VAR_1}”!",
-"en": "What’s in vogue? Why, it has to be\\n“{STR_VAR_1}”!\\pI can’t imagine what life would be like\\nwithout “{STR_VAR_1}”!",
-"detalle": "línea que acaba en «la» (corte tras artículo/pronombre)"
-},
-{
-"nivel": "AVISO",
-"regla": "flecha",
 "dir": "0x163B6FC",
 "huella": "#487526ee",
 "es": "¿Quieres un consejo?\\pDebes entrenar POKéMON\\nde distintos tipos de manera\\lequilibrada.\\pNo es buena idea tener un único\\nPOKéMON fuerte.\\pSi su tipo le pone en desventaja\\nen un combate, no tendrá\\lninguna oportunidad.",
 "en": "Want a tip for battling?\\pI’d say it’s raising different kinds\\nof POKéMON in a balanced manner.\\pIt’s no good to make just one\\nPOKéMON strong.\\pIf it has a type disadvantage,\\nit might not stand a chance.",
 "detalle": "palabra suelta en la última línea: «equilibrada.»"
-},
-{
-"nivel": "AVISO",
-"regla": "flecha",
-"dir": "0x163B8FD",
-"huella": "#e405d3b6",
-"es": "¡Chubidubidú!\\pAlgunos me llaman el “MACHACARROCAS”,\\npero me parece que no es respetuoso.\\pMerezco más consideración. Algo así\\ncomo el “MAESTRO GOLPE ROCA”.\\p¡Chubidubidú!\\pGuau, tus POKéMON parecen bastante\\nfuertes.\\p¡Así me gusta! ¡Como premio te doy\\nesta MÁQUINA OCULTA!",
-"en": "Woohoo!\\pI hear people call me the ROCK SMASH\\nGUY, but I find that sort of degrading.\\pI think I deserve a bit more respect,\\nlike maybe the ROCK SMASH DUDE.\\pWoohoo!\\pAnyways, your POKéMON look pretty\\nstrong.\\pI like that!\\nHere, take this HIDDEN MACHINE!",
-"detalle": "palabra suelta en la última línea: «fuertes.»"
 },
 {
 "nivel": "AVISO",
@@ -605,15 +578,6 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1584973",
-"huella": "#fd413678",
-"es": "¡Uuuuh, porque mola! Y es que no\\ntengo tanta distancia con la TIENDA\\lSETANUBE.\\p¡Asúmelo, no voy a parar! Mejor\\ninstala un tragaluz en vez de arreglar\\lel agujero esta vez.\\pBueno, ¿tienes listo mi pedido?",
-"en": "Uuuuh, because it’s awesome?\\nAnd I don’t have that kind of\\ldistance with the CLOUD CAP MART.\\pJust face it, I’m not going to stop.\\nYou should just install that skylight\\linstead of fixing the hole this time.\\pAnyway, do you have my order ready?",
-"detalle": "palabra suelta en la última línea: «SETANUBE.»"
-},
-{
-"nivel": "AVISO",
-"regla": "flecha",
 "dir": "0x163FD6A",
 "huella": "#cd25ff6a",
 "es": "¿Qué es esto?\\n¿Qué he hecho?\\p¡Anda, qué guay! Me he construido mi\\npropio cuartel general aquí gracias a\\lun movimiento POKéMON.\\p¡Tengo una idea! Te daré esta MT para\\nque tú también te construyas el tuyo.",
@@ -633,8 +597,8 @@
 "nivel": "AVISO",
 "regla": "espacios",
 "dir": "0x15D83DD",
-"huella": "#fee4347d",
-"es": "¡EE ee aa! (Vas a tener que ganar\\nCOMBATES SALVAJES si quieres llegar a\\lalgún sitio en este reino.\\p¡Y si no puedes mover una roca,\\ngolpea el bloque “!” para restablecerla!)",
+"huella": "#1fcd3dc2",
+"es": "¡EE ee aa! (Vas a tener que ganar\\nCOMBATES SALVAJES si quieres llegar\\la algún sitio en este reino.\\p¡Y si no puedes mover una roca,\\ngolpea el bloque “!” para restablecerla!)",
 "en": "EE ee aa! (You’re gonna have to win WILD\\nBATTLES if you wanna get anywhere in\\lthis kingdom.\\pOh and if you can’t move a boulder, hit\\nthe ! block to reset it!)",
 "detalle": "palabra repetida: «EE ee»"
 },
@@ -649,37 +613,28 @@
 },
 {
 "nivel": "AVISO",
-"regla": "flecha",
-"dir": "0x15EBF08",
-"huella": "#02bf161f",
-"es": "¿Piensas subir al segundo piso?\\nUn consejo: no tengas miedo de caerte.\\p¡Ah! Y siempre puedes HUIR de vuelta\\na esta zona de descanso, tú ya me\\lentiendes.",
-"en": "You thinking of proceeding to the\\nsecond floor? A word of advice: don’t\\lbe afraid to fall down.\\pOh, and you can also always ESCAPE back\\nto this rest area, if you know what I\\lmean.",
-"detalle": "palabra suelta en la última línea: «entiendes.»"
-},
-{
-"nivel": "AVISO",
-"regla": "flecha",
-"dir": "0x15EBF08",
-"huella": "#02bf161f",
-"es": "¿Piensas subir al segundo piso?\\nUn consejo: no tengas miedo de caerte.\\p¡Ah! Y siempre puedes HUIR de vuelta\\na esta zona de descanso, tú ya me\\lentiendes.",
-"en": "You thinking of proceeding to the\\nsecond floor? A word of advice: don’t\\lbe afraid to fall down.\\pOh, and you can also always ESCAPE back\\nto this rest area, if you know what I\\lmean.",
-"detalle": "línea que acaba en «me» (corte tras artículo/pronombre)"
-},
-{
-"nivel": "AVISO",
 "regla": "hijo_genero",
 "dir": "0x15F10E4",
-"huella": "#3838f975",
-"es": "¿Reconoces a {STR_VAR_1}? Es el que ni tú\\nni LUIGI escogisteis en el 1-1. Bueno,\\lsu hijo, para ser exactos. Anda, cógelo,\\l¡que te ayude en tu viaje!\\pAhora tengo que volver a\\nmis investigaciones. ¡Vuelve cuando\\lhayas conseguido las 151 CAPTURAS\\ldel REINO CHAMPIÑÓN!",
+"huella": "#008a22e6",
+"es": "¿Reconoces a {STR_VAR_1}? Es el que ni tú\\nni LUIGI escogisteis en el 1-1.\\lBueno, su hijo, para ser exactos.\\lAnda, cógelo, ¡que te ayude en tu viaje!\\pAhora tengo que volver\\na mis investigaciones.\\l¡Vuelve cuando hayas conseguido\\llas 151 CAPTURAS del REINO CHAMPIÑÓN!",
 "en": "Recognize that {STR_VAR_1}? It’s\\nthe one neither you nor LUIGI choose\\lback at 1-1! Well, their child, to be\\lprecise. Go ahead and take it, let it\\lhelp you on your journey!\\pNow then, I really must be returning to\\nmy research. Come back once you’ve\\lobtained all 151 CAPTURES of the\\lMUSHROOM KINGDOM!",
 "detalle": "«hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)"
 },
 {
 "nivel": "AVISO",
+"regla": "pegados",
+"dir": "0x15F27A8",
+"huella": "#5bb830ba",
+"es": "Me llamo Lux Thornton, más conocido\\nen internet como CannonsCreative\\lo Cannons.\\pTú lo llamas doxeo completo, yo lo llamo\\nbranding. No es lo mismo.\\pHe trabajado con Jacob Alpharad\\ndesde enero de 2022, haciendo\\lmods para vídeos y directos\\lcomo Too Many Types, Too Many Mods\\ly Draftlockes, junto a Alaina y Pez.\\pSoy desarrollador de videojuegos\\na tiempo completo y ahora mismo dirijo\\lun pequeño estudio con mis amigos.\\pMe encanta dibujar, escribir y hacer\\nvoces, y quiero seguir con eso\\len mi estudio personal cuando termine\\lSUPER MARIOMON.\\pPero ahora que el juego está terminado,\\n¡eso es lo que voy a hacer!\\pSi quieres saber más sobre mí,\\nvisita {COLOR 08}cannonscreative.dev{COLOR 02}.\\pAh, y si quieres que responda\\na tus preguntas de testeo por correo,\\lasegúrate de escribir al final ’¡Espero\\ltener noticias tuyas de nuevo!’.\\l¡Leo todos los correos que recibo!",
+"en": "My name is Lux Thornton, better known\\nonline as CannonsCreative or Cannons.\\pYou call it a full dox, I call it branding.\\nWe are not the same.\\pI’ve been working with Jacob Alpharad\\nsince January 2022, making mods for\\lvideos and streams like Too Many Types,\\lToo Many Mods, and Draftlockes with\\lAlaina and Pez.\\pI’m a full-time game developer, and\\ncurrently running a small studio with my\\lfriends.\\pI love to draw, write, and voice act, and\\nI wish to pursue that more with my\\lpersonal studio after finishing SUPER\\lMARIOMON.\\pBut now that the game is finished,\\nthat’s what I’ll be doing!\\pIf you wish to learn more about me, go\\nto {COLOR 08}cannonscreative.dev{COLOR 02}.\\pOh, and if you’d like me to respond to\\nyour playtest questions email, make\\lsure to write at the end ’Hope to hear\\lfrom you again!’ I read every email I\\lget!",
+"detalle": "palabras pegadas (¿marca de género o prefijo del motor?): «CannonsCreative»"
+},
+{
+"nivel": "AVISO",
 "regla": "calcos",
 "dir": "0x15F27A8",
-"huella": "#b861b3c9",
-"es": "Me llamo Lux Thornton, más conocido\\nen internet como CannonsCreative\\lo Cannons.\\pTú lo llamas doxeo completo, yo lo llamo\\nbranding. No es lo mismo.\\pHe trabajado con Jacob Alpharad desde\\nenero de 2022, haciendo mods para\\lvídeos y directos como Too Many Types,\\lToo Many Mods y Draftlockes, junto a\\lAlaina y Pez.\\pSoy desarrollador de videojuegos a\\ntiempo completo y ahora mismo dirijo\\lun pequeño estudio con mis amigos.\\pMe encanta dibujar, escribir y hacer\\nvoces, y quiero seguir con eso en\\lmi estudio personal cuando termine\\lSUPER MARIOMON.\\pPero ahora que el juego está terminado,\\n¡eso es lo que voy a hacer!\\pSi quieres saber más sobre mí,\\nvisita {COLOR 08}cannonscreative.dev{COLOR 02}.\\pAh, y si quieres que responda a\\ntus preguntas de testeo por correo,\\lasegúrate de escribir al final ’¡Espero\\ltener noticias tuyas de nuevo!’.\\l¡Leo todos los correos que recibo!",
+"huella": "#5bb830ba",
+"es": "Me llamo Lux Thornton, más conocido\\nen internet como CannonsCreative\\lo Cannons.\\pTú lo llamas doxeo completo, yo lo llamo\\nbranding. No es lo mismo.\\pHe trabajado con Jacob Alpharad\\ndesde enero de 2022, haciendo\\lmods para vídeos y directos\\lcomo Too Many Types, Too Many Mods\\ly Draftlockes, junto a Alaina y Pez.\\pSoy desarrollador de videojuegos\\na tiempo completo y ahora mismo dirijo\\lun pequeño estudio con mis amigos.\\pMe encanta dibujar, escribir y hacer\\nvoces, y quiero seguir con eso\\len mi estudio personal cuando termine\\lSUPER MARIOMON.\\pPero ahora que el juego está terminado,\\n¡eso es lo que voy a hacer!\\pSi quieres saber más sobre mí,\\nvisita {COLOR 08}cannonscreative.dev{COLOR 02}.\\pAh, y si quieres que responda\\na tus preguntas de testeo por correo,\\lasegúrate de escribir al final ’¡Espero\\ltener noticias tuyas de nuevo!’.\\l¡Leo todos los correos que recibo!",
 "en": "My name is Lux Thornton, better known\\nonline as CannonsCreative or Cannons.\\pYou call it a full dox, I call it branding.\\nWe are not the same.\\pI’ve been working with Jacob Alpharad\\nsince January 2022, making mods for\\lvideos and streams like Too Many Types,\\lToo Many Mods, and Draftlockes with\\lAlaina and Pez.\\pI’m a full-time game developer, and\\ncurrently running a small studio with my\\lfriends.\\pI love to draw, write, and voice act, and\\nI wish to pursue that more with my\\lpersonal studio after finishing SUPER\\lMARIOMON.\\pBut now that the game is finished,\\nthat’s what I’ll be doing!\\pIf you wish to learn more about me, go\\nto {COLOR 08}cannonscreative.dev{COLOR 02}.\\pOh, and if you’d like me to respond to\\nyour playtest questions email, make\\lsure to write at the end ’Hope to hear\\lfrom you again!’ I read every email I\\lget!",
 "detalle": "calco «Too»: palabra inglesa alargada o suelta dentro de texto castellano: «también», «tan»… con el mismo alargamiento si es un tic del personaje"
 },
@@ -1371,8 +1326,8 @@
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
 "dir": "0x156AC70",
-"huella": "#3f0cf4cf",
-"es": "Ya me encargo yo.\\pTOADSWORTH envió un folleto explicando\\ncómo se juega todo.\\pSe lo he estado leyendo al PRÍNCIPE a\\nla hora de dormir.",
+"huella": "#760bf3c7",
+"es": "Ya me encargo yo.\\pTOADSWORTH envió un folleto explicando\\ncómo se juega todo.\\pSe lo he estado leyendo al PRÍNCIPE\\na la hora de dormir.",
 "en": "No need, I’m already on it.\\pTOADSWORTH sent out a pamphlet\\nexplaining how everything plays.\\pI’ve been reading it to the PRINCE for\\nbedtime.",
 "detalle": "«TOADSWORTH» se queda en inglés; la tabla del juego dice «M. KINOPIO» [nombre_en_ingles:TOADSWORTH]"
 },
@@ -1855,6 +1810,51 @@
 },
 {
 "nivel": "AVISO",
+"regla": "genero_escena",
+"dir": "0x157CF96",
+"huella": "#14748fe0",
+"es": "¡Recuerda, tienes que ganar al menos\\n15 MONEDAS MORADAS!\\pSi no lo consigues o te arruinas,\\nbueno, digamos que hay otro juego\\len el que soy bastante bueno.",
+"en": "Remember, you need to earn at least 15\\nPURPLE COINS!\\pIf you can’t do it or go broke, well,\\nlet’s just say there’s another game I’m\\lpretty good at.",
+"detalle": "«soy bastante bueno»: el inglés no dice el sexo de quien habla; decidirlo MIRANDO EL SPRITE en la escena y no en masculino por defecto (FFVI v0.83: la madre «enferma», «esta humana»)"
+},
+{
+"nivel": "AVISO",
+"regla": "genero_escena",
+"dir": "0x15802A9",
+"huella": "#84d722d3",
+"es": "Eh, hermano… Soy LUIGI. Te escribo esta\\ncarta para decirte que estoy harto\\lde que salgas de aventuras sin mí.\\l¡Así que me largo! ¡Ya no seguiré\\latrapado en tu sombra!",
+"en": "Hey bro… This is LUIGI. I’m writing this\\nletter to let you know that I’m sick of\\lyou going out on so many adventures\\lwithout me! And so I’m leaving! No\\llonger will I be stuck in your shadow!",
+"detalle": "«estoy harto»: el inglés no dice el sexo de quien habla; decidirlo MIRANDO EL SPRITE en la escena y no en masculino por defecto (FFVI v0.83: la madre «enferma», «esta humana»)"
+},
+{
+"nivel": "AVISO",
+"regla": "genero_escena",
+"dir": "0x15372E2",
+"huella": "#79225eef",
+"es": "Me estás poniendo los pelos de punta…\\p¿Dices que han despertado tanto\\na GROUDON como a KYOGRE?\\pSe cuenta que la PRISMA AZUL\\ny la PRISMA ROJO sofocaron la ira\\lde esos dos POKéMON…\\pTambién se asegura que el auténtico\\ndueño de las ESFERAS sigue vivo.\\pSin embargo, nadie sabe a quién o a qué\\npertenecen las ESFERAS.\\pPodría ser un humano, o incluso\\nun POKéMON. Vete tú a saber…",
+"en": "Oh, my goodness…\\pYou say that both GROUDON and KYOGRE\\nhave been awakened?\\pIt is said that the BLUE ORB and\\nthe RED ORB quelled the rage of\\lthe two POKéMON…\\pIt is also said that the true owner\\nof the ORBS still exists.\\pHowever, no one knows who, or what\\nexactly, the ORBS belong to.\\pIt could be a human, or perhaps\\na POKéMON, but no one knows.",
+"detalle": "«un humano»: el inglés no dice el sexo de esa persona; decidirlo MIRANDO EL SPRITE en la escena y no en masculino por defecto (FFVI v0.83: la madre «enferma», «esta humana»)"
+},
+{
+"nivel": "AVISO",
+"regla": "genero_escena",
+"dir": "0x15D71B9",
+"huella": "#63d81df0",
+"es": "¡Soy CAPITÁN TOAD! Y no preguntes cómo,\\npero estoy atrapado aquí.\\p¿Crees que podrías encontrar la forma\\nde salvarme? ¡Te lo compensaré!",
+"en": "I’m CAPTAIN TOAD! And don’t ask how, but\\nI’m stuck here.\\pDo you think you could find a way to\\nsave me? I’ll make it worth your while!",
+"detalle": "«estoy atrapado»: el inglés no dice el sexo de quien habla; decidirlo MIRANDO EL SPRITE en la escena y no en masculino por defecto (FFVI v0.83: la madre «enferma», «esta humana»)"
+},
+{
+"nivel": "AVISO",
+"regla": "genero_escena",
+"dir": "0x15EF920",
+"huella": "#94346dc2",
+"es": "Estaba tan cegado por la competición\\nque no me di cuenta de que también\\lpodía tener mi propio deseo.\\p¡Gracias por recordarme que TENGO OCHO\\nESTRELLAS DE PODER Y TÚ NO!",
+"en": "I was so blinded by competition that I\\ndidn’t realize I could have my own wish.\\pThank you for reminding me that I HAVE\\nEIGHT POWER STARS AND YOU DON’T!",
+"detalle": "«Estaba tan cegado»: el inglés no dice el sexo de quien habla; decidirlo MIRANDO EL SPRITE en la escena y no en masculino por defecto (FFVI v0.83: la madre «enferma», «esta humana»)"
+},
+{
+"nivel": "AVISO",
 "regla": "frase_variantes",
 "dir": "0x1616FA2",
 "huella": "#f19b1256",
@@ -2010,8 +2010,8 @@
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
 "dir": "0x153EEF0",
-"huella": "#1907237b",
-"es": "Las SALAS BATALLA de COMBATE\\nINDIVIDUAL de la TORRE BATALLA\\lson instalaciones para combates\\lindividuales con tres CAPTURAS.\\pHay muchas SALAS BATALLA de COMBATE\\nINDIVIDUAL en la TORRE BATALLA para\\lcombates por equipos.\\pEn cada una de las SALAS BATALLA\\nde COMBATE INDIVIDUAL te esperan\\lsiete ENTRENADORES.\\pSi logras vencerlos a todos, ganarás\\npuntos batalla.\\pSi quieres interrumpir tu desafío,\\nguarda la partida.\\pSi no guardas antes de interrumpirlo,\\ntu desafío quedará descalificado.",
+"huella": "#704c1f24",
+"es": "Las SALAS BATALLA de COMBATE\\nINDIVIDUAL de la TORRE BATALLA\\lson instalaciones para combates\\lindividuales con tres CAPTURAS.\\pHay muchas SALAS BATALLA de COMBATE\\nINDIVIDUAL en la TORRE BATALLA\\lpara combates por equipos.\\pEn cada una de las SALAS BATALLA\\nde COMBATE INDIVIDUAL te esperan\\lsiete ENTRENADORES.\\pSi logras vencerlos a todos, ganarás\\npuntos batalla.\\pSi quieres interrumpir tu desafío,\\nguarda la partida.\\pSi no guardas antes de interrumpirlo,\\ntu desafío quedará descalificado.",
 "en": "The BATTLE TOWER’s SINGLE BATTLE\\nROOMS are facilities for conducting\\lSINGLE BATTLES with three CAPTURES.\\pThere are many SINGLE BATTLE ROOMS\\nin the BATTLE TOWER for team battles.\\pIn each of the SINGLE BATTLE ROOMS,\\nseven TRAINERS await your challenge.\\pIf you manage to defeat all seven,\\nyou will earn Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
 "detalle": "el inglés dice «Battle Points» y el juego lo traduce «PUNTOS de BATALLA» en los demás textos; aquí no sale"
 },

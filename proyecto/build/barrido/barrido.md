@@ -1,6 +1,6 @@
 # Barrido automático
 
-- ROM barrida: supermariomon_es.gba, CRC32 58062C0D
+- ROM barrida: supermariomon_es.gba, CRC32 4F98B02D
 - ROM supermariomon_es.gba (BPEE, EM): 20558 textos apuntados; emparejado con el inglés: sí (23902 sitios comunes)
 - Términos oficiales: lugar 178, concurso 5
 - Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 29, listados aparte y sin contar
@@ -27,7 +27,7 @@
 - Textos de la vanilla emparejados inglés → castellano: 3372
 - Gráficos LZ77 que cambian entre vanilla EN y ES: 66
 
-**0 ERROR · 253 AVISO · 164 aceptados en excepciones** (· 28 dudosos, no cuentan)
+**0 ERROR · 253 AVISO · 157 aceptados en excepciones** (· 28 dudosos, no cuentan)
 
 Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la huella va tras la dirección.
 
@@ -39,8 +39,9 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | easychat | 1 | ~880 palabras del Easy Chat en inglés (Lazarus) |
 | AVISO | espacios | 5 | Dobles espacios y palabras repetidas en RR |
 | AVISO | ficha_huevo_ancho | 1 | SoulGold v0.992 (jugadores, 30-nov): «Parece que este Huevo va a tardar» cortado en la ficha |
-| AVISO | flecha | 27 | Flecha cortada / cajas que no caben (todas las traducciones) |
+| AVISO | flecha | 21 | Flecha cortada / cajas que no caben (todas las traducciones) |
 | AVISO | frase_variantes | 1 |  |
+| AVISO | genero_escena | 5 |  |
 | AVISO | grafico_ingles | 8 | Buscador de la Pokédex, DexNav y «TUNING» de SoulGold (smol); Casino: «CREDIT», «A:FLAP», «PRESS A» y el fondo del Pachinko sin comprimir («CREDITS») |
 | AVISO | grafico_ingles_pantalla | 1 | Derby del Casino de SoulGold: rótulos que solo se forman con el tilemap (BET, PAYOUT, SPECIES…); fondos montados de los minijuegos |
 | AVISO | hijo_genero | 4 | «hija/hijo» al revés en boca de los padres del rival de otro sexo (SoulGold: comodín de género invertido) |
@@ -48,7 +49,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | ingles_literal | 8 | Lazarus 0.995: « was made!» de la Licuadora en inglés (literal de ldr 0xD7974, texto corto que no ve «ingles») |
 | AVISO | nombre_en_ingles | 5 | SoulGold v0.76: «Wellspring Mask» en inglés dentro de su descripción (la tabla dice Máscara Fuente); Unbound «Magnolia Cafe» |
 | AVISO | palabra_partida_guion | 21 | SoulGold «eléc-/trico» 0x1FFDCEC, Odyssey v0.21: palabra partida con guion a final de línea |
-| AVISO | pegados | 2 | «rivalaudino», «hundidCharmander» |
+| AVISO | pegados | 3 | «rivalaudino», «hundidCharmander» |
 | AVISO | pieza_pisada | 4 | «MEDALL» con basura en la tarjeta de Ghost Grey: piezas 0xC0-0xCF que pisan las medallas |
 | AVISO | plural_cfru | 4 | Unbound v1.13 «Polvo Máx.s» y Radical Red v1.01 «Imánes»/«Pociónes»: el plural inglés del CFRU añade «s» a cualquier nombre de objeto |
 | AVISO | poke_sin_tilde | 2 | «Poke Ball» sin tilde en Ghost Grey |
@@ -73,7 +74,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x15DCD12` `#4848d46e` calco «Too»: palabra inglesa alargada o suelta dentro de texto castellano: «también», «tan»… con el mismo alargamiento si es un tic del personaje  
   ES: ¡¿Has sacado al CAPITÁN TOAD\ndel Mundo 5?!?!?\pPor favor, informa de este error\nen el Discord de Too Many Productions\ly explica cómo lo has conseguido.\pTe d  
   EN: You managed to get Captain Toad out of\nWorld 5?!?!?\pPlease report this bug to the Too Many\nProductions discord server with steps\lon how you accomplished it.
-- `0x15F27A8` `#b861b3c9` calco «Too»: palabra inglesa alargada o suelta dentro de texto castellano: «también», «tan»… con el mismo alargamiento si es un tic del personaje  
+- `0x15F27A8` `#5bb830ba` calco «Too»: palabra inglesa alargada o suelta dentro de texto castellano: «también», «tan»… con el mismo alargamiento si es un tic del personaje  
   ES: Me llamo Lux Thornton, más conocido\nen internet como CannonsCreative\lo Cannons.\pTú lo llamas doxeo completo, yo lo llamo\nbranding. No es lo mismo.\pHe traba  
   EN: My name is Lux Thornton, better known\nonline as CannonsCreative or Cannons.\pYou call it a full dox, I call it branding.\nWe are not the same.\pI’ve been worki
 ### codigos (1)
@@ -244,8 +245,8 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x16235F2` `#dc58e35c` doble espacio  
   ES: {KEY_00}MODO FORMA  {KEY_04}EVOS  
   EN: {KEY_00}FORM MODE  {KEY_04}EVOs
-- `0x15D83DD` `#fee4347d` palabra repetida: «EE ee»  
-  ES: ¡EE ee aa! (Vas a tener que ganar\nCOMBATES SALVAJES si quieres llegar a\lalgún sitio en este reino.\p¡Y si no puedes mover una roca,\ngolpea el bloque “!” para  
+- `0x15D83DD` `#1fcd3dc2` palabra repetida: «EE ee»  
+  ES: ¡EE ee aa! (Vas a tener que ganar\nCOMBATES SALVAJES si quieres llegar\la algún sitio en este reino.\p¡Y si no puedes mover una roca,\ngolpea el bloque “!” para  
   EN: EE ee aa! (You’re gonna have to win WILD\nBATTLES if you wanna get anywhere in\lthis kingdom.\pOh and if you can’t move a boulder, hit\nthe ! block to reset it!
 - `0x15F3528` `#7d95f7a5` espacio antes de signo  
   ES: ¡Dato curioso número 4!\pAlgunos sprites shiny tienen referencias\no detalles secretos.\p¿Oh, esperas que te diga cuáles son?\nEso le quita la gracia.\p¿No me c  
@@ -254,7 +255,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x161DF7E` `#9778e58a` texto del Huevo en la ficha de 138 px y 2 líneas; la caja admite lo del inglés más ancho (135 px, sin saltos automáticos): se corta («va a| tardar», SoulGold 30-nov). Acortar o partir  
   ES: Parece que a este HUEVO le\nva a costar mucho abrirse.  
   EN: It looks like this EGG will\ntake a long time to hatch.
-### flecha (27)
+### flecha (21)
 - `0x1638922` `#6f7eb44a` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: Éste es el archiconocido\nHALL de las CLASIFICACIONES.\pAquí es donde inmortalizamos a los\nENTRENADORES que dejan récords\linolvidables en el FRENTE de BATALLA  
   EN: This is the RANKING HALL.\pThis is where we recognize the immortal\nTRAINERS who left great records in\lBATTLE FRONTIER events.
@@ -271,18 +272,9 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   EN: Greetings!\nIt’s time for POKéMON NEWS.\pSLATEPORT’s most popular kind of guy,\nthe ENERGY GURU, is in the news again!\pHe promises to, “Stupendously go for\nit
 - `0x1FB762C` `#dd10111f` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¿Eh? ¿Me hablas a mí?\nSoy el PROGRAMADOR.\pMe pregunto cómo serán las\nTRAGAPERRAS por aquí…\pPor cierto, la traducción al castellano\nes obra de {STR_VAR_1}.
-- `0x1639787` `#4cd0b917` línea que acaba en «del» (corte tras artículo/pronombre)  
-  ES: ¿Qué pasa, qué pasa?\pHe visto a un tipo muy sospechoso\nmerodeando por el LABORATORIO del\lPROF. COZMO…  
-  EN: Something’s happening,\nand I don’t like it!\pI’ve seen shady characters wandering\nin and out of PROF. COZMO’s home…
-- `0x163A53E` `#11624ac0` línea que acaba en «la» (corte tras artículo/pronombre)  
-  ES: ¿Qué es lo que está de moda? ¡Pues\n“{STR_VAR_1}”, claro!\p¡No puedo imaginarme lo que sería la\nvida sin “{STR_VAR_1}”!  
-  EN: What’s in vogue? Why, it has to be\n“{STR_VAR_1}”!\pI can’t imagine what life would be like\nwithout “{STR_VAR_1}”!
 - `0x163B6FC` `#487526ee` palabra suelta en la última línea: «equilibrada.»  
   ES: ¿Quieres un consejo?\pDebes entrenar POKéMON\nde distintos tipos de manera\lequilibrada.\pNo es buena idea tener un único\nPOKéMON fuerte.\pSi su tipo le pone e  
   EN: Want a tip for battling?\pI’d say it’s raising different kinds\nof POKéMON in a balanced manner.\pIt’s no good to make just one\nPOKéMON strong.\pIf it has a ty
-- `0x163B8FD` `#e405d3b6` palabra suelta en la última línea: «fuertes.»  
-  ES: ¡Chubidubidú!\pAlgunos me llaman el “MACHACARROCAS”,\npero me parece que no es respetuoso.\pMerezco más consideración. Algo así\ncomo el “MAESTRO GOLPE ROCA”.\p  
-  EN: Woohoo!\pI hear people call me the ROCK SMASH\nGUY, but I find that sort of degrading.\pI think I deserve a bit more respect,\nlike maybe the ROCK SMASH DUDE.\p
 - `0x163BA99` `#28f184f5` línea que acaba en «un» (corte tras artículo/pronombre)  
   ES: ¿Sabes que puedes luchar contra un\namigo en el COLISEO?\pCuando consigues un récord, lo ponen\nen la pared para que lo vean todos.\pImagínate el papelón si pie  
   EN: Did you know that you can link battle\nat the COLOSSEUM here?\pThey put up your record on the wall\nfor everyone to see.\pIt’s embarrassing if you lose more\nof
@@ -309,21 +301,12 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x163EBE0` `#7e59ad7d` línea que acaba en «os» (corte tras artículo/pronombre)  
   ES: Hay una copia de SUPER MARIO BROS. 3\nen la NES.\pAl lado hay otra copia de\nSUPER MARIO BROS. 3 con una nota.\p“¡Enhorabuena, CAMPEÓN C.A.P. LUIGI!\n¡Espero qu  
   EN: There’s a copy of SUPER MARIO BROS. 3\nin the NES.\pThere’s another copy of SUPER MARIO\nBROS. 3 next to it with a note attached.\p’Congratulations C.A.P. CHAMP
-- `0x1584973` `#fd413678` palabra suelta en la última línea: «SETANUBE.»  
-  ES: ¡Uuuuh, porque mola! Y es que no\ntengo tanta distancia con la TIENDA\lSETANUBE.\p¡Asúmelo, no voy a parar! Mejor\ninstala un tragaluz en vez de arreglar\lel ag  
-  EN: Uuuuh, because it’s awesome?\nAnd I don’t have that kind of\ldistance with the CLOUD CAP MART.\pJust face it, I’m not going to stop.\nYou should just install th
 - `0x163FD6A` `#cd25ff6a` línea que acaba en «mi» (corte tras artículo/pronombre)  
   ES: ¿Qué es esto?\n¿Qué he hecho?\p¡Anda, qué guay! Me he construido mi\npropio cuartel general aquí gracias a\lun movimiento POKéMON.\p¡Tengo una idea! Te daré est  
   EN: What’s that?\nWhat am I doing?\pI’m thinking about making my own room\nhere using a POKéMON move.\pI know! I’ll give you this TM.\nWill you use it to make your 
 - `0x163FE7A` `#4352997d` línea que acaba en «un» (corte tras artículo/pronombre)  
   ES: ¡Hola! Tú has participado en un\nCONCURSO POKéMON, ¿verdad?\lSe ve por los POKéMON que tienes.\pSoy reportero. Trabajo en una historia\nsobre los CONCURSOS POKé  
   EN: Oh, hello! You were in a POKéMON\nCONTEST, weren’t you?\lIt’s easy to tell from your POKéMON.\pI’m a reporter. I’m working on a story\non POKéMON CONTESTS.\pIf 
-- `0x15EBF08` `#02bf161f` palabra suelta en la última línea: «entiendes.»  
-  ES: ¿Piensas subir al segundo piso?\nUn consejo: no tengas miedo de caerte.\p¡Ah! Y siempre puedes HUIR de vuelta\na esta zona de descanso, tú ya me\lentiendes.  
-  EN: You thinking of proceeding to the\nsecond floor? A word of advice: don’t\lbe afraid to fall down.\pOh, and you can also always ESCAPE back\nto this rest area, i
-- `0x15EBF08` `#02bf161f` línea que acaba en «me» (corte tras artículo/pronombre)  
-  ES: ¿Piensas subir al segundo piso?\nUn consejo: no tengas miedo de caerte.\p¡Ah! Y siempre puedes HUIR de vuelta\na esta zona de descanso, tú ya me\lentiendes.  
-  EN: You thinking of proceeding to the\nsecond floor? A word of advice: don’t\lbe afraid to fall down.\pOh, and you can also always ESCAPE back\nto this rest area, i
 - `0x16413F3` `#6f3abfe4` línea que acaba en «me» (corte tras artículo/pronombre)  
   ES: … … … … … ¡Pip!\p\nHa llamado a NEW DONK COMPUTING\lSOLUTIONS. Deje su mensaje.\p\l{FONT 00}Venga, tío, tú puedes.\p\l{FONT 01}¿Eres un Kong? ¡Porque me\ntienes  
   EN: … … … … … Beep!\p\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\p\l{FONT 00}Ok bro you got this.\p\l{FONT 01}Are you a Kong? Because I
@@ -337,6 +320,22 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x1616FA2` `#f19b1256` «{PH_20} sent out\n{RIVAL}!» tiene 3 traducciones: «¡{PH_20} envió\na {RIVAL}!» ×3 (0x1616FA2, 0x1616FF7, 0x1616FE7); «¡{RIVAL} es la CAPTURA enviada \npor {PH_1C} {PH_1D}!» ×2 (0x1616F44, 0x161B951); «¡{PH_1C} {PH_1D} ha sacado\na {PH_00}!» ×1 (0x1616F8B)  
   ES: ¡{PH_20} envió\na {RIVAL}!  
   EN: {PH_20} sent out\n{RIVAL}!
+### genero_escena (5)
+- `0x157CF96` `#14748fe0` «soy bastante bueno»: el inglés no dice el sexo de quien habla; decidirlo MIRANDO EL SPRITE en la escena y no en masculino por defecto (FFVI v0.83: la madre «enferma», «esta humana»)  
+  ES: ¡Recuerda, tienes que ganar al menos\n15 MONEDAS MORADAS!\pSi no lo consigues o te arruinas,\nbueno, digamos que hay otro juego\len el que soy bastante bueno.  
+  EN: Remember, you need to earn at least 15\nPURPLE COINS!\pIf you can’t do it or go broke, well,\nlet’s just say there’s another game I’m\lpretty good at.
+- `0x15802A9` `#84d722d3` «estoy harto»: el inglés no dice el sexo de quien habla; decidirlo MIRANDO EL SPRITE en la escena y no en masculino por defecto (FFVI v0.83: la madre «enferma», «esta humana»)  
+  ES: Eh, hermano… Soy LUIGI. Te escribo esta\ncarta para decirte que estoy harto\lde que salgas de aventuras sin mí.\l¡Así que me largo! ¡Ya no seguiré\latrapado en   
+  EN: Hey bro… This is LUIGI. I’m writing this\nletter to let you know that I’m sick of\lyou going out on so many adventures\lwithout me! And so I’m leaving! No\llong
+- `0x15372E2` `#79225eef` «un humano»: el inglés no dice el sexo de esa persona; decidirlo MIRANDO EL SPRITE en la escena y no en masculino por defecto (FFVI v0.83: la madre «enferma», «esta humana»)  
+  ES: Me estás poniendo los pelos de punta…\p¿Dices que han despertado tanto\na GROUDON como a KYOGRE?\pSe cuenta que la PRISMA AZUL\ny la PRISMA ROJO sofocaron la ir  
+  EN: Oh, my goodness…\pYou say that both GROUDON and KYOGRE\nhave been awakened?\pIt is said that the BLUE ORB and\nthe RED ORB quelled the rage of\lthe two POKéMON…
+- `0x15D71B9` `#63d81df0` «estoy atrapado»: el inglés no dice el sexo de quien habla; decidirlo MIRANDO EL SPRITE en la escena y no en masculino por defecto (FFVI v0.83: la madre «enferma», «esta humana»)  
+  ES: ¡Soy CAPITÁN TOAD! Y no preguntes cómo,\npero estoy atrapado aquí.\p¿Crees que podrías encontrar la forma\nde salvarme? ¡Te lo compensaré!  
+  EN: I’m CAPTAIN TOAD! And don’t ask how, but\nI’m stuck here.\pDo you think you could find a way to\nsave me? I’ll make it worth your while!
+- `0x15EF920` `#94346dc2` «Estaba tan cegado»: el inglés no dice el sexo de quien habla; decidirlo MIRANDO EL SPRITE en la escena y no en masculino por defecto (FFVI v0.83: la madre «enferma», «esta humana»)  
+  ES: Estaba tan cegado por la competición\nque no me di cuenta de que también\lpodía tener mi propio deseo.\p¡Gracias por recordarme que TENGO OCHO\nESTRELLAS DE POD  
+  EN: I was so blinded by competition that I\ndidn’t realize I could have my own wish.\pThank you for reminding me that I HAVE\nEIGHT POWER STARS AND YOU DON’T!
 ### grafico_ingles (8)
 - `0x49F3C0` `#12b2b710` gráfico LZ77 0x49F3C0 igual al inglés; el OCR lee: MAIN (mirar a ojo)  
   ES: MAIN
@@ -367,8 +366,8 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x154116B` `#a9615d7b` «hija» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
   ES: ¡Venga, hija mía!\n¡Vete y gana unos combates por papá!\pEres igualita a tu madre,\n¡contigo no va a poder nadie!  
   EN: Go on, my baby sweetie!\nGo rack up some wins for Daddy!\pYou’re just like your mother,\nso you’ll be dominating!
-- `0x15F10E4` `#3838f975` «hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
-  ES: ¿Reconoces a {STR_VAR_1}? Es el que ni tú\nni LUIGI escogisteis en el 1-1. Bueno,\lsu hijo, para ser exactos. Anda, cógelo,\l¡que te ayude en tu viaje!\pAhora t  
+- `0x15F10E4` `#008a22e6` «hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
+  ES: ¿Reconoces a {STR_VAR_1}? Es el que ni tú\nni LUIGI escogisteis en el 1-1.\lBueno, su hijo, para ser exactos.\lAnda, cógelo, ¡que te ayude en tu viaje!\pAhora t  
   EN: Recognize that {STR_VAR_1}? It’s\nthe one neither you nor LUIGI choose\lback at 1-1! Well, their child, to be\lprecise. Go ahead and take it, let it\lhelp you o
 ### ingles (9)
 - `0x320088` `#643a4c40` sin traducir (el mismo texto está traducido en otro sitio: ¿copia vieja sin uso? comprobar quién la apunta)  
@@ -410,8 +409,8 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x161BFDB` `#48920336` «MYSTERY GIFT» se queda en inglés; la tabla del juego dice «REGALO MIST.» [nombre_en_ingles:MYSTERY GIFT]  
   ES: MYSTERY GIFT no se puede usar mientras\nel Adaptador inalámbrico esté conectado.  
   EN: MYSTERY GIFT can’t be used while\nthe Wireless Adapter is attached.
-- `0x156AC70` `#3f0cf4cf` «TOADSWORTH» se queda en inglés; la tabla del juego dice «M. KINOPIO» [nombre_en_ingles:TOADSWORTH]  
-  ES: Ya me encargo yo.\pTOADSWORTH envió un folleto explicando\ncómo se juega todo.\pSe lo he estado leyendo al PRÍNCIPE a\nla hora de dormir.  
+- `0x156AC70` `#760bf3c7` «TOADSWORTH» se queda en inglés; la tabla del juego dice «M. KINOPIO» [nombre_en_ingles:TOADSWORTH]  
+  ES: Ya me encargo yo.\pTOADSWORTH envió un folleto explicando\ncómo se juega todo.\pSe lo he estado leyendo al PRÍNCIPE\na la hora de dormir.  
   EN: No need, I’m already on it.\pTOADSWORTH sent out a pamphlet\nexplaining how everything plays.\pI’ve been reading it to the PRINCE for\nbedtime.
 - `0x15D94E2` `#4f5da63a` «CHAMPION» se queda en inglés; la tabla del juego dice «CAMPEÓN» [nombre_en_ingles:CHAMPION]  
   ES: ¡UF! Sigo sin estar a tu altura,\nMARIO. ¡Es de lo más frustrante!\lParece que nunca voy a poder plantarle\lcara al CHAMPION, pero supongo que\llas reglas son l  
@@ -486,11 +485,14 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x1629C80` `#15fcbc2b` palabra partida con guion «paraliza-/dos»: llevarla entera a la línea siguiente  
   ES: Afecta a rivales paraliza-\ndos, pero también los cura.  
   EN: Powerful against paralyzed\nfoes, but also heals them.
-### pegados (2)
+### pegados (3)
 - `0x2B5C62` `#756d9ebb` palabras pegadas (¿marca de género o prefijo del motor?): «SaveBlock»  
   ES: SaveBlock1 size: {STR_VAR_1}b/{STR_VAR_2}b.\nFree space: {STR_VAR_3}b.
 - `0x88CF42` `#0d5514b4` palabras pegadas (¿marca de género o prefijo del motor?): «WarioWare»  
   ES: WarioWare Inc.
+- `0x15F27A8` `#5bb830ba` palabras pegadas (¿marca de género o prefijo del motor?): «CannonsCreative»  
+  ES: Me llamo Lux Thornton, más conocido\nen internet como CannonsCreative\lo Cannons.\pTú lo llamas doxeo completo, yo lo llamo\nbranding. No es lo mismo.\pHe traba  
+  EN: My name is Lux Thornton, better known\nonline as CannonsCreative or Cannons.\pYou call it a full dox, I call it branding.\nWe are not the same.\pI’ve been worki
 ### pieza_pisada (4)
 - `0x1F0FA6C` `#41213224` mapa traducido (puntero 0x1E87E8) usa 3 piezas que el inglés no usaba (0x1DE, 0x1DF, 0x2EE…): mirar en gbarun que la VRAM tenga esas piezas al abrir la pantalla (el juego o el hack pueden pisarlas)  
   ES: (mapa 0x1E87E8)  
@@ -518,8 +520,8 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: Has depositado {STR_VAR_2}\n{STR_VAR_1}(s).  
   EN: Deposited {STR_VAR_2}\n{STR_VAR_1}(s).
 ### poke_sin_tilde (2)
-- `0x157EE61` `#c1cdeb59` «POKEY» sin tilde: va «Poké…»  
-  ES: ¡Debí imaginarlo, había un POKEY\nescondido ahí dentro!\pEn fin, gracias de todos modos por\nencargarte de él. Ahora mi arbusto por\lfin se podrá podar como es   
+- `0x157EE61` `#a9fd40b7` «POKEY» sin tilde: va «Poké…»  
+  ES: ¡Debí imaginarlo, había un POKEY\nescondido ahí dentro!\pEn fin, gracias de todos modos\npor encargarte de él. Ahora mi arbusto\lpor fin se podrá podar como es   
   EN: I should have known a POKEY was hiding\nin there!\pWell, thanks anyway for taking care of\nit. Now my bush can be trimmed properly.
 - `0x157EF05` `#6f4c5ccb` «POKEY» sin tilde: va «Poké…»  
   ES: MARIO examina el arbusto…\pEl POKEY SALVAJE ha saltado para atacar.  
@@ -728,7 +730,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x1634128` `#bb261c42` el inglés dice «Battle Points» y el juego lo traduce «PUNTOS de BATALLA» en los demás textos; aquí no sale  
   ES: Máx. Battle Points  
   EN: Max Battle Points
-- `0x153EEF0` `#1907237b` el inglés dice «Battle Points» y el juego lo traduce «PUNTOS de BATALLA» en los demás textos; aquí no sale  
+- `0x153EEF0` `#704c1f24` el inglés dice «Battle Points» y el juego lo traduce «PUNTOS de BATALLA» en los demás textos; aquí no sale  
   ES: Las SALAS BATALLA de COMBATE\nINDIVIDUAL de la TORRE BATALLA\lson instalaciones para combates\lindividuales con tres CAPTURAS.\pHay muchas SALAS BATALLA de COMB  
   EN: The BATTLE TOWER’s SINGLE BATTLE\nROOMS are facilities for conducting\lSINGLE BATTLES with three CAPTURES.\pThere are many SINGLE BATTLE ROOMS\nin the BATTLE TO
 - `0x1574BC4` `#c3bc0b04` el inglés dice «Diamond Suburbs» y el juego lo traduce «DIAMOND SUBURBS» en los demás textos; aquí no sale  
@@ -830,8 +832,8 @@ Los niveles originales se conservan. Un riesgo visual o de acceso requiere su ev
 | categoría | casos |
 |---|---:|
 | acceso_dudoso | 45 |
-| editorial | 37 |
-| funcional | 178 |
+| editorial | 32 |
+| funcional | 183 |
 | visual | 21 |
 
 Procedencia y cobertura: `barrido_procedencia.json`; detalle: `barrido_clasificado.json`.
