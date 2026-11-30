@@ -68085,7 +68085,7 @@
   "id": "0x3534C3",
   "clase": "dialogo",
   "en": "You managed to get Captain Toad out of\\nWorld 5?!?!?\\pPlease report this bug to the Too Many\\nProductions discord server with steps\\lon how you accomplished it.\\pWarping you back 5-1…",
-  "es": "¡¿Has sacado al CAPITÁN TOAD\\ndel Mundo 5?!?!?\\pPor favor, informa de este error en\\nel servidor de Discord de Too Many\\lProductions, con los pasos que\\lseguiste para lograrlo.\\pTe devuelvo al 5-1…",
+  "es": "¡¿Has sacado al CAPITÁN TOAD\\ndel Mundo 5?!?!?\\pPor favor, informa de este error\\nen el servidor de Discord de\\lToo Many Productions y explica\\lcómo lo has conseguido.\\pTe devuelvo al 5-1…",
   "fuente": "nuevo"
  },
  {
@@ -123957,7 +123957,7 @@
   "id": "0x88F15A",
   "clase": "suelto",
   "en": "SERGEANT GUY was guarding the\\nBOWSER KEY. This is it! Take the key\\nback to the start and defeat BOWSER!",
-  "es": "SARGENTO GUY custodiaba la\\nLLAVE BOWSER. ¡Es esta! Lleva la llave\\nal inicio y ¡derrota a BOWSER!",
+  "es": "SARGENTO GUY custodiaba\\nla LLAVE BOWSER. ¡Es esta!\\nLlévala al inicio y ¡derrota a BOWSER!",
   "fuente": "nuevo"
  },
  {
@@ -144819,7 +144819,7 @@
  {
   "id": "0x37ACC8",
   "en": "Hello, hello?\\pUh, I wanted to record a message for\\nyou to help you get settled in on your\\lfirst night.\\pUm, I actually worked in that office\\nbefore you. I’m finishing up my last\\lweek now, as a matter of fact.\\pSo, I know it can be a bit\\noverwhelming, but I’m here to tell\\lyou there’s nothing to worry about.\\pUh, you’ll do fine. So, let’s just\\nfocus on getting you through your\\lfirst week. Okay?\\p… … …\\pThis is FRANKIE FUNBUNS PIZZAIOLO,\\nright?\\p… … … … … …\\n… … … … … … Click!",
-  "es": "¿Hola? ¿Hola?\\pEh, quería grabarte un mensaje\\npara ayudarte a instalarte en\\ltu primera noche.\\pVerás, yo trabajé en esa oficina\\nantes que tú. De hecho, estoy\\lacabando mi última semana.\\pSé que puede agobiar un poco,\\npero estoy aquí para decirte que\\lno hay nada de qué preocuparse.\\pEh, lo harás bien. Así que vamos\\na centrarnos en que superes\\ltu primera semana, ¿vale?\\p… … …\\pEsto es FRANKIE FUNBUNS PIZZAIOLO,\\n¿verdad?\\p… … … … … … … … … … … … ¡Clic!",
+  "es": "¿Hola? ¿Hola?\\pEh, quería grabarte un mensaje\\npara que te instales bien\\len tu primera noche.\\pVerás, yo trabajé en esa oficina\\nantes que tú. De hecho, estoy\\lacabando mi última semana.\\pSé que puede agobiar un poco,\\npero estoy aquí para decirte\\lque no hay nada de qué preocuparse.\\pEh, lo harás bien. Así que vamos\\na centrarnos en que superes\\ltu primera semana, ¿vale?\\p… … …\\p¿Es FRANKIE FUNBUNS PIZZAIOLO?\\p… … … … … … … … … … … … ¡Clic!",
   "sitios": [
    "0x37A5C3"
   ],

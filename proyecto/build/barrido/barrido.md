@@ -1,9 +1,9 @@
 # Barrido automático
 
-- ROM barrida: supermariomon_es.gba, CRC32 2BA43DC6
-- ROM supermariomon_es.gba (BPEE, EM): 20556 textos apuntados; emparejado con el inglés: sí (23902 sitios comunes)
+- ROM barrida: supermariomon_es.gba, CRC32 5BA4CB8A
+- ROM supermariomon_es.gba (BPEE, EM): 20558 textos apuntados; emparejado con el inglés: sí (23904 sitios comunes)
 - Términos oficiales: lugar 178, concurso 5
-- Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 28, listados aparte y sin contar
+- Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 29, listados aparte y sin contar
 - Motor: em
 - Combate con nombres reales: especie «Kangaskhan» 60 px, habilidad «LOACA NUEVA DONK» 90 px, movimiento «Ráf. Demoledora» 81 px
 - descripcion_mochila: no se encontró la tabla de objetos
@@ -27,7 +27,7 @@
 - Textos de la vanilla emparejados inglés → castellano: 3372
 - Gráficos LZ77 que cambian entre vanilla EN y ES: 66
 
-**0 ERROR · 263 AVISO · 164 aceptados en excepciones** (· 27 dudosos, no cuentan)
+**0 ERROR · 263 AVISO · 164 aceptados en excepciones** (· 28 dudosos, no cuentan)
 
 Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la huella va tras la dirección.
 
@@ -64,6 +64,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | DUDOSO | espacios | 1 | Dobles espacios y palabras repetidas en RR |
 | DUDOSO | flecha | 2 | Flecha cortada / cajas que no caben (todas las traducciones) |
 | DUDOSO | ingles | 24 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
+| DUDOSO | signos | 1 | «¡/¿» que faltan o sobran (RR, Lazarus, «¿Mote de Gible?», gritos «Rat!» de SoulGold) |
 
 ## ERROR
 
@@ -71,192 +72,192 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 ## AVISO
 
 ### calcos (2)
-- `0x15DCD0A` `#f92085f4` calco «Too»: palabra inglesa alargada o suelta dentro de texto castellano: «también», «tan»… con el mismo alargamiento si es un tic del personaje  
-  ES: ¡¿Has sacado al CAPITÁN TOAD\ndel Mundo 5?!?!?\pPor favor, informa de este error en\nel servidor de Discord de Too Many\lProductions, con los pasos que\lseguist  
+- `0x15DCD0A` `#d2b1f12f` calco «Too»: palabra inglesa alargada o suelta dentro de texto castellano: «también», «tan»… con el mismo alargamiento si es un tic del personaje  
+  ES: ¡¿Has sacado al CAPITÁN TOAD\ndel Mundo 5?!?!?\pPor favor, informa de este error\nen el servidor de Discord de\lToo Many Productions y explica\lcómo lo has cons  
   EN: You managed to get Captain Toad out of\nWorld 5?!?!?\pPlease report this bug to the Too Many\nProductions discord server with steps\lon how you accomplished it.
-- `0x15F27B7` `#b861b3c9` calco «Too»: palabra inglesa alargada o suelta dentro de texto castellano: «también», «tan»… con el mismo alargamiento si es un tic del personaje  
+- `0x15F27AE` `#b861b3c9` calco «Too»: palabra inglesa alargada o suelta dentro de texto castellano: «también», «tan»… con el mismo alargamiento si es un tic del personaje  
   ES: Me llamo Lux Thornton, más conocido\nen internet como CannonsCreative\lo Cannons.\pTú lo llamas doxeo completo, yo lo llamo\nbranding. No es lo mismo.\pHe traba  
   EN: My name is Lux Thornton, better known\nonline as CannonsCreative or Cannons.\pYou call it a full dox, I call it branding.\nWe are not the same.\pI’ve been worki
 ### codigos (1)
-- `0x160D53B` `#6a528133` comodines distintos al inglés: faltan [], sobran ['SUPER_ER']  
+- `0x160D532` `#6a528133` comodines distintos al inglés: faltan [], sobran ['SUPER_ER']  
   ES: 1.{SUPER_ER} turno: cava.\n2.º turno: ataca.  
   EN: Digs underground\nthe 1st turn, then\nstrikes next turn.
 ### combate_real (50)
-- `0x1615424` `#5d0db854` línea de 224 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 186 px): «¡· está concentrándose!»  
+- `0x161541B` `#5d0db854` línea de 224 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 186 px): «¡· está concentrándose!»  
   ES: ¡{PH_10} está concentrándose!  
   EN: {PH_10} is getting\npumped!
-- `0x16155F0` `#4d243dc4` línea de 289 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 189 px): «¡· ha acumulado RESERVA ·!»  
+- `0x16155E7` `#4d243dc4` línea de 289 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 189 px): «¡· ha acumulado RESERVA ·!»  
   ES: ¡{PH_0F} ha acumulado RESERVA {PH_00}!  
   EN: {PH_0F} stockpiled\n{PH_00}!
-- `0x16159E9` `#7fd6af29` línea de 236 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 169 px): «¡· sufre daño por las PÚAS!»  
+- `0x16159E0` `#7fd6af29` línea de 236 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 169 px): «¡· sufre daño por las PÚAS!»  
   ES: ¡{PH_13} sufre daño por las PÚAS!  
   EN: {PH_13} is hurt\nby spikes!
-- `0x1615B02` `#2fa0e7c5` línea de 223 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 182 px): «¡· ha eliminado las PÚAS!»  
+- `0x1615AF9` `#2fa0e7c5` línea de 223 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 182 px): «¡· ha eliminado las PÚAS!»  
   ES: ¡{PH_0F} ha eliminado las PÚAS!  
   EN: {PH_0F} blew away\nspikes!
-- `0x1615B8E` `#dfd9ef03` línea de 212 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 190 px): «¡· se ha convertido en»  
+- `0x1615B85` `#dfd9ef03` línea de 212 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 190 px): «¡· se ha convertido en»  
   ES: ¡{PH_10} se ha convertido en\nel centro de atención!  
   EN: {PH_10} became the\ncenter of attention!
-- `0x1615C6E` `#c0b96d5d` línea de 214 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 173 px): «¡· ha caído en la MOFA!»  
+- `0x1615C65` `#c0b96d5d` línea de 214 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 173 px): «¡· ha caído en la MOFA!»  
   ES: ¡{PH_10} ha caído en la MOFA!  
   EN: {PH_10} fell for\nthe Taunt!
-- `0x1616352` `#1222422a` línea de 274 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 206 px): «¡· ha sufrido daño por ·»  
+- `0x1616349` `#1222422a` línea de 274 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 206 px): «¡· ha sufrido daño por ·»  
   ES: ¡{PH_0F} ha sufrido daño por {PH_00}\nde {PH_10}!  
   EN: {PH_0F} was hurt by\n{PH_10}’s {PH_00}!
-- `0x1617727` `#026c5a61` línea de 223 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 174 px): «¡· ha aguantado el golpe»  
+- `0x161771E` `#026c5a61` línea de 223 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 174 px): «¡· ha aguantado el golpe»  
   ES: ¡{PH_10} ha aguantado el golpe\nusando {PH_19}!  
   EN: {PH_10} endured\nthe hit using {PH_19}!
-- `0x1617795` `#b6561318` línea de 209 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 182 px): «¡· ha sido gravemente»  
+- `0x161778C` `#b6561318` línea de 209 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 182 px): «¡· ha sido gravemente»  
   ES: ¡{PH_11} ha sido gravemente\nenvenenado por {PH_16}!  
   EN: {PH_11} was badly\npoisoned by the {PH_16}!
-- `0x1617812` `#9c899471` línea de 220 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 151 px): «¡· ha sido identificado!»  
+- `0x1617809` `#9c899471` línea de 220 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 151 px): «¡· ha sido identificado!»  
   ES: ¡{PH_10} ha sido identificado!  
   EN: {PH_10} was\nidentified!
-- `0x1617B9B` `#ad015b65` línea de 237 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 169 px): «¡· ha quedado atrapado por»  
+- `0x1617B92` `#ad015b65` línea de 237 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 169 px): «¡· ha quedado atrapado por»  
   ES: ¡{PH_10} ha quedado atrapado por\nun remolino de magma!  
   EN: {PH_10} became\ntrapped by swirling magma!
-- `0x1617C0D` `#0e35d935` línea de 239 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 187 px): «¡· ha compartido su guardia»  
+- `0x1617C04` `#0e35d935` línea de 239 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 187 px): «¡· ha compartido su guardia»  
   ES: ¡{PH_0F} ha compartido su guardia\ncon el objetivo!  
   EN: {PH_0F} shared its\nguard with the target!
-- `0x1617C3B` `#2fe160a0` línea de 229 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 187 px): «¡· ha compartido su poder»  
+- `0x1617C32` `#2fe160a0` línea de 229 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 187 px): «¡· ha compartido su poder»  
   ES: ¡{PH_0F} ha compartido su poder\ncon el objetivo!  
   EN: {PH_0F} shared its\npower with the target!
-- `0x1617CC8` `#ad847784` línea de 231 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 187 px): «¡· ha sido lanzado al aire!»  
+- `0x1617CBF` `#ad847784` línea de 231 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 187 px): «¡· ha sido lanzado al aire!»  
   ES: ¡{PH_10} ha sido lanzado al aire!  
   EN: {PH_10} was hurled\ninto the air!
-- `0x1617D30` `#b70b882f` línea de 211 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 153 px): «¡· ha caído en picado!»  
+- `0x1617D27` `#b70b882f` línea de 211 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 153 px): «¡· ha caído en picado!»  
   ES: ¡{PH_10} ha caído en picado!  
   EN: {PH_10} fell\nstraight down!
-- `0x1617D48` `#b41527f7` línea de 225 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 197 px): «¡· se ha transformado en»  
+- `0x1617D3F` `#b41527f7` línea de 225 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 197 px): «¡· se ha transformado en»  
   ES: ¡{PH_10} se ha transformado en\ntipo {PH_00}!  
   EN: {PH_10} transformed\ninto the {PH_00} type!
-- `0x1617D6B` `#617ef9f3` línea de 213 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 178 px): «¡· ha adquirido Simple!»  
+- `0x1617D62` `#617ef9f3` línea de 213 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 178 px): «¡· ha adquirido Simple!»  
   ES: ¡{PH_10} ha adquirido Simple!  
   EN: {PH_10} acquired\nSimple!
-- `0x1617F11` `#9699a2a4` línea de 264 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 202 px): «¡· de · se ha agotado!»  
+- `0x1617F08` `#9699a2a4` línea de 264 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 202 px): «¡· de · se ha agotado!»  
   ES: ¡{PH_00} de {PH_0F} se ha agotado!  
   EN: {PH_0F}’s {PH_00}\nwore off!
-- `0x1618382` `#133a7365` línea de 215 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 190 px): «¡· por fin se ha puesto»  
+- `0x1618379` `#133a7365` línea de 215 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 190 px): «¡· por fin se ha puesto»  
   ES: ¡{PH_0F} por fin se ha puesto\nlas pilas!  
   EN: {PH_0F} finally got\nits act together!
-- `0x16185E0` `#773386e6` línea de 214 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 204 px): «¡· ha sido envenenado!»  
+- `0x16185D7` `#773386e6` línea de 214 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 204 px): «¡· ha sido envenenado!»  
   ES: ¡{PH_13} ha sido envenenado!  
   EN: {PH_13} was poisoned!
-- `0x16185F8` `#0d581019` línea de 232 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 151 px): «¡· ha quedado atrapado en»  
+- `0x16185EF` `#0d581019` línea de 232 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 151 px): «¡· ha quedado atrapado en»  
   ES: ¡{PH_13} ha quedado atrapado en\nuna RED VISCOSA!  
   EN: {PH_13} was\ncaught in a Sticky Web!
-- `0x16186D4` `#20fcba3b` línea de 288 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 202 px): «¡· de · no puede subir más!»  
+- `0x16186CB` `#20fcba3b` línea de 288 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 202 px): «¡· de · no puede subir más!»  
   ES: ¡{PH_00} de {PH_10} no puede subir más!  
   EN: {PH_10}’s {PH_00}\nwon’t go higher!
-- `0x1618C81` `#f9db754c` línea de 220 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 173 px): «¡· ha caído en el AMAGO!»  
+- `0x1618C78` `#f9db754c` línea de 220 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 173 px): «¡· ha caído en el AMAGO!»  
   ES: ¡{PH_10} ha caído en el AMAGO!  
   EN: {PH_10} fell for\nthe feint!
-- `0x1618DB5` `#bf2fe1ff` línea de 236 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 180 px): «¡· se cura gracias al CAMPO»  
+- `0x1618DAC` `#bf2fe1ff` línea de 236 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 180 px): «¡· se cura gracias al CAMPO»  
   ES: ¡{PH_0F} se cura gracias al CAMPO\nDE HIERBA!  
   EN: {PH_0F} is healed\nby the grassy terrain!
-- `0x1618EBF` `#0c142bff` línea de 227 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 205 px): «¡· ha usado el movimiento»  
+- `0x1618EB6` `#0c142bff` línea de 227 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 205 px): «¡· ha usado el movimiento»  
   ES: ¡{PH_0F} ha usado el movimiento\nindicado por {PH_00}!  
   EN: {PH_0F} used the move\ninstructed by {PH_00}!
-- `0x1617F2A` `#dcdd4c03` línea de 211 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 155 px): «¡· puede volver a usar»  
+- `0x1617F21` `#dcdd4c03` línea de 211 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 155 px): «¡· puede volver a usar»  
   ES: ¡{PH_0F} puede volver a usar\nmovimientos de sonido!  
   EN: {PH_0F} can\nuse sound-based moves again!
-- `0x1619006` `#92db0658` línea de 221 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 185 px): «¡· ha curado el problema»  
+- `0x1618FFD` `#92db0658` línea de 221 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 185 px): «¡· ha curado el problema»  
   ES: ¡{PH_0F} ha curado el problema\nde {PH_10}!  
   EN: {PH_0F} cured\n{PH_10}’s problem!
-- `0x16190E1` `#d942f41e` línea de 235 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 191 px): «¡· se ha enamorado gracias»  
+- `0x16190D8` `#d942f41e` línea de 235 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 191 px): «¡· se ha enamorado gracias»  
   ES: ¡{PH_13} se ha enamorado gracias\na {PH_16}!  
   EN: {PH_13} fell in love\nfrom the {PH_16}!
-- `0x1619129` `#cfefbc97` línea de 257 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 202 px): «¡· de · no ha bajado!»  
+- `0x1619120` `#cfefbc97` línea de 257 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 202 px): «¡· de · no ha bajado!»  
   ES: ¡{PH_00} de {PH_10} no ha bajado!  
   EN: {PH_10}’s {PH_00}\nwas not lowered!
-- `0x16191A9` `#adcb2e1f` línea de 229 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· irradia un aura oscura!»  
+- `0x16191A0` `#adcb2e1f` línea de 229 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· irradia un aura oscura!»  
   ES: ¡{PH_13} irradia un aura oscura!  
   EN: {PH_13} is radiating\na dark aura!
-- `0x16191C5` `#d9536c6e` línea de 233 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· irradia un aura feérica!»  
+- `0x16191BC` `#d9536c6e` línea de 233 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· irradia un aura feérica!»  
   ES: ¡{PH_13} irradia un aura feérica!  
   EN: {PH_13} is radiating\na fairy aura!
-- `0x16191E2` `#d228f2a7` línea de 240 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 196 px): «¡· ha invertido las auras de»  
+- `0x16191D9` `#d228f2a7` línea de 240 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 196 px): «¡· ha invertido las auras de»  
   ES: ¡{PH_13} ha invertido las auras de\ntodas las demás CAPTURAS!  
   EN: {PH_13} reversed all\nother Pokémon’s auras!
-- `0x161921A` `#ab11cd60` línea de 217 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· se está adormilando!»  
+- `0x1619211` `#ab11cd60` línea de 217 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· se está adormilando!»  
   ES: ¡{PH_13} se está adormilando!  
   EN: {PH_13} is drowsing!
-- `0x16193CF` `#66b888f7` línea de 236 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 184 px): «¡· se ha librado de la MOFA!»  
+- `0x16193C6` `#66b888f7` línea de 236 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 184 px): «¡· se ha librado de la MOFA!»  
   ES: ¡{PH_13} se ha librado de la MOFA!  
   EN: {PH_13} shook off\nthe taunt!
-- `0x1619649` `#19a7b390` línea de 238 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 192 px): «¡· sale del combate gracias»  
+- `0x1619640` `#19a7b390` línea de 238 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 192 px): «¡· sale del combate gracias»  
   ES: ¡{PH_13} sale del combate gracias\na {PH_16}!  
   EN: {PH_13} is switched\nout with the {PH_16}!
-- `0x161968E` `#e6710483` línea de 213 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 143 px): «¡· ya no está sometido»  
+- `0x1619685` `#e6710483` línea de 213 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 143 px): «¡· ya no está sometido»  
   ES: ¡{PH_0F} ya no está sometido\na TORMENTO!  
   EN: {PH_0F} is\ntormented no more!
-- `0x1619B11` `#141157af` línea de 224 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 166 px): «¡El tipo de · ha cambiado»  
+- `0x1619B08` `#141157af` línea de 224 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 166 px): «¡El tipo de · ha cambiado»  
   ES: ¡El tipo de {PH_13} ha cambiado\na {PH_00}!  
   EN: {PH_13}’s type\nchanged to {PH_00}!
-- `0x1619B87` `#ab1602a1` línea de 224 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 169 px): «¡· se ha vuelto más débil»  
+- `0x1619B7E` `#ab1602a1` línea de 224 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 169 px): «¡· se ha vuelto más débil»  
   ES: ¡{PH_10} se ha vuelto más débil\nal fuego!  
   EN: {PH_10} became\nweaker to fire!
-- `0x1619BAC` `#4b787835` línea de 230 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 179 px): «¡· está a punto de recibir»  
+- `0x1619BA3` `#4b787835` línea de 230 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 179 px): «¡· está a punto de recibir»  
   ES: ¡{PH_10} está a punto de recibir\nel ataque de su {PH_00}!  
   EN: {PH_10} is about\nto be attacked by its {PH_00}!
-- `0x1615307` `#98639cec` línea de 232 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· ha quedado atrapado en»  
+- `0x16152FE` `#98639cec` línea de 232 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 195 px): «¡· ha quedado atrapado en»  
   ES: ¡{PH_10} ha quedado atrapado en\nun CEPO!  
   EN: {PH_10} got trapped\nby a snap trap!
-- `0x1619CC3` `#37db8208` línea de 230 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 174 px): «¡· ha empezado a calentar»  
+- `0x1619CBA` `#37db8208` línea de 230 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 174 px): «¡· ha empezado a calentar»  
   ES: ¡{PH_0F} ha empezado a calentar\nsu pico!  
   EN: {PH_0F} started\nheating up its beak!
-- `0x161940F` `#23e0a3d4` línea de 232 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 185 px): «¡· se rodea de su Z-Power!»  
+- `0x1619406` `#23e0a3d4` línea de 232 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 185 px): «¡· se rodea de su Z-Power!»  
   ES: ¡{PH_0F} se rodea de su Z-Power!  
   EN: {PH_0F} surrounds\nitself with its Z-Power!
-- `0x161942B` `#80018e88` línea de 229 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 185 px): «¡· desata su movimiento Z»  
+- `0x1619422` `#80018e88` línea de 229 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 185 px): «¡· desata su movimiento Z»  
   ES: ¡{PH_0F} desata su movimiento Z\ncon toda su fuerza!  
   EN: {PH_0F} unleashes\nits full-force Z-Move!
-- `0x1619531` `#4ad3d3cb` línea de 219 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 198 px): «¡· ha restaurado sus PS»  
+- `0x1619528` `#4ad3d3cb` línea de 219 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 198 px): «¡· ha restaurado sus PS»  
   ES: ¡{PH_13} ha restaurado sus PS\ngracias a su Z-Power!  
   EN: {PH_13} restored its\nHP using its Z-Power!
-- `0x1619D2D` `#b0270a5b` línea de 231 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 190 px): «¡· ha conseguido expulsar»  
+- `0x1619D24` `#b0270a5b` línea de 231 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 190 px): «¡· ha conseguido expulsar»  
   ES: ¡{PH_0F} ha conseguido expulsar\nel veneno!  
   EN: {PH_0F} managed to\nexpel the poison!
-- `0x161A06A` `#1b96a15f` línea de 234 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 198 px): «¡El efecto de RESERVA de ·»  
+- `0x161A061` `#1b96a15f` línea de 234 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 198 px): «¡El efecto de RESERVA de ·»  
   ES: ¡El efecto de RESERVA de {PH_0F}\nse ha agotado!  
   EN: {PH_0F}’s stockpiled\neffect wore off!
-- `0x16174F0` `#fc580c84` línea de 244 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 208 px): «¡· de · ha curado»  
+- `0x16174E7` `#fc580c84` línea de 244 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 208 px): «¡· de · ha curado»  
   ES: ¡{PH_16} de {PH_13} ha curado\nsu congelación!  
   EN: {PH_13}’s {PH_16}\nhealed its frostbite!
-- `0x161A298` `#a555023f` línea de 242 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 186 px): «¡· ha copiado los cambios de»  
+- `0x161A28F` `#a555023f` línea de 242 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 186 px): «¡· ha copiado los cambios de»  
   ES: ¡{PH_13} ha copiado los cambios de\nestadísticas de su rival!  
   EN: {PH_13} copied its\nopponent’s stat changes!
-- `0x161A363` `#11212821` línea de 213 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 204 px): «· espera el movimiento»  
+- `0x161A35A` `#11212821` línea de 213 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 204 px): «· espera el movimiento»  
   ES: {PH_0F} espera el movimiento\nde {PH_0E}…{PAUSE 10}  
   EN: {PH_0F} is waiting for\n{PH_0E}’s move…{PAUSE 10}
-- `0x161A421` `#7d19a0b2` línea de 244 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 177 px): «¡· ha sufrido daño por el mar»  
+- `0x161A418` `#7d19a0b2` línea de 244 px > 208 con el nombre real más ancho («Kangaskhan»; inglés 177 px): «¡· ha sufrido daño por el mar»  
   ES: ¡{PH_0F} ha sufrido daño por el mar\nde fuego!  
   EN: {PH_0F} was hurt\nby the sea of fire!
 ### easychat (1)
 - `0x82DF54` `#1bcfda09` palabra del Easy Chat exclusiva del hack igual que el inglés: traducir o confirmar que se dice igual en castellano  
   ES: TATTLEDEX
 ### espacios (5)
-- `0x1635225` `#78f3054b` doble espacio  
+- `0x1635215` `#78f3054b` doble espacio  
   ES: Ésta es la FICHA de ENTRENADOR\nde {DYN_00} {DYN_01}…\l{DYN_02}\pPOKéDEX: {DYN_03}\nTIEMPO J.:    {DYN_04}:{DYN_05}\p  
   EN: This is {DYN_00} {DYN_01}’s\nTRAINER CARD…\l{DYN_02}\pPOKéDEX: {DYN_03}\nTIME:    {DYN_04}:{DYN_05}\p
-- `0x16231F4` `#95403b2c` doble espacio  
+- `0x16231EB` `#95403b2c` doble espacio  
   ES: {KEY_0A}EVOS  {KEY_00}VER  {KEY_04}FORMAS  
   EN: {KEY_0A}EVOs  {KEY_00}CHECK  {KEY_04}FORMs
-- `0x1623601` `#dc58e35c` doble espacio  
+- `0x16235F8` `#dc58e35c` doble espacio  
   ES: {KEY_00}MODO FORMA  {KEY_04}EVOS  
   EN: {KEY_00}FORM MODE  {KEY_04}EVOs
 - `0x15D83D5` `#fee4347d` palabra repetida: «EE ee»  
   ES: ¡EE ee aa! (Vas a tener que ganar\nCOMBATES SALVAJES si quieres llegar a\lalgún sitio en este reino.\p¡Y si no puedes mover una roca,\ngolpea el bloque “!” para  
   EN: EE ee aa! (You’re gonna have to win WILD\nBATTLES if you wanna get anywhere in\lthis kingdom.\pOh and if you can’t move a boulder, hit\nthe ! block to reset it!
-- `0x15F3537` `#7d95f7a5` espacio antes de signo  
+- `0x15F352E` `#7d95f7a5` espacio antes de signo  
   ES: ¡Dato curioso número 4!\pAlgunos sprites shiny tienen referencias\no detalles secretos.\p¿Oh, esperas que te diga cuáles son?\nEso le quita la gracia.\p¿No me c  
   EN: Fun Fact Number 4!\pSome shiny sprites have references or\nsecret details!\pOh, do you expect me to say what they\nare? That takes away the fun of it\pDon’t bel
 ### ficha_huevo_ancho (1)
-- `0x161DF8D` `#9778e58a` texto del Huevo en la ficha de 138 px y 2 líneas; la caja admite lo del inglés más ancho (135 px, sin saltos automáticos): se corta («va a| tardar», SoulGold 30-nov). Acortar o partir  
+- `0x161DF84` `#9778e58a` texto del Huevo en la ficha de 138 px y 2 líneas; la caja admite lo del inglés más ancho (135 px, sin saltos automáticos): se corta («va a| tardar», SoulGold 30-nov). Acortar o partir  
   ES: Parece que a este HUEVO le\nva a costar mucho abrirse.  
   EN: It looks like this EGG will\ntake a long time to hatch.
 ### flecha (27)
-- `0x1638935` `#6f7eb44a` línea que acaba en «los» (corte tras artículo/pronombre)  
+- `0x1638925` `#6f7eb44a` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: Éste es el archiconocido\nHALL de las CLASIFICACIONES.\pAquí es donde inmortalizamos a los\nENTRENADORES que dejan récords\linolvidables en el FRENTE de BATALLA  
   EN: This is the RANKING HALL.\pThis is where we recognize the immortal\nTRAINERS who left great records in\lBATTLE FRONTIER events.
 - `0x2B5C62` `#756d9ebb` línea de 230 px > 216 (caja): «SaveBlock1 size: ·b/·b.» (el inglés tampoco cabe con el comodín estimado: seguramente es un número o nombre corto; mirar en pantalla)  
@@ -267,75 +268,75 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x1583D72` `#c45376aa` palabra suelta en la última línea: «“{STR_VAR_1}”.»  
   ES: La CAJA “{STR_VAR_3}” del PC del\nPROF. FESOR estaba llena.\p{STR_VAR_2} fue enviado a la CAJA\n“{STR_VAR_1}”.  
   EN: BOX “{STR_VAR_3}” on\nE. GADD’S PC was full.\p{STR_VAR_2} was transferred to\nBOX “{STR_VAR_1}.”
-- `0x164361C` `#2601b46c` palabra suelta en la última línea: «POKéMON.»  
+- `0x16435FE` `#2601b46c` palabra suelta en la última línea: «POKéMON.»  
   ES: ¡Saludos a nuestros telespectadores!\nEs la hora de las NOTICIAS POKéMON.\pEl chico más famoso de CIUDAD\nPORTUAL, el gran CURRO,\lvuelve a estar en portada.\pA  
   EN: Greetings!\nIt’s time for POKéMON NEWS.\pSLATEPORT’s most popular kind of guy,\nthe ENERGY GURU, is in the news again!\pHe promises to, “Stupendously go for\nit
 - `0x1FB762C` `#dd10111f` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¿Eh? ¿Me hablas a mí?\nSoy el PROGRAMADOR.\pMe pregunto cómo serán las\nTRAGAPERRAS por aquí…\pPor cierto, la traducción al castellano\nes obra de {STR_VAR_1}.
-- `0x163979A` `#4cd0b917` línea que acaba en «del» (corte tras artículo/pronombre)  
+- `0x163978A` `#4cd0b917` línea que acaba en «del» (corte tras artículo/pronombre)  
   ES: ¿Qué pasa, qué pasa?\pHe visto a un tipo muy sospechoso\nmerodeando por el LABORATORIO del\lPROF. COZMO…  
   EN: Something’s happening,\nand I don’t like it!\pI’ve seen shady characters wandering\nin and out of PROF. COZMO’s home…
-- `0x163A551` `#11624ac0` línea que acaba en «la» (corte tras artículo/pronombre)  
+- `0x163A541` `#11624ac0` línea que acaba en «la» (corte tras artículo/pronombre)  
   ES: ¿Qué es lo que está de moda? ¡Pues\n“{STR_VAR_1}”, claro!\p¡No puedo imaginarme lo que sería la\nvida sin “{STR_VAR_1}”!  
   EN: What’s in vogue? Why, it has to be\n“{STR_VAR_1}”!\pI can’t imagine what life would be like\nwithout “{STR_VAR_1}”!
-- `0x163B70F` `#487526ee` palabra suelta en la última línea: «equilibrada.»  
+- `0x163B6FF` `#487526ee` palabra suelta en la última línea: «equilibrada.»  
   ES: ¿Quieres un consejo?\pDebes entrenar POKéMON\nde distintos tipos de manera\lequilibrada.\pNo es buena idea tener un único\nPOKéMON fuerte.\pSi su tipo le pone e  
   EN: Want a tip for battling?\pI’d say it’s raising different kinds\nof POKéMON in a balanced manner.\pIt’s no good to make just one\nPOKéMON strong.\pIf it has a ty
-- `0x163B910` `#e405d3b6` palabra suelta en la última línea: «fuertes.»  
+- `0x163B900` `#e405d3b6` palabra suelta en la última línea: «fuertes.»  
   ES: ¡Chubidubidú!\pAlgunos me llaman el “MACHACARROCAS”,\npero me parece que no es respetuoso.\pMerezco más consideración. Algo así\ncomo el “MAESTRO GOLPE ROCA”.\p  
   EN: Woohoo!\pI hear people call me the ROCK SMASH\nGUY, but I find that sort of degrading.\pI think I deserve a bit more respect,\nlike maybe the ROCK SMASH DUDE.\p
-- `0x163BAAC` `#28f184f5` línea que acaba en «un» (corte tras artículo/pronombre)  
+- `0x163BA9C` `#28f184f5` línea que acaba en «un» (corte tras artículo/pronombre)  
   ES: ¿Sabes que puedes luchar contra un\namigo en el COLISEO?\pCuando consigues un récord, lo ponen\nen la pared para que lo vean todos.\pImagínate el papelón si pie  
   EN: Did you know that you can link battle\nat the COLOSSEUM here?\pThey put up your record on the wall\nfor everyone to see.\pIt’s embarrassing if you lose more\nof
-- `0x163D620` `#c5a99a64` línea que acaba en «del» (corte tras artículo/pronombre)  
+- `0x163D610` `#c5a99a64` línea que acaba en «del» (corte tras artículo/pronombre)  
   ES: ¡Je, je, je!\pCon este METEORITO, lo del \nMONTE CENIZO va a…  
   EN: Hehehe!\pWith this METEORITE, that thing in\nMT. CHIMNEY will…
-- `0x16428B0` `#ee4a5b2d` línea que acaba en «los» (corte tras artículo/pronombre)  
+- `0x1642892` `#ee4a5b2d` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: ¡Eh!\n¡Tu cara me suena!\p¡Si estás por aquí, seguro que\npretendes volver a fastidiarnos!\pMequetrefe, ¿de veras piensas\nque puedes vencer al EQUIPO AQUA?\p¡P
-- `0x163DFA1` `#4ad19ba2` línea que acaba en «las» (corte tras artículo/pronombre)  
+- `0x163DF91` `#4ad19ba2` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¡Aquí ponemos a prueba la valentía\nde los ENTRENADORES!\p¡Te doy la bienvenida\na la PIRÁMIDE BATALLA!\pYo soy el guía de las\nEXPEDICIONES de COMBATES.  
   EN: Where the courage of TRAINERS\nis put to the test!\pWelcome to the BATTLE PYRAMID!\pI am your guide to\nthe Battle Quest.
-- `0x163E36C` `#4c4e24f2` línea que acaba en «las» (corte tras artículo/pronombre)  
+- `0x163E35C` `#4c4e24f2` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¡Eh, qué tal! Si quieres saber algo sobre\nel FRENTE de BATALLA, yo soy tu hombre.\pSe puede decir que soy\nel FOROFO del FRENTE.\pSólo para asegurarme,\ntú ent  
   EN: Howdy! When it comes to news about\nthe BATTLE FRONTIER, I’m no. 1.\pYou can think of me as\nthe FRONTIER MANIAC.\pJust checking, but you are a TRAINER,\nisn’t 
-- `0x163E4A2` `#53940c3f` línea que acaba en «los» (corte tras artículo/pronombre)  
+- `0x163E492` `#53940c3f` línea que acaba en «los» (corte tras artículo/pronombre)  
   ES: ¡Je, je, je!\n¡Yo puedo decirte lo que piensan los\lPOKéMON sobre esto de los combates!\pPorfa, ¿me dejas ver tus POKéMON?  
   EN: Ehehe!\nI can tell what POKéMON are thinking!\pPlease!\nCan I see your POKéMON?
-- `0x163E842` `#dbbd5cf1` línea que acaba en «un» (corte tras artículo/pronombre)  
+- `0x163E832` `#dbbd5cf1` línea que acaba en «un» (corte tras artículo/pronombre)  
   ES: ¡Antes ha estado aquí alguien con un \nPOKéMON que no había visto nunca!\pPor lo menos nadie me habló de él\nen la ESCUELA de ENTRENADORES.\pYa me gustaría sabe  
   EN: There was someone here using a \nPOKéMON I’ve never seen before.\pI never learned about it at\nTRAINER’S SCHOOL at least.\pI wonder where you can catch POKéMON\
-- `0x163EB48` `#e6c04716` línea que acaba en «las» (corte tras artículo/pronombre)  
+- `0x163EB38` `#e6c04716` línea que acaba en «las» (corte tras artículo/pronombre)  
   ES: ¡Soy el BUSCATESOROS MARINOS!\pSoy ese increíble tipo que bucea en las\nprofundidades oceánicas en busca de\lfabulosos tesoros sumergidos.  
   EN: I’m the DIVING TREASURE HUNTER!\pI’m the awesome dude who makes\ndeep-sea dives to gather treasures\lresting at the bottom.
-- `0x163EBF3` `#7e59ad7d` línea que acaba en «os» (corte tras artículo/pronombre)  
+- `0x163EBE3` `#7e59ad7d` línea que acaba en «os» (corte tras artículo/pronombre)  
   ES: Hay una copia de SUPER MARIO BROS. 3\nen la NES.\pAl lado hay otra copia de\nSUPER MARIO BROS. 3 con una nota.\p“¡Enhorabuena, CAMPEÓN C.A.P. LUIGI!\n¡Espero qu  
   EN: There’s a copy of SUPER MARIO BROS. 3\nin the NES.\pThere’s another copy of SUPER MARIO\nBROS. 3 next to it with a note attached.\p’Congratulations C.A.P. CHAMP
 - `0x158496F` `#fd413678` palabra suelta en la última línea: «SETANUBE.»  
   ES: ¡Uuuuh, porque mola! Y es que no\ntengo tanta distancia con la TIENDA\lSETANUBE.\p¡Asúmelo, no voy a parar! Mejor\ninstala un tragaluz en vez de arreglar\lel ag  
   EN: Uuuuh, because it’s awesome?\nAnd I don’t have that kind of\ldistance with the CLOUD CAP MART.\pJust face it, I’m not going to stop.\nYou should just install th
-- `0x163FD7D` `#cd25ff6a` línea que acaba en «mi» (corte tras artículo/pronombre)  
+- `0x163FD6D` `#cd25ff6a` línea que acaba en «mi» (corte tras artículo/pronombre)  
   ES: ¿Qué es esto?\n¿Qué he hecho?\p¡Anda, qué guay! Me he construido mi\npropio cuartel general aquí gracias a\lun movimiento POKéMON.\p¡Tengo una idea! Te daré est  
   EN: What’s that?\nWhat am I doing?\pI’m thinking about making my own room\nhere using a POKéMON move.\pI know! I’ll give you this TM.\nWill you use it to make your 
-- `0x163FE8D` `#4352997d` línea que acaba en «un» (corte tras artículo/pronombre)  
+- `0x163FE7D` `#4352997d` línea que acaba en «un» (corte tras artículo/pronombre)  
   ES: ¡Hola! Tú has participado en un\nCONCURSO POKéMON, ¿verdad?\lSe ve por los POKéMON que tienes.\pSoy reportero. Trabajo en una historia\nsobre los CONCURSOS POKé  
   EN: Oh, hello! You were in a POKéMON\nCONTEST, weren’t you?\lIt’s easy to tell from your POKéMON.\pI’m a reporter. I’m working on a story\non POKéMON CONTESTS.\pIf 
-- `0x15EBF17` `#02bf161f` palabra suelta en la última línea: «entiendes.»  
+- `0x15EBF0E` `#02bf161f` palabra suelta en la última línea: «entiendes.»  
   ES: ¿Piensas subir al segundo piso?\nUn consejo: no tengas miedo de caerte.\p¡Ah! Y siempre puedes HUIR de vuelta\na esta zona de descanso, tú ya me\lentiendes.  
   EN: You thinking of proceeding to the\nsecond floor? A word of advice: don’t\lbe afraid to fall down.\pOh, and you can also always ESCAPE back\nto this rest area, i
-- `0x15EBF17` `#02bf161f` línea que acaba en «me» (corte tras artículo/pronombre)  
+- `0x15EBF0E` `#02bf161f` línea que acaba en «me» (corte tras artículo/pronombre)  
   ES: ¿Piensas subir al segundo piso?\nUn consejo: no tengas miedo de caerte.\p¡Ah! Y siempre puedes HUIR de vuelta\na esta zona de descanso, tú ya me\lentiendes.  
   EN: You thinking of proceeding to the\nsecond floor? A word of advice: don’t\lbe afraid to fall down.\pOh, and you can also always ESCAPE back\nto this rest area, i
-- `0x1641417` `#6f3abfe4` línea que acaba en «me» (corte tras artículo/pronombre)  
+- `0x16413F9` `#6f3abfe4` línea que acaba en «me» (corte tras artículo/pronombre)  
   ES: … … … … … ¡Pip!\p\nHa llamado a NEW DONK COMPUTING\lSOLUTIONS. Deje su mensaje.\p\l{FONT 00}Venga, tío, tú puedes.\p\l{FONT 01}¿Eres un Kong? ¡Porque me\ntienes  
   EN: … … … … … Beep!\p\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\p\l{FONT 00}Ok bro you got this.\p\l{FONT 01}Are you a Kong? Because I
-- `0x1641749` `#0927baeb` línea que acaba en «lo» (corte tras artículo/pronombre)  
+- `0x164172B` `#0927baeb` línea que acaba en «lo» (corte tras artículo/pronombre)  
   ES: … … … … … ¡Pip!\p\n¿Hola? ¡Menos mal, alguien lo\nha cogido!\pSoy un príncipe de SOLTITLÁN y llamo\npara guardar mi oro en un sitio\lseguro. ¿Puedo confiar en t  
   EN: … … … … … Beep!\p\nHello? Oh thank goodness, someone picked up!\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\p\l
-- `0x1641749` `#0927baeb` línea que acaba en «tu» (corte tras artículo/pronombre)  
+- `0x164172B` `#0927baeb` línea que acaba en «tu» (corte tras artículo/pronombre)  
   ES: … … … … … ¡Pip!\p\n¿Hola? ¡Menos mal, alguien lo\nha cogido!\pSoy un príncipe de SOLTITLÁN y llamo\npara guardar mi oro en un sitio\lseguro. ¿Puedo confiar en t  
   EN: … … … … … Beep!\p\nHello? Oh thank goodness, someone picked up!\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\p\l
 ### frase_variantes (1)
-- `0x1616FB1` `#f19b1256` «{PH_20} sent out\n{RIVAL}!» tiene 3 traducciones: «¡{PH_20} envió\na {RIVAL}!» ×3 (0x1616FB1, 0x1617006, 0x1616FF6); «¡{RIVAL} es la CAPTURA enviada \npor {PH_1C} {PH_1D}!» ×2 (0x1616F53, 0x161B960); «¡{PH_1C} {PH_1D} ha sacado\na {PH_00}!» ×1 (0x1616F9A)  
+- `0x1616FA8` `#f19b1256` «{PH_20} sent out\n{RIVAL}!» tiene 3 traducciones: «¡{PH_20} envió\na {RIVAL}!» ×3 (0x1616FA8, 0x1616FFD, 0x1616FED); «¡{RIVAL} es la CAPTURA enviada \npor {PH_1C} {PH_1D}!» ×2 (0x1616F4A, 0x161B957); «¡{PH_1C} {PH_1D} ha sacado\na {PH_00}!» ×1 (0x1616F91)  
   ES: ¡{PH_20} envió\na {RIVAL}!  
   EN: {PH_20} sent out\n{RIVAL}!
 ### grafico_ingles (8)
@@ -359,7 +360,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0xE9833C` `#ad04b7e2` gráfico LZ77 0xE9833C montado con su tilemap 0xE9833C igual al inglés; el OCR lee: itilitil (mirar a ojo)  
   ES: itilitil
 ### hijo_genero (4)
-- `0x15F3838` `#22aeee7d` «hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
+- `0x15F382F` `#22aeee7d` «hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
   ES: ¡Dato curioso número 6!\pMi CAPTURA favorita es HEAVE-HO\n(mi amado) y mi POKéMON favorito es\lGRAFAIAI (mi hijo).  
   EN: Fun Fact Number 6!\pMy favorite CAPTURE is HEAVE-HO (my\nbeloved) and my favorite POKéMON is\lGRAFAIAI (my child).
 - `0x1528373` `#fbeacd6a` «hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
@@ -368,7 +369,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x154116B` `#a9615d7b` «hija» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
   ES: ¡Venga, hija mía!\n¡Vete y gana unos combates por papá!\pEres igualita a tu madre,\n¡contigo no va a poder nadie!  
   EN: Go on, my baby sweetie!\nGo rack up some wins for Daddy!\pYou’re just like your mother,\nso you’ll be dominating!
-- `0x15F10F3` `#3838f975` «hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
+- `0x15F10EA` `#3838f975` «hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
   ES: ¿Reconoces a {STR_VAR_1}? Es el que ni tú\nni LUIGI escogisteis en el 1-1. Bueno,\lsu hijo, para ser exactos. Anda, cógelo,\l¡que te ayude en tu viaje!\pAhora t  
   EN: Recognize that {STR_VAR_1}? It’s\nthe one neither you nor LUIGI choose\lback at 1-1! Well, their child, to be\lprecise. Go ahead and take it, let it\lhelp you o
 ### ingles (9)
@@ -411,7 +412,7 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x1562082` `#11ae1582` interjección inglesa sin adaptar: «Wow»  
   ES: ¡Wow, MARIO, ya se te da genial\nesto!  
   EN: Wow MARIO, you’re already so good at\nthis!
-- `0x15DD3D9` `#e3d67946` interjección inglesa sin adaptar: «Hmph»  
+- `0x15DD3D0` `#e3d67946` interjección inglesa sin adaptar: «Hmph»  
   ES: ¡¡¡Eeeeeee!!! ¡Ooo aaa!\p(¡Hmph! ¡No me fiaba demasiado de esos\nKOOPAs que había aquí antes!)  
   EN: Eeeeeee!!! Ooo aaa!\p(Hmph! I didn’t really trust those\nKOOPAs that were here earlier!)
 - `0x15C384B` `#b06c836e` interjección inglesa sin adaptar: «Eek»  
@@ -423,23 +424,23 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x158554B` `#5f5b8249` interjección inglesa sin adaptar: «GAH»  
   ES: ¡GAH! ¡MARIO! ¿¡Tú también estás aquí!?\pMira, no hemos venido a causar problemas.\nNo es que necesite más líos con\lel PRÍNCIPE cerca.\pYa es bastante ayudar a  
   EN: GAH! MARIO! You’re here too?!\pLook, we’re not here to cause.\nany trouble. Not that I need any\lmore trouble with the PRINCE around.\pIt’s already a lot to hel
-- `0x15DD396` `#6a7a078d` interjección inglesa sin adaptar: «Hmph»  
+- `0x15DD38D` `#6a7a078d` interjección inglesa sin adaptar: «Hmph»  
   ES: ¡Hmph! ¡No me fiaba demasiado de esos\nKOOPAs que había aquí antes!  
   EN: Hmph! I didn’t really trust those\nKOOPAs that were here earlier!
-- `0x15DD768` `#ef2642f8` interjección inglesa sin adaptar: «GAH»  
+- `0x15DD75F` `#ef2642f8` interjección inglesa sin adaptar: «GAH»  
   ES: ¡GAH!  
   EN: GAH!
-- `0x16404C5` `#d929afe9` interjección inglesa sin adaptar: «yeah»  
+- `0x16404B5` `#d929afe9` interjección inglesa sin adaptar: «yeah»  
   ES: Creo que estoy en el universo\nequivocado, mi hechizo no funciona.\p¡Salto, paso, brinco-brinco, pu!\p¡Cooperemos, yeah-yeah, uh!\p¡El hechizo mágico es Ei-Ei-P  
   EN: I think I’m in the wrong universe, my\nspell isn’t working.\pHop, step, jump-jump, poo!\pLet us cooperate, yeah-yeah, woo!\pMagical spell is Ei-Ei-Poo!\pSee, no
-- `0x15ED69B` `#65b9e584` interjección inglesa sin adaptar: «GAH»  
+- `0x15ED692` `#65b9e584` interjección inglesa sin adaptar: «GAH»  
   ES: ¡GAH! ¡¿MARIO?! Espera, se supone que\ndebo estar aquí, cálmate…\p¡Ejem! Yo, el honorable KAMEK, estoy aquí\nen lugar del SEÑOR BOWSER. La PRINCESA\llo invitó o  
   EN: GAH! MARIO?! Wait, I’m supposed to be\nhere, calm down…\pAhem! I, the honorable KAMEK, am here in\nLORD BOWSER’S place. He was officially\linvited by the PRINCE
 - `0x157946F` `#df8abf12` interjección inglesa sin adaptar: «Awww»  
   ES: Awww… Ahora solo tengo barro por\ntodas partes…  
   EN: Awwww… Now I’m just full of\nmud…
 ### nombre_en_ingles (5)
-- `0x161BFEA` `#48920336` «MYSTERY GIFT» se queda en inglés; la tabla del juego dice «REGALO MIST.» [nombre_en_ingles:MYSTERY GIFT]  
+- `0x161BFE1` `#48920336` «MYSTERY GIFT» se queda en inglés; la tabla del juego dice «REGALO MIST.» [nombre_en_ingles:MYSTERY GIFT]  
   ES: MYSTERY GIFT no se puede usar mientras\nel Adaptador inalámbrico esté conectado.  
   EN: MYSTERY GIFT can’t be used while\nthe Wireless Adapter is attached.
 - `0x156AC6D` `#3f0cf4cf` «TOADSWORTH» se queda en inglés; la tabla del juego dice «M. KINOPIO» [nombre_en_ingles:TOADSWORTH]  
@@ -448,74 +449,74 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x15D94DA` `#4f5da63a` «CHAMPION» se queda en inglés; la tabla del juego dice «CAMPEÓN» [nombre_en_ingles:CHAMPION]  
   ES: ¡UF! Sigo sin estar a tu altura,\nMARIO. ¡Es de lo más frustrante!\lParece que nunca voy a poder plantarle\lcara al CHAMPION, pero supongo que\llas reglas son l  
   EN: UGH! I’m still no match for you, MARIO.\nWhich is really frustrating! It feels\llike I’m never gonna be able to stand up\lto the CHAMPION, but I suppose rules\l
-- `0x1641417` `#6f3abfe4` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
+- `0x16413F9` `#6f3abfe4` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
   ES: … … … … … ¡Pip!\p\nHa llamado a NEW DONK COMPUTING\lSOLUTIONS. Deje su mensaje.\p\l{FONT 00}Venga, tío, tú puedes.\p\l{FONT 01}¿Eres un Kong? ¡Porque me\ntienes  
   EN: … … … … … Beep!\p\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\p\l{FONT 00}Ok bro you got this.\p\l{FONT 01}Are you a Kong? Because I
-- `0x1641613` `#8db7e760` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
+- `0x16415F5` `#8db7e760` «NEW DONK» se queda en inglés; la tabla del juego dice «NUEVA DONK» [nombre_en_ingles:NEW DONK]  
   ES: … … … … … ¡Pip!\p\n¿H-hola? ¿Son las oficinas de\nNEW DONK THERAPY?\p¿No?\n¿Eres MARIO?\p\lTío… ¿Por qué contestas llamadas\nde un edificio de oficinas?\pPues s  
   EN: … … … … … Beep!\p\nH-Hello? Is this the\nNEW DONK THERAPY offices?\pNo?\nThis is MARIO?!\p\lBro… Why are you answering calls for\nan office building?\pWell, if 
 ### palabra_partida_guion (21)
-- `0x160ABC9` `#43d97524` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160ABC0` `#43d97524` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarlo, forta-\nlece algo los\nataques tipo AGUA.  
   EN: A hold item that\nslightly boosts\nWater-type moves.
-- `0x160AC64` `#fcd1c139` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160AC5B` `#fcd1c139` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarla, forta-\nlece los ataques\nde tipo ROCA.  
   EN: A hold item that\nraises the power of\nRock-type moves.
-- `0x160ACC0` `#43d97524` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160ACB7` `#43d97524` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarlo, forta-\nlece algo los\nataques tipo AGUA.  
   EN: A hold item that\nslightly boosts\nWater-type moves.
-- `0x160ACF5` `#d310ce1b` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160ACEC` `#d310ce1b` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarla, forta-\nlece los ataques\nde tipo PLANTA.  
   EN: A hold item that\nraises the power of\nGrass-type moves.
-- `0x160AFE1` `#29da99dc` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160AFD8` `#29da99dc` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarlo, forta-\nlece los ataques\nde tipo NORMAL.  
   EN: A hold item that\nraises the power of\nNormal-type moves.
-- `0x160B016` `#c6949c38` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160B00D` `#c6949c38` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarlo, forta-\nlece los ataques\nde tipo FUEGO.  
   EN: A hold item that\nraises the power of\nFire-type moves.
-- `0x160B04A` `#3c2a4bb3` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160B041` `#3c2a4bb3` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarla, forta-\nlece los ataques\nde tipo AGUA.  
   EN: A hold item that\nraises the power of\nWater-type moves.
-- `0x160B0B4` `#d310ce1b` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160B0AB` `#d310ce1b` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarla, forta-\nlece los ataques\nde tipo PLANTA.  
   EN: A hold item that\nraises the power of\nGrass-type moves.
-- `0x160B0E9` `#9fad4bb5` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160B0E0` `#9fad4bb5` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarlo, forta-\nlece los ataques\nde tipo HIELO.  
   EN: A hold item that\nraises the power of\nIce-type moves.
-- `0x160B151` `#3d347908` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160B148` `#3d347908` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarla, forta-\nlece los ataques\nde tipo VENENO.  
   EN: A hold item that\nraises the power of\nPoison-type moves.
-- `0x160B186` `#9e96564b` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160B17D` `#9e96564b` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarla, forta-\nlece los ataques\nde tipo TIERRA.  
   EN: A hold item that\nraises the power of\nGround-type moves.
-- `0x160B1BB` `#e9ca5ce5` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160B1B2` `#e9ca5ce5` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarlo, forta-\nlece los ataques\nde tipo VOLADOR.  
   EN: A hold item that\nraises the power of\nFlying-type moves.
-- `0x160B228` `#084da909` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160B21F` `#084da909` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarlo, forta-\nlece los ataques\nde tipo BICHO.  
   EN: A hold item that\nraises the power of\nBug-type moves.
-- `0x160B25C` `#fcd1c139` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160B253` `#fcd1c139` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarla, forta-\nlece los ataques\nde tipo ROCA.  
   EN: A hold item that\nraises the power of\nRock-type moves.
-- `0x160B28F` `#2839a196` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
+- `0x160B286` `#2839a196` palabra partida con guion «forta-/lece»: llevarla entera a la línea siguiente  
   ES: Al llevarlo, forta-\nlece los ataques\nde tipo FANTASMA.  
   EN: A hold item that\nraises the power of\nGhost-type moves.
-- `0x160B6FE` `#5801c766` palabra partida con guion «ba-/ja»: llevarla entera a la línea siguiente  
+- `0x160B6F5` `#5801c766` palabra partida con guion «ba-/ja»: llevarla entera a la línea siguiente  
   ES: Al llevarlo, lanza\nun destello que ba-\nja la PRECISIÓN.  
   EN: A hold item that\ncasts a glare to\nreduce accuracy.
-- `0x160B736` `#367fc27c` palabra partida con guion «restau-/ra»: llevarla entera a la línea siguiente  
+- `0x160B72D` `#367fc27c` palabra partida con guion «restau-/ra»: llevarla entera a la línea siguiente  
   ES: Al llevarla, restau-\nra características\ndebilitadas.  
   EN: A hold item that\nrestores any\nlowered stat.
-- `0x160D107` `#72291967` palabra partida con guion «gra-/nizo»: llevarla entera a la línea siguiente  
+- `0x160D0FE` `#72291967` palabra partida con guion «gra-/nizo»: llevarla entera a la línea siguiente  
   ES: Tormenta de gra-\nnizo dañina salvo\npara el tipo HIELO.  
   EN: Creates a hailstorm\nthat damages all\ntypes except Ice.
-- `0x160D470` `#7040048e` palabra partida con guion «eléc-/trico»: llevarla entera a la línea siguiente  
+- `0x160D467` `#7040048e` palabra partida con guion «eléc-/trico»: llevarla entera a la línea siguiente  
   ES: Duro ataque eléc-\ntrico que puede\nparalizar al rival.  
   EN: A powerful electric\nattack that may\ncause paralysis.
-- `0x160D77C` `#3dd32096` palabra partida con guion «tremen-/damente»: llevarla entera a la línea siguiente  
+- `0x160D773` `#3dd32096` palabra partida con guion «tremen-/damente»: llevarla entera a la línea siguiente  
   ES: Ataque tremen-\ndamente rápido\ne ineludible.  
   EN: An extremely fast\nattack that can’t\nbe avoided.
-- `0x1629C93` `#15fcbc2b` palabra partida con guion «paraliza-/dos»: llevarla entera a la línea siguiente  
+- `0x1629C83` `#15fcbc2b` palabra partida con guion «paraliza-/dos»: llevarla entera a la línea siguiente  
   ES: Afecta a rivales paraliza-\ndos, pero también los cura.  
   EN: Powerful against paralyzed\nfoes, but also heals them.
 ### pegados (2)
@@ -537,16 +538,16 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: (mapa 0x8CBD64)  
   EN: (mapa)
 ### plural_cfru (4)
-- `0x161C930` `#00f3a581` «{STR_VAR_1}(s)» copiado del inglés: con «Poción» sale «Poción(s)»; reescribir sin plural pegado («{STR_VAR_n} ×{STR_VAR_m}», «unidades de…»)  
+- `0x161C927` `#00f3a581` «{STR_VAR_1}(s)» copiado del inglés: con «Poción» sale «Poción(s)»; reescribir sin plural pegado («{STR_VAR_n} ×{STR_VAR_m}», «unidades de…»)  
   ES: Has tirado {STR_VAR_2}\n{STR_VAR_1}(s).  
   EN: Threw away {STR_VAR_2}\n{STR_VAR_1}(s).
-- `0x161C945` `#2f59a613` «{STR_VAR_1}(s)» copiado del inglés: con «Poción» sale «Poción(s)»; reescribir sin plural pegado («{STR_VAR_n} ×{STR_VAR_m}», «unidades de…»)  
+- `0x161C93C` `#2f59a613` «{STR_VAR_1}(s)» copiado del inglés: con «Poción» sale «Poción(s)»; reescribir sin plural pegado («{STR_VAR_n} ×{STR_VAR_m}», «unidades de…»)  
   ES: ¿Seguro que quieres\ntirar {STR_VAR_2}\n{STR_VAR_1}(s)?  
   EN: Is it okay to\nthrow away {STR_VAR_2}\n{STR_VAR_1}(s)?
-- `0x161C850` `#97f3bc14` «{STR_VAR_1}(s)» copiado del inglés: con «Poción» sale «Poción(s)»; reescribir sin plural pegado («{STR_VAR_n} ×{STR_VAR_m}», «unidades de…»)  
+- `0x161C847` `#97f3bc14` «{STR_VAR_1}(s)» copiado del inglés: con «Poción» sale «Poción(s)»; reescribir sin plural pegado («{STR_VAR_n} ×{STR_VAR_m}», «unidades de…»)  
   ES: ¿Cuántas unidades de\n{STR_VAR_1}(s) quieres dejar?  
   EN: Deposit how many\n{STR_VAR_1}(s)?
-- `0x161C87A` `#caae56d6` «{STR_VAR_1}(s)» copiado del inglés: con «Poción» sale «Poción(s)»; reescribir sin plural pegado («{STR_VAR_n} ×{STR_VAR_m}», «unidades de…»)  
+- `0x161C871` `#caae56d6` «{STR_VAR_1}(s)» copiado del inglés: con «Poción» sale «Poción(s)»; reescribir sin plural pegado («{STR_VAR_n} ×{STR_VAR_m}», «unidades de…»)  
   ES: Has depositado {STR_VAR_2}\n{STR_VAR_1}(s).  
   EN: Deposited {STR_VAR_2}\n{STR_VAR_1}(s).
 ### poke_sin_tilde (2)
@@ -670,51 +671,51 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x88B102` `#ea5238fd` rótulo en inglés en una lista de punteros (0x140D924) cuyo vecino ya está traducido: texto sin FF delante que el inventario no vio  
   ES: FRLG
 ### serie_incoherente (1)
-- `0x160CD1E` `#f369635c` misma frase inglesa que otros 4 textos de la serie, que empiezan «objeto…»: usar la misma frase cambiando solo la estadística (SoulGold, Carburantes Máx, 30-nov)  
+- `0x160CD15` `#f369635c` misma frase inglesa que otros 4 textos de la serie, que empiezan «objeto…»: usar la misma frase cambiando solo la estadística (SoulGold, Carburantes Máx, 30-nov)  
   ES: Al llevarla, subirá\nla VELOCIDAD en un\nmomento de apuro.  
   EN: A hold item that\nraises Speed in\na pinch.
 ### tabla_ancho (8)
-- `0x15FE20C` `#4149481f` 39 px y el inglés más ancho de su tabla mide 36 (tabla 0x3D9600): medir en pantalla  
+- `0x15FE203` `#4149481f` 39 px y el inglés más ancho de su tabla mide 36 (tabla 0x3D9600): medir en pantalla  
   ES: Volador  
   EN: Flying
-- `0x15FE22D` `#80e9a56c` 48 px y el inglés más ancho de su tabla mide 36 (tabla 0x3D9600): medir en pantalla  
+- `0x15FE224` `#80e9a56c` 48 px y el inglés más ancho de su tabla mide 36 (tabla 0x3D9600): medir en pantalla  
   ES: Fantasma  
   EN: Ghost
-- `0x15FE269` `#a572b0af` 49 px y el inglés más ancho de su tabla mide 36 (tabla 0x3D9600): medir en pantalla  
+- `0x15FE260` `#a572b0af` 49 px y el inglés más ancho de su tabla mide 36 (tabla 0x3D9600): medir en pantalla  
   ES: Siniestro  
   EN: Dark
-- `0x15FE1D2` `#9c8fd814` 158 px y el inglés más ancho de su tabla mide 150 (tabla 0x42AD14): medir en pantalla  
+- `0x15FE1C9` `#9c8fd814` 158 px y el inglés más ancho de su tabla mide 150 (tabla 0x42AD14): medir en pantalla  
   ES: Fotodestrucción Apocalíptica  
   EN: Light That Burns The Sky
-- `0x1602D76` `#ef086387` 247 px y el inglés más ancho de su tabla mide 231 (tabla 0x7EA918): medir en pantalla  
+- `0x1602D6D` `#ef086387` 247 px y el inglés más ancho de su tabla mide 231 (tabla 0x7EA918): medir en pantalla  
   ES: Tortuga que cabalga sobre una nube. Lanza\nhuevos de Pinchón para atacar; al eclosionar se\nconvierten en Pinchones. En gran número,\nabruman rápido a sus enemi  
   EN: A turtle riding a cloud. It throws\nSpiny Eggs to attack, which eventually\nhatch and turn into Spinies; in large\nnumbers, they quickly overwhelm foes.
-- `0x161F491` `#bedc9e15` 212 px y el inglés más ancho de su tabla mide 207 (tabla 0x7EFC94): medir en pantalla  
+- `0x161F488` `#bedc9e15` 212 px y el inglés más ancho de su tabla mide 207 (tabla 0x7EFC94): medir en pantalla  
   ES: Guarda CAPTURAS del equipo en las CAJAS.  
   EN: Store CAPTURES in your party in BOXES.
-- `0x161EE44` `#134689a2` 102 px y el inglés más ancho de su tabla mide 96 (tabla 0x81996C): medir en pantalla  
+- `0x161EE3B` `#134689a2` 102 px y el inglés más ancho de su tabla mide 96 (tabla 0x81996C): medir en pantalla  
   ES: FOSO: EXPLORADORES  
   EN: PIT: EXPLORERS
-- `0x1610680` `#adb741a7` 99 px y el inglés más ancho de su tabla mide 93 (tabla 0x81A930): medir en pantalla  
+- `0x1610677` `#adb741a7` 99 px y el inglés más ancho de su tabla mide 93 (tabla 0x81A930): medir en pantalla  
   ES: ACADEMIA DIAMANTE  
   EN: DIAMOND ACADEMY
 ### tabla_ingles_suelta (1)
 - `0x7D889B` `#3c205858` entrada de la tabla 0x7EA0F0 (puntero 0x7EA8F4, junto a la tabla) sin inventariar (pegada a datos, sin FF delante) y en inglés: traducirla en su sitio si cabe o reapuntar ese puntero  
   ES: \nWhy is it looking at me like that?
 ### tabla_registro_sin_caja (5)
-- `0x160F35A` `#fda7ecbd` tabla de registros (paso 28, 68 nombres, 0x8187F0) sin caja medida: 3 nombres pasan del inglés más ancho (203 px), p. ej. «Se dice que la baya ha crecido llena de bultos» 236, «Una baya peculiar con una mezcla de sabores.» 232, «Crece más despacio que la Zreza y otras.» 209. Medir la ventana más estrecha que los pinta (aviso emergente, lista, ficha) y declararla en cajas_tabla {"0x8187F0": [px, 1, "0xGLIFOS"]} (SoulGold, trofeos 25-nov)  
+- `0x160F351` `#fda7ecbd` tabla de registros (paso 28, 68 nombres, 0x8187F0) sin caja medida: 3 nombres pasan del inglés más ancho (203 px), p. ej. «Se dice que la baya ha crecido llena de bultos» 236, «Una baya peculiar con una mezcla de sabores.» 232, «Crece más despacio que la Zreza y otras.» 209. Medir la ventana más estrecha que los pinta (aviso emergente, lista, ficha) y declararla en cajas_tabla {"0x8187F0": [px, 1, "0xGLIFOS"]} (SoulGold, trofeos 25-nov)  
   ES: Se dice que la baya ha crecido llena de bultos  
   EN: The Berry is said to have grown lumpy
-- `0x160F1B9` `#827f5d9a` tabla de registros (paso 28, 68 nombres, 0x8187F4) sin caja medida: 5 nombres pasan del inglés más ancho (199 px), p. ej. «Cuanto más pequeña es la baya, más sabrosa.» 228, «La baya grande tiene un sabor equilibrado.» 220, «cambia; con cuidado, puede dar dos bayas.» 214. Medir la ventana más estrecha que los pinta (aviso emergente, lista, ficha) y declararla en cajas_tabla {"0x8187F4": [px, 1, "0xGLIFOS"]} (SoulGold, trofeos 25-nov)  
+- `0x160F1B0` `#827f5d9a` tabla de registros (paso 28, 68 nombres, 0x8187F4) sin caja medida: 5 nombres pasan del inglés más ancho (199 px), p. ej. «Cuanto más pequeña es la baya, más sabrosa.» 228, «La baya grande tiene un sabor equilibrado.» 220, «cambia; con cuidado, puede dar dos bayas.» 214. Medir la ventana más estrecha que los pinta (aviso emergente, lista, ficha) y declararla en cajas_tabla {"0x8187F4": [px, 1, "0xGLIFOS"]} (SoulGold, trofeos 25-nov)  
   ES: Cuanto más pequeña es la baya, más sabrosa.  
   EN: The smaller the Berry, the tastier.
-- `0x161F912` `#cedae78e` tabla de registros (paso 24, 21 nombres, 0x82D2A4) sin caja medida: 4 nombres pasan del inglés más ancho (161 px), p. ej. «Busca palabras que describan tus» 174, «Busca palabras que describan tus» 174, «Busca palabras que describan tus» 174. Medir la ventana más estrecha que los pinta (aviso emergente, lista, ficha) y declararla en cajas_tabla {"0x82D2A4": [px, 1, "0xGLIFOS"]} (SoulGold, trofeos 25-nov)  
+- `0x161F909` `#cedae78e` tabla de registros (paso 24, 21 nombres, 0x82D2A4) sin caja medida: 4 nombres pasan del inglés más ancho (161 px), p. ej. «Busca palabras que describan tus» 174, «Busca palabras que describan tus» 174, «Busca palabras que describan tus» 174. Medir la ventana más estrecha que los pinta (aviso emergente, lista, ficha) y declararla en cajas_tabla {"0x82D2A4": [px, 1, "0xGLIFOS"]} (SoulGold, trofeos 25-nov)  
   ES: Busca palabras que describan tus  
   EN: Find words that describe your
-- `0x1624F99` `#8a4f729d` tabla de registros (paso 8, 21 nombres, 0xE985B8) sin caja medida: 7 nombres pasan del inglés más ancho (129 px), p. ej. «ESCUELA DE COMBATE VILLA TOAD» 162, «ESCUELA DE COMBATE VILLA TOAD» 162, «ESCUELA DE COMBATE VILLA TOAD» 162. Medir la ventana más estrecha que los pinta (aviso emergente, lista, ficha) y declararla en cajas_tabla {"0xE985B8": [px, 1, "0xGLIFOS"]} (SoulGold, trofeos 25-nov)  
+- `0x1624F90` `#8a4f729d` tabla de registros (paso 8, 21 nombres, 0xE985B8) sin caja medida: 7 nombres pasan del inglés más ancho (129 px), p. ej. «ESCUELA DE COMBATE VILLA TOAD» 162, «ESCUELA DE COMBATE VILLA TOAD» 162, «ESCUELA DE COMBATE VILLA TOAD» 162. Medir la ventana más estrecha que los pinta (aviso emergente, lista, ficha) y declararla en cajas_tabla {"0xE985B8": [px, 1, "0xGLIFOS"]} (SoulGold, trofeos 25-nov)  
   ES: ESCUELA DE COMBATE VILLA TOAD  
   EN: TOAD TOWN BATTLE SCHOOL
-- `0x16255DC` `#adb741a7` tabla de registros (paso 48, 20 nombres, 0xE98680) sin caja medida: 5 nombres pasan del inglés más ancho (87 px), p. ej. «ACADEMIA DIAMANTE» 99, «ACADEMIA DIAMANTE» 99, «CASTILLO de PEACH» 96. Medir la ventana más estrecha que los pinta (aviso emergente, lista, ficha) y declararla en cajas_tabla {"0xE98680": [px, 1, "0xGLIFOS"]} (SoulGold, trofeos 25-nov)  
+- `0x16255D3` `#adb741a7` tabla de registros (paso 48, 20 nombres, 0xE98680) sin caja medida: 5 nombres pasan del inglés más ancho (87 px), p. ej. «ACADEMIA DIAMANTE» 99, «ACADEMIA DIAMANTE» 99, «CASTILLO de PEACH» 96. Medir la ventana más estrecha que los pinta (aviso emergente, lista, ficha) y declararla en cajas_tabla {"0xE98680": [px, 1, "0xGLIFOS"]} (SoulGold, trofeos 25-nov)  
   ES: ACADEMIA DIAMANTE  
   EN: DIAMOND ACADEMY
 ### termino_juego_incoherente (19)
@@ -736,28 +737,28 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x156EF67` `#2dd69cae` el inglés dice «Tostarena Tower» y el juego lo traduce «TORRE de SOLTITLÁN» en los demás textos; aquí no sale  
   ES: TORRE SOLTITLÁN - ¡Parada de descanso\npara viajeros!  
   EN: TOSTARENA TOWER - Rest stop for\ntravelers!
-- `0x1605FED` `#39aa26ba` el inglés dice «Gadd Science» y el juego lo traduce «GADD SCIENCE» en los demás textos; aquí no sale  
+- `0x1605FE4` `#39aa26ba` el inglés dice «Gadd Science» y el juego lo traduce «GADD SCIENCE» en los demás textos; aquí no sale  
   ES: GORRA estándar de\nInventos Fesor, S.L.\npara reclutar.  
   EN: Standard issue\nGadd Science\nrecruitment CAP.
-- `0x1612987` `#65b76d63` el inglés dice «Comet Observatory» y el juego lo traduce «PLANETARIUM DEL COMETA» en los demás textos; aquí no sale  
+- `0x161297E` `#65b76d63` el inglés dice «Comet Observatory» y el juego lo traduce «PLANETARIUM DEL COMETA» en los demás textos; aquí no sale  
   ES: PLANETARIO COMETA  
   EN: COMET OBSERVATORY
-- `0x16131A9` `#4256da2c` el inglés dice «Tostarena Tower» y el juego lo traduce «TORRE de SOLTITLÁN» en los demás textos; aquí no sale  
+- `0x16131A0` `#4256da2c` el inglés dice «Tostarena Tower» y el juego lo traduce «TORRE de SOLTITLÁN» en los demás textos; aquí no sale  
   ES: TORRE SOLTITLÁN  
   EN: TOSTARENA TOWER
-- `0x16257EB` `#4256da2c` el inglés dice «Tostarena Tower» y el juego lo traduce «TORRE de SOLTITLÁN» en los demás textos; aquí no sale  
+- `0x16257E2` `#4256da2c` el inglés dice «Tostarena Tower» y el juego lo traduce «TORRE de SOLTITLÁN» en los demás textos; aquí no sale  
   ES: TORRE SOLTITLÁN  
   EN: TOSTARENA TOWER
-- `0x1625EEF` `#65b76d63` el inglés dice «Comet Observatory» y el juego lo traduce «PLANETARIUM DEL COMETA» en los demás textos; aquí no sale  
+- `0x1625EDF` `#65b76d63` el inglés dice «Comet Observatory» y el juego lo traduce «PLANETARIUM DEL COMETA» en los demás textos; aquí no sale  
   ES: PLANETARIO COMETA  
   EN: COMET OBSERVATORY
-- `0x1624FDF` `#4256da2c` el inglés dice «Tostarena Tower» y el juego lo traduce «TORRE de SOLTITLÁN» en los demás textos; aquí no sale  
+- `0x1624FD6` `#4256da2c` el inglés dice «Tostarena Tower» y el juego lo traduce «TORRE de SOLTITLÁN» en los demás textos; aquí no sale  
   ES: TORRE SOLTITLÁN  
   EN: TOSTARENA TOWER
-- `0x16250DB` `#65b76d63` el inglés dice «Comet Observatory» y el juego lo traduce «PLANETARIUM DEL COMETA» en los demás textos; aquí no sale  
+- `0x16250D2` `#65b76d63` el inglés dice «Comet Observatory» y el juego lo traduce «PLANETARIUM DEL COMETA» en los demás textos; aquí no sale  
   ES: PLANETARIO COMETA  
   EN: COMET OBSERVATORY
-- `0x163413B` `#bb261c42` el inglés dice «Battle Points» y el juego lo traduce «PUNTOS de BATALLA» en los demás textos; aquí no sale  
+- `0x163412B` `#bb261c42` el inglés dice «Battle Points» y el juego lo traduce «PUNTOS de BATALLA» en los demás textos; aquí no sale  
   ES: Máx. Battle Points  
   EN: Max Battle Points
 - `0x153EEF0` `#1907237b` el inglés dice «Battle Points» y el juego lo traduce «PUNTOS de BATALLA» en los demás textos; aquí no sale  
@@ -769,10 +770,10 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 - `0x1580099` `#03865b66` el inglés dice «Waffle Kingdom» y el juego lo traduce «WAFFLE KINGDOM» en los demás textos; aquí no sale  
   ES: Bueno, MARIO se ha vuelto a ir y me deja\naquí solo mientras emprende otra de\lsus aventuras. Quizá yo debería tener\luna aventura propia por una vez…\lHace poc  
   EN: Well, MARIO has up and left again,\nleaving me here all alone while he goes\lon another adventure of his. Maybe I\lshould go on my own adventure for\lonce… I di
-- `0x15E6B12` `#a57c7711` el inglés dice «Lady Pauline» y el juego lo traduce «SEÑORA PAULINE» en los demás textos; aquí no sale  
+- `0x15E6B09` `#a57c7711` el inglés dice «Lady Pauline» y el juego lo traduce «SEÑORA PAULINE» en los demás textos; aquí no sale  
   ES: ¿Eh? ¿Por qué estoy aquí? ¡Porque LADY\nPAULINE es todo lo que aspiro a ser!\pBueno, al menos la mitad de lo que aspiro\na ser. ¡Su forma de cantar es increíble  
   EN: Hm? Why am I here? Because LADY\nPAULINE is everything I aspire to be!\pWell, half of what I aspire to be, at\nleast. Her singing is amazing!\pI’m here to study
-- `0x15EC689` `#840dd198` el inglés dice «Bullet Bill» y el juego lo traduce «BILL BALA» en los demás textos; aquí no sale  
+- `0x15EC680` `#840dd198` el inglés dice «Bullet Bill» y el juego lo traduce «BILL BALA» en los demás textos; aquí no sale  
   ES: Ni hablar, no voy a pelear contigo.\nMientras el SEÑOR BOWSER nos siga\lponiendo justo delante\lde los CAÑONES BILL.  
   EN: Nah, I’m not gonna fight you. Not as\nlong as LORD BOWSER keeps stationing\lus directly in front of BULLET BILL\lblasters.
 ### unidades (2)
@@ -852,6 +853,9 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: I like either of the moves\n{STR_VAR_2} or {STR_VAR_3}.\lWhat’s your recommendation?
 - `0x27413F` `#d1026b51` inglés en la ROM traducida  
   ES: Please, come see me again for\na rematch.
+### signos (1)
+- `0x161D106` `#3b28b907` «¿» y «?» desemparejados: Â? No, lo siento. No puedo comprar eso.  
+  ES: Â? No, lo siento.\nNo puedo comprar eso.{PAUSE_UNTIL_PRESS}
 
 ## Tipo de comprobación
 
@@ -859,7 +863,7 @@ Los niveles originales se conservan. Un riesgo visual o de acceso requiere su ev
 
 | categoría | casos |
 |---|---:|
-| acceso_dudoso | 44 |
+| acceso_dudoso | 45 |
 | editorial | 37 |
 | funcional | 188 |
 | visual | 21 |

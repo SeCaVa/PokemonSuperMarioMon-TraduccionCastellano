@@ -5923,9 +5923,8 @@
  },
  {
   "id": "0x88F15A",
-  "de": "SARGENTO GUYDO",
-  "a": "SARGENTO GUY",
-  "motivo": "v0.45: el mismo nombre que el hablante (nombre_recortado)"
+  "motivo": "v0.45: el mismo nombre que el hablante (nombre_recortado); saltos repartidos sin cortes débiles",
+  "es": "SARGENTO GUY custodiaba\\nla LLAVE BOWSER. ¡Es esta!\\nLlévala al inicio y ¡derrota a BOWSER!"
  },
  {
   "id": "0x88C81C",
@@ -5934,9 +5933,8 @@
  },
  {
   "id": "0x3534C3",
-  "de": "¡¿Has conseguido sacar a Captain Toad",
-  "a": "¡¿Has sacado al CAPITÁN TOAD",
-  "motivo": "v0.45: nombre en inglés (termino_juego_incoherente; CAPITÁN TOAD como en el resto)"
+  "motivo": "v0.45: nombre en inglés (termino_juego_incoherente; CAPITÁN TOAD como en el resto); saltos repartidos sin cortes débiles",
+  "es": "¡¿Has sacado al CAPITÁN TOAD\\ndel Mundo 5?!?!?\\pPor favor, informa de este error\\nen el servidor de Discord de\\lToo Many Productions y explica\\lcómo lo has conseguido.\\pTe devuelvo al 5-1…"
  },
  {
   "id": "0x88DE33",
