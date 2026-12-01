@@ -1,6 +1,6 @@
 # Barrido automático
 
-- ROM barrida: supermariomon_es.gba, CRC32 E95058F7
+- ROM barrida: supermariomon_es.gba, CRC32 30368976
 - ROM supermariomon_es.gba (BPEE, EM): 20559 textos apuntados; emparejado con el inglés: sí (23904 sitios comunes)
 - Términos oficiales: lugar 178, concurso 5
 - Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 28, listados aparte y sin contar
