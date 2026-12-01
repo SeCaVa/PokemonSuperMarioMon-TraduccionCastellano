@@ -34983,7 +34983,7 @@
   "id": "0x2D2ECF",
   "clase": "dialogo",
   "en": "DIAMOND CITY DEPARTMENT STORE",
-  "es": "ALMACENES de CIUDAD DIAMANTE",
+  "es": "CENTRO COMERCIAL de CIUDAD DIAMANTE",
   "fuente": "nuevo"
  },
  {
@@ -35018,14 +35018,14 @@
   "id": "0x2D300D",
   "clase": "dialogo",
   "en": "Oh my SUPER STARS!\\pI can’t believe I’m talking to THE\\nMARIO!\\pPlease, take a complimentary gift from\\nthe DEPARTMENT STORE.",
-  "es": "¡Ay, mis SUPERESTRELLAS!\\p¡No me creo que esté hablando\\ncon EL MISMÍSIMO MARIO!\\pPor favor, acepta un regalo de cortesía\\nde los ALMACENES.",
+  "es": "¡Ay, mis SUPERESTRELLAS!\\p¡No me creo que esté hablando\\ncon EL MISMÍSIMO MARIO!\\pPor favor, acepta un regalo de cortesía\\ndel CENTRO COMERCIAL.",
   "fuente": "nuevo"
  },
  {
   "id": "0x2D3087",
   "clase": "dialogo",
   "en": "Please, check out our DEPARTMENT\\nSTORE!\\pWe’d be honored to have THE SUPER\\nMARIO shop here!",
-  "es": "¡Por favor, echa un vistazo\\na nuestros ALMACENES!\\p¡Sería un honor tener aquí la tienda\\nTHE SUPER MARIO!",
+  "es": "¡Por favor, echa un vistazo\\na nuestro CENTRO COMERCIAL!\\p¡Sería un honor tener aquí la tienda\\nTHE SUPER MARIO!",
   "fuente": "nuevo"
  },
  {
@@ -35361,7 +35361,7 @@
   "id": "0x2D4491",
   "clase": "dialogo",
   "en": "This department store has everything\\nyou can ask for!\\pExcept whatever that old TOAD is\\nasking for.",
-  "es": "En estos grandes almacenes hay de todo\\nlo que puedas pedir.\\pMenos lo que sea que pide ese viejo TOAD.",
+  "es": "En este CENTRO COMERCIAL hay de todo\\nlo que puedas pedir.\\pMenos lo que sea que pide ese viejo TOAD.",
   "fuente": "nuevo"
  },
  {
@@ -35445,7 +35445,7 @@
   "id": "0x2D4D86",
   "clase": "dialogo",
   "en": "You know what would make this\\ndepartment store great?\\pA cereal floor!\\nWe can bowl up!\\pThe magic of cereal is you’re eating and\\ndrinking at the same time with one hand.",
-  "es": "¿Sabes qué haría genial a estos\\ngrandes almacenes?\\p¡Una planta de cereales! ¡Hasta\\npodríamos jugar a los bolos!\\pLa gracia de los cereales es que comes y\\nbebes al mismo tiempo con una sola mano.",
+  "es": "¿Sabes qué haría genial a este\\nCENTRO COMERCIAL?\\p¡Una planta de cereales! ¡Hasta\\npodríamos jugar a los bolos!\\pLa gracia de los cereales es que comes y\\nbebes al mismo tiempo con una sola mano.",
   "fuente": "nuevo"
  },
  {
@@ -40422,7 +40422,7 @@
   "id": "0x2ECB6A",
   "clase": "dialogo",
   "en": "Welcome to the DEPARTMENT STORE.\\pWhich floor would you like?",
-  "es": "Bienvenido a los GRANDES ALMACENES.\\p¿A qué planta quieres ir?",
+  "es": "Bienvenido al CENTRO COMERCIAL.\\p¿A qué planta quieres ir?",
   "fuente": "nuevo"
  },
  {
