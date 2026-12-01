@@ -264,7 +264,8 @@
   "genero_escena:#8b8fa6cb": "revisado por sprite/hablante 24-nov (v0.44): texto oficial de SILVINA (sprite AQUA_MEMBER_F): femenino",
   "genero_escena:#12906bf2": "revisado por sprite/hablante 24-nov (v0.44): TOAD camuflado en un arbusto (sprite)",
   "genero_escena:#e919f94b": "revisado por sprite/hablante 24-nov (v0.44): KOOPA (sprite)",
-  "genero_escena:#f492c726": "revisado por sprite/hablante 24-nov (v0.44): entrenador del MUNDO 7-2"
+  "genero_escena:#f492c726": "revisado por sprite/hablante 24-nov (v0.44): entrenador del MUNDO 7-2",
+  "guion_ingles_operando:#440529dc": "0x2601FF «RILL was distracted…» (cola del texto oficial de 0x2601EB, que sí está traducido): el «operando» de 0x2033E1 es código Thumb (fc f7 9b ff bl · 01 26 movs r6,#1 · 08 e0 b), no un guion; ningún guion apunta ahí (v0.48, 2-dic)"
  },
  "reglas_apagadas": [],
  "genero": [

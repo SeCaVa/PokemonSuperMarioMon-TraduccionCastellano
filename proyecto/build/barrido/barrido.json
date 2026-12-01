@@ -1306,6 +1306,87 @@
 },
 {
 "nivel": "AVISO",
+"regla": "guion_ingles_operando",
+"dir": "0x88F085",
+"huella": "#c960e605",
+"es": "ET KEY. Isn’t there a door with this\\nkeyhole somewhere in 1F?",
+"en": "ET KEY. Isn’t there a door with this\\nkeyhole somewhere in 1F?",
+"detalle": "el operando de guion de 0x134B23 apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)"
+},
+{
+"nivel": "AVISO",
+"regla": "guion_ingles_operando",
+"dir": "0x296DDB",
+"huella": "#99b3767c",
+"es": "This is a sample message.",
+"en": "This is a sample message.",
+"detalle": "el operando de guion de 0x345355 apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)"
+},
+{
+"nivel": "AVISO",
+"regla": "guion_ingles_operando",
+"dir": "0x349CE7",
+"huella": "#0fe6ee97",
+"es": "{48}{49}\\n{47}\\n{46}\\n{49}\\nTomorrow, you better not be late, or\\nyou’ll be doing two-space jumps as\\lpunishment.",
+"en": "{48}{49}\\n{47}\\n{46}\\n{49}\\nTomorrow, you better not be late, or\\nyou’ll be doing two-space jumps as\\lpunishment.",
+"detalle": "el operando de guion de 0x3494AB apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)"
+},
+{
+"nivel": "AVISO",
+"regla": "guion_ingles_operando",
+"dir": "0x349CEC",
+"huella": "#cd47a421",
+"es": "{46}\\n{49}\\nTomorrow, you better not be late, or\\nyou’ll be doing two-space jumps as\\lpunishment.",
+"en": "{46}\\n{49}\\nTomorrow, you better not be late, or\\nyou’ll be doing two-space jumps as\\lpunishment.",
+"detalle": "el operando de guion de 0x34950E apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)"
+},
+{
+"nivel": "AVISO",
+"regla": "guion_ingles_operando",
+"dir": "0x350599",
+"huella": "#f704320d",
+"es": "PARAPLONK, you need to stop listening\\nto the kids in NEW DONK…",
+"en": "PARAPLONK, you need to stop listening\\nto the kids in NEW DONK…",
+"detalle": "el operando de guion de 0x34F4DA apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)"
+},
+{
+"nivel": "AVISO",
+"regla": "guion_ingles_operando",
+"dir": "0x300110",
+"huella": "#f6961017",
+"es": "’t be laughing at other\\npeople’s misfortune!\\pOh, poor {STR_VAR_1}.\\nWhat a shame!\\pBIG BRO: That’s true!\\nSorry for laughing.",
+"en": "’t be laughing at other\\npeople’s misfortune!\\pOh, poor {STR_VAR_1}.\\nWhat a shame!\\pBIG BRO: That’s true!\\nSorry for laughing.",
+"detalle": "el operando de guion de 0x6294FD apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)"
+},
+{
+"nivel": "AVISO",
+"regla": "guion_ingles_operando",
+"dir": "0x29974A",
+"huella": "#d6792e8c",
+"es": "When you are ready,\\ntake one more step of courage!",
+"en": "When you are ready,\\ntake one more step of courage!",
+"detalle": "el operando de guion de 0xA40654 apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)"
+},
+{
+"nivel": "AVISO",
+"regla": "guion_ingles_operando",
+"dir": "0x35432B",
+"huella": "#2af817a1",
+"es": "HIs. You can still eat\\lthem to heal status ailments.",
+"en": "HIs. You can still eat\\lthem to heal status ailments.",
+"detalle": "el operando de guion de 0x1054923 apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)"
+},
+{
+"nivel": "AVISO",
+"regla": "guion_ingles_operando",
+"dir": "0x375627",
+"huella": "#32c733f3",
+"es": "ARIOMON! What’s\\lthat? You’re the CHAMPION! Incredible!\\lBut I think I could beat you in a battle,\\lwhat do you say?",
+"en": "ARIOMON! What’s\\lthat? You’re the CHAMPION! Incredible!\\lBut I think I could beat you in a battle,\\lwhat do you say?",
+"detalle": "el operando de guion de 0x10839E1 apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)"
+},
+{
+"nivel": "AVISO",
 "regla": "nombre_en_ingles",
 "dir": "0x161BFD6",
 "huella": "#48920336",
@@ -1852,6 +1933,78 @@
 "es": "Al llevarla, subirá\\nla VELOCIDAD en un\\nmomento de apuro.",
 "en": "A hold item that\\nraises Speed in\\na pinch.",
 "detalle": "misma frase inglesa que otros 4 textos de la serie, que empiezan «objeto…»: usar la misma frase cambiando solo la estadística (SoulGold, Carburantes Máx, 30-nov)"
+},
+{
+"nivel": "AVISO",
+"regla": "moneda_formato_mixto",
+"dir": "0x161495C",
+"huella": "#0753298f",
+"es": "¡MARIO ha conseguido ¥{PH_00} por ganar!\\p",
+"en": "MARIO got ¥{PH_00}\\nfor winning!\\p",
+"detalle": "formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)"
+},
+{
+"nivel": "AVISO",
+"regla": "moneda_formato_mixto",
+"dir": "0x16149D2",
+"huella": "#f015b91e",
+"es": "MARIO ha pagado ¥{PH_00} en concepto\\nde premio…\\p… … … …\\p¡MARIO se ha desmayado!{PAUSE_UNTIL_PRESS}",
+"en": "MARIO paid ¥{PH_00} as the prize\\nmoney…\\p… … … …\\pMARIO whited out!{PAUSE_UNTIL_PRESS}",
+"detalle": "formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)"
+},
+{
+"nivel": "AVISO",
+"regla": "moneda_formato_mixto",
+"dir": "0x1614A7E",
+"huella": "#57e306bf",
+"es": "CAPITÁN TOAD ha pagado ¥{PH_00} en concepto\\nde premio…\\p… … … … ¡CAPITÁN TOAD se ha desmayado!{PAUSE_UNTIL_PRESS}",
+"en": "CAPTAIN TOAD paid ¥{PH_00} as the prize\\nmoney…\\p… … … …\\nCAPTAIN TOAD whited out!{PAUSE_UNTIL_PRESS}",
+"detalle": "formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)"
+},
+{
+"nivel": "AVISO",
+"regla": "moneda_formato_mixto",
+"dir": "0x1614B09",
+"huella": "#482c5ca4",
+"es": "MARIO se ha asustado y ha perdido ¥{PH_00}…\\p… … … …\\p¡MARIO se ha desmayado!{PAUSE_UNTIL_PRESS}",
+"en": "MARIO panicked and lost ¥{PH_00}…\\p… … … …\\pMARIO whited out!{PAUSE_UNTIL_PRESS}",
+"detalle": "formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)"
+},
+{
+"nivel": "AVISO",
+"regla": "moneda_formato_mixto",
+"dir": "0x161D170",
+"huella": "#fb1af4f5",
+"es": "Has entregado {STR_VAR_2}\\ny recibido ¥{STR_VAR_1}.",
+"en": "Turned over the {STR_VAR_2}\\nand received ¥{STR_VAR_1}.",
+"detalle": "formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)"
+},
+{
+"nivel": "AVISO",
+"regla": "moneda_formato_mixto",
+"dir": "0x161E889",
+"huella": "#9fb9166a",
+"es": "SUPERFRUTO{CLEAR_TO 48}¥300",
+"en": "SUPER NUT{CLEAR_TO 48}¥300",
+"detalle": "formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)"
+},
+{
+"nivel": "AVISO",
+"regla": "moneda_formato_mixto",
+"dir": "0x161E89B",
+"huella": "#bfa9cbf7",
+"es": "ULTRAFRUTO{CLEAR_TO 48}¥350",
+"en": "ULTRA NUT{CLEAR_TO 48}¥350",
+"detalle": "formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)"
+},
+{
+"nivel": "AVISO",
+"regla": "moneda_formato_mixto",
+"dir": "0x16358EA",
+"huella": "#36d9c172",
+"es": "FRUTO{CLEAR_TO 48}¥200",
+"en": "NUT{CLEAR_TO 48}¥200",
+"detalle": "formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)"
 },
 {
 "nivel": "AVISO",

@@ -5348,5 +5348,75 @@
   ],
   "clase": "dialogo",
   "fuente": "oficial_1111"
+ },
+ {
+  "id": "0x350599",
+  "en": "PARAPLONK, you need to stop listening\\nto the kids in NEW DONK…",
+  "es": "PARATROOPI, deja de hacer caso\\na los niños de NUEVA DONK…",
+  "sitios": [
+   "0x34F31F"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x355E23",
+  "en": "Eee? Ah ah!\\p(What’s that? You’re NOT with the\\nKOOPATROL?)",
+  "es": "¿Eee? ¡Ah, ah!\\p(¿Qué? ¿NO estás con\\nlos KOOPATRULLEROS?)",
+  "sitios": [
+   "0x35582B"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x356015",
+  "en": "Kekeke… I may have underestimated\\nyour combination.",
+  "es": "Jejejé… Puede que haya subestimado\\nvuestra combinación.",
+  "sitios": [
+   "0x35596B"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x358FEB",
+  "en": "KAMEK! YOU SAID THAT WOULD WORK!!!",
+  "es": "¡KAMEK!\\n¡¡¡DIJISTE QUE ESO FUNCIONARÍA!!!",
+  "sitios": [
+   "0x358287"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x3699F7",
+  "en": "We’re done for…",
+  "es": "Estamos perdidos…",
+  "sitios": [
+   "0x368CB6"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x3752A1",
+  "en": "Huh, these battle are a lot harder to\\ncoordinate.",
+  "es": "Vaya, estos combates son mucho más\\ndifíciles de coordinar.",
+  "sitios": [
+   "0x373D95"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo"
+ },
+ {
+  "id": "0x3752D3",
+  "en": "Come on, CANNONS! I know you can do\\nbetter than that!",
+  "es": "¡Vamos, CANNONS! ¡Sé que puedes\\nhacerlo mejor!",
+  "sitios": [
+   "0x373DA3"
+  ],
+  "clase": "dialogo",
+  "fuente": "nuevo"
  }
 ]

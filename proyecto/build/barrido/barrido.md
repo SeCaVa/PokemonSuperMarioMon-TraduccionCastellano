@@ -1,6 +1,6 @@
 # Barrido automático
 
-- ROM barrida: supermariomon_es.gba, CRC32 30368976
+- ROM barrida: supermariomon_es.gba, CRC32 5CCD068F
 - ROM supermariomon_es.gba (BPEE, EM): 20559 textos apuntados; emparejado con el inglés: sí (23904 sitios comunes)
 - Términos oficiales: lugar 178, concurso 5
 - Textos con puntero dudoso (destino sin FF/relleno delante, ni script ni tabla): 28, listados aparte y sin contar
@@ -8,6 +8,7 @@
 - Combate con nombres reales: especie «Kangaskhan» 60 px, habilidad «LOACA NUEVA DONK» 90 px, movimiento «Ráf. Demoledora» 81 px
 - descripcion_mochila: no se encontró la tabla de objetos
 - lz77_desbordado: 0 flujos LZ77 desbordados
+- nombre_cortado_en_celda sin comprobar: cartel de habilidad en combate y DexNav (ancho de celda desconocido; mirarlo en el emulador y, si es más estrecho, declararlo en la config «celdas_nombres» {tipo: {lugar: px}})
 - termino_juego_incoherente: 85 términos del juego
 - nombres en minúscula: 24 rótulos de estadística, 11 nombres de bolsillo, 0 objetos
 - plural_cfru: 0 objetos, 0 formas mal formadas vigiladas
@@ -27,7 +28,7 @@
 - Textos de la vanilla emparejados inglés → castellano: 3372
 - Gráficos LZ77 que cambian entre vanilla EN y ES: 66
 
-**0 ERROR · 280 AVISO · 157 aceptados en excepciones** (· 27 dudosos, no cuentan)
+**0 ERROR · 297 AVISO · 158 aceptados en excepciones** (· 27 dudosos, no cuentan)
 
 Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la huella va tras la dirección.
 
@@ -44,9 +45,11 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 | AVISO | genero_escena | 5 |  |
 | AVISO | grafico_ingles | 8 | Buscador de la Pokédex, DexNav y «TUNING» de SoulGold (smol); Casino: «CREDIT», «A:FLAP», «PRESS A» y el fondo del Pachinko sin comprimir («CREDITS») |
 | AVISO | grafico_ingles_pantalla | 1 | Derby del Casino de SoulGold: rótulos que solo se forman con el tilemap (BET, PAYOUT, SPECIES…); fondos montados de los minijuegos |
+| AVISO | guion_ingles_operando | 9 | Monomyth v0.4 (SeCaVa, 1-dic): «Several Pokémon», «D-Damn it…», «{PLAYER} was given ¥4000!» en inglés tras operandos de guion |
 | AVISO | hijo_genero | 4 | «hija/hijo» al revés en boca de los padres del rival de otro sexo (SoulGold: comodín de género invertido) |
 | AVISO | ingles | 9 | Inglés visible en RR/Unbound/SoulGold (textos pegados a scripts, «Gible’s nickname?») |
 | AVISO | ingles_literal | 8 | Lazarus 0.995: « was made!» de la Licuadora en inglés (literal de ldr 0xD7974, texto corto que no ve «ingles») |
+| AVISO | moneda_formato_mixto | 8 | Monomyth v0.4 (SeCaVa, 1-dic): «¥4.000» ×50 y «4.000¥» ×13 en el mismo juego |
 | AVISO | multichoice_ancho_vs_ingles | 28 | Unbound v1.28 (jugador, 1-dic): «Estás en: P1» cortado por la izquierda en la ventana del ascensor (en inglés cabe) |
 | AVISO | nombre_en_ingles | 4 | SoulGold v0.76: «Wellspring Mask» en inglés dentro de su descripción (la tabla dice Máscara Fuente); Unbound «Magnolia Cafe» |
 | AVISO | palabra_partida_guion | 21 | SoulGold «eléc-/trico» 0x1FFDCEC, Odyssey v0.21: palabra partida con guion a final de línea |
@@ -357,6 +360,25 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
 ### grafico_ingles_pantalla (1)
 - `0xE9833C` `#ad04b7e2` gráfico LZ77 0xE9833C montado con su tilemap 0xE9833C igual al inglés; el OCR lee: itilitil (mirar a ojo)  
   ES: itilitil
+### guion_ingles_operando (9)
+- `0x88F085` `#c960e605` el operando de guion de 0x134B23 apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)  
+  ES: ET KEY. Isn’t there a door with this\nkeyhole somewhere in 1F?
+- `0x296DDB` `#99b3767c` el operando de guion de 0x345355 apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)  
+  ES: This is a sample message.
+- `0x349CE7` `#0fe6ee97` el operando de guion de 0x3494AB apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)  
+  ES: {48}{49}\n{47}\n{46}\n{49}\nTomorrow, you better not be late, or\nyou’ll be doing two-space jumps as\lpunishment.
+- `0x349CEC` `#cd47a421` el operando de guion de 0x34950E apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)  
+  ES: {46}\n{49}\nTomorrow, you better not be late, or\nyou’ll be doing two-space jumps as\lpunishment.
+- `0x350599` `#f704320d` el operando de guion de 0x34F4DA apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)  
+  ES: PARAPLONK, you need to stop listening\nto the kids in NEW DONK…
+- `0x300110` `#f6961017` el operando de guion de 0x6294FD apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)  
+  ES: ’t be laughing at other\npeople’s misfortune!\pOh, poor {STR_VAR_1}.\nWhat a shame!\pBIG BRO: That’s true!\nSorry for laughing.
+- `0x29974A` `#d6792e8c` el operando de guion de 0xA40654 apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)  
+  ES: When you are ready,\ntake one more step of courage!
+- `0x35432B` `#2af817a1` el operando de guion de 0x1054923 apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)  
+  ES: HIs. You can still eat\lthem to heal status ailments.
+- `0x375627` `#32c733f3` el operando de guion de 0x10839E1 apunta a un texto idéntico al inglés que parece inglés: sin traducir aunque ni el inventario ni el diccionario lo recojan (Monomyth v0.4, 1-dic) (guion SIN ENTRADA: copia vieja que el hack dejó, no sale en el juego)  
+  ES: ARIOMON! What’s\lthat? You’re the CHAMPION! Incredible!\lBut I think I could beat you in a battle,\lwhat do you say?
 ### hijo_genero (4)
 - `0x15F3824` `#22aeee7d` «hijo» con género fijo y el inglés es neutro: si habla un familiar del rival o del jugador y el sexo depende del protagonista, usar comodín de género (invertido para el rival)  
   ES: ¡Dato curioso número 6!\pMi CAPTURA favorita es HEAVE-HO\n(mi amado) y mi POKéMON favorito es\lGRAFAIAI (mi hijo).  
@@ -406,6 +428,31 @@ Excepción por texto (sobrevive a reubicar): `"regla:#huella": "motivo"`; la hue
   ES: TRUE
 - `0x88C904` `#ee98e013` texto corto en inglés al que llega el literal de ldr 0x1406DEC (sin otro puntero del inventario): sale en inglés en el juego. Traducirlo en su sitio si cabe o reapuntar ese literal  
   ES: {DYN_F7}{DYN_FF}GROW: 
+### moneda_formato_mixto (8)
+- `0x161495C` `#0753298f` formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)  
+  ES: ¡MARIO ha conseguido ¥{PH_00} por ganar!\p  
+  EN: MARIO got ¥{PH_00}\nfor winning!\p
+- `0x16149D2` `#f015b91e` formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)  
+  ES: MARIO ha pagado ¥{PH_00} en concepto\nde premio…\p… … … …\p¡MARIO se ha desmayado!{PAUSE_UNTIL_PRESS}  
+  EN: MARIO paid ¥{PH_00} as the prize\nmoney…\p… … … …\pMARIO whited out!{PAUSE_UNTIL_PRESS}
+- `0x1614A7E` `#57e306bf` formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)  
+  ES: CAPITÁN TOAD ha pagado ¥{PH_00} en concepto\nde premio…\p… … … … ¡CAPITÁN TOAD se ha desmayado!{PAUSE_UNTIL_PRESS}  
+  EN: CAPTAIN TOAD paid ¥{PH_00} as the prize\nmoney…\p… … … …\nCAPTAIN TOAD whited out!{PAUSE_UNTIL_PRESS}
+- `0x1614B09` `#482c5ca4` formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)  
+  ES: MARIO se ha asustado y ha perdido ¥{PH_00}…\p… … … …\p¡MARIO se ha desmayado!{PAUSE_UNTIL_PRESS}  
+  EN: MARIO panicked and lost ¥{PH_00}…\p… … … …\pMARIO whited out!{PAUSE_UNTIL_PRESS}
+- `0x161D170` `#fb1af4f5` formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)  
+  ES: Has entregado {STR_VAR_2}\ny recibido ¥{STR_VAR_1}.  
+  EN: Turned over the {STR_VAR_2}\nand received ¥{STR_VAR_1}.
+- `0x161E889` `#9fb9166a` formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)  
+  ES: SUPERFRUTO{CLEAR_TO 48}¥300  
+  EN: SUPER NUT{CLEAR_TO 48}¥300
+- `0x161E89B` `#bfa9cbf7` formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)  
+  ES: ULTRAFRUTO{CLEAR_TO 48}¥350  
+  EN: ULTRA NUT{CLEAR_TO 48}¥350
+- `0x16358EA` `#36d9c172` formato de moneda minoritario símbolo+cifra («¥4.000») (8 textos) frente a cifra+símbolo («4.000¥») (14 textos) en el mismo juego: decidir el formato oficial (el de la vanilla castellana de su base) y unificar (Monomyth v0.4, 1-dic: ¥4.000 ×50 y 4.000¥ ×13)  
+  ES: FRUTO{CLEAR_TO 48}¥200  
+  EN: NUT{CLEAR_TO 48}¥200
 ### multichoice_ancho_vs_ingles (28)
 - `0x1620EE8` `#180b84c9` etiqueta de ventana de 37 px («Tiempo:») frente a 25 px en inglés («Time:»): el código pinta valor detrás en una ventana del ancho del inglés y se corta por un lado (Unbound 1.28, jugador 1-dic: «Estás en: P1» en la ventana del ascensor). Acortarla al ancho del inglés o ensanchar la ventana  
   ES: Tiempo:  
@@ -914,7 +961,7 @@ Los niveles originales se conservan. Un riesgo visual o de acceso requiere su ev
 |---|---:|
 | acceso_dudoso | 44 |
 | editorial | 32 |
-| funcional | 210 |
+| funcional | 227 |
 | visual | 21 |
 
 Procedencia y cobertura: `barrido_procedencia.json`; detalle: `barrido_clasificado.json`.
