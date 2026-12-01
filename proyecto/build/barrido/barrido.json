@@ -2,7 +2,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x1635212",
+"dir": "0x163520D",
 "huella": "#78f3054b",
 "es": "Ésta es la FICHA de ENTRENADOR\\nde {DYN_00} {DYN_01}…\\l{DYN_02}\\pPOKéDEX: {DYN_03}\\nTIEMPO J.:    {DYN_04}:{DYN_05}\\p",
 "en": "This is {DYN_00} {DYN_01}’s\\nTRAINER CARD…\\l{DYN_02}\\pPOKéDEX: {DYN_03}\\nTIME:    {DYN_04}:{DYN_05}\\p",
@@ -20,7 +20,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1638922",
+"dir": "0x163891D",
 "huella": "#6f7eb44a",
 "es": "Éste es el archiconocido\\nHALL de las CLASIFICACIONES.\\pAquí es donde inmortalizamos a los\\nENTRENADORES que dejan récords\\linolvidables en el FRENTE de BATALLA.",
 "en": "This is the RANKING HALL.\\pThis is where we recognize the immortal\\nTRAINERS who left great records in\\lBATTLE FRONTIER events.",
@@ -47,7 +47,7 @@
 {
 "nivel": "AVISO",
 "regla": "poke_sin_tilde",
-"dir": "0x157EE65",
+"dir": "0x157EE63",
 "huella": "#a9fd40b7",
 "es": "¡Debí imaginarlo, había un POKEY\\nescondido ahí dentro!\\pEn fin, gracias de todos modos\\npor encargarte de él. Ahora mi arbusto\\lpor fin se podrá podar como es debido.",
 "en": "I should have known a POKEY was hiding\\nin there!\\pWell, thanks anyway for taking care of\\nit. Now my bush can be trimmed properly.",
@@ -56,7 +56,7 @@
 {
 "nivel": "AVISO",
 "regla": "hijo_genero",
-"dir": "0x15F3829",
+"dir": "0x15F3824",
 "huella": "#22aeee7d",
 "es": "¡Dato curioso número 6!\\pMi CAPTURA favorita es HEAVE-HO\\n(mi amado) y mi POKéMON favorito es\\lGRAFAIAI (mi hijo).",
 "en": "Fun Fact Number 6!\\pMy favorite CAPTURE is HEAVE-HO (my\\nbeloved) and my favorite POKéMON is\\lGRAFAIAI (my child).",
@@ -92,7 +92,7 @@
 {
 "nivel": "AVISO",
 "regla": "codigos",
-"dir": "0x160D52C",
+"dir": "0x160D527",
 "huella": "#6a528133",
 "es": "1.{SUPER_ER} turno: cava.\\n2.º turno: ataca.",
 "en": "Digs underground\\nthe 1st turn, then\\nstrikes next turn.",
@@ -101,7 +101,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1583D76",
+"dir": "0x1583D71",
 "huella": "#c45376aa",
 "es": "La CAJA “{STR_VAR_3}” del PC del\\nPROF. FESOR estaba llena.\\p{STR_VAR_2} fue enviado a la CAJA\\n“{STR_VAR_1}”.",
 "en": "BOX “{STR_VAR_3}” on\\nE. GADD’S PC was full.\\p{STR_VAR_2} was transferred to\\nBOX “{STR_VAR_1}.”",
@@ -110,7 +110,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1583D76",
+"dir": "0x1583D71",
 "huella": "#c45376aa",
 "es": "La CAJA “{STR_VAR_3}” del PC del\\nPROF. FESOR estaba llena.\\p{STR_VAR_2} fue enviado a la CAJA\\n“{STR_VAR_1}”.",
 "en": "BOX “{STR_VAR_3}” on\\nE. GADD’S PC was full.\\p{STR_VAR_2} was transferred to\\nBOX “{STR_VAR_1}.”",
@@ -119,7 +119,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x16435F8",
+"dir": "0x16435F3",
 "huella": "#2601b46c",
 "es": "¡Saludos a nuestros telespectadores!\\nEs la hora de las NOTICIAS POKéMON.\\pEl chico más famoso de CIUDAD\\nPORTUAL, el gran CURRO,\\lvuelve a estar en portada.\\pAseguró que “se le irá la olla\\ndentro de estos días: ¡{STR_VAR_1}!”.\\pLo que ya no dijo es la razón, pero\\nnos aconsejó que ahorráramos bastante\\ldinero “por si acaso”.\\pSe diría que valdría la pena viajar\\na CIUDAD PORTUAL ese día.\\pY esto es lo último de las NOTICIAS\\nPOKéMON.",
 "en": "Greetings!\\nIt’s time for POKéMON NEWS.\\pSLATEPORT’s most popular kind of guy,\\nthe ENERGY GURU, is in the news again!\\pHe promises to, “Stupendously go for\\nit in just this many days: {STR_VAR_1}!”\\pWhile he refused to elaborate on what\\nhe will stupendously go for, the\\lENERGY GURU advised, “Save up your\\lmoney. That’ll be good…”\\pIt sounds like a trip to SLATEPORT\\nwould be well worth your while that day.\\pThat’s the news on POKéMON NEWS.",
@@ -142,15 +142,6 @@
 "es": "Another POKéMON may prefer to protect\\nitself from any harm.\\pYet another may enjoy vexing or\\nconfounding its foes.\\pDepending on its nature, a POKéMON\\nwill have favorite moves that it is good\\lat using.\\pIt may also dislike certain moves that\\nit has trouble using.",
 "en": "Another POKéMON may prefer to protect\\nitself from any harm.\\pYet another may enjoy vexing or\\nconfounding its foes.\\pDepending on its nature, a POKéMON\\nwill have favorite moves that it is good\\lat using.\\pIt may also dislike certain moves that\\nit has trouble using.",
 "detalle": "sin traducir"
-},
-{
-"nivel": "DUDOSO",
-"regla": "flecha",
-"dir": "0x15CD666",
-"huella": "#b3e86aee",
-"es": "Creo que eso es todo lo\\nque quería preguntarte.\\pNos vemos aquí otra vez, ¿vale?\\n¡Gracias!",
-"en": null,
-"detalle": "línea que acaba en «lo» (corte tras artículo/pronombre)"
 },
 {
 "nivel": "DUDOSO",
@@ -425,7 +416,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x16231E5",
+"dir": "0x16231E0",
 "huella": "#95403b2c",
 "es": "{KEY_0A}EVOS  {KEY_00}VER  {KEY_04}FORMAS",
 "en": "{KEY_0A}EVOs  {KEY_00}CHECK  {KEY_04}FORMs",
@@ -434,7 +425,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x16235F2",
+"dir": "0x16235ED",
 "huella": "#dc58e35c",
 "es": "{KEY_00}MODO FORMA  {KEY_04}EVOS",
 "en": "{KEY_00}FORM MODE  {KEY_04}EVOs",
@@ -461,7 +452,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163B6FC",
+"dir": "0x163B6F7",
 "huella": "#487526ee",
 "es": "¿Quieres un consejo?\\pDebes entrenar POKéMON\\nde distintos tipos de manera\\lequilibrada.\\pNo es buena idea tener un único\\nPOKéMON fuerte.\\pSi su tipo le pone en desventaja\\nen un combate, no tendrá\\lninguna oportunidad.",
 "en": "Want a tip for battling?\\pI’d say it’s raising different kinds\\nof POKéMON in a balanced manner.\\pIt’s no good to make just one\\nPOKéMON strong.\\pIf it has a type disadvantage,\\nit might not stand a chance.",
@@ -470,7 +461,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163BA99",
+"dir": "0x163BA94",
 "huella": "#28f184f5",
 "es": "¿Sabes que puedes luchar contra un\\namigo en el COLISEO?\\pCuando consigues un récord, lo ponen\\nen la pared para que lo vean todos.\\pImagínate el papelón si pierdes muchas\\nmás veces de las que ganas…",
 "en": "Did you know that you can link battle\\nat the COLOSSEUM here?\\pThey put up your record on the wall\\nfor everyone to see.\\pIt’s embarrassing if you lose more\\noften than you win…",
@@ -488,7 +479,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163D60D",
+"dir": "0x163D608",
 "huella": "#c5a99a64",
 "es": "¡Je, je, je!\\pCon este METEORITO, lo del \\nMONTE CENIZO va a…",
 "en": "Hehehe!\\pWith this METEORITE, that thing in\\nMT. CHIMNEY will…",
@@ -497,7 +488,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x164288C",
+"dir": "0x1642887",
 "huella": "#ee4a5b2d",
 "es": "¡Eh!\\n¡Tu cara me suena!\\p¡Si estás por aquí, seguro que\\npretendes volver a fastidiarnos!\\pMequetrefe, ¿de veras piensas\\nque puedes vencer al EQUIPO AQUA?\\p¡Pues me parece a mí que no!\\p¡Tú flipas en colores, como los\\ndel EQUIPO MAGMA!\\pHablando del EQUIPO MAGMA, parece\\nque los han visto por CIUDAD ALGARIA.\\pMenuda panda de maleantes…\\n¡No deberían ni acercarse al mar!",
 "en": null,
@@ -506,7 +497,7 @@
 {
 "nivel": "AVISO",
 "regla": "hijo_genero",
-"dir": "0x154116B",
+"dir": "0x1541169",
 "huella": "#a9615d7b",
 "es": "¡Venga, hija mía!\\n¡Vete y gana unos combates por papá!\\pEres igualita a tu madre,\\n¡contigo no va a poder nadie!",
 "en": "Go on, my baby sweetie!\\nGo rack up some wins for Daddy!\\pYou’re just like your mother,\\nso you’ll be dominating!",
@@ -515,7 +506,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163DF8E",
+"dir": "0x163DF89",
 "huella": "#4ad19ba2",
 "es": "¡Aquí ponemos a prueba la valentía\\nde los ENTRENADORES!\\p¡Te doy la bienvenida\\na la PIRÁMIDE BATALLA!\\pYo soy el guía de las\\nEXPEDICIONES de COMBATES.",
 "en": "Where the courage of TRAINERS\\nis put to the test!\\pWelcome to the BATTLE PYRAMID!\\pI am your guide to\\nthe Battle Quest.",
@@ -524,7 +515,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163E359",
+"dir": "0x163E354",
 "huella": "#4c4e24f2",
 "es": "¡Eh, qué tal! Si quieres saber algo sobre\\nel FRENTE de BATALLA, yo soy tu hombre.\\pSe puede decir que soy\\nel FOROFO del FRENTE.\\pSólo para asegurarme,\\ntú entrenas POKéMON, ¿verdad?\\pPues estaré encantado de contarte las\\núltimas noticias del FRENTE de BATALLA.",
 "en": "Howdy! When it comes to news about\\nthe BATTLE FRONTIER, I’m no. 1.\\pYou can think of me as\\nthe FRONTIER MANIAC.\\pJust checking, but you are a TRAINER,\\nisn’t that right?\\pI’ll happily share the hottest news\\nI gathered about the BATTLE FRONTIER.",
@@ -533,7 +524,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163E48F",
+"dir": "0x163E48A",
 "huella": "#53940c3f",
 "es": "¡Je, je, je!\\n¡Yo puedo decirte lo que piensan los\\lPOKéMON sobre esto de los combates!\\pPorfa, ¿me dejas ver tus POKéMON?",
 "en": "Ehehe!\\nI can tell what POKéMON are thinking!\\pPlease!\\nCan I see your POKéMON?",
@@ -542,7 +533,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163E82F",
+"dir": "0x163E82A",
 "huella": "#dbbd5cf1",
 "es": "¡Antes ha estado aquí alguien con un \\nPOKéMON que no había visto nunca!\\pPor lo menos nadie me habló de él\\nen la ESCUELA de ENTRENADORES.\\pYa me gustaría saber dónde se pueden\\npillar POKéMON como ése…",
 "en": "There was someone here using a \\nPOKéMON I’ve never seen before.\\pI never learned about it at\\nTRAINER’S SCHOOL at least.\\pI wonder where you can catch POKéMON\\nlike that.",
@@ -551,7 +542,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163EB35",
+"dir": "0x163EB30",
 "huella": "#e6c04716",
 "es": "¡Soy el BUSCATESOROS MARINOS!\\pSoy ese increíble tipo que bucea en las\\nprofundidades oceánicas en busca de\\lfabulosos tesoros sumergidos.",
 "en": "I’m the DIVING TREASURE HUNTER!\\pI’m the awesome dude who makes\\ndeep-sea dives to gather treasures\\lresting at the bottom.",
@@ -560,7 +551,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163EBE0",
+"dir": "0x163EBDB",
 "huella": "#7e59ad7d",
 "es": "Hay una copia de SUPER MARIO BROS. 3\\nen la NES.\\pAl lado hay otra copia de\\nSUPER MARIO BROS. 3 con una nota.\\p“¡Enhorabuena, CAMPEÓN C.A.P. LUIGI!\\n¡Espero que tu hermano y tú os\\ldivirtáis mucho con vuestro DESEO!”\\p- PRINCESA PEACH",
 "en": "There’s a copy of SUPER MARIO BROS. 3\\nin the NES.\\pThere’s another copy of SUPER MARIO\\nBROS. 3 next to it with a note attached.\\p’Congratulations C.A.P. CHAMPION LUIGI!\\nI hope you and your brother have lots\\lof fun with your WISH!’\\p- PRINCESS PEACH",
@@ -569,7 +560,7 @@
 {
 "nivel": "AVISO",
 "regla": "poke_sin_tilde",
-"dir": "0x157EF09",
+"dir": "0x157EF07",
 "huella": "#6f4c5ccb",
 "es": "MARIO examina el arbusto…\\pEl POKEY SALVAJE ha saltado para atacar.",
 "en": "MARIO inspects the bush…\\pThe WILD POKEY leaped out to attack!",
@@ -578,7 +569,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163FD6A",
+"dir": "0x163FD65",
 "huella": "#cd25ff6a",
 "es": "¿Qué es esto?\\n¿Qué he hecho?\\p¡Anda, qué guay! Me he construido mi\\npropio cuartel general aquí gracias a\\lun movimiento POKéMON.\\p¡Tengo una idea! Te daré esta MT para\\nque tú también te construyas el tuyo.",
 "en": "What’s that?\\nWhat am I doing?\\pI’m thinking about making my own room\\nhere using a POKéMON move.\\pI know! I’ll give you this TM.\\nWill you use it to make your own room?",
@@ -587,7 +578,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x163FE7A",
+"dir": "0x163FE75",
 "huella": "#4352997d",
 "es": "¡Hola! Tú has participado en un\\nCONCURSO POKéMON, ¿verdad?\\lSe ve por los POKéMON que tienes.\\pSoy reportero. Trabajo en una historia\\nsobre los CONCURSOS POKéMON.\\p¿Podría hacerte unas preguntas?",
 "en": "Oh, hello! You were in a POKéMON\\nCONTEST, weren’t you?\\lIt’s easy to tell from your POKéMON.\\pI’m a reporter. I’m working on a story\\non POKéMON CONTESTS.\\pIf I may, would you be willing to answer\\na few questions?",
@@ -596,7 +587,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x15D83DD",
+"dir": "0x15D83D8",
 "huella": "#1fcd3dc2",
 "es": "¡EE ee aa! (Vas a tener que ganar\\nCOMBATES SALVAJES si quieres llegar\\la algún sitio en este reino.\\p¡Y si no puedes mover una roca,\\ngolpea el bloque “!” para restablecerla!)",
 "en": "EE ee aa! (You’re gonna have to win WILD\\nBATTLES if you wanna get anywhere in\\lthis kingdom.\\pOh and if you can’t move a boulder, hit\\nthe ! block to reset it!)",
@@ -605,7 +596,7 @@
 {
 "nivel": "AVISO",
 "regla": "calcos",
-"dir": "0x15DCD12",
+"dir": "0x15DCD0D",
 "huella": "#4848d46e",
 "es": "¡¿Has sacado al CAPITÁN TOAD\\ndel Mundo 5?!?!?\\pPor favor, informa de este error\\nen el Discord de Too Many Productions\\ly explica cómo lo has conseguido.\\pTe devuelvo al 5-1…",
 "en": "You managed to get Captain Toad out of\\nWorld 5?!?!?\\pPlease report this bug to the Too Many\\nProductions discord server with steps\\lon how you accomplished it.\\pWarping you back 5-1…",
@@ -614,7 +605,7 @@
 {
 "nivel": "AVISO",
 "regla": "hijo_genero",
-"dir": "0x15F10E4",
+"dir": "0x15F10DF",
 "huella": "#008a22e6",
 "es": "¿Reconoces a {STR_VAR_1}? Es el que ni tú\\nni LUIGI escogisteis en el 1-1.\\lBueno, su hijo, para ser exactos.\\lAnda, cógelo, ¡que te ayude en tu viaje!\\pAhora tengo que volver\\na mis investigaciones.\\l¡Vuelve cuando hayas conseguido\\llas 151 CAPTURAS del REINO CHAMPIÑÓN!",
 "en": "Recognize that {STR_VAR_1}? It’s\\nthe one neither you nor LUIGI choose\\lback at 1-1! Well, their child, to be\\lprecise. Go ahead and take it, let it\\lhelp you on your journey!\\pNow then, I really must be returning to\\nmy research. Come back once you’ve\\lobtained all 151 CAPTURES of the\\lMUSHROOM KINGDOM!",
@@ -623,7 +614,7 @@
 {
 "nivel": "AVISO",
 "regla": "pegados",
-"dir": "0x15F27A8",
+"dir": "0x15F27A3",
 "huella": "#5bb830ba",
 "es": "Me llamo Lux Thornton, más conocido\\nen internet como CannonsCreative\\lo Cannons.\\pTú lo llamas doxeo completo, yo lo llamo\\nbranding. No es lo mismo.\\pHe trabajado con Jacob Alpharad\\ndesde enero de 2022, haciendo\\lmods para vídeos y directos\\lcomo Too Many Types, Too Many Mods\\ly Draftlockes, junto a Alaina y Pez.\\pSoy desarrollador de videojuegos\\na tiempo completo y ahora mismo dirijo\\lun pequeño estudio con mis amigos.\\pMe encanta dibujar, escribir y hacer\\nvoces, y quiero seguir con eso\\len mi estudio personal cuando termine\\lSUPER MARIOMON.\\pPero ahora que el juego está terminado,\\n¡eso es lo que voy a hacer!\\pSi quieres saber más sobre mí,\\nvisita {COLOR 08}cannonscreative.dev{COLOR 02}.\\pAh, y si quieres que responda\\na tus preguntas de testeo por correo,\\lasegúrate de escribir al final ’¡Espero\\ltener noticias tuyas de nuevo!’.\\l¡Leo todos los correos que recibo!",
 "en": "My name is Lux Thornton, better known\\nonline as CannonsCreative or Cannons.\\pYou call it a full dox, I call it branding.\\nWe are not the same.\\pI’ve been working with Jacob Alpharad\\nsince January 2022, making mods for\\lvideos and streams like Too Many Types,\\lToo Many Mods, and Draftlockes with\\lAlaina and Pez.\\pI’m a full-time game developer, and\\ncurrently running a small studio with my\\lfriends.\\pI love to draw, write, and voice act, and\\nI wish to pursue that more with my\\lpersonal studio after finishing SUPER\\lMARIOMON.\\pBut now that the game is finished,\\nthat’s what I’ll be doing!\\pIf you wish to learn more about me, go\\nto {COLOR 08}cannonscreative.dev{COLOR 02}.\\pOh, and if you’d like me to respond to\\nyour playtest questions email, make\\lsure to write at the end ’Hope to hear\\lfrom you again!’ I read every email I\\lget!",
@@ -632,7 +623,7 @@
 {
 "nivel": "AVISO",
 "regla": "calcos",
-"dir": "0x15F27A8",
+"dir": "0x15F27A3",
 "huella": "#5bb830ba",
 "es": "Me llamo Lux Thornton, más conocido\\nen internet como CannonsCreative\\lo Cannons.\\pTú lo llamas doxeo completo, yo lo llamo\\nbranding. No es lo mismo.\\pHe trabajado con Jacob Alpharad\\ndesde enero de 2022, haciendo\\lmods para vídeos y directos\\lcomo Too Many Types, Too Many Mods\\ly Draftlockes, junto a Alaina y Pez.\\pSoy desarrollador de videojuegos\\na tiempo completo y ahora mismo dirijo\\lun pequeño estudio con mis amigos.\\pMe encanta dibujar, escribir y hacer\\nvoces, y quiero seguir con eso\\len mi estudio personal cuando termine\\lSUPER MARIOMON.\\pPero ahora que el juego está terminado,\\n¡eso es lo que voy a hacer!\\pSi quieres saber más sobre mí,\\nvisita {COLOR 08}cannonscreative.dev{COLOR 02}.\\pAh, y si quieres que responda\\na tus preguntas de testeo por correo,\\lasegúrate de escribir al final ’¡Espero\\ltener noticias tuyas de nuevo!’.\\l¡Leo todos los correos que recibo!",
 "en": "My name is Lux Thornton, better known\\nonline as CannonsCreative or Cannons.\\pYou call it a full dox, I call it branding.\\nWe are not the same.\\pI’ve been working with Jacob Alpharad\\nsince January 2022, making mods for\\lvideos and streams like Too Many Types,\\lToo Many Mods, and Draftlockes with\\lAlaina and Pez.\\pI’m a full-time game developer, and\\ncurrently running a small studio with my\\lfriends.\\pI love to draw, write, and voice act, and\\nI wish to pursue that more with my\\lpersonal studio after finishing SUPER\\lMARIOMON.\\pBut now that the game is finished,\\nthat’s what I’ll be doing!\\pIf you wish to learn more about me, go\\nto {COLOR 08}cannonscreative.dev{COLOR 02}.\\pOh, and if you’d like me to respond to\\nyour playtest questions email, make\\lsure to write at the end ’Hope to hear\\lfrom you again!’ I read every email I\\lget!",
@@ -641,7 +632,7 @@
 {
 "nivel": "AVISO",
 "regla": "espacios",
-"dir": "0x15F3528",
+"dir": "0x15F3523",
 "huella": "#7d95f7a5",
 "es": "¡Dato curioso número 4!\\pAlgunos sprites shiny tienen referencias\\no detalles secretos.\\p¿Oh, esperas que te diga cuáles son?\\nEso le quita la gracia.\\p¿No me crees? Consigues un MINION\\nvariocolor tras completar cierta misión\\lsecundaria de Despicable.\\p¡Buena suerte! :)",
 "en": "Fun Fact Number 4!\\pSome shiny sprites have references or\\nsecret details!\\pOh, do you expect me to say what they\\nare? That takes away the fun of it\\pDon’t believe me? You get a shiny\\nMINION after finishing a certain\\lDespicable sidequest.\\pGood Luck :)",
@@ -650,7 +641,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x16413F3",
+"dir": "0x16413EE",
 "huella": "#6f3abfe4",
 "es": "… … … … … ¡Pip!\\p\\nHa llamado a NEW DONK COMPUTING\\lSOLUTIONS. Deje su mensaje.\\p\\l{FONT 00}Venga, tío, tú puedes.\\p\\l{FONT 01}¿Eres un Kong? ¡Porque me\\ntienes loquito como una banana!\\p\\l{FONT 00}Tío… ¡BIEN!\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
 "en": "… … … … … Beep!\\p\\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\\p\\l{FONT 00}Ok bro you got this.\\p\\l{FONT 01}Are you a Kong? Because I think you’re bananas!\\p\\l{FONT 00}Bro… NICE!\\p\\l… … … … … …\\n… … … … … … Click!",
@@ -659,7 +650,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1641725",
+"dir": "0x1641720",
 "huella": "#0927baeb",
 "es": "… … … … … ¡Pip!\\p\\n¿Hola? ¡Menos mal, alguien lo\\nha cogido!\\pSoy un príncipe de SOLTITLÁN y llamo\\npara guardar mi oro en un sitio\\lseguro. ¿Puedo confiar en ti?\\p\\l¿Sí? ¡Oh, estupendo! Ahora mismo\\nte hago una transferencia a tu\\lcuenta. ¡Muchísimas gracias!",
 "en": "… … … … … Beep!\\p\\nHello? Oh thank goodness, someone picked up!\\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\\p\\lI can?! Oh wonderful, I’ll wire the money to your account right away. Thanks so much!",
@@ -668,7 +659,7 @@
 {
 "nivel": "AVISO",
 "regla": "flecha",
-"dir": "0x1641725",
+"dir": "0x1641720",
 "huella": "#0927baeb",
 "es": "… … … … … ¡Pip!\\p\\n¿Hola? ¡Menos mal, alguien lo\\nha cogido!\\pSoy un príncipe de SOLTITLÁN y llamo\\npara guardar mi oro en un sitio\\lseguro. ¿Puedo confiar en ti?\\p\\l¿Sí? ¡Oh, estupendo! Ahora mismo\\nte hago una transferencia a tu\\lcuenta. ¡Muchísimas gracias!",
 "en": "… … … … … Beep!\\p\\nHello? Oh thank goodness, someone picked up!\\pI’m a prince from TOSTARENA, calling about storing my gold somewhere safe! Can I trust you?\\p\\lI can?! Oh wonderful, I’ll wire the money to your account right away. Thanks so much!",
@@ -1316,7 +1307,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x161BFDB",
+"dir": "0x161BFD6",
 "huella": "#48920336",
 "es": "MYSTERY GIFT no se puede usar mientras\\nel Adaptador inalámbrico esté conectado.",
 "en": "MYSTERY GIFT can’t be used while\\nthe Wireless Adapter is attached.",
@@ -1325,7 +1316,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x15D94E2",
+"dir": "0x15D94DD",
 "huella": "#4f5da63a",
 "es": "¡UF! Sigo sin estar a tu altura,\\nMARIO. ¡Es de lo más frustrante!\\lParece que nunca voy a poder plantarle\\lcara al CHAMPION, pero supongo que\\llas reglas son las reglas. Toma, aun así\\ldebería darte algo por haberme ganado.",
 "en": "UGH! I’m still no match for you, MARIO.\\nWhich is really frustrating! It feels\\llike I’m never gonna be able to stand up\\lto the CHAMPION, but I suppose rules\\lare rules. Here, I should still give you\\lsomething for beating me.",
@@ -1334,7 +1325,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x16413F3",
+"dir": "0x16413EE",
 "huella": "#6f3abfe4",
 "es": "… … … … … ¡Pip!\\p\\nHa llamado a NEW DONK COMPUTING\\lSOLUTIONS. Deje su mensaje.\\p\\l{FONT 00}Venga, tío, tú puedes.\\p\\l{FONT 01}¿Eres un Kong? ¡Porque me\\ntienes loquito como una banana!\\p\\l{FONT 00}Tío… ¡BIEN!\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
 "en": "… … … … … Beep!\\p\\nYou have reached NEW DONK COMPUTING SOLUTIONS, please leave a message.\\p\\l{FONT 00}Ok bro you got this.\\p\\l{FONT 01}Are you a Kong? Because I think you’re bananas!\\p\\l{FONT 00}Bro… NICE!\\p\\l… … … … … …\\n… … … … … … Click!",
@@ -1343,7 +1334,7 @@
 {
 "nivel": "AVISO",
 "regla": "nombre_en_ingles",
-"dir": "0x16415EF",
+"dir": "0x16415EA",
 "huella": "#8db7e760",
 "es": "… … … … … ¡Pip!\\p\\n¿H-hola? ¿Son las oficinas de\\nNEW DONK THERAPY?\\p¿No?\\n¿Eres MARIO?\\p\\lTío… ¿Por qué contestas llamadas\\nde un edificio de oficinas?\\pPues si tantas ganas tienes de\\ncontestar, podrías coger el teléfono\\len casa de vez en cuando en vez\\lde dejarme hacerlo siempre a mí.\\p\\l… … … … … …\\n… … … … … … ¡Clic!",
 "en": "… … … … … Beep!\\p\\nH-Hello? Is this the\\nNEW DONK THERAPY offices?\\pNo?\\nThis is MARIO?!\\p\\lBro… Why are you answering calls for\\nan office building?\\pWell, if you wanna take some calls,\\nyou could try picking up the phone\\lback home once in a while instead of letting\\lme do it all the time.\\p\\l… … … … … …\\n… … … … … … Click!",
@@ -1352,7 +1343,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615415",
+"dir": "0x1615410",
 "huella": "#5d0db854",
 "es": "¡{PH_10} está concentrándose!",
 "en": "{PH_10} is getting\\npumped!",
@@ -1361,7 +1352,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16155E1",
+"dir": "0x16155DC",
 "huella": "#4d243dc4",
 "es": "¡{PH_0F} ha acumulado RESERVA {PH_00}!",
 "en": "{PH_0F} stockpiled\\n{PH_00}!",
@@ -1370,7 +1361,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16159DA",
+"dir": "0x16159D5",
 "huella": "#7fd6af29",
 "es": "¡{PH_13} sufre daño por las PÚAS!",
 "en": "{PH_13} is hurt\\nby spikes!",
@@ -1379,7 +1370,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615AF3",
+"dir": "0x1615AEE",
 "huella": "#2fa0e7c5",
 "es": "¡{PH_0F} ha eliminado las PÚAS!",
 "en": "{PH_0F} blew away\\nspikes!",
@@ -1388,7 +1379,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615B7F",
+"dir": "0x1615B7A",
 "huella": "#dfd9ef03",
 "es": "¡{PH_10} se ha convertido en\\nel centro de atención!",
 "en": "{PH_10} became the\\ncenter of attention!",
@@ -1397,7 +1388,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1615C5F",
+"dir": "0x1615C5A",
 "huella": "#c0b96d5d",
 "es": "¡{PH_10} ha caído en la MOFA!",
 "en": "{PH_10} fell for\\nthe Taunt!",
@@ -1406,7 +1397,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1616343",
+"dir": "0x161633E",
 "huella": "#1222422a",
 "es": "¡{PH_0F} ha sufrido daño por {PH_00}\\nde {PH_10}!",
 "en": "{PH_0F} was hurt by\\n{PH_10}’s {PH_00}!",
@@ -1415,7 +1406,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617718",
+"dir": "0x1617713",
 "huella": "#026c5a61",
 "es": "¡{PH_10} ha aguantado el golpe\\nusando {PH_19}!",
 "en": "{PH_10} endured\\nthe hit using {PH_19}!",
@@ -1424,7 +1415,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617786",
+"dir": "0x1617781",
 "huella": "#b6561318",
 "es": "¡{PH_11} ha sido gravemente\\nenvenenado por {PH_16}!",
 "en": "{PH_11} was badly\\npoisoned by the {PH_16}!",
@@ -1433,7 +1424,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617803",
+"dir": "0x16177FE",
 "huella": "#9c899471",
 "es": "¡{PH_10} ha sido identificado!",
 "en": "{PH_10} was\\nidentified!",
@@ -1442,7 +1433,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617B8C",
+"dir": "0x1617B87",
 "huella": "#ad015b65",
 "es": "¡{PH_10} ha quedado atrapado por\\nun remolino de magma!",
 "en": "{PH_10} became\\ntrapped by swirling magma!",
@@ -1451,7 +1442,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617BFE",
+"dir": "0x1617BF9",
 "huella": "#0e35d935",
 "es": "¡{PH_0F} ha compartido su guardia\\ncon el objetivo!",
 "en": "{PH_0F} shared its\\nguard with the target!",
@@ -1460,7 +1451,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617C2C",
+"dir": "0x1617C27",
 "huella": "#2fe160a0",
 "es": "¡{PH_0F} ha compartido su poder\\ncon el objetivo!",
 "en": "{PH_0F} shared its\\npower with the target!",
@@ -1469,7 +1460,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617CB9",
+"dir": "0x1617CB4",
 "huella": "#ad847784",
 "es": "¡{PH_10} ha sido lanzado al aire!",
 "en": "{PH_10} was hurled\\ninto the air!",
@@ -1478,7 +1469,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617D21",
+"dir": "0x1617D1C",
 "huella": "#b70b882f",
 "es": "¡{PH_10} ha caído en picado!",
 "en": "{PH_10} fell\\nstraight down!",
@@ -1487,7 +1478,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617D39",
+"dir": "0x1617D34",
 "huella": "#b41527f7",
 "es": "¡{PH_10} se ha transformado en\\ntipo {PH_00}!",
 "en": "{PH_10} transformed\\ninto the {PH_00} type!",
@@ -1496,7 +1487,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617D5C",
+"dir": "0x1617D57",
 "huella": "#617ef9f3",
 "es": "¡{PH_10} ha adquirido Simple!",
 "en": "{PH_10} acquired\\nSimple!",
@@ -1505,7 +1496,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617F02",
+"dir": "0x1617EFD",
 "huella": "#9699a2a4",
 "es": "¡{PH_00} de {PH_0F} se ha agotado!",
 "en": "{PH_0F}’s {PH_00}\\nwore off!",
@@ -1514,7 +1505,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618373",
+"dir": "0x161836E",
 "huella": "#133a7365",
 "es": "¡{PH_0F} por fin se ha puesto\\nlas pilas!",
 "en": "{PH_0F} finally got\\nits act together!",
@@ -1523,7 +1514,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16185D1",
+"dir": "0x16185CC",
 "huella": "#773386e6",
 "es": "¡{PH_13} ha sido envenenado!",
 "en": "{PH_13} was poisoned!",
@@ -1532,7 +1523,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16185E9",
+"dir": "0x16185E4",
 "huella": "#0d581019",
 "es": "¡{PH_13} ha quedado atrapado en\\nuna RED VISCOSA!",
 "en": "{PH_13} was\\ncaught in a Sticky Web!",
@@ -1541,7 +1532,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16186C5",
+"dir": "0x16186C0",
 "huella": "#20fcba3b",
 "es": "¡{PH_00} de {PH_10} no puede subir más!",
 "en": "{PH_10}’s {PH_00}\\nwon’t go higher!",
@@ -1550,7 +1541,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618C72",
+"dir": "0x1618C6D",
 "huella": "#f9db754c",
 "es": "¡{PH_10} ha caído en el AMAGO!",
 "en": "{PH_10} fell for\\nthe feint!",
@@ -1559,7 +1550,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618DA6",
+"dir": "0x1618DA1",
 "huella": "#bf2fe1ff",
 "es": "¡{PH_0F} se cura gracias al CAMPO\\nDE HIERBA!",
 "en": "{PH_0F} is healed\\nby the grassy terrain!",
@@ -1568,7 +1559,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618EB0",
+"dir": "0x1618EAB",
 "huella": "#0c142bff",
 "es": "¡{PH_0F} ha usado el movimiento\\nindicado por {PH_00}!",
 "en": "{PH_0F} used the move\\ninstructed by {PH_00}!",
@@ -1577,7 +1568,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1617F1B",
+"dir": "0x1617F16",
 "huella": "#dcdd4c03",
 "es": "¡{PH_0F} puede volver a usar\\nmovimientos de sonido!",
 "en": "{PH_0F} can\\nuse sound-based moves again!",
@@ -1586,7 +1577,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1618FF7",
+"dir": "0x1618FF2",
 "huella": "#92db0658",
 "es": "¡{PH_0F} ha curado el problema\\nde {PH_10}!",
 "en": "{PH_0F} cured\\n{PH_10}’s problem!",
@@ -1595,7 +1586,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16190D2",
+"dir": "0x16190CD",
 "huella": "#d942f41e",
 "es": "¡{PH_13} se ha enamorado gracias\\na {PH_16}!",
 "en": "{PH_13} fell in love\\nfrom the {PH_16}!",
@@ -1604,7 +1595,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161911A",
+"dir": "0x1619115",
 "huella": "#cfefbc97",
 "es": "¡{PH_00} de {PH_10} no ha bajado!",
 "en": "{PH_10}’s {PH_00}\\nwas not lowered!",
@@ -1613,7 +1604,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161919A",
+"dir": "0x1619195",
 "huella": "#adcb2e1f",
 "es": "¡{PH_13} irradia un aura oscura!",
 "en": "{PH_13} is radiating\\na dark aura!",
@@ -1622,7 +1613,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16191B6",
+"dir": "0x16191B1",
 "huella": "#d9536c6e",
 "es": "¡{PH_13} irradia un aura feérica!",
 "en": "{PH_13} is radiating\\na fairy aura!",
@@ -1631,7 +1622,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16191D3",
+"dir": "0x16191CE",
 "huella": "#d228f2a7",
 "es": "¡{PH_13} ha invertido las auras de\\ntodas las demás CAPTURAS!",
 "en": "{PH_13} reversed all\\nother Pokémon’s auras!",
@@ -1640,7 +1631,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161920B",
+"dir": "0x1619206",
 "huella": "#ab11cd60",
 "es": "¡{PH_13} se está adormilando!",
 "en": "{PH_13} is drowsing!",
@@ -1649,7 +1640,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16193C0",
+"dir": "0x16193BB",
 "huella": "#66b888f7",
 "es": "¡{PH_13} se ha librado de la MOFA!",
 "en": "{PH_13} shook off\\nthe taunt!",
@@ -1658,7 +1649,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161963A",
+"dir": "0x1619635",
 "huella": "#19a7b390",
 "es": "¡{PH_13} sale del combate gracias\\na {PH_16}!",
 "en": "{PH_13} is switched\\nout with the {PH_16}!",
@@ -1667,7 +1658,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161967F",
+"dir": "0x161967A",
 "huella": "#e6710483",
 "es": "¡{PH_0F} ya no está sometido\\na TORMENTO!",
 "en": "{PH_0F} is\\ntormented no more!",
@@ -1676,7 +1667,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619B02",
+"dir": "0x1619AFD",
 "huella": "#141157af",
 "es": "¡El tipo de {PH_13} ha cambiado\\na {PH_00}!",
 "en": "{PH_13}’s type\\nchanged to {PH_00}!",
@@ -1685,7 +1676,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619B78",
+"dir": "0x1619B73",
 "huella": "#ab1602a1",
 "es": "¡{PH_10} se ha vuelto más débil\\nal fuego!",
 "en": "{PH_10} became\\nweaker to fire!",
@@ -1694,7 +1685,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619B9D",
+"dir": "0x1619B98",
 "huella": "#4b787835",
 "es": "¡{PH_10} está a punto de recibir\\nel ataque de su {PH_00}!",
 "en": "{PH_10} is about\\nto be attacked by its {PH_00}!",
@@ -1703,7 +1694,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16152F8",
+"dir": "0x16152F3",
 "huella": "#98639cec",
 "es": "¡{PH_10} ha quedado atrapado en\\nun CEPO!",
 "en": "{PH_10} got trapped\\nby a snap trap!",
@@ -1712,7 +1703,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619CB4",
+"dir": "0x1619CAF",
 "huella": "#37db8208",
 "es": "¡{PH_0F} ha empezado a calentar\\nsu pico!",
 "en": "{PH_0F} started\\nheating up its beak!",
@@ -1721,7 +1712,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619400",
+"dir": "0x16193FB",
 "huella": "#23e0a3d4",
 "es": "¡{PH_0F} se rodea de su Z-Power!",
 "en": "{PH_0F} surrounds\\nitself with its Z-Power!",
@@ -1730,7 +1721,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161941C",
+"dir": "0x1619417",
 "huella": "#80018e88",
 "es": "¡{PH_0F} desata su movimiento Z\\ncon toda su fuerza!",
 "en": "{PH_0F} unleashes\\nits full-force Z-Move!",
@@ -1739,7 +1730,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619522",
+"dir": "0x161951D",
 "huella": "#4ad3d3cb",
 "es": "¡{PH_13} ha restaurado sus PS\\ngracias a su Z-Power!",
 "en": "{PH_13} restored its\\nHP using its Z-Power!",
@@ -1748,7 +1739,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x1619D1E",
+"dir": "0x1619D19",
 "huella": "#b0270a5b",
 "es": "¡{PH_0F} ha conseguido expulsar\\nel veneno!",
 "en": "{PH_0F} managed to\\nexpel the poison!",
@@ -1757,7 +1748,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A05B",
+"dir": "0x161A056",
 "huella": "#1b96a15f",
 "es": "¡El efecto de RESERVA de {PH_0F}\\nse ha agotado!",
 "en": "{PH_0F}’s stockpiled\\neffect wore off!",
@@ -1766,7 +1757,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x16174E1",
+"dir": "0x16174DC",
 "huella": "#fc580c84",
 "es": "¡{PH_16} de {PH_13} ha curado\\nsu congelación!",
 "en": "{PH_13}’s {PH_16}\\nhealed its frostbite!",
@@ -1775,7 +1766,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A289",
+"dir": "0x161A284",
 "huella": "#a555023f",
 "es": "¡{PH_13} ha copiado los cambios de\\nestadísticas de su rival!",
 "en": "{PH_13} copied its\\nopponent’s stat changes!",
@@ -1784,7 +1775,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A354",
+"dir": "0x161A34F",
 "huella": "#11212821",
 "es": "{PH_0F} espera el movimiento\\nde {PH_0E}…{PAUSE 10}",
 "en": "{PH_0F} is waiting for\\n{PH_0E}’s move…{PAUSE 10}",
@@ -1793,7 +1784,7 @@
 {
 "nivel": "AVISO",
 "regla": "combate_real",
-"dir": "0x161A412",
+"dir": "0x161A40D",
 "huella": "#7d19a0b2",
 "es": "¡{PH_0F} ha sufrido daño por el mar\\nde fuego!",
 "en": "{PH_0F} was hurt\\nby the sea of fire!",
@@ -1802,7 +1793,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_escena",
-"dir": "0x157CF9A",
+"dir": "0x157CF98",
 "huella": "#14748fe0",
 "es": "¡Recuerda, tienes que ganar al menos\\n15 MONEDAS MORADAS!\\pSi no lo consigues o te arruinas,\\nbueno, digamos que hay otro juego\\len el que soy bastante bueno.",
 "en": "Remember, you need to earn at least 15\\nPURPLE COINS!\\pIf you can’t do it or go broke, well,\\nlet’s just say there’s another game I’m\\lpretty good at.",
@@ -1811,7 +1802,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_escena",
-"dir": "0x15802AD",
+"dir": "0x15802AB",
 "huella": "#84d722d3",
 "es": "Eh, hermano… Soy LUIGI. Te escribo esta\\ncarta para decirte que estoy harto\\lde que salgas de aventuras sin mí.\\l¡Así que me largo! ¡Ya no seguiré\\latrapado en tu sombra!",
 "en": "Hey bro… This is LUIGI. I’m writing this\\nletter to let you know that I’m sick of\\lyou going out on so many adventures\\lwithout me! And so I’m leaving! No\\llonger will I be stuck in your shadow!",
@@ -1820,16 +1811,16 @@
 {
 "nivel": "AVISO",
 "regla": "genero_escena",
-"dir": "0x15372E2",
-"huella": "#79225eef",
-"es": "Me estás poniendo los pelos de punta…\\p¿Dices que han despertado tanto\\na GROUDON como a KYOGRE?\\pSe cuenta que la PRISMA AZUL\\ny la PRISMA ROJO sofocaron la ira\\lde esos dos POKéMON…\\pTambién se asegura que el auténtico\\ndueño de las ESFERAS sigue vivo.\\pSin embargo, nadie sabe a quién o a qué\\npertenecen las ESFERAS.\\pPodría ser un humano, o incluso\\nun POKéMON. Vete tú a saber…",
+"dir": "0x15372E0",
+"huella": "#76f7e44d",
+"es": "Me estás poniendo los pelos de punta…\\p¿Dices que han despertado tanto\\na GROUDON como a KYOGRE?\\pSe cuenta que el PRISMA AZUL\\ny el PRISMA ROJO sofocaron la ira\\lde esos dos POKéMON…\\pTambién se asegura que el auténtico\\ndueño de los PRISMAS sigue vivo.\\pSin embargo, nadie sabe a quién o a qué\\npertenecen los PRISMAS.\\pPodría ser un humano, o incluso\\nun POKéMON. Vete tú a saber…",
 "en": "Oh, my goodness…\\pYou say that both GROUDON and KYOGRE\\nhave been awakened?\\pIt is said that the BLUE ORB and\\nthe RED ORB quelled the rage of\\lthe two POKéMON…\\pIt is also said that the true owner\\nof the ORBS still exists.\\pHowever, no one knows who, or what\\nexactly, the ORBS belong to.\\pIt could be a human, or perhaps\\na POKéMON, but no one knows.",
 "detalle": "«un humano»: el inglés no dice el sexo de esa persona; decidirlo MIRANDO EL SPRITE en la escena y no en masculino por defecto (FFVI v0.83: la madre «enferma», «esta humana»)"
 },
 {
 "nivel": "AVISO",
 "regla": "genero_escena",
-"dir": "0x15D71B9",
+"dir": "0x15D71B4",
 "huella": "#63d81df0",
 "es": "¡Soy CAPITÁN TOAD! Y no preguntes cómo,\\npero estoy atrapado aquí.\\p¿Crees que podrías encontrar la forma\\nde salvarme? ¡Te lo compensaré!",
 "en": "I’m CAPTAIN TOAD! And don’t ask how, but\\nI’m stuck here.\\pDo you think you could find a way to\\nsave me? I’ll make it worth your while!",
@@ -1838,7 +1829,7 @@
 {
 "nivel": "AVISO",
 "regla": "genero_escena",
-"dir": "0x15EF920",
+"dir": "0x15EF91B",
 "huella": "#94346dc2",
 "es": "Estaba tan cegado por la competición\\nque no me di cuenta de que también\\lpodía tener mi propio deseo.\\p¡Gracias por recordarme que TENGO OCHO\\nESTRELLAS DE PODER Y TÚ NO!",
 "en": "I was so blinded by competition that I\\ndidn’t realize I could have my own wish.\\pThank you for reminding me that I HAVE\\nEIGHT POWER STARS AND YOU DON’T!",
@@ -1847,16 +1838,16 @@
 {
 "nivel": "AVISO",
 "regla": "frase_variantes",
-"dir": "0x1616FA2",
+"dir": "0x1616F9D",
 "huella": "#f19b1256",
 "es": "¡{PH_20} envió\\na {RIVAL}!",
 "en": "{PH_20} sent out\\n{RIVAL}!",
-"detalle": "«{PH_20} sent out\\n{RIVAL}!» tiene 3 traducciones: «¡{PH_20} envió\\na {RIVAL}!» ×3 (0x1616FA2, 0x1616FF7, 0x1616FE7); «¡{RIVAL} es la CAPTURA enviada \\npor {PH_1C} {PH_1D}!» ×2 (0x1616F44, 0x161B951); «¡{PH_1C} {PH_1D} ha sacado\\na {PH_00}!» ×1 (0x1616F8B)"
+"detalle": "«{PH_20} sent out\\n{RIVAL}!» tiene 3 traducciones: «¡{PH_20} envió\\na {RIVAL}!» ×3 (0x1616F9D, 0x1616FF2, 0x1616FE2); «¡{RIVAL} es la CAPTURA enviada \\npor {PH_1C} {PH_1D}!» ×2 (0x1616F3F, 0x161B94C); «¡{PH_1C} {PH_1D} ha sacado\\na {PH_00}!» ×1 (0x1616F86)"
 },
 {
 "nivel": "AVISO",
 "regla": "serie_incoherente",
-"dir": "0x160CD0F",
+"dir": "0x160CD0A",
 "huella": "#f369635c",
 "es": "Al llevarla, subirá\\nla VELOCIDAD en un\\nmomento de apuro.",
 "en": "A hold item that\\nraises Speed in\\na pinch.",
@@ -1864,8 +1855,260 @@
 },
 {
 "nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x1620EE8",
+"huella": "#180b84c9",
+"es": "Tiempo:",
+"en": "Time:",
+"detalle": "etiqueta de ventana de 37 px («Tiempo:») frente a 25 px en inglés («Time:»): el código pinta valor detrás en una ventana del ancho del inglés y se corta por un lado (Unbound 1.28, jugador 1-dic: «Estás en: P1» en la ventana del ascensor). Acortarla al ancho del inglés o ensanchar la ventana"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x15FFF2C",
+"huella": "#0f35d643",
+"es": "Potencia: ",
+"en": "Power: ",
+"detalle": "etiqueta de ventana de 52 px («Potencia:») frente a 35 px en inglés («Power:»): el código pinta valor detrás en una ventana del ancho del inglés y se corta por un lado (Unbound 1.28, jugador 1-dic: «Estás en: P1» en la ventana del ascensor). Acortarla al ancho del inglés o ensanchar la ventana"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x16009AC",
+"huella": "#180b84c9",
+"es": "Tiempo:",
+"en": "Time:",
+"detalle": "etiqueta de ventana de 37 px («Tiempo:») frente a 25 px en inglés («Time:»): el código pinta valor detrás en una ventana del ancho del inglés y se corta por un lado (Unbound 1.28, jugador 1-dic: «Estás en: P1» en la ventana del ascensor). Acortarla al ancho del inglés o ensanchar la ventana"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x162069F",
+"huella": "#18bcbcda",
+"es": "NOMBRE: ",
+"en": "NAME: ",
+"detalle": "etiqueta de ventana de 42 px («NOMBRE:») frente a 30 px en inglés («NAME:»): el código pinta valor detrás en una ventana del ancho del inglés y se corta por un lado (Unbound 1.28, jugador 1-dic: «Estás en: P1» en la ventana del ascensor). Acortarla al ancho del inglés o ensanchar la ventana"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x161EF5D",
+"huella": "#dd20ea25",
+"es": "Estás en:",
+"en": "Now on:",
+"detalle": "etiqueta de ventana de 48 px («Estás en:») frente a 36 px en inglés («Now on:»): el código pinta valor detrás en una ventana del ancho del inglés y se corta por un lado (Unbound 1.28, jugador 1-dic: «Estás en: P1» en la ventana del ascensor). Acortarla al ancho del inglés o ensanchar la ventana"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x1622248",
+"huella": "#0bebf28a",
+"es": "Realizando intercambio:",
+"en": "People trading:",
+"detalle": "etiqueta de ventana de 123 px («Realizando intercambio:») frente a 79 px en inglés («People trading:»): el código pinta valor detrás en una ventana del ancho del inglés y se corta por un lado (Unbound 1.28, jugador 1-dic: «Estás en: P1» en la ventana del ascensor). Acortarla al ancho del inglés o ensanchar la ventana"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x16213E8",
+"huella": "#9b82fdce",
+"es": "BAYAS conseguidas:",
+"en": "BERRIES picked:",
+"detalle": "etiqueta de ventana de 100 px («BAYAS conseguidas:») frente a 82 px en inglés («BERRIES picked:»): el código pinta valor detrás en una ventana del ancho del inglés y se corta por un lado (Unbound 1.28, jugador 1-dic: «Estás en: P1» en la ventana del ascensor). Acortarla al ancho del inglés o ensanchar la ventana"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x1621543",
+"huella": "#fcb4e1ad",
+"es": "Saltos seguidos:",
+"en": "Jumps in a row:",
+"detalle": "etiqueta de ventana de 86 px («Saltos seguidos:») frente a 75 px en inglés («Jumps in a row:»): el código pinta valor detrás en una ventana del ancho del inglés y se corta por un lado (Unbound 1.28, jugador 1-dic: «Estás en: P1» en la ventana del ascensor). Acortarla al ancho del inglés o ensanchar la ventana"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x1621565",
+"huella": "#c89511ce",
+"es": "EXCELENTES seguidos:",
+"en": "EXCELLENTS in a row:",
+"detalle": "etiqueta de ventana de 112 px («EXCELENTES seguidos:») frente a 105 px en inglés («EXCELLENTS in a row:»): el código pinta valor detrás en una ventana del ancho del inglés y se corta por un lado (Unbound 1.28, jugador 1-dic: «Estás en: P1» en la ventana del ascensor). Acortarla al ancho del inglés o ensanchar la ventana"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x1623105",
+"huella": "#e40b2848",
+"es": "CAPTURA%: ",
+"en": "CATCH%: ",
+"detalle": "etiqueta de ventana de 54 px («CAPTURA%:») frente a 42 px en inglés («CATCH%:»): el código pinta valor detrás en una ventana del ancho del inglés y se corta por un lado (Unbound 1.28, jugador 1-dic: «Estás en: P1» en la ventana del ascensor). Acortarla al ancho del inglés o ensanchar la ventana"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x244A69",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x244A69 (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x24647B",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x24647B (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x24CF4C",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x24CF4C (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x252B4E",
+"huella": "#635afc34",
+"es": "CARRERA",
+"en": "MACH",
+"detalle": "multichoice de 0x252B4E (lista 12): la etiqueta más ancha «CARRERA» mide 42 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x25B753",
+"huella": "#666ac60a",
+"es": "Izquierda",
+"en": "Right",
+"detalle": "multichoice de 0x25B753 (lista 54): la etiqueta más ancha «Izquierda» mide 51 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x25B770",
+"huella": "#666ac60a",
+"es": "Izquierda",
+"en": "Right",
+"detalle": "multichoice de 0x25B770 (lista 54): la etiqueta más ancha «Izquierda» mide 51 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x25B78D",
+"huella": "#666ac60a",
+"es": "Izquierda",
+"en": "Right",
+"detalle": "multichoice de 0x25B78D (lista 54): la etiqueta más ancha «Izquierda» mide 51 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x285E19",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x285E19 (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x286088",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x286088 (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x28D2C4",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x28D2C4 (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x293B95",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x293B95 (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x293D23",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x293D23 (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x294F3A",
+"huella": "#574abf7d",
+"es": "MOCHILA PIRÁM.",
+"en": "BATTLE BAG",
+"detalle": "multichoice de 0x294F3A (lista 83): la etiqueta más ancha «MOCHILA PIRÁM.» mide 78 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x29B87C",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x29B87C (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x29BA3F",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x29BA3F (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x29DDDD",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x29DDDD (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x29E23B",
+"huella": "#79cc4a32",
+"es": "DESCANSO",
+"en": "RETIRE",
+"detalle": "multichoice de 0x29E23B (lista 104): la etiqueta más ancha «DESCANSO» mide 48 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
+"regla": "multichoice_ancho_vs_ingles",
+"dir": "0x2AA5D1",
+"huella": "#5bdb892b",
+"es": "TIPOS Y N.º DE {PK}{MN}",
+"en": "{PK}{MN} TYPE & NO.",
+"detalle": "multichoice de 0x2AA5D1 (lista 95): la etiqueta más ancha «TIPOS Y N.º DE {PK}{MN}» mide 91 px y la ventana acaba en la tesela 29, pegada al borde de la pantalla (en inglés, 27): puede pisar otra ventana o cortarse (Unbound 1.28, jugador 1-dic)"
+},
+{
+"nivel": "AVISO",
 "regla": "ficha_huevo_ancho",
-"dir": "0x161DF7E",
+"dir": "0x161DF79",
 "huella": "#9778e58a",
 "es": "Parece que a este HUEVO le\\nva a costar mucho abrirse.",
 "en": "It looks like this EGG will\\ntake a long time to hatch.",
@@ -1883,7 +2126,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x153F1CD",
+"dir": "0x153F1CB",
 "huella": "#ed8c5c4e",
 "es": "Las SALAS BATALLA de COMBATE\\nDOBLE de la TORRE BATALLA son\\linstalaciones para combates dobles con\\lcuatro CAPTURAS.\\pHay muchas SALAS BATALLA de COMBATE\\nDOBLE en la TORRE BATALLA para\\lcombates por equipos.\\pEn cada una de las SALAS BATALLA\\nde COMBATE DOBLE te esperan\\lsiete ENTRENADORES.\\pSi logras vencerlos a todos, ganarás\\npuntos batalla.\\pSi quieres interrumpir tu desafío,\\nguarda la partida.\\pSi no guardas antes de interrumpirlo,\\ntu desafío quedará descalificado.",
 "en": "The BATTLE TOWER’s DOUBLE BATTLE\\nROOMS are facilities for conducting\\lDOUBLE BATTLES with four CAPTURES.\\pThere are many DOUBLE BATTLE ROOMS\\nin the BATTLE TOWER for team battles.\\pIn each of the DOUBLE BATTLE ROOMS,\\nseven TRAINERS await your challenge.\\pIf you manage to defeat all seven,\\nyou will earn Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
@@ -1892,7 +2135,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x153F4AE",
+"dir": "0x153F4AC",
 "huella": "#a93ed3b7",
 "es": "Las SALAS BATALLA de COMBATE MÚLTIPLE\\nde la TORRE BATALLA son instalaciones\\lpara combates múltiples.\\pPara los COMBATES MÚLTIPLES debes\\nformar pareja con un ENTRENADOR de\\lla TORRE y entrar con dos CAPTURAS\\lcada uno.\\pDentro de la TORRE hay una sala llamada\\nSALÓN BATALLA, donde puedes conocer a\\lotros ENTRENADORES.\\pAllí tienes que encontrar\\nun ENTRENADOR que sea tu compañero en\\llos COMBATES MÚLTIPLES.\\pUna vez formada la pareja, te llevarán a\\nuna SALA BATALLA de COMBATE MÚLTIPLE.\\pEn esa SALA BATALLA de COMBATE\\nMÚLTIPLE te esperan siete equipos\\lpara desafiarte.\\pSi logras vencer a los siete equipos,\\nganarás puntos batalla.\\pSi quieres interrumpir tu desafío,\\nguarda la partida.\\pSi no guardas antes de interrumpirlo,\\ntu desafío quedará descalificado.",
 "en": "The BATTLE TOWER’s MULTI BATTLE\\nROOMS are facilities for conducting\\lMULTI BATTLES.\\pFor MULTI BATTLES, you must partner\\nwith a TRAINER in the TOWER and enter\\lwith two CAPTURES each.\\pInside the TOWER is a room named\\nthe BATTLE SALON where you may meet\\lother TRAINERS.\\pThere, you must find a TRAINER to act\\nas your partner in MULTI BATTLES.\\pOnce you have partnered up, you will\\nbe shown to a MULTI BATTLE ROOM.\\pIn the MULTI BATTLE ROOM, seven\\ntag teams await your challenge.\\pIf you manage to defeat all seven\\nteams, you will earn Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
@@ -1901,7 +2144,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x153F8BC",
+"dir": "0x153F8BA",
 "huella": "#76a21dc9",
 "es": "Las SALAS BATALLA de COMBATE MÚLTIPLE\\nde la TORRE BATALLA son instalaciones\\lpara combates múltiples con un amigo.\\pTú y tu amigo debéis conectaros mediante\\nAdaptadores inalámbricos o un cable\\lGame Link de Game Boy Advance.\\pTú y tu amigo tenéis que formar\\npareja e inscribir dos tipos distintos\\lde CAPTURAS.\\pHay muchas SALAS BATALLA de COMBATE\\nMÚLTIPLE en la TORRE BATALLA para\\lcombates por equipos.\\pEn una SALA BATALLA de COMBATE\\nMÚLTIPLE, siete equipos os esperan\\la ti y a tu amigo para un desafío\\lpor equipos.\\pSi logras vencer a los siete equipos,\\nganarás puntos batalla.\\pTen en cuenta que, a diferencia de\\notras SALAS, no puedes interrumpir\\ltu desafío.\\pUna vez empieces, debes librar siete\\nCOMBATES MÚLTIPLES seguidos, sin parar.",
 "en": "The BATTLE TOWER’s MULTI BATTLE\\nROOMS are facilities for conducting\\lMULTI BATTLES with a friend.\\pYou must link with your friend using\\nWireless Adapters or a Game Boy\\lAdvance Game Link cable.\\pYou must partner with your friend and\\nenter two different kinds of CAPTURES.\\pThere are many MULTI BATTLE ROOMS\\nin the BATTLE TOWER for team battles.\\pIn a MULTI BATTLE ROOM, seven\\ntag teams await you and your friend\\lto make a tag-team challenge.\\pIf you manage to defeat all seven\\nteams, you will earn Battle Points.\\pPlease beware that unlike other ROOMS,\\nyou may not interrupt your challenge.\\pOnce you start, you must battle seven\\nMULTI BATTLES in a row nonstop.",
@@ -1910,7 +2153,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x154BC8A",
+"dir": "0x154BC88",
 "huella": "#22959c4a",
 "es": "Siento la tremenda presión de una ira\\nno correspondida…\\pEs una maldición…\\p…Y veo a tu CAPTURA sin PP y sin más\\nremedio que usar COMBATE…",
 "en": "I sense the tremendous pressure of\\nunrequited anger…\\pIt is a curse…\\p…And, I see your CAPTURE drained of\\nPower Points and having no recourse\\lbut to use STRUGGLE…",
@@ -1919,7 +2162,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x156EF6F",
+"dir": "0x156EF6D",
 "huella": "#2dd69cae",
 "es": "TORRE SOLTITLÁN - ¡Parada de descanso\\npara viajeros!",
 "en": "TOSTARENA TOWER - Rest stop for\\ntravelers!",
@@ -1928,7 +2171,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x1605FDE",
+"dir": "0x1605FD9",
 "huella": "#39aa26ba",
 "es": "GORRA estándar de\\nInventos Fesor, S.L.\\npara reclutar.",
 "en": "Standard issue\\nGadd Science\\nrecruitment CAP.",
@@ -1937,7 +2180,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x1612978",
+"dir": "0x1612973",
 "huella": "#65b76d63",
 "es": "PLANETARIO COMETA",
 "en": "COMET OBSERVATORY",
@@ -1946,7 +2189,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x161319A",
+"dir": "0x1613195",
 "huella": "#4256da2c",
 "es": "TORRE SOLTITLÁN",
 "en": "TOSTARENA TOWER",
@@ -1955,7 +2198,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x16257DC",
+"dir": "0x16257D7",
 "huella": "#4256da2c",
 "es": "TORRE SOLTITLÁN",
 "en": "TOSTARENA TOWER",
@@ -1964,7 +2207,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x1625EDC",
+"dir": "0x1625ED7",
 "huella": "#65b76d63",
 "es": "PLANETARIO COMETA",
 "en": "COMET OBSERVATORY",
@@ -1973,7 +2216,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x1624FD0",
+"dir": "0x1624FCB",
 "huella": "#4256da2c",
 "es": "TORRE SOLTITLÁN",
 "en": "TOSTARENA TOWER",
@@ -1982,7 +2225,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x16250CC",
+"dir": "0x16250C7",
 "huella": "#65b76d63",
 "es": "PLANETARIO COMETA",
 "en": "COMET OBSERVATORY",
@@ -1991,7 +2234,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x1634128",
+"dir": "0x1634123",
 "huella": "#bb261c42",
 "es": "Máx. Battle Points",
 "en": "Max Battle Points",
@@ -2000,7 +2243,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x153EEF0",
+"dir": "0x153EEEE",
 "huella": "#704c1f24",
 "es": "Las SALAS BATALLA de COMBATE\\nINDIVIDUAL de la TORRE BATALLA\\lson instalaciones para combates\\lindividuales con tres CAPTURAS.\\pHay muchas SALAS BATALLA de COMBATE\\nINDIVIDUAL en la TORRE BATALLA\\lpara combates por equipos.\\pEn cada una de las SALAS BATALLA\\nde COMBATE INDIVIDUAL te esperan\\lsiete ENTRENADORES.\\pSi logras vencerlos a todos, ganarás\\npuntos batalla.\\pSi quieres interrumpir tu desafío,\\nguarda la partida.\\pSi no guardas antes de interrumpirlo,\\ntu desafío quedará descalificado.",
 "en": "The BATTLE TOWER’s SINGLE BATTLE\\nROOMS are facilities for conducting\\lSINGLE BATTLES with three CAPTURES.\\pThere are many SINGLE BATTLE ROOMS\\nin the BATTLE TOWER for team battles.\\pIn each of the SINGLE BATTLE ROOMS,\\nseven TRAINERS await your challenge.\\pIf you manage to defeat all seven,\\nyou will earn Battle Points.\\pIf you want to interrupt your\\nchallenge, please save the game.\\pIf you don’t save before interrupting,\\nyou will be disqualified.",
@@ -2009,7 +2252,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x1574BC8",
+"dir": "0x1574BC6",
 "huella": "#c3bc0b04",
 "es": "Me encanta CIUDAD DIAMANTE,\\npero no puedo decir lo mismo de\\llas AFUERAS DIAMANTE.\\pLas ciudades son motores de\\ncreatividad y de creación de riqueza,\\ly los suburbios y las zonas periurbanas\\lde baja densidad existen para\\lextraer esa riqueza y luego usarla\\lpara mantener estilos de vida\\lderrochadores, ineficientes y dañinos\\lpara el medio ambiente.\\pDocuméntate.",
 "en": "I love DIAMOND CITY but I don’t think I\\ncan say the same about DIAMOND\\lSUBURBS.\\pCities are engines of creativity and\\nwealth creation, and low-density\\lsuburbs and exurbs exist to extract\\lthat wealth then use it to support\\lwasteful, inefficient, and\\lenvironmentally harmful lifestyles.\\pRead it up.",
@@ -2018,7 +2261,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x15800A1",
+"dir": "0x158009F",
 "huella": "#03865b66",
 "es": "Bueno, MARIO se ha vuelto a ir y me deja\\naquí solo mientras emprende otra de\\lsus aventuras. Quizá yo debería tener\\luna aventura propia por una vez…\\lHace poco recibí una carta extraña\\lsobre algo llamado REINO GOFRE. No\\lsé lo fiable que será, pero parece que\\lpodría ser divertido. Aunque, también\\ltengo un problemilla de fantasmas que\\lresolver. No me gusta dejar la casa sin\\lvigilancia, así que me aseguraré de\\ldejarle una carta a MARIO en el {COLOR 08}{SHADOW 09}armario.",
 "en": "Well, MARIO has up and left again,\\nleaving me here all alone while he goes\\lon another adventure of his. Maybe I\\lshould go on my own adventure for\\lonce… I did get a strange letter about\\lsome sort of Waffle Kingdom? I don’t\\lknow how trustworthy it is, but it seems\\llike it could be fun. Then again, I have\\la bit of a ghost problem that needs\\ldealing with as well. I don’t like leaving\\lthe house unattended, but I’ll make\\lsure to leave a letter for MARIO in the\\l{COLOR 08}{SHADOW 09}cabinet.",
@@ -2027,7 +2270,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x15E6B03",
+"dir": "0x15E6AFE",
 "huella": "#a57c7711",
 "es": "¿Eh? ¿Por qué estoy aquí? ¡Porque LADY\\nPAULINE es todo lo que aspiro a ser!\\pBueno, al menos la mitad de lo que aspiro\\na ser. ¡Su forma de cantar es increíble!\\pEstoy aquí para estudiarla y llegar a ser\\nlo mejor que pueda ser.",
 "en": "Hm? Why am I here? Because LADY\\nPAULINE is everything I aspire to be!\\pWell, half of what I aspire to be, at\\nleast. Her singing is amazing!\\pI’m here to study her and become the\\nbest I can be!",
@@ -2036,7 +2279,7 @@
 {
 "nivel": "AVISO",
 "regla": "termino_juego_incoherente",
-"dir": "0x15EC67A",
+"dir": "0x15EC675",
 "huella": "#840dd198",
 "es": "Ni hablar, no voy a pelear contigo.\\nMientras el SEÑOR BOWSER nos siga\\lponiendo justo delante\\lde los CAÑONES BILL.",
 "en": "Nah, I’m not gonna fight you. Not as\\nlong as LORD BOWSER keeps stationing\\lus directly in front of BULLET BILL\\lblasters.",
@@ -2045,7 +2288,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160ABBA",
+"dir": "0x160ABB5",
 "huella": "#43d97524",
 "es": "Al llevarlo, forta-\\nlece algo los\\nataques tipo AGUA.",
 "en": "A hold item that\\nslightly boosts\\nWater-type moves.",
@@ -2054,7 +2297,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160AC55",
+"dir": "0x160AC50",
 "huella": "#fcd1c139",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo ROCA.",
 "en": "A hold item that\\nraises the power of\\nRock-type moves.",
@@ -2063,7 +2306,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160ACB1",
+"dir": "0x160ACAC",
 "huella": "#43d97524",
 "es": "Al llevarlo, forta-\\nlece algo los\\nataques tipo AGUA.",
 "en": "A hold item that\\nslightly boosts\\nWater-type moves.",
@@ -2072,7 +2315,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160ACE6",
+"dir": "0x160ACE1",
 "huella": "#d310ce1b",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo PLANTA.",
 "en": "A hold item that\\nraises the power of\\nGrass-type moves.",
@@ -2081,7 +2324,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160AFD2",
+"dir": "0x160AFCD",
 "huella": "#29da99dc",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo NORMAL.",
 "en": "A hold item that\\nraises the power of\\nNormal-type moves.",
@@ -2090,7 +2333,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B007",
+"dir": "0x160B002",
 "huella": "#c6949c38",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo FUEGO.",
 "en": "A hold item that\\nraises the power of\\nFire-type moves.",
@@ -2099,7 +2342,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B03B",
+"dir": "0x160B036",
 "huella": "#3c2a4bb3",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo AGUA.",
 "en": "A hold item that\\nraises the power of\\nWater-type moves.",
@@ -2108,7 +2351,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B0A5",
+"dir": "0x160B0A0",
 "huella": "#d310ce1b",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo PLANTA.",
 "en": "A hold item that\\nraises the power of\\nGrass-type moves.",
@@ -2117,7 +2360,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B0DA",
+"dir": "0x160B0D5",
 "huella": "#9fad4bb5",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo HIELO.",
 "en": "A hold item that\\nraises the power of\\nIce-type moves.",
@@ -2126,7 +2369,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B142",
+"dir": "0x160B13D",
 "huella": "#3d347908",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo VENENO.",
 "en": "A hold item that\\nraises the power of\\nPoison-type moves.",
@@ -2135,7 +2378,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B177",
+"dir": "0x160B172",
 "huella": "#9e96564b",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo TIERRA.",
 "en": "A hold item that\\nraises the power of\\nGround-type moves.",
@@ -2144,7 +2387,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B1AC",
+"dir": "0x160B1A7",
 "huella": "#e9ca5ce5",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo VOLADOR.",
 "en": "A hold item that\\nraises the power of\\nFlying-type moves.",
@@ -2153,7 +2396,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B219",
+"dir": "0x160B214",
 "huella": "#084da909",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo BICHO.",
 "en": "A hold item that\\nraises the power of\\nBug-type moves.",
@@ -2162,7 +2405,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B24D",
+"dir": "0x160B248",
 "huella": "#fcd1c139",
 "es": "Al llevarla, forta-\\nlece los ataques\\nde tipo ROCA.",
 "en": "A hold item that\\nraises the power of\\nRock-type moves.",
@@ -2171,7 +2414,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B280",
+"dir": "0x160B27B",
 "huella": "#2839a196",
 "es": "Al llevarlo, forta-\\nlece los ataques\\nde tipo FANTASMA.",
 "en": "A hold item that\\nraises the power of\\nGhost-type moves.",
@@ -2180,7 +2423,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B6EF",
+"dir": "0x160B6EA",
 "huella": "#5801c766",
 "es": "Al llevarlo, lanza\\nun destello que ba-\\nja la PRECISIÓN.",
 "en": "A hold item that\\ncasts a glare to\\nreduce accuracy.",
@@ -2189,7 +2432,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160B727",
+"dir": "0x160B722",
 "huella": "#367fc27c",
 "es": "Al llevarla, restau-\\nra características\\ndebilitadas.",
 "en": "A hold item that\\nrestores any\\nlowered stat.",
@@ -2198,7 +2441,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160D0F8",
+"dir": "0x160D0F3",
 "huella": "#72291967",
 "es": "Tormenta de gra-\\nnizo dañina salvo\\npara el tipo HIELO.",
 "en": "Creates a hailstorm\\nthat damages all\\ntypes except Ice.",
@@ -2207,7 +2450,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160D461",
+"dir": "0x160D45C",
 "huella": "#7040048e",
 "es": "Duro ataque eléc-\\ntrico que puede\\nparalizar al rival.",
 "en": "A powerful electric\\nattack that may\\ncause paralysis.",
@@ -2216,7 +2459,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x160D76D",
+"dir": "0x160D768",
 "huella": "#3dd32096",
 "es": "Ataque tremen-\\ndamente rápido\\ne ineludible.",
 "en": "An extremely fast\\nattack that can’t\\nbe avoided.",
@@ -2225,7 +2468,7 @@
 {
 "nivel": "AVISO",
 "regla": "palabra_partida_guion",
-"dir": "0x1629C80",
+"dir": "0x1629C7B",
 "huella": "#15fcbc2b",
 "es": "Afecta a rivales paraliza-\\ndos, pero también los cura.",
 "en": "Powerful against paralyzed\\nfoes, but also heals them.",
@@ -2234,7 +2477,7 @@
 {
 "nivel": "AVISO",
 "regla": "plural_cfru",
-"dir": "0x161C921",
+"dir": "0x161C91C",
 "huella": "#00f3a581",
 "es": "Has tirado {STR_VAR_2}\\n{STR_VAR_1}(s).",
 "en": "Threw away {STR_VAR_2}\\n{STR_VAR_1}(s).",
@@ -2243,7 +2486,7 @@
 {
 "nivel": "AVISO",
 "regla": "plural_cfru",
-"dir": "0x161C936",
+"dir": "0x161C931",
 "huella": "#2f59a613",
 "es": "¿Seguro que quieres\\ntirar {STR_VAR_2}\\n{STR_VAR_1}(s)?",
 "en": "Is it okay to\\nthrow away {STR_VAR_2}\\n{STR_VAR_1}(s)?",
@@ -2252,7 +2495,7 @@
 {
 "nivel": "AVISO",
 "regla": "plural_cfru",
-"dir": "0x161C841",
+"dir": "0x161C83C",
 "huella": "#97f3bc14",
 "es": "¿Cuántas unidades de\\n{STR_VAR_1}(s) quieres dejar?",
 "en": "Deposit how many\\n{STR_VAR_1}(s)?",
@@ -2261,7 +2504,7 @@
 {
 "nivel": "AVISO",
 "regla": "plural_cfru",
-"dir": "0x161C86B",
+"dir": "0x161C866",
 "huella": "#caae56d6",
 "es": "Has depositado {STR_VAR_2}\\n{STR_VAR_1}(s).",
 "en": "Deposited {STR_VAR_2}\\n{STR_VAR_1}(s).",
@@ -2387,7 +2630,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_registro_sin_caja",
-"dir": "0x160F34B",
+"dir": "0x160F346",
 "huella": "#fda7ecbd",
 "es": "Se dice que la baya ha crecido llena de bultos",
 "en": "The Berry is said to have grown lumpy",
@@ -2396,7 +2639,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_registro_sin_caja",
-"dir": "0x160F1AA",
+"dir": "0x160F1A5",
 "huella": "#827f5d9a",
 "es": "Cuanto más pequeña es la baya, más sabrosa.",
 "en": "The smaller the Berry, the tastier.",
@@ -2405,7 +2648,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_registro_sin_caja",
-"dir": "0x161F903",
+"dir": "0x161F8FE",
 "huella": "#cedae78e",
 "es": "Busca palabras que describan tus",
 "en": "Find words that describe your",
@@ -2414,7 +2657,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_registro_sin_caja",
-"dir": "0x1624F8A",
+"dir": "0x1624F85",
 "huella": "#8a4f729d",
 "es": "ESCUELA DE COMBATE VILLA TOAD",
 "en": "TOAD TOWN BATTLE SCHOOL",
@@ -2423,7 +2666,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_registro_sin_caja",
-"dir": "0x16255CD",
+"dir": "0x16255C8",
 "huella": "#adb741a7",
 "es": "ACADEMIA DIAMANTE",
 "en": "DIAMOND ACADEMY",
@@ -2432,7 +2675,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE1FD",
+"dir": "0x15FE1F8",
 "huella": "#4149481f",
 "es": "Volador",
 "en": "Flying",
@@ -2441,7 +2684,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE21E",
+"dir": "0x15FE219",
 "huella": "#80e9a56c",
 "es": "Fantasma",
 "en": "Ghost",
@@ -2450,7 +2693,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE25A",
+"dir": "0x15FE255",
 "huella": "#a572b0af",
 "es": "Siniestro",
 "en": "Dark",
@@ -2459,7 +2702,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x15FE1C3",
+"dir": "0x15FE1BE",
 "huella": "#9c8fd814",
 "es": "Fotodestrucción Apocalíptica",
 "en": "Light That Burns The Sky",
@@ -2468,7 +2711,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x1602D67",
+"dir": "0x1602D62",
 "huella": "#ef086387",
 "es": "Tortuga que cabalga sobre una nube. Lanza\\nhuevos de Pinchón para atacar; al eclosionar se\\nconvierten en Pinchones. En gran número,\\nabruman rápido a sus enemigos.",
 "en": "A turtle riding a cloud. It throws\\nSpiny Eggs to attack, which eventually\\nhatch and turn into Spinies; in large\\nnumbers, they quickly overwhelm foes.",
@@ -2477,7 +2720,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x161F482",
+"dir": "0x161F47D",
 "huella": "#bedc9e15",
 "es": "Guarda CAPTURAS del equipo en las CAJAS.",
 "en": "Store CAPTURES in your party in BOXES.",
@@ -2486,7 +2729,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x161EE35",
+"dir": "0x161EE30",
 "huella": "#134689a2",
 "es": "FOSO: EXPLORADORES",
 "en": "PIT: EXPLORERS",
@@ -2495,7 +2738,7 @@
 {
 "nivel": "AVISO",
 "regla": "tabla_ancho",
-"dir": "0x1610671",
+"dir": "0x161066C",
 "huella": "#adb741a7",
 "es": "ACADEMIA DIAMANTE",
 "en": "DIAMOND ACADEMY",

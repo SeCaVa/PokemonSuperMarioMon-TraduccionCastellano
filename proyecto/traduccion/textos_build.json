@@ -2046,7 +2046,7 @@
   "id": "0x22B3A0",
   "clase": "dialogo",
   "en": "ARCHIE: KYOGRE! What’s wrong?!\\nLook over here! It’s the RED ORB!\\lCalm down! KYOGRE!\\p… … … … … …\\n… … … … … …\\pIt’s no good!\\nIt’s not responding at all!",
-  "es": "AQUILES: ¡KYOGRE! ¡¿Qué ocurre?! ¡Mira!\\n¡Es la PRISMA ROJO! ¡Tranquilízate,\\lKYOGRE!\\pAh… No puede ser…\\p¡Esto no funciona! ¡No me hace caso!",
+  "es": "AQUILES: ¡KYOGRE! ¡¿Qué ocurre?! ¡Mira!\\n¡Es el PRISMA ROJO! ¡Tranquilízate,\\lKYOGRE!\\pAh… No puede ser…\\p¡Esto no funciona! ¡No me hace caso!",
   "fuente": "oficial"
  },
  {
@@ -2102,7 +2102,7 @@
   "id": "0x22B88B",
   "clase": "dialogo",
   "en": "STEVEN: It looks like both MAXIE and\\nARCHIE have gone away somewhere.\\pPerhaps they’ve gone to MT. PYRE to\\nreturn those ORBS…",
-  "es": "MÁXIMO: Parece que tanto MAGNO\\ncomo AQUILES se han marchado.\\pPuede que hayan vuelto al MONTE\\nPÍRICO a devolver las ESFERAS…",
+  "es": "MÁXIMO: Parece que tanto MAGNO\\ncomo AQUILES se han marchado.\\pPuede que hayan vuelto al MONTE\\nPÍRICO a devolver los PRISMAS…",
   "fuente": "oficial"
  },
  {
@@ -13655,7 +13655,7 @@
   "id": "0x27360C",
   "clase": "dialogo",
   "en": "MAXIE: But, enough.\\nI will back off this time.\\pBut don’t think that this is the last\\nyou’ve seen of TEAM MAGMA.\\pFufufu…\\pEven without the METEORITE, if we\\nobtain that ORB… Fufufu…",
-  "es": "MAGNO: Ya basta.\\nEsta vez has ganado.\\pPero no pienses que es la última vez\\nque oirás hablar del EQUIPO MAGMA.\\pJua, jua, jua…\\pEl METEORITO no importa. Si logramos\\nhacernos con la ESFERA… Jua, jua…",
+  "es": "MAGNO: Ya basta.\\nEsta vez has ganado.\\pPero no pienses que es la última vez\\nque oirás hablar del EQUIPO MAGMA.\\pJua, jua, jua…\\pEl METEORITO no importa. Si logramos\\nhacernos con el PRISMA… Jua, jua…",
   "fuente": "oficial"
  },
  {
@@ -14637,35 +14637,35 @@
   "id": "0x27682F",
   "clase": "dialogo",
   "en": "ARCHIE: TEAM MAGMA’s MAXIE got ahead\\nof us, but we also got what we wanted.\\pThe RED ORB preserved at MT. PYRE…\\nI, ARCHIE, now have it in my possession!\\pFufufu… Now we can bring our ultimate\\nobjective to fruition!\\pOkay, TEAM!\\nWe’re pulling out!",
-  "es": "AQUILES: MAGNO, del EQUIPO MAGMA, se ha\\nadelantado, pero no está todo perdido.\\pLa PRISMA ROJO del MONTE PÍRICO…\\n¡está en nuestras manos!\\pJua, jua, jua… ¡Por fin podemos hacer\\nrealidad nuestro objetivo final!\\p¡Muy bien, EQUIPO! ¡Retirada!",
+  "es": "AQUILES: MAGNO, del EQUIPO MAGMA, se ha\\nadelantado, pero no está todo perdido.\\pEl PRISMA ROJO del MONTE PÍRICO…\\n¡está en nuestras manos!\\pJua, jua, jua… ¡Por fin podemos hacer\\nrealidad nuestro objetivo final!\\p¡Muy bien, EQUIPO! ¡Retirada!",
   "fuente": "oficial"
  },
  {
   "id": "0x276923",
   "clase": "dialogo",
   "en": "Oh, no…\\nThis cannot happen…\\pNot only the BLUE ORB, but even\\nthe RED ORB has been taken…\\pThe BLUE ORB and RED ORB must never\\nbe separated. They belong together.\\pWhat are those men trying to do with\\nthe two ORBS?\\p… … … … … …\\n… … … … … …\\pOh, yes. Was it TEAM MAGMA who came\\nand took the BLUE ORB first?\\pWell, in their haste, they left this\\nbehind.\\pI couldn’t imagine what exactly it\\ncould be.\\pI would like you to have it.\\nPerhaps it will be useful in some way.",
-  "es": "Oh, no… No puede ser verdad…\\pSe han llevado tanto la PRISMA AZUL\\ncomo la PRISMA ROJO…\\pNo se puede separar la una de la otra.\\nLas ESFERAS deben permanecer unidas.\\p¿Cuál será la intención de esa gente?\\n¿Qué querrán hacer con las ESFERAS?\\pUf… Ni idea…\\p¡Ya sé! Primero vino el EQUIPO MAGMA\\npara llevarse la PRISMA AZUL, ¿verdad?\\pPues, con las prisas, debieron\\nde olvidarse de esto.\\pNo puede ser de otra manera.\\pEn cualquier caso, toma.\\nPuede que te resulte útil de algún modo.",
+  "es": "Oh, no… No puede ser verdad…\\pSe han llevado tanto el PRISMA AZUL\\ncomo el PRISMA ROJO…\\pNo se puede separar el uno del otro.\\nLos PRISMAS deben permanecer unidos.\\p¿Cuál será la intención de esa gente?\\n¿Qué querrán hacer con los PRISMAS?\\pUf… Ni idea…\\p¡Ya sé! Primero vino el EQUIPO MAGMA\\npara llevarse el PRISMA AZUL, ¿verdad?\\pPues, con las prisas, debieron\\nde olvidarse de esto.\\pNo puede ser de otra manera.\\pEn cualquier caso, toma.\\nPuede que te resulte útil de algún modo.",
   "fuente": "oficial"
  },
  {
   "id": "0x276AED",
   "clase": "dialogo",
   "en": "The BLUE ORB and RED ORB taken by\\nthose sinister men…\\pThey must never be apart…\\nI fear something terrible will happen…",
-  "es": "Esos villanos se han llevado la PRISMA\\nAZUL y la PRISMA ROJO…\\pY las ESFERAS deben permanecer unidas…\\nMe temo que va a suceder algo horrible…",
+  "es": "Esos villanos se han llevado el PRISMA\\nAZUL y el PRISMA ROJO…\\pY los PRISMAS deben permanecer unidos…\\nMe temo que va a suceder algo horrible…",
   "fuente": "oficial"
  },
  {
   "id": "0x276B64",
   "clase": "dialogo",
   "en": "Oh, my goodness…\\pYou say that both GROUDON and KYOGRE\\nhave been awakened?\\pIt is said that the BLUE ORB and\\nthe RED ORB quelled the rage of\\lthe two POKéMON…\\pIt is also said that the true owner\\nof the ORBS still exists.\\pHowever, no one knows who, or what\\nexactly, the ORBS belong to.\\pIt could be a human, or perhaps\\na POKéMON, but no one knows.",
-  "es": "Me estás poniendo los pelos de punta…\\p¿Dices que han despertado tanto\\na GROUDON como a KYOGRE?\\pSe cuenta que la PRISMA AZUL\\ny la PRISMA ROJO sofocaron la ira\\lde esos dos POKéMON…\\pTambién se asegura que el auténtico\\ndueño de las ESFERAS sigue vivo.\\pSin embargo, nadie sabe a quién o a qué\\npertenecen las ESFERAS.\\pPodría ser un humano, o incluso\\nun POKéMON. Vete tú a saber…",
+  "es": "Me estás poniendo los pelos de punta…\\p¿Dices que han despertado tanto\\na GROUDON como a KYOGRE?\\pSe cuenta que el PRISMA AZUL\\ny el PRISMA ROJO sofocaron la ira\\lde esos dos POKéMON…\\pTambién se asegura que el auténtico\\ndueño de los PRISMAS sigue vivo.\\pSin embargo, nadie sabe a quién o a qué\\npertenecen los PRISMAS.\\pPodría ser un humano, o incluso\\nun POKéMON. Vete tú a saber…",
   "fuente": "oficial"
  },
  {
   "id": "0x276CBB",
   "clase": "dialogo",
   "en": "The two men who took the ORBS came\\nback to return them on their own.\\pThose men…\\nPerhaps they are not so evil after all…",
-  "es": "Los hombres que robaron las ESFERAS\\nvolvieron para devolverlas.\\pLo que son las cosas…\\nPuede que tampoco fueran tan malos…",
+  "es": "Los hombres que robaron los PRISMAS\\nvolvieron para devolverlos.\\pLo que son las cosas…\\nPuede que tampoco fueran tan malos…",
   "fuente": "oficial"
  },
  {
@@ -14686,7 +14686,7 @@
   "id": "0x276F3C",
   "clase": "dialogo",
   "en": "It happened long, long ago…\\pThe world was wracked by a ferocious\\nclash between the POKéMON of the land\\land the POKéMON of the sea…\\pThe POKéMON of the land raised\\nmountains and created continents…\\pThe POKéMON of the sea raised huge\\nwaves and carved out oceans…\\pTheir fierce duel raged without end.\\pThe world was engulfed in massive\\ninfernos and vicious storms.\\pThe BLUE ORB and the RED ORB brought\\nan end to the calamity.\\pLight poured from the two ORBS and\\nbecalmed the enraged adversaries.\\pThe pair, made docile, dove deep into\\nthe sea where eventually they\\ldisappeared…",
-  "es": "Érase una vez, hace mucho tiempo…,\\pel mundo estaba devastado por el feroz\\nenfrentamiento entre los POKéMON\\lterrestres y los POKéMON marinos…\\pLos POKéMON terrestres creaban\\nmontañas y continentes…\\pLos POKéMON marinos creaban grandes\\nolas y océanos…\\pSu violento duelo parecía eterno…\\pEl mundo se vio asolado por terribles\\ntormentas y colosales incendios.\\pLa PRISMA ROJO y la PRISMA AZUL pusieron\\nfin a esta desgracia.\\pLa luz que emanó de ambas ESFERAS calmó\\nla fiereza de los adversarios.\\pÉstos, amansados, se adentraron\\nen las profundidades de la tierra\\lhasta desaparecer…",
+  "es": "Érase una vez, hace mucho tiempo…,\\pel mundo estaba devastado por el feroz\\nenfrentamiento entre los POKéMON\\lterrestres y los POKéMON marinos…\\pLos POKéMON terrestres creaban\\nmontañas y continentes…\\pLos POKéMON marinos creaban grandes\\nolas y océanos…\\pSu violento duelo parecía eterno…\\pEl mundo se vio asolado por terribles\\ntormentas y colosales incendios.\\pEl PRISMA ROJO y el PRISMA AZUL pusieron\\nfin a esta desgracia.\\pLa luz que emanó de ambos PRISMAS calmó\\nla fiereza de los adversarios.\\pÉstos, amansados, se adentraron\\nen las profundidades de la tierra\\lhasta desaparecer…",
   "fuente": "oficial"
  },
  {
@@ -15078,21 +15078,21 @@
   "id": "0x279204",
   "clase": "dialogo",
   "en": "ARCHIE: Fufufu…\\pI commend you. I must recognize that\\nyou are truly gifted.\\pBut!\\nI have this in my possession!\\pWith this RED ORB, I can make KYOGRE…",
-  "es": "AQUILES: Jua, jua, jua…\\pDebo felicitarte. Realmente tienes\\nun enorme talento.\\pPero… ¡yo tengo esto en mi poder!\\pCon la PRISMA ROJO, puedo hacer\\nque KYOGRE…",
+  "es": "AQUILES: Jua, jua, jua…\\pDebo felicitarte. Realmente tienes\\nun enorme talento.\\pPero… ¡yo tengo esto en mi poder!\\pCon el PRISMA ROJO, puedo hacer\\nque KYOGRE…",
   "fuente": "oficial"
  },
  {
   "id": "0x279298",
   "clase": "dialogo",
   "en": "The RED ORB suddenly began shining\\nby itself!",
-  "es": "¡La PRISMA ROJO ha empezado a brillar\\nsola de repente!",
+  "es": "¡El PRISMA ROJO ha empezado a brillar\\nsolo de repente!",
   "fuente": "oficial"
  },
  {
   "id": "0x2792C6",
   "clase": "dialogo",
   "en": "ARCHIE: What?!\\pI didn’t do anything.\\nWhy did the RED ORB…\\pWhere did KYOGRE go?",
-  "es": "AQUILES: ¡¿Qué?!\\pYo no he hecho nada. ¿Por qué la PRISMA\\nROJO ha…?\\p¿Adónde ha ido KYOGRE?",
+  "es": "AQUILES: ¡¿Qué?!\\pYo no he hecho nada. ¿Por qué el PRISMA\\nROJO ha…?\\p¿Adónde ha ido KYOGRE?",
   "fuente": "oficial"
  },
  {
@@ -15113,7 +15113,7 @@
   "id": "0x27948E",
   "clase": "dialogo",
   "en": "ARCHIE: There’s something wrong…\\pThe RED ORB is supposed to awaken\\nand control KYOGRE…\\pBut… Why?\\nWhy did KYOGRE disappear?\\pWhy?!",
-  "es": "AQUILES: Hay algo que falla…\\pSe supone que la PRISMA ROJO puede\\ndespertar y controlar a KYOGRE…\\pPero… ¿por qué? ¿Por qué ha\\ndesaparecido KYOGRE?\\p¡¿Por qué?!",
+  "es": "AQUILES: Hay algo que falla…\\pSe supone que el PRISMA ROJO puede\\ndespertar y controlar a KYOGRE…\\pPero… ¿por qué? ¿Por qué ha\\ndesaparecido KYOGRE?\\p¡¿Por qué?!",
   "fuente": "oficial"
  },
  {
@@ -15127,7 +15127,7 @@
   "id": "0x2795E1",
   "clase": "dialogo",
   "en": "ARCHIE: W-what?!\\nDon’t get all high and mighty with me!\\pWasn’t it you, TEAM MAGMA, that\\ninfuriated GROUDON?\\pSo long as I have this RED ORB,\\nI should be able to control KYOGRE…\\pI should be able to control it…",
-  "es": "AQUILES: ¿Qué estás diciendo?\\n¡No te des esas ínfulas conmigo!\\p¿No fuisteis los del EQUIPO MAGMA\\nquienes enfurecisteis a GROUDON?\\pLa PRISMA ROJO debería permitirme\\ncontrolar a KYOGRE…\\pEsto no puede estar pasando…",
+  "es": "AQUILES: ¿Qué estás diciendo?\\n¡No te des esas ínfulas conmigo!\\p¿No fuisteis los del EQUIPO MAGMA\\nquienes enfurecisteis a GROUDON?\\pEl PRISMA ROJO debería permitirme\\ncontrolar a KYOGRE…\\pEsto no puede estar pasando…",
   "fuente": "oficial"
  },
  {
@@ -16066,7 +16066,7 @@
   "id": "0x27DEF8",
   "clase": "dialogo",
   "en": "We dug up something beyond belief!\\nAnd, we got the BLUE ORB!\\pAll that’s left is for our leader to…\\nFufufu… Fwahahaha!",
-  "es": "¡Hemos desenterrado lo más grande!\\n¡Y la PRISMA AZUL es nuestra!\\pLo único que tiene que hacer el jefe es…\\nJo, jo, jo… ¡Jua, jua, jua!",
+  "es": "¡Hemos desenterrado lo más grande!\\n¡Y el PRISMA AZUL es nuestro!\\pLo único que tiene que hacer el jefe es…\\nJo, jo, jo… ¡Jua, jua, jua!",
   "fuente": "oficial"
  },
  {
@@ -16269,14 +16269,14 @@
   "id": "0x27EA31",
   "clase": "dialogo",
   "en": "MAXIE: GROUDON…\\pNothing could awaken you from your\\nsleep bathed in magma…\\pThis BLUE ORB is what you sought.\\nWasn’t it?\\pI have brought you the BLUE ORB.\\nLet its shine awaken you!\\pAnd show me…\\nShow me the full extent of your power!",
-  "es": "MAGNO: GROUDON…\\pNada ha logrado despertarte y liberarte\\nde tu prisión de magma…\\pLo que buscabas era esta PRISMA AZUL,\\n¿a que sí?\\pPues aquí la tienes. ¡Que su brillo\\nte despierte!\\p¡Muéstrame tu gran poder en toda\\nsu plenitud!",
+  "es": "MAGNO: GROUDON…\\pNada ha logrado despertarte y liberarte\\nde tu prisión de magma…\\pLo que buscabas era este PRISMA AZUL,\\n¿a que sí?\\pPues aquí lo tienes. ¡Que su brillo\\nte despierte!\\p¡Muéstrame tu gran poder en toda\\nsu plenitud!",
   "fuente": "oficial"
  },
  {
   "id": "0x27EB17",
   "clase": "dialogo",
   "en": "MAXIE: GROUDON!\\nWhat’s wrong?\\pWasn’t the BLUE ORB the key?\\pGROUDON!\\nWhere have you gone…",
-  "es": "MAGNO: ¡GROUDON! ¿Qué ocurre?\\p¿La PRISMA AZUL no es la llave?\\p¡GROUDON! ¿Adónde te has ido?",
+  "es": "MAGNO: ¡GROUDON! ¿Qué ocurre?\\p¿El PRISMA AZUL no es la llave?\\p¡GROUDON! ¿Adónde te has ido?",
   "fuente": "oficial"
  },
  {
@@ -17424,7 +17424,7 @@
   "id": "0x2864DB",
   "clase": "dialogo",
   "en": "MARIO’s battle was recorded\\non the Vs. Recorder.",
-  "es": "El combate de MARIO se ha grabado\\nen el CÁMARA LUCHA.",
+  "es": "El combate de MARIO se ha grabado\\nen la CÁMARA LUCHA.",
   "fuente": "nuevo"
  },
  {
@@ -23661,7 +23661,7 @@
   "id": "0x29ED45",
   "clase": "dialogo",
   "en": "Would you like to record your latest\\nbattle on your Vs. Recorder?",
-  "es": "¿Quieres grabar tu último combate\\nen el CÁMARA LUCHA?",
+  "es": "¿Quieres grabar tu último combate\\nen la CÁMARA LUCHA?",
   "fuente": "nuevo"
  },
  {
@@ -40373,7 +40373,7 @@
   "id": "0x2ECA3A",
   "clase": "dialogo",
   "en": "Put away the\\n{STR_VAR_2} in the BAG.",
-  "es": "Guarda el {STR_VAR_2} en la MOCHILA.",
+  "es": "Guarda {STR_VAR_2} en la MOCHILA.",
   "fuente": "nuevo"
  },
  {

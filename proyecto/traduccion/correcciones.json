@@ -6032,5 +6032,105 @@
   "id": "0x2D4D86",
   "es": "¿Sabes qué haría genial a este\\nCENTRO COMERCIAL?\\p¡Una planta de cereales!\\n¡Hasta podríamos jugar a los bolos!\\pLa magia de los cereales: comes\\ny bebes a la vez con una sola mano.",
   "motivo": "v0.46: CENTRO COMERCIAL (oficial RF/EM: CENTRO COMERCIAL de AZULONA / de CALAGUA), como el resto del juego"
+ },
+ {
+  "id": "0x22B3A0",
+  "es": "AQUILES: ¡KYOGRE! ¡¿Qué ocurre?! ¡Mira!\\n¡Es el PRISMA ROJO! ¡Tranquilízate,\\lKYOGRE!\\pAh… No puede ser…\\p¡Esto no funciona! ¡No me hace caso!",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x22B88B",
+  "es": "MÁXIMO: Parece que tanto MAGNO\\ncomo AQUILES se han marchado.\\pPuede que hayan vuelto al MONTE\\nPÍRICO a devolver los PRISMAS…",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x27682F",
+  "es": "AQUILES: MAGNO, del EQUIPO MAGMA, se ha\\nadelantado, pero no está todo perdido.\\pEl PRISMA ROJO del MONTE PÍRICO…\\n¡está en nuestras manos!\\pJua, jua, jua… ¡Por fin podemos hacer\\nrealidad nuestro objetivo final!\\p¡Muy bien, EQUIPO! ¡Retirada!",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x276923",
+  "es": "Oh, no… No puede ser verdad…\\pSe han llevado tanto el PRISMA AZUL\\ncomo el PRISMA ROJO…\\pNo se puede separar el uno del otro.\\nLos PRISMAS deben permanecer unidos.\\p¿Cuál será la intención de esa gente?\\n¿Qué querrán hacer con los PRISMAS?\\pUf… Ni idea…\\p¡Ya sé! Primero vino el EQUIPO MAGMA\\npara llevarse el PRISMA AZUL, ¿verdad?\\pPues, con las prisas, debieron\\nde olvidarse de esto.\\pNo puede ser de otra manera.\\pEn cualquier caso, toma.\\nPuede que te resulte útil de algún modo.",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x276AED",
+  "es": "Esos villanos se han llevado el PRISMA\\nAZUL y el PRISMA ROJO…\\pY los PRISMAS deben permanecer unidos…\\nMe temo que va a suceder algo horrible…",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x276B64",
+  "es": "Me estás poniendo los pelos de punta…\\p¿Dices que han despertado tanto\\na GROUDON como a KYOGRE?\\pSe cuenta que el PRISMA AZUL\\ny el PRISMA ROJO sofocaron la ira\\lde esos dos POKéMON…\\pTambién se asegura que el auténtico\\ndueño de los PRISMAS sigue vivo.\\pSin embargo, nadie sabe a quién o a qué\\npertenecen los PRISMAS.\\pPodría ser un humano, o incluso\\nun POKéMON. Vete tú a saber…",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x276CBB",
+  "es": "Los hombres que robaron los PRISMAS\\nvolvieron para devolverlos.\\pLo que son las cosas…\\nPuede que tampoco fueran tan malos…",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x276F3C",
+  "es": "Érase una vez, hace mucho tiempo…,\\pel mundo estaba devastado por el feroz\\nenfrentamiento entre los POKéMON\\lterrestres y los POKéMON marinos…\\pLos POKéMON terrestres creaban\\nmontañas y continentes…\\pLos POKéMON marinos creaban grandes\\nolas y océanos…\\pSu violento duelo parecía eterno…\\pEl mundo se vio asolado por terribles\\ntormentas y colosales incendios.\\pEl PRISMA ROJO y el PRISMA AZUL pusieron\\nfin a esta desgracia.\\pLa luz que emanó de ambos PRISMAS calmó\\nla fiereza de los adversarios.\\pÉstos, amansados, se adentraron\\nen las profundidades de la tierra\\lhasta desaparecer…",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x279204",
+  "es": "AQUILES: Jua, jua, jua…\\pDebo felicitarte. Realmente tienes\\nun enorme talento.\\pPero… ¡yo tengo esto en mi poder!\\pCon el PRISMA ROJO, puedo hacer\\nque KYOGRE…",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x279298",
+  "es": "¡El PRISMA ROJO ha empezado a brillar\\nsolo de repente!",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x2792C6",
+  "es": "AQUILES: ¡¿Qué?!\\pYo no he hecho nada. ¿Por qué el PRISMA\\nROJO ha…?\\p¿Adónde ha ido KYOGRE?",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x27948E",
+  "es": "AQUILES: Hay algo que falla…\\pSe supone que el PRISMA ROJO puede\\ndespertar y controlar a KYOGRE…\\pPero… ¿por qué? ¿Por qué ha\\ndesaparecido KYOGRE?\\p¡¿Por qué?!",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x2795E1",
+  "es": "AQUILES: ¿Qué estás diciendo?\\n¡No te des esas ínfulas conmigo!\\p¿No fuisteis los del EQUIPO MAGMA\\nquienes enfurecisteis a GROUDON?\\pEl PRISMA ROJO debería permitirme\\ncontrolar a KYOGRE…\\pEsto no puede estar pasando…",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x27DEF8",
+  "es": "¡Hemos desenterrado lo más grande!\\n¡Y el PRISMA AZUL es nuestro!\\pLo único que tiene que hacer el jefe es…\\nJo, jo, jo… ¡Jua, jua, jua!",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x27EA31",
+  "es": "MAGNO: GROUDON…\\pNada ha logrado despertarte y liberarte\\nde tu prisión de magma…\\pLo que buscabas era este PRISMA AZUL,\\n¿a que sí?\\pPues aquí lo tienes. ¡Que su brillo\\nte despierte!\\p¡Muéstrame tu gran poder en toda\\nsu plenitud!",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x27EB17",
+  "es": "MAGNO: ¡GROUDON! ¿Qué ocurre?\\p¿El PRISMA AZUL no es la llave?\\p¡GROUDON! ¿Adónde te has ido?",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x2864DB",
+  "es": "El combate de MARIO se ha grabado\\nen la CÁMARA LUCHA.",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x29ED45",
+  "es": "¿Quieres grabar tu último combate\\nen la CÁMARA LUCHA?",
+  "motivo": "v0.47: PRISMA AZUL/ROJO es masculino (el PRISMA, los PRISMAS); la CÁMARA LUCHA"
+ },
+ {
+  "id": "0x27360C",
+  "es": "MAGNO: Ya basta.\\nEsta vez has ganado.\\pPero no pienses que es la última vez\\nque oirás hablar del EQUIPO MAGMA.\\pJua, jua, jua…\\pEl METEORITO no importa. Si logramos\\nhacernos con el PRISMA… Jua, jua…",
+  "motivo": "v0.47: ESFERA → PRISMA (nombre moderno del objeto), masculino"
+ },
+ {
+  "id": "0x2ECA3A",
+  "es": "Guarda {STR_VAR_2} en la MOCHILA.",
+  "motivo": "v0.47: sin artículo delante del objeto variable (demostrativo_concordancia)"
  }
 ]
