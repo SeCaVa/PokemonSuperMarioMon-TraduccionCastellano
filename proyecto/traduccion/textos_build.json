@@ -23276,7 +23276,7 @@
   "id": "0x29D4A0",
   "clase": "dialogo",
   "en": "Would you like to record your last\\nBATTLE FACTORY match on your\\lVs. Recorder?",
-  "es": "¿Quieres grabar tu último combate de\\nFÁBRICA BATALLA en tu CÁMARA LUCHA?",
+  "es": "¿Quieres grabar en tu CÁMARA LUCHA\\ntu último combate de la FÁBRICA BATALLA?",
   "fuente": "nuevo"
  },
  {
@@ -23675,7 +23675,7 @@
   "id": "0x29EDCA",
   "clase": "dialogo",
   "en": "…Uh-huh? What?! …Whoa!\\nUnderstood, ma’am! Will do!",
-  "es": "…¿Ajá? ¿Qué?! …¡Uy! ¡Entendido, jefa!\\n¡Enseguida!",
+  "es": "…¿Ajá? ¡¿Qué?! …¡Uy! ¡Entendido, jefa!\\n¡Enseguida!",
   "fuente": "nuevo"
  },
  {
@@ -28879,7 +28879,7 @@
   "id": "0x2BA267",
   "clase": "dialogo",
   "en": "I wonder how many worlds are out there…\\p8 Worlds?! Wow…8 worlds…",
-  "es": "Me pregunto cuántos mundos hay\\nahí fuera…\\p¿8 mundos?! ¡Uau… 8 mundos…",
+  "es": "Me pregunto cuántos mundos hay\\nahí fuera…\\p¡¿8 mundos?! Uau… 8 mundos…",
   "fuente": "nuevo"
  },
  {
@@ -28942,7 +28942,7 @@
   "id": "0x2BA46B",
   "clase": "dialogo",
   "en": "I wonder if the professor will have any\\noptions for us TOADS. I’d love to\\lcompete in this challenge!",
-  "es": "Me pregunto si el profesor tendrá alguna\\nopción para nosotros, los TOAD. ¡Me\\lencantaría competir en este desafío!",
+  "es": "Me pregunto si el profesor tendrá alguna\\nopción para nosotros, los TOAD.\\l¡Me encantaría competir en el desafío!",
   "fuente": "nuevo"
  },
  {
@@ -29061,7 +29061,7 @@
   "id": "0x2BA8CE",
   "clase": "dialogo",
   "en": "Hey MARIO! I hear you’re taking part in\\nthe C.A.P. CHALLENGE! If you ever come\\lacross a YOSHI, would you mind showing\\lme? If you do, I’ll even give you a\\lreward!",
-  "es": "¡Eh, MARIO! He oído que participas\\nen el DESAFÍO C.A.P. Si alguna vez\\lte encuentras con un YOSHI, ¿te\\limportaría enseñármelo? Si lo haces,\\l¡incluso te daré una recompensa!",
+  "es": "¡Eh, MARIO! He oído que participas\\nen el DESAFÍO C.A.P. Si alguna vez\\lte encuentras con un YOSHI,\\l¿me lo enseñarías? Si lo haces,\\l¡incluso te daré una recompensa!",
   "fuente": "nuevo"
  },
  {
@@ -30734,7 +30734,7 @@
   "id": "0x2C306D",
   "clase": "dialogo",
   "en": "…What? My grandfather told you I was\\nlost out here? That’s ridiculous, how\\lwould anyone get lost in such a small\\lspace?!",
-  "es": "…¿Qué? ¿Mi abuelo te ha dicho\\nque me había perdido por aquí?\\l¡Qué absurdo! ¿Cómo va alguien\\la perderse en un espacio tan pequeño?!",
+  "es": "…¿Qué? ¿Mi abuelo te ha dicho\\nque me había perdido por aquí?\\l¡Qué absurdo! ¡¿Cómo va alguien\\la perderse en un espacio tan pequeño?!",
   "fuente": "nuevo"
  },
  {
@@ -31343,7 +31343,7 @@
   "id": "0x2C5AA4",
   "clase": "dialogo",
   "en": "Oho! It seems you two still have quite a\\nbit to learn about this game. Fear not,\\lyou can proceed onwards to the\\lPRINCESS all the same!",
-  "es": "¡Oho! Parece que aún os queda bastante\\npor aprender sobre este juego. ¡No\\ltemáis, podéis seguir hacia la PRINCESA\\lde todos modos!",
+  "es": "¡Oho! Parece que aún os queda bastante\\npor aprender sobre este juego.\\l¡No temáis! Aun así, podéis seguir\\lhacia la PRINCESA.",
   "fuente": "nuevo"
  },
  {
@@ -33065,7 +33065,7 @@
   "id": "0x2CB9EF",
   "clase": "dialogo",
   "en": "Huh?! MARIO? Why are you here?\\pTOADSWORTH has been looking for me? I\\ncompletely forgot about everyone back\\lin town!\\pThanks MARIO, I’ll get back right away!",
-  "es": "¿¡Eh?! ¿MARIO? ¿Qué haces aquí?\\p¿MAESTRO KINOPIO me ha estado\\nbuscando? ¡Me olvidé por completo\\lde todos los del pueblo!\\p¡Gracias, MARIO, vuelvo ya mismo!",
+  "es": "¡¿Eh?! ¿MARIO? ¿Qué haces aquí?\\p¿MAESTRO KINOPIO me ha estado\\nbuscando? ¡Me olvidé por completo de\\ltodos los del pueblo!\\p¡Gracias, MARIO, vuelvo ya mismo!",
   "fuente": "nuevo"
  },
  {
@@ -34024,7 +34024,7 @@
   "id": "0x2CF4B4",
   "clase": "dialogo",
   "en": "Defeated?!",
-  "es": "¿¡Derrotado?!",
+  "es": "¡¿Derrotado?!",
   "fuente": "nuevo"
  },
  {
@@ -34171,7 +34171,7 @@
   "id": "0x2CFCB7",
   "clase": "dialogo",
   "en": "Where?!",
-  "es": "¿¡Dónde?!",
+  "es": "¡¿Dónde?!",
   "fuente": "nuevo"
  },
  {
@@ -37580,7 +37580,7 @@
   "id": "0x2DE98F",
   "clase": "dialogo",
   "en": "…You don’t have a COIN CASE?! I can’t\\neven throw these damned things away\\lproperly!!!",
-  "es": "…¿¡No tienes MONEDERO?! ¡¡¡Ni siquiera\\npuedo deshacerme bien de estas\\lmalditas cosas!!!",
+  "es": "…¡¿No tienes MONEDERO?! ¡¡¡Ni siquiera\\npuedo deshacerme bien de estas\\lmalditas cosas!!!",
   "fuente": "nuevo"
  },
  {
@@ -37888,7 +37888,7 @@
   "id": "0x2E1190",
   "clase": "dialogo",
   "en": "MARIO! HOW’D YOU GET HERE SO FAST?! I\\nJUST destroyed that WARP PIPE - I mean\\luh…\\p…those TOADs work fast on repairs, huh…",
-  "es": "¡MARIO! ¿¡CÓMO HAS LLEGADO TAN RÁPIDO?!\\nAcabo de destruir esa TUBERÍA…\\lquiero decir, eh…\\p…esos TOADS sí que trabajan rápido\\nen las reparaciones, ¿eh?…",
+  "es": "¡MARIO! ¡¿CÓMO HAS LLEGADO TAN RÁPIDO?!\\nAcabo de destruir esa TUBERÍA…\\lquiero decir, eh…\\p…esos TOADS sí que trabajan rápido en\\nlas reparaciones, ¿eh?…",
   "fuente": "nuevo"
  },
  {
@@ -38203,7 +38203,7 @@
   "id": "0x2E1FD7",
   "clase": "dialogo",
   "en": "So you want to play by your rules?\\nFine by me! I’m gonna hit it big!\\nJust you wait and see!",
-  "es": "¿Así que quieres jugar a tu manera? ¡Me\\nparece bien! ¡Voy a ganar a lo grande!\\l¡Ya verás!",
+  "es": "¿Así que quieres jugar a tu manera?\\n¡Me parece bien!\\l¡Voy a ganar a lo grande! ¡Ya verás!",
   "fuente": "nuevo"
  },
  {
@@ -38434,7 +38434,7 @@
   "id": "0x2E280E",
   "clase": "dialogo",
   "en": "It’s all in the wrist. Back in my day if\\nyou ran out of money, the Casino would\\ltake the shell off your back!",
-  "es": "Todo es cuestión de muñeca. ¡En\\nmis tiempos, si te quedabas sin dinero,\\lel Casino te quitaba hasta el caparazón!",
+  "es": "Todo es cuestión de muñeca.\\n¡En mis tiempos, si te arruinabas,\\lel Casino te quitaba hasta el caparazón!",
   "fuente": "nuevo"
  },
  {
@@ -41031,7 +41031,7 @@
   "id": "0x2EE978",
   "clase": "dialogo",
   "en": "MARIO, could you take them for me?\\nThey’re starting to remind me of work!",
-  "es": "MARIO, ¿podrías quedártelas por mí? ¡Me\\nestán empezando a recordar al trabajo!",
+  "es": "MARIO, ¿podrías quedártelas por mí?\\n¡Empiezan a recordarme al trabajo!",
   "fuente": "nuevo"
  },
  {
@@ -41094,7 +41094,7 @@
   "id": "0x2EED1E",
   "clase": "dialogo",
   "en": "GRR! You win this time! I’ll\\nshow you how strong I am later!",
-  "es": "¡GRR! ¡Esta vez has ganado! ¡Ya\\nte enseñaré lo fuerte que soy más tarde!",
+  "es": "¡GRR! ¡Esta vez has ganado!\\n¡Más tarde te enseñaré lo fuerte que soy!",
   "fuente": "nuevo"
  },
  {
@@ -45627,7 +45627,7 @@
   "id": "0x300182",
   "clase": "dialogo",
   "en": "BIG SIS: Bufufu…\\pBIG BRO: Hey!\\nYou just laughed, too!\\pBIG SIS: Huh?!\\pI didn’t laugh!\\nHonestly, I didn’t!\\pOh, poor {STR_VAR_1}.\\nWhat a shame!\\pBIG BRO: …",
-  "es": "PIBITA: Ji, ji…\\pPIBE: ¡Eh! ¡Tú también te has reído!\\pPIBITA: ¿¡Eh?!\\p¡Yo no me he reído! ¡De verdad que no!\\pAy, pobre {STR_VAR_1}. ¡Qué vergüenza!\\pPIBE: …",
+  "es": "PIBITA: Ji, ji…\\pPIBE: ¡Eh! ¡Tú también te has reído!\\pPIBITA: ¡¿Eh?!\\p¡Yo no me he reído! ¡De verdad que no!\\pAy, pobre {STR_VAR_1}. ¡Qué vergüenza!\\pPIBE: …",
   "fuente": "vanilla_sin_par",
   "sugerencia": "PIBITA: (Ji, ji, ji…)\\pPIBE: Qué vergüenza…\\n¡Te estás riendo de {STR_VAR_1}!\\pPIBITA: ¿Qué dices?\\p¡Yo no me estaba riendo!\\n¡De verdad de la buena!\\pPobre {STR_VAR_1}…\\n¡Qué lástima!\\pPIBE: Ya, ya…"
  },
@@ -68085,7 +68085,7 @@
   "id": "0x3534C3",
   "clase": "dialogo",
   "en": "You managed to get Captain Toad out of\\nWorld 5?!?!?\\pPlease report this bug to the Too Many\\nProductions discord server with steps\\lon how you accomplished it.\\pWarping you back 5-1…",
-  "es": "¡¿Has sacado al CAPITÁN TOAD\\ndel Mundo 5?!?!?\\pPor favor, informa de este error\\nen el Discord de Too Many Productions\\ly explica cómo lo has conseguido.\\pTe devuelvo al 5-1…",
+  "es": "¡¿Has sacado al CAPITÁN TOAD\\ndel Mundo 5?!\\pPor favor, informa de este error\\nen el Discord de Too Many Productions\\ly explica cómo lo has conseguido.\\pTe devuelvo al 5-1…",
   "fuente": "nuevo"
  },
  {
@@ -68127,14 +68127,14 @@
   "id": "0x3536B3",
   "clase": "dialogo",
   "en": "That was super! There shouldn’t be\\nanything left in our way to the JUNGLE\\lVILLAGE.",
-  "es": "¡Genial! No debería quedar\\nnada en nuestro camino\\lhacia la ALDEA DE LA JUNGLA.",
+  "es": "¡Genial! No debería quedar nada en\\nnuestro camino hacia la ALDEA JUNGLA.",
   "fuente": "nuevo"
  },
  {
   "id": "0x353706",
   "clase": "dialogo",
   "en": "Hey MARIO! We should probably get a\\nmove on if we wanna make it to the\\lJUNGLE VILLAGE soon.",
-  "es": "¡Eh, MARIO! Deberíamos darnos\\nprisa si queremos llegar pronto\\la la ALDEA DE LA JUNGLA.",
+  "es": "¡Eh, MARIO! Deberíamos darnos prisa si\\nqueremos llegar pronto a la ALDEA JUNGLA.",
   "fuente": "nuevo"
  },
  {
@@ -68169,7 +68169,7 @@
   "id": "0x35388F",
   "clase": "dialogo",
   "en": "Hey MARIO, have you been to the JUNGLE\\nVILLAGE before? There aren’t many\\lpeople here, but it’s nice nonetheless.",
-  "es": "Oye, MARIO, ¿has estado antes\\nen la ALDEA DE LA JUNGLA?\\lNo hay mucha gente aquí, pero es\\lbonito de todos modos.",
+  "es": "Oye, MARIO, ¿has estado antes en\\nla ALDEA JUNGLA? No hay mucha gente\\laquí, pero es bonito de todos modos.",
   "fuente": "nuevo"
  },
  {
@@ -75715,7 +75715,7 @@
   "id": "0x3729BD",
   "clase": "dialogo",
   "en": "Nobody to fight?! Come on KAMEK, let’s\\njump MARIO!",
-  "es": "¿¡Que no queda nadie?! ¡Vamos, KAMEK,\\na por MARIO!",
+  "es": "¡¿Que no queda nadie?! ¡Vamos, KAMEK,\\na por MARIO!",
   "fuente": "nuevo"
  },
  {
@@ -77367,7 +77367,7 @@
   "id": "0x37CE25",
   "clase": "dialogo",
   "en": "I don’t know if I heard that right, but\\ndid MARIO just say LUIGI is the true\\lwinner of the C.A.P. CHALLENGE?",
-  "es": "No sé si lo he oído bien, pero ¿ha\\ndicho MARIO que LUIGI es el verdadero\\lganador del DESAFÍO C.A.P.?",
+  "es": "No sé si lo he oído bien…\\n¿Ha dicho MARIO que el verdadero\\lganador del DESAFÍO C.A.P. es LUIGI?",
   "fuente": "nuevo"
  },
  {
@@ -78046,7 +78046,7 @@
   "id": "0x3808AA",
   "clase": "dialogo",
   "en": "Don’t be afraid to switch to the water\\nportions of RAINBOW ROAD! It’ll be right\\lback to your KART once you’re done!",
-  "es": "¡No tengas miedo de pasar a los tramos\\nde agua de la SENDA ARCO IRIS! ¡Te\\ldevolverán tu KART en cuanto termines!",
+  "es": "¡No tengas miedo de pasar a los tramos\\nde agua de la SENDA ARCO IRIS!\\l¡Te devuelven el KART al terminar!",
   "fuente": "nuevo"
  },
  {
@@ -78403,7 +78403,7 @@
   "id": "0x3823CC",
   "clase": "dialogo",
   "en": "Keh?! Correct? Oh well, you won’t get\\nthe next one so easily!",
-  "es": "¡¿Keh?! ¿Correcto? Bueno, ¡no\\nconseguirás el siguiente tan fácilmente!",
+  "es": "¡¿Keh?! ¿Correcto? Bueno…\\n¡El siguiente no será tan fácil!",
   "fuente": "nuevo"
  },
  {
@@ -79236,7 +79236,7 @@
   "id": "0x386A74",
   "clase": "dialogo",
   "en": "Oh? What’s going on? The mood\\nin the arena seems to have shifted!\\lCould it be?! It could! It seems like\\lthe GREAT GONZALES’s next opponent is…\\lRAAAAAAWWWWK HAAAAAWWWWK!\\lI hope he’s ready for this!",
-  "es": "¿Eh? ¿Qué pasa? ¡El ambiente\\nde la arena parece haber cambiado!\\l¿¡Será posible?! ¡Pues sí que lo es!\\lParece que el próximo rival del GRAN\\lGONZÁLEZ es… ¡HAAAAAWWWK HOGAAAAN!\\l¡Espero que esté preparado para esto!",
+  "es": "¿Eh? ¿Qué pasa? ¡El ambiente de\\nla arena parece haber cambiado!\\l¡¿Será posible?! ¡Pues sí que lo es!\\lParece que el próximo rival del GRAN\\lGONZÁLEZ es… ¡HAAAAAWWWK HOGAAAAN!\\l¡Espero que esté preparado para esto!",
   "fuente": "nuevo"
  },
  {
@@ -81238,126 +81238,126 @@
   "id": "0x42B264",
   "clase": "tabla",
   "en": "Normal",
-  "es": "Normal",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B26B",
   "clase": "tabla",
   "en": "Fight",
-  "es": "Lucha",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B272",
   "clase": "tabla",
   "en": "Flying",
-  "es": "Volador",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B279",
   "clase": "tabla",
   "en": "Poison",
-  "es": "Veneno",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B280",
   "clase": "tabla",
   "en": "Ground",
-  "es": "Tierra",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B287",
   "clase": "tabla",
   "en": "Rock",
-  "es": "Roca",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B28E",
   "clase": "tabla",
   "en": "Bug",
-  "es": "BICHO",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B295",
   "clase": "tabla",
   "en": "Ghost",
-  "es": "Fantasma",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B29C",
   "clase": "tabla",
   "en": "Steel",
-  "es": "Acero",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2AA",
   "clase": "tabla",
   "en": "Fire",
-  "es": "Fuego",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2B1",
   "clase": "tabla",
   "en": "Water",
-  "es": "Agua",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2B8",
   "clase": "tabla",
   "en": "Grass",
-  "es": "Planta",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2BF",
   "clase": "tabla",
   "en": "Electr",
-  "es": "Eléctr",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2C6",
   "clase": "tabla",
   "en": "Psychc",
-  "es": "Psíqui",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2CD",
   "clase": "tabla",
   "en": "Ice",
-  "es": "HIELO",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2D4",
   "clase": "tabla",
   "en": "Dragon",
-  "es": "Dragón",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2DB",
   "clase": "tabla",
   "en": "Dark",
-  "es": "Siniestro",
+  "es": "",
   "fuente": "nuevo"
  },
  {
   "id": "0x42B2E2",
   "clase": "tabla",
   "en": "Fairy",
-  "es": "Hada",
+  "es": "",
   "fuente": "nuevo"
  },
  {
@@ -101342,7 +101342,7 @@
   "id": "0x836758",
   "clase": "tabla",
   "en": "PEACH’S CASTLE",
-  "es": "CASTILLO de PEACH",
+  "es": "CASTILLO PEACH",
   "fuente": "nuevo"
  },
  {
@@ -101384,7 +101384,7 @@
   "id": "0x8367A7",
   "clase": "tabla",
   "en": "DAISY’S CRUISER",
-  "es": "CRUCERO de DAISY",
+  "es": "CRUCERO DAISY",
   "fuente": "nuevo"
  },
  {
@@ -101412,7 +101412,7 @@
   "id": "0x8367E0",
   "clase": "tabla",
   "en": "JUNGLE VILLAGE",
-  "es": "ALDEA DE LA JUNGLA",
+  "es": "ALDEA JUNGLA",
   "fuente": "nuevo"
  },
  {
@@ -101426,7 +101426,7 @@
   "id": "0x8367FD",
   "clase": "tabla",
   "en": "COMET OBSERVATORY",
-  "es": "PLANETARIO COMETA",
+  "es": "PLANETARIO",
   "fuente": "nuevo"
  },
  {
@@ -101461,7 +101461,7 @@
   "id": "0x836841",
   "clase": "tabla",
   "en": "CASTLE GARDENS",
-  "es": "JARDINES CASTILLO",
+  "es": "JARDINES REALES",
   "fuente": "nuevo"
  },
  {
@@ -101517,7 +101517,7 @@
   "id": "0x83689C",
   "clase": "tabla",
   "en": "CASTLE REST AREA",
-  "es": "DESCANSO CASTILLO",
+  "es": "ZONA DE DESCANSO",
   "fuente": "nuevo"
  },
  {
@@ -101762,7 +101762,7 @@
   "id": "0x836A44",
   "clase": "tabla",
   "en": "TOAD TOWN SEWER",
-  "es": "CLOACA VILLA TOAD",
+  "es": "CLOACA V. TOAD",
   "fuente": "nuevo"
  },
  {
@@ -102119,7 +102119,7 @@
   "id": "0x836C95",
   "clase": "tabla",
   "en": "NEW DONK SEWERS",
-  "es": "CLOACA NUEVA DONK",
+  "es": "CLOACA N. DONK",
   "fuente": "nuevo"
  },
  {
@@ -102567,7 +102567,7 @@
   "id": "0x836FF1",
   "clase": "tabla",
   "en": "TOSTARENA APEX",
-  "es": "CIMA de SOLTITLÁN",
+  "es": "CIMA SOLTITLÁN",
   "fuente": "nuevo"
  },
  {
@@ -109265,7 +109265,7 @@
   "id": "0x865C01",
   "clase": "dialogo",
   "en": "WHAT? Ahem, I mean…\\nWHAT?!\\p",
-  "es": "¿¡QUÉ?! Ejem, quería decir… ¡¿QUÉ?!\\p",
+  "es": "¡¿QUÉ?! Ejem, quería decir… ¡¿QUÉ?!\\p",
   "fuente": "nuevo"
  },
  {
@@ -123852,7 +123852,7 @@
   "id": "0x88EF6E",
   "clase": "suelto",
   "en": "In the depths of GLITTERING CAVE, you\\nfound and caught HOOKTAIL!",
-  "es": "En lo más profundo de CUEVA RELUCIENTE,\\n¡encontraste y capturaste a GOMBABA!",
+  "es": "En lo más hondo de la CUEVA RELUCIENTE,\\n¡encontraste y capturaste a GOMBABA!",
   "fuente": "nuevo"
  },
  {
@@ -124006,7 +124006,7 @@
   "id": "0x88F2C6",
   "clase": "suelto",
   "en": "DAISY’S CRUISER",
-  "es": "CRUCERO de DAISY",
+  "es": "CRUCERO DAISY",
   "fuente": "nuevo"
  },
  {
@@ -144279,7 +144279,7 @@
  {
   "id": "0x2E4B0A",
   "en": "Oh! Sorry, I didn’t notice you.\\pI’m just so worried about my son, I\\nhaven’t been able to focus lately.\\pYou see, he went out east to work at\\nGLITTERING CAVE a while back, and fell\\linto these nightmares shortly after…\\pHe hasn’t woke up since and I’ve been\\nworried sick! Please, you have to do\\lsomething!",
-  "es": "¡Oh! Perdona, no te había visto.\\pEs que estoy muy preocupada por mi hijo,\\núltimamente no consigo concentrarme.\\pVerás, hace tiempo se fue al este a\\ntrabajar en CUEVA RELUCIENTE y, poco\\ldespués, empezó a tener pesadillas…\\p¡No se ha despertado desde entonces\\ny estoy muerta de preocupación!\\l¡Por favor, tienes que hacer algo!",
+  "es": "¡Oh! Perdona, no te había visto.\\pEs que estoy muy preocupada por mi hijo,\\núltimamente no consigo concentrarme.\\pVerás, hace tiempo se fue al este,\\na trabajar en la CUEVA RELUCIENTE,\\ly al poco empezó a tener pesadillas…\\p¡No se ha despertado desde entonces\\ny estoy muerta de preocupación!\\l¡Por favor, tienes que hacer algo!",
   "sitios": [
    "0x2E48AB"
   ],
@@ -146837,7 +146837,8 @@
   "en": "PARAPLONK, you need to stop listening\\nto the kids in NEW DONK…",
   "es": "PARATROOPI, deja de hacer caso\\na los niños de NUEVA DONK…",
   "sitios": [
-   "0x34F31F"
+   "0x34F31F",
+   "0x34F4DA"
   ],
   "clase": "dialogo",
   "fuente": "nuevo"

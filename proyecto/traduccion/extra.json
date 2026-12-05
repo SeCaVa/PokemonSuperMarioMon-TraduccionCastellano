@@ -2796,7 +2796,7 @@
  {
   "id": "0x2E4B0A",
   "en": "Oh! Sorry, I didn’t notice you.\\pI’m just so worried about my son, I\\nhaven’t been able to focus lately.\\pYou see, he went out east to work at\\nGLITTERING CAVE a while back, and fell\\linto these nightmares shortly after…\\pHe hasn’t woke up since and I’ve been\\nworried sick! Please, you have to do\\lsomething!",
-  "es": "¡Oh! Perdona, no te había visto.\\pEs que estoy muy preocupada por mi hijo,\\núltimamente no consigo concentrarme.\\pVerás, hace tiempo se fue al este a\\ntrabajar en CUEVA RELUCIENTE y, poco\\ldespués, empezó a tener pesadillas…\\p¡No se ha despertado desde entonces\\ny estoy muerta de preocupación!\\l¡Por favor, tienes que hacer algo!",
+  "es": "¡Oh! Perdona, no te había visto.\\pEs que estoy muy preocupada por mi hijo,\\núltimamente no consigo concentrarme.\\pVerás, hace tiempo se fue al este,\\na trabajar en la CUEVA RELUCIENTE,\\ly al poco empezó a tener pesadillas…\\p¡No se ha despertado desde entonces\\ny estoy muerta de preocupación!\\l¡Por favor, tienes que hacer algo!",
   "sitios": [
    "0x2E48AB"
   ],
@@ -5354,7 +5354,8 @@
   "en": "PARAPLONK, you need to stop listening\\nto the kids in NEW DONK…",
   "es": "PARATROOPI, deja de hacer caso\\na los niños de NUEVA DONK…",
   "sitios": [
-   "0x34F31F"
+   "0x34F31F",
+   "0x34F4DA"
   ],
   "clase": "dialogo",
   "fuente": "nuevo"

@@ -316,6 +316,46 @@ def main():
     assert b[:14].hex() == '30b50d1c064c012a00d8064c211c' and len(b) == 32, b.hex()
     d[0x100150:0x100170] = b
 
+    # 8. Ventana de guardar (0xC7374): el hack pinta el lugar en x=0 y «v1.5.2» alineado a la derecha en 112 px
+    #    (x = 82). 38 lugares en castellano pasan de 82 px y se pisan («CRUCERO de DAIS», jugadores 5-dic). Si el
+    #    nombre no cabe, se pinta con la fuente estrecha (7, la de los carteles de lugar). GetStringWidth 0x0800613C,
+    #    AddTextPrinterParameterized 0x08004730; el gancho deja r0-r3, sb, r8 y la pila como el original.
+    esperar(0xC7374, '38780095ff21894601910021884602910121321c00233df7d1f9')
+    func = (pos[0] + 3) // 4 * 4
+    rutina = asm('''
+        mov r4, lr
+        movs r0, #1
+        adds r1, r6, #0
+        movs r2, #0
+        ldr r3, =0x0800613D
+        bl llamar
+        movs r1, #1
+        cmp r0, #82
+        ble cabe
+        movs r1, #7
+    cabe:
+        str r5, [sp]
+        movs r2, #0xff
+        mov sb, r2
+        str r2, [sp, #4]
+        movs r2, #0
+        mov r8, r2
+        str r2, [sp, #8]
+        ldrb r0, [r7]
+        adds r2, r6, #0
+        movs r3, #0
+        bx r4
+    llamar:
+        bx r3
+    ''', func)
+    assert poner(rutina) == func
+    nuevo = asm('ldr r3, [pc, #4]; bl 0x083C7EF4; b 0x080C738A', 0xC7374)
+    assert len(nuevo) == 8
+    nuevo += struct.pack('<I', 0x08000000 + func + 1)
+    nuevo += b'\x00\x46' * ((0xC738A - 0xC7374 - len(nuevo)) // 2)
+    assert len(nuevo) == 0xC738A - 0xC7374
+    d[0xC7374:0xC738A] = nuevo
+
     open(ruta, 'wb').write(d)
     print('código: parches aplicados, zona %X-%X' % (ZONA, pos[0]))
 

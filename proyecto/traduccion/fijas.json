@@ -2278,5 +2278,30 @@
    "119": "MUÑECO REGICE",
    "120": "MUÑ. REGISTEEL"
   }
+ ],
+ "tipo_corto": [
+  4371044,
+  7,
+  7,
+  {
+   "0": "Normal",
+   "1": "Lucha",
+   "2": "Volad.",
+   "3": "Veneno",
+   "4": "Tierra",
+   "5": "Roca",
+   "6": "Bicho",
+   "7": "Fant.",
+   "8": "Acero",
+   "10": "Fuego",
+   "11": "Agua",
+   "12": "Planta",
+   "13": "Eléct.",
+   "14": "Psíq.",
+   "15": "Hielo",
+   "16": "Dragón",
+   "17": "Sinie.",
+   "18": "Hada"
+  }
  ]
 }

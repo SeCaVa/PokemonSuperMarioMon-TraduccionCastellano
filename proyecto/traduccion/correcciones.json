@@ -6132,5 +6132,208 @@
   "id": "0x2ECA3A",
   "es": "Guarda {STR_VAR_2} en la MOCHILA.",
   "motivo": "v0.47: sin artículo delante del objeto variable (demostrativo_concordancia)"
+ },
+ {
+  "id": "0x29D4A0",
+  "es": "¿Quieres grabar en tu CÁMARA LUCHA\\ntu último combate de la FÁBRICA BATALLA?",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x88EF6E",
+  "es": "En lo más hondo de la CUEVA RELUCIENTE,\\n¡encontraste y capturaste a GOMBABA!",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2EE978",
+  "es": "MARIO, ¿podrías quedártelas por mí?\\n¡Empiezan a recordarme al trabajo!",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x3808AA",
+  "es": "¡No tengas miedo de pasar a los tramos\\nde agua de la SENDA ARCO IRIS!\\l¡Te devuelven el KART al terminar!",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2BA46B",
+  "es": "Me pregunto si el profesor tendrá alguna\\nopción para nosotros, los TOAD.\\l¡Me encantaría competir en el desafío!",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2BA8CE",
+  "es": "¡Eh, MARIO! He oído que participas\\nen el DESAFÍO C.A.P. Si alguna vez\\lte encuentras con un YOSHI,\\l¿me lo enseñarías? Si lo haces,\\l¡incluso te daré una recompensa!",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2C5AA4",
+  "es": "¡Oho! Parece que aún os queda bastante\\npor aprender sobre este juego.\\l¡No temáis! Aun así, podéis seguir\\lhacia la PRINCESA.",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2E1FD7",
+  "es": "¿Así que quieres jugar a tu manera?\\n¡Me parece bien!\\l¡Voy a ganar a lo grande! ¡Ya verás!",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2E280E",
+  "es": "Todo es cuestión de muñeca.\\n¡En mis tiempos, si te arruinabas,\\lel Casino te quitaba hasta el caparazón!",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2EED1E",
+  "es": "¡GRR! ¡Esta vez has ganado!\\n¡Más tarde te enseñaré lo fuerte que soy!",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x37CE25",
+  "es": "No sé si lo he oído bien…\\n¿Ha dicho MARIO que el verdadero\\lganador del DESAFÍO C.A.P. es LUIGI?",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x3823CC",
+  "es": "¡¿Keh?! ¿Correcto? Bueno…\\n¡El siguiente no será tan fácil!",
+  "motivo": "v0.49: barrido salto_tras_signo / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2C306D",
+  "es": "…¿Qué? ¿Mi abuelo te ha dicho\\nque me había perdido por aquí?\\l¡Qué absurdo! ¡¿Cómo va alguien\\la perderse en un espacio tan pequeño?!",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x29EDCA",
+  "es": "…¿Ajá? ¡¿Qué?! …¡Uy! ¡Entendido, jefa!\\n¡Enseguida!",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2BA267",
+  "es": "Me pregunto cuántos mundos hay\\nahí fuera…\\p¡¿8 mundos?! Uau… 8 mundos…",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x3534C3",
+  "de": "5?!?!?",
+  "a": "5?!",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2CFCB7",
+  "de": "¿¡",
+  "a": "¡¿",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2DE98F",
+  "de": "¿¡",
+  "a": "¡¿",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2E1190",
+  "de": "¿¡",
+  "a": "¡¿",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x300182",
+  "de": "¿¡",
+  "a": "¡¿",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x865C01",
+  "de": "¿¡",
+  "a": "¡¿",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2CB9EF",
+  "de": "¿¡",
+  "a": "¡¿",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x3729BD",
+  "de": "¿¡",
+  "a": "¡¿",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x386A74",
+  "de": "¿¡",
+  "a": "¡¿",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x2CF4B4",
+  "de": "¿¡",
+  "a": "¡¿",
+  "motivo": "v0.49: barrido signos_combinados / lugar_sin_articulo"
+ },
+ {
+  "id": "0x8367A7",
+  "es": "CRUCERO DAISY",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2»"
+ },
+ {
+  "id": "0x88F2C6",
+  "es": "CRUCERO DAISY",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2» (mismo nombre)"
+ },
+ {
+  "id": "0x8367E0",
+  "es": "ALDEA JUNGLA",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2»"
+ },
+ {
+  "id": "0x8367FD",
+  "es": "PLANETARIO",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2»"
+ },
+ {
+  "id": "0x836841",
+  "es": "JARDINES REALES",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2»"
+ },
+ {
+  "id": "0x83689C",
+  "es": "ZONA DE DESCANSO",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2»"
+ },
+ {
+  "id": "0x3536B3",
+  "de": "ALDEA DE LA JUNGLA",
+  "a": "ALDEA JUNGLA",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2» (mismo nombre)"
+ },
+ {
+  "id": "0x353706",
+  "de": "ALDEA DE LA JUNGLA",
+  "a": "ALDEA JUNGLA",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2» (mismo nombre)"
+ },
+ {
+  "id": "0x35388F",
+  "de": "ALDEA DE LA JUNGLA",
+  "a": "ALDEA JUNGLA",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2» (mismo nombre)"
+ },
+ {
+  "id": "0x836758",
+  "es": "CASTILLO PEACH",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2»"
+ },
+ {
+  "id": "0x836A44",
+  "es": "CLOACA V. TOAD",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2»"
+ },
+ {
+  "id": "0x836C95",
+  "es": "CLOACA N. DONK",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2»"
+ },
+ {
+  "id": "0x836FF1",
+  "es": "CIMA SOLTITLÁN",
+  "motivo": "v0.49: ventana de guardar (jugadores 5-dic): el lugar no puede pisar «v1.5.2»"
  }
 ]
